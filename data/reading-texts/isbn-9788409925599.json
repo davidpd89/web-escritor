@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Codex Yuso: El libro que rompe el tiempo encaja con lectores interesados en la combinación de ficción histórica y elementos de ciencia ficción. Se aleja de las preferencias de quienes buscan una reconstrucción histórica estrictamente realista o una lectura breve, dada su extensión de 322 páginas.",
+      "texto": "Juanca Romero Hasmen subtitula Codex Yuso como El libro que rompe el tiempo. Cursiva Books lo incluye en ciencia ficción, narrativa contemporánea y novela histórica, una combinación que define su propuesta.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 322 páginas en papel, marcar pasajes y conservar el ejemplar en una biblioteca personal. La edición Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de letra sin transportar el volumen físico.",
+      "texto": "322 páginas en tapa blanda o lectura en Kindle son las dos opciones de Codex Yuso. Cursiva Books no recoge audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Silentii: Los Hermanos del Silencio, de Diego Rucci, pone el acento en un grupo nombrado en el subtítulo. Codex Yuso: El libro que rompe el tiempo, de Juanca Romero Hasmen, pone el acento en un libro y en el tiempo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786319180534"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cb1605a6da7f6c35",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

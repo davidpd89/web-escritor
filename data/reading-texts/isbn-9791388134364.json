@@ -4,27 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El talón de Elías se dirige a lectores que buscan narrativa contemporánea dentro del género de misterio. Su extensión de 308 páginas responde a quienes prefieren una lectura prolongada antes que una narración breve.",
+      "texto": "Lectores atraídos por el misterio y el thriller en prosa extensa hallarán en El talón de Elías una obra de 308 páginas. Vicent Escrivà Agud la publica en Distrito 93 con fecha de 2026-11-01.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El talón de Elías está editado en tapa blanda por Distrito 93 y consta de 308 páginas. La encuadernación flexible permite llevar el volumen durante desplazamientos y distribuir la lectura entre varias sesiones.",
+      "texto": "El talón de Elías llega en cubierta flexible con 308 páginas en castellano bajo el sello Distrito 93. Asociado al ISBN 9791388134364 y a la fecha 2026-11-01, el registro no contempla edición en tapa dura, audiolibro ni lectura en e-reader.",
       "evidencias": [
         "titulo",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Pulso oculto, El talón de Elías comparte el terreno del suspense, pero se distingue por la autoría de Vicent Escrivà Agud y las 308 páginas fijadas por Distrito 93. Con El hombre que hablaba con la ciudad (Una habitación propia) coincide en el catálogo de narrativa en castellano, aunque sin vínculo de colección declarado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388519246",
+        "isbn-9791388134449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7aedf9d4ab82e47c",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

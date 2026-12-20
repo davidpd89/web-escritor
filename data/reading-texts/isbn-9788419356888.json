@@ -1,27 +1,48 @@
 {
   "id": "isbn-9788419356888",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales y estudiantes que necesitan resolver emergencias en cirugía de la mano con un manual de consulta. No encaja con lectores sin formación sanitaria que busquen consejos generales de primeros auxilios.",
+      "texto": "Emergencias en cirugia de la mano es el asunto clínico de COUCEIRO, con flexilibro en el propio título. Son 280 páginas de Marbán fechadas el 2026-10-21. El alcance queda delimitado a la mano y a situaciones de emergencia quirúrgica.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 280 páginas se prestan a la consulta rápida en la guardia o en el estudio. El formato flexilibro facilita abrirlo sobre la mesa y localizar el procedimiento de emergencia sin cargar con un volumen pesado.",
+      "texto": "280 páginas en tapa blanda forman Emergencias en cirugia de la mano flexilibro, de COUCEIRO, en Marban. La fecha recogida es 2026-10-21, en castellano, con ISBN 9788419356888. El flexilibro nombrado en el título acompaña a esa única encuadernación. No se lista Kindle, audiolibro ni tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rotando en cirugia toracica manual, de RAMOS, comparte campo quirúrgico y vocación manual. COUCEIRO se limita a emergencias de la mano en 280 páginas. Frente a la cirugía torácica de RAMOS, aquí el territorio anatómico es la mano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419356918"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f6f74a7e7509e06",
+  "fuente_hash": "a8040971da651fa5",
   "origen": "meta-web"
 }

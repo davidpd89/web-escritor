@@ -1,28 +1,43 @@
 {
   "id": "isbn-9781021224729",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere aprender el arte de la oratoria y practicar la elocuencia y la improvisación. No encaja con quien busque una novela o un ensayo de lectura distraída, porque Elocuencia É Improvisacion: Arte De La Oratoria, de Eugène Paignon, es un libro de aprendizaje con 490 páginas.",
+      "texto": "Arte De La Oratoria define el aprendizaje que propone Eugène Paignon en Elocuencia É Improvisacion: Arte De La Oratoria. Sus 490 páginas se orientan a estudiar elocuencia e improvisación como materia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 490 páginas. Esa presentación conviene para estudiar por partes, subrayar y volver a los ejercicios. No hay en esta ficha otra presentación entre la que elegir.",
+      "texto": "Elocuencia É Improvisacion: Arte De La Oratoria, de Eugène Paignon, suma 490 páginas en tapa blanda. Corresponde a la edición en castellano de Legare Street Press del 2023-07-18, sin otra opción entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Compendio De Retórica Y Poética, Ó, Nociones Elementales De Literatura..., de Josep Coll I Vehí, comparte el terreno de la retórica con Elocuencia É Improvisacion: Arte De La Oratoria. Paignon se centra en oratoria e improvisación, mientras el compendio añade poética y literatura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021238528"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6036f599a596ce0d",
+  "fuente_hash": "b112836452a4a251",
   "origen": "meta-web"
 }

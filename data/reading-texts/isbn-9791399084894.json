@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde que era un crío encaja con lectores interesados en las experiencias personales relacionadas con el mundo artístico. Su orientación biográfica lo aleja de las necesidades de quien busca un manual de técnicas de arte o diseño.",
+      "texto": "Locus firma Desde que era un crío, situado entre biografías y memorias y arte y diseño. Ediciones Fatcap lo publica en castellano con 156 páginas, y el título marca la infancia como arranque del relato.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "categorias",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ediciones Fatcap publica el libro en tapa blanda, con 156 páginas en castellano. Su extensión permite llevarlo durante los desplazamientos y distribuir la lectura en sesiones relativamente breves.",
+      "texto": "Ediciones Fatcap presenta Desde que era un crío en tapa blanda y en castellano, entre biografías y memorias y arte y diseño. Locus desarrolla el libro en 156 páginas, con fecha de publicación 2026-11-12. El título sitúa el arranque en la infancia dentro de esa única edición impresa registrada.",
       "evidencias": [
         "editorial",
+        "titulo",
         "formatos_disponibles",
+        "sinopsis_editorial",
+        "categorias",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cine es mejor que la vida: Seguido de 70 años de ser yo, de Emilio García Riera, también mira una vida desde el título, pero ligada al cine. Correspondencia, de Arnold Schönberg, se presenta como correspondencia, frente al arranque infantil que anuncia Desde que era un crío.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399308907",
+        "isbn-9791388127113"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "33c78cdca8bf3672",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

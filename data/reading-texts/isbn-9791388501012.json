@@ -1,32 +1,44 @@
 {
   "id": "isbn-9791388501012",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Supervivencia global de las terapias anti-BCMA de Permanyer México como consulta puntual de 4 páginas incluida en filosofía, ciencia. No encaja con quien espera una novela histórica o un ensayo de desarrollo personal extenso, porque consta de 4 páginas en tapa blanda.",
+      "texto": "La supervivencia global asociada a las terapias anti-BCMA es el asunto específico de Supervivencia global de las terapias anti-BCMA, de Permanyer México. Su orientación hacia una cuestión de tratamiento médico y su extensión de 4 páginas sitúan la publicación en el ámbito de la formación sanitaria especializada.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el formato disponible para Supervivencia global de las terapias anti-BCMA, con 4 páginas de Permanyer fáciles de archivar y fotocopiar. Al ser tan breve, se lee y se guarda como hoja de referencia.",
+      "texto": "Supervivencia global de las terapias anti-BCMA se presenta en un volumen de 4 páginas encuadernado en tapa blanda. Permanyer publica esta edición en castellano, identificada con el ISBN 9791388501012, dedicada a una cuestión concreta de las terapias anti-BCMA.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "50 Preguntas clave en: Tratamiento del asma: integrando la vía aérea pequeña comparte con Supervivencia global de las terapias anti-BCMA el interés por cuestiones específicas de tratamientos médicos. El primero organiza su planteamiento alrededor de preguntas sobre el asma y la vía aérea pequeña; el segundo concentra su tema en la supervivencia global vinculada a las terapias anti-BCMA.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388501005",
+        "isbn-9791388501197"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e88e958163d764c4",
-  "origen": "meta-web"
+  "fuente_hash": "b96ae7e6114e4a19",
+  "origen": "copilot-web"
 }

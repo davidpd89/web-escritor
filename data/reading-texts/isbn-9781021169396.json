@@ -4,33 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en la historia de la medicina y en las prácticas terapéuticas del pasado. Su interés histórico debe distinguirse del uso de una guía sanitaria contemporánea destinada a tratar enfermedades.",
+      "texto": "Arnau De Vilanova y Joan firman un recetario histórico de remedios para diversas enfermedades. Su lectura interesa a quien busca medicina antigua en castellano, no un manual sanitario actual.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra reúne remedios medicinales destinados a combatir distintas enfermedades. Su enfoque permite abordar el conocimiento terapéutico desde una perspectiva histórica, sin que la inclusión de esos remedios constituya una validación clínica actual.",
+      "texto": "Remedios muy aprobados para la sanidad componen el núcleo anunciado en el título. El Tesoro De Pobres reúne respuestas para diversas enfermedades bajo la autoría de Arnau De Vilanova y Joan.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 232 páginas y permite consultar físicamente los distintos remedios recogidos en la obra. El ejemplar admite el uso de marcadores y anotaciones durante el estudio de las prácticas medicinales desde una perspectiva histórica.",
+      "texto": "232 páginas componen el ejemplar en tapa blanda de Legare Street Press, fechado el 2023-07-18. Su ISBN 9781021169396 identifica la versión en castellano del Libro De Medicina Llamado Tesoro De Pobres, única entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Asturias Ilustrada: Origen De La Nobleza De España, Su Antigüedad, Y Diferencias: Dividida En Tres Tomos: Tomo Primero, este volumen comparte edición histórica de Legare Street Press. La diferencia está en el objeto: remedios para enfermedades frente a nobleza española.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias"
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9781021290311"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "396fa9c348ac6ed4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

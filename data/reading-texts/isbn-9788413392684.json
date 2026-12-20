@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La democracia que nos hemos dado ocupa 244 páginas de ensayo político de Iván Vélez. Interesa a quien quiere pensar el sistema democrático con calma y discutir ideas, no a quien busque actualidad inmediata, datos electorales o una historia parlamentaria detallada.",
+      "texto": "Iván Vélez titula su ensayo La democracia que nos hemos dado, número 182 de Nuevo Ensayo. Se clasifica en poder y política, ensayo y política y actualidad, para quien sigue el debate democrático.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ediciones Encuentro lo publica en tapa blanda y en Kindle, con 244 páginas. La tapa blanda conviene para subrayar y prestar el ensayo; Kindle resulta más cómodo en transporte público y para guardar citas sin cargar otro libro en la bolsa.",
+      "texto": "Iván Vélez firma el número 182 de Nuevo Ensayo con 244 páginas en tapa blanda de Ediciones Encuentro. La democracia que nos hemos dado también consta en Kindle, frente a ese único impreso en castellano y sin audiolibro disponible.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo matan (a mordiscos) nuestra democracia (ENSAYO) también pone la democracia en el centro. La democracia que nos hemos dado: 182 (Nuevo Ensayo) formula el asunto como la democracia construida, frente a la imagen de matarla a mordiscos del otro título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410942981"
       ]
     }
   ],

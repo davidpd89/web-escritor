@@ -1,40 +1,54 @@
 {
   "id": "isbn-9791399139525",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a personas interesadas en la oración ante el sagrario, especialmente cuando esta práctica les produce aburrimiento o desánimo. Su orientación religiosa encaja menos con quienes buscan técnicas de meditación desvinculadas de las creencias cristianas.",
+      "texto": "El silencio o el tedio ante el sagrario sitúan el propósito de Fulgores del Sagrario: El pequeño camino de la Presencia de Dios, pensado para quien practica oración eucarística. Pedro Sinde aborda la sensación de vacío sin exigir respuestas inmediatas.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Estar ante el sagrario cuando solo aparecen el silencio, el tedio o el impulso de marcharse articula Fulgores del Sagrario: El pequeño camino de la Presencia de Dios. Pedro Sinde centra el texto en la oración ante la ausencia de sensaciones, dentro de Religión y espiritualidad y en 128 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 128 páginas en tapa blanda permiten llevar el ejemplar a distintos espacios de oración y recogimiento. El formato impreso también facilita interrumpir la lectura para reflexionar y señalar fragmentos que se quieran releer posteriormente.",
+      "texto": "Pequeño Monasterio ofrece Fulgores del Sagrario: El pequeño camino de la Presencia de Dios en tapa blanda, con 128 páginas en castellano. Su fecha de publicación editorial es 2026-11-01.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas en el interés por el silencio dentro de la vida espiritual. Clara Duarte aborda la sanación personal mediante la práctica devocional, mientras que Pedro Sinde se ocupa de las dificultades experimentadas ante el sagrario.",
+      "texto": "Camino de la cruz guarda cercanía con Fulgores del Sagrario: El pequeño camino de la Presencia de Dios por su tono devocional católico, aunque la obra de Pedro Sinde se concentra en la permanencia ante el sagrario más que en estaciones. Frente a La herejía de lo informe: Sobre la restauración de la Santa Misa, prioriza la interioridad silenciosa frente al debate litúrgico.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798190512571"
+        "isbn-9791399139532",
+        "isbn-9781326255633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "625c9f2bfe685428",
-  "origen": "chatgpt-web"
+  "fuente_hash": "94936c9acf4a469a",
+  "origen": "gemini-web"
 }

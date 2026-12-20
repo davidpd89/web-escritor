@@ -1,32 +1,45 @@
 {
   "id": "isbn-9791399238013",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harvest. La mina de oro de Neil Young: 23 (Elepé) se dirige a lectores interesados en la música de Neil Young y en libros dedicados a discos concretos. Sus 216 páginas permiten abordar ese interés en un volumen independiente. Encaja menos con quien busca una novela de ficción o una biografía general del músico.",
+      "texto": "Quienes siguen la serie 23 (Elepé) encuentran en Harvest. La mina de oro de Neil Young: 23 (Elepé) un estudio centrado en ese álbum y su contexto. Luis Lapuente y Ana Aréjula firman una entrega de 216 páginas editada por Efe Eme el 2026-10-28. Su adscripción a Arte y diseño marca el ángulo de lectura.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Harvest. La mina de oro de Neil Young: 23 (Elepé) se publica en tapa blanda, con 216 páginas en castellano. Esta edición de Efe Eme permite consultar el libro en papel y transportarlo sin el peso habitual de una encuadernación rígida. Es una opción física para leerlo por partes o conservarlo junto a otros libros sobre música.",
+      "texto": "Únicamente la edición en Tapa blanda figura en el catálogo para este título de Efe Eme. Cuenta con 216 páginas en castellano y fecha de publicación 2026-10-28. No se registran variantes digitales ni de audio junto a esta tirada.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "edicion"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Ramones. El ataque relámpago del punk: 24 (Elepé), de Raúl Tamarit: Ramones., aquí el foco se detiene en el disco Harvest de Neil Young y no en el punk. También se separa de 100 historias breves sobre diseño, de Cristóbal Páez: 100 historias breves sobre diseño, de Cristóbal Páez por concentrarse en una sola obra discográfica en lugar de piezas breves.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399238020",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6126d24538e705a2",
-  "origen": "copilot-web"
+  "fuente_hash": "d3d5768251e8efdf",
+  "origen": "gemini-web"
 }

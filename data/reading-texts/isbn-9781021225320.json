@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Obras Completas: El Visitador, de José Milla, pertenece a la novela histórica y cuenta con 514 páginas. Se ajusta a lectores adultos que buscan ficción vinculada al pasado y prefieren una obra extensa. No responde al interés de quien necesita un estudio documental de historia o una narración corta.",
+      "texto": "El Visitador, de José Milla, pertenece a la novela histórica y aparece bajo la denominación Obras Completas. La obra interesa a lectores de ficción histórica que busquen este título concreto dentro de la producción narrativa del autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El volumen de 514 páginas de Obras Completas: El Visitador está editado en tapa blanda por Legare Street Press. Su extensión permite dedicar varias sesiones a la lectura y conservar el ejemplar para posteriores consultas. El castellano es el idioma de esta edición impresa.",
+      "texto": "Obras Completas: El Visitador tiene 514 páginas en la edición de tapa blanda publicada por Legare Street Press. El volumen está en castellano, lleva el ISBN 9781021225320 y tiene fecha editorial del 18 de julio de 2023.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Visitador (novela histórica), de Salomé (José Milla) Jil, comparte con Obras Completas: El Visitador el mismo título principal y la identificación como novela histórica. La diferencia está en su presentación editorial: José Milla figura como autor de un volumen denominado Obras Completas, mientras que el título afín identifica directamente la novela.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781021301918"
       ]
     }
   ],

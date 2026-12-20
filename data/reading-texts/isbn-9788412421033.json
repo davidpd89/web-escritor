@@ -4,19 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por el sonido en el cine y quiere leer el ensayo de Marcos Azzam Gómez sobre música, ruidos y silencio. No encaja con quien busque una biografía convencional o un manual de cine.",
+      "texto": "Música, ruidos y silencio en el cine de Robert forman el tema de Marcos Azzam Gómez, entre ensayo y arte y diseño. Quien estudia sonido cinematográfico encuentra aquí 350 páginas sobre esos tres elementos sonoros aplicados a Robert, no una historia general del cine.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 350 páginas, en la edición de Editorial Amarante. El formato permite una lectura seguida y anotar las referencias sonoras que analiza el libro.",
+      "texto": "350 páginas componen la tapa blanda de Editorial Amarante para De la musica los ruidos y el silencio en el cine de Robert (Ensayo y biografias). La referencia 9788412421033 salió el 2021-10-01 en castellano, firmada por Marcos Azzam Gómez y clasificada en ensayo y en arte y diseño. No aparece en tapa dura ni en Kindle, de modo que esas 350 páginas sobre música, ruidos y silencio se leen en el impreso en tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte Sonoro: Ser y sonido en el proceso creativo, de Jorge Gómez Aponte, trata el sonido en el proceso creativo en general. De la musica los ruidos y el silencio en el cine de Robert (Ensayo y biografias) lo aplica al cine de Robert.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781304798510"
       ]
     }
   ],

@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con amor de Bluey es un cuento infantil en español de 32 páginas, pensado para quien sigue a Bluey en formato narrado. No anuncia solapas, botones ni figuras, así que la experiencia es leer y mirar. Quien necesita un libro juguete para entretener con las manos encontrará una propuesta demasiado lineal.",
+      "texto": "Con amor de Bluey se anuncia como un cuento único dentro de Cuentos infantiles, no como pack ni recopilatorio. Tiene 32 páginas, edición de Beascoa del 6 de febrero de 2025 y un foco afectivo que el propio título pone por delante.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Treinta y dos páginas en tapa dura aguantan la lectura compartida y el paso de manos. Kindle facilita llevarlo en el móvil, aunque pierde el gesto de hojear un cuento ilustrado.",
+      "texto": "Tapa dura y Kindle son las dos vías de Beascoa para Con amor de Bluey. El impreso de referencia suma 32 páginas.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bluey. Un cuento - A dormir (Cuentos infantiles) comparte el cuento único, aunque su título apunta a dormir y no al afecto que nombra Con amor de Bluey. Bluey. Libro juguete - Bluey y sus amigos. Pequeña biblioteca (Pequeñas manitas) se aparta por presentarse como libro juguete.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788448865108",
+        "isbn-9788448865115",
+        "isbn-9788448870355"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a08332ec5e1f68fd",
+  "fuente_hash": "7de8dfdf41a96348",
   "origen": "meta-web"
 }

@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ángel Riesgo Alcaide firma La Reina Insumisa, un libro de historia de 302 páginas. Interesa a quien lee historia con una figura femenina en el centro del título; quien busque novela histórica con trama inventada debe fijarse en ese planteamiento.",
+      "texto": "Ángel Riesgo Alcaide titula La Reina Insumisa un libro de historia centrado en una reina. Quien busca historia con una protagonista regia como eje encuentra ese planteamiento en 302 páginas.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "302 páginas en tapa blanda convienen para subrayar y guardar La Reina Insumisa en la estantería. Kindle permite llevar el texto de Ángel Riesgo Alcaide en el móvil y leerlo fuera de casa.",
+      "texto": "302 páginas tiene La Reina Insumisa, de Ángel Riesgo Alcaide, en la edición impresa de Editorial Próxima. Salió en tapa blanda el 24 de diciembre de 2025 y también consta en Kindle. La elección es entre ese volumen en castellano y la versión Kindle.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El tesoro perdido de la reina Ahhotep. Una mujer a la conquista del antiguo Egipto comparte el protagonismo de una reina con La Reina Insumisa. La diferencia visible es el escenario egipcio y Ahhotep en un título, frente a la reina insumisa sin nombre en el otro.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498277616"
       ]
     }
   ],

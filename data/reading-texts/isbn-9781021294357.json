@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos curiosos por un punto muy concreto, el origen del nombre Belice, tratado por Angel Nuñez Ortega en solo 32 páginas. Es una lectura de consulta breve, útil para resolver esa duda sin entrar en una historia general. Puede no encajar con quien espera un recorrido amplio, una novela o un estudio con muchos capítulos.",
+      "texto": "Belice y el origen de ese nombre ocupan a Angel Nuñez Ortega en solo 32 páginas. Quien busca un estudio breve sobre un nombre concreto, y no una historia general, encaja con esa extensión.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa blanda para Belice: Estudio Sobre El Origen De Ese Nombre..., de Angel Nuñez Ortega, en la edición de Legare Street Press. Sus 32 páginas se leen en una sesión, se llevan en una carpeta y se guardan junto a otros estudios breves. El papel permite subrayar la explicación del nombre y volver a ella sin encender una pantalla.",
+      "texto": "32 páginas en tapa blanda reúne Belice: Estudio Sobre El Origen De Ese Nombre..., de Angel Nuñez Ortega, publicado por Legare Street Press el 2023-07-18. En castellano y como único formato disponible, es un impreso muy breve, acorde con un estudio sobre un nombre.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Asturias Ilustrada: Origen De La Nobleza De España, Su Antigüedad, Y Diferencias: Dividida En Tres Tomos: Tomo Primero, aquí el origen es el de un nombre, Belice. Allí el origen tratado es el de la nobleza de España, en Tres Tomos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021290311"
       ]
     }
   ],

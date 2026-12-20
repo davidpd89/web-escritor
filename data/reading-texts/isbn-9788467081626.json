@@ -4,10 +4,10 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La hija de un buen hombre, de Mercedes de Vega, se sitúa entre el misterio y la narrativa contemporánea, con una dimensión familiar señalada por su clasificación editorial. Sus 352 páginas permiten identificarla como una novela de extensión intermedia. Encaja con quienes buscan ficción vinculada a conflictos familiares y elementos de misterio, pero no con quienes prefieren una lectura centrada exclusivamente en la aventura o la fantasía.",
+      "texto": "Mercedes de Vega coloca a la hija de un buen hombre en el centro de La hija de un buen hombre. Quien busca misterio ligado a familia y narrativa contemporánea tiene aquí 352 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "sinopsis_editorial",
         "numero_paginas"
@@ -15,18 +15,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La hija de un buen hombre cuenta con una edición en tapa blanda de 352 páginas, publicada por Editorial Espasa. Es una opción física para leer en papel, transportarla o conservarla en una biblioteca personal. Su extensión permite valorar el tamaño de la lectura antes de comprarla, sin depender de un dispositivo electrónico.",
+      "texto": "Editorial Espasa ofrece tapa blanda y Kindle para las 352 páginas de Mercedes de Vega. La opción impresa es en castellano.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo cazar a tu asesino plantea el misterio desde cazar a un asesino, según su título. La hija de un buen hombre desplaza el foco a una hija y a la figura de un buen hombre.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410257382"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e7237b4072939707",
-  "origen": "copilot-web"
+  "fuente_hash": "3d59329572fbdff2",
+  "origen": "meta-web"
 }

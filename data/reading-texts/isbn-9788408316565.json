@@ -4,39 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Megan Maxwell y busca narrativa contemporánea con romance en edición de bolsillo. No encaja con quien quiera ensayo, historia o un relato sin trama sentimental.",
+      "texto": "Megan Maxwell firma El día que el cielo se caiga: Edición limitada a precio especial (Colección Especial), de 416 páginas. Quien lee a la autora en clave romántica contemporánea lo tiene en libro de bolsillo de Booket.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es El día que el cielo se caiga: Edición limitada a precio especial (Colección Especial) en libro de bolsillo de Booket. Consta de 416 páginas en castellano y la editorial la incluye en narrativa contemporánea, con publicación editorial 2026-05-06.",
+      "texto": "Colección Especial y Edición limitada a precio especial forman parte del título de esta salida de Booket. El volumen es un libro de bolsillo en castellano con 416 páginas y fecha 2026-05-06.",
       "evidencias": [
         "titulo",
-        "edicion",
         "editorial",
-        "numero_paginas",
+        "edicion",
         "idioma",
-        "categorias",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda como libro de bolsillo, con 416 páginas. Ese formato resulta cómodo para lectura continuada y para regalo de colección, sin tapa dura, Kindle o audiolibro en los formatos disponibles.",
+      "texto": "Booket combina tapa blanda de bolsillo con Kindle y audiolibro para El día que el cielo se caiga: Edición limitada a precio especial (Colección Especial). El impreso suma 416 páginas; las otras dos vías son lectura en Kindle y escucha.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una Navidad muy fun, fun, fun: Edición limitada a precio especial (Colección Especial) comparte autora, Booket y Colección Especial. La diferencia visible está en el título: Navidad frente a El día que el cielo se caiga: Edición limitada a precio especial (Colección Especial).",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408326489"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8857ec2f3638c130",
+  "fuente_hash": "f416e2ba81e6bead",
   "origen": "meta-web"
 }

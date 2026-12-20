@@ -4,19 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan un libro breve de Francisco Castaño para leer despacio y releer poemas sueltos. No encaja con quien busque una novela o un relato con trama continuada, porque se trata de un poemario.",
+      "texto": "Bajo la condición de forajido sitúa a Francisco Castaño en la poesía en castellano, con un título que pone el acento en la figura del forajido. Hiperión lo publica el 2026-11-05 como poemario de 76 páginas, una extensión breve para leerlo como conjunto cerrado.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato ligero para sus 76 páginas y para llevarlo en el bolso o la mochila. Su extensión corta invita a lecturas fragmentadas, un poema cada vez, sin necesidad de un formato de consulta.",
+      "texto": "Hiperion, Ediciones lo encuaderna en tapa blanda, en castellano, con ISBN 9788490022818. Son 76 páginas y no existe alternativa en Kindle ni audiolibro para estos poemas de Francisco Castaño.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Esto es todo, de Juan Cobos Wilkins, ofrece otro poemario de autor contemporáneo para comparar extensión y voz. Bajo la condición de forajido se distingue ya por el título, centrado en la figura del forajido, frente al enunciado de cierre de Esto es todo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788490023013"
       ]
     }
   ],

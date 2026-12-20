@@ -4,25 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los médicos del cielo encaja con lectores que disfrutan de las aventuras fantásticas en forma de relatos. Su propuesta se aparta de las preferencias de quienes buscan narrativa estrictamente realista o una lectura de carácter científico.",
+      "texto": "Tamara Blanca firma en Los médicos del cielo una propuesta de 260 páginas pensada para lectores atraídos por la aventura y los relatos. Grupo Editorial Segura la edita en castellano con un recorrido algo más largo que el de otras entregas breves.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 260 páginas de narrativa fantástica en castellano. El formato permite alternar sesiones de lectura y recuperar los relatos anteriores sin depender de un dispositivo electrónico.",
+      "texto": "Tapa blanda · Grupo Editorial Segura sostiene la edición de Los médicos del cielo con 260 páginas desde el 20 de noviembre de 2026. Es el único formato disponible en la ficha para esta obra en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Dejar la ciudad y vivir en el campo, de Tamara Blanca, Los médicos del cielo traslada la firma de la autora hacia un registro de fantasía y aventuras de 260 páginas. También se aparta de Cuentos de la Dragonlance nº 06/06 La Guerra de la Lanza: 6, de Margaret Weis, Tracy Hickman, por no declararse como entrega numerada de esa saga.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798237750447",
+        "isbn-9788445011362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "52641a6f3e62534d",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

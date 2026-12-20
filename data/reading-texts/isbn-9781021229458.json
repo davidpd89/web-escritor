@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en historia y política que quieren un texto breve, de 62 páginas, sobre las posesiones españolas del golfo de Guinea que nombra el título. Es una lectura concreta y corta de Angel Barrera Y Luyando. No encaja con quien busque una síntesis general, una novela histórica o lectura infantil.",
+      "texto": "Las posesiones españolas del Golfo De Guinea son el objeto de Lo Que Son Y Lo Que Deben Ser Las Posesiones Españolas Del Golfo De Guinea..., de Angel Barrera Y Luyando. El título combina una descripción de esas posesiones con una reflexión sobre lo que deberían ser, por lo que interesa al estudio de la historia colonial española y sus planteamientos políticos.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 62 páginas de Angel Barrera Y Luyando sobre las posesiones españolas del golfo de Guinea que nombra el título. Es un formato ligero para leerlo en una sesión, subrayarlo y archivarlo junto a otros textos breves de historia. Al no constar en Kindle, las notas y la consulta quedan en papel y no se puede buscar un término en pantalla.",
+      "texto": "Lo Que Son Y Lo Que Deben Ser Las Posesiones Españolas Del Golfo De Guinea... se presenta en una edición de Legare Street Press de 62 páginas en tapa blanda. El texto está publicado en castellano y lleva el ISBN 9781021229458.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores",
         "titulo",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo Que Son Y Lo Que Deben Ser Las Posesiones Españolas Del Golfo De Guinea... comparte el interés por los territorios de dominio europeo con Historia Politica De Los Establecimientos Ultramarinos De Las Naciones Europeas, Volume 3..., de Raynal (guillaume-Thomas-François, Abbé). Angel Barrera Y Luyando delimita su asunto a las posesiones españolas del Golfo De Guinea, mientras que el título de Raynal abarca establecimientos ultramarinos de distintas naciones europeas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021237989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cccdc7559e9f7367",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

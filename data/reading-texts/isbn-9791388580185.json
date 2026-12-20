@@ -4,15 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la vida privada de Miguel de Cervantes y en sus relaciones familiares. Encaja menos con quienes buscan una edición de sus obras literarias o un estudio centrado exclusivamente en su producción narrativa.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El libro aborda la dimensión familiar de Miguel de Cervantes mediante su relación con Isabel. Francisco Delgado Montero sitúa a Catalina de Salazar como figura desde la que se cuenta esta historia, con un planteamiento biográfico centrado en el entorno personal del escritor.",
+      "texto": "La historia de Miguel de Cervantes y su hija Isabel, contada por Catalina de Salazar. Segunda edición presenta una aproximación biográfica a Miguel de Cervantes y su hija Isabel desde la perspectiva de Catalina de Salazar. Francisco Delgado Montero sitúa esa relación familiar en el centro de una obra clasificada como biografías y memorias.",
       "evidencias": [
         "titulo",
         "autores",
@@ -20,17 +12,40 @@
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Miguel de Cervantes, su hija Isabel y Catalina de Salazar son las figuras que articulan el planteamiento de Francisco Delgado Montero. La particularidad narrativa está en presentar la historia familiar como un relato contado por Catalina de Salazar, según indica el propio título de la segunda edición.",
+      "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La segunda edición se presenta en tapa blanda y tiene 234 páginas. Su extensión permite distribuir la lectura biográfica en varias sesiones, mientras que la encuadernación facilita llevar el ejemplar y consultarlo fuera de casa.",
+      "texto": "La historia de Miguel de Cervantes y su hija Isabel, contada por Catalina de Salazar. Segunda edición tiene 234 páginas en tapa blanda. Punto Rojo Libros publica esta versión en castellano, con el ISBN 9791388580185.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Miguel: Construcción del personaje Cervantes Saavedra comparte con La historia de Miguel de Cervantes y su hija Isabel, contada por Catalina de Salazar. Segunda edición el interés por la figura de Cervantes. Antonio González Cerezo centra su título en la construcción del personaje Cervantes Saavedra, mientras Francisco Delgado Montero aborda la relación de Miguel de Cervantes con Isabel mediante una narración atribuida a Catalina de Salazar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798826935958"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7fdebd4a3b05da25",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -1,33 +1,32 @@
 {
   "id": "isbn-9788494887840",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Higiene y Atención Sanitaria Domiciliaria: MF0249_2: 1 (Certificados Profesionales), de María Dolores Salmerón Salmerón, encaja con quien prepara el certificado profesional MF0249_2 o trabaja en atención sanitaria domiciliaria. Sus 452 páginas lo orientan al estudio y a la consulta, por lo que no encaja con quien busque una lectura divulgativa breve sobre cuidados.",
+      "texto": "Higiene y atención sanitaria domiciliaria dan título al MF0249_2 de María Dolores Salmerón Salmerón. Quien sigue Certificados Profesionales con ese código encuentra un manual centrado en higiene, no en alimentación familiar.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, que hace más manejables sus 452 páginas para estudiar y subrayar. Es el formato adecuado para llevarlo a clase o al centro de trabajo y consultarlo durante la formación.",
+      "texto": "452 páginas alcanza Leopoldo Nemesio Pascual en tapa blanda, la extensión mayor entre estos manuales citados. Consta solo ese formato para el MF0249_2.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Administración de alimentos y tratamientos a personas dependientes en el domicilio (UF0120): MF0249-2 - UF0120: 4 (Certificados de profesionalidad), de María Dolores Salmerón Salmerón, aborda una unidad concreta del mismo certificado MF0249_2, mientras que Higiene y Atención Sanitaria Domiciliaria: MF0249_2: 1 (Certificados Profesionales), de María Dolores Salmerón Salmerón, cubre el módulo más amplio. Quien prepare el certificado puede usar ambos de forma complementaria.",
+      "texto": "Administración de alimentos y tratamientos a personas dependientes en el domicilio (UF0120): MF0249-2 - UF0120: 4 (Certificados de profesionalidad), de María Dolores Salmerón Salmerón, comparte MF0249-2 y domicilio. Difiere al centrarse en alimentos y tratamientos, frente a higiene y atención sanitaria.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788412184419"
@@ -36,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca2a6c971ab15257",
+  "fuente_hash": "89c126c0b8cc233e",
   "origen": "meta-web"
 }

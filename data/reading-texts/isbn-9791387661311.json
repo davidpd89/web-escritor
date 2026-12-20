@@ -1,32 +1,46 @@
 {
   "id": "isbn-9791387661311",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entretextos, de Román Serrano López, se sitúa en el ámbito de la narrativa contemporánea, con una referencia adicional al ensayo en su presentación editorial. Sus 388 páginas encajan con lectores adultos interesados en esas formas de escritura, pero no con quienes buscan específicamente una novela de fantasía, un thriller o una lectura infantil breve.",
+      "texto": "Entretextos, de Román Serrano López, se mueve entre ensayo y narrativa contemporánea según Círculo Lector, que lo publica en castellano el 27 de marzo de 2026. Esa doble adscripción lo aleja de una biografía centrada en una sola vida, pese a figurar también en biografías y memorias. Sus 388 páginas dan extensión a ese cruce entre textos.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 388 páginas de Entretextos se ofrecen en tapa blanda, en una edición en castellano de Círculo Lector. Es un volumen físico que permite subrayar y consultar pasajes durante la lectura, con una cubierta flexible que facilita su manejo frente a una encuadernación rígida.",
+      "texto": "Círculo Lector ofrece Entretextos solo en tapa blanda, con 388 páginas en castellano. Román Serrano López firma un volumen fechado el 27 de marzo de 2026, sin Kindle ni tapa dura entre los formatos. La opción se limita a ese impreso extenso.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Benito Arias Montano: En la escondida senda (Ensayo), de Luis Gómez Canseco, Benito Arias Montano, comparte el ensayo centrado en textos y figuras. Entretextos, de Román Serrano López, no nombra en su título a una figura concreta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388127298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb71b5fedb98dac6",
-  "origen": "copilot-web"
+  "fuente_hash": "a092bdbcaf489a57",
+  "origen": "meta-web"
 }

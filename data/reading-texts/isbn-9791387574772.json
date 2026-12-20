@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles aficionados a las aventuras y atraídos por los títulos protagonizados por animales. Sus 352 páginas requieren más dedicación que una lectura infantil breve, por lo que resulta menos adecuado para quienes están empezando a leer de forma autónoma.",
+      "texto": "Hannah Gold pone un husky solitario al frente de un libro de COLECCIÓN INFANTIL con 352 páginas. Esa extensión lo distingue del álbum de pocas páginas y lo acerca a la novela infantil de aventuras. El animal del título es el centro anunciado de la historia.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura ofrece una encuadernación rígida para proteger sus 352 páginas durante el uso habitual. Es un formato apropiado para conservar el ejemplar en la biblioteca familiar o entregarlo como regalo.",
+      "texto": "Duomo Ediciones presenta El husky solitario en tapa dura, con 352 páginas de Hannah Gold. COLECCIÓN INFANTIL figura en el título de esa presentación. No hay tapa blanda ni Kindle entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El robo de la Copa del Mundial. Un misterio futbolero (LITERATURA INFANTIL - Narrativa infantil) comparte público infantil y aventura. Se diferencia en el motor: un misterio futbolero frente a un husky solitario como centro del título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414360002"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3322a36481f026ab",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan un libro extenso, de 232 páginas, firmado por Joan de la Vega Ramal. La referencia a un tríptico en el título indica una estructura en tres partes. No encaja con quien busque narrativa, una novela con argumento continuo o una antología breve para leer de una sentada.",
+      "texto": "Joan de la Vega Ramal firma Hijas del sol naciente: Tríptico cenital (Doble orilla poesía) para quien busca poesía organizada como tríptico. El subtítulo cenital y la colección Doble orilla poesía marcan el enfoque del volumen.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato ligero para un volumen de 232 páginas pensado para volver a poemas concretos. La cubierta flexible facilita llevarlo y subrayarlo en lectura personal. Como regalo, resulta menos rígido que una edición en tapa dura.",
+      "texto": "232 páginas en Tapa blanda de Editorial Cántico, en castellano, forman la única edición de Hijas del sol naciente: Tríptico cenital (Doble orilla poesía), de Joan de la Vega Ramal. Su publicación editorial es el 10 de marzo de 2026 y no hay Kindle ni audiolibro para este tríptico de Doble orilla poesía.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El gran legado. Antologia poética (2005 2025) (Doble orilla poesía), también en Doble orilla poesía, este libro se presenta como tríptico cenital y no como antología de años. Con 21 de Marzo comparte la brevedad del título poético, pero aquí el sol naciente ordena la propuesta.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388017490",
+        "isbn-9791388519314"
       ]
     }
   ],

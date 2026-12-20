@@ -1,26 +1,41 @@
 {
   "id": "isbn-9791370382568",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las relaciones entre migración, agricultura y economía. Su orientación hacia los estudios económicos y sociológicos se distancia de las publicaciones dedicadas a las técnicas de cultivo.",
+      "texto": "Migración y agricultura se estudian aquí en el sistema-mundo, dentro de Estudios de economía y sociología. Participan Yoan Molinero Gerbeau, Takahiko Ueno y Andrés Pedreño Cánovas, entre otros autores.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 224 páginas de la edición en tapa blanda permiten trabajar con anotaciones manuscritas y referencias en papel. La versión Kindle resulta funcional para realizar consultas desde dispositivos compatibles durante el estudio.",
+      "texto": "Tirant Humanidades ofrece Migración y agricultura en el sistema-mundo en tapa blanda y en Kindle. La edición impresa suma 224 páginas en castellano, dentro de Estudios de economía y sociología. La elección es entre ese volumen en papel blando y la versión digital del estudio colectivo.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desafíos de la economía: una perspectiva sectorial (Sociedad y Ciencias Sociales) aborda la economía por sectores. Migración y agricultura en el sistema-mundo (Estudios de economía y sociología) acota el foco a migración y agricultura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788491597223"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f70bc1c310f080b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4b9665997ec610e6",
+  "origen": "meta-web"
 }

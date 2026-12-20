@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia en formato cómic documental de ALCANTE, BOLLÉE, RODIER. La bomba ED. Rustica: 1 reúne 472 páginas en tapa dura y se centra en un episodio histórico, por lo que no encaja con quien espera ficción ligera.",
+      "texto": "La bomba, de ALCANTE, BOLLÉE y RODIER, ocupa 472 páginas en Norma Editorial, una extensión propia de novela gráfica histórica de largo recorrido. El título lo identifica como el n.º 1 y añade ED. Rustica para distinguir esta presentación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura de Norma Editorial, con 472 páginas que agradecen el cartoné para la lectura de viñeta grande y la conservación. Al ser un volumen extenso, el formato físico facilita la consulta y el regalo.",
+      "texto": "472 páginas en tapa dura forman La bomba ED. Rustica: 1, de ALCANTE, BOLLÉE y RODIER, publicado por Norma Editorial el 23 de junio de 2023. Aunque el título dice Rustica, la encuadernación citada para este ISBN en castellano es tapa dura, sin otra presentación.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La bomba ED. Cartone: 1 es la referencia más cercana, con los mismos ALCANTE, BOLLÉE y RODIER y el mismo n.º 1, diferenciada por Cartone frente a Rustica. Estampas 1936 (COMIC EUROPEO) comparte el cómic histórico, pero fija su marco en 1936.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467962512",
+        "isbn-9788467941432"
       ]
     }
   ],

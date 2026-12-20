@@ -1,27 +1,46 @@
 {
   "id": "isbn-9788433032775",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales y estudiantes interesados en la confianza dentro de la psicoterapia, tema que nombra el título de John G. Allen. Quien busque una lectura general de autoayuda encontrará un enfoque propio de la Biblioteca de Psicología.",
+      "texto": "John G. Allen centra La confianza en psicoterapia: 282 (Biblioteca de Psicología) en la confianza dentro de la psicoterapia. Son 376 páginas de psicología en Biblioteca de Psicología, con el título identificándolo como el n.º 282.",
       "evidencias": [
+        "autores",
         "titulo",
-        "autores"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Desclée de Brouwer es en tapa blanda y tiene 376 páginas. Ese formato facilita subrayar y llevarlo a sesiones de estudio, aunque exige más cuidado si se consulta a diario.",
+      "texto": "376 páginas en tapa blanda reúnen La confianza en psicoterapia: 282 (Biblioteca de Psicología), de John G. Allen, publicado por Desclée de Brouwer el 2024-09-09. Está en castellano y solo impreso, sin Kindle ni audiolibro listados. Su ISBN, 9788433032775, lo distingue dentro de Biblioteca de Psicología.",
       "evidencias": [
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "EMDR Polivagal. Un enfoque neuroinformado para la sanación emocional: 283 (Biblioteca de Psicología), de Rebecca Kase, comparte Biblioteca de Psicología y numeración cercana, aunque se centra en EMDR Polivagal frente a la confianza en psicoterapia. Manual práctico de escritura expresiva para profesionales: 293 (Biblioteca de Psicología), de Lucía Etxebarria de Asteinza, se presenta como manual práctico para profesionales y trata la escritura expresiva.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433032768",
+        "isbn-9788433039644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61223eb43e39ebd7",
+  "fuente_hash": "8d6b7fde21fce3e7",
   "origen": "meta-web"
 }

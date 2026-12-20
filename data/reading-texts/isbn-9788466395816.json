@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan romance dentro de una novela juvenil de John Green. No encaja con quien busca una historia adulta o un relato sin componente romántico, porque la editorial lo sitúa en romance y narrativa contemporánea.",
+      "texto": "Bajo la misma estrella (edición limitada · Black Friday) (Campaña | Black Friday), de John Green, pertenece al romance juvenil. Su orientación combina las relaciones sentimentales con la narrativa juvenil contemporánea, mientras que la denominación Black Friday identifica una edición vinculada a una campaña editorial concreta.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "sinopsis_editorial"
@@ -13,31 +14,46 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Es la edición limitada · Black Friday de Bajo la misma estrella (edición limitada · Black Friday) (Campaña | Black Friday), publicada por Penguin Bolsillo. Se distingue por esa presentación de campaña y por su formato de libro de bolsillo, con 304 páginas en castellano.",
+      "texto": "La denominación edición limitada · Black Friday distingue Bajo la misma estrella (edición limitada · Black Friday) (Campaña | Black Friday) de otras publicaciones de la obra de John Green. Penguin Bolsillo la presenta como libro de bolsillo de 304 páginas, en castellano, con fecha editorial de octubre de 2026. Su ISBN específico es 9788466395816.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "autores",
         "edicion",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta edición de Bajo la misma estrella (edición limitada · Black Friday) (Campaña | Black Friday), de John Green, se elige en tapa blanda y en libro de bolsillo de Penguin Bolsillo. Sus 304 páginas forman un volumen para llevar en mochila o bolso, leer en trayectos y prestar o regalar en papel, con la presentación de edición limitada · Black Friday que lo distingue de una edición corriente. Para quien lee romance juvenil fuera de casa, el dato decisivo es ese formato físico manejable, pensado para abrirlo y retomarlo sin depender de una pantalla.",
+      "texto": "Bajo la misma estrella (edición limitada · Black Friday) (Campaña | Black Friday) se presenta en tapa blanda, con encuadernación de libro de bolsillo. La edición de Penguin Bolsillo conserva una extensión de 304 páginas y pertenece a una publicación identificada expresamente como edición limitada dentro de la campaña Black Friday.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "formato_edicion",
+        "edicion",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El teorema Katherine comparte con Bajo la misma estrella (edición limitada · Black Friday) (Campaña | Black Friday) la autoría de John Green y el tratamiento del romance juvenil. La diferencia está en su presentación: El teorema Katherine incorpora una referencia matemática y el nombre Katherine, mientras que Bajo la misma estrella (edición limitada · Black Friday) (Campaña | Black Friday) identifica una publicación vinculada a una campaña editorial específica.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788415594314"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "96c4d27669b537cf",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

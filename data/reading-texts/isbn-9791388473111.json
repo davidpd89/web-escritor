@@ -4,25 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la narrativa contemporánea y en conocer la obra de Julián Delgado Lopera. Sus 368 páginas encajan menos con quienes buscan una lectura breve o prefieren géneros especializados como la fantasía o el misterio.",
+      "texto": "Alma muere en el Magdalena y Valentina, con doce años, busca entender lo ocurrido. Ignacio, su padre, y la Familia Eléctrica convierten ese duelo en una historia de afectos y memoria.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Mamadora Eléctrica encabeza a la Familia Eléctrica como madre, guía espiritual y archivo de memoria. Violencia en la infancia de Ignacio, un amor imposible y secretos de toda la vida atraviesan su historia.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Alfaguara permite incorporar sus 368 páginas a una biblioteca personal sin el peso adicional de una encuadernación rígida. La versión Kindle resulta más práctica para desplazamientos y permite ajustar el tamaño de letra durante la lectura.",
+      "texto": "368 páginas en tapa blanda de Alfaguara, colección Hispánica, siguen a Valentina tras la muerte de Alma en el Magdalena, a Ignacio y a la Familia Eléctrica de Mamadora Eléctrica. Kindle permite leer en pantalla Lo primero que se rompió fue el corazón (Hispánica), de Julián Delgado Lopera. La edición en castellano lleva fecha de 2027-02-25.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agua pesada, de Pia Prezelj, sigue a Ida tras la muerte de su marido en una pequeña comunidad rural. Valentina e Ignacio, en cambio, comparten duelo por Alma y el refugio de la Familia Eléctrica.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399192155"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48c49f117b97790c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d2020e00a9dd2986",
+  "origen": "meta-web"
 }

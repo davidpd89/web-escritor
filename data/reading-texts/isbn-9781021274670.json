@@ -1,29 +1,53 @@
 {
   "id": "isbn-9781021274670",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren 33 meditaciones repartidas en un mes, en un libro de 342 páginas de François-Xavier Gautrelet. El uso es devocional y por sesiones cortas, no una lectura seguida. No encaja con quien busque ensayo teológico, ficción o lectura no religiosa.",
+      "texto": "François-Xavier Gautrelet estructura esta obra en 33 meditaciones vinculadas a la devoción del título. Encaja con lectores interesados en ejercicios espirituales continuados y lecturas devocionales de 342 páginas.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El recorrido de 33 meditaciones asocia cada pieza a los años de la vida del Divino Salvador desde una perspectiva devocional. Legare Street Press sitúa el volumen en castellano bajo religión y espiritualidad y menciona también la historia en su ficha editorial.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, práctica para abrir cada día una de sus 342 páginas y dejar marcado el punto siguiente. Se maneja bien en casa, sobre una mesa o junto a la cama, para la meditación diaria. Al no constar en Kindle, ese uso cotidiano queda en papel.",
+      "texto": "Tapa blanda reúne las 342 páginas de la edición de Legare Street Press fechada el 2023-07-18. No consta alternativa digital ni encuadernación rígida en los formatos disponibles de esta ficha.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mes Del Sagrado Corazón De Jesús..., de Marguerite Marie Alacoque coincide en el eje devocional sobre el Corazón de Jesús, aunque Nuevo Mes Del Sagrado Corazon De Jesus En 33 Meditaciones Correspondientes A Los 33 Anos De La Vida Del Divino Salvador... fija una pauta numérica de 33 meditaciones. Alianza De Amor Con El Corazón De Jesús..., de Henri Ramière mantiene la misma temática central con otro planteamiento doctrinal.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021168337",
+        "isbn-9781021295101"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b4282d2497552aa",
-  "origen": "meta-web"
+  "fuente_hash": "a4a1bd28a6521a40",
+  "origen": "gemini-web"
 }

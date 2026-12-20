@@ -1,27 +1,44 @@
 {
   "id": "isbn-9791388510847",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en la actividad turística vinculada al aceite de oliva y su relación con el desarrollo de las comunidades. Su perspectiva sobre la sostenibilidad encaja con intereses profesionales o académicos, más que con la búsqueda de recetas o recomendaciones para unas vacaciones.",
+      "texto": "Oleoturismo y desarrollo comunitario sostenible une turismo del olivo y comunidad en 200 páginas. Julio Vena, Sergio Valdelomar, Domingo Fernández y Jesús Barreal lo firman desde derecho y economía y empresa.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "numero_paginas",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 200 páginas en castellano sobre oleoturismo y sostenibilidad comunitaria. El soporte impreso permite alternar la lectura continuada con consultas puntuales y anotaciones durante el estudio de proyectos de desarrollo turístico vinculados al entorno local.",
+      "texto": "200 páginas en tapa blanda reúnen a Julio Vena, Sergio Valdelomar, Domingo Fernández y Jesús Barreal. Atelier Libros publica Oleoturismo y desarrollo comunitario sostenible solo en papel y en castellano. No hay Kindle ni audiolibro para este trabajo de derecho y economía y empresa.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sostenibilidad social y territorial: oportunidades de empleo desde la economía social (monografico) comparte sostenibilidad y territorio, orientado al empleo. Oleoturismo y desarrollo comunitario sostenible acota el foco al oleoturismo y la comunidad.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370116293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ebf1421adabc67a5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9d760d7e2171d29a",
+  "origen": "meta-web"
 }

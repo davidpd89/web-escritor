@@ -1,27 +1,47 @@
 {
   "id": "isbn-9791370385705",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el patrimonio cultural y su relación con la actividad turística y el territorio. Su objeto de estudio se distancia de las guías de viaje destinadas a organizar visitas o seleccionar destinos vacacionales.",
+      "texto": "Patrimonio vivo. Cultura, territorio y turismo en Iberoamérica (Plural) reúne un trabajo colectivo de diez autores, encabezados por José Juan Cano Delgado, centrado en cultura, territorio y turismo. Su extensión de 214 páginas y sello de Tirant Humanidades orientan la consulta hacia un marco académico o formativo.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 214 páginas se presentan en una edición en tapa blanda. El soporte físico facilita la consulta en contextos de estudio, con espacio para señalar pasajes y relacionar las cuestiones culturales, territoriales y turísticas durante la lectura.",
+      "texto": "Doscientas catorce páginas en tapa blanda y edición Kindle forman la oferta de Patrimonio vivo. Cultura, territorio y turismo en Iberoamérica (Plural) bajo el sello Tirant Humanidades. Ambos formatos recogen el mismo texto en castellano publicado el 25 de noviembre de 2026, sin mención de audiolibro.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "titulo",
+        "editorial",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Educación e inclusión en contextos de vulnerabilidad. Desafíos sociales y estrategias transformadoras (Plural), de Remedios Aguilar-Moya y coautores, comparte con Patrimonio vivo. Cultura, territorio y turismo en Iberoamérica (Plural) la colección Plural y el enfoque de estudio colectivo. Se aparta de Migración y agricultura en el sistema-mundo (Estudios de economía y sociología), de Yoan Molinero Gerbeau y colaboradores, por centrarse en patrimonio y turismo iberoamericanos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370384142",
+        "isbn-9791370382568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e764f4d12d735bb1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d9593c6fec0e5c2c",
+  "origen": "gemini-web"
 }

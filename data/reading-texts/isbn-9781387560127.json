@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan ensayo y filosofía en un volumen largo, de 562 páginas. No encaja con quien prefiera una lectura breve o una novela, porque su planteamiento se anuncia desde el desaprender y la voz del abuelo del subtítulo.",
+      "texto": "La Escuela de Desaprender: (Así habló el abuelo), de Marco Antonio Garay-Cartagena, se sitúa entre el ensayo y la filosofía. El concepto de desaprender y la referencia a la voz del abuelo plantean una aproximación reflexiva al conocimiento y a la experiencia transmitida entre generaciones.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única edición es la de Lulu Press en tapa blanda, así que las 562 páginas de La Escuela de Desaprender: (Así habló el abuelo) se leen en papel y conviene apoyar el volumen en mesa o atril para sesiones largas de ensayo y filosofía. La tapa blanda flexa mejor que una rígida al abrirlo por la mitad y permite marcar páginas sin cargar un tomo más pesado. Quien prefiera leer en el móvil o buscar términos en pantalla no tiene esa opción entre los formatos disponibles.",
+      "texto": "La Escuela de Desaprender: (Así habló el abuelo) cuenta con una edición en tapa blanda de Lulu Press. Sus 562 páginas en castellano forman un volumen extenso dentro del ensayo filosófico. La publicación de Marco Antonio Garay-Cartagena está fechada el 2022-10-13.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Escuela de Desaprender: (Así habló el abuelo) puede compararse con Caos y Orden por su planteamiento de conceptos que invitan a la reflexión filosófica. Marco Antonio Garay-Cartagena sitúa el desaprendizaje y la voz del abuelo en el centro de su título, mientras que Antonio Escohotado plantea una contraposición entre el caos y el orden.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781730958878"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "37d768899810e620",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

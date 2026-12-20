@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ropera, de Javier Díaz Arbizu, se sitúa en narrativa contemporánea y ocupa 334 páginas en la edición de Ibera en castellano. Ese perfil encaja con quien quiere una novela actual de extensión media, para leer en varias sesiones sin pasar a un volumen de más de quinientas páginas. Quien busque ensayo, poesía, misterio o un manual práctico encontrará aquí otro tipo de lectura, porque la clasificación editorial es narrativa contemporánea.",
+      "texto": "Javier Díaz Arbizu firma Ropera como narrativa contemporánea, según la clasificación y la inclusión editorial. Sus 334 páginas lo sitúan por encima de una novela corta. La fecha editorial es el 3 de febrero de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "334 páginas en tapa blanda hacen de Ropera un volumen llevadero para bolsa o mochila, con lectura por tandas en transporte o en casa. Al no figurar otro formato entre los disponibles, la decisión es asumir ese ejemplar físico de Ibera y cuidarlo si se va a prestar o releer. Para subrayar o marcar páginas, el papel facilita volver a pasajes concretos sin depender de una pantalla.",
+      "texto": "Ropera consta únicamente en tapa blanda entre los formatos disponibles de Ibera. El impreso suma 334 páginas en castellano, con ISBN 9789893808245. Su salida editorial es el 3 de febrero de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Impalpable, de João Paulo Mendes Gonçalves, comparte editorial con Ropera. El título de Javier Díaz Arbizu suma 334 páginas, frente a una denominación de una sola palabra en ambos casos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789893809686"
       ]
     }
   ],

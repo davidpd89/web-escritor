@@ -4,34 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el periodismo, la política y la experiencia profesional al frente de un periódico. Su perspectiva personal e institucional responde a intereses distintos de los de quien busca un manual práctico de comunicación.",
+      "texto": "Màrius Carol escribe desde su puesto de director de diario sobre los años 2013-2020. Ediciones Destino lo clasifica en biografías y memorias y en política y actualidad, con 256 páginas en Imago Mundi. Quien siga prensa española y memoria profesional tiene aquí ese mirador concreto.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la actualidad política desde la posición profesional de un director de periódico durante el periodo 2013-2020. Màrius Carol combina el enfoque propio de las memorias con cuestiones relacionadas con la actividad empresarial y periodística.",
+      "texto": "El camarote del capitán adopta el mirador de un director de diario en tiempos convulsos entre 2013 y 2020. Màrius Carol no plantea una historia general de la prensa, sino su experiencia en ese cargo. Ediciones Destino lo incluye en Imago Mundi y en biografías y memorias.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 256 páginas en castellano. Su extensión permite repartir la lectura de las memorias en varias sesiones y disponer de un ejemplar físico para consultar posteriormente los acontecimientos tratados.",
+      "texto": "El camarote del capitán consta solo en tapa blanda de Ediciones Destino, con 256 páginas en castellano. El ISBN 9788423359240 identifica la edición de abril de 2021 de Màrius Carol. No aparecen Kindle, tapa dura ni audiolibro entre sus formatos.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Memorias cruzadas / Crossed Memories reúne a Daniel Samper Pizano y Enrique Santos Calderón, frente a la voz única de Màrius Carol. Cuando el asilo se convierte en cárcel cambia la redacción de un diario por el asilo como tema.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798233796715",
+        "isbn-9786287874138"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "15b84ce18e8f8ce2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

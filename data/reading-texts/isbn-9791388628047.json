@@ -1,27 +1,44 @@
 {
   "id": "isbn-9791388628047",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes y profesionales de optometría interesados en mejorar la entrevista clínica y entrenar situaciones asistenciales mediante simulaciones. Su contenido especializado se diferencia de las introducciones generales a la inteligencia artificial destinadas al público no sanitario.",
+      "texto": "La entrevista clínica en optometría y el entrenamiento con pacientes virtuales centran este volumen de Lluís Pérez Mañá, con pautas para adaptar la comunicación a niños, personas mayores, baja visión o miopía progresiva. También examina la protección de datos, el consentimiento informado, la supervisión humana y la prevención de sesgos al aplicar inteligencia artificial en consulta. El título lo identifica como el n.º 26 en UPC Postgrau.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 136 páginas de contenido especializado. El ejemplar físico permite anotar conceptos relacionados con la entrevista clínica y consultar los apartados dedicados al entrenamiento mediante simulaciones.",
+      "texto": "Universitat Politècnica de Catalunya. Iniciativa Digital Politècnica edita De la anamnesis tradicional a la simulación con Inteligencia Artificial: 26 (UPC Postgrau) en tapa blanda, con 136 páginas en castellano. Solo aparece esta encuadernación en el catálogo, fechada el 2026-11-23.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de ChatGPT para tu clínica dental: Usa la inteligencia artificial con criterio y protege los datos de tus pacientes (Colección Inteligencia Clínica), De la anamnesis tradicional a la simulación con Inteligencia Artificial: 26 (UPC Postgrau) se centra en la anamnesis optométrica y la simulación con pacientes virtuales. Frente a El Compliance en la era de la IA: La gestión de los riesgos jurídicos tras la irrupción de la IA en las empresas (Gran tratado), su foco es el juicio clínico y la consulta sanitaria más que el cumplimiento normativo empresarial.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409928231",
+        "isbn-9791370610227"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a4fe7371e3a9a7e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f20a70d03ad79cfb",
+  "origen": "gemini-web"
 }

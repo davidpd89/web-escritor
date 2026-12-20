@@ -4,30 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Misterio en 528 páginas y un número alto en la serie: el título lo identifica como el n.º 22 de la Serie Charlie Parker, de John Connolly. Quien ya siga esa serie entra en continuidad; quien empiece por aquí lo hace en un punto avanzado. Quien prefiera casos cerrados en pocas páginas encontrará una extensión muy superior.",
+      "texto": "Charlie Parker da nombre a la serie de Los mensajeros de la oscuridad (Serie Charlie Parker, 22), de John Connolly. El título lo identifica como el n.º 22, con 528 páginas de misterio y terror.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "528 páginas en tapa blanda hacen más llevadero un volumen grueso para leer a diario. Es el formato recogido para Los mensajeros de la oscuridad (Serie Charlie Parker, 22).",
+      "texto": "Maxi-tusquets lo presenta como libro de bolsillo, en tapa blanda, con 528 páginas. No figura Kindle entre los formatos disponibles para Los mensajeros de la oscuridad (Serie Charlie Parker, 22).",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
+        "numero_paginas",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hijos de Eva (Serie Charlie Parker 23) (Andanzas), de John Connolly, continúa la numeración que aquí marca el 22. Ambos comparten autor y serie, con un número de diferencia.",
+      "texto": "Hijos de Eva (Serie Charlie Parker 23) (Andanzas), de John Connolly, continúa la numeración de Los mensajeros de la oscuridad (Serie Charlie Parker, 22). Ambos comparten autor y serie, y se diferencian en el n.º 23 frente al n.º 22 que indican los títulos.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788411078061"
@@ -36,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b6d0f8ec782c1b4",
+  "fuente_hash": "65dce1f68c767cd6",
   "origen": "meta-web"
 }

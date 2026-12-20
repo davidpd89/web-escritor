@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en un formato muy breve, de 88 páginas. No encaja igual con quien espera una novela larga o una lectura de género fantástico, romántico o de misterio.",
+      "texto": "Gonzalo Maier titula Hong una obra de narrativa contemporánea de solo 88 páginas. Esa extensión breve, publicada por Eterna Cadencia, la separa de novelas contemporáneas de varios cientos de páginas.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Eterna Cadencia conviene si se quiere leer Hong en papel, prestarlo o guardarlo en la estantería: son 88 páginas, así que cabe en un bolso sin añadir mucho peso. El Kindle encaja mejor para leer en el móvil o en un lector electrónico durante trayectos, ajustar el tamaño de letra y llevarlo junto a otros títulos sin cargar el ejemplar impreso. Para una narrativa contemporánea tan breve de Gonzalo Maier, la elección depende menos de la extensión que de si se prefiere papel o pantalla.",
+      "texto": "88 páginas separan la tapa blanda de Hong, de Gonzalo Maier, de una novela extensa, y también hay Kindle. Eterna Cadencia mantiene dos vías para una obra especialmente corta en castellano. El impreso lleva el ISBN 9791399109245 y fecha editorial de 2026-03-25.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nada Especial (NOVELA), de Nicole Flatterry Brennan, se anuncia expresamente como novela en el título. Hong, de Gonzalo Maier, se presenta con un título de una palabra y 88 páginas, una escala mucho más breve para comparar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399109238"
       ]
     }
   ],

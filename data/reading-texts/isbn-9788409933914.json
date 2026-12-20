@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el desarrollo personal y la autoayuda que prefieren obras relativamente breves. Sus 114 páginas responden a una búsqueda distinta de la lectura de ficción o de entretenimiento narrativo.",
+      "texto": "Por qué sigo creyendo plantea desde el título una pregunta personal sobre seguir creyendo. Llorenç Gómez lo firma como libro de autoayuda, con 114 páginas. Esa brevedad y el interrogante del título lo separan de tratados extensos sobre creencias.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda facilita transportar el libro y consultarlo en distintos momentos del día. Sus 114 páginas permiten distribuir la lectura en sesiones cortas y reservar tiempo para la reflexión personal.",
+      "texto": "114 páginas en tapa blanda es la edición de Llorenç Gómez León, en castellano. No aparecen Kindle ni audiolibro entre los formatos disponibles. Se identifica con el ISBN 9788409933914.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Eleva tu vida: Un salto cuántico hacia tu mayor potencial también se presenta desde la autoayuda, con el potencial como reclamo. Por qué sigo creyendo gira en cambio alrededor de la creencia que anuncia su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791281915312"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2be142ccf83085bd",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juvenil con componente romántico y fantasía encaja en Los fae de las sombras 1 - Obsidian (Ficción crossover), de K.F. Breene; queda lejos de quien busque realismo cotidiano o rechazo al romance. Su extensión de 464 páginas exige constancia en el tramo inicial. El título lo identifica como el n.º 1.",
+      "texto": "Los fae de las sombras 1 - Obsidian (Ficción crossover) se identifica en su título como el n.º 1 de Los fae de las sombras. K.F. Breene combina fantasía y romance en una obra de ficción crossover que también figura entre las lecturas juveniles.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es la única opción registrada para Los fae de las sombras 1 - Obsidian (Ficción crossover), de Molino. Con 464 páginas, resulta manejable en mochila y adecuada para subrayar o prestar. No hay edición digital ni de audio en este catálogo.",
+      "texto": "Molino edita Los fae de las sombras 1 - Obsidian (Ficción crossover) en tapa blanda, con 464 páginas en castellano. Esta edición corresponde al ISBN 9788427257290 y tiene como fecha de publicación el 23 de septiembre de 2026.",
       "evidencias": [
         "titulo",
         "editorial",
+        "edicion",
         "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los fae de las sombras 2 - Diamante roto (Ficción crossover) es la comparación más directa con Los fae de las sombras 1 - Obsidian (Ficción crossover): ambos títulos pertenecen a Los fae de las sombras y están firmados por K.F. Breene. Obsidian lleva el n.º 1 en el título, mientras que Diamante roto se presenta como la conclusión de la duología.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788427258235"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3ac14901e2b949c2",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

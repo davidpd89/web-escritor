@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen la serie Make the exorcist Fall IN love de Aruma Arima y Masuku Fukayama y buscan su entrega número 07 en castellano. No encaja con quien espere una novela en prosa sin viñetas, porque consta de 200 páginas en tapa blanda incluida en cómic y novela gráfica.",
+      "texto": "Make 07 the exorcist Fall IN love, de Aruma Arima y Masuku Fukayama, se incluye en cómic y novela gráfica y también en fantasía y juvenil. El 07 del título marca su lugar tras los volúmenes anteriores, en un tomo de 200 páginas de Milky Way Ediciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
         "categorias",
-        "idioma",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Make 07 the exorcist Fall IN love mantiene las 200 páginas en edición de Milky Way Ediciones, con lectura de cómic y manejo en estantería. Al estar disponible solo en tapa blanda, ese formato es el que recoge la continuidad con los volúmenes anteriores.",
+      "texto": "Milky Way Ediciones lo publica en tapa blanda, con ISBN 9791388055812 y fecha 2026-07-29. Aruma Arima y Masuku Fukayama firman las 200 páginas en castellano, sin Kindle ni audiolibro en la relación de formatos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "isbn13",
+        "fecha_publicacion",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Make the exorcist Fall IN love, vol. 6, de Aruma Arima y Masuku Fukayama, es el volumen inmediatamente anterior en numeración a Make 07 the exorcist Fall IN love. Ambos comparten autores y serie, con este tomo en 200 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410223899"
       ]
     }
   ],

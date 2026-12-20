@@ -1,27 +1,42 @@
 {
   "id": "isbn-9788409937424",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien gestiona una clínica y quiere montar un modelo mínimo viable de gestión. No encaja con quien busca narrativa o teoría económica general, porque Tu clínica, bajo control: Construye tu Modelo Mínimo Viable de gestión es manual práctico.",
+      "texto": "Enrique Barreneche Martínez propone construir un Modelo Mínimo Viable de gestión para una clínica. Project4vet lo incluye en economía y el título Tu clínica, bajo control marca ese ámbito de gestión.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle. La tapa blanda de 282 páginas sirve para consulta en mesa y anotar procesos; en Kindle se consulta rápido en la clínica y permite búsquedas de términos de gestión.",
+      "texto": "282 páginas en tapa blanda o lectura en Kindle son las opciones de Tu clínica, bajo control. Project4vet no recoge audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gestión por Creencias en acción: La guía para reprogramar lo que la gestión por competencias no entrena pone el foco en creencias y competencias. Tu clínica, bajo control: Construye tu Modelo Mínimo Viable de gestión, de Enrique Barreneche Martínez, pone el foco en una clínica y en un Modelo Mínimo Viable.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409936885"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ca5f5b5c6756d91",
+  "fuente_hash": "4e351124b1a16631",
   "origen": "meta-web"
 }

@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de terror que buscan narrativa contemporánea con protagonista singular como Norton E. Willoughby. Sus 286 páginas en tapa blanda ofrecen una novela contenida. No encaja con quien busca cuento infantil o ensayo de arte.",
+      "texto": "Íñigo Rodríguez Gallastegui centra el terror en Norton E. Willoughby y en su cualidad escalofriante. El título lo identifica como el n.º 4 de Narrativa, así que conviene situarlo en esa serie. La novela tiene 286 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, en edición de Con Pluma y Píxel con 286 páginas y fecha 2026-10-19. Las 286 páginas en rústica facilitan marcar y cerrar rápido, y el formato resiste el transporte diario sin funda rígida.",
+      "texto": "Con Pluma y Píxel edita 286 páginas en tapa blanda, con fecha 2026-10-19. La escalofriante cualidad de Norton E. Willoughby: 4 (Narrativa) no se ofrece en tapa dura. Tampoco hay Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
         "fecha_publicacion",
-        "formato_edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de terror anuncia relatos, mientras que La escalofriante cualidad de Norton E. Willoughby: 4 (Narrativa) se centra en un personaje nombrado. Ambos se sitúan en el terror por sus títulos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467083927"
       ]
     }
   ],

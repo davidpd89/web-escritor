@@ -1,31 +1,45 @@
 {
   "id": "isbn-9791370202156",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manuel Fernández Muñoz centra Jesús desde el corazón (Espiritualidad) en religión y espiritualidad, con 232 páginas para público adulto. Quien busque ficción o un enfoque ajeno a Jesús no encaja con esta propuesta.",
+      "texto": "Manuel Fernández Muñoz firma Jesús desde el corazón (Espiritualidad) para Almuzara, en castellano. El título sitúa a Jesús y el corazón como eje de esta obra de religión y espiritualidad de 232 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "232 páginas de religión y espiritualidad se leen de forma distinta en Tapa blanda, para subrayar y volver a pasajes de Jesús desde el corazón (Espiritualidad) en casa, que en Kindle, para llevarlo en el móvil y retomarlo fuera. La edición de Almuzara en papel también sirve si se quiere regalar el ejemplar; Kindle conviene si prima no cargar un libro más.",
+      "texto": "232 páginas en tapa blanda de Almuzara conviven con la versión Kindle. Jesús desde el corazón (Espiritualidad), de Manuel Fernández Muñoz, se ofrece así en papel flexible o en digital.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los templarios de la Tabla Redonda (Enigma), también de Manuel Fernández Muñoz, pregunta por maestres templarios y caballeros del rey Arturo. Jesús desde el corazón (Espiritualidad) cambia ese rastro legendario por el eje que anuncia su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370204938"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a800054f56658a4",
+  "fuente_hash": "7023c13bf99b60a3",
   "origen": "meta-web"
 }

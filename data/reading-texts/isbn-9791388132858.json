@@ -4,30 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para público infantil que disfruta del humor con un fantasma como personaje del título. No encaja con quien busque una historia larga, porque tiene 32 páginas y se presenta como libro de cartón.",
+      "texto": "José Carlos Andrés convierte a un fantasma de bragas rotas en protagonista de un libro infantil de humor de Nubeocho. Sus 32 páginas en cartón lo destinan a lectores que aún manipulan libros rígidos.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
+        "editorial",
         "numero_paginas",
         "edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa como libro de cartón de 32 páginas para leer en voz alta y pasar páginas con manos pequeñas. El título de José Carlos Andrés anticipa el gag de las bragas rotas como eje cómico de la lectura compartida.",
+      "texto": "Libro de cartón de Nubeocho: se lee pasando sus 32 páginas, con el fantasma del título como gancho visual. La edición impresa se presenta en ese soporte, no como álbum de papel fino.",
       "evidencias": [
         "edicion",
+        "editorial",
         "numero_paginas",
-        "titulo",
-        "autores"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura se corresponde con el libro de cartón pensado para manipularlo a diario. Kindle sirve para llevarlo en una pantalla y el audiolibro permite escucharlo sin mirar las páginas.",
+      "texto": "El fantasma de las bragas rotas, de José Carlos Andrés, consta en tapa dura, Kindle y audiolibro según Nubeocho. La versión impresa se describe como libro de cartón y tiene 32 páginas. Frente a ella, el audiolibro permite escuchar el cuento sin pasar esas páginas de cartón.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "edicion"
+        "editorial",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Max Marea 1 - El tesoro del capitán Alpidespiste (Ficción Kids), de José Carlos Andrés, pasa del fantasma a un tesoro pirata. Comer un lobo (Pequeñológuez), de Cédric Ramadier, mantiene un personaje temible en el título, pero es un lobo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788427255906",
+        "isbn-9788494565304"
       ]
     }
   ],

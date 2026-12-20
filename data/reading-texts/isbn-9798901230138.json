@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles que disfrutan de la poesía y el humor en formatos breves. Su combinación de poemas y dibujos lo distingue de las novelas de aventuras y de los poemarios satíricos concebidos para un público adulto.",
+      "texto": "Shel Silverstein mezcla poesía y humor para público infantil en Donde termina el camino / Where the Sidewalk Ends: Poems & Drawings. El subtítulo anuncia poemas y dibujos, no una historia continuada.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne sus 178 páginas en un volumen resistente, adecuado para conservar y compartir. Es el formato disponible de esta edición de Vintage Espanol, publicada en castellano.",
+      "texto": "Vintage Espanol edita Donde termina el camino / Where the Sidewalk Ends: Poems & Drawings en tapa dura. Tiene 178 páginas y es el único formato disponible.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poema al pedo, de Francisco de Quevedo, comparte el humor poético desde un solo poema nombrado en el título. Al final, te comeré: Álbum ilustrado sobre el ciclo de la vida (Álbums Locomotora), de David Duff, cambia el poema por álbum ilustrado.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418488764",
+        "isbn-9791387883263"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "77401b3c9ecf2037",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

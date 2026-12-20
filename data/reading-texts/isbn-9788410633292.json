@@ -1,39 +1,42 @@
 {
   "id": "isbn-9788410633292",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la espiritualidad cristiana y en acercarse a Jesús desde figuras secundarias de su entorno. Su planteamiento religioso responde a una búsqueda de reflexión espiritual, distinta de la que motiva la lectura de una novela de ficción.",
+      "texto": "Carlos Gil Arbiol propone seguir a Jesús a través de los personajes secundarios en Los otros doce: Seguir a Jesús con los personajes secundarios (Surcos). Son 150 páginas dentro de la colección Surcos.",
       "evidencias": [
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un volumen de 150 páginas que puede manejarse durante momentos de lectura personal o reflexión. Su extensión permite distribuir la lectura en sesiones breves y conservar anotaciones directamente sobre el papel.",
-      "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Carlos Gil Arbiol publica con Editorial Verbo Divino, en la colección Surcos, un volumen en tapa blanda de 150 páginas. No hay tapa dura, Kindle ni audiolibro entre los formatos disponibles, y el texto está en castellano.",
+      "evidencias": [
+        "autores",
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Tiene un vínculo temático y de autoría con La expansión del cristianismo de los orígenes (Ágora), obra colectiva en la que también participa Carlos Gil Arbiol. Ambos títulos se relacionan con el cristianismo, aunque uno aborda el seguimiento de Jesús desde figuras secundarias y el otro centra su atención en la expansión de esta religión.",
+      "texto": "Para ser más humanos: Misión en el seguimiento de Jesús (Surcos) comparte colección Surcos y el seguimiento de Jesús. Los otros doce: Seguir a Jesús con los personajes secundarios (Surcos) se distingue por mirar a los personajes secundarios.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410632776"
+        "isbn-9788410632974"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cffe982771dc1413",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a7afb776c05ded3a",
+  "origen": "meta-web"
 }

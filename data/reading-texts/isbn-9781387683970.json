@@ -1,27 +1,46 @@
 {
   "id": "isbn-9781387683970",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en religión y espiritualidad, en un volumen de 282 páginas de Olayinka Babatunde Ogunsina Adewuyi. El título lo identifica como el n.º 2, dato a tener en cuenta si se busca empezar por el principio.",
+      "texto": "Olayinka Babatunde Ogunsina Adewuyi firma el Libro 2 de esta obra de religión y espiritualidad. El título lo identifica como el n.º 2, así que presupone un libro anterior del mismo autor.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "autores",
-        "titulo"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, práctica para consulta y lectura por partes en casa. No figura tapa dura ni formato digital entre las opciones disponibles.",
+      "texto": "Lulu.com edita el Libro 2 de Olayinka Babatunde Ogunsina Adewuyi en tapa blanda y en castellano. El volumen suma 282 páginas, con fecha 2021-11-22, dentro de religión y espiritualidad. No consta Kindle ni audiolibro para esta segunda entrega.",
       "evidencias": [
-        "formatos_disponibles"
+        "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Advaita-Vedanta: Blanco y en botella., de Antonio Plana, nombra otra tradición en su título frente al Libro 2 de Olayinka Babatunde Ogunsina Adewuyi. Conciencia: Despertar a lo que somos, de Silvia Caselles Martínez, pone la conciencia en el centro de su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399101379",
+        "isbn-9788409915774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b242ceffc474e65b",
+  "fuente_hash": "d311a6be2363ba3f",
   "origen": "meta-web"
 }

@@ -1,44 +1,50 @@
 {
   "id": "isbn-9786073854832",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela de 312 páginas de Silvia Pasternac. Quien prefiera poesía, ensayo o literatura infantil quedará fuera de esta propuesta.",
+      "texto": "Silvia Pasternac firma Manci, narrativa contemporánea publicada por Lumen el 2025-06-17. El título de una sola palabra deja todo el peso en ese nombre. El volumen alcanza 312 páginas en castellano.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para Manci (Spanish Edition), de Silvia Pasternac, con 312 páginas en edición de Lumen publicada el 2025-06-17. En papel se puede llevar en el bolso, leer por sesiones, prestar y marcar páginas sin depender de batería ni de una cuenta de lectura. No consta Kindle, así que no hay alternativa para leerlo en móvil o lector electrónico dentro de esta ficha. La decisión práctica es asumir el ejemplar físico de narrativa contemporánea o buscar otro título si se necesita pantalla.",
+      "texto": "Manci, de Silvia Pasternac, salió en Lumen el 2025-06-17 como narrativa contemporánea en castellano. La presentación registrada es tapa blanda, con 312 páginas. No consta Kindle ni tapa dura, por lo que la compra se limita a ese volumen.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
         "autores",
         "editorial",
         "fecha_publicacion",
-        "categorias"
+        "categorias",
+        "idioma",
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con (A)típicas, de Laura Távora de la Riva y Paula Domínguez Domínguez, dentro de la narrativa actual del catálogo. Manci (Spanish Edition) se diferencia por la firma única de Silvia Pasternac y por un título breve y enigmático.",
+      "texto": "Annie John (Narrativa), de Jamaica Kincaid, titula con nombre y apellido. Manci, de Silvia Pasternac, se queda en una sola palabra y se publica en Lumen. En ambos casos un nombre propio encabeza la novela, con distinta extensión en el título.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749"
+        "isbn-9788426422149"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a7c5aab3f805d2d7",
+  "fuente_hash": "4e00e240b81fe040",
   "origen": "meta-web"
 }

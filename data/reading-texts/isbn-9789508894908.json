@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en filosofía que busquen una aproximación breve a Lo finito y lo infinito (EN POCAS PALABRAS), de Alain Badiou. Quienes prefieran desarrollos extensos o tratados exhaustivos encontrarán aquí un recorrido conciso de 64 páginas.",
+      "texto": "Alain Badiou aborda lo finito y lo infinito en 64 páginas de EN POCAS PALABRAS. Quien busca filosofía breve sobre esa pareja de conceptos encuentra aquí un volumen corto y directo en su planteamiento.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible en tapa blanda de La Marca Editora favorece una lectura directa y ligera con sus 64 páginas. Resulta práctica para llevar en mochila o subrayar en sesiones cortas, sin opciones digitales ni de audio registradas.",
+      "texto": "La Marca Editora publica Lo finito y lo infinito (EN POCAS PALABRAS) en tapa blanda. Son 64 páginas en castellano, como único formato recogido.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Por qué obedecemos? (EN POCAS PALABRAS), de Jean Luc Nancy, comparte colección y brevedad anunciada, pero pregunta por la obediencia. Conversaciones filosóficas con ChatGPT: Aprende a pensar cambia el ensayo de Alain Badiou por un diálogo con ChatGPT.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789508894915",
+        "isbn-9788409962433"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7b6bb8be002a91bd",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

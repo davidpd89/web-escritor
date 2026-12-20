@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Deuda / Debt encaja con lectores que buscan narrativa contemporánea de extensión reducida. Sus 176 páginas responden a una preferencia por obras breves, frente a quienes desean dedicar varias semanas a una novela extensa.",
+      "texto": "Karina Sosa titula Deuda / Debt con una sola palabra y su equivalente en inglés, sin subtítulo que amplíe el asunto. Las 176 páginas lo sitúan como narrativa contemporánea breve. Quien busque una novela corta con ese concepto como eje encuentra aquí esa extensión y ese título directo.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 176 páginas en castellano, la edición en tapa blanda combina una extensión reducida con una cubierta flexible. Resulta manejable para llevar en desplazamientos y continuar la lectura durante pausas a lo largo del día.",
+      "texto": "Deuda / Debt, de Karina Sosa, se anuncia únicamente en tapa blanda, con 176 páginas de narrativa contemporánea. La edición en castellano lleva fecha de 2027-05-04 y presenta el título en castellano e inglés. Kindle y tapa dura no figuran entre los formatos disponibles, así que la elección no pasa por una versión digital ni por una encuadernación rígida.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónica de la lumbre / Chronicle of the Fire comparte con Deuda / Debt el título bilingüe construido con una imagen o concepto breve. Geney Beltrán nombra una crónica de la lumbre, mientras Karina Sosa nombra una deuda. El parecido está en esa fórmula de título; el asunto anunciado cambia de la lumbre a la deuda.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073847940"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d4f394b2653c5b4c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

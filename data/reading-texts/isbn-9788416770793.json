@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea centrada en Paul Verlaine, a partir del título Los últimos días de Paul Verlaine (Narrativa) de Gustave Le Rouge. Tiene 264 páginas y se dirige a un lector adulto. No es la opción para quien espera una biografía ordenada por fechas ni para quien busca una lectura infantil.",
+      "texto": "Gustave Le Rouge concentra Los últimos días de Paul Verlaine (Narrativa) en el tramo final de Paul Verlaine. Athenaica Ediciones lo incluye en narrativa contemporánea, con 264 páginas. Quien lee vidas acotadas a unos últimos días, y no biografías completas, tiene aquí ese recorte.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Athenaica Ediciones. Con 264 páginas, ese formato resulta manejable para leer en casa o llevar en una bolsa. Quien prefiera leer en el móvil o escuchar la obra tendrá que elegir otro título.",
+      "texto": "264 páginas en tapa blanda forman la edición de Athenaica Ediciones de Los últimos días de Paul Verlaine (Narrativa). Salió en castellano el 9 de marzo de 2026. Los formatos disponibles se reducen a esa tapa blanda.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo) también acota una vida a un periodo breve, un año concreto. Bajo la sombra del Vesubio: Vida de Plinio: 120 (Biblioteca de Ensayo / Serie mayor) abarca en cambio la vida de Plinio.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388032813",
+        "isbn-9788418708459"
       ]
     }
   ],

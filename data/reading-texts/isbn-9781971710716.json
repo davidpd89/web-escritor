@@ -1,28 +1,42 @@
 {
   "id": "isbn-9781971710716",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a docentes y profesionales de la educación interesados en fomentar los hábitos lectores y relacionarlos con el bienestar y la convivencia. Su orientación pedagógica lo diferencia de los libros destinados directamente al alumnado y de las obras de entretenimiento literario.",
+      "texto": "Estrategias para fomentar la lectura en entornos educativos, ligadas a bienestar y convivencia, forman el eje de Dr Antonio Antonio Ulloa Cruz. Quien trabaja en educación y lectura tiene el ámbito señalado en el subtítulo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 140 páginas en castellano. El ejemplar físico facilita las anotaciones y la consulta durante la preparación de actividades educativas relacionadas con la promoción de la lectura.",
+      "texto": "La lectura como puente hacia el bienestar y la convivencia, de Dr Antonio Antonio Ulloa Cruz, sale en tapa blanda de Editorial Musa con 140 páginas. Los formatos disponibles se limitan a esa tapa blanda, sin Kindle ni audiolibro en la ficha. El ISBN 9781971710716 identifica esta edición en castellano sobre estrategias de lectura en entornos educativos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Clima y convivencia / entornos seguros y cooperativos (CIENCIAS SOCIALES Y JURÍDICAS), de Hassan Hossein Mohand y Hossein Hossein Mohand, comparte la convivencia como tema. Aquí la vía es la lectura en entornos educativos; allí, los entornos seguros y cooperativos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788436282429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b1ec1d3a9fec7da1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bdd0863f81df776c",
+  "origen": "meta-web"
 }

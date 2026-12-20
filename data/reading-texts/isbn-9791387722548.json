@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El soldadito de Plomo, de Ros Cifuentes, encaja con niños que empiezan con los clásicos en lecturas cortas y acompañadas. No encaja con quien busque una novela larga, porque tiene 32 páginas y la editorial lo incluye en infantil.",
+      "texto": "Ros Cifuentes firma El soldadito de Plomo para público infantil que se acerca a los clásicos en formato cuento. Fantasía y clásicos son las etiquetas que acompañan a sus 32 páginas. Imaginaria Books lo publicó en castellano el 16 de abril de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, en la edición de Imaginaria Books en castellano de El soldadito de Plomo, de Ros Cifuentes. Sus 32 páginas se leen en una sesión y la cubierta rígida aguanta la relectura y el uso frecuente en casa. Como no hay tapa blanda ni Kindle, la elección es ese volumen físico, para leer en voz alta y guardarlo en la estantería.",
+      "texto": "Imaginaria Books lo presenta en tapa dura como único formato, con 32 páginas en castellano. No consta tapa blanda ni versión digital de El soldadito de Plomo. La publicación editorial es del 16 de abril de 2026.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pinocho (Cuentos de bolsillo), de Carlo Collodi, comparte con El soldadito de Plomo el terreno del cuento clásico infantil. Ros Cifuentes firma esta edición de 32 páginas en tapa dura, mientras Pinocho aparece en la colección Cuentos de bolsillo.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
+        "afines_catalogo",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788484834328"
       ]
     }
   ],

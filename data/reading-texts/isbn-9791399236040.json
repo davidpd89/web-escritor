@@ -1,27 +1,44 @@
 {
   "id": "isbn-9791399236040",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en reflexionar sobre la muerte desde una perspectiva espiritual. Su orientación religiosa lo aleja de las lecturas destinadas a comprender el fallecimiento exclusivamente desde la medicina o la biología.",
+      "texto": "La muerte como cuestión espiritual es el tema de Qué es la muerte?, de Kenneth Wapnick. El libro se orienta a lectores adultos interesados en reflexionar sobre el significado de la muerte desde el ámbito de la religión y la espiritualidad.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite abordar sus 218 páginas con un ejemplar físico manejable, adecuado para subrayar y recuperar pasajes durante la reflexión personal. La edición Kindle facilita la lectura en dispositivos electrónicos y permite ajustar el tamaño de letra.",
+      "texto": "Qué es la muerte? se publica en tapa blanda y Kindle. La edición impresa de Grano de Mostaza, Ediciones el tiene 218 páginas en castellano; Kindle constituye la alternativa digital de la obra de Kenneth Wapnick.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conciencia y más allá: Una investigación que desafía lo que sabemos de la vida y la muerte (No ficción), de Mado Martínez, comparte con Qué es la muerte? el interés por las preguntas relacionadas con la muerte. Mado Martínez plantea una investigación sobre la conciencia, la vida y la muerte; Kenneth Wapnick aborda directamente el significado de la muerte desde una perspectiva espiritual.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466673853"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cacd7e88510e9893",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c0ef1b7a1c29962e",
+  "origen": "copilot-web"
 }

@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con hogares con bebés que quieren escuchar villancicos con música y voz. No encaja con quien busca cuento con argumento, porque el libro tiene 12 páginas en cartoné con esquinas redondeadas y 6 mecanismos sonoros.",
+      "texto": "Mei STOYVA reúne villancicos navideños cantados, con música y voz. Suenan Campana sobre campana y Los peces en el río entre las 6 canciones.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se acciona cada uno de los 6 mecanismos para oír música y voz. Reúne villancicos como Campana sobre campana y Los peces en el río, en un cartoné de 12 páginas con esquinas redondeadas y pilas de larga duración.",
+      "texto": "Cada villancico se escucha accionando uno de sus 6 mecanismos sonoros; figuran Fum, fum, fum y Ay del chiquirritín. José Maria Rosado adaptó las canciones y las interpreta junto a Véronique Prat.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, con 12 páginas fabricada en cartoné con las esquinas redondeadas y pilas de larga duración, aguanta el uso de manos pequeñas. Es el único formato disponible, pensado para tener a mano en Navidades y cantar.",
+      "texto": "12 páginas en cartoné con esquinas redondeadas, en tapa dura de Auzou, albergan 6 mecanismos sonoros con pilas de larga duración. Cada mecanismo corresponde a uno de los 6 villancicos, sin versión en otro formato.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mis melodías clásicas de Navidad. Con 7 melodías (Libros con sonido) comparte Navidad y sonido, pero reúne 7 melodías de música clásica frente a 6 villancicos cantados. Mi primer Carnaval de los animales. Con 7 melodías (Libros con sonido) también usa melodías, aunque su tema es el carnaval y no los villancicos.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408320524",
+        "isbn-9788408320517"
       ]
     }
   ],

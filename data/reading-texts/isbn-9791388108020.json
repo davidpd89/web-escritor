@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Shen Tao firma La emperatriz poeta, fantasía y narrativa juvenil de 520 páginas. Pide tiempo para una novela larga y gusto por mundos inventados, con romance según la clasificación editorial en castellano. Quien busque una lectura breve o realista encontrará una extensión y un género distintos.",
+      "texto": "La emperatriz poeta, de Shen Tao, une fantasía, romance y novela juvenil según la clasificación editorial. Son 520 páginas articuladas alrededor de una emperatriz poeta, como anuncia el título.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La emperatriz poeta está en tapa blanda y en Kindle, con 520 páginas de referencia. En Kindle, ese grosor se lleva en el móvil y se retoma en trayectos cortos. En tapa blanda queda el objeto físico para estantería, préstamo o regalo.",
+      "texto": "Faeris publica La emperatriz poeta, ISBN 9791388108020, en tapa blanda y Kindle, sin audiolibro entre los formatos disponibles. Shen Tao suma 520 páginas en la edición impresa en castellano, mientras Kindle queda como opción digital. La fecha editorial registrada es 2026-04-30.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "isbn13",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los cinco besos de la luna, de Miriam Mosquera, pone el acento en los besos y la luna desde el título. La emperatriz poeta, de Shen Tao, centra su identidad en una figura imperial que escribe poesía, con romance y fantasía en su clasificación editorial.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388108068"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "93695bd094cc1581",
+  "fuente_hash": "ba3941af1f7713f2",
   "origen": "meta-web"
 }

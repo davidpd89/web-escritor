@@ -1,28 +1,46 @@
 {
   "id": "isbn-9788410312562",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales sanitarios y lectores interesados en el estudio del manejo del asma. Su orientación técnica responde a necesidades de formación y consulta, más que a la búsqueda de una lectura divulgativa sobre salud general.",
+      "texto": "MiniGEMA 6.0. Guía española para el manejo del asma reúne a treinta y seis autores, encabezados por Abraham Ali Munive, Carlos Almonacid Sánchez y Francisco Álvarez Caro, en una guía breve de consulta clínica. Responde a quienes necesitan pautas estructuradas para el manejo del asma en castellano. El volumen consta de 108 páginas publicadas por Sanidad y Ediciones.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 108 páginas en un volumen de extensión reducida. Este formato facilita su transporte y permite realizar anotaciones durante las sesiones de estudio o consulta profesional.",
+      "texto": "Sanidad y Ediciones SL publica MiniGEMA 6.0. Guía española para el manejo del asma en una única edición en tapa blanda. Tiene 108 páginas en castellano y figura con fecha de publicación del 10 de diciembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Retos de la gestión público-privada del Patrimonio Cultural en el siglo XXI (Plural), de Javier Sánchez-Rivas García comparte el formato de autoría múltiple, aunque su objeto es el patrimonio cultural. Con Biorrefinerías, una ineludible opción de futuro (Ciencias Experimentales y de la Salud), de Eulogio Castro Galiano coincide en la orientación técnica, pero aquí el foco inmediato es el manejo del asma.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370380557",
+        "isbn-9788491597322"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1011efef6f3c94e6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "71fcc9745aefd995",
+  "origen": "gemini-web"
 }

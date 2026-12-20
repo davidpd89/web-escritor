@@ -1,31 +1,46 @@
 {
   "id": "isbn-9788410908987",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todos somos yo se dirige a lectores adultos interesados en libros de religión y espiritualidad. La obra de Yoel pertenece a ese ámbito editorial y puede encajar con quien busque una lectura relacionada con cuestiones espirituales. No es la elección más ajustada para quien busque una novela de aventuras o un manual técnico.",
+      "texto": "Todos somos yo, firmada por Yoel, desarrolla una reflexión de 332 páginas vinculada a la religión y la espiritualidad. Conviene a quien busca un volumen amplio editado por Editorial Letra Minúscula.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Todos somos yo permite elegir entre tapa dura y Kindle. La edición física de Editorial Letra Minúscula reúne 332 páginas y ofrece una encuadernación rígida para conservar el volumen o regalarlo. Kindle permite llevar la lectura en un dispositivo compatible sin transportar el libro impreso.",
+      "texto": "Tapa dura y Kindle son las dos vías registradas para esta obra de 332 páginas en castellano. El sello Editorial Letra Minúscula respalda la edición física entelada, mientras Kindle ofrece la versión electrónica.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La ciencia del espíritu: Conciencia, información y energía y Dios existe: Estas son algunas pruebas dialogan con el territorio conceptual de Todos somos yo. A diferencia de planteamientos centrados en pruebas o marcos energéticos, el libro de Yoel sostiene su recorrido a lo largo de 332 páginas bajo Editorial Letra Minúscula.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410908307",
+        "isbn-9788410908956"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e34153a63bec835b",
-  "origen": "copilot-web"
+  "fuente_hash": "32b97f5061e8796f",
+  "origen": "gemini-web"
 }

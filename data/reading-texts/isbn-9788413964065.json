@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788413964065",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estudiantes y profesionales centrados en manuales y formación encajan con Sistemas de propulsión para movilidad sostenible. Vol. 1 y 2, firmado por Francisco Payri González, José María Desantes Fernández y Francisco Vicente Tinaut Fluixá. Quien busque ficción narrativa o lectura ligera no encontrará aquí su terreno.",
+      "texto": "Los sistemas de propulsión aplicados a la movilidad sostenible constituyen la materia de este trabajo de Francisco Payri González, José María Desantes Fernández y Francisco Vicente Tinaut Fluixá. El título identifica los volúmenes 1 y 2, con un enfoque técnico propio de la formación especializada en tecnologías de propulsión.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Volúmenes impresos en tapa blanda reúnen las 1492 páginas de Sistemas de propulsión para movilidad sostenible. Vol. 1 y 2 bajo Universitat Politècnica de València. Su extensión exige consulta de escritorio o estantería, sin alternativa digital ni sonora listada.",
+      "texto": "Universitat Politècnica de València publica Sistemas de propulsión para movilidad sostenible. Vol. 1 y 2 en tapa blanda, con 1492 páginas en castellano. La edición está fechada el 23 de junio de 2026 y reúne los volúmenes indicados en el título.",
       "evidencias": [
         "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fabricación y puesta en obra del hormigón (Manual de referencia), de Víctor Yepes Piqueras, comparte con Sistemas de propulsión para movilidad sostenible. Vol. 1 y 2 el tratamiento especializado de materias técnicas. La diferencia reside en la disciplina: el primero se ocupa de la fabricación y utilización del hormigón en construcción, mientras que Francisco Payri González, José María Desantes Fernández y Francisco Vicente Tinaut Fluixá centran su trabajo en sistemas de propulsión para movilidad sostenible.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413964188"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "683d906a156bfdf7",
-  "origen": "gemini-web"
+  "fuente_hash": "72ec2319607ebc75",
+  "origen": "copilot-web"
 }

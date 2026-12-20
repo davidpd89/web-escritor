@@ -4,39 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Melodrama (Spanish Edition) se dirige a lectores adultos que buscan narrativa contemporánea de Jorge Franco. Su clasificación como obra narrativa lo diferencia de quienes prefieren un ensayo, una biografía documental o una guía práctica.",
+      "texto": "La obra Melodrama, de Jorge Franco, se inscribe en la narrativa contemporánea en castellano con edición de Debolsillo fechada el 2027-01-19. Conviene a lectores atentos a la ficción actual de corte dramático. Queda al margen de quienes busquen ensayos documentales o manuales técnicos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Melodrama (Spanish Edition) puede leerse en tapa blanda o en Kindle, según se prefiera el ejemplar físico o la lectura en pantalla. El audiolibro ofrece una alternativa para escuchar la obra durante desplazamientos o en momentos en los que no se puede sostener un libro.",
+      "texto": "Debolsillo edita Melodrama en castellano en tapa blanda, y el catálogo añade opciones en Kindle y audiolibro. La tapa blanda responde a la edición física de referencia del 2027-01-19, mientras que Kindle y audiolibro cubren la lectura en pantalla o la escucha. El identificador asignado es el ISBN 9786287897656.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "idioma",
+        "formato_edicion",
         "formatos_disponibles",
-        "edicion"
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Melodrama (Spanish Edition) puede compararse con Maldito Amor / Damned Love por compartir la autoría de Jorge Franco. El primero se presenta como narrativa contemporánea y el segundo introduce el amor en su título, una diferencia temática explícita que permite distinguir ambas obras sin atribuirles argumentos concretos.",
+      "texto": "Junto a Maldito Amor / Damned Love, de Jorge Franco, prolonga el universo narrativo y el tono del autor en el catálogo. Respecto a La piedad (Biblioteca Breve), de Jorge Begega, se aparta de la adscripción a esa colección editorial específica. Con Epifanía, de Jorge Pol, difiere en el planteamiento autoral y en el recorrido de la ficción.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9786287897670"
+        "isbn-9786287897670",
+        "isbn-9789893817841",
+        "isbn-9788432251412"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86b2dc60537ee01b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "195e4c324cc764b6",
+  "origen": "gemini-web"
 }

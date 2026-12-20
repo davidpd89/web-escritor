@@ -1,27 +1,44 @@
 {
   "id": "isbn-9791387525859",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a personas interesadas en el cosplay como actividad artística y creativa. Su temática se diferencia de la de los libros dedicados exclusivamente al dibujo, la pintura u otras disciplinas artísticas.",
+      "texto": "El arte de Cosplay trata el cosplay como arte en el libro de Osian R. Vaquero. Editorial la Rueca lo sitúa entre cómic y novela gráfica y arte y diseño. Sus 208 páginas desarrollan esa práctica visual desde su dimensión artística.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 208 páginas dedicadas al cosplay. El soporte físico permite mantener el volumen a mano durante las actividades creativas y señalar las páginas que se quieran consultar de nuevo.",
+      "texto": "Editorial la Rueca imprime El arte de Cosplay en tapa blanda, con 208 páginas en castellano. Osian R. Vaquero firma esta edición fechada el 1 de junio de 2026. Esa es la única presentación entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bestiario Yokai: Aprende a dibujar seres terroríficos y encantadores de la mitología japonesa. (DIBUJAR Y PINTAR), de Lance Red, también enseña una práctica visual paso a paso. El arte de Cosplay se centra en el cosplay, no en dibujar seres de la mitología japonesa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789464991710"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a113207d0909a3c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "204aaec42b6f0298",
+  "origen": "meta-web"
 }

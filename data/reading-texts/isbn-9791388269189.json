@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de infantil que disfrutan de la divulgación científica sobre insectos, como plantea Hormigas S.A. de José Manuel Vidal Cordero. Quien espere una novela larga o un ensayo para adultos no encaja, porque son 52 páginas en tapa dura pensadas para lectura breve.",
+      "texto": "José Manuel Vidal Cordero firma Hormigas S.A., un libro infantil de 52 páginas sobre hormigas según su título. La extensión breve y la edición de Zahorí Books lo colocan en la divulgación para público infantil.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 52 páginas aguantan mejor el uso repetido y el regalo, con la edición de Zahorí Books. En Kindle se lleva entero en el móvil y sirve para consultas rápidas fuera de casa.",
+      "texto": "Hormigas S.A., de José Manuel Vidal Cordero, es un volumen infantil de 52 páginas en tapa dura de Zahorí Books. También está en Kindle, con la misma edición en castellano fechada el 2026-09-16 como referencia.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Eclipses: Cuando la luz desaparece (Mentes curiosas, curiosas mentes), de Noemí Fabra, lleva la curiosidad infantil a los eclipses y la luz. Hormigas S.A., de José Manuel Vidal Cordero, la lleva al mundo de las hormigas nombrado en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387709693"
       ]
     }
   ],

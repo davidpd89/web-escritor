@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788427252998",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Natalia Lara Madrid dirige Domina tu dinero (antes de que te domine a ti) (No ficción crossover) a quien quiere ordenar su relación con el dinero desde la economía práctica. No sirve a quien busque ficción ni a quien necesite un tratado fiscal técnico.",
+      "texto": "Aprender a gestionar el dinero personal es la cuestión que plantea Domina tu dinero (antes de que te domine a ti) (No ficción crossover), de Natalia Lara Madrid. Su enfoque combina economía y autoayuda, con la gestión de las propias finanzas como asunto central.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "216 páginas en tapa blanda de Molino permiten anotar cuentas y volver a capítulos con el libro abierto junto a papeles o al móvil. Es el formato disponible para consultarlo en casa sin depender de una pantalla.",
+      "texto": "Domina tu dinero (antes de que te domine a ti) (No ficción crossover) reúne 216 páginas en tapa blanda. Molino publica el volumen en castellano y lo identifica con el ISBN 9788427252998, correspondiente a esta edición.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Chicas, hablemos de dinero: Haz que tus ahorros trabajen para ti y Domina tu dinero (antes de que te domine a ti) (No ficción crossover) coinciden en tratar las finanzas personales desde una perspectiva práctica. Elena Moya centra su propuesta en los ahorros y su aprovechamiento, mientras que Natalia Lara Madrid plantea un objetivo más amplio: dominar la relación personal con el dinero.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387520847"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "763ec6cead4c5e59",
-  "origen": "meta-web"
+  "fuente_hash": "a40168ee14137cc7",
+  "origen": "copilot-web"
 }

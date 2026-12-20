@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "AMA a Ese Perro / Love That Dog está dirigido al público infantil interesado en la poesía. Encaja menos con quienes buscan iniciarse en la lectura mediante novelas de aventuras o narraciones en prosa.",
+      "texto": "AMA a Ese Perro / Love That Dog pone un perro en el centro de la poesía infantil de Sharon Creech. Son 128 páginas, una extensión breve que permite leer poemas sueltos sin seguir una novela. El título bilingüe deja claro el animal protagonista desde la cubierta.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de AMA a Ese Perro / Love That Dog reúne 128 páginas de poesía infantil en castellano. Su extensión facilita el transporte en la mochila escolar y permite repartir la lectura en sesiones cortas. El ejemplar impreso también resulta práctico para leer poemas en voz alta, señalar versos y compartir la lectura entre adultos y niños.",
+      "texto": "El 30 de marzo de 2027 llega encuadernado en tapa blanda, sin versión en Kindle. Tampoco consta audiolibro entre sus formatos disponibles. El ISBN 9786073951548 identifica esa única referencia impresa en castellano.",
+      "evidencias": [
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Odia a Ese Gato / Hate That Cat repite a Sharon Creech y sustituye el perro por un gato. Llegará mi voz a tu planeta (ILUSTRADOS), de Angelina Delgado Librero, cambia el animal por un planeta.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073951531",
+        "isbn-9788410016637"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dcd9dd9d19e5538a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

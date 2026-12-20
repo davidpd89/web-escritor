@@ -4,37 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para público infantil interesado en fauna del bosque con un recorrido corto, y no encaja con quien busca tramas extensas o lectura adulta. Sus 12 páginas y su edición de cartón de Susaeta Ediciones responden a una consulta básica.",
+      "texto": "Animales del bosque (Libro con asa) limita los animales al bosque y añade un asa para agarrar el libro, en 12 páginas. Esa combinación lo distingue de un álbum general de animales: hay hábitat concreto y un modo de manejo pensado para manos pequeñas. El bosque marca qué animales cabe esperar en cada página.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El asa incorporada en Animales del bosque (Libro con asa) facilita llevarlo colgado o transportarlo en trayectos cortos. Sus 12 páginas en cartón permiten ojearlo y señalar figuras sin complicaciones.",
+      "texto": "Agarrar el asa con una mano y pasar las páginas de cartón con la otra es el manejo de Animales del bosque. En cada apertura se nombran los animales del bosque que aparecen y se señalan antes de seguir. El asa permite llevar el libro de un sitio a otro y retomarlo por la misma página.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas"
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en Tapa dura, en línea con su edición de cartón de Susaeta Ediciones. Es un formato pensado para llevar y regalar en físico, con 12 páginas y sin alternativas en móvil o audiolibro.",
+      "texto": "Libro con asa, cartón y tapa dura definen la edición de Susaeta Ediciones, con fecha del 2026-04-14. Animales del bosque tiene 12 páginas en castellano y es la única presentación disponible. No consta en tapa blanda ni en digital, donde el asa perdería su función de agarre.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "edicion",
-        "autores",
-        "numero_paginas"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Animales de la granja (Libro con asa) comparte asa, cartón y estructura, pero cambia el bosque por la granja y, con ello, los animales esperables. Animales del mar (Libro con asa) traslada el mismo manejo a los animales del mar. La diferencia práctica está en el hábitat que se quiere nombrar: bosque, granja o mar.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370343064",
+        "isbn-9791370342968",
+        "isbn-9791370342982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "66ceebb2ceb44552",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

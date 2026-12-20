@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio y thriller en castellano con La traición de Brizo: Matar también es arte, de Raúl Tort. Quien no quiera intriga con el arte como eje puede no encajar, porque la editorial lo sitúa en misterio, narrativa contemporánea y cuenta con 272 páginas.",
+      "texto": "Brizo y una traición dan título a la novela de Raúl Tort, con el subtítulo Matar también es arte. La traición de Brizo: Matar también es arte combina así crimen y arte en su planteamiento nominal.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle, con 272 páginas. La tapa blanda de Editorial Adarve sirve para subrayar y regalo; en Kindle se lleva entero en el móvil para leer por partes.",
+      "texto": "272 páginas en tapa blanda de Editorial Adarve y una edición Kindle comparten La traición de Brizo: Matar también es arte, de Raúl Tort. Ambas versiones en castellano mantienen el mismo título de Misterio y thriller, sin audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "autores",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El inspector Amundsen en Lillehammer pone a un inspector y un lugar en primer plano. La traición de Brizo: Matar también es arte destaca en cambio a Brizo y vincula matar con arte desde el subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388411724"
       ]
     }
   ],

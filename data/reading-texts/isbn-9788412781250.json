@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea y una historia articulada en torno a Teresa Prieto, nombrada en el título Los 242 dias de Teresa Prieto. Sus 330 páginas y la firma de María José Viz Blanco apuntan a una novela para seguir con calma, no a una lectura de una sentada. No encaja con quien prefiera fantasía, novela histórica o textos breves.",
+      "texto": "María José Viz Blanco firma Los 242 dias de Teresa Prieto, narrativa contemporánea centrada en Teresa Prieto según el título. Quien quiera seguir a ese personaje durante el plazo de 242 dias que anuncia la portada tiene aquí 330 páginas.",
       "evidencias": [
-        "categorias",
+        "autores",
         "titulo",
-        "numero_paginas",
-        "autores"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, en la edición de Editorial Letra R, con 330 páginas. Ese formato hace llevadera una novela de ese grosor: se flexiona, pesa menos que una rígida y cabe en un bolso grande para leer fuera de casa. Si se va a subrayar o prestar, la cubierta blanda se marca antes, así que conviene usar funda.",
+      "texto": "Los 242 dias de Teresa Prieto, de María José Viz Blanco, se publica en Editorial Letra R en tapa blanda con 330 páginas. La edición en castellano lleva ISBN 9788412781250 y publicación editorial 2024-09-26. No se recoge Kindle ni audiolibro junto a ese volumen impreso de 330 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La doncella guerrera comparte con Los 242 dias de Teresa Prieto el protagonismo femenino que sugieren ambos títulos. Se diferencia porque La doncella guerrera no nombra a Teresa Prieto ni marca un plazo de 242 dias.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409947737"
       ]
     }
   ],

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic romántico que quieran un pack de Nemu Yoko. Quien no disfrute del romance en viñetas o busque una novela sin dibujos encontrará aquí otro tipo de lectura.",
+      "texto": "Pack - 3am zona peligrosa, de Nemu Yoko, reúne el interés por el romance y la narración gráfica. Su clasificación editorial lo sitúa expresamente entre los cómics y las novelas gráficas. El título incorpora una referencia horaria y presenta la obra como un pack.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,20 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, el Pack - 3am zona peligrosa de Nemu Yoko resulta práctico para leer en casa o llevarlo en la mochila. Sus 300 páginas forman un pack de cómic romántico que se maneja con facilidad en lecturas largas. Los formatos disponibles no incluyen tapa dura, Kindle ni audiolibro, así que la única opción es esta edición de Plan B Publicaciones.",
+      "texto": "Pack - 3am zona peligrosa tiene 300 páginas en tapa blanda. Plan B Publicaciones publica esta edición en castellano, firmada por Nemu Yoko. El formato corresponde al pack impreso identificado en el título, dentro del ámbito del cómic y la novela gráfica.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Akira fracasa en el amor Núm. 02: 2, de Shinta Harekawa, comparte con Pack - 3am zona peligrosa, de Nemu Yoko, el interés por las relaciones sentimentales dentro de la ficción gráfica. La diferencia está en la presentación: el título de Shinta Harekawa anuncia una entrega numerada centrada en el fracaso amoroso, mientras que el de Nemu Yoko se comercializa como pack y utiliza una referencia horaria.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370520106"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4842caae38c638a8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

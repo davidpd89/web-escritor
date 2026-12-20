@@ -1,30 +1,44 @@
 {
   "id": "isbn-9788473609616",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ideas sobre un hogar sostenible en un libro breve de 196 páginas de María Luz Santander. No es para quien espera una novela o un manual técnico extenso sobre vivienda.",
+      "texto": "Hogar sostenible (Terralibri), de María Luz Santander, se clasifica en Ocio y aficiones y ocupa 196 páginas. El título acota el tema al hogar y a la sostenibilidad, dentro de Terralibri. Quien busca un libro práctico de ocio centrado en el hogar, en castellano y con esa extensión de 196 páginas, tiene aquí el encaje concreto.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "autores"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hogar sostenible (Terralibri), de María Luz Santander, solo consta en tapa blanda en la edición de Editorial Tébar Flores. Sus 196 páginas lo hacen manejable para leerlo en casa, dejarlo cerca del lugar donde se quieran aplicar sus ideas y volver a un apartado concreto sin cargar un manual voluminoso. También es un formato sencillo de prestar o regalar a quien esté revisando su vivienda. No hay Kindle ni audiolibro, así que la consulta fuera de casa exige llevar el ejemplar físico.",
+      "texto": "Editorial Tébar Flores edita Hogar sostenible (Terralibri) en tapa blanda, en castellano. Son 196 páginas, sin otro formato entre los disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "idioma",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calendario agricultura biodinámica 2027: El original desde hace 65 años., de Maria Thun, comparte interés por prácticas sostenibles con Hogar sostenible (Terralibri). Uno se organiza como calendario de agricultura biodinámica y el otro se centra en el hogar, según María Luz Santander.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418919619"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d00e42707806f96c",
+  "fuente_hash": "99cccd74bf30b97c",
   "origen": "meta-web"
 }

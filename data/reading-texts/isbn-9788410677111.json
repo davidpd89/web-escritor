@@ -4,32 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una explicación breve sobre levaduras en los alimentos, desde la fermentación hasta la biotecnología. Quien busque recetas o un manual extenso encontrará un alcance distinto en sus 112 páginas.",
+      "texto": "José Manuel Guillamón, Ramón González, Amparo Querol y Varios autores explican en Las levaduras en los alimentos: Desde la fermentación a la revolución biotecnológica: 181 (Qué sabemos de) el papel de las levaduras en la alimentación. El título pertenece a la serie 181 (Qué sabemos de) de Los Libros de la Catarata y resulta adecuado para quienes buscan divulgación sobre fermentación y biotecnología.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata las levaduras en los alimentos y el paso de la fermentación a la revolución biotecnológica, como indica el subtítulo. Lo firman José Manuel Guillamón, Ramón González, Amparo Querol y Varios autores dentro de Qué sabemos de.",
+      "texto": "Fermentación alimentaria y revolución biotecnológica marcan el trayecto de este número 181 en 112 páginas. El enfoque de Divulgación científica se presenta en castellano con fecha de publicación 2026-09-24.",
       "evidencias": [
         "titulo",
-        "autores"
+        "numero_paginas",
+        "categorias",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, suficiente para un volumen de 112 páginas pensado para lectura seguida o consulta puntual. No figura edición digital ni en tapa dura entre los formatos disponibles.",
+      "texto": "Los Libros de la Catarata edita Las levaduras en los alimentos: Desde la fermentación a la revolución biotecnológica: 181 (Qué sabemos de) en Tapa blanda · Los Libros de la Catarata con 112 páginas. El catálogo no registra edición digital ni alternativa en tapa dura para el ISBN 9788410677111, publicado el 2026-09-24 en castellano. Quien busque el título en el catálogo tiene esa única encuadernación breve de 112 páginas.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro del clima (Ensayo), de Greta Thunberg, Varios autores, aborda un problema ambiental global, mientras Las levaduras en los alimentos: Desde la fermentación a la revolución biotecnológica: 181 (Qué sabemos de) concentra 112 páginas en microorganismos alimentarios. A diferencia de Cuántica: 23, de Varios autores, esta entrega de Los Libros de la Catarata se detiene en procesos biotecnológicos vinculados a comida.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399089080",
+        "isbn-9788426423344"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "39df20cf82a4396d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

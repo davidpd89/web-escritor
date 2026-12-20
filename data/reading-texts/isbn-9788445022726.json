@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de romantasy con brujas, vampiros y una huida de prisión como motor inicial. Quien busque fantasía sin romance o sin pactos peligrosos encontrará aquí a Samara ligada a Raphael tras liberarlo.",
+      "texto": "Samara cumple en Greymere una pena de quince años por un crimen que no cometió, en una prisión donde la magia no existe. Su salida pasa por liberar a Raphael, vampiro temido y enemigo natural de las brujas.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El título lo identifica como el n.º 01 y la historia arranca en Greymere, donde Samara cumple una pena de quince años por un crimen que no ha cometido. La fuga la lleva a un reino con cartas encantadas, oráculos y grimorios prohibidos.",
+      "texto": "La huida de Greymere abre un reino dividido por magia, sangre y mentira, con corte vampírica y grimorios prohibidos. El título lo identifica como el n.º 01 de Reino de magia oscura y el pacto entre Samara y Raphael marca el arranque.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 424 páginas se manejan mejor para leer a diario y llevar en la mochila. En Kindle se lee en el móvil o en un lector electrónico sin cargar el ejemplar en papel.",
+      "texto": "Minotauro publica en castellano tapa blanda de 424 páginas y Kindle, con fecha editorial de 2026-11-11. Vasilisa Drake firma ambas versiones de la fuga de Samara y Raphael desde Greymere hacia la corte vampírica.",
       "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amanecer de Onyx sigue a Arwen Valondale cuando ofrece su vida para salvar a su hermano. Samara pacta en cambio con Raphael para salir de Greymere, donde cumple una pena de quince años.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388001383"
       ]
     }
   ],

@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788419461575",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales sanitarios y estudiantes interesados en la atención a pacientes adultos con derivaciones urinarias. Su especialización temática lo distancia de las lecturas sobre bienestar general y de los manuales dedicados al cuidado de la población infantil.",
+      "texto": "Sandra Arcusa Mesa encabeza un equipo de autoras en Cuidado integral de las personas adultas con derivaciones urinarias. Es un manual de 286 páginas sobre ese cuidado concreto en personas adultas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 286 páginas en castellano sobre la atención a pacientes con derivaciones urinarias. Esta encuadernación facilita el transporte del manual entre espacios de estudio y trabajo, así como la consulta en papel durante sesiones de formación sanitaria.",
+      "texto": "International Marketing & Communication edita en tapa blanda este manual sobre derivaciones urinarias, sin tapa dura, Kindle ni audiolibro. Tiene 286 páginas en castellano y una autoría colectiva encabezada por Sandra Arcusa Mesa.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guía de recomendaciones prácticas en Enfermería. Disfagia se centra en la disfagia, mientras Cuidado integral de las personas adultas con derivaciones urinarias se centra en derivaciones urinarias. Ambos son textos prácticos sanitarios, con problemas clínicos distintos.",
+      "evidencias": [
         "titulo",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419461360"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8783c13df912281f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "db30f093eb2f51ad",
+  "origen": "meta-web"
 }

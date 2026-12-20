@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien lee poesía actual y busca un libro corto de 98 páginas como El escombro perfecto, de Miguel Ángel Cañada. Al ser poesía, encaja menos con quien espera narrativa lineal o manual práctico.",
+      "texto": "El escombro perfecto, de Miguel Ángel Cañada, es una obra poética cuyo título combina la imagen del escombro con una cualidad aparentemente contradictoria: la perfección. Su propuesta se identifica con esa tensión conceptual, dentro de la poesía contemporánea publicada por Eris Ediciones SL.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El escombro perfecto, de Miguel Ángel Cañada, está en tapa blanda en Eris Ediciones SL con 98 páginas. Al ser el único formato, la tapa blanda facilita llevarlo en bolsillo y releer poemas sueltos. Las 98 páginas en castellano de 2026-10-24 se leen de una sentada y se anotan sin romper el lomo.",
+      "texto": "Eris Ediciones SL presenta El escombro perfecto en tapa blanda, con 98 páginas en castellano. El volumen de Miguel Ángel Cañada corresponde a la edición publicada el 24 de octubre de 2026 y tiene una extensión inferior a las cien páginas.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
         "formatos_disponibles",
+        "numero_paginas",
         "idioma",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Luz de la Nada es Presencia, de Miguel Angel Cervantes Almodóvar, comparte con El escombro perfecto, de Miguel Ángel Cañada, el empleo de imágenes conceptuales construidas sobre una tensión entre términos. El primero relaciona la nada con la presencia y la luz; el segundo contrapone la idea de perfección a la imagen material del escombro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388385018"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cdd3d6efccac7bd5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

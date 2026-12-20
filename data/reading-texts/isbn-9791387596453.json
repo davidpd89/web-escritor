@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una fábula sueca exige reservar tiempo: 552 páginas de misterio de Nicolás Díez para quien disfruta siguiendo una intriga larga. Quien prefiera cerrar un libro en un fin de semana o evitar el género de misterio puede aplazarlo.",
+      "texto": "Una fábula sueca, de Nicolás Díez, se presenta como misterio en 552 páginas. El adjetivo sueca del título marca su referencia geográfica.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "autores"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "552 páginas pesan menos en Kindle, sobre todo si la lectura de misterio avanza en desplazamientos. La tapa blanda mantiene el placer del ejemplar físico y el préstamo, aunque ocupa más en la bolsa y se maneja peor con una mano.",
+      "texto": "552 páginas en tapa blanda o edición en Kindle son las opciones de Una fábula sueca. Adn Editorial Grupo Anaya publica el impreso en castellano.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alguien más, de Guillaume Musso, y Campo de pruebas, de Michael Connelly, comparten vecindad de misterio con Una fábula sueca. Nicolás Díez se distingue en el título por el marco sueco, ausente en esos dos títulos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387596477",
+        "isbn-9791387596637"
       ]
     }
   ],

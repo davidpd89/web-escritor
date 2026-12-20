@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan pautas prácticas para hacerse más fuerte cuando aprieta la vida, como plantea Alma de vencedor: Los 10 principios innegociables para hacerte más fuerte cuando la vida más aprieta de Fausto Alfaro Cádiz. No encaja tanto con quien quiere novela o relato largo, porque consta de 140 páginas y la editorial la incluye en autoayuda, psicología.",
+      "texto": "Quienes busquen pautas de fortaleza ante crisis personales tienen en Alma de vencedor: Los 10 principios innegociables para hacerte más fuerte cuando la vida más aprieta diez principios formulados por Fausto Alfaro Cádiz. El planteamiento se apoya en la autoayuda y la psicología aplicadas a momentos de presión.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 140 páginas de Alma de vencedor: Los 10 principios innegociables para hacerte más fuerte cuando la vida más aprieta de Fausto Alfaro Cádiz aguantan mejor la relectura y el subrayado. En tapa blanda pesa poco para llevar a diario y en Kindle se lleva entero en el móvil entre los tres formatos disponibles.",
+      "texto": "Tapa dura, tapa blanda y Kindle figuran entre las opciones disponibles para este título de 140 páginas en castellano. La edición impresa de referencia corresponde a Tapa blanda · Fausto Alfaro Cádiz, fechada el 2026-10-24.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual para no morir de amor: Diez principios de supervivencia afectiva (Nueva Biblioteca Walter Riso) comparte la estructura por principios, pero centra el conflicto en la supervivencia afectiva y no en la resistencia general ante la adversidad. Sanar el cerebro moderno: Nueve principios para desarrollar fortaleza mental y revitalizar tu mente (Divulgación) también trata la fortaleza mental, aunque desde un enfoque de divulgación.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408318491",
+        "isbn-9788449345456"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "091ed11673faecfd",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

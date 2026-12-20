@@ -4,32 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y romance que siguen una serie y aceptan una novela extensa de 624 páginas. El título lo identifica como el n.º 2, así que no conviene a quien busque una historia cerrada para empezar sin antecedentes.",
+      "texto": "Jasmine Mas continúa Villanos con Los lazos de Hércules, título que lo identifica como el n.º 2. Quien siga esa serie y el vínculo con Hércules tiene aquí la entrega señalada en portada.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Crossbooks se distingue por los cantos tintados y por su encuadernación en tapa dura. Reúne 624 páginas en castellano de la obra de Jasmine Mas identificada en el título como Villanos 2. Los lazos de Hércules.",
+      "texto": "Cantos tintados distinguen esta edición de Crossbooks de Villanos 2. Los lazos de Hércules: Edición con cantos tintados (Ficción), de Jasmine Mas. Son 624 páginas en tapa dura y en castellano, con fecha 2026-05-27.",
       "evidencias": [
         "titulo",
         "editorial",
-        "formato_edicion",
-        "numero_paginas",
         "autores",
-        "idioma"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, formato que protege mejor un volumen de 624 páginas y luce los cantos tintados de esta edición. Es la única opción entre los formatos disponibles, más orientada a conservar y regalar que a llevar encima a diario.",
+      "texto": "Jasmine Mas firma en Crossbooks una edición de 624 páginas en tapa dura con cantos tintados, fechada el 2026-05-27. Villanos 2. Los lazos de Hércules: Edición con cantos tintados (Ficción) está en castellano y es la única presentación registrada. No constan Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el corazón del monstruo: Edición con cantos tintados (Ficción) comparte cantos tintados y sello de ficción en el título. Villanos 2. Los lazos de Hércules: Edición con cantos tintados (Ficción) se diferencia por Hércules y por ser el n.º 2 según el título.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408324461"
       ]
     }
   ],

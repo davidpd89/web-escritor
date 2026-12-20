@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fantasía paranormal juvenil y romance se cruzan en una historia de solo 110 páginas. Quien busque una novela adulta extensa o sin componente romántico tendrá una experiencia distinta.",
+      "texto": "Sombras sobre el vaticano se presenta como novela juvenil de fantasía paranormal de Alexia Gordo Ruano. Su extensión de 110 páginas la sitúa como lectura breve dentro de ese registro juvenil.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "110 páginas convierten Sombras sobre el vaticano: Novela juvenil de fantasía paranormal en una lectura breve para dos o tres ratos. La tapa blanda de Azur Editorial cabe en mochila o bolso y se presta con facilidad; quien prefiera leer en el móvil tendrá que contar con el ejemplar impreso.",
+      "texto": "110 páginas en tapa blanda forman la edición de Azur Grupo Editorial de Sombras sobre el vaticano: Novela juvenil de fantasía paranormal, de Alexia Gordo Ruano. Es un volumen breve en castellano, pensado como novela juvenil completa en ese único formato impreso.",
       "evidencias": [
         "numero_paginas",
-        "titulo",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "titulo",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Belle Morte 1 - Belle Morte: Fantasía, romance y vampiros (Wattpad), de Bella Higgin, comparte fantasía y romance juvenil. Sombras sobre el vaticano, en cambio, anuncia lo paranormal ligado al vaticano en su propio título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419085603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4372e5956df1f38d",
+  "fuente_hash": "c79295ffc4d58aad",
   "origen": "meta-web"
 }

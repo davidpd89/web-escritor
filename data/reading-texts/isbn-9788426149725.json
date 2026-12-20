@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lucía Rovira convierte la búsqueda de un lápiz amarillo en álbum ilustrado infantil de 40 páginas. Quien espere una biografía musical o una guía de arquitectura adulta cambiará de estantería.",
+      "texto": "¿Dónde está mi lápiz amarillo? pone la búsqueda de ese lápiz en el título del álbum ilustrado de Lucía Rovira. Editorial Juventud lo sitúa en infantil y en arte y diseño, con 40 páginas en castellano publicadas el 1 de marzo de 2026.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Juventud lo edita en tapa dura, práctica para compartirlo y dejarlo al alcance infantil. El recorrido breve facilita repetir la lectura y buscar detalles en las ilustraciones.",
+      "texto": "Editorial Juventud lo edita en tapa dura con 40 páginas. Esa tapa dura es el único formato disponible.",
       "evidencias": [
         "editorial",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Dónde está Taylor? (Álbumes ilustrados) comparte la pregunta de búsqueda en el título y el formato de álbum. Aquí lo buscado es un lápiz amarillo, según anuncia Lucía Rovira en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414064115"
       ]
     }
   ],

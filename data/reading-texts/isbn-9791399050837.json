@@ -4,32 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con adultos interesados en memoria, amor pasado y vida colectiva en una casa. Quien busque una historia de citas en presente encontrará un narrador que recuerda a un hombre mayor ya ausente.",
+      "texto": "Treinta años después de una relación con un hombre mayor, el narrador de Charlie Porter sostiene una prosa centrada en la memoria, el duelo y la vida urbana. Es una lectura para quienes buscan relatos íntimos sobre el amor y el paso del tiempo. Sus 278 páginas desarrollan un conflicto marcado por la pérdida y las transformaciones de la ciudad.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de recuerdo sobre una convivencia de hace treinta años. Charlie Porter cruza sexo, amor, amistad, sida, ciudad, arte y memoria.",
+      "texto": "El número 1 de Nova Scotia House articula una ficción de tono confesional donde conviven el recuerdo afectivo y la presión de las ciudades sobre sus habitantes. Charlie Porter sitúa el sida, el arte y la memoria como ejes de una novela breve de 278 páginas.",
       "evidencias": [
+        "titulo",
         "autores",
+        "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo hay tapa blanda, con 278 páginas, en la edición de Los Tres Editores en castellano. Es un volumen para llevar en el bolso, leer en trayectos y prestar después sin el peso de una tapa dura. No hay Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Editado por Los Tres Editores en castellano, el volumen ofrece 278 páginas en tapa blanda con fecha del 26 de octubre de 2026. Solo figura Tapa blanda entre los formatos disponibles para este título.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma"
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Cómo pasa el tiempo: Seis amigos. Cinco fiestas. Veinte años. (CONTEMPORÁNEA), de Grant Ginder, coincide en mirar hacia atrás con el peso de los años, pero Nova Scotia House concentra el foco en una casa y una pareja. Respecto a El día menos pensado (Autores Españoles e Iberoamericanos), de Mónica Carrillo, aborda el pasado desde una memoria atravesada por el sida y la expulsión urbana.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387595708",
+        "isbn-9788408328308"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1a7405780a78946",
-  "origen": "meta-web"
+  "fuente_hash": "e7963c68d0d397bc",
+  "origen": "gemini-web"
 }

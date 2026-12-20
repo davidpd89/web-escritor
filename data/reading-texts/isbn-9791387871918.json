@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que siguen a la Doctora Kay Scarpetta de Patricia Cornwell. El título lo identifica como el n.º 4, así que quien prefiera empezar una serie por el principio o evitar el terror debe tenerlo en cuenta.",
+      "texto": "El título lo identifica como el n.º 4 de la serie de Doctora Kay Scarpetta firmada por Patricia Cornwell. Responde a quienes buscan un título de ficción en castellano vinculado al misterio y al terror desde 2026-03-26.",
       "evidencias": [
         "titulo",
         "autores",
+        "idioma",
         "categorias",
-        "sinopsis_editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cruel y extraño (Doctora Kay Scarpetta 4) (Best Seller | Ficción), de Patricia Cornwell, se ofrece en tapa blanda en la edición de Penguin Bolsillo, en castellano y en libro de bolsillo, con fecha de publicación 2026-03-26. Sus 384 páginas en papel permiten marcar el punto de lectura, prestarlo y guardarlo junto a otros títulos de la Doctora Kay Scarpetta. Entre los formatos disponibles no figura Kindle, así que para leerlo en el transporte o fuera de casa hay que llevar el ejemplar físico.",
+      "texto": "Tapa blanda es el único formato recogido para esta entrega de 384 páginas de Penguin Bolsillo. La ficha lo identifica como Libro de bolsillo · Penguin Bolsillo con ISBN 9791387871918.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
         "editorial",
         "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La granja de cuerpos (Doctora Kay Scarpetta 5) (Best Seller | Ficción), de Patricia Cornwell continúa la numeración justo después de este título dentro del mismo catálogo. En cambio, La marca de la sangre (Doctora Kay Scarpetta 22) (Best Seller | Ficción), de Patricia Cornwell se sitúa en el tramo avanzado de la serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388147586",
+        "isbn-9791388147159"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ae582b56b95d3663",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

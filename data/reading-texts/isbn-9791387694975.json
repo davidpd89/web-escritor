@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan Pro sitúa Pensar la utopía en el cruce entre historia, ensayo y reflexión política, pensado para lectores con interés en ideas y procesos sociales. No resulta adecuado para quien busque entretenimiento rápido o relato de ficción. Sus 270 páginas sostienen un recorrido denso.",
+      "texto": "Juan Pro pone la utopía en el centro de Pensar la utopía, publicado por Sílex Ediciones. La editorial lo incluye en historia, de modo que el concepto se aborda desde esa adscripción y no desde la ficción.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el formato en el que llega Pensar la utopía de la mano de Sílex Ediciones. Con 270 páginas, se adapta bien a la lectura de mesa y a la anotación en papel, sin versión electrónica ni sonora.",
+      "texto": "Sílex Ediciones publica a Juan Pro en castellano el 29 de abril de 2026, en tapa blanda de 270 páginas, ISBN 9791387694975. Pensar la utopía registra únicamente tapa blanda. La única vía registrada es ese volumen impreso de 270 páginas.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "isbn13",
+        "titulo",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pensar España: presente, pasado y futuro, de María Alférez, Eduardo Fernández, Óscar Elía, comparte el verbo pensar aplicado a España. Pensar la utopía, de Juan Pro, lo aplica a la utopía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370475581"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "551728c602bb8608",
-  "origen": "gemini-web"
+  "fuente_hash": "94ccf3c77a25a54a",
+  "origen": "meta-web"
 }

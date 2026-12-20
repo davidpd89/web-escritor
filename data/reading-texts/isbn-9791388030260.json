@@ -4,41 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan a Ben Lerwill y libros de infantil en formato corto. No encaja con quien quiere novela extensa o ensayo, porque ¡No te asustes, solo soy un dinosaurio! (Miau) tiene 40 páginas y está pensado para lectura compartida.",
+      "texto": "Un dinosaurio que pide no asustarse da título al álbum infantil de Ben Lerwill en Miau. Ediciones Jaguar lo fecha el 2026-11-09. Sus 40 páginas lo dejan en lectura breve para niños, en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, ¡No te asustes, solo soy un dinosaurio! (Miau) ofrece 40 páginas resistentes al uso repetido y a manos pequeñas. Al ser el único formato disponible, resulta estable para biblioteca y regalo.",
+      "texto": "Ediciones Jaguar publica ¡No te asustes, solo soy un dinosaurio! (Miau) en tapa dura y Kindle. El álbum impreso tiene 40 páginas.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La vuelta al mundo en 80 árboles (Fuera de Colección), de Ben Lerwill, comparte autor y enfoque infantil, pero este se centra en dinosaurios y no en árboles del mundo. Con Los animales cuentan: 50 seres extraordinarios que hicieron historia (CONOCIMIENTO), de Ben Lerwill, coincide en autor y en formato breve, mientras aquel trata animales con relevancia histórica y no un personaje que habla.",
+      "texto": "El perro más grande, de Ben Lerwill, pone el acento en el tamaño de un perro. ¡No te asustes, solo soy un dinosaurio! (Miau), también de Ben Lerwill, pone el acento en calmar el susto ante un dinosaurio. Ambos parten de un animal, pero uno subraya tamaño y el otro, la reacción de miedo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788411206457",
-        "isbn-9788413184005"
+        "isbn-9788414065914"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ddbcc38124e3d06",
+  "fuente_hash": "939b392ad09703cd",
   "origen": "meta-web"
 }

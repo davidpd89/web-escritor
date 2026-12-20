@@ -1,40 +1,42 @@
 {
   "id": "isbn-9791370385989",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la estrategia electoral y los métodos de análisis político. Su planteamiento metodológico responde a intereses profesionales o formativos, más que a la búsqueda de una lectura de ficción.",
+      "texto": "El método de las cuatro posiciones que deciden una elección articula Ganar antes de empezar: El método de las cuatro posiciones que deciden una elección (Plural -México-), firmado por Cristhian Aldair Mercado Rivera y Dave Alexander López Mejía. Orienta a quienes buscan un marco aplicado sobre procesos electorales, con un cruce entre economía, estrategia y política.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 368 páginas en castellano. La encuadernación flexible facilita su transporte y permite utilizar el ejemplar físico como material de estudio, con anotaciones y marcas de consulta.",
+      "texto": "Tirant Humanidades ofrece 368 páginas en tapa blanda, con publicación el 2026-10-21 en castellano, y suma la opción Kindle entre los formatos disponibles. Elegir Kindle aporta lectura digital del mismo título, mientras que la tapa blanda fija la edición impresa de 368 páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por la planificación electoral con Estrategia Política: Secretos de la Formulación, Estrategia Y Marketing Político 2a Ed. / Political Strategy: Strategic Planning and Political Marketing 2nd Edition. Mientras este último aborda también el marketing político, el libro de Cristhian Aldair Mercado Rivera y Dave Alexander López Mejía centra su propuesta en las posiciones que intervienen en una elección.",
+      "texto": "Frente a Estrategia Política: Secretos de la Formulación, Estrategia Y Marketing Político 2a Ed. / Political Strategy: Strategic Planning and Political Marketing 2nd Edition, de Julio Ligorría Carballido, prioriza un esquema de cuatro posiciones aplicado a contiendas electorales. Con GEOECONOMÍA ESTRATÉGICA: 65 casos de estudio transformadores del orden mundial (Libros profesionales de empresa), de José Luis Moreno Casas, se separa del repertorio de casos internacionales para centrarse en la dinámica de una elección.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786076393130"
+        "isbn-9786076393130",
+        "isbn-9788411922326"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb1fe6794be7e84f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3c76bf76e49d3d79",
+  "origen": "gemini-web"
 }

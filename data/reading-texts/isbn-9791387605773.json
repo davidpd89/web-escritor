@@ -4,37 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía y estudiosos que desean reunir la producción de Arthur Rimbaud en un solo volumen bilingüe. No resulta la opción más manejable para quien busque una lectura breve de viaje o un solo poema suelto.",
+      "texto": "Obra reunida de Arthur Rimbaud, en edición bilingüe de Miguel Casado, suma 608 páginas en Galaxia Gutenberg. Quien busque poesía de Rimbaud reunida y bilingüe, frente a un título suelto, tiene aquí ese alcance. Se publica en tapa dura.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Presenta la obra reunida en edición bilingüe de Miguel Casado, publicada por Galaxia Gutenberg en tapa dura con 608 páginas. El volumen salió con fecha editorial del 13 de mayo de 2026 en castellano.",
+      "texto": "Miguel Casado firma la edición bilingüe de Obra reunida, dentro de POESÍA, para Galaxia Gutenberg. Son 608 páginas en tapa dura y en castellano, con fecha editorial 2026-05-13. El rasgo distintivo es reunir la obra de Arthur Rimbaud en formato bilingüe.",
       "evidencias": [
         "titulo",
         "editorial",
-        "formato_edicion",
         "numero_paginas",
+        "sinopsis_editorial",
         "fecha_publicacion",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo cuenta con versión en tapa dura, un acabado resistente que protege sus 608 páginas frente al uso continuado y resulta adecuado para biblioteca personal o regalo. Por su extensión y encuadernación, se disfruta mejor en casa sobre una mesa o escritorio.",
+      "texto": "Galaxia Gutenberg limita Obra reunida a tapa dura de 608 páginas, en la edición bilingüe de Miguel Casado. No figuran tapa blanda, Kindle ni audiolibro entre los formatos disponibles. Quien quiera a Arthur Rimbaud reunido compra, por tanto, ese volumen único.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una estación en el infierno: Traducción, prólogo y notas de Pedro Gandía: 60 se concentra en un solo título de Arthur Rimbaud con Pedro Gandía. Obra reunida: Edición bilingüe de Miguel Casado (POESÍA) abarca en cambio obra reunida en edición bilingüe.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388327353"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d21e941befb60c9a",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

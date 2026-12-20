@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien lee relatos y narrativa contemporánea en libros breves, de 130 páginas, y prefiere textos que se pueden cerrar en una sesión. Quien prefiera una novela larga o una trama única y extensa encontrará aquí una propuesta distinta de Ovidio Parades, Frances Farmer no murió en Seattle: 74 (Tierras de la Nieve Roja).",
+      "texto": "Ovidio Parades reúne relatos en Frances Farmer no murió en Seattle: 74 (Tierras de la Nieve Roja). El nombre de Frances Farmer y Seattle marcan desde el título el referente de la colección de textos.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas",
         "autores",
-        "titulo"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, en la edición de Tres Hermanas. Su extensión de 130 páginas hace cómodo llevar Frances Farmer no murió en Seattle: 74 (Tierras de la Nieve Roja) en un bolso y leerlo en ratos sueltos, sin el peso de un volumen largo.",
+      "texto": "Frances Farmer no murió en Seattle: 74 (Tierras de la Nieve Roja), de Ovidio Parades, se publica en tapa blanda de Tres Hermanas. Son 130 páginas de relatos en castellano, sin edición en Kindle entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "editorial",
         "numero_paginas",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Flow: 71 (Tierras de la Nieve Roja), de Lola Vivas, comparte colección con Frances Farmer no murió en Seattle: 74 (Tierras de la Nieve Roja). La diferencia está en la autoría y en que este título se ancla en un nombre propio y en Seattle.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419243652"
       ]
     }
   ],

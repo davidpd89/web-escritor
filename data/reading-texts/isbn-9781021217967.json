@@ -4,20 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de los ensayos y de la prosa de Alas Leopoldo. No encaja con quien busque una novela o un relato de ficción, porque Mezclilla, de Alas Leopoldo, se presenta como ensayo con 404 páginas.",
+      "texto": "Mezclilla, de Alas Leopoldo, suma 404 páginas y se clasifica en Ensayo. La edición en castellano de Legare Street Press lo sitúa en lectura adulta de ensayo, con el título breve Mezclilla como única indicación temática.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 404 páginas. Esa presentación conviene para una lectura por partes en casa y para subrayar ideas. No hay en esta ficha otra presentación entre la que elegir.",
+      "texto": "Mezclilla, de Alas Leopoldo, se clasifica en Ensayo y ocupa 404 páginas en tapa blanda. La edición consignada es Tapa blanda · Legare Street Press, en castellano, con fecha de publicación 2023-07-18. Entre los formatos disponibles solo figura tapa blanda, sin Kindle ni audiolibro para este volumen de 404 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ars-verba, de José María Vargas Vila, comparte con Mezclilla la brevedad del título y el terreno ensayístico. Cambia la autoría, de Alas Leopoldo a José María Vargas Vila, y también la palabra que encabeza cada volumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021255334"
       ]
     }
   ],

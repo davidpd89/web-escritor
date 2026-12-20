@@ -4,36 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Su público son los niños pequeños que muestran interés por los piratas y las familias que buscan lecturas infantiles para llevar consigo. Por su extensión de 10 páginas, se diferencia de las novelas de aventuras destinadas a lectores autónomos.",
+      "texto": "Piratas protagonizan este volumen de Libros para llevar de Susaeta Ediciones, en 10 páginas de cartón. Quien busca piratas para un lector infantil sin un relato largo encuentra ese tema acotado.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El libro permite organizar momentos breves de lectura compartida durante las salidas familiares. Su temática pirata también puede servir como punto de partida para conversaciones y juegos de imaginación entre adultos y niños.",
+      "texto": "Piratas se miran página a página en este Libros para llevar de 10 páginas de cartón. Cada vuelta mantiene el tema pirata que nombra el título, sin cambiar a la granja ni a la selva. El adulto puede nombrar a los piratas y dejar que el niño los señale antes de seguir.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición combina tapa dura con 10 páginas de cartón. Esta construcción facilita el manejo directo por parte del niño y protege las páginas frente al desgaste asociado al transporte frecuente.",
+      "texto": "Susaeta - Piratas (Libros para llevar) sale en libro de cartón en tapa dura, con 10 páginas y fecha 2026-09-09. Susaeta Ediciones lo ofrece solo como objeto impreso de Libros para llevar. No figuran Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - Mundo mágico (Libros para llevar) comparte colección, pero su mundo es mágico y no pirata. Susaeta - Piratas (Libros para llevar) se diferencia de Susaeta - La granja (Libros para llevar) por cambiar la granja por piratas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370341244",
+        "isbn-9791370341268"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "90ae349d1a72a612",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

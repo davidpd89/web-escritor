@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores interesados en desarrollo personal y psicología aplicada a los vínculos familiares; no encaja con quien busca ficción o un tratado académico. Takaaki Kawashiwa reúne 224 páginas en castellano bajo el sello Bruguera.",
+      "texto": "Takaaki Kawashiwa presenta un método japonés para superar heridas familiares y recuperar la vida. Quien busca comprender el impacto de su historia y liberarse del resentimiento mediante aceptación y autonomía tiene aquí esa guía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Bruguera ofrece Sobrevivir a padres tóxicos, de Takaaki Kawashiwa, en tapa blanda de 224 páginas y en Kindle. Ambas versiones en castellano, con fecha 2027-01-28, contienen la guía del método japonés para superar las heridas familiares.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece únicamente en tapa blanda, con 224 páginas de extensión media fáciles de consultar por capítulos. Es una opción directa para lectura en casa o para regalar sin versión Kindle ni audiolibro.",
+      "modulo": "lecturas_afines",
+      "texto": "¿Mi mamá tuvo la culpa? / Was It My Mom's Fault?, de Ana María Hoyos V., pone el foco en la madre, mientras Sobrevivir a padres tóxicos habla de padres y método japonés. Anatomía de una relación tóxica: Como reconocerla, salir de ella y recuperar tu vida, de David C, amplía lo tóxico a la relación en general.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409923595",
+        "isbn-9786287640597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7df82f3aa887f104",
-  "origen": "gemini-web"
+  "fuente_hash": "a0ce5a3a3b472b3f",
+  "origen": "meta-web"
 }

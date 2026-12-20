@@ -1,29 +1,50 @@
 {
   "id": "isbn-9788419751140",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Economía y empresa y Política y actualidad que quieren entender el mercado de la vivienda en España desde causas económicas y consecuencias sociales. No encaja con quien busca novela o guía práctica inmediata, porque Desajustes en el mercado de la vivienda en España: Causas económicas y consecuencias sociales (Monografías) es un estudio de 344 páginas de Carlos Albert Pérez, Eva Benages Candau y Ángel García Jiménez.",
+      "texto": "Carlos Albert Pérez, Eva Benages Candau y Ángel García Jiménez firman Desajustes en el mercado de la vivienda en España. Quien busca causas económicas y consecuencias sociales de ese mercado tiene aquí ambos planos.",
+      "evidencias": [
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Causas económicas y consecuencias sociales estructuran el estudio sobre la vivienda en España. La colección Monografías acoge el trabajo de Fundación Banco Bilbao Vizcaya Argentaria.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 344 páginas de Desajustes en el mercado de la vivienda en España: Causas económicas y consecuencias sociales (Monografías) se manejan bien para consulta con marcadores y notas al margen. Al estar solo en Tapa blanda, es la opción para subrayar y volver atrás sin depender de pantalla.",
+      "texto": "Desajustes en el mercado de la vivienda en España suma 344 páginas en tapa blanda de Fundación Banco Bilbao Vizcaya Argentaria, dentro de Monografías. Carlos Albert Pérez, Eva Benages Candau y Ángel García Jiménez firman una edición en castellano fechada el 2026-09-21, sin Kindle entre los formatos disponibles.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sostenibilidad y responsabilidad social de la empresa: Situación y desafíos para la implantación de políticas ESG en empresas no cotizadas (Monografías) comparte colección Monografías, pero trata políticas ESG. El libro de la vivienda se centra en España y en sus consecuencias sociales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419751157"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4289aab7a0511369",
+  "fuente_hash": "00153e636b7ed8c0",
   "origen": "meta-web"
 }

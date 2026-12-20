@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee historia del jacobinismo a través de unas memorias firmadas por Barruel. Tiene 386 páginas; quien prefiera ficción o una síntesis breve no encontrará ese planteamiento.",
+      "texto": "Jacobinismo es el asunto de Memorias Para Servir A La Historia Del Jacobinismo... de Barruel. Quien estudia ese fenómeno desde unas memorias orientadas a su historia encuentra el propósito declarado en el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es la tapa blanda de Legare Street Press, en castellano, con 386 páginas de Memorias Para Servir A La Historia Del Jacobinismo... de Barruel. Ese grosor permite leer por sesiones, consultar pasajes y marcar referencias sin el peso de una cubierta rígida. Conviene apoyarlo al leer y guardarlo en vertical con cuidado, porque la cubierta flexible sufre si se abre del todo a menudo.",
+      "texto": "386 páginas reúne Memorias Para Servir A La Historia Del Jacobinismo... de Barruel. Legare Street Press lo publicó el 2023-07-18 con ISBN 9781021231208, en castellano. Su formato catalogado es Tapa blanda y no figuran Kindle ni audiolibro entre las opciones.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
         "numero_paginas",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Memorias Para Servir A La Historia Del Jacobinismo, Volumes 2-3, de Augustin Barruel, continúa el mismo proyecto y marca Volumes 2-3. Memorias Para Servir A La Historia Del Jacobinismo... de Barruel no lleva esa numeración en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021301819"
       ]
     }
   ],

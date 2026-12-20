@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de la poesía y de las lecturas breves, porque Resonancia del pájaro, de Luis Baeza Andreu, tiene 84 páginas. Quien busque una novela con argumento continuado o personajes que se desarrollan capítulo a capítulo no encontrará ese tipo de libro aquí.",
+      "texto": "Resonancia del pájaro, de Luis Baeza Andreu, pertenece a la poesía y sitúa una imagen vinculada al sonido y a las aves en su título. La asociación entre resonancia y pájaro define el motivo anunciado para esta obra de Maclein y Parker.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para un libro de 84 páginas que se puede leer en una sola sesión. También resulta cómodo para releer poemas sueltos y llevarlo en el bolso o en la mochila.",
+      "texto": "Maclein y Parker edita Resonancia del pájaro en tapa blanda, con 84 páginas en castellano. El volumen de Luis Baeza Andreu lleva fecha del 22 de octubre de 2026 y presenta una extensión breve dentro de la poesía.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Así procede el pájaro (El pájaro solitario), de Juan Antonio Bernier, comparte con Resonancia del pájaro, de Luis Baeza Andreu, la figura del pájaro como elemento central del título. Juan Antonio Bernier destaca su manera de actuar mediante el verbo proceder, mientras que Luis Baeza Andreu lo relaciona con la resonancia y, por tanto, con una dimensión sonora.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388054037"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9cc493696a7e42a8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

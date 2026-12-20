@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Desarrollo personal que buscan cuentos, paradojas y guiños de la conciencia en formato breve. No encaja con quien quiere novela romántica o manual técnico, por estar incluido en autoayuda y psicología según la editorial.",
+      "texto": "Un sapo que habla a una princesa da título a los cuentos, paradojas y guiños de la conciencia de Brontis Jodorowsky. Con 224 páginas y clasificación en Desarrollo personal, la lectura avanza por piezas breves señaladas en el subtítulo, no como un manual continuo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 224 páginas se llevan fácil en bolso y permiten subrayar y volver a relatos cortos. Al estar solo en Tapa blanda, esta edición de Ediciones la Llave sirve tanto para lectura en casa como fuera.",
+      "texto": "224 páginas en tapa blanda, en castellano y con fecha editorial 2026-10-15: así se presenta la edición de Ediciones la Llave. No figura Kindle ni audiolibro entre los formatos, por lo que Lo que el sapo le dijo a la princesa se lee en ese único volumen impreso.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "editorial",
-        "formato_edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El eneagrama de la transformación: Seres realizados, vidas trascendentes., de Claudio Naranjo, se centra en el eneagrama, frente a los cuentos y paradojas de Brontis Jodorowsky. Bienestar: Habitar el equilibrio, de Silvia Caselles Martínez, nombra el equilibrio como eje de su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419350541",
+        "isbn-9788409915750"
       ]
     }
   ],

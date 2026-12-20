@@ -1,27 +1,33 @@
 {
   "id": "isbn-9791370275679",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en proyectos que relacionan la inteligencia artificial con el big data. Sus 210 páginas ofrecen espacio para una lectura de estudio, mientras que quienes buscan exclusivamente una introducción general a la inteligencia artificial encontrarán un planteamiento temático más específico.",
+      "texto": "Yolanda López Benítez plantea en Proyecto de inteligencia artificial y big data un manual de 210 páginas editado por IC Editorial. Encaja con quien estudia o prepara contenidos formativos centrados en el diseño de proyectos de datos e inteligencia artificial.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 210 páginas en un volumen que puede utilizarse durante distintas sesiones de estudio. El soporte impreso permite incorporar notas propias, señalar conceptos técnicos y recuperar pasajes durante el trabajo con proyectos de inteligencia artificial y big data.",
+      "texto": "IC Editorial edita Proyecto de inteligencia artificial y big data exclusivamente en tapa blanda, con 210 páginas en castellano. La ficha no recoge variantes digitales ni alternativas de encuadernación para este ISBN.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Algoritmos de la inteligencia artificial. Ejemplo de modelos comparte autora y materia tecnológica, pero centra su título en los algoritmos y modelos frente al planteamiento de un proyecto. Inteligencia artificial aplicada a la empresa. IFCT163PO establece otra diferencia temática: la aplicación empresarial frente a la combinación de inteligencia artificial y big data.",
+      "texto": "Algoritmos de la inteligencia artificial. Ejemplo de modelos, de Yolanda López Benítez mantiene la misma autora y el ámbito técnico, pero se centra en ejemplos de modelos en lugar del planteamiento de proyecto. Inteligencia artificial aplicada a la empresa. IFCT163PO, de Yolanda López Benítez traslada el enfoque hacia entornos empresariales.",
       "evidencias": [
         "titulo",
         "autores",
@@ -35,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aaa2c5f853471c48",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1c37f05eccd974c3",
+  "origen": "gemini-web"
 }

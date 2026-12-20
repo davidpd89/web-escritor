@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pack - mutts pertenece al ámbito del cómic y el humor, por lo que encaja con lectores que prefieren la narración gráfica frente a la novela convencional. Patrick McDonnell firma este volumen de 320 páginas. Quien busque una narración exclusivamente en prosa o una obra centrada en el realismo dramático encontrará un planteamiento editorial diferente.",
+      "texto": "Humor y cómic y novela gráfica articulan Pack - mutts, recopilación firmada por Patrick McDonnell en castellano. Sus 320 páginas ofrecen un volumen denso para quienes disfrutan del chiste gráfico y la lectura secuencial prolongada. Encaja mejor con quien busca un bloque cerrado de viñetas que con quien prefiere entregas sueltas de corta extensión.",
       "evidencias": [
+        "categorias",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "idioma",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pack - mutts se presenta en tapa blanda, con 320 páginas y edición de Plan B Publicaciones. El formato físico permite recorrer el contenido gráfico directamente sobre papel y conservar el volumen como parte de una colección de cómics. Su extensión conviene tenerla en cuenta si se busca un libro para transportar habitualmente.",
+      "texto": "Tapa blanda · Plan B Publicaciones, S.l. edita Pack - mutts con 320 páginas y publicación fijada el 2026-10-01. El ISBN 9791388441196 solo contempla Tapa blanda en castellano dentro de este catálogo, sin versión en tapa dura ni soporte digital o de audio. Quien espere otro formato no lo encontrará aquí.",
       "evidencias": [
+        "edicion",
         "titulo",
         "numero_paginas",
+        "fecha_publicacion",
+        "isbn13",
         "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "InvestiGators 1 - Agentes con muchos dientes (Misterios y risas), de John Patrick Green, organiza el humor en una entrega numerada de aventura detectivesca, rasgo ausente en Pack - mutts. InvestiGators 2 - De cabeza al váter (Misterios y risas), también de John Patrick Green, mantiene esa progresión secuencial frente al recopilatorio de Patrick McDonnell.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410190139",
+        "isbn-9788410489455",
+        "isbn-9798890988461"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7a8c874972cfc0ad",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

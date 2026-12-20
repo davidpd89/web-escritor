@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788425921582",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere entender en castellano la crisis de la democracia representativa, el parlamentarismo y la democracia abierta desde el poder y política. No encaja con quien busca novela, porque Crisis de la democracia representativa: parlamentarismo y democracia abierta (Exedra) consta como ensayo de 150 páginas.",
+      "texto": "Ricardo García Macho examina el parlamentarismo y la democracia abierta en Crisis de la democracia representativa: parlamentarismo y democracia abierta (Exedra). Conviene a quien estudia instituciones políticas, derecho constitucional o el funcionamiento del poder representativo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda. Con 150 páginas es un volumen breve para subrayar y llevar a clase.",
+      "texto": "Centro de Estudios Politicos y Constitucionales reúne este volumen en 150 páginas en castellano con encuadernación en tapa blanda. No figuran alternativas digitales ni de audio en los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Consultoría Política. El marco jurídico de los procesos electorales en España (SIN COLECCION), de Miguel Ángel De Lucas Postigo coincide en el tratamiento jurídico-institucional, aunque aquí el eje es la tensión entre parlamentarismo y democracia abierta. Frente a Género y derechos humanos, de Andrés GARCÍA INDA, el debate se concentra en la arquitectura del sistema representativo.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494417979",
+        "isbn-9788484651178"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f061d44c7c8adbf",
-  "origen": "meta-web"
+  "fuente_hash": "10db276023ea1edc",
+  "origen": "gemini-web"
 }

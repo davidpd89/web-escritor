@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de relatos que buscan una lectura corta en castellano de Jana Franco. Sus 66 páginas permiten una sesión breve y entrar y salir sin hilo largo. No encaja con quien quiere novela extensa o desarrollo de trama prolongado.",
+      "texto": "Jana Franco publica Los ojos de antes en Editorial Letra Minúscula, dentro de relatos. Es un volumen breve de narrativa contemporánea y relatos, con la mirada de antes como imagen del título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Los ojos de antes ocupa poco por sus 66 páginas y sirve para prestar o llevar en bolso. En Kindle, se lee entero en el móvil y permite ajustar letra y buscar pasajes. Ambos son la misma edición de Editorial Letra Minúscula.",
+      "texto": "66 páginas tiene Los ojos de antes, de Jana Franco, en tapa blanda de Editorial Letra Minúscula. También está disponible en Kindle. Es un volumen breve de relatos, en castellano, con fecha indicada de 2026-10-06.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El corazón de cuarzo: Leyendas, rimas y ensayo, de Bella Roz, combina leyendas, rimas y ensayo. Jana Franco presenta Los ojos de antes como relatos, sin ese reparto entre formas. Además, Los ojos de antes suma 66 páginas, una extensión breve para un libro de relatos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410904583"
       ]
     }
   ],

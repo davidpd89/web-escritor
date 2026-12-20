@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ensayo de Ece Temelkuran encaja con lectores interesados en reflexionar sobre la pertenencia colectiva y la organización política de la sociedad contemporánea. Su enfoque filosófico se aleja de las preferencias de quienes buscan ficción o entretenimiento narrativo.",
+      "texto": "Ece Temelkuran plantea en La nación de los extraños: Un nuevo hogar para el siglo XXI (Argumentos) una reflexión sobre hogar y extraños. Se clasifica en ensayo, filosofía, poder y política, con 288 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer y anotar las 288 páginas del ensayo directamente sobre el papel. La edición Kindle facilita la consulta de pasajes mediante búsquedas y permite ajustar el tamaño de letra durante la lectura en dispositivos compatibles.",
+      "texto": "Editorial Anagrama lo publica en tapa blanda dentro de Argumentos, con 288 páginas. Consta además en Kindle y no en audiolibro.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Identitas ET communitas: Sobre los conceptos de Comunidad, Patria y Nación: 29 (Hespérides), de Eugenio Gil Borjabad, comparte los conceptos de comunidad y nación. La nación de los extraños: Un nuevo hogar para el siglo XXI (Argumentos) desplaza el acento hacia los extraños y un nuevo hogar.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419359872"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b82ff48a59b72745",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

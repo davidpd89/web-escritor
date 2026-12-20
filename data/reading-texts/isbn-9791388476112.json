@@ -1,45 +1,48 @@
 {
   "id": "isbn-9791388476112",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la serie Obra musica flor de espino: Vol XX + el country V de Flor de Espino y quiere un volumen centrado en el country. No encaja si busca novela o historia general de la música, porque la editorial lo incluye en arte y diseño.",
+      "texto": "Obra musica flor de espino: Vol XX + el country V se vincula con las publicaciones musicales de Flor de Espino dedicadas al country. El título lo identifica como el n.º XX del conjunto general y utiliza V para distinguir su entrega de country, permitiendo localizarla entre las obras numeradas de la autora.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 121 páginas dan más recorrido que los volúmenes breves y siguen siendo manejables para lectura por capítulos. Al estar solo en Tapa blanda, es la forma de tener el volumen físico editado por El Séptimo Cielo.",
+      "texto": "Sus 121 páginas se presentan en tapa blanda bajo el sello de El Séptimo Cielo. Obra musica flor de espino: Vol XX + el country V está publicada en castellano, lleva el ISBN 9791388476112 y tiene como fecha editorial 2026-10-01.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
         "titulo",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se alinea con Obra musical flor de espino: Vol. I + los crooners I y Obra musical flor de espino: Vol. II - los crooners II, de Flor de Espino, de la misma colección. Coinciden en autoría y estructura por volúmenes y estilos, y se diferencian en el estilo abordado: aquí el country V frente a los crooners.",
+      "texto": "Obra musical flor de espino: Vol. XXI + el country VI comparte con Obra musica flor de espino: Vol XX + el country V la referencia al country y la autoría de Flor de Espino. La primera utiliza XXI y country VI en su denominación, mientras que la segunda combina XX y country V, identificando publicaciones distintas dentro de la obra musical.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9791388200922",
-        "isbn-9791388200939",
-        "isbn-9791388200946",
-        "isbn-9791388200953",
-        "isbn-9791388476334"
+        "isbn-9791388476105",
+        "isbn-9791388476082",
+        "isbn-9791388476419",
+        "isbn-9791388476129",
+        "isbn-9791388476136"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60ca3d6c7ac7df8c",
-  "origen": "meta-web"
+  "fuente_hash": "b850e8c50dcf32e0",
+  "origen": "copilot-web"
 }

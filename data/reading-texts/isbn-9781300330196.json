@@ -1,41 +1,43 @@
 {
   "id": "isbn-9781300330196",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a recién casados que buscan un devocional cristiano, como indica el título de Hope Titaty. Quien no comparta ese marco religioso encontrará un libro muy específico, de 123 páginas.",
+      "texto": "Recién casados es el destinatario declarado en Amor en tres CUERDA: Devocional Cristiano para recién casados, de Hope Titaty. El carácter devocional cristiano queda fijado en el subtítulo, no como una guía matrimonial genérica.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Amor en tres CUERDA: Devocional Cristiano para recién casados solo se ofrece en tapa blanda, en la edición de Lulu.com en castellano. Sus 123 páginas permiten leerlo en pareja en sesiones breves, dejarlo a mano en casa y marcar los días ya leídos. No consta en Kindle ni en audiolibro para llevarlo en el móvil.",
+      "texto": "Lulu.com publica Amor en tres CUERDA: Devocional Cristiano para recién casados, de Hope Titaty, en tapa blanda. El devocional suma 123 páginas en castellano y lleva fecha 2025-09-23. Entre los formatos disponibles figura únicamente esa tapa blanda.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, de Clara Duarte, también devocional. La diferencia es el destinatario: aquí son recién casados.",
+      "texto": "Casados y Felices: Guía de psicología y espiritualidad para las relaciones de pareja, de John Yzaguirre y Claire Frazier-Yzaguirre, también mira a la pareja, pero se presenta como guía de psicología y espiritualidad. Aquí Hope Titaty lo formula como devocional cristiano para recién casados.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798190512571"
+        "isbn-9781565485587"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b9f5b795db275ff3",
+  "fuente_hash": "b7659d18844ba550",
   "origen": "meta-web"
 }

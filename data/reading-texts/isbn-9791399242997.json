@@ -4,33 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que prefieren la narrativa contemporánea en forma de novela corta. Sus 108 páginas ofrecen una alternativa a quienes desean abordar una obra de ficción de extensión reducida en lugar de una novela de largo recorrido.",
+      "texto": "Roberto Vivero obtuvo con esta novela corta el III Premio de Novela Corta Fundación MonteLeón. Su interés añadido está en comparar esta versión con Seducciones, nombre con el que salió en 2014.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Pertenece a la narrativa contemporánea y adopta la extensión propia de una novela corta. La obra tuvo una versión publicada en 2014 con el título Seducciones, cuyo contenido presentaba modificaciones en dos pasajes.",
+      "texto": "Violaciones retoma el texto publicado en 2014 bajo el título Seducciones, modificado en dos pasajes. Esa doble identidad editorial define esta edición frente a una novela presentada por primera vez.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en tapa blanda y consta de 108 páginas. La combinación de una encuadernación flexible y una extensión breve facilita llevar la novela durante desplazamientos y completar su lectura en pocas sesiones.",
+      "texto": "Violaciones, de Roberto Vivero, ocupa 108 páginas en tapa blanda de Ápeiron Ediciones y en castellano. Su fecha editorial es 2026-10-27; frente a Seducciones, esta es la presentación actual recogida.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al final de las voces: XLV Premio de Novela Felipe Trigo (Fuera de colección) comparte el aval de un premio de novela, como Violaciones con el III Premio de Novela Corta Fundación MonteLeón. La diferencia visible está en la extensión breve y en el cambio desde Seducciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419132826"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7f8934a169a53756",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

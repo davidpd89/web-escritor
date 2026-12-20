@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El viento siempre sopló, de Manolo Carmona Gama, encaja con quien lee poesía en castellano y busca un libro de 192 páginas para leer por poemas. Quien busque narrativa con trama continua no encontrará aquí ese tipo de lectura.",
+      "texto": "Manolo Carmona Gama firma El viento siempre sopló, un libro de poesía en castellano publicado por Lulu.com. Sus 192 páginas lo sitúan como una lectura poética extensa, no como un cuadernillo breve de poemas sueltos.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para sus 192 páginas y para releer poemas sueltos. Funciona bien como ejemplar de mesilla y como regalo para quien lee poesía.",
+      "texto": "Lulu.com lo ofrece en tapa blanda, con 192 páginas en castellano. No figura Kindle ni audiolibro para El viento siempre sopló en esta edición.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 21 de Marzo, de Natalia Andreea Iurian, El viento siempre sopló se presenta con un título centrado en el viento y con 192 páginas. También puede ponerse junto a Algo más frágil: 238 (Otros títulos), de Teresa Garbí, aunque aquí el autor es Manolo Carmona Gama y la editorial es Lulu.com.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388519314",
+        "isbn-9791387939656"
       ]
     }
   ],

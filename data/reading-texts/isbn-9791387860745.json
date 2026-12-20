@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue debates sobre identidad nacional y política actual desde la historia y el ensayo. La nación sin autoestima: 7 (Sapientia Cordis), de Rafael Núñez Huesca, con 296 páginas, no encaja con quien busque ficción o manual técnico.",
+      "texto": "Ensayo de Rafael Núñez Huesca sobre historia y actualidad política, con 296 páginas. La nación sin autoestima: 7 (Sapientia Cordis) encaja con lectores interesados en el debate sobre la identidad colectiva y su trayectoria.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,20 +14,35 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, edición de CEU Ediciones en castellano, con 296 páginas. La nación sin autoestima: 7 (Sapientia Cordis), de Rafael Núñez Huesca, es un volumen de historia y ensayo que permite tanto lectura seguida como consulta por capítulos. En papel resulta fácil de transportar, subrayar y anotar al margen.",
+      "texto": "De 296 páginas en tapa blanda es la única edición registrada para La nación sin autoestima: 7 (Sapientia Cordis), sin alternativa en e-book ni audiolibro. CEU Ediciones publica este ejemplar en castellano, identificado como el número 7 de Sapientia Cordis, con fecha 2026-10-28. La ficha recoge una encuadernación de tapa blanda bajo el ISBN 9791387860745.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "idioma",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuba no existe: Historia crítica de la Revolución (ENSAYO), de José Antonio García Simón, comparte el cruce entre revisión histórica y ensayo, mientras que Caciquismo, cuestión social y regeneracionismo: Escritos políticos y sociales, 1903-1926: 11 (Cuadernos Insulanos), de Pedro Pérez Díaz, acota un periodo concreto. Frente a ambos, el libro de Rafael Núñez Huesca lleva el número 7 dentro de Sapientia Cordis.",
+      "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399234633",
+        "isbn-9791399182019"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a4f1ed446cb4db09",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

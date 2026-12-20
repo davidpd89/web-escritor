@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Asturias concejo a concejo Langreo: 34 de Enrique Mencía encaja con quien investiga o visita Langreo y necesita datos locales ordenados por concejo. Con 354 páginas y encuadre en Historia, no encaja con quien busca una novela o una guía rápida de un vistazo.",
+      "texto": "Langreo es el concejo que Enrique Mencía trata en Asturias concejo a concejo Langreo: 34. Quien busca historia o referencia sobre Langreo dentro de esa serie numerada tiene aquí su entrega.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda. Las 354 páginas de Asturias concejo a concejo Langreo: 34 se consultan bien en papel para ir marcando apartados y llevar de ruta.",
+      "texto": "Asturias concejo a concejo Langreo: 34, de Enrique Mencía, consta en tapa blanda. Real Instituto de Estudios Asturianos publica 354 páginas en castellano sobre Langreo. Al no constar otro formato, esa entrega numerada se lee en papel.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atlas Masónico Universal: Una cartografía histórica y simbólica: 4 (LIBROS PRÁCTICOS), de Ignacio Méndez-Trelles Díaz, también forma parte de una serie numerada. Asturias concejo a concejo Langreo: 34 se diferencia por centrarse en un concejo, Langreo.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388300356"
       ]
     }
   ],

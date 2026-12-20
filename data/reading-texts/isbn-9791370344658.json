@@ -4,49 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con el público infantil que busca una propuesta manual vinculada a maquinaria y construcción, firmada por Equipo Susaeta. Quien busque una novela larga o una lectura pensada para adultos no encontrará aquí lo que pide.",
+      "texto": "Construye una excavadora se dirige a público infantil interesado en máquinas y montaje. Equipo Susaeta lo incluye en Construye en 3D y lo presenta como libro de cartón. Las 12 páginas mantienen breve el soporte mientras la excavadora concentra la actividad.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Construye una excavadora (Construye en 3D) se plantea como un libro de cartón de 12 páginas orientado al montaje tridimensional. Funciona como material de mesa para trabajar el título de Equipo Susaeta de forma física.",
+      "texto": "La excavadora se construye en 3D, como anuncia la colección de Equipo Susaeta. Susaeta Ediciones acompaña ese montaje con un libro de cartón de 12 páginas. El objeto final es la excavadora citada en el título.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "edicion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura disponible en Tapa dura, con una edición en libro de cartón de Susaeta Ediciones y 12 páginas. Ese soporte rígido resulta más práctico para manipular en casa o regalar que una lectura digital.",
+      "texto": "12 páginas en libro de cartón, registradas como tapa dura, componen la edición de Susaeta Ediciones. Equipo Susaeta firma Construye una excavadora dentro de Construye en 3D. La fecha editorial registrada es 2026-06-10.",
       "evidencias": [
-        "formatos_disponibles",
+        "numero_paginas",
         "edicion",
+        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y montaje en 3D con Construye un robot (Construye en 3D), de Equipo Susaeta, aunque cambia el vehículo por un robot. Frente a Recorta y construye Notre Dame, de Equipo Susaeta, aquí el foco está en una máquina en lugar de un monumento.",
+      "texto": "Construye un robot (Construye en 3D) comparte colección y autor, Equipo Susaeta, pero el objeto es un robot. Insectos (Construye en 3D) mantiene la construcción y cambia la excavadora por insectos.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791370344641",
-        "isbn-9791370342340"
+        "isbn-9791370344634"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0c9ecfa7e775af48",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

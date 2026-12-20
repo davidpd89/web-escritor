@@ -4,18 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que buscan un relato en primera persona vinculado al arte y al debate público. No encaja con quien prefiera ficción o una biografía política tradicional de un personaje histórico.",
+      "texto": "Penny Jay pone su nombre a Puta gorda feminazi, un volumen de 320 páginas publicado por Montena el 2023-05-25. El título directo y esa extensión son los datos que definen su lectura juvenil y memorialística.",
       "evidencias": [
+        "autores",
         "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda son 320 páginas manejables para leer y subrayar en papel. En Kindle, ese mismo volumen se lleva en el móvil y se retoma sin cargar el ejemplar.",
+      "texto": "320 páginas de Penny Jay se recogen en tapa blanda y en Kindle en la edición de Montena de 2023-05-25. Puta gorda feminazi queda así entre el impreso en castellano y la edición Kindle.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sueño con tsunamis: Crónicas desde el abismo, de Joaquín Sánchez Mariño, anuncia crónicas desde un lugar extremo en su propio título. Puta gorda feminazi, de Penny Jay, también se presenta con un título directo y en primera línea, aunque su firma y su enunciado apuntan a una voz distinta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399176414"
       ]
     }
   ],

@@ -1,28 +1,42 @@
 {
   "id": "isbn-9781506538556",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a investigadores, docentes universitarios y lectores interesados en la colaboración entre disciplinas académicas. Su orientación hacia la transferencia de conocimiento y la sostenibilidad lo aleja de las lecturas recreativas y de la divulgación general.",
+      "texto": "Lorena Espinosa Santos, José Víctor Rodríguez Galaviz y Miriam Silvia Vigil López abordan la transferencia de conocimiento multidisciplinario con enfoque sustentable. El subtítulo sitúa el trabajo colaborativo en cuerpos académicos e investigadores de Puebla.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 144 páginas en castellano. El soporte impreso permite incorporar anotaciones durante el estudio de los contenidos académicos y consultar nuevamente los pasajes relacionados con la investigación multidisciplinar.",
+      "texto": "144 páginas en tapa blanda reúnen el trabajo de Lorena Espinosa Santos, José Víctor Rodríguez Galaviz y Miriam Silvia Vigil López sobre Puebla. Palibrio lo publicó el 2021-09-08 en castellano y los formatos se quedan en ese impreso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "autores",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Planeación para el Desarrollo Municipal: (Manual), de Dr. Rafael Martínez Vela, se presenta expresamente como manual municipal. Transferencia De Conocimiento Multidisciplinario Con Enfoque Sustentable, en cambio, se centra en cuerpos académicos e investigadores de Puebla.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781506538631"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "05ad711bc42dd35d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9e71e46d7c9961b6",
+  "origen": "meta-web"
 }

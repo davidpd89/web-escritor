@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela de misterio con componente de aventuras, firmada por Nacho Carreras Ojea. No encaja con quien prefiera relatos breves o libros de no ficción, porque se trata de una novela de 336 páginas.",
+      "texto": "Nacho Carreras Ojea firma Nudos de sal (Novela) como novela de misterio y aventuras. Quien busca ficción con enigma y movimiento, sin serie indicada en el título, tiene aquí una obra autónoma.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 336 páginas resultan manejables para leer en casa o llevar en la mochila. En Kindle se lleva entero en el móvil y permite retomar la lectura sin cargar con el ejemplar físico.",
+      "texto": "336 páginas en tapa blanda componen Nudos de sal (Novela), de Nacho Carreras Ojea, en Roca Editorial. También hay Kindle para esta novela de misterio y aventuras. La tapa blanda es la única opción impresa disponible.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El enigma del retrato comparte la presencia de un enigma como motor, a juzgar por su título. Nudos de sal (Novela) añade el componente de aventuras que marca su clasificación editorial.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409953790"
       ]
     }
   ],

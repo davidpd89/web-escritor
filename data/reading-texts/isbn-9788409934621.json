@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con docentes, profesionales de la educación y lectores interesados en la realidad de las escuelas rurales españolas. Su enfoque se centra en el valor de la labor docente, por lo que responde a intereses distintos de los de quien busca una novela ambientada en el campo.",
+      "texto": "La escuela rural en la España rural articula el ensayo de Veronica Gonzalez del Olmo sobre la dignidad de enseñar. Resulta apropiado para quienes sigan debates educativos o el despoblamiento territorial desde una crónica breve.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 128 páginas, una extensión manejable para alternar su lectura con otras actividades. El soporte impreso permite subrayar pasajes y añadir anotaciones relacionadas con la práctica educativa.",
+      "texto": "Verónica González del Olmo edita este título en castellano con encuadernación en tapa blanda y 128 páginas. Su ficha reúne un solo formato impreso fechada el 2026-10-16, sin variantes digitales ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "formato_edicion",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Raíces y ramas de América Latina: 37 (Ensayo), de Miguel Laborde: Raíces y ramas de América Latina: 37 (Ensayo), de Miguel Laborde. coincide en la reflexión ensayística, pero se aleja por su marco geográfico y su numeración de serie. Respecto a Alta cultura descafeinada: Situacionismo low cost y otras escenas del arte en el cambio de siglo: 1257 (Varios Siglo XXI), de Alberto Santamaría: Alta cultura descafeinada: Situacionismo low cost y otras escenas del arte en el cambio de siglo: 1257 (Varios Siglo XXI), de Alberto Santamaría., cambia el escenario cultural hacia las escenas artísticas urbanas.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418657795",
+        "isbn-9788432319396"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "af5ec692b74447e6",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Cuántos animales caben en este libro?, de Natalia Yaskina, plantea animales para público infantil en 48 páginas. Quien busque un cuento juvenil o información zoológica extensa necesita otro libro.",
+      "texto": "Natalia Yaskina formula en el título la pregunta que organiza ¿Cuántos animales caben en este libro? La editorial lo incluye en infantil y la edición de Combel Editorial llega a 48 páginas, más que un libro de tela o un álbum de pocas páginas. El centro declarado son los animales y cuántos caben.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "48 páginas en tapa dura resisten mejor el uso repetido infantil y se apoyan bien para mirarlas en compañía. Combel Editorial ofrece solo ese formato.",
+      "texto": "48 páginas en tapa dura componen ¿Cuántos animales caben en este libro?, de Natalia Yaskina, en Combel Editorial. La edición en castellano tiene fecha editorial del 2 de febrero de 2026. Los formatos disponibles no añaden tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "categorias"
+        "idioma",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pirata Pepe y los animales une a un pirata llamado Pepe con animales. ¿Cuántos animales caben en este libro? convierte los animales en una pregunta de cantidad, sin pirata protagonista en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411209922"
       ]
     }
   ],

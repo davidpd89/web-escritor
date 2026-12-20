@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Urdimbre, de Jorge Merino Molinero, es una obra de poesía de 132 páginas. Por su género y extensión, se orienta a lectores adultos que buscan una lectura poética relativamente breve, no a quienes esperan una novela con desarrollo narrativo prolongado o un ensayo de carácter expositivo.",
+      "texto": "Urdimbre sitúa a Jorge Merino Molinero en poesía, con 132 páginas publicadas por Editorial Páramo. El título de una sola palabra no anuncia personaje ni argumento, así que la decisión pasa por leer un poemario breve. Su fecha de publicación es 2026-02-20.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Páramo presenta Urdimbre en tapa blanda, con 132 páginas en castellano. La encuadernación flexible y la extensión contenida permiten llevar el volumen para leerlo fuera de casa, guardarlo en una estantería o volver sobre sus páginas durante distintas sesiones de lectura.",
+      "texto": "132 páginas en tapa blanda forman Urdimbre, de Jorge Merino Molinero, en Editorial Páramo. La edición lleva fecha 2026-02-20 y el idioma es es. Solo figura tapa blanda entre los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la deriva (Eria), de Bartolomé Ferrando, se acerca por la brevedad de su título poético, aunque sugiere deriva frente a la urdimbre de Jorge Merino Molinero. Acaso el grito, de María Barceló Chico, pone el acento en el grito.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387753757",
+        "isbn-9791399121735"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7f88dce2c147101d",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de fantasía y romance que aceptan una novela larga de 512 páginas. Encaja menos con quien busque fantasía sin componente romántico, porque el romance forma parte de su clasificación.",
+      "texto": "Noche púrpura, de Keiz Noyers, pertenece a la fantasía romántica y combina elementos de aventura con romance. Su clasificación incluye fantasía, romantasy y romance, por lo que el componente sentimental forma parte de su identidad editorial. El título utiliza la noche como referencia principal.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Noche púrpura se conserva mejor como volumen de 512 páginas y funciona como objeto de regalo para quien lee fantasía y romance en papel. En Kindle se evita el peso de una novela larga y se lee con una mano en trayectos o en la cama. Quien lo vaya a releer o colocar en la estantería tiene motivo para la tapa dura; quien priorice comodidad, para el Kindle.",
+      "texto": "Noche púrpura ofrece tapa dura y Kindle. Gribaudo publica la edición física de 512 páginas en castellano, mientras que Kindle constituye la opción digital. El volumen de Keiz Noyers lleva el ISBN 9791399119770 en su presentación impresa.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El príncipe de la noche (El Rey de los Lobos 2) (edición especial limitada) (Éxitos) comparte con Noche púrpura la presencia de la noche como referencia del título. La obra de Lauren Palphreyman se identifica además como parte de El Rey de los Lobos, mientras que Noche púrpura aparece como una novela de fantasía romántica de Keiz Noyers. La primera destaca su pertenencia a una serie y su edición limitada; la segunda combina fantasía, aventuras y romance.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788401038587"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c19e79ecca5f1981",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

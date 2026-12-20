@@ -1,30 +1,42 @@
 {
   "id": "isbn-9791399092400",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta del estudio de imágenes sagradas y de la historia del arte en templos, con paciencia para consulta detallada. No encaja con quien busca ficción, devocionario o psicología contemporánea. Iconografía en las iglesias católicas de la habana, de Rafael Lago Sarichev, pide lector con tiempo para un volumen de 538 páginas y mirada atenta al detalle.",
+      "texto": "Iconografía en las iglesias católicas de la habana atiende a la iconografía de iglesias católicas concretas. Rafael Lago Sarichev desarrolla el tema en 538 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 538 páginas que obligan a lectura en mesa y con marcapáginas. Al ser un volumen extenso de Huron Azul en castellano, se consulta mejor abierto y con tiempo, no como lectura de bolsillo.",
+      "texto": "Huron Azul edita Iconografía en las iglesias católicas de la habana en tapa blanda. El volumen alcanza 538 páginas en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuerpo y Alma del Templo de la Sagrada Familia se concentra en un único templo, mientras que este libro recorre iglesias católicas de la habana. Educar la mirada ante lo sagrado: Historia, arte y experiencia en torno a la Catedral de Murcia también acota su foco a la Catedral de Murcia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399311549",
+        "isbn-9791370476014"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28b31c890f21d2f7",
+  "fuente_hash": "01d77822c3d98b33",
   "origen": "meta-web"
 }

@@ -4,21 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de la narrativa contemporánea con romance y de historias ambientadas en torno a una editorial. No encaja con quien busque una novela sin trama amorosa ni con quien prefiera relatos breves.",
+      "texto": "Mónica Gutiérrez sitúa La editorial del señor Bennet entre romance y narrativa contemporánea para público adulto. Penguin Bolsillo lo incluye en Best Seller | Ficción, con 384 páginas. Salió en castellano el 16 de abril de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "sinopsis_editorial",
+        "editorial",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 384 páginas se llevan con comodidad y sirven para una lectura seguida en casa o fuera. En Kindle, el mismo texto se lleva entero en el móvil sin cargar con el volumen en papel.",
+      "texto": "Penguin Bolsillo lo edita en libro de bolsillo, recogido como tapa blanda, y también consta en Kindle. La editorial del señor Bennet (Best Seller | Ficción), de Mónica Gutiérrez, suma 384 páginas. No figura audiolibro en la lista de formatos.",
       "evidencias": [
+        "editorial",
+        "edicion",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor en juego (Best Seller | Ficción), de Elena Armas, comparte colección y terreno romántico con La editorial del señor Bennet. Mónica Gutiérrez pone el foco en una editorial y en el señor Bennet; Elena Armas, en el amor en juego.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466374446"
       ]
     }
   ],

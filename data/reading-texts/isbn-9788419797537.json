@@ -1,31 +1,44 @@
 {
   "id": "isbn-9788419797537",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una mirada de esperanza se orienta a lectores adultos interesados en la religión y la espiritualidad. La autoría de Conferencia Episcopal Española Española y su clasificación temática sitúan la obra en el ámbito religioso. Encaja menos con quienes buscan narrativa fantástica, una novela de intriga o contenidos alejados de cuestiones espirituales.",
+      "texto": "Una mirada de esperanza lleva la firma de Conferencia Episcopal Española Española y se sitúa en religión y espiritualidad. Edice Ed. lo publica en castellano con 204 páginas, extensión que da cuerpo a esa mirada de esperanza anunciada en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Una mirada de esperanza está disponible en tapa blanda y consta de 204 páginas en castellano. Esta edición de Edice Ed. permite leerlo en papel y conservarlo para futuras consultas. Su extensión resulta más contenida que la de un volumen de estudio de gran tamaño, algo que puede influir en la elección de una lectura física para casa o para llevar fuera.",
+      "texto": "Edice Ed. encuaderna en tapa blanda las 204 páginas de Una mirada de esperanza. No consta Kindle ni audiolibro entre los formatos disponibles, así que el texto de Conferencia Episcopal Española Española queda en ese volumen impreso.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comienza con la oración: 250 Oraciones de esperanza y fortaleza comparte la esperanza, pero la concreta en 250 oraciones. Crónicas misioneras: Vivencias de fe y esperanza desde el campo misionero sitúa esa esperanza en vivencias misioneras, frente a la mirada de Una mirada de esperanza.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781400239924",
+        "isbn-9786125258243"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "237e7cd93f0ec480",
-  "origen": "copilot-web"
+  "fuente_hash": "46dd10f81acd9d31",
+  "origen": "meta-web"
 }

@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con pájaros muertos dibujo coronas: 54 encaja con lectores de terror y relatos que quieren un libro breve de José Luis Pascual, de 144 páginas, para avanzar por piezas y parar entre una y otra. Esa brevedad lo hace manejable para quien prueba el terror sin entrar en una novela larga. No encaja con quien prefiera una única historia extensa con desarrollo continuo ni con quien evite el terror como tono principal.",
+      "texto": "José Luis Pascual reúne terror y relatos en Con pájaros muertos dibujo coronas, donde el título lo identifica como el n.º 54. Quien busca terror en piezas breves tiene esa combinación en 144 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace manejable un volumen de 144 páginas para lecturas interrumpidas, de relato en relato, en casa o en trayectos cortos. El papel flexible pesa poco y se guarda en una bolsa pequeña, aunque la cubierta puede doblarse si se lleva junto a objetos duros. Quien lo quiera para leer de noche en pantalla no encontrará esa opción en esta edición.",
+      "texto": "144 páginas en tapa blanda forman Con pájaros muertos dibujo coronas: 54, de José Luis Pascual, en Pez de Plata. Salió el 2025-05-19 en castellano. El n.º 54 identifica ese ejemplar impreso de terror y relatos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de terror, de Edgar Allan Poe, comparte el terror y la forma breve anunciada con Con pájaros muertos dibujo coronas. José Luis Pascual lo titula con pájaros muertos y coronas, frente al título directo de Edgar Allan Poe.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467083927"
       ]
     }
   ],

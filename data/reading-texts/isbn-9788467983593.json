@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las ciudades oscuras. Libro 01 encaja con lectores que prefieren la narrativa gráfica y las publicaciones organizadas en volúmenes. El título lo identifica como el n.º 01, por lo que responde a un interés distinto del de quienes buscan exclusivamente novelas escritas en prosa.",
+      "texto": "Las ciudades oscuras. Libro 01 pertenece al cómic y la novela gráfica, con SCHUITEN y PEETERS como autores. El título lo identifica como el n.º 01, una referencia para quienes buscan una entrega numerada de esta obra publicada por Norma Editorial.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 328 páginas de narrativa gráfica en castellano. La rigidez de las cubiertas aporta protección al volumen durante su conservación en una biblioteca personal y las sucesivas consultas de sus páginas ilustradas.",
+      "texto": "El ISBN 9788467983593 corresponde a una edición de Las ciudades oscuras. Libro 01 encuadernada en tapa dura. Norma Editorial publica este volumen de 328 páginas en castellano, con fecha editorial del 19 de junio de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "isbn13",
+        "titulo",
+        "edicion",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo), de Xavier Dorison y Thimothee Montaigne, comparte con Las ciudades oscuras. Libro 01 su presentación como narrativa gráfica identificada por entregas. La primera obra sitúa su conflicto en un naufragio, mientras que el título de SCHUITEN y PEETERS pone el foco en unas ciudades oscuras.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467981971"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "520c7670c938937b",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

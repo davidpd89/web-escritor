@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788429333251",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La misericordia de dios: Obra Completa de Walter Kasper - 20: 331 (Presencia Teologica) encaja con lectores adultos de religión y espiritualidad que buscan teología de fondo en 392 páginas. El título lo sitúa dentro de una obra completa de Walter Kasper, así que interesa especialmente a quien ya sigue esa colección. No encaja con quien busca un devocionario breve, una novela o una lectura ligera de pocas sesiones.",
+      "texto": "Walter Kasper centra La misericordia de dios en la misericordia, dentro de su Obra Completa de Walter Kasper. La colección Presencia Teologica sitúa el volumen en ese marco teológico.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Editorial SAL Terrae, sus 392 páginas se manejan mejor para estudio, subrayado y consulta por partes. La cubierta flexible reduce peso frente a un tomo teológico rígido, aunque pedirá cuidado si se usa a diario sobre la mesa. Es la opción disponible para quien quiere el texto de Walter Kasper en papel y anotable.",
+      "texto": "392 páginas en tapa blanda forman La misericordia de dios: Obra Completa de Walter Kasper - 20: 331 (Presencia Teologica), de Walter Kasper. Editorial SAL Terrae lo publica en castellano el 2026-10-01, sin Kindle ni audiolibro. La edición se identifica con el ISBN 9788429333251.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "autores",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dios en el centro: Reavivar el fuego de la fe: 332 (Presencia Teologica), de George Augustin, comparte Presencia Teologica y habla de reavivar la fe. La misericordia de dios: Obra Completa de Walter Kasper - 20: 331 (Presencia Teologica) se concentra en la misericordia de dios.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788429333268"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3229ca31d0f2f714",
+  "fuente_hash": "28264a2358a41d90",
   "origen": "meta-web"
 }

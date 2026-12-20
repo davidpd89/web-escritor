@@ -4,50 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector adulto que disfruta de la fantasía de aventuras con humor y de protagonistas que intentan romper reglas. No encaja con quien busque novela histórica o thriller realista, porque la historia gira alrededor de un Rey Demonio, mazmorras y clases de héroe.",
+      "texto": "Adultos familiarizados con el imaginario de mazmorras y niveles encontrarán en Cómo derrotar a un rey demonio en diez sencillos pasos una fantasía con humor. Andrew Rowe sitúa a Yui, un personaje sin la clase Héroe, ante el adelanto de un Rey Demonio tras veintitrés años.",
       "evidencias": [
         "edad_recomendada",
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Cómo derrotar a un rey demonio en diez sencillos pasos propone una lectura de fantasía y aventuras con humor. El libro de Andrew Rowe sigue a Yui, que no cuenta con la clase Héroe y decide mejorar por niveles, localizar un arma legendaria y recorrer mazmorras con compañeros mientras el Rey Demonio avanza antes de tiempo.",
+      "texto": "Alterar las reglas habituales de mazmorras y niveles vertebra esta aventura de 272 páginas. En vez de esperar setenta y siete años al elegido, el plan consiste en subir de nivel, reunir aliados y romper las normas fijadas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 272 páginas, se maneja bien como ejemplar de estantería y para prestar. En Kindle cabe entero en el móvil para leer por capítulos. En audiolibro funciona para escuchar la progresión de niveles y misiones mientras se hace otra tarea.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Montena reúne Tapa blanda, Kindle y Audiolibro para este título, con 272 páginas en la edición en tapa blanda con solapas. La opción en audiolibro añade escucha sin pantalla, mientras que Kindle y papel conservan el texto de 2026-11-05.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Casacas azules 2011 - 2013, comparte el tono de humor en contexto de conflicto, pero Cómo derrotar a un rey demonio en diez sencillos pasos se centra en fantasía con Yui contra un Rey Demonio y no en historieta bélica. Frente a Morder El Bordillo: 13 (Midian), ambos pertenecen a lo fantástico, aunque el libro de Andrew Rowe sigue una estructura de subida de nivel y mazmorras.",
+      "texto": "Frente a Viajes de Gulliver, de Jonathan Swift, sátira clásica de viaje, Cómo derrotar a un rey demonio en diez sencillos pasos parodia tropos de mazmorreo y progresión. Con Cómo convertirse en el Señor Oscuro y morir en el intento (OZ NEBULA), de Django Wexler, comparte el humor sobre villanos y arquetipos, aunque aquí el foco está en burlar el rol de Héroe.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412261325",
-        "isbn-9788419740694",
-        "isbn-9788410031319"
+        "isbn-9788418431098",
+        "isbn-9788408317036"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0f8d7f7e59279c08",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

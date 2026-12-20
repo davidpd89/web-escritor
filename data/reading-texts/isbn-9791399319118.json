@@ -1,28 +1,42 @@
 {
   "id": "isbn-9791399319118",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a lectores interesados en la paleontología, especialmente en los ammonites y otros cefalópodos fósiles de la Cordillera Ibérica. Su especialización geográfica y temática responde a intereses concretos de consulta, frente a quienes buscan una introducción general a los fósiles.",
+      "texto": "Antonio Candela Serrano y Carmelo Moreno Sáez orientan esta guía a la identificación de ammonites y otros cefalópodos fósiles de la Cordillera Ibérica. Encaja con lectores que necesitan una consulta sistemática de paleontología regional.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 650 páginas en castellano. Por su extensión y encuadernación, resulta adecuada para conservarla como volumen de consulta en una biblioteca personal o utilizarla sobre una mesa durante el estudio, antes que para transportarla habitualmente.",
+      "texto": "Peyper Ediciones edita Ammonites Cordillera Ibérica: Guía de los ammonites y otros cefalópodos fósiles de la Cordillera Ibérica en tapa dura con 650 páginas. Su volumen extenso responde a una obra de referencia de un solo formato disponible.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Control de plagas y enfermedades forestales. 2ª edición (Patología Vegetal), de Alberto Moreno Vega comparte el carácter técnico y de consulta del catálogo. Casos clínicos desde las terapias contextuales (Psicología), de Luis Valero Aguayo, Antonio Ruiz García, Davinia María Resurrección Mena se centra en práctica clínica, sin el registro fósil de la Cordillera Ibérica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788436849967",
+        "isbn-9788419934567"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "efd9e880d8b52b8c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d99d03cf9512fe79",
+  "origen": "gemini-web"
 }

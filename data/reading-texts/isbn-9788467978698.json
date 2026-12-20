@@ -1,41 +1,45 @@
 {
   "id": "isbn-9788467978698",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee cómic europeo e historia del Far west centrada en Jesse James. Quien busque una novela en prosa encontrará un álbum de 56 páginas, firmado por AMEUR, REGNAULT y DOBBS.",
+      "texto": "Jesse James protagoniza La verdadera historia del Far west: Jesse James (Comic europeo), de AMEUR, REGNAULT y DOBBS. Norma Editorial lo clasifica como cómic y novela gráfica en 56 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura, un formato que protege bien un álbum breve de 56 páginas. Es la opción para conservarlo en la estantería y volver a hojearlo sin doblar la cubierta.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Norma Editorial fechó el volumen en castellano el 2025-09-19, con encuadernación en tapa dura como única opción registrada. No consta una salida en tapa blanda ni en Kindle de La verdadera historia del Far west: Jesse James (Comic europeo).",
+      "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La verdadera historia del Far west. Wild bill hikock por compartir serie y territorio. La verdadera historia del Far west. Calamity Jane: 1 cambia la figura central, mientras que este álbum se centra en Jesse James.",
+      "texto": "La verdadera historia del Far west. Calamity Jane: 1, de BARDIAUX-VAIËNTE, HERSENT y AMEUR, comparte serie y a AMEUR con el volumen de Jesse James. Cambia la figura del Far west: Calamity Jane frente a Jesse James.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788467970715",
-        "isbn-9788467986419",
-        "isbn-9788467985566"
+        "isbn-9788467985566",
+        "isbn-9788467986419"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d00a0e0282802971",
+  "fuente_hash": "ba77a30bb594cd02",
   "origen": "meta-web"
 }

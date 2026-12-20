@@ -1,27 +1,41 @@
 {
   "id": "isbn-9788415436980",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que quieren comprender sus derechos mediante situaciones reales. El planteamiento basado en 14 casos responde a un interés práctico por el derecho, distinto del de quienes buscan una exposición exclusivamente teórica de esta disciplina.",
+      "texto": "14 casos reales sirven a Manel Espinosa y Jorge Werner para explicar derechos en ¡No la líes! 14 casos reales para entender tus derechos. El enfoque parte de situaciones concretas, no de un tratado sistemático de derecho.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un volumen de 208 páginas que permite consultar los 14 casos en soporte físico. Este formato facilita marcar pasajes, añadir anotaciones y regresar a las explicaciones jurídicas durante consultas posteriores.",
+      "texto": "Ciudadela Libros reúne esos 14 casos en 208 páginas en tapa blanda. No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nuevos escenarios de los derechos fundamentales, de Jorge Isaac Torres Manrique, trata derechos desde un planteamiento general. Manel Espinosa y Jorge Werner, en cambio, bajan a 14 casos reales para entender tus derechos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388084195"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c6527e0fec11e31",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fa61e85b3cfa8b0b",
+  "origen": "meta-web"
 }

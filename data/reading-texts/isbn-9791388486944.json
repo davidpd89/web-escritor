@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que alternan los relatos de misterio con la narrativa contemporánea y buscan una obra de extensión reducida. Sus 104 páginas se ajustan menos a quienes prefieren novelas largas con un desarrollo argumental prolongado.",
+      "texto": "El otro lado pertenece a Una habitación propia y la editorial lo incluye en misterio y narrativa contemporánea. Elsa M. González lo resuelve en 104 páginas, una extensión breve para ese cruce.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "sinopsis_editorial",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La publicación en tapa blanda reúne 104 páginas escritas en castellano. Es un volumen breve de cubierta flexible que puede transportarse en una mochila o utilizarse para sesiones de lectura entre otras actividades.",
+      "texto": "El otro lado (Una habitación propia), de Elsa M. González, tiene 104 páginas en tapa blanda de Talón de Aquiles. Está en castellano, con publicación editorial 2026-08-10, y la editorial lo incluye en misterio y narrativa contemporánea. No aparece en Kindle ni en tapa dura entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Esqueletos Confidentes y otros relatos de misterio, de Martín Torres Torres Gavíria, anuncia relatos de misterio en el título. El otro lado, de Elsa M. González, se presenta con un título único y colección Una habitación propia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781409232575"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "91395f4fceaf3621",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

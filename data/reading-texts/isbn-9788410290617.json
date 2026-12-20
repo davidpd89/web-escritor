@@ -1,28 +1,40 @@
 {
   "id": "isbn-9788410290617",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a lectores atraídos por el arte, el diseño y su cruce con la historia en un volumen de 128 páginas. Queda lejos de quienes busquen ficción de entretenimiento o manuales paso a paso.",
+      "texto": "Sebastián Thomas firma Pirámide del Sol, clasificado en arte y diseño. Quien busca un libro de arte y diseño con ese título como referencia central tiene aquí esa obra.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "RM edita este título solo en tapa blanda, un formato manejable de 128 páginas para consulta y estudio visual ligero. No ofrece variantes en Kindle ni audiolibro dentro de los formatos disponibles.",
+      "texto": "128 páginas ocupa el volumen de RM en castellano. Consta solo en tapa blanda entre los formatos disponibles.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
+        "editorial",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dibujos línea fina: (libro de artista compilado de dibujos grafito 0.5B sobre papel), de Osvaldo Cibils, se acerca como libro de artista. Ese título detalla dibujos a grafito sobre papel, frente a Pirámide del Sol de Sebastián Thomas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781471068218"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2014759a744612ee",
-  "origen": "gemini-web"
+  "fuente_hash": "475a39ab784f2d39",
+  "origen": "meta-web"
 }

@@ -1,27 +1,40 @@
 {
   "id": "isbn-9788410859111",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien dirige o trabaja en un despacho de abogados y quiere pautas para hacerlo crecer, con el enfoque de Oscar Fernandez Leon y Arturo Macario Gonz. No encaja con quien busca un manual de derecho sustantivo o una obra sobre otra profesión.",
+      "texto": "Oscar Fernandez Leon y Arturo Macario Gonz escriben sobre crecimiento del despacho de abogados en Gestión de Despachos. El lector buscado gestiona o proyecta un despacho, no quien estudia una rama procesal concreta.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para consultar en el despacho y anotar decisiones de gestión. Sus 230 páginas permiten una lectura seguida sin convertirlo en un volumen pesado de consulta.",
+      "texto": "Crecimiento del Despacho de Abogados (Gestión de Despachos), de Oscar Fernandez Leon y Arturo Macario Gonz, tiene 230 páginas en tapa blanda con Aranzadi. Los formatos disponibles no añaden Kindle ni audiolibro a ese volumen de Gestión de Despachos.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gestión del absentismo laboral en la empresa. Paso a paso: Cómo actuar ante bajas, ausencias, retrasos y faltas de asistencia del trabajador trata ausencias del trabajador en la empresa. Crecimiento del Despacho de Abogados (Gestión de Despachos) se dirige a hacer crecer el despacho, no a gestionar bajas y retrasos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370651008"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b00c7f09b892e1d0",
+  "fuente_hash": "583322a30faffaf2",
   "origen": "meta-web"
 }

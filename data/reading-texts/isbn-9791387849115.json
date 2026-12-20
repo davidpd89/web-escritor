@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Simbiosis por todas partes (Libro de conocimientos), de Yayo Herrero, encaja con lectores que buscan un libro de conocimientos sobre naturaleza. No encaja con quien busca novela juvenil o adulta, porque la editorial la incluye en infantil y su edición es en tapa dura de 56 páginas.",
+      "texto": "Simbiosis por todas partes (Libro de conocimientos), de Yayo Herrero, acerca la noción de simbiosis a lectores infantiles mediante divulgación científica. Cuenta con 56 páginas y sale en Litera Libros.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura y consta de 56 páginas, un formato resistente para manos pequeñas y para lectura compartida. Esa encuadernación protege mejor el uso frecuente y el préstamo entre aulas.",
+      "texto": "Litera Libros publica Simbiosis por todas partes (Libro de conocimientos) en tapa dura, con 56 páginas en castellano. Su ficha de ISBN 9791387849115 recoge esta única encuadernación, sin alternativa en rústica ni digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "formato_edicion",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a El mundo de noche: Descubre el mundo que despierta cuando duermes, de Ben Lerwill, Simbiosis por todas partes (Libro de conocimientos) se apoya en la simbiosis en lugar de centrarse en la franja nocturna. Frente a Susaeta - Experimentos de química, de Yomikoko, cambia la propuesta de experimentos prácticos por un libro de conocimientos centrado en la relación simbiótica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788414065167",
+        "isbn-9788410845602"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "200b38eae369d99c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

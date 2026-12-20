@@ -1,30 +1,41 @@
 {
   "id": "isbn-9788466243094",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro en castellano sobre protección y purificación con 288 páginas de desarrollo temático. No encaja con quien espere novela o recetario, porque Los Rituales de Protección y Purificación: 2 (Ritos y Rituales) se encuadra en religión y espiritualidad.",
+      "texto": "Protección y purificación son los dos fines que el título pone en primer plano, dentro de Ritos y Rituales. El título lo identifica como el n.º 2, dato clave si se sigue la serie en orden.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los Rituales de Protección y Purificación: 2 (Ritos y Rituales) figura en Tapa blanda en formatos disponibles, con 288 páginas. Ese soporte permite consulta por capítulos y subrayado, sin versión Kindle o audiolibro listada en esta ficha.",
+      "texto": "288 páginas en tapa blanda reúne Libsa para Los Rituales de Protección y Purificación: 2 (Ritos y Rituales), publicado en 2023. Es una edición en castellano y la única presentación citada, frente a tapa dura, Kindle o audiolibro.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprende a manejar la Biblia: Para disfrutar y asombrarse con la lectura de la Sagrada Escritura (Nueva Evangelización) se centra en leer la Biblia, no en rituales de protección y purificación. Buscando la luz: Experiencias cercanas a la muerte y nostalgia de la eternidad: 32 (Panorama) cambia el objeto a las experiencias cercanas a la muerte.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788497156899",
+        "isbn-9788429333312"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba6478b95645b584",
+  "fuente_hash": "4d8c9ce32caa72ba",
   "origen": "meta-web"
 }

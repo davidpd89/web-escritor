@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida cotidiana relacionada con la Inquisición es el asunto de El sambenito. Historia cotidiana de la Inquisición (MEMORIA), de Manuel Peña Díaz. Sus 280 páginas se orientan a lectores adultos interesados en la historia y sus aspectos sociales. No responde a la búsqueda de una novela histórica de ficción.",
+      "texto": "Manuel Peña Díaz aborda la historia cotidiana de la Inquisición a partir del sambenito. El volumen de MEMORIA suma 280 páginas sobre ese objeto y su contexto inquisitorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El sambenito. Historia cotidiana de la Inquisición (MEMORIA) tiene 280 páginas y se publica en tapa blanda. La edición de El Paseo Editorial está escrita en castellano y permite consultar el contenido histórico en papel. Es un volumen físico de extensión intermedia para mantener en una biblioteca personal.",
+      "texto": "280 páginas en tapa blanda y en castellano forman la única presentación de El sambenito en El Paseo Editorial. No consta Kindle entre los formatos disponibles para Manuel Peña Díaz en esta referencia. Su ISBN es 9788419188861.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arte de pregonar: Una historia cultural de la venta ambulante (MEMORIA), de Rafael Cáceres Feria y Alberto del Campo Tejedor, comparte colección y enfoque cotidiano. Manuel Peña Díaz se centra en el sambenito y la Inquisición, no en la venta ambulante.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419188656"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b34e747a302c9c38",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -4,23 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en biografías y memorias vinculadas también al arte y diseño. Sus 464 páginas piden una lectura pausada, por lo que no encaja con quien busca un texto breve o una novela.",
+      "texto": "Correr el tupido velo (Hispánica), de Pilar Donoso, pertenece al ámbito de las biografías y memorias, con una vinculación adicional al arte y el diseño. Sus 464 páginas permiten identificarlo como una lectura extensa dentro de estas materias.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato manejable para leer en casa o llevar en una bolsa. Con 464 páginas, conviene apoyarlo al leer durante sesiones largas para cuidar el lomo.",
+      "texto": "Alfaguara publica Correr el tupido velo (Hispánica) en tapa blanda, con 464 páginas en castellano. Esta edición, publicada el 16 de septiembre de 2021, es la que figura entre los formatos de compra del catálogo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Correr el tupido velo (Hispánica) puede ponerse junto a Cassen bromeando con mi padre (Ensayo y biografias) por su vinculación con la escritura biográfica. La obra de Pilar Donoso también se clasifica en arte y diseño, mientras que el título de Sonia Sendra Crespo introduce expresamente la figura paterna.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412421057"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "683d01c4a8ced413",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,16 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La noria del mal se dirige al público juvenil que busca historias de miedo con secretos familiares y sucesos sobrenaturales. Los ruidos nocturnos, los objetos inquietantes y la amenaza relacionada con el pasado pueden incomodar a lectores sensibles al terror; tampoco responde a una búsqueda de aventuras sin elementos de miedo.",
+      "texto": "Heidi protagoniza un relato juvenil de terror en un pueblo costero donde la llegada de una noria y su propietario, Bill, despierta el miedo de su abuela. Kristina Ohlsson construye el conflicto alrededor de objetos inquietantes bajo el suelo y una cuna que se mece sola, con el foco en el suspense sobrenatural antes que en el realismo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La noria del mal combina terror juvenil y misterio en un pueblo costero donde la llegada de una atracción despierta temores antiguos. Heidi investiga sucesos extraños en su casa mientras la reacción de su abuela ante un huésped apunta a un episodio del pasado que sigue teniendo consecuencias.",
+      "texto": "La noria del mal combina terror y misterio en una trama centrada en un huésped que alquila el sótano y en secretos del pasado que reaparecen con un temporal. A diferencia de un thriller policial centrado en investigaciones forenses, aquí el enigma gira en torno a un zapato de niño, un sonajero y una cuna regalada por Bill.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -22,17 +23,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La noria del mal se publica en tapa blanda con 239 páginas, una opción para leer la historia completa en papel y conservarla en la estantería. También está disponible en Kindle, que permite continuar la lectura digital desde un dispositivo compatible o un móvil.",
+      "texto": "Duomo Ediciones publica La noria del mal con 239 páginas en tapa blanda y también ofrece edición en Kindle desde el 2026-06-15. Quien busque el texto en pantalla tiene el formato digital, mientras que el ejemplar físico fija la paginación de 239 páginas.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Gideon Falls. Edición integral. Libro 1. La leyenda del granero negro (Sillón Orejero), de Jeff Lemire y Andrea Sorrentino, comparte el peso de lo sobrenatural y la amenaza que regresa, pero La noria del mal se concentra en una casa familiar y su sótano en vez de un edificio que recorre la historia. Con El fantasma de la ópera (edición especial en tapa dura) (Ediciones Conmemorativas), de Gastón Leroux, coincide en la atmósfera gótica y los secretos ocultos, aunque el título de Kristina Ohlsson prescinde de la ópera y se apoya en un temporal costero.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387927714",
+        "isbn-9788491058328"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3eee9dacb3e4d0c9",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

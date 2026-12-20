@@ -4,18 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan de la ciencia ficción en formato cómic. Quien busque una novela en prosa o una historia cerrada en un solo volumen encontrará otro tipo de lectura, pues este es el primer volumen.",
+      "texto": "Yusuke Otori abre MAD con el volumen que el título identifica como el n.º 1, en castellano y editado por Norma Editorial. Quien siga la serie por orden empieza por estas 216 páginas antes de MAD 03: 3, donde John está preso en Jericó.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "idioma",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para leer sus 216 páginas. Su extensión lo hace adecuado para una primera toma de contacto con la serie antes de seguir con los siguientes volúmenes.",
+      "texto": "216 páginas en tapa blanda de Norma Editorial componen MAD 01: 1. No figura tapa dura ni Kindle entre los formatos consignados.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "MAD 03: 3, también de Yusuke Otori, muestra a John preso en Jericó mientras su cuerpo se deforma y un escuadrón investiga a los alienígenas. Frente a ese tercer volumen, MAD 01: 1 es el arranque numerado de la serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467982381"
       ]
     }
   ],

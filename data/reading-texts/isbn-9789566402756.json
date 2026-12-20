@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una historia de amor de Ashley Poston con un elemento imaginario, en 320 páginas en castellano y con el salto de siete años que anuncia el título. Quien prefiera una relación sin ese componente o una lectura mucho más breve puede mirar otros títulos de la misma autora. Es una extensión media, para varios días de lectura seguida.",
+      "texto": "A siete años de ti (Chi) distingue con (Chi) esta presentación de Ashley Poston, de 320 páginas. Titania lo clasifica en romance, con fecha 2026-10-01 en castellano. El título mantiene los siete años de distancia entre el yo y el ti.",
       "evidencias": [
+        "titulo",
         "autores",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda en la edición de Titania, sin alternativa en pantalla entre los formatos citados. Con 320 páginas resulta manejable para la mochila y para leer en el transporte, con menos peso que una cubierta rígida. Si se quiere conservar o regalar, habrá que cuidar más las esquinas y el lomo.",
+      "texto": "Titania presenta A siete años de ti (Chi) en tapa blanda de 320 páginas. La fecha recogida es 2026-10-01 y el idioma, castellano. No hay Kindle ni audiolibro entre los formatos disponibles de esta presentación.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El amor ha muerto (Best Seller | Ficción), de Ashley Poston, declara muerto el amor frente a los siete años de A siete años de ti (Chi). El jardín de algún día, de Ashley Poston, cambia esa distancia por un jardín futuro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410391598",
+        "isbn-9788466375610"
       ]
     }
   ],

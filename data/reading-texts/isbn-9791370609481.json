@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Camino de Espejos, de Juan José Fernández-Santiago, encaja con lectores adultos de ciencia ficción que buscan una novela de extensión media, con 242 páginas, para leer en varios días sin enfrentarse a un volumen muy largo. No encaja con quien prefiera ensayo, lectura infantil o una saga extensa ya anunciada en el título. Es una elección para quien quiere ficción especulativa en un solo tomo manejable.",
+      "texto": "Camino de Espejos, de Juan José Fernández-Santiago, se clasifica en ciencia ficción. Quien busca ese género en 242 páginas y en castellano tiene aquí la propuesta de Grupo Editorial Círculo Rojo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, así que Camino de Espejos se lee en papel y no hay edición digital registrada para el móvil. Sus 242 páginas dan un volumen manejable para trayectos, para leer en casa y para prestar sin el peso de una novela larga de ciencia ficción. Para quien lee sobre todo en pantalla, esa ausencia de formato digital es el dato decisivo.",
+      "texto": "242 páginas en tapa blanda componen la edición de Grupo Editorial Círculo Rojo. Camino de Espejos no aparece en otro formato.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Artanix Legend I: Parte II: La Sombra del Coloso, de Fermín Sánchez Bernal, se anuncia como Parte II, mientras Camino de Espejos no indica serie. Beïllum: La historia de los Príncipes, de Ricardo Domingo Nacher, pone príncipes en su subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370670757",
+        "isbn-9791370603519"
       ]
     }
   ],

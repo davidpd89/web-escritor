@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para quien quiere un thriller largo y sostenido, con 618 páginas para quedarse con una sola historia. Quien prefiera lecturas breves o relatos sueltos no encontrará aquí ese formato, porque Aún no es tu día es de misterio y thriller.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Aún no es tu día de David E. Jardón suma 618 páginas en tapa blanda de David Jardón Peinado y también está en Kindle. La tapa blanda ocupa y pesa como libro largo, por lo que pide lectura en mesa con marcapáginas. El Kindle aligera el traslado y deja buscar personajes y saltar entre capítulos sin cargar las 618 páginas.",
+      "texto": "Una extensión de 618 páginas sitúa a Aún no es tu día, de David E. Jardón, entre las propuestas extensas de misterio y thriller para lectores adultos. La obra figura publicada en castellano en noviembre de 2026 por David Jardón Peinado.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles",
+        "categorias",
+        "idioma",
+        "fecha_publicacion",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Dos opciones conviven para Aún no es tu día: la edición impresa en tapa blanda de 618 páginas de David Jardón Peinado y el formato Kindle. Quien busque el volumen físico cuenta con una tirada extensa de más de seiscientas páginas.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Anatomía de una coartada, Aún no es tu día presenta un desarrollo de mayor metraje con 618 páginas firmadas por David E. Jardón. En contraste con Garret: Un alma y siete días, no exhibe en su título un marco temporal cerrado de siete días.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412816259",
+        "isbn-9791387845568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a8fbf14f03a55d9d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La luna nos persigue 2, de Daniel Warren Johnson, Riley Rossmo, Mike Spicer, encaja con lectores de cómic y novela gráfica que siguen fantasía y aventuras en serie. No encaja con quien no quiera continuar una historia empezada, el título lo identifica como el n.º 2.",
+      "texto": "La luna nos persigue 2 pertenece al cómic de fantasía y aventuras, con una numeración que identifica esta entrega dentro de la obra. El título señala el número 2, por lo que interesa distinguirlo de una entrega inicial. Daniel Warren Johnson, Riley Rossmo y Mike Spicer figuran como autores.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Norma Editorial son 128 páginas, manejable para leer del tirón y guardar junto al primer volumen. No hay Kindle ni audiolibro en los formatos disponibles.",
+      "texto": "Norma Editorial publica La luna nos persigue 2 en tapa blanda, con 128 páginas. La edición está en castellano y lleva fecha del 21 de agosto de 2026. Se trata del volumen identificado con el número 2 en el título.",
       "evidencias": [
-        "formato_edicion",
+        "titulo",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Transformers (Edición Z deluxe) Libro 02 comparte con La luna nos persigue 2 la participación de Daniel Warren Johnson y la identificación de una segunda entrega. La diferencia está en la presentación: Transformers anuncia una Edición Z deluxe, mientras que La luna nos persigue 2 figura como volumen en tapa blanda. The legend OF zelda 04 a link TO the past permite otra comparación dentro de la aventura fantástica, aunque su título remite a una entrega 04.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387953997",
+        "isbn-9788467901153"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "629620d0a0bae927",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

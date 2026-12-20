@@ -1,31 +1,45 @@
 {
   "id": "isbn-9791370550172",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antonia Enseñat Cantallops y Alberto García Molina firman Neuropsicología pediátrica (segunda edición): 72, con 312 páginas. Encaja con quien estudie psicología y formación especializada; no encaja con quien busque divulgación breve.",
+      "texto": "Neuropsicología pediátrica (segunda edición): 72, de Antonia Enseñat Cantallops y Alberto García Molina, se centra en el estudio neuropsicológico durante la infancia. Su enfoque especializado interesa a estudiantes y profesionales de psicología que trabajan con cuestiones relacionadas con el desarrollo y el funcionamiento neuropsicológico infantil. El título identifica expresamente una segunda edición.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato disponible para Neuropsicología pediátrica (segunda edición): 72, de Antonia Enseñat Cantallops y Alberto García Molina. Sus 312 páginas de psicología y manuales y formación facilitan consulta, subrayado y marcadores por temas. No hay versión en pantalla para buscar y llevarlo con menos peso.",
+      "texto": "Neuropsicología pediátrica (segunda edición): 72, de Antonia Enseñat Cantallops y Alberto García Molina, tiene 312 páginas en tapa blanda. Sintesis publica esta segunda edición en castellano, fechada el 2026-09-01. El volumen está identificado con el ISBN 9791370550172 y el título incluye el número 72.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Salvaguarda de los menores en el deporte evaluacion de ries: 61 (Ciencias de la salud), de Víctor J. Rubio Franco y Gema Martín García, comparte con Neuropsicología pediátrica (segunda edición): 72 el interés profesional por cuestiones relacionadas con menores. El primero se centra en la protección y evaluación de riesgos en el deporte, mientras que el segundo aborda específicamente la neuropsicología pediátrica desde una perspectiva formativa.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413574981"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f1000d37217bcbc",
-  "origen": "meta-web"
+  "fuente_hash": "866d8d87f9e7438b",
+  "origen": "copilot-web"
 }

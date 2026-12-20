@@ -1,30 +1,47 @@
 {
   "id": "isbn-9791399303117",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores interesados en religión y espiritualidad que quieran un texto de Imam Abū Hāmid al-Ghažālī en castellano. No encaja con quien busca novela o ensayo laico, porque El inicio de la guía se encuadra en esa tradición y tiene 196 páginas.",
+      "texto": "Imam Abū Hāmid al-Ghažālī plantea en El inicio de la guía una lectura centrada en la tradición espiritual y doctrinal. Sus 196 páginas en castellano ofrecen un recorrido contenido, editado por Lauh Editorial el 2026-10-20.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda. Con 196 páginas, el formato de Lauh Editorial permite subrayado y lectura reposada, sin versión digital o sonora listada.",
+      "texto": "Únicamente figura Tapa blanda para El inicio de la guía, con 196 páginas. La edición de Lauh Editorial conserva esa encuadernación en castellano sin variantes digitales en el catálogo.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial",
+        "edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El perjuicio de la ira, el rencor y la envidia (traducción): Libro 25 del Ihya ulum ad-din, de Abu Hamid Muhammad Al-Gazzali, se acerca por su vínculo con la obra del autor, pero acota el tratado a vicios concretos frente a El inicio de la guía. La alquimia de la felicidad - tomo 2, también vinculada a Abu Hamid Muhammad Al-Gazzali, amplía el marco hacia una serie numerada de tomos.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786316772060",
+        "isbn-9789874662613",
+        "isbn-9789874662620"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64b4c1dc99e04f2e",
-  "origen": "meta-web"
+  "fuente_hash": "92dd7fab15aef124",
+  "origen": "gemini-web"
 }

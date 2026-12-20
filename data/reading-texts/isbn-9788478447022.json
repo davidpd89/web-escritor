@@ -4,34 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes interesados en la literatura que plantea preguntas filosóficas sobre la existencia humana. También responde a objetivos de lectura escolar, aunque su atención a la mortalidad, el deterioro físico y la marginación de los ancianos puede alejarse de quienes buscan entretenimiento ligero.",
+      "texto": "Dos relatos de Lev N. Tolstoi sobre morir y envejecer componen el volumen escolar. Ivan Ilich y un caballo protagonizan sendas miradas al final de la vida y al trato dado a los ancianos.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Reúne dos relatos de ficción con una marcada dimensión filosófica. Lev N. Tolstoi aborda la conciencia de la mortalidad y las consecuencias sociales del envejecimiento mediante situaciones narrativas que invitan a reconsiderar el valor de la existencia y el trato hacia las personas mayores.",
+      "texto": "Una esfinge mágica que revelara día y hora de morir abre la reflexión previa a los relatos. Después, ancianos arrinconados por jóvenes y una vida que cambia ante la muerte sostienen la lectura.",
       "evidencias": [
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne ambos relatos en un volumen de 212 páginas perteneciente a una colección escolar de filosofía. Su formato permite subrayar fragmentos, anotar preguntas para el debate en clase y consultar pasajes de cada relato durante su análisis comparado.",
+      "texto": "212 páginas en tapa blanda de Ediciones Siruela reúnen los dos relatos de Lev N. Tolstoi. El título lo identifica como el número 15 de Colección Escolar de Filosofía y consta solo en papel.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El canto invisible (Hispánica) aborda duelo, amistad y silencios que marcan una vida en forma de novela. Lev N. Tolstoi concentra morir y envejecer en Ivan Ilich y en Historia de un caballo, dos relatos reunidos en 212 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387975753"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "95145314ad569c6c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kazuki Natsume firma un manga de romance de 372 páginas en pack especial. Quien busque una novela en prosa o una historia sin romance encontrará otro formato y otro tema.",
+      "texto": "Kazuki Natsume firma His Little Amber como Pack especial dentro de Manga Boys Love. Quien sigue ese manga tiene aquí un pack de 372 páginas, no un tomo numerado suelto.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "372 páginas en tapa blanda reúnen el pack especial en un solo volumen de papel. Es el único formato disponible para leerlo.",
+      "texto": "372 páginas en tapa blanda forman el Pack especial de His Little Amber. Planeta Cómic lo edita en castellano dentro de Manga Boys Love. No consta Kindle, audiolibro ni tapa dura.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fangs nº 03: 3 (Manga Boys Love), de Billy Balibally, comparte Manga Boys Love y se identifica como n.º 03. The Forbidden Marriage nº 03: 3 (Manhwa), de Chun Ji hye, Sanchaek, cambia el manga por manhwa y pone el matrimonio en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411616577",
+        "isbn-9791388100031"
       ]
     }
   ],

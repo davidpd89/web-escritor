@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de romance que buscan a Ali Hazelwood en 440 páginas. Quien prefiera fantasía o relatos breves no encontrará aquí esa combinación.",
+      "texto": "Ali Hazelwood firma La hipótesis del amor, una novela de romance contemporáneo de 440 páginas publicada por Contraluz. Su extensión la sitúa entre las novelas largas de la autora dentro de este catálogo, con una hipótesis como eje del título.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 440 páginas en papel, más ligera de llevar que una tapa dura del mismo grosor. La cubierta flexible facilita leer en transporte, aunque se marca más con el uso y los viajes. No consta en Kindle, así que quien lea en pantalla debe buscar otra edición.",
+      "texto": "Contraluz presenta La hipótesis del amor como libro de bolsillo en tapa blanda, con 440 páginas. Es el único formato registrado para la edición en castellano del 2024-05-16.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La química del amor y La teoría del amor comparten con La hipótesis del amor a Ali Hazelwood y el vocabulario científico en el título. La diferencia visible está en el concepto que encabeza cada novela: hipótesis frente a química y teoría.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419822185",
+        "isbn-9788419822192"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c856a4e34cd7eec",
+  "fuente_hash": "d6e337f5fc0691d3",
   "origen": "meta-web"
 }

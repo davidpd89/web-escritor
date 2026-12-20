@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuadra con lectores de romance en castellano que quieran una historia vinculada a la ELA, como indica el título Amor en la adversidad (ELA) de Xabier Agiart. No encaja con quien evita el romance o busca un libro de poesía exclusivo, aunque la editorial la incluye en poesía, romance.",
+      "texto": "Amor en la adversidad (ELA), de Xabier Agiart, une amor, adversidad y ELA en el título. Son 424 páginas en castellano que la editorial incluye en poesía y romance, con publicación editorial el 13 de agosto de 2026. Esa extensión y el paréntesis ELA marcan una lectura larga centrada en la adversidad anunciada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aparece en Tapa blanda y Kindle, con 424 páginas en la edición de Universo de Letras. La tapa blanda da cuerpo a una lectura larga de romance; en Kindle permite ajustar letra y llevar las 424 páginas en un solo dispositivo.",
+      "texto": "Universo de Letras ofrece Amor en la adversidad (ELA), de Xabier Agiart, en tapa blanda y en Kindle. La edición impresa tiene 424 páginas en castellano y publicación editorial el 13 de agosto de 2026. La alternativa Kindle evita cargar con ese volumen extenso entre poesía y romance.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor contra las cuerdas, de Carlos Azorín, comparte la palabra amor unida a una situación de presión. Amor en la adversidad (ELA), de Xabier Agiart, se distingue por el paréntesis ELA y sus 424 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387512545"
       ]
     }
   ],

@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan romance contemporáneo en castellano de Anna Maria Volkova. No encaja con quien quiere fantasía o narrativa infantil, porque Games: Una Historia de Amor / Games: A Love Story está incluida en romance y tiene 350 páginas.",
+      "texto": "Anna Maria Volkova firma Games: Una Historia de Amor / Games: A Love Story, una novela de romance con título bilingüe. Quien siga la serie Games encuentra aquí una entrega de 350 páginas centrada en una historia de amor.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 350 páginas en castellano de Prh Grupo Editorial. Ese volumen de Games: Una Historia de Amor / Games: A Love Story, de Anna Maria Volkova, permite subrayar, doblar esquinas y transportarlo sin app ni cargador.",
+      "texto": "Prh Grupo Editorial ofrece Games: Una Historia de Amor / Games: A Love Story en tapa blanda. Son 350 páginas en castellano, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "editorial",
         "titulo",
-        "autores"
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Games: Tu próxima adicción (Sin límites), también de Anna Maria Volkova, prolonga el universo Games con otro subtítulo. Frente a Una Historia de Amor, ese título afín subraya la adicción y la colección Sin límites.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410489486"
       ]
     }
   ],

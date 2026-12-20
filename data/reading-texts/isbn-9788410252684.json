@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños que empiezan a afrontar dificultades de aprendizaje y convivencia en el colegio. También permite trabajar estos asuntos en familia o en el aula, aunque se aleja de los cuentos centrados en aventuras.",
+      "texto": "Joan Turu cuenta cómo una maestra saca del bolsillo de su bata una solución cuando un niño dice que algo no le sale o que le están molestando. El cuento pone el foco en la maestra como acompañante del aprendizaje.",
       "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura facilita el uso compartido entre niños y adultos. Sus 40 páginas permiten plantear sesiones de lectura conjunta sin necesidad de repartirlas en muchas jornadas.",
+      "texto": "Carambuco Ediciones lo edita en tapa dura dentro de Tesoros, con 40 páginas y en castellano. No hay otro formato disponible para El bolsillo de la maestra. Su ISBN es 9788410252684.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amigos de verdad trata la amistad como pilar de la personalidad de niños y adolescentes. El bolsillo de la maestra se diferencia porque el conflicto pasa por la maestra y por lo que guarda en su bolsillo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387994532"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "20c28196a7e9dc90",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

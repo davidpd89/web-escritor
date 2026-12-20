@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio y narrativa contemporánea que buscan una novela extensa de Manuel Marlasca. El 2 del título indica que continúa una historia, así que puede no encajar con quien quiera una novela cerrada y autoconclusiva.",
+      "texto": "Hasta que te quedes: 2 (Áncora & Delfín), de Manuel Marlasca, pertenece al misterio y thriller. El título lo identifica como el n.º 2 de Áncora & Delfín, una numeración editorial que no establece por sí misma una secuencia argumental. La obra combina el misterio con su clasificación dentro de la narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 496 páginas resultan cómodas para leer en casa o fuera sin cuidar tanto el ejemplar. En Kindle se lleva entero en el móvil, y el audiolibro permite seguir la historia sin tener las manos ocupadas.",
+      "texto": "Ediciones Destino publica Hasta que te quedes: 2 (Áncora & Delfín) en tapa blanda, Kindle y audiolibro. La edición impresa de Manuel Marlasca tiene 496 páginas en castellano y lleva el ISBN 9788423369812. Kindle ofrece lectura digital y el audiolibro permite acceder a la obra mediante audio.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El castigo: 2 (Áncora & Delfín), de Yrsa Sigurdardóttir, comparte con Hasta que te quedes: 2 (Áncora & Delfín) su pertenencia a Áncora & Delfín y la identificación numérica del título. La diferencia está en el motivo anunciado: Yrsa Sigurdardóttir introduce expresamente un castigo, mientras que Manuel Marlasca utiliza la idea de permanencia contenida en Hasta que te quedes. Ambas referencias permiten comparar propuestas de misterio dentro de la misma colección.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423370023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e93a8b6ba31dd258",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

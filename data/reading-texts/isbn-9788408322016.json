@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores que buscan una novela romántica de ambientación contemporánea y prefieren dedicar tiempo a una lectura extensa. Encaja menos con quienes desean relatos breves o historias alejadas de las relaciones sentimentales.",
+      "texto": "Nyxia S. plantea Contigo ni en el ascensor (Romántica Contemporánea) desde la etiqueta Romántica Contemporánea. El ascensor del título marca el espacio de encuentro que anuncia la novela de Esencia.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kindle permite llevar la novela completa en el móvil o en un lector electrónico sin cargar con sus 464 páginas impresas. La tapa blanda responde a quienes prefieren leer en papel, prestar el ejemplar o regalarlo.",
+      "texto": "464 páginas suma la edición de Esencia en tapa blanda, y también existe en Kindle. La elección queda entre ese volumen impreso y la versión Kindle de Contigo ni en el ascensor (Romántica Contemporánea).",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dime que me quede (Romántica Contemporánea), de Donna Kenci, comparte la misma etiqueta entre paréntesis que Contigo ni en el ascensor (Romántica Contemporánea). El título de Nyxia S. apunta a un rechazo en un ascensor, mientras el de Donna Kenci formula una petición de permanencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408318262"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3b0c951904aad221",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

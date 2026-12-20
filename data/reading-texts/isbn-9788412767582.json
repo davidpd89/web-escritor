@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica dispuestos a una lectura larga de Fran Zabaleta. Sus 604 páginas piden constancia y el título lo identifica como el n.º 2, dato útil antes de empezar. Quien busque algo breve o autoconclusivo en pocas sesiones encontrará aquí un compromiso mayor.",
+      "texto": "Halcones y época histórica se cruzan en En tiempo de halcones: 2, de Fran Zabaleta, y el título lo identifica como el n.º 2. Sus 604 páginas exigen una lectura larga dentro de la novela histórica y las aventuras.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, aunque 604 páginas piden lectura con apoyo y una superficie estable. Es más de sillón o mesa que de trayecto corto de pie. Llevarlo en mochila es posible, pero suma peso y conviene proteger las cubiertas.",
-      "evidencias": [
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se relaciona con Medievalario: Un bestiario medieval: 1 por compartir autor, Fran Zabaleta. En tiempo de halcones: 2 se diferencia por el título lo identifica como el n.º 2 y por su mayor extensión.",
+      "modulo": "que_formato_elegir",
+      "texto": "En tiempo de halcones: 2 llega a 604 páginas en tapa blanda, publicado por Los Libros del Salvaje el 2025-05-26. La extensión de Fran Zabaleta se lee en ese único volumen impreso en castellano, sin versión Kindle ni audiolibro.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Medievalario: Un bestiario medieval: 1, de Fran Zabaleta, precede en numeración a En tiempo de halcones: 2 y se anuncia como bestiario. La tierra más salvaje (Narrativa), de Lauren Groff, cambia de autor y pone el acento en una tierra salvaje.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412767575"
+        "isbn-9788412767575",
+        "isbn-9788426425669"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c890b51b8a277c71",
+  "fuente_hash": "e3b1ab3fc297a627",
   "origen": "meta-web"
 }

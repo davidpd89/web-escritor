@@ -4,44 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos de ciencia ficción de Martin en 336 páginas, en la edición de Ediciones Gigamesh de 2022-02-02. Al ser relatos, permite leer piezas independientes y alternarlas, frente a quien busca una sola historia continua. No encaja con quien espera una novela única, un cómic o una historia sin ciencia ficción.",
+      "texto": "Canciones de sombras y estrellas: 30 reúne a George R. R. Martin en un volumen numerado como 30. Quien sigue esa serie de entregas cortas tiene aquí la pieza que el título identifica con ese número.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Ediciones Gigamesh, de 2022-02-02, es un libro de bolsillo en tapa blanda con 336 páginas en castellano. Para unos relatos de ciencia ficción de Martin, ese formato permite llevar el volumen en una mochila, leer piezas sueltas en trayectos y guardarlo ocupando menos que una edición rígida. Si el destino es una estantería, un regalo o mucha relectura, conviene asumir que el lomo y las esquinas de la tapa blanda se resienten antes.",
-      "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias",
+        "titulo",
         "autores"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Ediciones Gigamesh lo publica en libro de bolsillo con 336 páginas. Esa es la única presentación recogida para Canciones de sombras y estrellas: 30.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Una canción para Lya: 29, también de George R. R. Martin, por compartir autor y la referencia a una canción en el título. Se diferencia en el número que acompaña a cada título, 30 frente a 29.",
+      "texto": "Retratos de los hijos: 33 comparte autor y numeración cercana con este volumen 30 de George R. R. Martin. Canciones que cantan los muertos: 32 mantiene esa secuencia, mientras que aquí el título une sombras y estrellas.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788418701153"
+        "isbn-9788417507428",
+        "isbn-9788418701177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "74d4011c8d1fb650",
+  "fuente_hash": "d36c88b11e473493",
   "origen": "meta-web"
 }

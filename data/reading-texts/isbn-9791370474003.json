@@ -1,27 +1,45 @@
 {
   "id": "isbn-9791370474003",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales y lectores interesados en comprender cómo se ejerce y se mide la influencia sin ocupar una posición protagonista. Su enfoque se aparta de las lecturas centradas en la notoriedad personal como elemento principal del liderazgo.",
+      "texto": "Directivos y analistas interesados en medir la influencia sin protagonismo cuentan en Liderazgo Silencioso: Un nuevo modelo para comprender y medir la influencia sin protagonismo con un manual de 250 páginas. Fernando Díez Ruiz, Elene Igoa Iraola, Elena Quevedo Torrientes y Josune Baniandrés Avendaño proponen un modelo de trabajo aplicado a la gestión.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 250 páginas y permite alternar la lectura continuada con sesiones de estudio. El soporte físico facilita marcar pasajes y tomar notas personales sobre el modelo de liderazgo que aborda la obra.",
+      "texto": "Tapa blanda constituye la única opción disponible para este volumen de 250 páginas publicado el 2026-11-13 por Editorial Dykinson. La edición figura en castellano como tapa blanda bajo Editorial Dykinson, S.l.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formato_edicion",
+        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Medición de la influencia sin protagonismo distingue el modelo de Fernando Díez Ruiz, Elene Igoa Iraola, Elena Quevedo Torrientes y Josune Baniandrés Avendaño, frente a Coaching Ejecutivo Aumentado: Del criterio humano a la ejecución: liderazgo, conversaciones e inteligencia artificial para decisiones de alto impacto (IKONO Alta Dirección). También se aparta de Dirigir agentes de IA: Cómo delegar trabajo real, medir resultados y no perder el control. Comparten el ámbito directivo, pero aquí pesa la discreción.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9798901961940",
+        "isbn-9788409965458"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "53b6a9fa7db0ec8a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6cde166f30477549",
+  "origen": "gemini-web"
 }

@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en castellano de Mayda V. Arteaga Reinoso y quiere una lectura breve de 130 páginas como No me retes…; poesía. No encaja con quien necesita novela o ensayo, porque el libro está incluido por la editorial en poesía y en tapa blanda.",
+      "texto": "No me retes…; poesía anuncia desde el título el género y un tono de reto en Mayda V. Arteaga Reinoso. Editorial Letra Minúscula lo incluye en poesía, en un poemario de 130 páginas. Quien busca poesía breve en castellano encuentra esa propuesta concentrada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda conserva las 130 páginas para anotar y releer; ocupa poco y aguanta el uso. En Kindle se lleva entero en el móvil y permite ajustar tipografía para leer poemas sueltos en trayectos.",
+      "texto": "Editorial Letra Minúscula publica en castellano No me retes…; poesía en tapa blanda, con 130 páginas, y también en Kindle. Mayda V. Arteaga Reinoso firma un poemario que la editorial incluye en poesía. Quien elige entre ambos formatos decide entre el tomo breve de 130 páginas y su versión Kindle.",
       "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Entre versos, acrósticos y rimas nombra formas concretas como el acróstico y la rima. MADAME IVONNE: Poesía popular se presenta como poesía popular, frente al tono de reto del título de Mayda V. Arteaga Reinoso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410907997",
+        "isbn-9798998430305"
       ]
     }
   ],

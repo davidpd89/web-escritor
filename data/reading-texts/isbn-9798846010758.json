@@ -1,40 +1,47 @@
 {
   "id": "isbn-9798846010758",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en París más allá de los Campos Elíseos, como anuncia el título de Bernardo Pérez de Buerres Ramírez. Sus 182 páginas dan más recorrido que una nota breve de viaje y piden leer con calma, no solo consultar datos sueltos. No encaja con quien busca ficción sin una ciudad como eje ni con quien quiere una guía práctica de bolsillo.",
+      "texto": "París y los Campos Elíseos dan título al recorrido de Bernardo Pérez de Buerres Ramírez en 182 páginas. París: Más Allá de los Campos Elíseos: Novo Codex Editions se sitúa en viajes y ocio, con París como destino nombrado.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, adecuada para llevar en una bolsa durante una visita y leer por partes en descansos. Sus 182 páginas piden más tiempo que una guía breve, así que funciona mejor antes o después del paseo que como consulta rápida en la calle. En casa permite subrayar lugares citados en el título y volver a ellos.",
+      "texto": "Independently Published fechó el 2022-08-15 esta versión en tapa blanda de 182 páginas. París: Más Allá de los Campos Elíseos: Novo Codex Editions queda así en papel y en castellano, sin alternativa en Kindle o audiolibro.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor, Bernardo Pérez de Buerres Ramírez, con GIGI Y CHARLIE: Un Día de Aventuras. Se diferencia porque París: Más Allá de los Campos Elíseos: Novo Codex Editions pone una ciudad en el centro del título.",
+      "texto": "Casi Poesía: Rutas, Vivencias y Tradiciones.: Novo Codex Editions comparte autor y sello Novo Codex Editions, pero anuncia rutas y tradiciones frente al París de este libro. GIGI Y CHARLIE: Un Día de Aventuras pone a GIGI y CHARLIE en el centro, no los Campos Elíseos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798856014210"
+        "isbn-9798856014210",
+        "isbn-9798988971177",
+        "isbn-9798993187211",
+        "isbn-9798988971139"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "edd107edbb1b3dc7",
+  "fuente_hash": "22f8f5c05415024e",
   "origen": "meta-web"
 }

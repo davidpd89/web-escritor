@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores atraídos por el cruce entre biografía, ensayo y filosofía encuentran en Antonin Artaud una pieza concisa de 144 páginas. Queda lejos de quienes prefieren narrativa lineal de entretenimiento o divulgación ligera.",
+      "texto": "Heliogábalo: o el anarquista coronado: 16 (seriecero), de Antonin Artaud, centra su título en Heliogábalo y lo califica como anarquista coronado. Bauplan lo publica en castellano el 2026-03-18 como número 16 de seriecero, con 144 páginas entre ensayo, filosofía y biografías y memorias.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Bauplan, de 144 páginas, facilita subrayar y llevar el ejemplar en mochila o bolso. Al no figurar formatos electrónicos ni de audio, no cubre la lectura en pantalla ni la escucha.",
+      "texto": "Bauplan presenta las 144 páginas de Heliogábalo: o el anarquista coronado: 16 (seriecero) en tapa blanda. Antonin Artaud firma esta única presentación recogida entre los formatos disponibles.",
       "evidencias": [
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Walden: La vida en los bosques (NARRATIVA), de Henry David Thoreau, comparte el terreno del ensayo con Heliogábalo: o el anarquista coronado: 16 (seriecero). El título de Antonin Artaud nombra a Heliogábalo como anarquista coronado; el de Henry David Thoreau remite a la vida en los bosques.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788411724524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e34e7e688de1ffd3",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

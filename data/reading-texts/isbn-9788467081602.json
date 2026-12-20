@@ -4,39 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores dispuestos a afrontar una memoria extensa sobre la culpa, la herencia familiar y la historia del nazismo. Bas von Benda-Beckmann firma 760 páginas editadas por Editorial Espasa. Quienes prefieran un resumen breve o una novela ajena al testimonio familiar encontrarán un volumen exigente.",
+      "texto": "Bas von Benda-Beckmann escribe sobre su familia nazi, la culpa y la herencia. Son 760 páginas para quien busca memoria familiar ligada a no olvidar el pasado.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Construye un relato íntimo sobre la culpa, el legado familiar y la memoria histórica frente al pasado nazi para leer el presente. Reúne biografía, memoria e historia política en castellano, publicado el 15 de abril de 2026 por Editorial Espasa. Su extensión de 760 páginas sostiene un desarrollo amplio.",
+      "texto": "Culpa, herencia y memoria del pasado articulan Mi familia nazi, definido en el subtítulo como un relato íntimo. Bas von Benda-Beckmann une ese pasado familiar con comprender el presente, según la formulación completa del título.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y en Kindle, con 760 páginas en la edición de Editorial Espasa. Kindle evita cargar un volumen grueso en desplazamientos, mientras que la tapa blanda responde a la lectura tradicional en papel. No figura edición en tapa dura ni audiolibro.",
+      "texto": "Editorial Espasa ofrece Mi familia nazi en tapa blanda y en Kindle. La extensión impresa llega a 760 páginas, dato clave frente a la versión digital.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Concepción Arenal: La caminante y su sombra (Españoles Eminentes), de Anna Caballé, también reconstruye una vida con peso histórico. Bas von Benda-Beckmann escribe desde su propia familia nazi; Anna Caballé se centra en Concepción Arenal.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788430619283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7905c6aed231d125",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

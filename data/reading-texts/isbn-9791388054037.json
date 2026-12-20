@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan Poesía en Así procede el pájaro (El pájaro solitario), de Juan Antonio Bernier. Sus 68 páginas lo hacen breve; no encaja con quien espera una novela larga.",
+      "texto": "Así procede el pájaro (El pájaro solitario) reúne en 68 páginas la poesía de Juan Antonio Bernier. El pájaro del título y su condición de solitario dan la imagen central que anuncia el libro. Es un poemario breve de Editorial Pre-Textos, no una novela ni un ensayo extenso.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción es Tapa blanda, en la edición de Editorial Pre-Textos en castellano de Así procede el pájaro (El pájaro solitario), de Juan Antonio Bernier, con 68 páginas. Al tratarse de Poesía en un volumen breve, la cubierta flexible basta para llevarlo en un bolso, abrirlo por un poema suelto y releerlo sin la rigidez de un libro grueso. Es papel ligero para lectura interrumpida, en casa o fuera, más que un ejemplar de estantería.",
+      "texto": "Editorial Pre-Textos presenta Así procede el pájaro (El pájaro solitario) en tapa blanda, con 68 páginas. Juan Antonio Bernier queda así en un volumen corto y flexible, sin Kindle ni audiolibro entre los formatos disponibles. Quien lo busque en digital no encontrará esa alternativa recogida.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "idioma",
         "titulo",
-        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En la noche mediante (Poesía) también lleva la firma de Juan Antonio Bernier, como Así procede el pájaro (El pájaro solitario). Atlántida (Poesía), de Nieves Chillón, mantiene la marca de poesía en el título pero cambia de autora.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388054525",
+        "isbn-9791388054112"
       ]
     }
   ],

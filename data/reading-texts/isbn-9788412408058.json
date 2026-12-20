@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ensayo e historia en castellano de César De la Lama Chamorro, Un intelectual en su memoria, con 226 páginas. Es no ficción adulta para leer con calma y volver a pasajes. No encaja con quien busca ficción, lectura infantil o una guía práctica.",
+      "texto": "Un intelectual en su memoria plantea la memoria de un intelectual como eje. César De la Lama Chamorro lo firma en un volumen de 226 páginas.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "autores",
         "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en edición de Editorial Amarante de 226 páginas. En papel permite marcar, subrayar y consultar después sin pantalla. No consta en Kindle, por lo que leerlo fuera de casa implica cargar el volumen.",
+      "texto": "Editorial Amarante publica Un intelectual en su memoria en tapa blanda con 226 páginas, el 2021-09-01. César De la Lama Chamorro firma esta edición en castellano, recogida solo en ese formato.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Benito Arias Montano: En la escondida senda (Ensayo) nombra a Benito Arias Montano como figura central. Los maestros que no tuvimos desplaza el foco a los maestros, frente al intelectual de este título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388127298",
+        "isbn-9791387510558"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a2b81d693e9c22c",
+  "fuente_hash": "171467ea1cb5d8e1",
   "origen": "meta-web"
 }

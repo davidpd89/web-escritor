@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Susaeta - 10 luces de Navidad, de Susaeta Ediciones, con 20 páginas y motivo de luces navideñas para leer en voz alta y manipular. No encaja con quien quiere una historia larga por capítulos, porque el volumen está concebido como libro breve de Susaeta Ediciones para manos pequeñas.",
+      "texto": "Contar luces de Navidad hasta el número del título es el planteamiento de Susaeta - 10 luces de Navidad para público infantil. Susaeta Ediciones lo publicó en castellano el 8 de octubre de 2026.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, formato que para Susaeta - 10 luces de Navidad protege mejor sus 20 páginas de uso infantil y lectura compartida. Al ser tapa dura de Susaeta Ediciones, aguanta la manipulación repetida y funciona como regalo de temporada.",
+      "texto": "9788410848566 es el código de Susaeta - 10 luces de Navidad en Tapa dura, con 20 páginas en castellano. Susaeta Ediciones lo publicó el 8 de octubre de 2026, antes de la Navidad a la que alude el título. No figura una segunda presentación para ese código.",
       "evidencias": [
+        "isbn13",
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - Feliz Navidad (Mi primera Navidad) comparte el tema navideño, pero se presenta dentro de Mi primera Navidad frente a las luces numeradas de este título. Susaeta - Una Navidad feliz mantiene Navidad en el título sin anunciar luces.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410849457",
+        "isbn-9788410848467"
       ]
     }
   ],

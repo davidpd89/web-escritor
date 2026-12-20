@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juegos infames encaja con lectores de ficción contemporánea interesados en el misterio y las cuestiones familiares. Su combinación temática responde a intereses diferentes de quienes buscan exclusivamente aventuras fantásticas o libros prácticos sobre crianza.",
+      "texto": "Mónica Pérez Sobrino firma Juegos infames, narrativa contemporánea de 224 páginas. Los juegos del título, calificados de infames, sitúan el conflicto en una dinámica de juego con carga negativa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 224 páginas, la edición en tapa blanda permite leer en papel sin depender de un dispositivo electrónico. Kindle facilita continuar la lectura durante los desplazamientos, conservar el punto de lectura y adaptar el tamaño de la letra.",
+      "texto": "224 páginas en tapa blanda de Editorial Espasa o Kindle corresponden a Juegos infames, de Mónica Pérez Sobrino. Es narrativa contemporánea en castellano, fechada el 29 de abril de 2026. No consta audiolibro para este volumen breve.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "categorias",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El detalle (Biblioteca Breve), de Jesús Carrasco, pertenece a Biblioteca Breve, mientras Juegos infames no anuncia colección en el título. La mejor edad (Andanzas), de Luis García Montero, plantea la edad como eje desde su título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432249938",
+        "isbn-9788411077729"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "89440e244cc1f51e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

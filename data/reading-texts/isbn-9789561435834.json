@@ -1,30 +1,45 @@
 {
   "id": "isbn-9789561435834",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o ejerce en el ámbito de ciencia y necesita un manual extenso sobre endoscopia. No es una lectura de divulgación general ni narrativa, por su enfoque técnico y sus 912 páginas.",
+      "texto": "Alberto Espino y Jose Ignacio Vargas firman Endoscopía digestiva básica y avanzada, dentro de Manuales y formación. Básica y avanzada anuncian dos niveles de la endoscopía digestiva en un solo volumen de 912 páginas. Ediciones Ucsh lo fecha el 2026-08-01, con edición en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 912 páginas de Endoscopía digestiva básica y avanzada sirven para consulta en mesa y subrayado. En Kindle se lleva completo en el móvil y permite búsquedas rápidas del texto de Alberto Espino, Jose Ignacio Vargas.",
+      "texto": "912 páginas alcanza la edición de Ediciones Ucsh en tapa blanda, y también consta en Kindle. Endoscopía digestiva básica y avanzada es, por extensión, un manual voluminoso en papel.",
       "evidencias": [
         "titulo",
-        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guía y análisis de la Ley básica reguladora de la autonomía del paciente: Derechos y obligaciones en materia de información y documentación clínica. se acerca al ámbito sanitario, pero trata derechos del paciente y documentación clínica. Metodología de la psicología: Una investigación, paso a paso: 116 (Documentos de Trabajo), de Hilda Gambara D'Errico, Ignacio Montero García-Celay, cambia la endoscopía por metodología de investigación en psicología.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388608209",
+        "isbn-9788411680448"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bdeb8c2904e363fe",
+  "fuente_hash": "91cda1524510b52a",
   "origen": "meta-web"
 }

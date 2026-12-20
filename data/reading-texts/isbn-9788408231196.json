@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de romance que ya siguen a Alice Kellen y aceptan un volumen de 752 páginas. No encaja con quien busca una historia breve o un primer contacto corto con la autora.",
+      "texto": "752 páginas en estuche reúnen Estuche deja que ocurra, de Alice Kellen, en Editorial Planeta. Es para quien quiere ese conjunto de romance junto, identificado en el título con el 6 de Novela.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, pese a sus 752 páginas, lo que lo hace más manejable que un estuche rígido para leer en casa. No hay Kindle entre los formatos disponibles para aligerar el peso en desplazamientos.",
+      "texto": "Editorial Planeta edita el estuche en tapa blanda, con 752 páginas en total. No figuran Kindle ni audiolibro para Estuche deja que ocurra.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Deja que ocurra: Todo lo que nunca fuimos + Todo lo que somos juntos, de Alice Kellen, nombra las dos partes que el estuche reúne. Nosotros en la luna (Novela), de Alice Kellen, es en cambio una novela independiente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408317074",
+        "isbn-9788408318934"
       ]
     }
   ],

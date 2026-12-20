@@ -1,32 +1,45 @@
 {
   "id": "isbn-9788410677135",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien investiga el antirracismo y el movimiento obrero y quiere leer Racismo y sindicalismo: Luchas antirracistas en España y en el mundo: 570 (Investigación y Debate), de José Manuel Maroto Blanco; no encaja con quien busca relato novelado o autoayuda. Con 288 páginas y encuadre en ensayo dentro de Política y actualidad, pide interés por el análisis histórico y social.",
+      "texto": "La relación entre racismo, sindicalismo y movilización antirracista constituye el objeto de Racismo y sindicalismo: Luchas antirracistas en España y en el mundo: 570 (Investigación y Debate). José Manuel Maroto Blanco plantea un ámbito de análisis que conecta la actividad sindical con las luchas contra la discriminación racial en España y otros lugares del mundo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda. En Tapa blanda, las 288 páginas de Racismo y sindicalismo permiten subrayado y transporte a clase o a reuniones; es la edición de Los Libros de la Catarata del 2026-09-28.",
+      "texto": "Racismo y sindicalismo: Luchas antirracistas en España y en el mundo: 570 (Investigación y Debate) se publica en tapa blanda, con 288 páginas. Los Libros de la Catarata presenta esta edición en castellano, identificada con el ISBN 9788410677135 y fechada el 28 de septiembre de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "editorial",
+        "idioma",
+        "isbn13",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vivir contra el racismo: Pogromos y violencia racial en España: 540 (Investigación y Debate) comparte con Racismo y sindicalismo: Luchas antirracistas en España y en el mundo: 570 (Investigación y Debate) el estudio del racismo y las respuestas sociales frente a él. El primero delimita su asunto a los pogromos y la violencia racial en España; José Manuel Maroto Blanco amplía el ámbito geográfico y sitúa el sindicalismo en el centro de las luchas antirracistas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410675520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01d8a398c58278bc",
-  "origen": "meta-web"
+  "fuente_hash": "1d59d91a2bf5d480",
+  "origen": "copilot-web"
 }

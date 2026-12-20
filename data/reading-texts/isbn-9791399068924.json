@@ -1,31 +1,47 @@
 {
   "id": "isbn-9791399068924",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere probar a Alberto Seijo Catalán en una lectura de solo 32 páginas, en castellano y en tapa blanda. El título, La Costa de la Bruma, apunta a un escenario costero, pero la extensión manda: es para leer de una vez. No encaja con quien busque una novela extensa, muchos personajes o una trama desarrollada durante cientos de páginas.",
+      "texto": "La Costa de la Bruma, de Alberto Seijo Catalán, se sitúa en ocio y tiempo libre con solo 32 páginas. Esa brevedad define una lectura corta en castellano publicada por Sugaar Editorial.",
       "evidencias": [
+        "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "titulo"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Sugaar Editorial, en castellano. Con 32 páginas, es un librito ligero para llevar encima, prestar o leer en un trayecto corto sin cargar peso. No es el formato a elegir si se busca un ejemplar de estantería para conservar como pieza principal.",
+      "texto": "Sugaar Editorial ofrece La Costa de la Bruma, de Alberto Seijo Catalán, en Tapa blanda. Son 32 páginas en castellano, con ISBN 9791399068924, dentro de Ocio y tiempo libre y Ocio y aficiones. Tapa blanda es el único formato de la lista para este volumen breve de Alberto Seijo Catalán.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "idioma",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El rol al desnudo: Teoría y glosario de los juegos de rol, de Antonio Guarás Rubio, Carlos Ferrer Peñaranda, también pertenece al ocio, pero anuncia teoría y glosario. La Costa de la Bruma, con 32 páginas, presenta un título de lugar frente a ese planteamiento explicativo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399068955"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "24b3103fb9b0cfdf",
+  "fuente_hash": "c634e71b2eb03d1a",
   "origen": "meta-web"
 }

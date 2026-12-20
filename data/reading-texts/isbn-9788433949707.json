@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "136 páginas de ensayo y filosofía de Juan Evaristo Valls Boix sobre el gusto de perder hablan a quien disfruta discutir ideas de poder y política sin una trama que lo guíe. Queda lejos de quien busque autoayuda con pasos cerrados, una novela de personajes o un texto juvenil de lectura rápida.",
+      "texto": "Perder es el asunto de JOMO: El gusto de perder, de Juan Evaristo Valls Boix. Editorial Anagrama lo incluye en ensayo y filosofía, con solo 136 páginas. Esa brevedad lo separa de un tratado extenso sobre el mismo tema.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "JOMO: El gusto de perder, con 136 páginas, se lleva bien en tapa blanda para leerlo en dos o tres sesiones y subrayar argumentos de ensayo y filosofía. El ejemplar flexible entra en un bolso mediano y permite doblar una esquina o dejar notas para retomarlo en una conversación posterior.",
+      "texto": "Editorial Anagrama ofrece JOMO: El gusto de perder en tapa blanda y Kindle. Juan Evaristo Valls Boix se queda en 136 páginas en el impreso en castellano. El audiolibro no está entre las opciones.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo funciona la propaganda: 16 (meta·polis), de Jason Stanley, y Archivos Benjamin: 15 (meta·polis), de Fredric Jameson, comparten el ensayo como forma de análisis. Juan Evaristo Valls Boix, en cambio, pone el gusto de perder en el centro de JOMO: El gusto de perder. El contraste ayuda a situar su tema frente a propaganda y archivo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399083781",
+        "isbn-9791399152142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "166fa181861ad5be",
+  "fuente_hash": "6734ab2c9cc88b11",
   "origen": "meta-web"
 }

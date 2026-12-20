@@ -1,37 +1,34 @@
 {
   "id": "isbn-9781021164742",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Camino Recto Y Seguro Para Llegar Al Cielo..., de Antoni Maria Claret, encaja con lectores interesados en religión y espiritualidad. No encaja con quien busque una novela o una obra ajena a la vida cristiana.",
+      "texto": "Antoni Maria Claret plantea un camino recto y seguro para llegar al cielo en 254 páginas. Quien busca ese recorrido espiritual concreto tiene aquí el planteamiento anunciado en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Legare Street Press, en castellano, con 254 páginas, publicada el 2023-07-18. Esa extensión permite avanzar por capítulos sin que el libro resulte un volumen pesado para llevar. Quien lo lea en casa podrá releer pasajes con el libro abierto, y quien lo transporte lo llevará como un libro de extensión media.",
+      "texto": "Legare Street Press lo publica en tapa blanda y también en Kindle. El impreso suma 254 páginas en castellano, dato que permite comparar su extensión con otros títulos de Antoni Maria Claret.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "formatos_disponibles"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ejercicios Espirituales De San Ignacio... comparte autor con Camino Recto Y Seguro Para Llegar Al Cielo..., pues ambos son de Antoni Maria Claret. Los dos se inscriben en religión y espiritualidad. El primero se centra en los ejercicios y el segundo, en el camino que nombra su título.",
+      "texto": "Ejercicios Espirituales De San Ignacio... comparte autor y materia espiritual, pero se organiza en torno a los ejercicios de San Ignacio. Camino Recto Y Seguro Para Llegar Al Cielo... se presenta, en cambio, como camino hacia el cielo.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9781021172075"
@@ -40,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7889a32a7e1cdafe",
+  "fuente_hash": "4d20eb413f201870",
   "origen": "meta-web"
 }

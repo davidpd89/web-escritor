@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La investigación de un asesinato comunicado por un fantasma define el misterio de Me han asesinado: 465 (Libros del Tiempo / Biblioteca de Clásicos Policiacos). La señorita Purdy, una escritora instalada en Waterside Cottage, recibe una petición de ayuda de Lilian Kemp a través de una máquina de escribir. El relato combina pesquisa detectivesca y sucesos sobrenaturales.",
+      "texto": "El asesinato denunciado por un fantasma convierte Me han asesinado: 465 (Libros del Tiempo / Biblioteca de Clásicos Policiacos) en una lectura detectivesca con elementos sobrenaturales. G. M. Wilson sitúa a una escritora aficionada a investigar sucesos insólitos ante un crimen relacionado con los habitantes de una localidad aparentemente tranquila.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Waterside Cottage sirve de escenario inicial a un misterio que combina una investigación criminal con la presencia de un fantasma. Lilian Kemp utiliza una máquina de escribir para comunicar a la señorita Purdy que ha sido asesinada. La escritora decide investigar lo sucedido y acaba examinando los secretos de los habitantes del municipio.",
+      "texto": "En Waterside Cottage, la señorita Purdy se enfrenta a un misterio criminal con elementos sobrenaturales. El fantasma de Lilian Kemp denuncia su asesinato mediante una máquina de escribir y provoca una investigación sobre los secretos de los vecinos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ediciones Siruela publica Me han asesinado: 465 (Libros del Tiempo / Biblioteca de Clásicos Policiacos) en tapa dura. Esta edición en castellano tiene 248 páginas y pertenece a Libros del Tiempo / Biblioteca de Clásicos Policiacos, con el número 465. Su fecha editorial es el 18 de noviembre de 2026.",
+      "texto": "Las 248 páginas de Me han asesinado: 465 (Libros del Tiempo / Biblioteca de Clásicos Policiacos) corresponden a la edición en tapa dura de Ediciones Siruela. La novela de G. M. Wilson también figura en Kindle, como alternativa digital al volumen en castellano integrado en la Biblioteca de Clásicos Policiacos.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "autores",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Asesinato en el campo de golf (Biblioteca Agatha Christie) comparte con Me han asesinado: 465 (Libros del Tiempo / Biblioteca de Clásicos Policiacos) el planteamiento de un crimen como eje de la lectura policiaca. La obra de G. M. Wilson introduce una diferencia concreta: el asesinato llega a conocimiento de la investigadora mediante el fantasma de Lilian Kemp, que utiliza una máquina de escribir.",
+      "texto": "Asesinato en el campo de golf (Biblioteca Agatha Christie) comparte con Me han asesinado: 465 (Libros del Tiempo / Biblioteca de Clásicos Policiacos) el planteamiento de un crimen como centro de la lectura detectivesca. Agatha Christie sitúa el asesinato en un campo de golf, mientras que G. M. Wilson introduce una víctima fantasmal que pide ayuda mediante una máquina de escribir.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -45,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "136649bb9e7976e1",
+  "fuente_hash": "a020c862cfa2d6f9",
   "origen": "copilot-web"
 }

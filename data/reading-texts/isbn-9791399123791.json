@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en libros ilustrados y propuestas editoriales vinculadas al arte gráfico. Su presentación visual lo diferencia de las obras que desarrollan sus contenidos exclusivamente mediante texto.",
+      "texto": "Vivir en un árbol (Libro ilustrado), firmado por Nina Editorial, cruza ensayo, arte y diseño y política y actualidad en un formato visual. Encaja con quien busca una aproximación ilustrada a asuntos públicos y de diseño antes que un tratado académico convencional.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 100 páginas y proporciona una encuadernación rígida para conservar el volumen. En un libro ilustrado, el soporte físico permite apreciar la composición de las páginas y favorece su consulta repetida.",
+      "texto": "La Granja Editorial edita este título en castellano con 100 páginas y cubierta de tapa dura, acorde con su condición de libro ilustrado. No figuran variantes digitales ni de bolsillo, con salida fechada el 2026-10-05.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "idioma",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En relación con España en viñetas: La creación del estado de las Autonomías a través del humor gráfico (1977 - 1983): 3 (Comunicación), de Itziar Reguero Sanz, comparte el cruce entre imagen y política, pero prescinde del archivo de humor gráfico de 1977 - 1983. Respecto a Andalucía: Pueblo, cultura y conciencia: Expresiones culturales actuales que dan forma al andalucismo del siglo XXI, de Varios autores, se distingue por su resolución en libro ilustrado unitario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788413203812",
+        "isbn-9791370201562"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0f12e76d97de2407",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

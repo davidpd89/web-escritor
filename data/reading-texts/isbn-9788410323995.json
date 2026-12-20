@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca aventuras de Homero en edición portátil de 352 páginas. No encaja con quien prefiere una versión en cómic de pocas páginas.",
+      "texto": "Homero en edición portátil es la propuesta de ODISEA Liberada (edición portátil), con 352 páginas. Es un clásico de aventuras en poesía para quien busca la Odisea en un solo volumen manejable.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,35 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 352 páginas y presentación de edición portátil en el título. Es un grosor asumible para mochila y lectura por tramos. Quien lea en pantalla no tiene aquí opción en Kindle.",
+      "texto": "352 páginas en tapa blanda forman ODISEA Liberada (edición portátil), de Homero, en Clásicos Liberados. La edición en castellano lleva ISBN 9788410323995 y fecha 2025-10-01, sin Kindle citado. La marca edición portátil del título la distingue de La Odisea (edición coleccionista) (Inolvidables).",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "isbn13",
+        "fecha_publicacion",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pack Homero (contiene: La odisea | La Ilíada) (Ediciones Conmemorativas) reúne La odisea y La Ilíada de Homero. ODISEA Liberada (edición portátil) se limita a la Odisea en 352 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491058144",
+        "isbn-9788427255982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e41e93d3a86593c6",
+  "fuente_hash": "e01c024d70289692",
   "origen": "meta-web"
 }

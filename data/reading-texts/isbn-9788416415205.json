@@ -1,32 +1,34 @@
 {
   "id": "isbn-9788416415205",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a estudiantes de dirección de cocina y lectores que necesitan conocimientos sobre el tratamiento profesional de los alimentos. No responde a la búsqueda de un recetario doméstico, ya que su contenido se concentra en la preparación previa, los rendimientos y la conservación.",
+      "texto": "Procesos de preelaboración y conservación en cocina (CFGS DIRECCIÓN DE COCINA) detalla preelaboración de hortalizas, carne, pescado y marisco, además de envasado y regeneración. G. Bartra D. Infantes firma el manual del ciclo citado.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 208 páginas en tapa blanda permiten transportar el manual entre el aula y el espacio de estudio. El formato impreso facilita marcar los apartados correspondientes a cada grupo de alimentos y consultarlos durante el repaso.",
+      "texto": "Procesos de preelaboración y conservación en cocina (CFGS DIRECCIÓN DE COCINA) alcanza 208 páginas en castellano. Editorial Altamar lo fecha el 2026-10-30 y lo encuaderna en tapa blanda, sin Kindle para el ciclo citado.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El manual comparte autoría y contenidos sobre materias primas con Control del aprovisionamiento de materias primas (MODULOS TRANSVERSALES - COCINA). Este último se centra en el abastecimiento, mientras que Procesos de preelaboración y conservación en cocina (CFGS DIRECCIÓN DE COCINA) amplía el estudio al tratamiento, envasado y conservación de los alimentos.",
+      "texto": "Control del aprovisionamiento de materias primas (MODULOS TRANSVERSALES - COCINA), de G. Bartra D. Infantes, comparte autoría y cocina, pero se ocupa de materias primas en restauración. Aquí el recorrido va de la preelaboración de alimentos a su conservación y regeneración.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -36,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae3450ad8ce2e7c2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "17e6d42ebfa44bb7",
+  "origen": "meta-web"
 }

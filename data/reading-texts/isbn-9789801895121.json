@@ -1,29 +1,47 @@
 {
   "id": "isbn-9789801895121",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para quien trabaja en ventas y quiere un enfoque basado en claridad, como indica el propio título de Majo Besson. Quien busque una novela o un texto ajeno a economía y empresa no encontrará aquí su lectura, pese a que la editorial lo incluye en economía, juvenil.",
+      "texto": "Sell with sense: La nueva forma de vender porque el cliente ya no compra presión, sino claridad contrapone presión y claridad en la venta. Majo Besson lo desarrolla en 340 páginas en castellano, dentro de economía y empresa y manuales y formación. Su publicación editorial es 2026-08-13 y el cliente aparece como centro del subtítulo.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "idioma",
         "categorias",
-        "sinopsis_editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figuran Tapa blanda y Kindle, con 340 páginas en la edición de Sánchez Molina, Yesmin Daniela. La tapa blanda sirve para anotar y tener a mano en reuniones; en Kindle se lleva entero en el móvil y permite búsquedas rápidas.",
+      "texto": "340 páginas tiene Sell with sense, de Majo Besson, en tapa blanda de Sánchez Molina, Yesmin Daniela, y también está en Kindle. La edición es en castellano, con publicación editorial 2026-08-13. La elección queda entre el volumen impreso sobre vender con claridad y la versión digital en Kindle.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Omnicanalidad y neuromarketing en el punto de venta: estrategias avanzadas de experiencia de cliente y ventas en el entorno actual, de Cristina Sánchez Haro, comparte cliente y ventas como centro. Sell with sense, de Majo Besson, se distingue por contraponer presión y claridad en el subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388502026"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "39701c7c915f891b",
+  "fuente_hash": "07ccd6f8fc6d5f72",
   "origen": "meta-web"
 }

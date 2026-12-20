@@ -4,35 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con bebés y primeras edades que empiezan con los colores y necesitan libro de cartón resistente. No encaja con quien busca lectura seguida, porque Susaeta - Colores (Relieves y huecos) consta de 10 páginas y se incluye en infantil.",
+      "texto": "Colores es el aprendizaje que Susaeta Ediciones pone en Relieves y huecos, en 10 páginas de cartón. Quien busca trabajar los colores tocando el libro encuentra ese recurso en el título de la colección.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "formato_edicion",
-        "categorias"
+        "edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa tocando los relieves y huecos que dan forma a cada color, como indica el propio título Susaeta - Colores (Relieves y huecos). El formato libro de cartón de Susaeta Ediciones aguanta la manipulación de 10 páginas.",
+      "texto": "Relieves y huecos pide tocar mientras se reconocen los colores en 10 páginas de cartón. El dedo sigue el relieve y el hueco de cada página y el adulto nombra el color que se está tocando. Así, Colores se trabaja con la vista y con el tacto a la vez.",
       "evidencias": [
         "titulo",
-        "edicion",
         "numero_paginas",
-        "autores"
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo figura solo en Tapa dura, como Libro de cartón de Susaeta Ediciones con 10 páginas. Ese cartón grueso de Susaeta - Colores (Relieves y huecos) resiste mordidas y tirones, se abre plano para tocar los relieves y huecos y se guarda en cualquier rincón del cuarto.",
+      "texto": "Susaeta - Colores (Relieves y huecos) sale en libro de cartón en tapa dura, con 10 páginas y fecha 2026-06-19. Susaeta Ediciones lo ofrece solo impreso, donde se pueden tocar los relieves y huecos. Kindle y audiolibro no reproducen ese gesto táctil y no figuran entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "edicion",
-        "numero_paginas",
         "titulo",
-        "editorial",
-        "autores"
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - Formas (Relieves y huecos) comparte el recurso táctil, pero trabaja las formas. Susaeta - Colores (Relieves y huecos) se centra en colores, frente a Colores (Bebé feliz), que comparte tema sin nombrar relieves ni huecos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370343880",
+        "isbn-9791370343071"
       ]
     }
   ],

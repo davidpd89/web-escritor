@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que buscan poesía en un volumen breve de 56 páginas. Su propuesta pertenece a la lectura lírica y responde a expectativas diferentes de las de quienes prefieren una narración extensa o un argumento novelesco.",
+      "texto": "Alfredo Buxán reúne poesía en La noche a solas, título que lo identifica como el n.º 17 de La garza roja. La noche y la soledad nombran el centro del libro. Sus 56 páginas lo sitúan como un poemario breve de Aflera.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 56 páginas de poesía en castellano. Su extensión reducida y encuadernación flexible facilitan el transporte, la lectura en sesiones breves y la relectura de fragmentos seleccionados.",
+      "texto": "Aflera edita La noche a solas, de Alfredo Buxán, en tapa blanda con 56 páginas. Es el n.º 17 de La garza roja, en castellano y con fecha editorial 2026-11-03. La alternativa digital y la tapa dura quedan fuera de los formatos registrados para este poemario.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mirar despacio: 18 (La garza roja), de Ulpiano Ros, continúa la misma colección tras este volumen. La noche a solas: 17 (La garza roja) queda identificado por la noche y la soledad de su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412988857",
+        "isbn-9788410907539"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1f7ad5290f0b182d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una lectura breve de 124 páginas de Sara Llorente Valbuena. No encaja con quien espera una biografía extensa o una novela de varios cientos de páginas.",
+      "texto": "Sara Llorente Valbuena firma Postdromía, incluida en narrativa contemporánea por Talón de Aquiles. Quien busca una obra contemporánea breve encuentra 124 páginas en castellano bajo un título de una sola palabra. La fecha de publicación es 2026-10-01.",
       "evidencias": [
         "autores",
+        "titulo",
+        "sinopsis_editorial",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Postdromía, de Sara Llorente Valbuena, viene en tapa blanda de Talón de Aquiles con 124 páginas. Es un volumen ligero para leer en una o dos sesiones, llevar en el bolso y terminar sin la carga de una novela larga. Quien busque tapa dura para regalo o edición digital no la encontrará entre los formatos disponibles.",
+      "texto": "Talón de Aquiles edita Postdromía, de Sara Llorente Valbuena, en tapa blanda con 124 páginas. No hay Kindle ni audiolibro entre los formatos disponibles para esta edición en castellano del 2026-10-01. Su ISBN es 9791388536533.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Samarandis (Una habitación propia), de Victoria Ruiz Díaz, lleva Una habitación propia entre paréntesis. Postdromía, de Sara Llorente Valbuena, se presenta con un título de una sola palabra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388536519"
       ]
     }
   ],

@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la ciencia ficción que sienten curiosidad por una temática navideña. Sus 430 páginas suponen una lectura de mayor recorrido que la de un cuento breve de Navidad.",
+      "texto": "Las Crónicas de Santa Claus: el secreto de la Navidad, de Dorian Thacker, combina Santa Claus, Navidad y forma de crónicas dentro de Fantasía. Sus 430 páginas le dan extensión de novela, no de cuento navideño breve.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para una lectura prolongada en papel, la tapa blanda reúne las 430 páginas de la edición física. El formato Kindle permite ajustar el tamaño de letra y continuar la lectura desde un dispositivo compatible sin transportar el volumen.",
+      "texto": "430 páginas en tapa blanda componen la edición de Grupo Editorial Círculo Rojo de Las Crónicas de Santa Claus: el secreto de la Navidad. Con fecha 2026-10-13, también figura en Kindle.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Reino de Dreamia: El Rescate Mágico comparte un mundo fantástico, pero gira en torno a un rescate mágico en Dreamia. Las llaves de Vanaheim desplaza el escenario a Vanaheim, frente al secreto de la Navidad de Santa Claus.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370607623",
+        "isbn-9791370607562"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8525760f5802481a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "954537b0ac0e307a",
+  "origen": "meta-web"
 }

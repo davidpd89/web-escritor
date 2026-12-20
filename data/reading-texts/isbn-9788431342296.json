@@ -1,32 +1,44 @@
 {
   "id": "isbn-9788431342296",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere profundizar en la Navidad desde los evangelios, con un texto breve de 184 páginas de Vicente Balaguer en castellano. Lo edita Ediciones Universidad de Navarra,s.a y lo sitúa en religión y espiritualidad, con publicación de 2026-11-18, útil para lectura personal o grupo de estudio. No encaja si buscas novela navideña, libro infantil ilustrado o recetario de fiestas.",
+      "texto": "Vicente Balaguer centra Los evangelios de la navidad en los evangelios vinculados a la navidad. Ediciones Universidad de Navarra,s.a lo incluye en religión y espiritualidad, con 184 páginas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores",
-        "idioma",
         "editorial",
-        "categorias",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aquí figura solo en Tapa blanda, con 184 páginas, de Ediciones Universidad de Navarra,s.a. Al ser corto, se lee de una sentada y se presta bien para subrayar pasajes y llevar a grupo de estudio.",
+      "texto": "184 páginas en tapa blanda componen Los evangelios de la navidad en castellano. Ediciones Universidad de Navarra,s.a no recoge Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "titulo",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El misterio eucarístico (Apuntes), de Pablo Blanco Sarto, centra su título en el misterio eucarístico. Los evangelios de la navidad, de Vicente Balaguer, centra el suyo en los evangelios de la navidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431341558"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0632d4d6720660b7",
+  "fuente_hash": "9b9919047d8d32da",
   "origen": "meta-web"
 }

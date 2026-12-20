@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788410871564",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales y estudiantes que necesitan Rogers. Manual de cuidados intensivos pediátricos de Wynne Morrison Md Mbe, Kristen Nelson Mcmillan Md, Donald H. Shaffner Md, Meghan Bernier MD como manual de consulta. No encaja con lector general de narrativa, porque es un título de Manuales y formación con 688 páginas.",
+      "texto": "Cuidados intensivos pediátricos es el eje clínico de esta obra firmada por Wynne Morrison Md Mbe, Kristen Nelson Mcmillan Md, Donald H. Shaffner Md y Meghan Bernier MD. Responde a necesidades de formación y consulta especializada bajo el sello Lippincott Williams & Wilkins.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 688 páginas sirven para tenerlo abierto en mesa o guardia y hacer anotaciones. En Kindle permite buscar un concepto dentro del manual desde el móvil durante la práctica.",
+      "texto": "Rogers. Manual de cuidados intensivos pediátricos reúne 688 páginas en tapa blanda bajo el sello Lippincott Williams & Wilkins y cuenta con edición en Kindle. La ficha en castellano, fechada el 2026-10-14, no incluye audiolibro entre los formatos disponibles. La versión impresa fija la paginación completa del manual, mientras que Kindle ofrece la alternativa electrónica sin tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Manual de fracturas, de Kenneth Egol MD, este volumen acota su alcance a Rogers. Manual de cuidados intensivos pediátricos en lugar de a la traumatología. También difiere de Manual Washington de dermatología (The Washington Manual®), de Martha Laurin Council, David Sheinbein MD, Lynn A. Cornelius MD por su especialidad clínica.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410871397",
+        "isbn-9788410871625"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a42f28bf80c92614",
-  "origen": "meta-web"
+  "fuente_hash": "96e054a9bc3f6e50",
+  "origen": "gemini-web"
 }

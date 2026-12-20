@@ -4,31 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos breves en castellano, con ¡Felices Fiestas! (Narrativa) de Luis Antonio Calderón Nágera y sus 96 páginas. No encaja con quien quiere novela larga o ensayo.",
+      "texto": "Luis Antonio Calderón Nágera firma ¡Felices Fiestas! (Narrativa) como una pieza breve articulada en torno a la narrativa en castellano. El paréntesis del título marca su adscripción a la prosa de ficción frente a otros registros.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¡Felices Fiestas! (Narrativa), de Luis Antonio Calderón Nágera, se presenta en tapa blanda en castellano, con 96 páginas y edición de Eolas Ediciones del 2026-10-02. Con esa extensión se lee de una sentada y ocupa poco en la mochila, útil para llevar y prestar.",
+      "texto": "Noventa y seis páginas componen el ejemplar de Eolas Ediciones para ¡Felices Fiestas! (Narrativa), editado en tapa blanda. La ficha registra su salida el 2026-10-02 sin otras variantes en el catálogo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "edicion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Canciones de amor (levemente) desafinadas (Narrativa), de Ignacio Fernández Herrero, el título remite a un motivo festivo concreto en lugar de a una variación lírica. También se separa de Extinción: 47 (Las puertas de lo posible), de Armando Rosselot C., por no integrarse en esa numeración de serie.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387753986",
+        "isbn-9791387753771"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "16f6f1c4d11e99bb",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

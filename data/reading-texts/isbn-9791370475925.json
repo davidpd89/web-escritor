@@ -4,35 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en sociabilidad, vida cotidiana y culturas políticas en el País Vasco-Navarro contemporáneo. No es una lectura de divulgación ligera: son 332 páginas de Leyre Arrieta Alberdi y Santiago de Pablo.",
+      "texto": "Leyre Arrieta Alberdi y Santiago de Pablo abordan en La trama de lo cotidiano. Sociabilidad, vida cotidiana y culturas políticas en el País Vasco-Navarro contemporáneo la intersección entre vida diaria y política. Encaja con lectores interesados en historia contemporánea del ámbito vasco-navarro.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda cómo se cruzan sociabilidad y vida cotidiana con las culturas políticas, según anuncia su subtítulo. El foco territorial es el País Vasco-Navarro contemporáneo, no una historia general sin marco geográfico.",
-      "evidencias": [
         "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, publicada por Editorial Dykinson, con 332 páginas sobre el País Vasco-Navarro contemporáneo. Ese acabado aligera un ensayo histórico de Leyre Arrieta Alberdi y Santiago de Pablo pensado para consultar, subrayar y transportar, a cambio de proteger menos las esquinas que una tapa dura.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Sociabilidad, prácticas cotidianas y culturas políticas articulan el análisis de La trama de lo cotidiano. Sociabilidad, vida cotidiana y culturas políticas en el País Vasco-Navarro contemporáneo. Editorial Dykinson, S.l. publica el volumen en castellano con fecha 2026-10-15.",
       "evidencias": [
+        "titulo",
+        "edicion",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Editorial Dykinson, S.l. edita La trama de lo cotidiano. Sociabilidad, vida cotidiana y culturas políticas en el País Vasco-Navarro contemporáneo únicamente en tapa blanda, con una extensión de 332 páginas. La publicación figura fechada el 2026-10-15 en castellano y no dispone de otras encuadernaciones ni ediciones electrónicas bajo el ISBN 9791370475925.",
+      "evidencias": [
+        "edicion",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo",
-        "autores",
-        "categorias"
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia del exilio político vasco (1939-1979). Comunidades políticas diaspóricas: 70 (Serie Historia Contemporánea) examina el desplazamiento y la militancia fuera del territorio, a diferencia de La trama de lo cotidiano. Sociabilidad, vida cotidiana y culturas políticas en el País Vasco-Navarro contemporáneo, centrada en la sociabilidad local. Breve historia del mundo contemporáneo- 2026: Desde 1776 hasta hoy (Ensayo) adopta una escala cronológica y geográfica mucho más amplia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387605445",
+        "isbn-9788413198149"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "be6bc4a49b2f6b09",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

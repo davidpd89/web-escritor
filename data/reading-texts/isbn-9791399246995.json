@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan combinar el interés por la historia con la narrativa de misterio e intriga. Se ajusta menos a quienes desean estudiar acontecimientos históricos mediante un ensayo documental o prefieren una ficción centrada exclusivamente en las relaciones sentimentales.",
+      "texto": "Historia y misterio son las dos etiquetas editoriales de Operación Rata Escarlata, de Víctor Manuel del Pozo. Quien busque intriga con marco histórico tiene 348 páginas, una extensión de novela desarrollada y no de relato breve.",
       "evidencias": [
         "categorias",
+        "titulo",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 348 páginas en castellano. Su encuadernación flexible permite manejar el volumen durante sesiones de lectura prolongadas y facilita llevarlo fuera de casa sin la rigidez de una cubierta dura.",
+      "texto": "Operación Rata Escarlata, de Víctor Manuel del Pozo, sale solo en tapa blanda de Suseya Ediciones, en castellano y con 348 páginas. La ficha lo sitúa entre novela histórica y misterio y thriller, con publicación del 2026-08-03. Sin Kindle ni audiolibro, esa intriga histórica de 348 páginas se lee únicamente en el ejemplar blando.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cada tarde a las ocho, de Víctor M. del Pozo, comparte firma parecida y tono de cita horaria en el título. Operación Rata Escarlata se presenta como operación e intriga histórica, frente a esa escena repetida cada tarde.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412957297"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e8d5952f5a292df3",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

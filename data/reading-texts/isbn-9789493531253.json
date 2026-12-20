@@ -1,41 +1,34 @@
 {
   "id": "isbn-9789493531253",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en el arte y su contexto histórico, especialmente cuando prefieren acercarse a una figura concreta. Encaja menos con quienes buscan una novela de ficción o un manual de técnicas artísticas.",
+      "texto": "De Monir Shahroudy Farmanfarmaian se ocupa un volumen de 224 páginas firmado por Asrin Haidari, Reza Daftarian y Sussan Babaie. Editado por Hannibal Books en castellano el 2026-10-21, reúne referencias a historia y a arte y diseño para quien consulta obra monográfica.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 224 páginas en castellano. Es un formato que permite combinar la lectura por sesiones con la consulta de pasajes concretos y el transporte del ejemplar.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Puede compararse con 100 historias breves sobre diseño por su interés común en la cultura artística. El libro de Asrin Haidari, Reza Daftarian y Sussan Babaie se centra en una figura concreta, mientras Cristóbal Páez plantea una lectura distribuida en historias breves sobre diseño.",
+      "texto": "Hannibal Books publica Monir Shahroudy Farmanfarmaian únicamente en tapa blanda, con 224 páginas y código ISBN 9789493531253. No constan versiones en tapa dura, Kindle ni audiolibro en los formatos disponibles.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788419555601"
+        "editorial",
+        "numero_paginas",
+        "isbn13",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab01d10f900739d2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dc8327e66495bc13",
+  "origen": "gemini-web"
 }

@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee novela histórica y narrativa contemporánea de trasfondo histórico. No encaja con quien busque un ensayo o un libro de historia pura, porque La Yegua (Narrativás Históricas Contemporáneas), de Angharad Hampshire, es una narración.",
+      "texto": "Angharad Hampshire sitúa La Yegua (Narrativás Históricas Contemporáneas) en el cruce entre novela histórica y narrativa contemporánea. Quien busque un volumen extenso publicado el 2026-10-14 por Editora y Distribuidora Hispano Americana encontrará una propuesta de 384 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, en edición de Editora y Distribuidora Hispano Americana, con 384 páginas. La encuadernación protege una lectura larga de narrativa histórica contemporánea y se conserva bien en la estantería. Quien busque un ejemplar resistente para releer o regalar tiene en esta edición la única opción.",
+      "texto": "Tapa dura es la única edición registrada para La Yegua (Narrativás Históricas Contemporáneas), con 384 páginas en castellano. El sello Editora y Distribuidora Hispano Americana, S.a. firma esta tirada fechada el 2026-10-14.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "idioma",
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El gran robo (Narrativas Históricas Contemporáneas), de Jordi Sierra i Fabra comparte el enfoque de Narrativas Históricas Contemporáneas con La Yegua (Narrativás Históricas Contemporáneas), aunque cambia la autoría. Sáhara 75 (Narrativas Históricas Contemporáneas), de César Ramírez ofrece otra referencia cercana dentro del catálogo con un marco temporal distinto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788435065665",
+        "isbn-9788435064729"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8edac1960515f42b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

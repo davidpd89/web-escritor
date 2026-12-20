@@ -1,27 +1,56 @@
 {
   "id": "isbn-9798237436327",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el esoterismo hermético y en la aplicación cotidiana de principios espirituales. Su planteamiento exige una disposición hacia la reflexión personal y se distancia de las propuestas que presentan la espiritualidad como una solución automática a los problemas.",
+      "texto": "Quienes buscan una lectura hermética centrada en las siete leyes universales de El Kybalion encuentran aquí un desarrollo extenso de 738 páginas firmado por Lorena Tercon Arbiza. El tono directo de la obra prescinde de fórmulas suaves y apunta a lectores habituados al esoterismo denso.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El enfoque esotérico sobre El Kybalion plantea gobernar los vehículos propios, limpiar canales sutiles y desmantelar la inercia cotidiana. Lorena Tercon Arbiza sitúa el trabajo espiritual en el terreno práctico de cada día antes que en cumbres inaccesibles.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 738 páginas, una extensión considerable para una obra de reflexión espiritual. El soporte impreso permite distribuir la lectura en sesiones, realizar anotaciones y regresar a los pasajes dedicados al pensamiento hermético y al trabajo interior.",
+      "texto": "Tapa blanda es la única encuadernación registrada para Un Abordaje Esotérico a las Siete Leyes Universales de El Kybalion (Arcanah Bacana) en el sello de Lorena Tercon Arbiza. El volumen reúne 738 páginas en castellano con fecha de publicación del 30 de octubre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Navegando el Universo: Un mapa para entender las influencias cósmicas que moldean nuestra vida, este volumen se apoya en las siete leyes de El Kybalion con un tono más combativo hacia el simulacro. Con Aforismos para reflexionar y meditar: 109 (Fragmentos) comparte el interés por la vida interior, aunque aquí prima un desarrollo de 738 páginas frente a las anotaciones breves.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781571899064",
+        "isbn-9791387548278"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dff6e517af27bec1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dbccd1d1710edb17",
+  "origen": "gemini-web"
 }

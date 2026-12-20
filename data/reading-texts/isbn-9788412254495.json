@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance contemporáneo en castellano de la mano de Carmen Amil Vena. No encaja con quien quiere otro género, porque Querida Amalia se incluye en romance y no en aventura o misterio.",
+      "texto": "Querida Amalia, de Carmen Amil Vena, se clasifica como romance en castellano y pone el nombre Amalia en el centro del título. LiterUp Ediciones lo publicó en 2022 dentro de esa línea romántica. Su encaje está en quien busca una historia de romance identificada por su protagonista o destinataria.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 192 páginas que se leen en dos o tres tardes y no abultan en el bolso. Para Querida Amalia, de Carmen Amil Vena, ese formato de LiterUp Ediciones facilita subrayar y prestar sin miedo al peso.",
+      "texto": "192 páginas en tapa blanda de LiterUp Ediciones forman la presentación de Querida Amalia. Carmen Amil Vena firma esta edición en castellano de 2022. Tapa dura y Kindle no aparecen entre los formatos de la novela romántica.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "titulo",
         "autores",
-        "editorial"
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A doce pasos de ti (ROMANTICA), de Carmen Amil, comparte cercanía autoral y marca romántica explícita. 25 citas y un café (ACTUAL), de Laura Alonso, anuncia citas y café, mientras Querida Amalia se presenta con un nombre propio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399124552",
+        "isbn-9791399120578"
       ]
     }
   ],

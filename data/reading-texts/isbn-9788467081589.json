@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuada para lectores adultos que buscan ficción de ambientación histórica y vínculos familiares, y menos indicada para quien prefiere ensayo o ciencia ficción. Fiona Davis firma esta novela editada por Editorial Espasa en castellano. Quienes busquen relatos breves o tramas centradas en la actualidad inmediata notarán otra orientación.",
+      "texto": "Fiona Davis titula El silencio de la reina a una novela histórica con componente de misterio. Una reina ocupa el centro del título y marca el marco de época.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Editorial Espasa sostiene mejor sus 432 páginas en estantería o como ejemplar de regalo. La edición Kindle facilita leer una extensión larga en desplazamientos sin cargar con el libro físico. No figuran tapa blanda ni audiolibro entre los formatos disponibles.",
+      "texto": "Editorial Espasa publica El silencio de la reina en tapa dura, con 432 páginas. También está en Kindle, alternativa digital a ese volumen de Fiona Davis.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aquitania: Edición limitada a precio especial (Colección Especial), de Eva García Sáenz de Urturi, comparte el marco histórico y una figura femenina de poder en el título. El misterio de las hermanas Flowers, de Michelle Collins Anderson, pone el misterio en unas hermanas, no en una reina.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410479371",
+        "isbn-9788408326649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84b975205bf27b79",
-  "origen": "gemini-web"
+  "fuente_hash": "4e911459ab907c60",
+  "origen": "meta-web"
 }

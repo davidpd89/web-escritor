@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Radu Paraschivescu firma una novela histórica de 240 páginas en La mariposa negra (Ficción). Quien prefiera narrativa actual sin componente histórico o lecturas infantiles queda fuera de su planteamiento.",
+      "texto": "240 páginas de novela histórica componen La mariposa negra (Ficción), de Radu Paraschivescu, también incluida en narrativa contemporánea, novela juvenil e historia. La mariposa negra del título y la etiqueta Ficción distinguen esta propuesta de Omen Ediciones.",
       "evidencias": [
+        "numero_paginas",
+        "categorias",
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Radu Paraschivescu publica en Omen Ediciones una novela histórica de 240 páginas en tapa blanda. El ejemplar flexible encaja mejor en una bolsa de diario que un volumen rígido y permite leerlo en trayectos sin cargar demasiado. Para conservarlo como pieza de regalo o llevarlo en el móvil habría que buscar otra edición, porque aquí solo consta esa.",
+      "texto": "Omen Ediciones publica La mariposa negra (Ficción), de Radu Paraschivescu, en Tapa blanda de 240 páginas, en castellano, el 11 de marzo de 2026. No hay Kindle ni audiolibro, así que esta novela histórica se lee en ese único volumen impreso.",
       "evidencias": [
-        "autores",
         "editorial",
-        "categorias",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Guerra de las dos rosas. Estirpe (EDICION BESTSELLER) anuncia guerra y estirpe; La mariposa negra (Ficción) anuncia una mariposa negra. La sonata sin nombre (Grandes novelas) pone una sonata sin nombre frente a ese animal del título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417128180",
+        "isbn-9788466685108"
       ]
     }
   ],

@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una obra breve de Jorge Alberto Gudiño. Sus 192 páginas dejan fuera a quien prefiera novelas extensas o una lectura infantil.",
+      "texto": "Jorge Alberto Gudiño presenta Yo soy el otoño / I Am the Fall en edición bilingüe de título, con 192 páginas. Quien busca narrativa contemporánea breve tiene aquí esa extensión y el otoño como imagen central.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, un formato ligero para llevar y leer fuera de casa. Con 192 páginas, el ejemplar resulta manejable sin recurrir a pantalla.",
+      "texto": "Jorge Alberto Gudiño vio publicado Yo soy el otoño / I Am the Fall el 17 de junio de 2025. Penguin Random House Grupo Editorial lo presenta en castellano, con 192 páginas y cubiertas blandas. Bajo el ISBN 9786073855198 no consta otra presentación.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "fecha_publicacion",
+        "editorial",
+        "idioma",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cometas en el cielo / The Kite Runner, de Khaled Hosseini, también combina título en español y en inglés. Yo soy el otoño / I Am the Fall, de Jorge Alberto Gudiño, se distingue por poner la voz en primera persona y la estación en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073865692"
       ]
     }
   ],

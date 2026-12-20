@@ -4,34 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Santa Teresa de Jesús ocupa 440 páginas en Libro de la vida (Penguin Clásicos), en libro de bolsillo. Es lectura sostenida para quien busque espiritualidad clásica, no una guía breve. Quien prefiera ficción contemporánea o textos cortos encontrará una extensión considerable.",
+      "texto": "Libro de la vida presenta la vida de Santa Teresa de Jesús contada por Santa Teresa de Jesús. Sus 440 páginas piden una lectura seguida de ese relato en primera persona del título.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "440 páginas en tapa blanda de Penguin Clásicos se llevan mejor que un tomo en tapa dura de igual extensión. No consta Kindle, así que Santa Teresa de Jesús se leerá en papel. El formato de bolsillo ayuda a transportarlo, aunque sigue siendo un volumen grueso.",
+      "texto": "440 páginas en tapa blanda forman Libro de la vida en castellano. No consta otro formato disponible para esta edición de Santa Teresa de Jesús.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Camino de perfección: Edicion Lux (Clásicos cristianos lux) comparte autora, Santa Teresa de Jesús, en una edición con estampación en oro. Libro de la vida (Penguin Clásicos) se ofrece en cambio en libro de bolsillo.",
+      "texto": "Camino de perfección: Edicion Lux (Clásicos cristianos lux) comparte autoría de Santa Teresa de Jesús, pero su título anuncia un camino de perfección. Libro de la vida se orienta por su título al relato de una vida, no a ese camino.",
       "evidencias": [
         "titulo",
-        "autores",
-        "edicion",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -41,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6072c29b2e387b96",
+  "fuente_hash": "bee79cdbb344da4b",
   "origen": "meta-web"
 }

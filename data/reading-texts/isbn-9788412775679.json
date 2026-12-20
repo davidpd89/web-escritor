@@ -4,27 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Eva e a maza, de Francisco Alvarez Koki, incluida en Poesía. Encaja con lectores de poesia en castellano de 246 páginas; no encaja con quien busque manual o novela policiaca.",
+      "texto": "Eva e a maza, de Francisco Alvarez Koki, pertenece al ámbito de la poesía, aunque Editorial Juglar también lo relaciona con la narrativa contemporánea. El volumen reúne 246 páginas en castellano, una extensión que permite distinguirlo de poemarios más breves dentro de la producción poética.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo esta en Tapa blanda según los formatos disponibles. Sus 246 páginas en tapa blanda de Editorial Juglar facilitan la lectura lineal y la consulta de poemas sueltos.",
+      "texto": "Las 246 páginas de Eva e a maza, de Francisco Alvarez Koki, se presentan en tapa blanda, el formato recogido para esta publicación de Editorial Juglar. El volumen está editado en castellano y lleva el ISBN 9788412775679, que permite identificar esta edición concreta de la obra poética.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Despoblados, de Andres Martiin Dominguez, comparte con Eva e a maza, de Francisco Alvarez Koki, su vinculación con la poesía y el sello Editorial Juglar. La diferencia más concreta está en la extensión: Eva e a maza reúne 246 páginas, mientras que Despoblados se presenta como una obra poética independiente dentro del mismo entorno editorial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788412839456"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "04065d4030dbff44",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

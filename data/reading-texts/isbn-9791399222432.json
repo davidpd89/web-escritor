@@ -1,31 +1,43 @@
 {
   "id": "isbn-9791399222432",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita en Estudios geografia montaña (Egm): Estado de salud de los bosques en las sierras de Urbasa y de Lokiz (II) y su relación con los recursos hídricos y los valores climáticos: 1, de Juan Luis Erce Eguaras, un trabajo corto sobre bosques, recursos hídricos y valores climáticos. No encaja con quien busca narrativa de ficción o un manual general fuera del ámbito de ciencia y geografía de montaña.",
+      "texto": "Bosques de las sierras de Urbasa y de Lokiz centran Estudios geografia montaña (Egm): Estado de salud de los bosques en las sierras de Urbasa y de Lokiz (II) y su relación con los recursos hídricos y los valores climáticos: 1, de Juan Luis Erce Eguaras. El título lo identifica como el n.º 1 y su brevedad (62 páginas) orienta la lectura hacia consulta técnica o académica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro de Juan Luis Erce Eguaras sobre las sierras de Urbasa y Lokiz está disponible en tapa blanda, con 62 páginas. Ese formato permite llevarlo al campo, hacer anotaciones al margen y consultar los datos de bosques, agua y clima sin depender de pantalla.",
+      "texto": "Sesenta y dos páginas en castellano componen la edición en rústica del trabajo de Juan Luis Erce Eguaras. El registro consigna exclusivamente tapa blanda, con fecha 2026-12-15.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
         "autores",
-        "editorial"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Geografía política: Economía-mundo, Estado-nación y localidad: 6 (Ecúmene) guarda cercanía con el estudio de Juan Luis Erce Eguaras por el componente territorial del enunciado. La obra de Urbasa y Lokiz acota su foco a masas forestales, agua y clima en 62 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399181463"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17a4c04a353240af",
-  "origen": "meta-web"
+  "fuente_hash": "d69ecbeadabef580",
+  "origen": "gemini-web"
 }

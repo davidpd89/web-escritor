@@ -1,28 +1,50 @@
 {
   "id": "isbn-9788470577253",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Contemplativos bailando con Dios encaja con lectores interesados en integrar la espiritualidad en sus responsabilidades y relaciones cotidianas. Se ajusta menos a quienes buscan técnicas de bienestar completamente desvinculadas de la fe religiosa.",
+      "texto": "Eduardo Camino plantea la vida contemplativa dentro del trabajo, la familia y el descanso diario en 186 páginas. Conviene a lectores interesados en espiritualidad cristiana aplicada a la rutina cotidiana.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El ruido, las pantallas y la posibilidad de percibir a Dios en lo ordinario organizan el texto de Ediciones Cristiandad. Eduardo Camino y Pablo Sendra defienden una mirada contemplativa sin apartarse del mundo.",
+      "evidencias": [
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 186 páginas y permite subrayar reflexiones o incorporar anotaciones personales. Kindle facilita la lectura en momentos breves del día y la recuperación de fragmentos mediante marcadores digitales.",
+      "texto": "Tapa blanda y Kindle conviven en las opciones disponibles para este título de 186 páginas editado el 2026-10-12. La edición impresa de Ediciones Cristiandad mantiene el volumen físico de 186 páginas, mientras Kindle ofrece la versión digital del mismo catálogo.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El resplandor de la pausa: Una invitación a la contemplación (Religión. Fuera de Colección), coincide en el pulso contemplativo frente a la prisa, pero ancla su pregunta en la vida laboral y familiar de 186 páginas. Se separa de Una vida con sentido: Lo que San Benito puede enseñarte hoy (No ficción crossover) por no apoyarse en el comentario de una regla monástica.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788427259799",
+        "isbn-9788432175770"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "acfa40837980e98e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1c1f2b84ec5b2376",
+  "origen": "gemini-web"
 }

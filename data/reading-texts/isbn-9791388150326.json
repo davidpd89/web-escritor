@@ -4,24 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en las aventuras de extensión reducida. Sus 40 páginas permiten organizar sesiones cortas de lectura y se alejan del tipo de experiencia que buscan quienes prefieren novelas juveniles largas.",
+      "texto": "Infantil y breve es el recorrido de Minidino y monopalo: 0 (Triceratops), escrito por Pablo Muñoz Muñoz para Editorial Rimpompante. Sus 40 páginas en tapa dura y la etiqueta Infantil y juvenil lo sitúan en el arranque de la serie Triceratops, junto a las menciones a psicología y ensayo de la ficha.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 40 páginas del volumen durante su manipulación habitual. Esta encuadernación resulta funcional para la lectura compartida, las relecturas frecuentes y la conservación del ejemplar en una biblioteca infantil.",
+      "texto": "Cuarenta páginas componen la encuadernación en tapa dura de Editorial Rimpompante, fechada el 2026-10-22 bajo el ISBN 9791388150326. Minidino y monopalo: 0 (Triceratops), firmado por Pablo Muñoz Muñoz en castellano, carece de tirada en tapa blanda o formato electrónico.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Candy: 0 (El gato León), de Ana Lojo Chan, comparte la numeración cero de serie pero cambia el protagonista animal y la colección. Con El Mago de Oz: 8 mágicos pop ups (Cuentos y ficción), de Maria Triquell, Ana Petisco García, se separa por el planteamiento de cuento clásico y el recurso de pop ups frente a la propuesta de Pablo Muñoz Muñoz.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388150227",
+        "isbn-9788428575140"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "39a1e7ba14b29103",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

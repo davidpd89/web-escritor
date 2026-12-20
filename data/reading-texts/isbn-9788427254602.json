@@ -4,36 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige principalmente a lectores jóvenes interesados en comprender la neurodivergencia y a familiares que quieran acercarse a esta realidad. Su temática psicológica y su orientación divulgativa responden a intereses distintos de los de quien busca una historia de ficción.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Jimena González aborda la neurodivergencia a través del autismo, las altas capacidades y el déficit de atención con o sin hiperactividad. El enfoque combina la divulgación psicológica con cuestiones relacionadas con el conocimiento personal y el ámbito familiar.",
+      "texto": "Autismo, altas capacidades y (T)DAH articulan el enfoque de Así que era eso: soy neurodivergente: Todo sobre Autismo, Altas Capacidades y (T)DAH (No ficción crossover) para lectores juveniles. Jimena González reúne estos ejes en un volumen de 256 páginas publicado en febrero de 2026.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La neurodivergencia se examina desde la psicología y la divulgación científica en este título de Molino. El texto conecta el autismo, las altas capacidades y el (T)DAH con las etiquetas de autoayuda y familia que recoge el catálogo editorial.",
+      "evidencias": [
+        "categorias",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 256 páginas en castellano. El formato permite alternar la lectura continuada con la consulta de cuestiones concretas y realizar anotaciones directamente sobre el papel.",
+      "texto": "Molino publica la edición en castellano de Así que era eso: soy neurodivergente: Todo sobre Autismo, Altas Capacidades y (T)DAH (No ficción crossover) en tapa blanda, con 256 páginas fechadas el 26 de febrero de 2026. El catálogo no recoge alternativa en tapa dura, Kindle ni audiolibro para el texto de Jimena González. Con ese único formato registrado, la elección se reduce a comprobar si la encuadernación blanda encaja con el uso previsto.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "editorial",
         "idioma",
-        "titulo"
+        "titulo",
+        "formato_edicion",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dormir para vivir: La ciencia del descanso en la era del cansancio comparte el registro divulgativo sobre el funcionamiento humano, pero acota el foco al sueño frente al espectro de neurodivergencia de Jimena González. Con El cerebro en reposo: Descubre cómo la ciencia y el arte de no hacer nada pueden mejorar tu vida (Divulgación) coincide en la vocación explicativa, aunque se centra en el descanso y la inactividad.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387534271",
+        "isbn-9788449345685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c7daa71f0bd8da6e",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cabaret utópico de posguerra se orienta a lectores adultos interesados en el ensayo y el arte, especialmente en cuestiones vinculadas con el cabaret y la posguerra. La obra de Alba M. Gálvez Vidal tiene 138 páginas y no responde al planteamiento de una novela de ficción o un manual práctico de creación artística.",
+      "texto": "Alba M. Gálvez Vidal une cabaret, utopía y posguerra en Cabaret utópico de posguerra. El ensayo ocupa 138 páginas con ese periodo como marco nombrado.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cabaret utópico de posguerra cuenta con una edición de 138 páginas en tapa blanda, publicada por Kaótica Libros. Su extensión permite llevar el volumen físico para leerlo o consultarlo fuera de casa. El castellano es el idioma de esta edición.",
+      "texto": "138 páginas en tapa blanda y en castellano definen la edición Kaótica Libros de Cabaret utópico de posguerra. Alba M. Gálvez Vidal no cuenta aquí con Kindle ni tapa dura entre los formatos disponibles. Para identificarla basta el ISBN 9791399156218.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apocalipsis cine, de Peter Szendy, e Historia(s) Queer del tatuaje (Nebulosa), de Sara Swanson, miran prácticas culturales desde el cine y el tatuaje. Alba M. Gálvez Vidal se desplaza al cabaret utópico de posguerra, con un periodo histórico explícito en el título. La comparación sirve para separar objeto de estudio y marco temporal antes de elegir.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399156294",
+        "isbn-9789566439059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "49d788ad3232f5b0",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

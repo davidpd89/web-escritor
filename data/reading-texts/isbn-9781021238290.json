@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien le interese el manifiesto que Antonio López Santa de Anna dirigió a sus conciudadanos como general de división. No encaja con quien busque una biografía completa ni una novela sobre su vida.",
+      "texto": "Antonio López De Santa-Anna se dirige Á Sus Conciudadanos en Manifiesto Del General De División, Benemérito De La Patria Antonio López De Santa-Anna, Á Sus Conciudadanos. Interesa a quien estudia documentos políticos firmados por el propio general, con Antonio López Santa de Anna como autor.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Legare Street Press. Sus 70 páginas lo convierten en una lectura corta, fácil de llevar y de releer para consultar el documento.",
+      "texto": "70 páginas bastan para Manifiesto Del General De División, Benemérito De La Patria Antonio López De Santa-Anna, Á Sus Conciudadanos, de Antonio López Santa de Anna. Es un volumen breve de Legare Street Press, fechado el 2023-07-18 y con ISBN 9781021238290. Figura en Tapa blanda en castellano, sin alternativa en Kindle o audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contestación De Don Lorenzo Montúfar Á Don Antonio José De Irisarri: Publicada En Londres El Año De 1863 también es una intervención pública dirigida a un interlocutor concreto. La diferencia está en el destinatario: Lorenzo Montúfar contesta a Antonio José de Irisarri, mientras Antonio López De Santa-Anna habla Á Sus Conciudadanos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021259202"
       ]
     }
   ],

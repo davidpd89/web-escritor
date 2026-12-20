@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que quieren a Amélie Nothomb en 136 páginas. No encaja con quien busca una novela larga, porque Antichrista: 754 (Compactos) es breve y de bolsillo.",
+      "texto": "Antichrista: 754 (Compactos) es una obra de narrativa contemporánea de Amélie Nothomb. Su publicación dentro de Compactos, con el número 754 indicado en el título, permite identificarla dentro de esa colección de Editorial Anagrama.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda deja las 136 páginas de Amélie Nothomb en un volumen ligero para leer fuera de casa y terminar en pocas sesiones. En papel resulta fácil volver a una escena marcada y prestar el ejemplar. Quien prefiera pantalla tendrá que elegir otra edición, porque esta de Editorial Anagrama es impresa.",
+      "texto": "El volumen de bolsillo de Antichrista: 754 (Compactos) tiene 136 páginas y encuadernación en tapa blanda. Editorial Anagrama publicó esta edición en castellano el 2021-01-27, con ISBN 9788433960788.",
       "evidencias": [
+        "titulo",
         "edicion",
-        "formatos_disponibles",
         "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El sabotaje amoroso: 689 (Compactos) comparte con Antichrista: 754 (Compactos) la autoría de Amélie Nothomb y su pertenencia a Compactos. Los títulos identifican entregas distintas de la colección, con los números 689 y 754 respectivamente, mientras que El sabotaje amoroso señala expresamente el amor como asunto de su título.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433977939"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "516562d0ebaa495a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

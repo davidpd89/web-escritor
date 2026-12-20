@@ -4,25 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y con familias que buscan una lectura extensa, ya que Mientras todo cambia tiene 348 páginas. No encaja con quien espera un álbum breve o una lectura de pocas páginas para una sola sesión.",
+      "texto": "Pensado para el tramo infantil y juvenil, Mientras todo cambia responde a búsquedas ligadas a esa franja y a la dinámica familiar. Diana Galena firma una obra publicada por Diana Pérez Pérez que suma 348 páginas en castellano.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, práctica para llevar en la mochila pese a sus 348 páginas. Al ser un volumen grueso, la cubierta flexible facilita abrirlo y transportarlo, aunque exige más cuidado si se comparte entre varios lectores.",
+      "texto": "Publicado en tapa blanda por Diana Pérez Pérez, este ejemplar reúne 348 páginas y carece de variantes en otros soportes según el catálogo. Quien busque edición en e-book o audiolibro no encontrará esas opciones listadas aquí.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "da88506ce2bc7a2a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

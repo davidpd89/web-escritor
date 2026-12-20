@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788410651159",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Paul Nicklen y quiere ver cómo fotografía la naturaleza desde arte y diseño. Quien busque un manual de cámara genérico o ficción encontrará que no es su lectura.",
+      "texto": "Paul Nicklen explica en Maestros de la fotografía. Paul Nicklen. Cómo fotografío la naturaleza su manera de fotografiar la naturaleza. El título lo coloca dentro de Maestros de la fotografía y en primera persona.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 192 páginas de extensión contenida. Ese formato facilita llevarlo en mochila, consultarlo junto a las imágenes y regalarlo sin que ocupe mucho.",
+      "texto": "192 páginas en tapa blanda forman la edición de Hoaki de Cómo fotografío la naturaleza, el volumen de Paul Nicklen dentro de Maestros de la fotografía. Está en castellano, se clasifica en arte y diseño y su fecha de publicación es 2026-09-07. No consta Kindle ni audiolibro, así que quien quiera el cómo fotografío la naturaleza de Paul Nicklen lo recibe en ese ejemplar impreso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "categorias",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fotografía consciente. Una práctica meditativa para capturar instantes únicos, de Paul Sanders, plantea la fotografía como práctica meditativa, frente al cómo fotografío la naturaleza de Paul Nicklen. Fotografía Creativa. Descubre los trucos e ideas de los grandes maestros contemporáneos., de Lorna Yabsley, reúne a varios maestros contemporáneos en el subtítulo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410651005",
+        "isbn-9788410651135"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d7f9c6a96bd998b",
+  "fuente_hash": "a5cc98a6552b7996",
   "origen": "meta-web"
 }

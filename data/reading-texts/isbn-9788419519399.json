@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance y narrativa contemporánea en 196 páginas. No encaja con quien evita las historias sentimentales, porque La tinta de tus besos se presenta desde el título en clave amorosa.",
+      "texto": "Ana DMoras une tinta y besos en La tinta de tus besos, clasificada en Romance y con 196 páginas. Editorial La Calle la fecha el 2025-12-12, así que es una novedad breve del género. Quien busque romance sin serie numerada en el título encuentra esa presentación directa.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa blanda de Editorial La Calle para las 196 páginas de La tinta de tus besos. Es un ejemplar manejable para llevar en el bolso, prestar o regalar sin el peso de una edición rígida. Quien prefiera leer romance en el móvil no tiene aquí opción Kindle entre los formatos disponibles.",
+      "texto": "Editorial La Calle edita 196 páginas en tapa blanda como único formato. No consta Kindle para La tinta de tus besos.",
       "evidencias": [
-        "titulo",
         "editorial",
         "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los cinco besos de la luna, de Miriam Mosquera, pone cinco besos y la luna en el título. La tinta de tus besos, de Ana DMoras, cambia la luna por la tinta y no numera los besos. El amor y otras malas decisiones, de Mireia Cosano, desplaza el foco hacia decisiones, no hacia besos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419514912",
+        "isbn-9791388108068"
       ]
     }
   ],

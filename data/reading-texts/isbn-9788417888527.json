@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el oficio biográfico y en la historia desde una perspectiva coral. Quienes busquen una biografía centrada en una sola figura o una lectura breve encontrarán aquí una obra colectiva de 420 páginas.",
+      "texto": "Manuel Alberca Serrano, Hermione Lee, Paul Preston y otros autores dialogan sobre biografía. Quien estudia cómo se escriben vidas encuentra un enfoque interdisciplinar en 420 páginas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la escritura biográfica y la historia mediante un planteamiento interdisciplinar con diecisiete firmas. Reúne aportaciones de autores como Manuel Alberca Serrano, Paul Preston y Anna Caballé Masforroll en torno a trayectorias vitales y procesos históricos.",
+      "texto": "Cómo se escribe una vida y qué disciplinas intervienen articulan este diálogo interdisciplinar sobre biografía. Manuel Alberca Serrano, Hermione Lee, Paul Preston y otros autores participan en el número 149 de Historia, publicado por Editorial Universidad de Cantabria.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible en tapa blanda responde a una consulta de biblioteca o estudio prolongado a lo largo de sus 420 páginas. Es un formato manejable para anotar referencias, aunque menos resistente en estantería que una encuadernación rígida.",
+      "texto": "420 páginas en tapa blanda componen el volumen de Editorial Universidad de Cantabria, ISBN 9788417888527. Fechado el 2022-08-08, el impreso en castellano es la única presentación registrada de Travesías biográficas.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el ámbito histórico y la firma de Adrián Magaldi Fernández con El arte de perder: Alfonso Osorio, una biografía en transición (Política y Sociedad en la Historia de España), de Adrián Magaldi Fernández. A diferencia de ese título, centrado en una figura concreta, Travesías biográficas. Un diálogo interdisciplinar: 149 (Historia) reúne un diálogo entre múltiples autores.",
+      "texto": "El arte de perder: Alfonso Osorio, una biografía en transición (Política y Sociedad en la Historia de España) sigue a una sola persona, Alfonso Osorio. Travesías biográficas se diferencia por reunir a Manuel Alberca Serrano, Paul Preston y otros autores en un diálogo interdisciplinar.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788425919374"
@@ -44,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c1ae7ad0cb8a833d",
-  "origen": "gemini-web"
+  "fuente_hash": "bda622573ff326be",
+  "origen": "meta-web"
 }

@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan un libro breve en castellano de 104 páginas. No encaja con quien busca novela, ensayo o manual práctico, porque Una veta en la madera de Carlos Olmo Bau es un poemario en tapa blanda.",
+      "texto": "Carlos Olmo Bau publica poesía en Una veta en la madera, editado por La Nube de Piedra en 104 páginas. La veta y la madera del título son la imagen que identifica el conjunto frente a otros poemarios del catálogo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "titulo",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 104 páginas hacen un volumen ligero para llevar y regalar y para lectura en ratos cortos. Al estar solo en tapa blanda, no hay edición en tapa dura, Kindle o audiolibro; el papel es la forma de leerlo y conservarlo.",
+      "texto": "Una veta en la madera llega en castellano en tapa blanda de La Nube de Piedra, con 104 páginas y fecha editorial 2026-11-09. No figura Kindle ni audiolibro entre los formatos.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "formato_edicion"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El camino del haiku (Literatura) anuncia una forma concreta, el haiku, en su título. Una veta en la madera no nombra una forma poética y se titula con una imagen de la madera.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410404359"
       ]
     }
   ],

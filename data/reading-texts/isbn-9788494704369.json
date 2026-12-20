@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Paraíso podrido de Jenny Hval, publicado por Amor de Madre en castellano. Encaja con lectores de narrativa contemporánea que prefieren textos breves de 156 páginas; no encaja con quien quiera saga larga o infantil.",
+      "texto": "Jenny Hval firma una narrativa contemporánea de 156 páginas titulada Paraíso podrido. Quien sigue a la autora y busca una novela breve en castellano encuentra aquí esa medida concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Paraíso podrido de Jenny Hval está en Tapa blanda, con 156 páginas. La edición de Amor de Madre en castellano, de 2021-05-01, en formato tapa blanda, se lee en pocas sesiones y cabe en mochila o mesita. En tapa blanda permite anotar y prestar el ejemplar sin depender del móvil.",
+      "texto": "Amor de Madre fecha Paraíso podrido el 2021-05-01 y lo presenta en tapa blanda. Jenny Hval queda así en un volumen en castellano de 156 páginas, dentro de narrativa contemporánea. El dato decisivo es esa brevedad impresa frente a novelas más extensas de la misma autora en el catálogo.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
         "fecha_publicacion",
-        "formato_edicion",
-        "idioma"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "categorias",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Chicas contra Dios comparte autora, Jenny Hval, con Paraíso podrido. Cambia el título y con él el punto de partida nominal, mientras que Hay un gato, de Sara Riveiro Capeáns, traslada la comparación a otra firma.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789878272627",
+        "isbn-9788412941210"
       ]
     }
   ],

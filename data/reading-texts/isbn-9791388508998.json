@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de la poesía contemporánea en castellano y de libros breves para leer poco a poco. No encaja con quien busque una novela con trama seguida, porque Lucha y huida se publica como poesía.",
+      "texto": "Aiora Arrese Ayerbe concentra en 158 páginas una propuesta poética de extensión contenida, sin mezcla con relato ni ensayo. Encaja con quien prefiere un poemario unitario frente a compilaciones de varios autores.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para sus 158 páginas y para releer poemas sueltos. Funciona bien como libro de mesilla o para llevar en el bolso y leer en ratos cortos.",
+      "texto": "Diversidad Literaria publica este ejemplar en Tapa blanda, en castellano, con 158 páginas y fecha 2026-11-03. El catálogo recoge únicamente esta edición física asociada al ISBN 9791388508998.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Antología poética: 120 (Colección Literaria Ojo de Pez), la obra de Aiora Arrese Ayerbe se presenta como un volumen unitario de 158 páginas sin el marco de colección numerada. Comparte el formato en tapa blanda y la extensión contenida con Versátil, aunque aquí la edición de Diversidad Literaria SL queda fechada el 2026-11-03 bajo un único ISBN.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas",
+        "edicion",
+        "fecha_publicacion",
+        "isbn13"
+      ],
+      "enlaces": [
+        "isbn-9791388508868",
+        "isbn-9788477894421"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "13d485075e0583ce",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

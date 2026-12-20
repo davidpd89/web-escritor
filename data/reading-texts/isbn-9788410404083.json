@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic interesados en historias de misterio reunidas en un solo tomo de Taro Bonten. El título anuncia varias historias, así que la lectura avanza por piezas y no por una única novela gráfica cerrada. Sus 288 páginas lo apartan de quien busque un álbum breve o una primera lectura rápida en viñetas.",
+      "texto": "Ruri la tatuadora y otras historias de chicas malas, de Taro Bonten, se anuncia como varias historias en un cómic de 288 páginas. Ruri y su oficio de tatuadora dan nombre al conjunto.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Satori Ediciones lo edita en tapa blanda, con 288 páginas, un tomo grueso para leer en casa con calma. La cubierta flexible aligera un volumen extenso, pero sigue pesando para llevarlo a diario en la mochila. Es formato para avanzar por historias en sesiones separadas y guardarlo luego junto a otros cómics del mismo autor.",
+      "texto": "288 páginas en tapa blanda reúnen las historias de Ruri la tatuadora en Satori Ediciones. La salida está fechada el 1 de septiembre de 2025 y lleva el ISBN 9788410404083. No se registra otra presentación en castellano.",
       "evidencias": [
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carne desgarrada, de Taro Bonten, comparte autor con Ruri la tatuadora y otras historias de chicas malas. Este volumen se diferencia porque reúne a Ruri con otras historias, según su propio título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387995416"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bedf4ecacda638ac",
+  "fuente_hash": "df059be3c6a33280",
   "origen": "meta-web"
 }

@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El sueño de una loca, de Fernando Markaida Arcona encaja con lectores adultos que disfrutan de la poesía en volúmenes breves. Con 114 páginas, no encaja con quien busque una novela o un libro extenso de narrativa.",
+      "texto": "El sueño de una loca, de Fernando Markaida Arcona, es un poemario de 114 páginas en castellano. Quien busca poesía contemporánea en un volumen breve, sin la extensión de una antología, encuentra aquí una obra firmada por un solo autor. La fecha editorial indicada es 2026-11-05 y Diversidad Literaria figura como editorial.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato ligero para llevar sus 114 páginas en el bolso o la mochila y leerlo en ratos cortos. Esa brevedad lo hace cómodo para releer poemas sueltos sin cargar con un volumen pesado.",
+      "texto": "114 páginas componen el ejemplar en tapa blanda de El sueño de una loca. Diversidad Literaria SL aparece en la edición, mientras Diversidad Literaria consta como editorial. No hay Kindle ni audiolibro entre los formatos disponibles para este poemario de Fernando Markaida Arcona.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "edicion",
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alguna perla para un rosario, de María Goñi, ofrece otro poemario breve para contrastar voz y motivos. Lucha y huida, de Aiora Arrese Ayerbe, plantea desde su título un eje distinto al sueño que nombra El sueño de una loca.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388508905",
+        "isbn-9791388508998"
       ]
     }
   ],

@@ -1,29 +1,44 @@
 {
   "id": "isbn-9791387915018",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que preparan o imaginan un recorrido por el país andino citado en el título. Javier Sánchez Martínez firma 216 páginas de viajes, así que encaja menos con quien busca una novela o una guía de otro destino.",
+      "texto": "Perú asombroso: El país andino de las mil caras (Guías Singulares), de Javier Sánchez Martínez, pone el foco en Perú como país andino. Quien busque una guía de viajes sobre Perú en Guías Singulares tiene aquí ese título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Perú asombroso: El país andino de las mil caras (Guías Singulares) se hojea y se marca durante la preparación del viaje. En Kindle, sus 216 páginas viajan en el móvil para consultarlas sobre la marcha.",
+      "texto": "Javier Sánchez Martínez firma las 216 páginas en castellano que Anaya Touring publica en tapa blanda, con ISBN 9791387915018. Kindle consta también para Perú asombroso: El país andino de las mil caras (Guías Singulares). No hay tapa dura registrada para esta guía de Guías Singulares, fechada editorialmente el 1 de abril de 2026.",
       "evidencias": [
-        "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "editorial",
+        "formato_edicion",
+        "isbn13",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Portugal secreto (Guías Singulares), de Àlex Tarradellas Gordo, comparte la colección Guías Singulares con Perú asombroso: El país andino de las mil caras (Guías Singulares). Cambia el país del título, Portugal frente a Perú, y cambia la autoría.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788491588030"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "33f379a055ac2c23",
+  "fuente_hash": "fee20c88a167e354",
   "origen": "meta-web"
 }

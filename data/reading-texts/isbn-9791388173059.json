@@ -4,33 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos de novela negra que buscan investigaciones criminales vinculadas al folclore y al territorio. Encaja menos con quienes prefieren misterios ligeros, sin violencia ni referencias a supersticiones locales.",
+      "texto": "Tres tramas de intriga situadas en el Oriente de Asturias definen el perfil de Pack Astur Noir: Leyendas locales, intriga, asesinatos y supersticiones ambientados en Asturias. Reúne los casos de Berta Vega en Colombres, la muerte de Emilio Noval en Cangas de Onís y un encierro vinculado a la noche de San Juan.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La trilogía de Marta Huelves combina investigación criminal y tradiciones populares de Asturias. El entorno geográfico, las leyendas y la relación entre acontecimientos pasados y presentes aportan un componente regional a las historias de suspense.",
+      "texto": "La memoria del tejo, El tercer lago y Flor de agua forman el conjunto de Marta Huelves. Reúne 1192 páginas de misterio, secuestros, asesinatos en hoteles monasterio y supersticiones costeras.",
       "evidencias": [
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne la trilogía en un conjunto de 1192 páginas. Este formato permite adquirir las novelas juntas y alternar su lectura sin tener que comprar cada título por separado.",
+      "texto": "Con 1192 páginas en tapa blanda, el catálogo solo ofrece esta edición de Embolsillo para Pack Astur Noir: Leyendas locales, intriga, asesinatos y supersticiones ambientados en Asturias. Reúne en un solo tomo La memoria del tejo, El tercer lago y Flor de agua bajo el ISBN 9791388173059. La fecha de publicación registrada es 2026-11-04 en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El último verano de Melanie (Novela de intriga), de Marta Zurera se acerca por el peso del enigma y las versiones cruzadas en torno a un suceso. En cambio, Pack Astur Noir: Leyendas locales, intriga, asesinatos y supersticiones ambientados en Asturias. encadena tres investigaciones rurales en 1192 páginas, mientras que Criminales sin sombra, de Juan Carlos Galindo sitúa el crimen en el ámbito del arte y la corrupción.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425375903",
+        "isbn-9791387928285"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6a2e606943f2d19e",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en historia del arte y en el influjo de Pompeya en el neoclásico. No encaja con quien espera una guía turística o una novela, porque Fantasmas de Pompeya: Un viaje al neoclásico (Ensayo) es un ensayo de 208 páginas.",
+      "texto": "Manuel Gregorio González sitúa Fantasmas de Pompeya: Un viaje al neoclásico (Ensayo) en la estela del neoclasicismo y el pasado de Pompeya. Editado por Athenaica Ediciones el 2026-10-21, el ejemplar suma 208 páginas en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fantasmas de Pompeya: Un viaje al neoclásico (Ensayo) está en Tapa blanda, 208 páginas, en edición de Athenaica Ediciones del 2026-10-21. El formato blando facilita llevarlo a la biblioteca o al museo y abrirlo con una mano mientras se toman notas. Con ese número de páginas, cabe en bolso y no exige atril.",
+      "texto": "Athenaica Ediciones edita Fantasmas de Pompeya: Un viaje al neoclásico (Ensayo) en Tapa blanda con 208 páginas e ISBN 9791388127274. El catálogo no recoge alternativas en tapa dura, formato digital Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "edicion"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con El arte modernista y la arquitectura de Julio Galán Carvajal (1875–1939) (Estudios históricos La Olmeda), de José Fernando González Romero, coincide en tratar patrimonio y arquitectura, pero se desplaza de Pompeya al modernismo de Julio Galán Carvajal. A diferencia de Die not hat ein ende!: Los Beatles, Hamburgo y el Star-Club, de Fernando Silva Salas, centrado en la música, este título gira en torno a lo neoclásico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387694654",
+        "isbn-9791387790950"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "89f9dba49fe07331",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

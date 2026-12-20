@@ -4,24 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio y thriller de Lorenzo Silva que aceptan una novela de 400 páginas. Quien prefiera relatos cortos o géneros sin misterio puede elegir otro título del autor.",
+      "texto": "La marca del meridiano, de Lorenzo Silva, figura como una novela de misterio y thriller para público adulto. Dentro del catálogo del autor aparece relacionada con La niebla y la doncella y Las fuerzas contrarias, títulos vinculados a Bevilacqua y Chamorro. Su clasificación sitúa la lectura en la narrativa de intriga.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, un formato sólido para conservar sus 400 páginas. Es la opción disponible para leer en papel, prestar o regalar.",
+      "texto": "Editorial Planeta publica La marca del meridiano en tapa dura. Esta edición de Lorenzo Silva tiene 400 páginas en castellano, corresponde al ISBN 9788408031239 y lleva fecha de publicación del 26 de agosto de 2026. La encuadernación indicada para este volumen es de cubierta rígida.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La niebla y la doncella: Serie Bevilacqua y Chamorro. Edición limitada a precio especial (Colección Especial) comparte con La marca del meridiano la autoría de Lorenzo Silva y su vinculación con el misterio. La primera se identifica expresamente con la serie Bevilacqua y Chamorro, mientras que La marca del meridiano figura como novela de misterio y thriller. Esta última cuenta con una edición de Editorial Planeta en tapa dura de 400 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "editorial",
+        "edicion",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788423369997"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a4970235d8c12e7a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

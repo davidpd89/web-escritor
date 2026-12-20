@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La casa de Maynard se dirige a lectores interesados en la literatura de terror que buscan una obra de 296 páginas. Quienes prefieren evitar las lecturas orientadas a provocar inquietud o miedo encontrarán una mayor afinidad con otros géneros.",
+      "texto": "La casa de Maynard centra el terror en una casa identificada por el nombre Maynard, sin otro lugar en el título. Herman Raucher firma el libro y Panico Books lo incluye en terror, en castellano. Quien busque terror ligado a una vivienda concreta tiene aquí ese punto de partida nominal.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 296 páginas de La casa de Maynard pueden leerse en tapa blanda o en Kindle. La edición impresa permite conservar el ejemplar en la biblioteca personal, mientras que la digital facilita ajustar el tamaño de letra y continuar la lectura desde el móvil.",
+      "texto": "296 páginas tiene la tapa blanda de Panico Books y además hay Kindle. La elección queda entre ese volumen impreso de La casa de Maynard y su versión Kindle.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "4 dormitorios con piscina, de Inés Galiano, también pone una vivienda en el título, como La casa de Maynard. Una se define por 4 dormitorios con piscina y la otra por el nombre Maynard, sin estancias enumeradas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412958409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9892878d336e8a8d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

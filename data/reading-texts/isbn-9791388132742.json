@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con pequeños lectores que se identifican con las dificultades para conciliar el sueño y con familias que comparten lecturas antes de acostarse. Sus 32 páginas responden a una lectura infantil breve, distinta de las historias extensas destinadas a lectores más autónomos.",
+      "texto": "Pequeña Osa no puede dormir es una lectura infantil centrada en un personaje que tiene dificultades para conciliar el sueño. Alicia Acosta y Ester García plantean desde el título una situación cotidiana reconocible para los niños, dentro de una obra de 32 páginas publicada por Nubeocho.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 32 páginas del volumen durante su manipulación habitual por parte de los pequeños lectores. La extensión permite incorporarlo a una sesión de lectura compartida antes de dormir, mientras que la encuadernación favorece su conservación ante las relecturas frecuentes.",
+      "texto": "Nubeocho publica Pequeña Osa no puede dormir en tapa dura, con 32 páginas en castellano. Esta edición de Alicia Acosta y Ester García lleva el ISBN 9791388132742 y tiene fecha de publicación del 19 de octubre de 2026.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¡A dormir, pequeña ballena!, de Bàrbara Castro Urío, comparte con Pequeña Osa no puede dormir la presencia de un animal protagonista y el tema del descanso. La primera formula una invitación a dormir dirigida a una ballena, mientras que Alicia Acosta y Ester García presentan a una osa pequeña que tiene dificultades para hacerlo.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388269264"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "59ef38f893d0aeb1",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

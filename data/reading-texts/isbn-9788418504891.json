@@ -4,21 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jesús Aguado dirige Carta al padre: 34 hacia la figura paterna nombrada en el título, en un libro de 104 páginas de versos. La lectura se hace por piezas y admite pausas entre una página y otra, sin seguir una trama continuada. Quien prefiera una novela o un argumento ensayístico encontrará aquí otra organización del texto.",
+      "texto": "Jesús Aguado reúne en Carta al padre: 34 un libro de poesía organizado alrededor de la figura paterna nombrada en el título. El número 34 forma parte de esa identificación editorial de Candaya.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Candaya ofrece tapa blanda para 104 páginas, suficiente para lectura pausada y relectura en casa. No figura Kindle para llevarlo en el móvil.",
+      "texto": "Candaya registra Carta al padre: 34, de Jesús Aguado, como un poemario en castellano de 104 páginas en tapa blanda. La ficha de edición lo fecha el 2026-02-09 y le asigna el ISBN 9788418504891. Kindle y audiolibro no aparecen entre los formatos disponibles, así que la elección se reduce a ese volumen impreso de poesía.",
       "evidencias": [
         "editorial",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Esperanza de vida: 35, de Ana Gorría, también lleva un número tras el título, como Carta al padre: 34. A solas, de María Jesús Martínez Ramos, plantea en cambio una situación de soledad desde su propio título, sin la referencia al padre de Jesús Aguado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410907539",
+        "isbn-9788418504976"
       ]
     }
   ],

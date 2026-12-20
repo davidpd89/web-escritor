@@ -1,28 +1,40 @@
 {
   "id": "isbn-9788410171930",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a quienes buscan un espacio físico para escribir y desarrollar sus propias ideas. La referencia a páginas en blanco del título lo distancia de las novelas convencionales destinadas exclusivamente a la lectura.",
+      "texto": "Páginas en blanco define ¿Me escribirás? (nueva edición 2026): Páginas en blanco (LARGO RECORRIDO). Quien busca un cuaderno para escribir, y no una narración cerrada, encuentra aquí ese planteamiento en 104 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 104 páginas en castellano. Su formato físico permite utilizar las páginas como soporte de escritura personal y llevar el volumen entre las pertenencias de uso cotidiano.",
+      "texto": "104 páginas en blanco anuncia el subtítulo de ¿Me escribirás? (nueva edición 2026): Páginas en blanco (LARGO RECORRIDO). Editorial Periférica lo publica en tapa blanda en castellano, como único formato disponible.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando nunca perdíamos (castellano), de Antoni Munné Caro, se presenta con un título narrativo en pasado. ¿Me escribirás? (nueva edición 2026): Páginas en blanco (LARGO RECORRIDO) se diferencia porque su subtítulo anuncia páginas en blanco.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788420407142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "caf3aadfc64840a1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "be0d90bd286fade0",
+  "origen": "meta-web"
 }

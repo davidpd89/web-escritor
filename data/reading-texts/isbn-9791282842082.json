@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en filosofía y psicología, en especial en el azar y el sentido que anuncia el título. No encaja con quien busque una novela o un manual práctico paso a paso.",
+      "texto": "Sauro Tronconi plantea en Sincronicidad. Más allá del azar, en el corazón del sentido una reflexión breve sobre el sentido más allá del azar. Sus 100 páginas concentran el argumento en un formato compacto.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sincronicidad. Más allá del azar, en el corazón del sentido, de Sauro Tronconi, está en tapa blanda con Es-books. Sus 100 páginas forman un volumen corto que se puede terminar en pocas sesiones y llevar encima sin apenas peso. Al no figurar otro formato, la lectura queda ligada al papel, útil para marcar pasajes sobre el azar y el sentido.",
+      "texto": "Es-books edita Sincronicidad. Más allá del azar, en el corazón del sentido en tapa blanda de 100 páginas. No hay alternativa digital ni de cubierta rígida registrada en el catálogo para la fecha 2026-10-20.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Elogio de la renuncia: Un ensayo sobre lo que dejamos ir para vivir, de Adam Phillips, Sincronicidad. Más allá del azar, en el corazón del sentido centra su foco en la coincidencia y el sentido en 100 páginas. Con Filosofía para psicólogos inquietos (Apuntes), de Carlos Eduardo Beltramo Álvarez comparte el cruce conceptual, pero mantiene una extensión acotada de un solo volumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410358409",
+        "isbn-9788431341626"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ecfc3d91341dd250",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

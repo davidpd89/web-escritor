@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de poesía en castellano que disfrutan del lenguaje figurado y las imágenes literarias, presentes ya en su título mediante las referencias al ave y al río. Encaja menos con quienes buscan una narración extensa sustentada en acontecimientos y personajes.",
+      "texto": "Virginia Marín construye su poemario desde la frase Si pudiera ser ave, con un río en la boca como segunda imagen. Es poesía en castellano, con 100 páginas editadas por Ediciones en el Mar. Quien busca un libro breve de poemas encuentra aquí esa extensión y ese título condicional.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Ediciones en el Mar tiene 100 páginas. Su extensión y encuadernación facilitan una lectura intermitente, con la posibilidad de regresar a determinados pasajes poéticos sin necesidad de transportar un volumen extenso.",
+      "texto": "Ediciones en el Mar publica a Virginia Marín en tapa blanda, con 100 páginas. El poemario está en castellano, clasificado en Poesía y fechado el 2026-12-01. Su ISBN es 9788410204171.",
       "evidencias": [
         "editorial",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "categorias",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "66 noches con Luna: 1 (Poesía), de Mercedes Morón Alonso, numera noches frente al ave y el río de Virginia Marín. Almendro Amargo, de Ángel Guinda, condensa su imagen en un árbol y un sabor.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788494901331",
+        "isbn-9791399002584"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e0777feccd0c4e57",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

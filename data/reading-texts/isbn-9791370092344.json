@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quienes buscan novela histórica de 368 páginas editada por Alianza Editorial en castellano. No es la opción más directa para quien prefiera ensayos breves o lecturas centradas en otros géneros fuera de la ficción histórica.",
+      "texto": "Sally Carson firma Cruz torcida, incluida por la editorial en historia, narrativa contemporánea y novela histórica. Quien busque ficción con ese cruce histórico tiene aquí una novela de 368 páginas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "autores",
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda ofrece un volumen físico de 368 páginas de Alianza Editorial, práctico para anotar o conservar en estantería. En Kindle facilita la lectura digital en el móvil o en lector electrónico sin cargar con el ejemplar impreso.",
+      "texto": "Sally Carson es la autora de las 368 páginas en castellano que Alianza Editorial edita en tapa blanda, con ISBN 9791370092344. Kindle aparece como segunda opción para Cruz torcida. No consta tapa dura ni audiolibro, así que la decisión se reduce a impreso flexible o edición digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "formato_edicion",
+        "isbn13",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La cruz torcida, de Sally Carson, sitúa su escritura en 1934 y la describe como novela escrita en tiempo real. Cruz torcida comparte autora y un título casi idéntico, sin el artículo inicial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410171770"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78bc7c9d152f099a",
-  "origen": "gemini-web"
+  "fuente_hash": "99444da86435f285",
+  "origen": "meta-web"
 }

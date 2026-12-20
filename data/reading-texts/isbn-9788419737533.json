@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que prefieren relatos y narrativa contemporánea en castellano, firmados por Fernando Garriga, antes que seguir una única trama durante cientos de páginas. Sacrificio (NARRATIVA) suma 144 páginas, una extensión que permite leerlo por piezas o terminarlo en pocas sesiones. No encaja con quien busca una novela larga, una saga o un libro infantil, porque su planteamiento es el de un volumen breve de relatos para adultos.",
+      "texto": "Fernando Garriga reúne en Sacrificio (NARRATIVA) un libro de relatos de 144 páginas, también situado en narrativa contemporánea. Esa brevedad permite leerlo por piezas, sin seguir una única trama novelesca de principio a fin.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "sinopsis_editorial",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, en la edición de Fulgencio Pimentel en castellano, sin opción para móvil ni audiolibro. Sus 144 páginas hacen que esa tapa dura pese poco para su acabado y funcione bien como regalo o para guardar en la estantería tras la lectura. Si se busca el formato más ligero para llevar a diario, conviene asumir que aquí manda el ejemplar impreso.",
+      "texto": "Fulgencio Pimentel editó el 2026-03-23 Sacrificio (NARRATIVA), de Fernando Garriga, en tapa dura y en castellano. Son 144 páginas de relatos, con ISBN 9788419737533, sin alternativa en tapa blanda. Kindle y audiolibro tampoco figuran, de modo que el formato queda fijado por esa edición breve en tapa dura.",
       "evidencias": [
         "editorial",
-        "numero_paginas",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "idioma",
-        "edicion"
+        "numero_paginas",
+        "categorias",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "40 microrrelatos covidianos: Cuarentena de microrrelatos, de Hernan Eliseo Becerra Salazar, anuncia piezas muy breves y un tema cerrado en el título. Sacrificio (NARRATIVA) no lleva esa indicación temática en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781304312587"
       ]
     }
   ],

@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan ciencia ficción en una novela extensa de Enza Scalici. Sus 450 páginas piden continuidad; quien prefiera relatos breves o una lectura de pocas sesiones encontrará aquí un compromiso mayor.",
+      "texto": "Cartex da nombre al lugar de procedencia en El Hombre que Vino de Cartex, de Enza Scalici. Romance y ciencia ficción conviven en su clasificación, con 450 páginas de recorrido para quien busque esa mezcla y no una novela breve.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 450 páginas en papel y prestarlo o regalarlo como objeto físico. En Kindle, El Hombre que Vino de Cartex se lleva en el móvil o el lector electrónico sin cargar el volumen.",
+      "texto": "The Little French's Media LLC lo publica en tapa blanda y también en Kindle, sin audiolibro entre los formatos disponibles. La edición impresa citada alcanza 450 páginas en castellano y data del 2024-03-13.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las Pruebas de Unter (Trilogía de Unter 1) (Ficción) se identifica como inicio de trilogía, a diferencia de El Hombre que Vino de Cartex. Mia Faraday articula Unter en serie; Enza Scalici presenta a su hombre venido de Cartex en un título único.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425373749",
+        "isbn-9788425374685",
+        "isbn-9788425373220"
       ]
     }
   ],

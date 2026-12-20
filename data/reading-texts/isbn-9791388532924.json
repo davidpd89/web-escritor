@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La mejor gasolina para tus hijos se dirige a adultos interesados en la cocina dentro del entorno familiar. El título de Verónica García-Cuadrado apunta a los hijos como destinatarios de esa atención, mientras que su clasificación editorial incluye cocina y tiempo libre. No se plantea como una obra de ficción ni como una lectura narrativa infantil.",
+      "texto": "Verónica García-Cuadrado usa la metáfora de la gasolina para los hijos en La mejor gasolina para tus hijos. La editorial lo incluye en cocina y tiempo libre, con la alimentación infantil como eje del título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La mejor gasolina para tus hijos se publica en tapa blanda y tiene 160 páginas. Su extensión permite manejar el libro físicamente y consultarlo por partes, una característica práctica para una obra situada en el ámbito de la cocina. La edición en castellano pertenece a Editorial Autografía.",
+      "texto": "160 páginas en tapa blanda de Editorial Autografía componen la edición en castellano. Solo consta ese formato disponible.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Entre hormonas y comilonas, de Juan Llorca y Melisa Gómez, se presenta como guía para familias sobre alimentación en la preadolescencia y la adolescencia. La mejor gasolina para tus hijos, de Verónica García-Cuadrado, no acota una edad en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419820143"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "962241930dc00db5",
-  "origen": "copilot-web"
+  "fuente_hash": "ea177a04da299555",
+  "origen": "meta-web"
 }

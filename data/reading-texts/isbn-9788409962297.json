@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una lectura de autoayuda, familia y crianza firmada por Gustavo Marcelo Carnelutto. No encaja con quien espera una novela o un manual técnico, porque No te preocupes, estoy bien. se encuadra en Desarrollo personal.",
+      "texto": "No te preocupes, estoy bien., de Gustavo Marcelo Carnelutto, se sitúa en desarrollo personal con una frase de tranquilidad como título. Gustavo Marcelo Carnelutto figura también como editorial, en castellano y con fecha 2026-12-08. Esa frase directa, sin subtítulo, es la seña del libro.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "editorial",
         "idioma",
-        "sinopsis_editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 233 páginas según la edición de Gustavo Marcelo Carnelutto. Ese volumen en tapa blanda facilita subrayar y llevarlo en la mochila para consulta continuada.",
+      "texto": "233 páginas suma No te preocupes, estoy bien., de Gustavo Marcelo Carnelutto, en tapa blanda. Es el único formato registrado para esta edición en castellano, sin Kindle ni audiolibro. La fecha editorial indicada es 2026-12-08.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casi siempre me caigo bien: Guía práctica y cuaderno de trabajo para superar la inseguridad y reconstruir tu autoestima, de Maria Romar, se anuncia como guía práctica y cuaderno de trabajo. No te preocupes, estoy bien., de Gustavo Marcelo Carnelutto, no lleva ese subtítulo de cuaderno.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409954193"
       ]
     }
   ],

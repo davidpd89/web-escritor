@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388476365",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El volumen encaja con aficionados a la música que sienten interés por los crooners y la obra de Flor de Espino. El título lo identifica como el n.º XII, una referencia útil para quienes reúnen estos volúmenes, frente a quienes buscan una introducción general a la música.",
+      "texto": "El volumen XII de Obra musical flor de espino: Vol. XII + los crooners XII pertenece a la producción musical de Flor de Espino. El título lo identifica como el n.º XII y lo relaciona expresamente con los crooners, una referencia que distingue esta entrega dentro de la serie.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,36 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 103 páginas en tapa blanda forman un volumen manejable para la consulta musical en papel. Esta encuadernación también facilita reunir distintos volúmenes de la obra en una misma colección.",
+      "texto": "Obra musical flor de espino: Vol. XII + los crooners XII reúne 103 páginas en tapa blanda. El Séptimo Cielo publica este volumen de Flor de Espino en castellano, con el ISBN 9791388476365 para diferenciarlo de las demás entregas de la colección.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical flor de espino: Vol. IV + los crooners IV comparte con Obra musical flor de espino: Vol. XII + los crooners XII su pertenencia a la serie musical de Flor de Espino. Ambos títulos incluyen a los crooners, pero identifican entregas distintas: el primero corresponde al volumen IV y el segundo al XII.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388200922",
+        "isbn-9791388200939",
+        "isbn-9791388200946",
+        "isbn-9791388200953",
+        "isbn-9791388476334"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b75a34e4b5f51684",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6117597379d6b60b",
+  "origen": "copilot-web"
 }

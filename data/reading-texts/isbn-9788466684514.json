@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Freddy Vega que quieren trabajar su vida, su futuro y su riqueza desde la autoayuda. No encaja con quien busque una novela, porque Control es un libro de no ficción.",
+      "texto": "La gestión de la propia vida, el futuro y la riqueza constituye el asunto de Control: La guía radical para dominar tu vida, tu futuro y tu riqueza (No ficción). Freddy Vega reúne objetivos de desarrollo personal y cuestiones económicas en una obra presentada expresamente como guía.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ediciones B en castellano llega en tapa blanda, con 272 páginas que se consultan bien con el libro abierto sobre la mesa. En Kindle, Control se lleva entero en el móvil para releer un apartado fuera de casa. La tapa blanda conviene a quien anota y vuelve a los pasajes sobre su vida, su futuro y su riqueza.",
+      "texto": "Control: La guía radical para dominar tu vida, tu futuro y tu riqueza (No ficción) puede elegirse en tapa blanda, Kindle o audiolibro. La edición impresa de Ediciones B tiene 272 páginas en castellano, mientras que Kindle ofrece la versión digital y el audiolibro permite acceder al contenido mediante una grabación sonora. La publicación está fechada el 18 de junio de 2026.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "idioma",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Control, de Freddy Vega, comparte autor y título principal con Control: La guía radical para dominar tu vida, tu futuro y tu riqueza (No ficción). La diferencia identificable está en la presentación: Control utiliza un título breve, mientras que la edición de Ediciones B explicita su carácter de guía sobre la vida, el futuro y la riqueza. Esta última también ofrece Kindle y audiolibro, además de tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073872492"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3b4b5f4fd04d8d5",
-  "origen": "meta-web"
+  "fuente_hash": "6ffa3b6a5f500756",
+  "origen": "copilot-web"
 }

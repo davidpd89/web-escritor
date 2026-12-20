@@ -1,29 +1,47 @@
 {
   "id": "isbn-9788494978074",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Daniel Moro Vallina y Miren Iñarga firman un volumen de 152 páginas pensado para quienes siguen la creación musical vinculada a Musikene. No encajará con quien busque ficción narrativa ni con lectores ajenos a los compositores contemporáneos.",
+      "texto": "Basque Composers of the 21st Century enmarca Zuriñe F. Gerenabarrena: 5 (Kaierak Bilduma. Basque Composers of the 21st Century), trabajo de Daniel Moro Vallina y Miren Iñarga. Interesa a lectores centrados en la composición musical vasca contemporánea editada por Musikene.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
         "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en Tapa blanda de Musikene reúne 152 páginas con un peso contenido para estudio o consulta en escritorio. Es la única opción indicada en el catálogo para este título, por lo que no ofrece alternativa digital ni cartoné.",
+      "texto": "Musikene edita Zuriñe F. Gerenabarrena: 5 (Kaierak Bilduma. Basque Composers of the 21st Century) en tapa blanda con 152 páginas en castellano. La ficha reúne esta referencia bajo Tapa blanda · Musikene, fechada en 2026-10-02.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de All You Need Is Hate: Ruido, subversión y terrorismo cultural en la música industrial, de Daniel Sedcontra, se vincula a Zuriñe F. Gerenabarrena: 5 (Kaierak Bilduma. Basque Composers of the 21st Century) dentro de Kaierak Bilduma. Respecto a Efecto Cher: Un relato mitómano de la diosa del pop: 3 (Perseidas), de Daniel María, traslada la autoría hacia Daniel Moro Vallina y Miren Iñarga en el sello Musikene.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410045538",
+        "isbn-9791399004670"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e1264d1710789b2a",
+  "fuente_hash": "658224751e7c66b2",
   "origen": "gemini-web"
 }

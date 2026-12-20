@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que quieren cocinar con un libro de 208 páginas de Carla Soldevilla. No encaja igual con quien busca un recetario solo de pescado, de pasta o de desayunos, porque el título plantea cocinar como una abuela en general.",
+      "texto": "Carla Soldevilla presenta Cocina como una abuela (No ficción juvenil) para lectoras y lectores jóvenes que se acercan a cocinar. El guiño a la abuela del título marca un tono doméstico, distinto de un recetario profesional.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 208 páginas se apoyan en la encimera y se consultan mientras se cocina sin desbloquear una pantalla. No consta Kindle, así que para seguir una receta desde el móvil esta edición no ofrece esa vía.",
+      "texto": "208 páginas en tapa blanda es la edición de Molino para Cocina como una abuela (No ficción juvenil), de Carla Soldevilla. No hay otro formato registrado para este título en castellano.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cake obsession!: Bizcochos, mug cakes, roll cakes y mucho más (No ficción) se centra en bizcochos y mug cakes, frente al planteamiento general de Cocina como una abuela (No ficción juvenil). Disfruta de la repostería: Recetas dulces que siempre salen bien (No Ficción), de Alma Obregón, limita su anuncio a recetas dulces.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388139406",
+        "isbn-9788408284635"
       ]
     }
   ],

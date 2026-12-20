@@ -1,31 +1,47 @@
 {
   "id": "isbn-9788487476693",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recordar vidas pasadas es el eje que anuncia Edgar Cayce: Puedes Recordar tus Vidas Pasadas (MAGIA), de Edgar Cayce. Quien busca autoayuda vinculada a religión y espiritualidad encuentra ese enfoque; quien espera una novela o un texto cristiano devocional queda fuera de su planteamiento.",
+      "texto": "Edgar Cayce firma Edgar Cayce: Puedes Recordar tus Vidas Pasadas (MAGIA), centrado en recordar vidas pasadas. La colección MAGIA y Mirach, S.l. sitúan el libro en religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Edgar Cayce firma un volumen de 288 páginas que Mirach, S.l. edita en tapa blanda y en castellano. Para trabajar el recuerdo de vidas pasadas con subrayados y notas al margen, el papel permite volver a pasajes concretos sin depender de una pantalla. Quien prefiera leer en el móvil tendrá que asumir ese ejemplar físico, porque los formatos disponibles se limitan a la tapa blanda.",
+      "texto": "Edgar Cayce: Puedes Recordar tus Vidas Pasadas (MAGIA) lleva ISBN 9788487476693 en Mirach, S.l. La edición de 2026-01-15 es en tapa blanda, con 288 páginas en castellano y colección MAGIA en el título. Kindle y audiolibro no figuran entre los formatos recogidos.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
         "editorial",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "titulo"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Iniciación al Hermetismo: El camino hacia el verdadero adepto (MAGIA), de Franz Bardon, comparte colección MAGIA, pero trata el hermetismo. ALTA MAGIA: Las prácticas espirituales que me salvaron la vida en el corredor de la muerte: 3 (Fnord), de Damien Echols, sitúa sus prácticas en el corredor de la muerte.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412604283",
+        "isbn-9788487476778"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ff693f9fe3867243",
+  "fuente_hash": "08595de8494e205f",
   "origen": "meta-web"
 }

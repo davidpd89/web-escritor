@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niñas y niños a los que les gustan los misterios, las pistas y los juegos dentro del libro, con la historia de Pol L. Grau y Federica Cafaro. No encaja con quien busca una novela larga sin participación del lector ni con quien prefiere historias sin sobresaltos.",
+      "texto": "Maldita agencia de detectives. El caso de la estatua decapitada está pensado para lectores infantiles que quieran participar en la resolución de un misterio. Pol L. Grau y Federica Cafaro sitúan la investigación en Malasombras, donde la estatua del fundador ha aparecido sin cabeza y circulan rumores sobre una antigua maldición. La aventura convierte al lector en ayudante de los detectives.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para sus 144 páginas y para resolver los pasatiempos entre sus páginas. El mapa, el listado de sospechosos y los laberintos se siguen mejor en papel que en una pantalla.",
+      "texto": "Duomo Ediciones publica Maldita agencia de detectives. El caso de la estatua decapitada en tapa blanda, con 144 páginas. Esta edición en castellano lleva el ISBN 9791388042324. El volumen incluye un mapa de Malasombras, un listado de sospechosos, pistas ocultas, cuestionarios, preguntas de verificación y laberintos.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "idioma",
+        "isbn13",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lobo y Cuervo: El misterio más misterioso: 1 (Lobo y Cuervo, Agencia de detectives, S.L.) comparte con Maldita agencia de detectives. El caso de la estatua decapitada el protagonismo de una agencia dedicada a investigar misterios. La diferencia está en la participación: la obra de Pol L. Grau y Federica Cafaro incorpora pistas ocultas, laberintos y preguntas para que el lector intervenga en el caso de la estatua de Malasombras.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414073964"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7dd346b01c3d4b89",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

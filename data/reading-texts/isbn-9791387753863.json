@@ -4,26 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en una extensión breve, con 196 páginas de Blanca Morel. No es la elección de quien busque romance, terror o un libro pensado para niños.",
+      "texto": "Anomal (Narrativa), de Blanca Morel, pertenece a la narrativa contemporánea para adultos. Su presentación bajo el título Anomal y su publicación por Eolas Ediciones lo sitúan dentro de una propuesta de ficción contemporánea de 196 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, suficiente para leer y transportar sus 196 páginas sin el peso de una edición mayor. Quien lo quiera en papel lo tendrá en la edición de Eolas Ediciones.",
+      "texto": "Anomal (Narrativa), de Blanca Morel, se presenta en tapa blanda, con 196 páginas y encuadernación en rústica. Eolas Ediciones publica esta edición en castellano el 23 de marzo de 2026, dentro de la narrativa contemporánea. El volumen reúne así una extensión de 196 páginas en una edición impresa de tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "formato_edicion",
+        "edicion",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Páramos negros (Narrativa), de Ignacio Martín Verona, comparte con Anomal (Narrativa), de Blanca Morel, su pertenencia a una línea identificada como Narrativa. La diferencia está en la referencia que ofrece cada título: Ignacio Martín Verona anuncia unos páramos negros, mientras Blanca Morel utiliza la denominación Anomal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387753795"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "571b6f3c00952db4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "gabi protagoniza una aventura en el estadio metropolitano, escenario que el título nombra en minúscula. Son 48 páginas editadas por Fans Legacy B V, una extensión breve para seguir esa aventura. Lo firman Varios autores.",
+      "texto": "La aventura de gabi en el estadio metropolitano está dirigida al público infantil interesado en aventuras relacionadas con escenarios deportivos. El título sitúa a gabi en el estadio metropolitano, de modo que la localización y el personaje identifican esta historia dentro de la oferta infantil de Fans Legacy B V.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fans Legacy B V lo edita en tapa dura y en castellano, con 48 páginas y fecha 2026-11-25. La aventura de gabi en el estadio metropolitano consta solo en esa presentación. Su referencia numérica es 9789659328857.",
+      "texto": "Fans Legacy B V publica La aventura de gabi en el estadio metropolitano en tapa dura, con 48 páginas en castellano. La edición está atribuida a Varios autores y tiene fecha de publicación 2026-11-25. El volumen reúne en esta presentación la aventura situada en el estadio metropolitano.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "fecha_publicacion",
         "titulo",
-        "isbn13"
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La aventura de aimar en mendizorrotza comparte con La aventura de gabi en el estadio metropolitano una estructura de título centrada en un personaje y un escenario deportivo concreto. La primera sitúa a aimar en mendizorrotza, mientras que la segunda presenta a gabi en el estadio metropolitano. Ambas están atribuidas a Varios autores y forman parte de las aventuras infantiles vinculadas a estos escenarios.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789493538290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "630ad20238669106",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

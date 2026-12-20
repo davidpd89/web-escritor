@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791370383824",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita analizar espacios culturales y su papel en la redefinición de las políticas culturales de las ciudades; el libro de Tony Ramos Murphy, con 588 páginas y encuadre en Manuales y formación y Política y actualidad, requiere lectura atenta. No encaja con quien busca narrativa de ficción.",
+      "texto": "Políticas culturales de las ciudades y espacios culturales forman el núcleo de Los espacios culturales en la redefinición de las políticas culturales de las ciudades (Plural), de Tony Ramos Murphy. Sus 588 páginas indican un estudio amplio, no una guía breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo en tapa blanda; sus 588 páginas de Tirant Humanidades piden una edición que aguante consulta y anotaciones. La tapa blanda aligera el traslado pese al volumen.",
+      "texto": "588 páginas en tapa blanda forman Los espacios culturales en la redefinición de las políticas culturales de las ciudades (Plural), de Tirant Humanidades. Tony Ramos Murphy firma esta edición en castellano, fechada el 2026-11-02. El único formato recogido es el volumen impreso en tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "edicion"
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Construir un enemigo. Discursos e imaginarios sociales de legitimación de la violencia (Plural) comparte la colección Plural. Los espacios culturales en la redefinición de las políticas culturales de las ciudades (Plural) cambia el objeto hacia los espacios y las políticas culturales urbanas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370384289"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9081bd7c8c34922a",
+  "fuente_hash": "a52c8495951796f9",
   "origen": "meta-web"
 }

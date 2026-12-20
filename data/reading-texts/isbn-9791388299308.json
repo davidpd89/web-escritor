@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y juveniles interesados en criaturas mitológicas y leyendas de la provincia de León. Quien busque un cuento con una trama única encontrará, en cambio, una enciclopedia con más de 115 criaturas y más de 500 ilustraciones.",
+      "texto": "León y sus criaturas mitológicas ocupan La gran enciclopedia de las criaturas mitológicas de León (Caraid), de Víctor Fuertes Melón. Recoge más de 115 criaturas de la provincia de León con más de 500 ilustraciones, para consulta infantil y juvenil.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 204 páginas y más de 500 ilustraciones. Es un formato manejable para consultar entradas sueltas y mirar las imágenes, aunque conviene apoyarlo en una mesa por su extensión.",
+      "texto": "Eolas Ediciones publica esta enciclopedia en tapa blanda, con 204 páginas en castellano y más de 500 ilustraciones. Esa encuadernación es la única entre los formatos disponibles de La gran enciclopedia de las criaturas mitológicas de León (Caraid).",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bestiario de España: Mitos y leyendas de nuestro país (No ficción ilustrados) comparte el bestiario ilustrado de mitos con el libro de Víctor Fuertes Melón. Javier Prado Coronel abarca España, mientras que La gran enciclopedia de las criaturas mitológicas de León (Caraid) se limita a la provincia de León.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780241839355",
+        "isbn-9791387949976"
       ]
     }
   ],

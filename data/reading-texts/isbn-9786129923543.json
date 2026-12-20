@@ -1,27 +1,46 @@
 {
   "id": "isbn-9786129923543",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la arquitectura y su relación con el entorno urbano de Latinoamérica. Su enfoque geográfico y arquitectónico responde a intereses distintos de los de quienes buscan libros sobre pintura, escultura o diseño de objetos.",
+      "texto": "La relación entre arquitectura y ciudad en Latinoamérica es el objeto de El Espacio Intermedio: Arquitectura y ciudad en Latinoamérica, de Humberto Viccina Linares. Su enfoque territorial y arquitectónico lo sitúa entre las lecturas para adultos interesados en el espacio urbano, la arquitectura y su dimensión histórica.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite manejar sus 148 páginas con comodidad durante la lectura o la consulta. Su extensión facilita transportarla y alternar la lectura en casa con sesiones fuera de ella.",
+      "texto": "Arcadia Mediatica publica El Espacio Intermedio: Arquitectura y ciudad en Latinoamérica en tapa blanda, con 148 páginas en castellano. Esta edición lleva el ISBN 9786129923543 y tiene fecha de publicación editorial del 2026-06-30.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La ciudad de los 15 minutos: Una solución para recuperar nuestro tiempo y nuestro planeta (Pensamiento) comparte con El Espacio Intermedio: Arquitectura y ciudad en Latinoamérica el interés por la relación entre ciudad y organización del espacio. Carlos Moreno plantea un modelo urbano vinculado al tiempo y al planeta, mientras que Humberto Viccina Linares centra su estudio en la arquitectura y la ciudad dentro de Latinoamérica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430628346"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2fe82ad862123f21",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a518e7b627aa2248",
+  "origen": "copilot-web"
 }

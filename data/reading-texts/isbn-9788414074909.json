@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público infantil que busca cuentos de extensión reducida, tanto para leer en compañía de un adulto como para practicar la lectura autónoma. Sus 44 páginas ofrecen una alternativa a las narraciones largas destinadas a lectores con mayor experiencia.",
+      "texto": "Mikaël Brun-Arnaud sitúa El Taller Verdefronda dentro de Los cuentos de Bellacorteza, una serie infantil identificada en el propio título. Con 44 páginas, el cuento se concentra en el taller Verdefronda y en ese mundo de Bellacorteza.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 44 páginas en castellano y proporciona una cubierta rígida que protege el ejemplar durante su manipulación. Su extensión permite organizar sesiones de lectura compartida y su encuadernación favorece la conservación en una biblioteca infantil.",
+      "texto": "Editorial Luis Vives (edelvives) publica el cuento de Mikaël Brun-Arnaud en tapa dura con 44 páginas. La edición en castellano, fechada el 2026-10-15, es el único formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Busca busca en el bosque (Álbumes ilustrados) comparte álbum infantil y escenario natural sugerido por el bosque. Caroline Dall'Ava plantea una búsqueda en el bosque, frente al taller Verdefronda de Mikaël Brun-Arnaud en Bellacorteza.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414065990"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "17b3897e5df33a0e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

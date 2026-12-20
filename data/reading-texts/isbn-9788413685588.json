@@ -1,30 +1,44 @@
 {
   "id": "isbn-9788413685588",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "104 páginas sobre las obras de misericordia forman Las obras de misericordia (Paso a paso), de Rocío Martín. Quien busque teología extensa o ficción encontrará aquí una extensión breve y un tema concreto.",
+      "texto": "Rocío Martín aborda Las obras de misericordia desde la serie Paso a paso, dentro de religión y espiritualidad. El planteamiento paso a paso y las 104 páginas lo dejan como lectura breve y guiada sobre esas obras, frente a tratados extensos de la misma materia.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "104 páginas en tapa blanda forman un volumen ligero de Las obras de misericordia (Paso a paso) para llevar a reuniones, catequesis o lectura compartida. La edición de Ediciones Palabra es la única disponible, así que no hay versión para consultar en el móvil en esta ficha. Para volver a él a menudo en casa, conviene cuidar la cubierta flexible y las esquinas.",
+      "texto": "Ediciones Palabra publica Las obras de misericordia (Paso a paso) en tapa blanda y en castellano. El volumen de Rocío Martín suma 104 páginas, una extensión breve coherente con su presentación Paso a paso.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sanar las heridas del corazón: La misericordia de Dios lo hace todo nuevo, de Ignacio Amorós Rodríguez-Fraile, comparte la palabra misericordia con el título de Rocío Martín. Las obras de misericordia (Paso a paso) se distingue por poner el acento en las obras y por su brevedad de 104 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788413686363"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f5547b1ba1370900",
+  "fuente_hash": "31f4046a19ccdd48",
   "origen": "meta-web"
 }

@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Escuchar las aguas bravas encaja con lectores de narrativa contemporánea que buscan una obra de extensión media. Sus 328 páginas ofrecen una lectura más extensa que la de un relato breve, por lo que responde menos a quienes prefieren piezas cortas e independientes.",
+      "texto": "Escuchar las aguas bravas, de Emmanuelle Favier, está clasificada como romance y se presenta editorialmente dentro de la narrativa contemporánea. Esta combinación sitúa la obra entre las lecturas para adultos interesados en historias sentimentales tratadas desde la ficción contemporánea.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 328 páginas en papel y conservar el ejemplar en la biblioteca personal. La edición Kindle facilita llevar el libro en el móvil o en un lector electrónico y ajustar el tamaño de la letra.",
+      "texto": "Escuchar las aguas bravas ofrece tapa blanda y Kindle. La edición impresa de Adn Editorial Grupo Anaya reúne 328 páginas en castellano, mientras Kindle figura como alternativa digital de la obra de Emmanuelle Favier.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El invierno entre nosotros / A Winter Between Us, de Alex Toledo, comparte con Escuchar las aguas bravas su vinculación con la ficción romántica y el uso de elementos naturales en el título. La primera obra remite al invierno y a una relación expresada mediante nosotros, mientras Emmanuelle Favier utiliza la imagen de las aguas bravas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073862172"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "de8a275a4713deab",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

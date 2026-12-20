@@ -4,20 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela de 330 páginas de Yako Blesa. Quien prefiera fantasía, misterio o una lectura muy breve encontrará aquí una propuesta distinta en género y extensión.",
+      "texto": "Yako Blesa titula Nadie su narrativa contemporánea en Menoslobos, con una sola palabra como reclamo. Quien busque ese ámbito en castellano encuentra 330 páginas, una extensión mayor que un relato breve. La fecha editorial es 2025-04-04.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial",
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda, práctica para leer y transportar sus 330 páginas sin el peso de una edición rígida. Es el formato a elegir para lectura en papel en casa o fuera de ella.",
+      "texto": "Menoslobos ofrece Nadie, de Yako Blesa, solo en tapa blanda y en castellano, con ISBN 9788412809343. Esa única edición suma 330 páginas, lleva fecha 2025-04-04 y se registra en Narrativa contemporánea. No aparece Kindle ni tapa dura entre los formatos disponibles. Quien busque Nadie en digital no encuentra esa opción.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13",
+        "numero_paginas",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hijas de nadie (URSA MAIOR), de Violeta Serrano, comparte la palabra nadie con Yako Blesa. Frente a Hijas de nadie (URSA MAIOR), el título Nadie queda reducido a esa única palabra.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412848533"
       ]
     }
   ],

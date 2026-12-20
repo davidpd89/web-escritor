@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791388385001",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la espiritualidad y en el concepto de sanación del alma. Su orientación religiosa y espiritual se aleja de las preferencias de quienes buscan explicaciones médicas sobre la salud.",
+      "texto": "Federico de Sánchez firma Sanador de Almas: 1 (Biblioteca de la Academia Española de Espiritualidad), un volumen de 162 páginas dedicado a religión y espiritualidad. Resulta adecuado para lectores interesados en contenidos doctrinales o de práctica espiritual vinculados a esa colección.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Mandala Ediciones reúne 162 páginas en castellano, una extensión manejable para alternar la lectura con momentos de reflexión personal. La encuadernación flexible facilita su transporte y permite utilizar el ejemplar para subrayar pasajes, incorporar anotaciones o señalar fragmentos con marcadores. Por su temática espiritual, este formato físico también permite recuperar determinados pasajes durante sesiones de lectura posteriores.",
+      "texto": "Tapa blanda define la edición de Mandala Ediciones para Sanador de Almas: 1 (Biblioteca de la Academia Española de Espiritualidad). Tiene 162 páginas en castellano y fecha de publicación 2026-11-09.",
       "evidencias": [
+        "titulo",
         "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Budismo para no budistas: 52 (Espiritualidad), de Juan José Trigás Rodríguez guarda relación con el libro de Federico de Sánchez por su temática espiritual, con un enfoque distinto en la tradición tratada. Apariencia y vacuidad: 09 (Biblioteca de Sabiduría y Compasión), de Dalai Lama, Thubten Chodron ofrece otra aproximación conceptual dentro del catálogo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788495094995",
+        "isbn-9791388385292"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe63b422c142dafb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "addbd4cfd23129ff",
+  "origen": "gemini-web"
 }

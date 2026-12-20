@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las relaciones entre tecnología, filosofía y pensamiento visual. Su planteamiento ensayístico se aleja de los manuales destinados al aprendizaje práctico de herramientas tecnológicas.",
+      "texto": "Josep Maria Català Domènech cruza tecnología y pensamiento visual en Mundo máquina: Tecnologia y pensamiento visual: 10 (Stalkers). Es un ensayo de 360 páginas sobre máquinas y mirada.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 360 páginas en castellano. El formato permite alternar sesiones de lectura con consultas posteriores y realizar anotaciones directamente sobre el texto.",
+      "texto": "Enclave de Libros Ediciones publica Mundo máquina: Tecnologia y pensamiento visual: 10 (Stalkers) en tapa blanda con 360 páginas. No hay Kindle ni audiolibro entre sus formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Eco-consistencia: Emergencia del pensamiento entre humano y máquina: 10 (Crónicas), de Álvaro San Román, La Réplica, también piensa la relación humano y máquina, sin el acento visual de Mundo máquina. Tecnosofia: Tecnología y humanismo para una ciencia nueva: 43 (Tangentes), de Maurizio Ferraris, Guido Saracco, lo lleva al humanismo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399276404",
+        "isbn-9788412864540"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5253d113440a92d2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

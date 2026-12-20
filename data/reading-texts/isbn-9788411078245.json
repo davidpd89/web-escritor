@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lo que no se ve, de Cristina Fernández Cubas, encaja con lectores adultos de relatos y terror que prefieren un volumen breve. No encaja con quien busque una novela larga: son 176 páginas.",
+      "texto": "Cristina Fernández Cubas reúne relatos vinculados al terror en Lo que no se ve. La extensión breve, 176 páginas en Maxi-tusquets, marca una lectura por piezas y no una novela continuada.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lo que no se ve, de Cristina Fernández Cubas, solo consta en tapa blanda, y sus 176 páginas hacen que quepa en bolso o mochila sin convertirse en carga. Ese tamaño encaja con relatos y terror leídos en sesiones cortas, en transporte o antes de dormir, sin necesidad de apoyar un volumen grande. Para conservarlo junto a otros libros breves, la cubierta flexible ocupa menos que una edición rígida.",
+      "texto": "Cristina Fernández Cubas llega a Maxi-tusquets en libro de bolsillo, con ISBN 9788411078245 y salida en castellano el 2026-09-02. Lo que no se ve ocupa 176 páginas en tapa blanda. Kindle y audiolibro quedan fuera, así que la lectura de estos relatos de terror queda ligada a ese volumen breve.",
       "evidencias": [
-        "titulo",
         "autores",
+        "editorial",
+        "edicion",
+        "isbn13",
+        "idioma",
+        "fecha_publicacion",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Días de fantasmas (Narrativa), de Jeanette Winterson, comparte el territorio de lo fantasmal con Lo que no se ve. Cristina Fernández Cubas se sitúa además en el relato de terror, frente al título narrativo de Jeanette Winterson.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788426426307"
       ]
     }
   ],

@@ -4,36 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con bebés y primeras lectoras que disfrutan tocando y mirando un libro de cartón de 10 páginas como ¡Cómo brilla el hada! (Brillos y texturas), de Anna MILBOURNE. No encaja con quien busca una historia larga de fantasía con capítulos, porque este título de Ediciones Usborne es de 10 páginas y está planteado para manipular brillos y texturas.",
+      "texto": "¡Cómo brilla el hada! (Brillos y texturas) pone a un hada luminosa en el centro de un libro de cartón de Anna MILBOURNE. Con 10 páginas y publicación el 10 de junio de 2026, se lee como una primera fantasía breve para mirar y tocar, sin una trama larga que seguir.",
       "evidencias": [
         "titulo",
         "autores",
+        "edicion",
         "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Es un libro de cartón de 10 páginas, de Anna MILBOURNE, pensado para manos pequeñas. Se usa tocando las texturas de ¡Cómo brilla el hada! (Brillos y texturas) y pasando las páginas gruesas en lecturas cortas acompañadas.",
+      "texto": "Brillos y texturas anuncia el juego principal: mirar el brillo del hada y tocar las superficies del libro de cartón. La lectura avanza en 10 páginas, con una escena breve en cada paso.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formato_edicion"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa dura como libro de cartón de 10 páginas de Ediciones Usborne. El cartón de ¡Cómo brilla el hada! (Brillos y texturas), de Anna MILBOURNE, mantiene las páginas rígidas para manos pequeñas y permite abrir y cerrar sin que se rasgue.",
+      "texto": "Ediciones Usborne lo edita en castellano como libro de cartón y tapa dura, con 10 páginas. Brillos y texturas forma parte del título, así que el brillo del hada y el tacto se buscan en esa única edición impresa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "editorial",
+        "idioma",
+        "edicion",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El dragón comelotodo (Gira la rueda) también es de Anna MILBOURNE y plantea un gesto, girar la rueda, frente a los brillos y texturas del hada. Ratoncito se va a dormir (Ratoncito y su día a día) cambia el personaje fantástico por una rutina de sueño.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781806070374",
+        "isbn-9781806072750"
       ]
     }
   ],

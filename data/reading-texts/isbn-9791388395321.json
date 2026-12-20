@@ -4,26 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la historia de la monarquía española y en la dimensión personal de sus integrantes. El enfoque combina el interés histórico con el biográfico, por lo que responde a una búsqueda distinta de la de quienes prefieren novelas de ficción ambientadas en la corte.",
+      "texto": "Historia intima de los Borbones españoles presenta la monarquía española a través de las relaciones personales, obsesiones y problemas emocionales de sus integrantes. Juan Granados recorre episodios protagonizados por Felipe V, Fernando VI, Carlos III y Fernando VII, entre otros miembros de la dinastía, para relacionar sus vidas privadas con el ejercicio del poder.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Juan Granados reconstruye la historia de los Borbones españoles mediante episodios privados que tuvieron consecuencias políticas. Examina el aislamiento de Fernando VI, las dificultades emocionales de Felipe V y la relación de Carlos IV con María Luisa de Parma y Godoy. El recorrido conecta esas circunstancias con acontecimientos como las abdicaciones de Bayona y continúa hasta Alfonso XIII y el exilio.",
+      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Erasmus Ediciones reúne 280 páginas en castellano. Este formato permite alternar la lectura continuada con consultas puntuales y resulta más manejable para transportarlo que una encuadernación rígida de extensión equivalente.",
+      "texto": "Historia intima de los Borbones españoles se publica en tapa blanda bajo el sello Erasmus Ediciones. El volumen de Juan Granados contiene 280 páginas en castellano y tiene fecha editorial del 12 de enero de 2027.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia intima de los Borbones españoles y Felipe II. Vida íntima de un rey de España examinan la dimensión personal de quienes ocuparon el trono español. Henry Kamen concentra su estudio en Felipe II, mientras Juan Granados amplía el recorrido a numerosos Borbones, desde Felipe V hasta la monarquía actual, relacionando sus circunstancias privadas con acontecimientos políticos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467083743"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6eaf32edebfccee",
-  "origen": "chatgpt-web"
+  "fuente_hash": "33db3c89538e2534",
+  "origen": "copilot-web"
 }

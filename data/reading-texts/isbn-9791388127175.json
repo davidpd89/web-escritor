@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un ensayo de filosofía sobre mentiras y dilemas morales con el caso del asesino en la puerta. No encaja con quien espera una novela o una guía práctica alejada de la reflexión filosófica que propone Manuel Toscano.",
+      "texto": "Manuel Toscano examina en El asesino en la puerta: Mentiras, dilemas morales y derecho a la verdad (Ensayo) cuestiones de filosofía moral desde Athenaica Ediciones. El volumen alcanza las 272 páginas y se sitúa en la línea de ensayo publicada el 2026-10-21.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 272 páginas de Athenaica Ediciones. Esa extensión en tapa blanda facilita el subrayado y la lectura pausada de un ensayo.",
+      "texto": "Athenaica Ediciones edita El asesino en la puerta: Mentiras, dilemas morales y derecho a la verdad (Ensayo) únicamente en Tapa blanda dentro de este catálogo. El ejemplar en castellano cuenta con 272 páginas y lleva el sello Athenaica Ediciones.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El derecho de gentes: y «Una revisión de la idea de razón pública» (Estado y Sociedad), de John Rawls, este título de Manuel Toscano concentra el debate en la mentira y el derecho a la verdad. Con Filosofía vulgar: La verdad de los refranes: 66 (Periplos), de Andrés Amorós, la diferencia radica en el apoyo en refranes frente al planteamiento de dilemas morales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788449345913",
+        "isbn-9788419969019"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "066893261b0611ff",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

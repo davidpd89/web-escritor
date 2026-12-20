@@ -4,39 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que quieren acercarse a Alexandre Dumas en cómic, en solo 64 páginas y con aventuras como eje. La lectura es visual y breve frente a la novela completa. No encaja con quien busque el texto íntegro, una novela histórica extensa o solo texto sin viñetas.",
+      "texto": "Los tres mosqueteros (cómic) traslada el título de Alexandre Dumas a una presentación en cómic de Austral Editorial. Se clasifica entre cómic y novela gráfica, clásicos y novela juvenil. Son 64 páginas en castellano, fechadas el 2024-04-10.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 64 páginas se leen de una sentada, se llevan en la mochila y se prestan sin dificultad. En Kindle se ve en pantalla y se puede ampliar cada viñeta, útil en móvil. Para mirar las páginas completas de un vistazo, el papel de Austral Editorial resulta más directo.",
+      "texto": "Austral Editorial consigna Los tres mosqueteros (cómic) en tapa blanda y en Kindle. El impreso atribuido a Alexandre Dumas tiene 64 páginas en castellano. La referencia 9788408286172 lleva fecha 2024-04-10.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "editorial"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con El tulipán negro y con El Horóscopo: Novela Histórica... La diferencia está en el formato: este título se presenta como cómic frente a esos otros libros de Alexandre Dumas.",
+      "texto": "El conde de Montecristo (Clásicos ilustrados) comparte autor y condición de clásico ilustrado, pero su protagonista es el conde de Montecristo. El tulipán negro también lleva la firma de Alexandre Dumas y cambia los mosqueteros por el tulipán del título.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021255839",
-        "isbn-9788417951689"
+        "isbn-9788418395574",
+        "isbn-9788417951689",
+        "isbn-9788413626703"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3065cf3a8efe64bc",
+  "fuente_hash": "20da0e4d15621aa4",
   "origen": "meta-web"
 }

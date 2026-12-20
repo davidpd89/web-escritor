@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida fuera de casa: 109 se dirige a lectores que disfrutan de los relatos contemporáneos y prefieren distribuir la lectura en sesiones separadas. Sus 194 páginas reúnen una propuesta distinta de la novela extensa centrada en una única trama.",
+      "texto": "Kike Parra Veïnat reúne relatos en La vida fuera de casa: 109, clasificado editorialmente como narrativa contemporánea y con 194 páginas. El 109 del título y la vida fuera de casa como asunto marcan una lectura por piezas breves dentro de ese total, no una única trama continua anunciada. Encaja con quien busca relatos de Kike Parra Veïnat en un volumen de 194 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Candaya publica esta obra en tapa blanda, con 194 páginas en castellano. La combinación de una encuadernación flexible y una estructura de relatos permite transportar el volumen y organizar la lectura en sesiones independientes.",
+      "texto": "Candaya edita La vida fuera de casa: 109, de Kike Parra Veïnat, en tapa blanda y 194 páginas en castellano. No consta Kindle ni audiolibro entre los formatos disponibles, así que estos relatos se leen en ese impreso numerado 109. No hay una versión digital que sustituya al volumen de Candaya.",
       "evidencias": [
         "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los expatriados: 112, de Miguel Serrano Larraz, también lleva número en el título, 112 frente a 109. Translúcidos (Fuera de colección), de Daniel Tejero, se marca fuera de colección, mientras La vida fuera de casa: 109 conserva su numeración.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418504952",
+        "isbn-9791399195668"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e2c1843b474830d7",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

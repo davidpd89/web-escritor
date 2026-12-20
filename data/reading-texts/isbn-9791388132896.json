@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectura compartida en familia con peques y rutinas cotidianas en 52 páginas de Jimena Ruiz Echazú. Quienes busquen novelas extensas o análisis adultos no encajan con este planteamiento.",
+      "texto": "Lila, profe-niña-hermana mayor, enseña a dormir, dibujar, ir al baño y comer en Escuela de humanitos. Jimena Ruiz Echazú lo dirige a quienes han llegado hace poco al mundo, con sus hermanos, hermanas y peluches.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 52 páginas aguantan mejor el uso diario, la lectura en voz alta y el regalo. Trae un código QR con el audio interpretado por Ismael Serrano y Jimena Ruiz Echazú, sin opciones en Kindle ni audiolibro.",
+      "texto": "Escuela de humanitos, de Jimena Ruiz Echazú, se publica en tapa dura con 52 páginas en Nubeocho. Es un álbum infantil en castellano fechado el 2026-11-09, con Lila como profe-niña-hermana mayor. Un QR enlaza con la canción escolar, interpretada por Ismael Serrano junto a Jimena Ruiz Echazú, y no figura tapa blanda ni Kindle entre las opciones recogidas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dibuja con Itspoli, de Itspoli, comparte el aprendizaje infantil paso a paso. Jimena Ruiz Echazú pone a Lila a enseñar trucos para dormir, dibujar, ir al baño y comer; Itspoli se concentra en dibujar.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410646797"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f0d3379ac0adcb0e",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

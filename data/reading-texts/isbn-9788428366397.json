@@ -1,30 +1,42 @@
 {
   "id": "isbn-9788428366397",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Legislación aeronáutica, módulo 10, es materia de Pedro José Reifs León y Ester Navarro Navarro para formación especializada. Quien no estudie o trabaje en aviación encontrará un texto normativo ajeno a su interés.",
+      "texto": "Pedro José Reifs León y Ester Navarro Navarro firman Módulo 10. Legislación aeronáutica, un manual de legislación aeronáutica. Quien cursa ese módulo tiene 444 páginas dedicadas a la normativa.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Módulo 10. Legislación aeronáutica, de Pedro José Reifs León y Ester Navarro Navarro, alcanza 444 páginas en Ediciones Paraninfo. La tapa blanda es la única opción y pide mesa o mochila amplia para estudiar normativa con marcas; sin Kindle, buscar un artículo concreto depende del índice impreso.",
+      "texto": "Ediciones Paraninfo edita Módulo 10. Legislación aeronáutica en tapa blanda. La edición en castellano tiene 444 páginas y es el único formato disponible.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Marco organizativo y normativo de las Administraciones Públicas y de la Unión Europea (Administración y Gestión) trata también un marco normativo, pero de las Administraciones Públicas y de la Unión Europea. Módulo 10. Legislación aeronáutica acota la legislación al ámbito aeronáutico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428374033"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb930b862139eac5",
+  "fuente_hash": "ffd3292679eba9d2",
   "origen": "meta-web"
 }

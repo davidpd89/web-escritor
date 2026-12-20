@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen investigaciones criminales con la doctora Kay Scarpetta de Patricia Cornwell en una novela de 416 páginas. Quien busque una historia autoconclusiva sin saga previa o una lectura sin escenas de investigación forense encontrará aquí otro tipo de libro.",
+      "texto": "Kay Scarpetta vuelve en Punto de partida (Doctora Kay Scarpetta 9) (Best Seller | Ficción), donde el título lo identifica como el n.º 9 de Patricia Cornwell. Sus 416 páginas se asocian al misterio y al terror en la ficha editorial.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda en edición de Penguin Bolsillo, un formato ligero para llevar las 416 páginas en el bolso o la mochila. La edición de bolsillo facilita la lectura continuada fuera de casa sin ocupar demasiado espacio.",
+      "texto": "Tapa blanda es el único formato disponible en esta entrega de 416 páginas de Penguin Bolsillo. La ficha lo identifica como Libro de bolsillo · Penguin Bolsillo sin edición en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro de los muertos (Doctora Kay Scarpetta 15) (Best Seller | Ficción), de Patricia Cornwell, comparte el ciclo de la forense con Punto de partida (Doctora Kay Scarpetta 9) (Best Seller | Ficción), pero el título lo identifica como el n.º 15 frente al n.º 9. Frente a La granja de cuerpos (Doctora Kay Scarpetta 5) (Best Seller | Ficción), de Patricia Cornwell, se desplaza de la etapa intermedia a una entrega posterior.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388147142",
+        "isbn-9791388147586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bae994c7f73ef7a5",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan un ensayo de Carla Galeote sobre feminismos. Quien prefiera ficción narrativa no encontrará aquí una novela, sino un texto de actualidad de 224 páginas.",
+      "texto": "Carla Galeote plantea Hablemos de feminismos (Actualidad) como ensayo sobre feminismos en 224 páginas. Quien busca ese tema en la colección Actualidad de Booket tiene el enfoque anunciado en el título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda funciona como libro de bolsillo de 224 páginas para subrayar y llevar encima. En Kindle se lee en el móvil o en el lector electrónico sin cargar el ejemplar físico.",
+      "texto": "Booket ofrece Hablemos de feminismos (Actualidad) en tapa blanda, como libro de bolsillo de 224 páginas, y en Kindle. La diferencia queda entre ese bolsillo impreso y la versión Kindle.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Feminismo para torpes (Divulgación), de Nerea Pérez de las Heras, comparte tema feminista con Hablemos de feminismos (Actualidad). El de Carla Galeote se distingue por llevar Actualidad en el título y salir en Booket con 224 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788427049741"
       ]
     }
   ],

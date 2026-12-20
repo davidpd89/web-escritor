@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre piedras y linajes: historia de la familia de la Rubia en Almagro interesa a lectores de historia local, genealogía y estudios sobre linajes en Almagro. No responde a lo que busca quien prefiere una novela histórica ficcionada o un panorama mundial.",
+      "texto": "La historia de la familia de la Rubia en Almagro es el asunto central de este libro de Adrián Martín de la Rubia. Su enfoque combina una familia concreta con su vinculación a una localidad, dentro de una obra histórica de 62 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda publicada por Avant Editorial reúne sus 62 páginas en un formato muy ligero y fácil de consultar. Resulta adecuado tanto para leer de una sentada como para guardar en una biblioteca de estudios locales.",
+      "texto": "Avant Editorial publica Entre piedras y linajes: historia de la familia de la Rubia en Almagro en tapa blanda, con 62 páginas. Es una edición en castellano que reúne en un volumen breve el contenido histórico dedicado a la familia de la Rubia.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia de la Península Ibérica en la Edad Media (650-1250) (GRADO) también trata materia histórica, pero delimita su estudio mediante un territorio y un periodo, mientras que Entre piedras y linajes: historia de la familia de la Rubia en Almagro se centra en una familia y una localidad. La diferencia principal está en la escala del asunto tratado.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788436281569"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "704e770b514b8fee",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788269126693",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca religión y espiritualidad en torno a la reencarnación, en 100 páginas de Howdie Mickoski. El título plantea salir de una trampa, así que sirve a quien elige por ese tema concreto y quiere un texto breve. Queda fuera de quien prefiera ficción, novela larga o asuntos ajenos a ese planteamiento.",
+      "texto": "Howdie Mickoski plantea salir de la caverna y terminar la trampa de reencarnación. Quien busca una lectura espiritual sobre reencarnación encuentra ese asunto en el título completo.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas",
         "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Salir de la caverna Terminación de la trampa de reencarnación suma 100 páginas y se lleva en bolso o carpeta. El papel permite marcar pasajes y retomar la lectura por sesiones cortas. Su poco grosor lo hace práctico para prestar o consultar fuera de casa.",
+      "texto": "Howard Mickoski edita Salir de la caverna Terminación de la trampa de reencarnación en tapa blanda de 100 páginas, desde el 2024-03-08. Howdie Mickoski queda en ese volumen breve identificado como Tapa blanda · Howard Mickoski.",
       "evidencias": [
+        "editorial",
         "titulo",
         "numero_paginas",
+        "fecha_publicacion",
+        "autores",
+        "edicion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Reencarnación (Sabiduría perenne), de Thich Nhat Hanh, comparte directamente el tema de la reencarnación. Howdie Mickoski lo formula como trampa de la que salir, frente al título Reencarnación (Sabiduría perenne).",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411214766"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2fd0aa76a1e5f7d8",
+  "fuente_hash": "378e87ac389e2f55",
   "origen": "meta-web"
 }

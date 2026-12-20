@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en la fantasía, las aventuras y las historias protagonizadas por figuras vinculadas a la realeza. Sus 452 páginas y su pertenencia a una bilogía se alejan de las preferencias de quienes buscan relatos breves o ficción exclusivamente realista.",
+      "texto": "Diamond, el príncipe corrupto forma parte de la Bilogía Los malditos, según su propio título. Sophia C. Castillo escribe fantasía juvenil con un príncipe corrupto como centro anunciado y 452 páginas de recorrido.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 452 páginas en castellano, una extensión que requiere distribuir la lectura en varias sesiones si se dispone de poco tiempo. La cubierta flexible permite manejar el volumen sin añadir la rigidez propia de una encuadernación en tapa dura.",
+      "texto": "Diamond, el príncipe corrupto (Bilogía Los malditos), de Sophia C. Castillo, suma 452 páginas en tapa blanda de Editorial Vanadis. Está en castellano, con publicación editorial 2026-08-10, dentro de fantasía y juvenil. No figura tapa dura ni Kindle, así que la bilogía se empieza en este volumen impreso extenso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acero y magia 1 - El aprendiz de Argéntea, de Carlos Rubio Palao, también anuncia serie y aprendizaje en un mundo de magia. Diamond, el príncipe corrupto se diferencia al poner el foco en un príncipe corrupto dentro de una bilogía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387517175"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "31e7ac444158e286",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

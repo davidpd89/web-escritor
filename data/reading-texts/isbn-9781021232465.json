@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores adultos interesados en la historia política francesa y en los cambios sociales derivados de los procesos revolucionarios. El libro se ocupa de un acontecimiento histórico concreto y sus repercusiones dentro y fuera de Francia, no de ficción histórica ni de historia familiar.",
+      "texto": "Louis Blanc cubre la Revolucion De 1830 y sus consecuencias en Francia y fuera de ella hasta fines de 1840. Son 738 páginas para quien estudia ese decenio con detalle histórico. El marco temporal cerrado define a su lector.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Louis Blanc aborda los acontecimientos de 1830 y sus consecuencias en Francia y fuera de ella hasta fines de 1840. El enfoque histórico presta atención tanto al proceso político como a sus repercusiones posteriores en distintos territorios.",
+      "texto": "Diez años, desde la Revolucion De 1830 hasta fines de 1840, delimitan la historia de Louis Blanc. Las consecuencias en Francia y fuera de ella forman el doble enfoque geográfico. El periodo y sus efectos, no una biografía, organizan el relato.",
       "evidencias": [
         "titulo",
         "autores"
@@ -20,16 +21,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 738 páginas en un volumen físico de extensión considerable. Es el formato disponible para quienes prefieren leer en papel y conservar una obra histórica extensa para futuras consultas.",
+      "texto": "738 páginas en tapa blanda reúne esta historia en Legare Street Press, edición de 2023 en castellano. Es el único formato disponible para el decenio de Louis Blanc entre 1830 y 1840. No consta Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Gran Diccionario Histórico, O Miscellanea Curiosa De La Historia Sagrada Y Profana ... comparte la ambición histórica amplia. Aquí el marco es cerrado: Francia, la Revolucion De 1830 y sus consecuencias hasta 1840.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021288257"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "808bc399a8244037",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo y viajes que siguen a Álex Chico y prefieren escritura sobre lugares antes que información práctica. Geografía escrita: 18, con 296 páginas, pide tiempo de lectura ensayística y no consulta rápida. No encaja con quien busca guía con rutas, mapas, precios o recomendaciones para organizar un viaje concreto.",
+      "texto": "Álex Chico escribe Geografía escrita: 18 en 296 páginas entre ensayo, poesía y viajes. Quien busque desplazamiento contado con mirada literaria encuentra aquí ese cruce, no una guía práctica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Candaya, con 296 páginas, sin tapa dura ni Kindle. Se puede llevar de viaje, anotar y doblar con más facilidad que un tomo rígido, aunque ocupa sitio en la mochila. Quien lea en móvil durante desplazamientos no tiene aquí alternativa digital.",
+      "texto": "Geografía escrita: 18, de Álex Chico, salió en tapa blanda de Candaya el 2025-07-15. Son 296 páginas en castellano entre ensayo y viajes, sin otra presentación en los formatos disponibles.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arte de viajar sin moverse del sitio: Atlas de viajes reales e imaginarios (Paisaje mini), de Hilario J. Rodríguez, plantea el viaje desde el atlas y lo imaginario. La vida entremedias: Un diario balcánico, de Marc Casals, adopta en cambio forma de diario y territorio balcánico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387687229",
+        "isbn-9791399128451"
       ]
     }
   ],

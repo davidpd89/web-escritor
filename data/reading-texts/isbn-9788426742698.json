@@ -1,30 +1,46 @@
 {
   "id": "isbn-9788426742698",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desarrollo de agentes de IA con Claude Code (INFORMATICA) de Eden Marco encaja con quien necesita un manual práctico de 376 páginas sobre creación de agentes con Claude Code; quien busque novela, ensayo general o introducción sin base técnica no encaja con este enfoque.",
+      "texto": "Quienes buscan aprender a desarrollar agentes de inteligencia artificial con Claude Code constituyen el público de este manual. Eden Marco centra la materia en la creación de agentes mediante una herramienta informática concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda; las 376 páginas de Desarrollo de agentes de IA con Claude Code (INFORMATICA) permiten tener el código a mano junto al teclado y subrayar pasos de Eden Marco, sin depender de batería.",
+      "texto": "Las 376 páginas de Desarrollo de agentes de IA con Claude Code (INFORMATICA) se reúnen en un único formato comercializado: tapa blanda. Marcombo publica este manual técnico de Eden Marco en castellano, dentro de su oferta editorial de informática, en octubre de 2026.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "categorias",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agentes de IA bajo control comparte con el manual de Eden Marco el interés por los agentes inteligentes, aunque plantea su control en lugar de su desarrollo con Claude Code. CriterIA: Piense antes de pedirle a la IA (INFORMATICA) desplaza la atención hacia el criterio del usuario al interactuar con la inteligencia artificial.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426743251",
+        "isbn-9788426742483"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f5c424126a02aad7",
-  "origen": "meta-web"
+  "fuente_hash": "c8f5c14972272093",
+  "origen": "chatgpt-web"
 }

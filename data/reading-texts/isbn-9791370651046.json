@@ -1,28 +1,43 @@
 {
   "id": "isbn-9791370651046",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a profesionales del asesoramiento fiscal y a particulares interesados en conocer las obligaciones tributarias de sus seguros de ahorro. Su contenido especializado responde a necesidades de consulta, más que a una introducción general al funcionamiento de los seguros.",
+      "texto": "Titulares o beneficiarios de un seguro de vida-ahorro pueden comprobar cómo tributa el cobro según la modalidad elegida. El análisis distingue IRPF, Patrimonio y Sucesiones y Donaciones, apoyado en supuestos prácticos.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La versión en tapa blanda reúne el contenido en 122 páginas. Su extensión permite utilizarla como material de consulta durante el estudio de cuestiones fiscales y señalar los apartados relacionados con cada supuesto.",
+      "texto": "122 páginas en tapa blanda recogen el tratamiento en IRPF, Patrimonio y Sucesiones y Donaciones. Colex lo edita en castellano con fecha 2026-10-29. Departamento de Documentación Iberley firma esta guía práctica sobre seguros de vida-ahorro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Supuestos prácticos: Casos reales y soluciones | La fiscalidad en IRPF de los planes de pensiones: Casos prácticos sobre la fiscalidad en planes de pensiones. Especial aplicación al IRPF, este título se centra en seguros de vida-ahorro. Ambos trabajan con casos prácticos, pero uno mira planes de pensiones y el otro el cobro según beneficiario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370116477"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "012a4a3ef30321f1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "370ee15efa48c8ff",
+  "origen": "meta-web"
 }

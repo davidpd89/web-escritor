@@ -1,28 +1,43 @@
 {
   "id": "isbn-9781971710099",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mexicali, Baja California, México y la Cervecera Constellation Brands centran este caso de Alejandra del Carmen León Gastélum sobre el derecho humano al agua. Quien busca ficción o un manual general de derecho ambiental encontrará aquí un conflicto concreto, jurídico y social, no una panorámica amplia.",
+      "texto": "Mexicali, Baja California, México y la Cervecera Constellation Brands concretan la defensa del derecho humano al agua de Alejandra del Carmen León Gastélum. Es un caso jurídico ambiental y social situado en ese lugar.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 166 páginas constan en tapa blanda de Editorial Musa. Ese formato sirve para lectura y subrayado en papel; para llevarlo en el móvil habría que buscar otra edición fuera de las recogidas aquí.",
+      "texto": "Alejandra del Carmen León Gastélum publica su defensa jurídico ambiental y social contra la Cervecera Constellation Brands en Mexicali, Baja California, México, en Editorial Musa solo en tapa blanda. Son 166 páginas en castellano, con fecha 2026-02-26, sin otro formato disponible.",
       "evidencias": [
-        "numero_paginas",
+        "autores",
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La apropiación del Estado en la Constitución española de 1978, de Ángel Sánchez Blanco, trata el Estado y la Constitución española frente al agua en Mexicali. Visto para sentencia: JUECES E IDEOLOGÍA EN LA JUSTICIA ESPAÑOLA: 1 (SINGULAR), de José Antonio Martín Pallín, se centra en jueces e ideología.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412934397",
+        "isbn-9788432321764"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "015e5c8e2456820e",
+  "fuente_hash": "e04789d796e1a2e2",
   "origen": "meta-web"
 }

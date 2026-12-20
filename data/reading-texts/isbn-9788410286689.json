@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el cine italiano y en la mirada española sobre esa cinematografía. Quien busque una guía de estrenos o un relato de ficción encontrará aquí otro tipo de libro.",
+      "texto": "Antonio Checa Godoy firma El cine italiano con ojos españoles (Otras narrativas) en Ediciones Alfar. Quien busca un ensayo sobre cine italiano observado con ojos españoles tiene aquí ese cruce anunciado en el título.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 202 páginas de El cine italiano con ojos españoles (Otras narrativas), de Antonio Checa Godoy, se prestan a leer por capítulos y a retomar la lectura sin perder el hilo. El ejemplar en castellano de Ediciones Alfar permite subrayar y marcar los pasajes sobre cine italiano que se quieran comparar con la mirada española del autor.",
+      "texto": "Ediciones Alfar publica El cine italiano con ojos españoles (Otras narrativas) en tapa blanda, con 202 páginas. No consta otra opción entre los formatos disponibles para esta edición en castellano.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cine-máquinas de guerra, de Sonia Rangel, también pone el cine en el centro, pero lo vincula a máquinas de guerra. Antonio Checa Godoy acota el suyo al cine italiano con ojos españoles.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789566426349"
       ]
     }
   ],

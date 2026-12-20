@@ -4,31 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer en castellano un relato de vida de Julián Tejero Hijohidalgo editado por Avant Editorial. No encaja con quien busca ficción, porque el volumen se encuadra en biografías y memorias y tiene 268 páginas en tapa blanda.",
+      "texto": "Julián Tejero Hijohidalgo firma en Entre rejas un volumen de memorias publicado por Avant Editorial el 2026-10-21. El registro reúne 268 páginas en castellano sin desglosar episodios concretos ni edades de lectura.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "categorias",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Entre rejas ofrece sus 268 páginas en un volumen de Avant Editorial pensado para lectura seguida. Es el formato disponible en castellano, cómodo para llevar y para conservar en estantería.",
+      "texto": "Entre rejas se edita en Tapa blanda bajo el sello Avant Editorial, con la mención Tapa blanda · Avant Editorial y 268 páginas en castellano. El registro corresponde a la publicación fechada el 2026-10-21 con ISBN 9791388449147. No hay alternativa impresa en tapa dura ni versiones en Kindle o audiolibro.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "edicion"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La historia de Paco: Un niño de la Guerra Civil, de Mari Carmen Rejas-Martín, Entre rejas comparte el marco de vida recordada con el enfoque infantil explícito de Mari Carmen Rejas-Martín. Respecto a 1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo), de James Shapiro, ambos figuran junto a Entre rejas como afines en el catálogo en torno a figuras y trayectorias.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388411366",
+        "isbn-9791388032813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f9bb1ee256ce8b45",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

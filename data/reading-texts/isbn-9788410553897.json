@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Infantil y juvenil que buscan Divulgación científica en formato de libro-juego con elección propia. No encaja con quien quiere narrativa de ficción larga o con quien busca un manual sin componente interactivo.",
+      "texto": "Elegir la propia evolución es la propuesta infantil de Jules Howard, clasificada también en Divulgación científica. Con 112 páginas, plantea a niñas y niños una lectura de ciencia articulada por esa elección que anuncia el título.",
       "evidencias": [
         "titulo",
         "categorias",
-        "autores"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 112 páginas resisten el manejo repetido y el paso de páginas para elegir camino. Al estar solo como Tapa dura de Ediciones SM, se conserva bien para consulta y para llevar a clase.",
+      "texto": "112 páginas en tapa dura forman la única edición de Ediciones SM de Elige tu propia evolución. No hay tapa blanda, Kindle ni audiolibro entre los formatos, así que la propuesta de Jules Howard se presenta en ese volumen rígido.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Descubre el cuerpo humano, de Muriel Zürcher, centra su título en el cuerpo humano, frente a la evolución de Elige tu propia evolución. El espacio (A ver, a ver), de Anna MILBOURNE, cambia el tema al espacio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410552548",
+        "isbn-9781474908047"
       ]
     }
   ],

@@ -1,31 +1,40 @@
 {
   "id": "isbn-9791370109059",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita una introducción breve a la perspectiva de género, con 142 páginas y enfoque de guía básica. No encaja con quien espera novela o relato, porque el libro se encuadra en manuales y formación y derecho.",
+      "texto": "Perspectiva de Género y su aplicación ocupan el centro de esta guía básica de Myrna Elia García Barrera e Irma Gámez Garza. El subtítulo la vincula a FACDYC UANL -México-, dato útil para quien busca un enfoque jurídico y formativo.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 142 páginas, de Myrna Elia García Barrera, Irma Gámez Garza en Editorial Tirant Lo Blanch. Ese acabado de ¿Qué diantres es eso de la Perspectiva de Género? Una Guía básica para entenderla y aplicarla (FACDYC UANL -México-) deja subrayar y anotar a mano y cabe en mochila para consulta en clase.",
+      "texto": "Myrna Elia García Barrera e Irma Gámez Garza firman una guía de 142 páginas en tapa blanda, publicada por Editorial Tirant Lo Blanch. El título remite a FACDYC UANL -México-, y esa es la única presentación disponible. No hay Kindle ni tapa dura entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "autores",
+        "numero_paginas",
+        "formatos_disponibles",
         "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La criminalidad femenina Una perspectiva diferente (Criminología y Educación Social - México), también centrada en mujeres y derecho, esta guía explica y aplica la Perspectiva de Género en general. Aquella, de Axel Francisco Orozco Torres, acota el asunto a la criminalidad femenina.",
+      "evidencias": [
         "titulo",
-        "formato_edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788490339176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d7bc615905f5dfe",
+  "fuente_hash": "93f25081c08010d6",
   "origen": "meta-web"
 }

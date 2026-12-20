@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y sigue a César Antonio Molina, con un volumen de 104 páginas en Vaso Roto Ediciones. No encaja con quien busque novela con capítulos y argumento lineal.",
+      "texto": "Exquisita supplicia: Libido moriendi (POESIA), de César Antonio Molina, se presenta expresamente como poesía en el título. Vaso Roto Ediciones lo publica en castellano, con Libido moriendi como expresión central.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "idioma",
-        "numero_paginas",
-        "editorial"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, edición de Vaso Roto Ediciones, y son 104 páginas que se leen en una tarde y caben en bolso. Ese formato conserva el corte de verso y facilita la relectura marcada.",
+      "texto": "104 páginas tiene Exquisita supplicia: Libido moriendi (POESIA), de César Antonio Molina, en tapa blanda, ISBN 9791387604547. Vaso Roto Ediciones lo fecha el 2026-11-09 en castellano. Es un libro de poesía en una única presentación impresa, sin Kindle recogido.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "365 cartas de amor, de Antonio Garrido, comparte el espacio poético afín con una estructura sugerida por las cartas. Exquisita supplicia: Libido moriendi (POESIA), de César Antonio Molina, se articula en cambio alrededor de Libido moriendi.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388290008"
       ]
     }
   ],

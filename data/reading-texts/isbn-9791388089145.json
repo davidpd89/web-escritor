@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Travis Chen firma Puca (Galo Pinto BD), cómic y novela gráfica de 66 páginas, también vinculado a arte y diseño. Encaja con quien lea cómic breve y busque una lectura visual corta. No encaja con quien prefiera solo texto, una novela extensa o un álbum infantil.",
+      "texto": "Travis Chen firma Puca (Galo Pinto BD), cómic y novela gráfica de 66 páginas editado por Antela Editorial. Galo Pinto BD identifica su marco editorial y la extensión marca una lectura gráfica breve. También se clasifica en arte y diseño, dato útil frente a un álbum narrativo convencional.",
       "evidencias": [
         "autores",
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el formato disponible para Puca (Galo Pinto BD), de Travis Chen. Las 66 páginas en papel permiten ver cada página completa, pasarlas con calma y compartir el ejemplar sin ampliar en pantalla. Quien lea cómic en tableta tendrá que asumir la versión física.",
+      "texto": "Puca (Galo Pinto BD), de Travis Chen, sale en castellano en tapa blanda de Antela Editorial, con 66 páginas. Su clasificación en cómic y novela gráfica y en arte y diseño corresponde a ese único impreso, fechado el 1 de septiembre de 2026. No figura tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pájaro y la serpiente (Las Tres Noches 3), de Borja González, se identifica como parte de Las Tres Noches. Puca (Galo Pinto BD) se presenta bajo Galo Pinto BD, y Shin Zero, 2, de Guillaume Singelin, Mathieu Bablet, marca en su título una segunda entrega.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419437150",
+        "isbn-9791399152418"
       ]
     }
   ],

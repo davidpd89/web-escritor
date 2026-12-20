@@ -1,28 +1,42 @@
 {
   "id": "isbn-9781021224354",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o consulta el conocimiento de los fósiles desde los principios de A. G. Wérner y el uso previsto para el Real Seminario del Minería de México. No encaja con quien busque una lectura divulgativa ligera, porque Elementos De Orictognosia, Ó Del Conocimiento De Los Fósiles se presenta como obra de estudio de Andrés Manuel del Río y Abraham Gottlob Werner.",
+      "texto": "Andrés Manuel del Río dispone el conocimiento de los fósiles según los principios de A. G. Wérner para el Real Seminario Del Minería De México. Abraham Gottlob Werner figura también como autor de estos elementos de orictognosia.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de Legare Street Press, con 250 páginas. Ese formato se maneja con comodidad para la consulta y el estudio, y resulta práctico para llevarlo a clase o a la biblioteca.",
+      "texto": "Elementos de orictognosia sobre fósiles ocupan 250 páginas en tapa blanda de Legare Street Press. La edición en castellano es del 2023-07-18 y lleva a Andrés Manuel del Río y Abraham Gottlob Werner como autores. Solo consta ese formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Curso De Botánica Ó Elementos De Organografía, Fisiología, Metodología Y Geografía De Las Plantas...: Metodología, Cuadro De Las Familias Con Las Propiedades Y Usos, Geografía Botánica... también es un curso de elementos, pero de plantas. Aquí el objeto son los fósiles y el marco es el Real Seminario Del Minería De México.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021240460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5dbc3fe4cc313e99",
+  "fuente_hash": "4786cd165c943e14",
   "origen": "meta-web"
 }

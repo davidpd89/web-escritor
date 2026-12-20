@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Verace symbolica. Una historia de alma, fuego y renacimiento encaja con lectores de Poesía que buscan una lectura breve de 106 páginas. No encaja con quien espere una novela extensa o un ensayo con desarrollo argumental largo.",
+      "texto": "Alma, fuego y renacimiento son los términos que se unen en Verace symbolica. Una historia de alma, fuego y renacimiento. Quien busca poesía con ese vocabulario, también citada como novela juvenil, tiene aquí 106 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo en Tapa blanda. Sus 106 páginas hacen que Verace symbolica. Una historia de alma, fuego y renacimiento sea ligero para anotar versos y llevar en bolsa.",
+      "texto": "Verace symbolica. Una historia de alma, fuego y renacimiento consta en tapa blanda. Libros Indie lo edita en castellano con 106 páginas, entre novela juvenil y poesía según la editorial. No aparece Kindle para esta historia de alma, fuego y renacimiento.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lágrimas al trasluz, de Rosa M Ríos López, comparte un título de imagen breve. Verace symbolica. Una historia de alma, fuego y renacimiento se diferencia por añadir un subtítulo que habla de historia y renacimiento.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388227691"
       ]
     }
   ],

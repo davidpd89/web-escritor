@@ -4,24 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cosmos 05 encaja con lectores que prefieren explorar la ciencia ficción mediante la narrativa gráfica. Resulta menos acorde con quienes buscan una novela exclusivamente textual o una lectura ajena a las colecciones numeradas.",
+      "texto": "Cosmos 05, de Ryuhei Tamura, pertenece al manga de ciencia ficción; el título lo identifica como el n.º 05. Su clasificación combina narrativa gráfica y elementos propios de la ciencia ficción, dentro de una serie publicada por Editorial Ivrea.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 200 páginas en tapa blanda permiten llevar el volumen durante desplazamientos y leerlo en papel. El formato también facilita conservarlo en una estantería junto a otros tomos de la colección.",
+      "texto": "Cosmos 05 se publica en tapa blanda, con 200 páginas en castellano. Editorial Ivrea presenta este volumen de Ryuhei Tamura con el ISBN 9791388450846 y fecha de publicación del 22 de septiembre de 2026.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "DramaQueenn 04, de Kuraku Ichikawa, comparte con Cosmos 05 el formato de cómic y la temática de ciencia ficción. Los títulos identifican volúmenes numerados de obras distintas: DramaQueenn 04 incorpora además una orientación juvenil, mientras que Cosmos 05 se presenta como manga de ciencia ficción.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387981648",
+        "isbn-9791388450426"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a1be479ee13ffc24",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

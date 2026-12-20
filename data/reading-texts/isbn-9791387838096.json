@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Luz de obra (Poesía), de Darío Barro, pertenece al ámbito de la poesía y cuenta con 60 páginas. Su extensión encaja con quien busca un volumen poético breve, pero no con quien espera una novela de trama continuada o una obra narrativa de varios cientos de páginas.",
+      "texto": "Darío Barro titula Luz de obra un libro marcado expresamente como Poesía en Editorial Loto Azul. Sus 60 páginas lo dejan como poemario breve para leer poesía en castellano, con la luz de obra como imagen que organiza el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 60 páginas de Luz de obra (Poesía) se presentan en tapa blanda, en una edición en castellano de Loto Azul. El volumen físico permite leer los textos de forma seguida o regresar a pasajes concretos, con una extensión reducida frente a otros libros de mayor tamaño.",
+      "texto": "Darío Barro aparece en tapa blanda de Loto Azul con Luz de obra (Poesía). Son 60 páginas en castellano, sin Kindle ni audiolibro entre los formatos de la edición.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "edicion",
-        "idioma"
+        "editorial",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Canto de silencio (Poesía), de Paz Martín-Pozuelo, comparte la indicación de poesía en el título. Luz de obra (Poesía) se diferencia por la imagen de la obra frente al silencio de ese otro título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387838461"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "735c7870f03c031b",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

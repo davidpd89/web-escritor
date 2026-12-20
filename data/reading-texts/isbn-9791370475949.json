@@ -1,29 +1,46 @@
 {
   "id": "isbn-9791370475949",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos del ámbito jurídico que trabajan la agresión sexual desde el análisis dogmático y comparado en Actuación conjunta en la agresión sexual: Análisis dogmático y comparado del artículo 180.1.1ª del Código Penal, de Víctor Rodríguez Alonso. Quien busque una lectura divulgativa o de ficción quedará fuera, porque el libro exige familiaridad con el Código Penal y con el estudio de un precepto concreto.",
+      "texto": "Víctor Rodríguez Alonso analiza de forma dogmática y comparada el artículo 180.1.1ª del Código Penal. El objeto preciso es la actuación conjunta en la agresión sexual, desarrollado en 330 páginas. Editorial Dykinson lo ubica en derecho, para un lector jurídico especializado.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Actuación conjunta en la agresión sexual: Análisis dogmático y comparado del artículo 180.1.1ª del Código Penal, de Víctor Rodríguez Alonso, se ofrece en tapa blanda, un formato práctico para consultar y subrayar sus 330 páginas. No hay en esta ficha tapa dura, Kindle ni audiolibro entre los formatos disponibles, así que la edición en papel es la opción de esta ficha.",
+      "texto": "Editorial Dykinson, S.l. publica en castellano las 330 páginas de Víctor Rodríguez Alonso en tapa blanda. La fecha editorial es 2026-10-28. No figuran tapa dura, Kindle ni audiolibro para este análisis del Código Penal.",
+      "evidencias": [
+        "edicion",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Delitos contra la libertad sexual. Paso a paso: Análisis teórico-práctico de los delitos sexuales en el derecho penal español: aspectos técnicos, ... de la agresión sexual tras la LO 10/2022 también estudia delitos sexuales. Su alcance teórico-práctico es más amplio, mientras Víctor Rodríguez Alonso se concentra en la actuación conjunta del artículo 180.1.1ª.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370116392"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1dbcc2ce78b2ab44",
+  "fuente_hash": "f5124b0533d352fa",
   "origen": "meta-web"
 }

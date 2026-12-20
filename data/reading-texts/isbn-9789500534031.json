@@ -1,31 +1,46 @@
 {
   "id": "isbn-9789500534031",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cohete a la luna: segunda parte se orienta a lectores adultos interesados en cuestiones políticas, jurídicas y de poder. Héctor Recalde firma un volumen de 144 páginas relacionado con estos ámbitos, por lo que se aleja de las preferencias de quien busca ficción narrativa o una lectura centrada en personajes imaginarios.",
+      "texto": "El cohete a la luna: segunda parte corresponde a lectores adultos interesados en cuestiones de poder, política y derecho. Héctor Recalde firma una obra vinculada a estos ámbitos cuyo título identifica una segunda parte. La lectura se sitúa en el terreno de los asuntos políticos y jurídicos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El cohete a la luna: segunda parte tiene 144 páginas y se presenta en tapa blanda, publicada por Ediciones Corregidor | Argentina. Su extensión permite transportarlo y consultar apartados en papel sin cargar con un volumen especialmente largo. El título identifica esta entrega como segunda parte, aunque por sí solo no determina qué conocimientos previos exige.",
+      "texto": "El cohete a la luna: segunda parte se presenta en tapa blanda, con 144 páginas. Ediciones Corregidor | Argentina publicó esta edición en castellano en 2024. El volumen de Héctor Recalde lleva el ISBN 9789500534031.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Regeneración de órganos constitucionales y separación de poderes: 35 comparte con El cohete a la luna: segunda parte su vinculación con el derecho y el poder político. La obra de Andrés ARNALDOS, Fidel CADENA SERRANO y José Miguel CASTILLO CALVÍN delimita su asunto a los órganos constitucionales y la separación de poderes. Héctor Recalde presenta, en cambio, una segunda parte identificada mediante el título El cohete a la luna.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417892814"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "11d30227fe259acc",
+  "fuente_hash": "46675c884648135e",
   "origen": "copilot-web"
 }

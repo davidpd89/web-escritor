@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788412884074",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "David Sims \"The Hamster Becomes the Problem\" se dirige a lectores interesados en publicaciones de arte y diseño vinculadas a un autor concreto. Encaja menos con quienes buscan una novela convencional o una lectura centrada en conflictos narrativos.",
+      "texto": "David Sims \"The Hamster Becomes the Problem\" pertenece al ámbito del arte y el diseño y está firmado por David Sims. El título combina el nombre del autor con la expresión inglesa The Hamster Becomes the Problem, que identifica esta publicación. Su planteamiento editorial corresponde a una obra artística individual.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,20 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "The MOP Books publica este volumen de 208 páginas en tapa blanda y en castellano. La cubierta flexible facilita su manipulación y transporte, especialmente para quienes alternan la consulta de diferentes publicaciones artísticas.",
+      "texto": "Las 208 páginas de David Sims \"The Hamster Becomes the Problem\" se presentan en tapa blanda. The MOP Books publica esta edición de David Sims en castellano, con fecha del 17 de noviembre de 2026. El volumen conserva el título inglés de la obra dentro de su denominación editorial.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "autores",
         "idioma",
-        "categorias"
+        "fecha_publicacion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2df61df1fa67b208",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0cccdaee9ebf3e5f",
+  "origen": "copilot-web"
 }

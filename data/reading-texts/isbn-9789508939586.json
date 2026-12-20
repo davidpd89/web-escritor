@@ -1,28 +1,45 @@
 {
   "id": "isbn-9789508939586",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en derecho y economía que necesitan un estudio económico del Derecho societario, de Guillermo Cabanellas de las Cuevas. No encaja con quien busca una novela o una introducción breve, porque tiene 462 páginas.",
+      "texto": "Derecho societario desde un estudio económico es el asunto que Guillermo Cabanellas de las Cuevas anuncia en el título. Quien trabaja derecho y economía y empresa tiene aquí ese cruce concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y en Kindle, con 462 páginas. La tapa blanda sirve para la consulta en casa y el subrayado; el Kindle permite llevar el volumen entero en el móvil y buscar pasajes. La elección depende de si se prefiere el papel o la pantalla para un texto extenso.",
+      "texto": "Universidad Austral Ediciones fechó el 2023-12-17 el estudio de Guillermo Cabanellas de las Cuevas en castellano. El impreso en tapa blanda suma 462 páginas sobre Derecho societario. La alternativa registrada es Kindle, sin audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La función del secretario en el gobierno corporativo y familiar: 8 (Derecho, empresa familiar y deporte) comparte el terreno del gobierno corporativo con el Derecho societario. Negociación colectiva y economía de plataformas: Una herramienta tradicional para nuevos modelos de negocio: 36 (Serie Laboral) se desplaza hacia la negociación colectiva y las plataformas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788446058335",
+        "isbn-9788418433443"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a38bafef75f713ff",
+  "fuente_hash": "d8fbf080e41f656c",
   "origen": "meta-web"
 }

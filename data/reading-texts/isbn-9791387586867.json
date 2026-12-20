@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791387586867",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La historia de las religiones y las tradiciones iniciáticas constituye el centro de Los grandes iniciados. La historia secreta de las religiones: 1 (Tabla esmeralda), de Édouard Schuré. Sus 526 páginas están orientadas a lectores adultos interesados en cuestiones religiosas y espirituales, no a quienes buscan una introducción breve o una novela de aventuras.",
+      "texto": "La historia secreta de las religiones es el recorrido que anuncia Los grandes iniciados, de Édouard Schuré. El título lo identifica como el n.º 1 de Tabla esmeralda y sus 526 páginas indican un tratamiento extenso, clasificado en religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 526 páginas, Los grandes iniciados. La historia secreta de las religiones: 1 (Tabla esmeralda) ofrece dos opciones: tapa blanda y Kindle. El papel permite consultar físicamente un volumen extenso y conservarlo en la biblioteca; Kindle facilita llevar la lectura completa en un dispositivo sin cargar con el libro impreso.",
+      "texto": "Alcaraz Ediciones, SLU lo publica en tapa blanda y también en Kindle. La edición impresa suma 526 páginas en castellano.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Teosofía: 1 (Tabla Esmeralda) comparte colección con Los grandes iniciados, pero su título nombra la teosofía. Introducción a la historia de las religiones: Ritos, mitos y dioses desde los pueblos primitivos hasta las grandes religiones (El velo de Isis) recorre ritos y mitos, frente al enfoque en los grandes iniciados de Édouard Schuré.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388135200",
+        "isbn-9788413055558"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f3f558c4cfbba60",
-  "origen": "copilot-web"
+  "fuente_hash": "7d6be3f308bd337f",
+  "origen": "meta-web"
 }

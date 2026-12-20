@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles interesados en los enigmas y los misterios relacionados con lugares abandonados. Sus 209 páginas encajan con quienes ya tienen hábito de lectura, más que con quienes buscan cuentos breves para iniciarse.",
+      "texto": "Victoria protagoniza Los misterios de Victoria: La casa abandonada, misterio infantil de Ester G. Cuadra con 209 páginas. La casa abandonada del subtítulo sitúa el caso y marca una lectura infantil extensa, no un cuento breve. Quien siga misterios con protagonista nombrada en el título tiene aquí a Victoria como centro.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda resulta práctica para llevar el libro al colegio o leer fuera de casa, mientras que la tapa dura ofrece mayor resistencia al uso frecuente. La edición en tapa blanda tiene 209 páginas, una extensión que permite distribuir la lectura en varias sesiones.",
+      "texto": "Tapa dura o tapa blanda son las dos opciones para Los misterios de Victoria: La casa abandonada, de Ester G. Cuadra. La edición descrita, de Ester García Cuadra, es la blanda y suma 209 páginas en castellano. Elegir entre ambas cambia la encuadernación de ese mismo misterio de Victoria.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hermanas Coscorrón. Agencia de investigación. El misterio de la caca de perro abandonada también pone una investigación infantil en el título, como Los misterios de Victoria. Los cazamisterios 11 - El caso de la fiesta de disfraces (Jóvenes lectores) sitúa su caso en una fiesta de disfraces, no en una casa abandonada.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788483432013",
+        "isbn-9791387949754"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "01ff02c1e7e3c536",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

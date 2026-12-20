@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a lectores de romance y novela histórica que ya siguen la serie de Beth Brower en castellano. No encaja con quien busca no ficción técnica, manuales prácticos o historias independientes sin continuidad.",
+      "texto": "Emma M. Lion continúa sus diarios en la entrega que el título identifica como el n.º 3. Una señorita muy poco victoriana funciona como subtítulo y marca su posición frente a la época. Beth Brower firma el volumen publicado por Suma de Letras.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de 288 páginas encaja bien para lectura continuada y para regalar dentro de la colección de Suma de Letras. En Kindle permite seguir la entrega en el móvil o e-reader y tenerla lista al terminar el tomo anterior.",
+      "texto": "Suma de Letras ofrece 288 páginas en tapa blanda y también Kindle. No consta audiolibro entre los formatos recogidos para esta entrega.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los diarios de Emma M. Lion 4: Una señorita muy poco victoriana continúa la numeración con el mismo subtítulo. Antes, Los diarios de Emma M. Lion 1: Una señorita muy poco victoriana abre la serie de Beth Brower. Este n.º 3 queda entre ambos y conviene leerlo en ese orden.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388163210",
+        "isbn-9791387845940"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5611dd4b36a43351",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance contemporáneo en castellano y sigue a María Reus Huang en registro de novela juvenil; la editorial lo sitúa en narrativa contemporánea, romance y novela juvenil. Quien evite historias centradas en el vínculo de pareja encontrará poco de su interés aquí.",
+      "texto": "Centrada en la romántica contemporánea, esta novela de María Reus Huang llega de la mano de Esencia con fecha del 2026-10-14. Su propio título adelanta una cita horaria concreta como gancho de partida dentro de la ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Te recojo a las seis (Romántica Contemporánea) suma 352 páginas y se sostiene bien para subrayar, prestar y guardar en estantería. En Kindle viaja entero en el móvil y permite ajustar letra y buscar pasajes sin añadir peso.",
+      "texto": "Entre las opciones de Esencia figura la edición impresa en tapa blanda de 352 páginas y también la alternativa en Kindle. No consta disponibilidad en tapa dura ni en audiolibro dentro de este catálogo.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Manual de tácticas amorosas para grinches y elfos (Matchstories Romántica Contemporánea), de Cristina Prada, aquí no interviene el giro festivo de Matchstories. Respecto a Altitud: No dejes que el pasado te corte las alas (Romántica), de Ema Dinkel, mantiene el terreno romántico pero parte de otro planteamiento titular y de situación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419831798",
+        "isbn-9788408294382"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f7fc14003010f347",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

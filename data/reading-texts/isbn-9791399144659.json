@@ -1,46 +1,45 @@
 {
   "id": "isbn-9791399144659",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere en castellano un análisis breve, de 158 páginas, sobre poder desde la psicología, firmado por Sergio Herrero Rosario. No encaja con quien espere una novela o un tratado extenso de teoría política ajeno a la psicología.",
+      "texto": "El poder examinado desde la psicología es el eje que anuncia La psicología del poder, de Sergio Herrero Rosario. La clasificación editorial lo sitúa entre psicología, ensayo y política y actualidad, así que su lectura se orienta a ese cruce entre comportamiento y poder, no a una novela ni a un manual clínico.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La psicología del poder de Sergio Herrero Rosario circula en Tapa blanda, con 158 páginas de Editorial Vinatea S.l. que permiten subrayar y llevarlo en la mochila. Ese formato sostiene la lectura lineal y la consulta rápida sin pantalla.",
+      "texto": "158 páginas en tapa blanda componen la edición de Editorial Vinatea S.l. de La psicología del poder, publicada el 2026-10-20 en castellano. Sergio Herrero Rosario aparece solo en ese formato impreso, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con La mente de los justos: Por qué la política y la religión dividen a la gente sensata (Ciencias Humanas y Sociales), de Jonathan Haidt, comparte el cruce de psicología y política, aunque ese título pone el foco en religión y división. Frente a El dominio mental: La geopolítica de la mente. Edición limitada (Colección Especial), de Pedro Baños, ambos tratan mente y poder, pero La psicología del poder de Sergio Herrero Rosario se presenta como volumen de 158 páginas centrado en psicología.",
+      "texto": "La mente de los justos: Por qué la política y la religión dividen a la gente sensata (Ciencias Humanas y Sociales), de Jonathan Haidt, comparte el cruce entre mente y política, aunque añade la religión. El dominio mental: La geopolítica de la mente. Edición limitada (Colección Especial), de Pedro Baños, se acerca por la idea de dominio, pero la traslada a la geopolítica.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408278528",
-        "isbn-9788423440924"
+        "isbn-9788423440924",
+        "isbn-9788408278528"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60344596c554cb8d",
+  "fuente_hash": "b24711aaecdbe49b",
   "origen": "meta-web"
 }

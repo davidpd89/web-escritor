@@ -1,40 +1,45 @@
 {
   "id": "isbn-9788440735577",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en las implicaciones económicas del clima y su relación con las decisiones de inversión empresarial. Su enfoque se aleja de las lecturas centradas exclusivamente en los fenómenos naturales o la meteorología.",
+      "texto": "La adaptación climática en la agenda de inversión de las empresas une adaptación climática e inversión empresarial en 44 páginas. Equipo Editorial lo presenta en castellano dentro de economía. El asunto queda acotado a decisiones de inversión de las empresas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 44 páginas en tapa blanda constituyen una edición física de extensión reducida. Este formato facilita el transporte y permite dedicar sesiones cortas de lectura a una cuestión económica concreta.",
+      "texto": "Con fecha editorial de 2026-11-13, Club Internacional del Libro, Marketing Directo publica en castellano sus 44 páginas. Tapa blanda es el único formato disponible para este título de Equipo Editorial. Su ISBN es 9788440735577.",
       "evidencias": [
-        "formatos_disponibles",
+        "fecha_publicacion",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "autores",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El nuevo valor de las empresas: crecer generando impacto social comparte con este libro el interés por las decisiones empresariales, aunque se centra en su dimensión social. La vivienda, el gran termómetro de la economía española, también de Equipo Editorial, desplaza la atención hacia la relación entre vivienda y economía.",
+      "texto": "La vivienda, el gran termómetro de la economía española comparte autoría de Equipo Editorial y brevedad temática económica. Difiere en el objeto: vivienda frente a adaptación climática en la agenda de inversión.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788440735393",
         "isbn-9788440735461"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9633e67658655a99",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e3b227b569325537",
+  "origen": "meta-web"
 }

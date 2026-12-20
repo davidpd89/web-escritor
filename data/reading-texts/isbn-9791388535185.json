@@ -1,31 +1,44 @@
 {
   "id": "isbn-9791388535185",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Terapia de espejo, de José Daniel Ferrá García, encaja con lectores adultos que quieren una primera aproximación breve a la terapia de espejo. Sus 40 páginas permiten leerlo en una sesión y decidir después si profundizar en el tema. No encaja con quien busca un tratado extenso o un programa detallado de intervención.",
+      "texto": "Cuarenta páginas reúne Terapia de espejo, un título breve de José Daniel Ferrá García orientado a la consulta técnica. Encaja con profesionales o estudiantes que necesitan una aproximación concisa a esta técnica dentro de la formación aplicada. No ofrece el desarrollo extenso de un tratado general.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Terapia de espejo, de José Daniel Ferrá García, solo está disponible en tapa blanda. Sus 40 páginas lo hacen fácil de llevar y de consultar en poco tiempo, sin necesidad de un dispositivo. El formato físico también permite subrayar los puntos que se quieran repasar después.",
+      "texto": "Palmito Books, S.l. edita Terapia de espejo en castellano con 40 páginas en tapa blanda. La ficha no contempla edición en tapa dura, audiolibro ni lector electrónico, por lo que toda la lectura recae en ese formato impreso. Su fecha de publicación figura como 2026-10-30.",
       "evidencias": [
+        "edicion",
         "titulo",
-        "autores",
+        "idioma",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuidados de enfermería en pacientes críticos con shock hipovolémico, de Daniel Linares Sevilla, José López Vicente, Alejandra Martínez Soto, María Folguerias Pérez, Víctor José Bernal González, Cristina Valdés Salmerón, Annia Moya Boix, César Julián Chozas se acerca por su orientación clínica aplicada, pero aborda urgencias críticas frente a la terapia de espejo. Enfermería en atención primaria ante la obesidad y el sobrepeso: prevención y educación nutricional, de Aida Sánchez Pérez, Yurema García Cortés, Pilar Ramos Búrdalo, Daniel Sánchez Solís mantiene un tono formativo similar, aunque centrado en prevención comunitaria.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388535420",
+        "isbn-9791388402883"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a9a7f4ed425e647",
-  "origen": "meta-web"
+  "fuente_hash": "ed6fdd62266ac683",
+  "origen": "gemini-web"
 }

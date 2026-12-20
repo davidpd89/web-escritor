@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rubén Hidalgo Marey firma Poemas olvidados: 613, un libro de poesía de 86 páginas. Encaja con quien busque un poemario corto; no encaja con quien espere una novela o un ensayo extenso.",
+      "texto": "Rubén Hidalgo Marey reúne en Poemas olvidados: 613 un poemario de 86 páginas centrado en lo olvidado. Valparaíso Ediciones lo publica como poesía y la numeración 613 lo identifica dentro de su secuencia. Es una lectura breve, delimitada por ese motivo del título.",
       "evidencias": [
         "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el formato disponible para Poemas olvidados: 613, de Rubén Hidalgo Marey. Las 86 páginas de poesía en papel facilitan leer poemas sueltos, marcar favoritos y releer sin depender de una pantalla. Es un ejemplar corto para llevar y para regalar a quien lea poemarios breves.",
+      "texto": "86 páginas en tapa blanda de Valparaíso Ediciones componen Poemas olvidados: 613, de Rubén Hidalgo Marey. Es el único formato disponible. No consta Kindle, tapa dura ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "autores",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poemas para Gael: 618, de Marina Cabo, nombra a Gael como destinatario. Poemas olvidados: 613 pone el acento en lo olvidado, y A: 555, de Carla Suhr, reduce su título a una sola letra.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388356124",
+        "isbn-9791388007361"
       ]
     }
   ],

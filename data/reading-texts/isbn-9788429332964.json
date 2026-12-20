@@ -1,29 +1,46 @@
 {
   "id": "isbn-9788429332964",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Franz Jalics y los Ejercicios espirituales ignacianos articulan ¿Meditación cristiana?: El método contemplativo de la oración de Franz Jalics y los Ejercicios espirituales ignacianos: 497 (El Pozo de Siquén). Quien no busque oración contemplativa cristiana o prefiera ficción queda fuera de este planteamiento de 136 páginas.",
+      "texto": "Ferenc Patsch pregunta si cabe hablar de meditación cristiana a partir de Franz Jalics. Su lectura encaja con quien conoce los Ejercicios espirituales ignacianos y quiere contrastarlos con un método contemplativo de oración.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "¿Meditación cristiana? cruza el método contemplativo de la oración de Franz Jalics con los Ejercicios espirituales ignacianos. Aparece como 497 en El Pozo de Siquén, con ese contraste como eje.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "136 páginas en tapa blanda facilitan seguir el método de Ferenc Patsch con el libro abierto junto a un cuaderno. No hay otro formato disponible en esta edición de Editorial SAL Terrae.",
+      "texto": "¿Meditación cristiana? llega en tapa blanda con 136 páginas, en la edición de Editorial SAL Terrae. Es el n.º 497 de El Pozo de Siquén y no consta Kindle ni audiolibro. Quien lo pida recibe, por tanto, ese volumen breve sobre Franz Jalics.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "autores",
+        "numero_paginas",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Orar a Cristo presente en el universo con Teilhard de Chardin: 496 (El Pozo de Siquén) comparte colección y terreno de oración. La diferencia está en el referente: Teilhard de Chardin allí, Franz Jalics y los Ejercicios espirituales ignacianos aquí.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788429332957"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16306edd3f2b5a32",
+  "fuente_hash": "52eb9092e1e9cc0c",
   "origen": "meta-web"
 }

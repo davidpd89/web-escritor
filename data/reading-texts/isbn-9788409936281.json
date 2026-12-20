@@ -1,27 +1,43 @@
 {
   "id": "isbn-9788409936281",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a usuarios interesados en sustituir las conexiones wifi por conexiones mediante cable y conocer el planteamiento del autor sobre privacidad y exposición a radiaciones. Su enfoque resulta menos adecuado para quienes buscan aprender programación o profundizar en el funcionamiento de las redes inalámbricas.",
+      "texto": "Eliminar el wifi y navegar por cable sin radiaciones, con más salud y más privacidad, es el planteamiento de Joan Carles López Sancho. Apaga el wifi lo desarrolla en castellano en 292 páginas, dentro de manuales y formación.",
       "evidencias": [
         "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un ejemplar de 292 páginas que puede mantenerse junto al equipo informático mientras se consulta el contenido. Kindle facilita la búsqueda de términos relacionados con la conectividad y permite acceder al libro desde dispositivos compatibles sin ocupar espacio físico.",
+      "texto": "Joan Carles López Sancho edita Apaga el wifi en tapa blanda con 292 páginas. También hay edición en Kindle, sin audiolibro.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algoritmos de la inteligencia artificial. Ejemplo de modelos, de Yolanda López Benítez, trata modelos de inteligencia artificial. Apaga el wifi, de Joan Carles López Sancho, se ocupa de eliminar el wifi y navegar por cable.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370275617"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "621131265e3755da",
-  "origen": "chatgpt-web"
+  "fuente_hash": "630ab04d6d26304f",
+  "origen": "meta-web"
 }

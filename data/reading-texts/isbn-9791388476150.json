@@ -1,29 +1,48 @@
 {
   "id": "isbn-9791388476150",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la producción de Flor de Espino y busca el volumen de arte y diseño sobre country. No encaja con quien espera una novela o un libro de otro género musical fuera de esta serie.",
+      "texto": "El country constituye la referencia musical de Obra musical flor de espino: Vol. XXIV + el country IX, de Flor de Espino. El título lo identifica como el n.º XXIV de la obra general y utiliza IX para distinguir su entrega dedicada al country, lo que permite localizarlo dentro de las publicaciones numeradas de la autora.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se encuentra en Tapa blanda, con 106 páginas que permiten consulta por secciones y lectura fragmentada. La edición en tapa blanda de El Séptimo Cielo facilita tenerlo a mano junto a otros volúmenes.",
+      "texto": "Con 106 páginas, Obra musical flor de espino: Vol. XXIV + el country IX se publica en tapa blanda bajo el sello El Séptimo Cielo. Esta edición en castellano lleva el ISBN 9791388476150 y figura con fecha de publicación 2026-10-01.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical flor de espino: Vol. XXII + el country VII pertenece al mismo conjunto musical de Flor de Espino que Obra musical flor de espino: Vol. XXIV + el country IX. Ambas publicaciones hacen referencia al country, pero la primera se identifica mediante XXII y country VII, mientras que la segunda utiliza XXIV y country IX.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388476105",
+        "isbn-9791388476082",
+        "isbn-9791388476419",
+        "isbn-9791388476129",
+        "isbn-9791388476136"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3ccc0ddab1af2b5",
-  "origen": "meta-web"
+  "fuente_hash": "4ab1bf168abeeacf",
+  "origen": "copilot-web"
 }

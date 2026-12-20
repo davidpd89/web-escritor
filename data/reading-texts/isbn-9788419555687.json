@@ -1,40 +1,47 @@
 {
   "id": "isbn-9788419555687",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro sobre Quim Marin centrado en arte y diseño. No encaja con quien espere una novela o un manual técnico, porque el contenido gira en torno a la obra de un autor de diseño gráfico.",
+      "texto": "Quim Marin encabeza un volumen de Arte y diseño de Sonia Díaz, Felipe Taborda y Gabriel Martínez. Con 100 páginas, supera en extensión a otros títulos de los mismos autores citados en el catálogo afín.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, con 100 páginas manejables para hojear obra gráfica. Ese formato de Experimenta facilita llevarlo a clase o estudio y consultarlo junto a otros títulos de la misma serie.",
+      "texto": "Quim Marin, firmado por Sonia Díaz, Felipe Taborda y Gabriel Martínez, aparece en Experimenta solo en Tapa blanda. La edición en castellano alcanza 100 páginas de Arte y diseño y consta con fecha 2026-10-14.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
+        "idioma",
         "numero_paginas",
-        "edicion"
+        "categorias",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Es de la misma autoría que Gustavo Pedroza: 6 (Iberoamérica Gráfica. Maestros) y Waleska Belisario: 5 (Iberoamérica Gráfica. Maestros), de Sonia Díaz, Felipe Taborda, Gabriel Martínez. Comparte con ellos el foco monográfico en un maestro iberoamericano, cambiando solo el nombre estudiado, Quim Marin en este caso.",
+      "texto": "Vicente Larrea comparte autores, Sonia Díaz, Felipe Taborda y Gabriel Martínez, y la estructura de nombre propio como título. Quim Marin se diferencia porque su nombre central es Quim Marin.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419555632",
-        "isbn-9788419555496"
+        "isbn-9788419555434"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8affe1c1520a12d2",
+  "fuente_hash": "19b54827aa587a23",
   "origen": "meta-web"
 }

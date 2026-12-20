@@ -1,29 +1,55 @@
 {
   "id": "isbn-9788408214625",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara un viaje largo a Japón y quiere una guía de país completa con rutas y mapas. No encaja con quien busca una lectura narrativa sobre Japón, porque es una guía Lonely Planet de 944 páginas.",
+      "texto": "Quienes preparan un viaje largo por Japón encuentran en Japón 7 (Guías de País Lonely Planet) una guía extensa, con 944 páginas publicadas por Editorial Planeta. El título lo identifica como el n.º 7 de Guías de País Lonely Planet, firmado por Rebecca Milner, Ray Bartlett, Andrew Bender y otros autores. Su volumen de consulta se adapta mejor a itinerarios amplios que a escapadas puntuales.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El enfoque de esta edición en castellano se centra en la planificación de viajes a Japón desde el catálogo de Editorial Planeta. La ficha registra su publicación el 23 de enero de 2020 con ISBN 9788408214625. Sus 944 páginas sostienen un recorrido de referencia por el país.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 944 páginas, pensada para planificar en casa y señalar itinerarios. Por su peso, conviene dejarla en el alojamiento y llevar fotocopias o fotos de las páginas necesarias durante el día.",
+      "texto": "Tapa blanda es la única edición recogida en el catálogo para Japón 7 (Guías de País Lonely Planet). Esta encuadernación de Editorial Planeta reúne 944 páginas en castellano. Quien busque versión digital o audio no dispone de alternativa en esta ficha.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Japón 6 (Guías de País Lonely Planet) comparte el marco de guía de país sobre el mismo destino, mientras que Lo mejor de Japón 5: Experiencias y lugares auténticos (Guías Lo mejor de País Lonely Planet) recorta el alcance a una selección breve. El contraste frente a Lo mejor de Japón 5: Experiencias y lugares auténticos (Guías Lo mejor de País Lonely Planet) radica en la extensión frente a la selección de experiencias. Ambos títulos conservan firmas coincidentes como Rebecca Milner y Ray Bartlett.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408214496",
+        "isbn-9788408175230"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "32527dcb758bdd09",
-  "origen": "meta-web"
+  "fuente_hash": "0122d3ea5b4dee61",
+  "origen": "gemini-web"
 }

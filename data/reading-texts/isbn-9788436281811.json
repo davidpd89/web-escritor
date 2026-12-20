@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788436281811",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fonética histórica y fonología diacrónica (GRADO), de Antonio Quilis Morales, encaja con quien estudia o enseña la historia de la lengua y necesita un texto de grado. Quien busque una lectura de divulgación ligera o una novela se encontrará con un manual de estudio.",
+      "texto": "La evolución histórica de los sonidos y los sistemas fonológicos constituye el campo de estudio de Fonética histórica y fonología diacrónica (GRADO). Antonio Quilis Morales aborda una materia lingüística especializada, identificada como contenido de formación de grado por la denominación del propio libro.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para subrayar y consultar sus 233 páginas durante el curso. La edición de Uned lo presenta en castellano y con una extensión pensada para el trabajo académico.",
+      "texto": "Fonética histórica y fonología diacrónica (GRADO) se presenta en un volumen de 233 páginas con encuadernación en tapa blanda. La edición está publicada por Uned, en castellano, con fecha del 15 de junio de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aspectos de Teoría de la Literatura: Institucionalización, investigación, innovación, de Antonio Chicharro Chamorro, comparte con Fonética histórica y fonología diacrónica (GRADO) el estudio especializado del lenguaje y sus disciplinas. La diferencia es el objeto de análisis: Antonio Quilis Morales se centra en la evolución fonética y fonológica, mientras que Antonio Chicharro Chamorro trata la teoría literaria, su investigación y su institucionalización.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387583590"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eef2d4197c8c0420",
-  "origen": "meta-web"
+  "fuente_hash": "73c69b59c7e0c3d5",
+  "origen": "copilot-web"
 }

@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos inclinados a la psicología y el ensayo extensos, con 404 páginas firmadas por Víctor García. Quienes busquen autoayuda express o narrativa de ficción no hallarán el tono que esperan. Requiere disposición para un recorrido largo sobre la personalidad.",
+      "texto": "404 páginas dedicadas a la personalidad como arquitectura invisible sitúan a Víctor García entre el ensayo y la psicología. Quien quiera un desarrollo extenso sobre cómo se estructura la personalidad, y no una guía breve, encontrará esa escala en Editorial Autografía.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La arquitectura invisible de la personalidad llega en tapa blanda de Editorial Autografía, con 404 páginas. Es un libro voluminoso, más cómodo para lectura de sobremesa o anotaciones que para llevar a todas partes. No cuenta con edición digital ni sonora en este catálogo.",
+      "texto": "Editorial Autografía publica 404 páginas en tapa blanda. No hay otro formato disponible para La arquitectura invisible de la personalidad.",
       "evidencias": [
-        "titulo",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estudio avanzado de la consciencia y su patrón de respuesta, de Ernesto Sánchez García, pone el foco en la consciencia. Víctor García lo pone en la personalidad y en su arquitectura invisible.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781637655344"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "230826886cfc1854",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

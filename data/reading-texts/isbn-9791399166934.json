@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía contemporánea en volúmenes breves para lectura concentrada. No encaja con quien espera narrativa extensa, porque Antes del alba, de Antonio Sánchez Sola, consta de 80 páginas y la editorial lo incluye en poesía.",
+      "texto": "Antonio Sánchez Sola reúne poesía en Antes del alba, un libro breve de 80 páginas. Quien lee poemarios cortos en castellano tiene aquí un título centrado en el momento previo al alba.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 80 páginas quedan protegidas y se sostiene bien en la estantería como libro de poemas para releer. Es el formato que ofrece Altrocanto Poesía para esta edición.",
+      "texto": "Altrocanto Poesía edita Antes del alba únicamente en tapa dura. El poemario de Antonio Sánchez Sola ocupa 80 páginas en esa edición.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "223 esquinas: 16 (La garza roja), de Antonio Fernández Lera, comparte autor de nombre Antonio y brevedad poética sugerida por su colección. 365 cartas de amor, de Antonio Garrido, se diferencia por organizarse en torno a cartas de amor.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412988833",
+        "isbn-9791388290008"
       ]
     }
   ],

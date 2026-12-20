@@ -1,33 +1,48 @@
 {
   "id": "isbn-9788417725525",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Óscar Luis Delgado Álvarez y busca una publicación corta de arte y diseño editada por Fundación Mapfre Canarias; sus 42 páginas en tapa blanda permiten una lectura seguida. No encaja si espera narrativa, monografía extensa o manual técnico.",
+      "texto": "Ausencia Activa se sitúa en el ámbito del arte y el diseño, con Óscar Luis Delgado Álvarez como autor. La publicación de Fundación Mapfre Canarias presenta una extensión de 42 páginas y pertenece a una línea editorial vinculada a las artes visuales.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ausencia Activa de Óscar Luis Delgado Álvarez está en tapa blanda, con 42 páginas editadas por Fundación Mapfre Canarias. El formato ligero facilita la consulta visual y el transporte en mano.",
+      "texto": "Las 42 páginas de Ausencia Activa forman un volumen de tapa blanda. Fundación Mapfre Canarias publica esta edición en castellano, identificada mediante el ISBN 9788417725525 y con fecha editorial del 28 de septiembre de 2026.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La otra orilla de la vanguardia (Sin coleccion) comparte con Ausencia Activa su vinculación al ámbito artístico. La obra de Pilar Soler Montes anuncia una aproximación a la vanguardia, mientras que la publicación de Óscar Luis Delgado Álvarez toma la ausencia como concepto expresado en su título y aparece bajo el sello de Fundación Mapfre Canarias.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "categorias",
         "editorial",
-        "formato_edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498449464"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "32f579f6b03aa559",
-  "origen": "meta-web"
+  "fuente_hash": "900898994ee72b5b",
+  "origen": "copilot-web"
 }

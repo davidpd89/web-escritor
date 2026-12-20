@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela de Belén Gopegui en edición de bolsillo. Quien prefiera poesía, ensayo o una lectura muy breve encontrará otra cosa en sus 304 páginas.",
+      "texto": "Existiríamos el mar (Contemporánea | Narrativa), de Belén Gopegui, está clasificado en Narrativa contemporánea. Penguin Bolsillo fecha esta edición el 2025-03-05 y la presenta como libro de bolsillo. Quien siga a Belén Gopegui en narrativa contemporánea tiene aquí ese título concreto.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda sirve para llevar sus 304 páginas en el bolso y leer en papel. El Kindle conviene si se lee en el móvil o se quiere ajustar el tamaño de letra.",
+      "texto": "Penguin Bolsillo lo da como libro de bolsillo en tapa blanda, de 304 páginas e ISBN 9788466379137, fechado el 2025-03-05. Kindle figura como alternativa digital de Existiríamos el mar. No se lista audiolibro ni tapa dura.",
       "evidencias": [
+        "editorial",
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agua viva (Contemporánea | Narrativa), de Clarice Lispector, comparte la colección Contemporánea | Narrativa. Existiríamos el mar es de Belén Gopegui; Agua viva lleva la firma de Clarice Lispector.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466381703"
       ]
     }
   ],

@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan manga de ciencia ficción en un tomo extenso. El título lo identifica como el n.º 02, así que quien empiece por aquí entra en una serie ya iniciada por Masami Yuuki. No encaja con quien prefiera una historia cerrada en pocas páginas.",
+      "texto": "Patlabor nº 02 es el título que identifica este volumen de Masami Yuuki dentro de Manga Shonen. Quien siga Patlabor en orden tiene aquí el número 02, con 520 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Planeta Cómic. Son 520 páginas, un volumen grueso para leer en casa y conservar junto al resto de la serie. Para llevarlo a diario pesa más que un tomo breve.",
+      "texto": "520 páginas en tapa blanda de Planeta Cómic forman la única edición disponible. No hay Kindle ni audiolibro para Patlabor nº 02.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Patlabor nº 04: 4 (Manga Shonen), de Masami Yuuki, es la comparación directa por serie, autor y colección. Este volumen es el nº 02, así que en orden de lectura va antes que el nº 04.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388101632"
       ]
     }
   ],

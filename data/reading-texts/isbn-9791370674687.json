@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea en castellano que buscan una novela de extensión media para una lectura seguida. No encaja con quien busque un manual de autoayuda, aunque la editorial también lo relacione con ese ámbito.",
+      "texto": "Fran Rosmarino titula Donde Nadie Responde una obra de narrativa contemporánea de 238 páginas. La editorial la sitúa también junto a autoayuda y ciencia ficción, una combinación que marca su clasificación.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Grupo Editorial Círculo Rojo: 238 páginas en castellano, una extensión manejable para una lectura seguida sin depender de un dispositivo. El papel facilita subrayar y volver a pasajes concretos de Donde Nadie Responde, de Fran Rosmarino. Si se busca un ejemplar para llevar en el bolso o leer en ratos sueltos, este formato cubre ese uso sin necesidad de elegir entre otras ediciones.",
+      "texto": "Grupo Editorial Círculo Rojo publica Donde Nadie Responde solo en tapa blanda. La edición en castellano tiene 238 páginas, ISBN 9791370674687 y fecha 2026-11-03. Tapa dura, Kindle y audiolibro quedan fuera de los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "idioma",
         "titulo",
-        "autores"
+        "formatos_disponibles",
+        "idioma",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El día después del silencio, de Maria Pilar López García, comparte con Donde Nadie Responde un territorio de silencio y falta de respuesta sugerido por ambos títulos. Conspiranoia: 3 (Narrativa Salvaje) | Una novela feroz, divertida y brutalmente actual sobre lo que ocurre cuando la gente deja de obedecer, de Daniel Ezquerra, anuncia en cambio desobediencia colectiva.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412943566",
+        "isbn-9791370674175"
       ]
     }
   ],

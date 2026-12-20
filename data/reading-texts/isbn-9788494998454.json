@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788494998454",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El amor del espíritu, de Bert Hellinger, desarrolla un estado del ser a lo largo de 352 páginas. Va dirigido en la práctica a quien ya lee espiritualidad y acepta un recorrido largo y reflexivo; quien busque pautas breves, ejercicios guiados o respuestas rápidas encontrará un planteamiento distinto.",
+      "texto": "El amor del espíritu: Un estado del ser. coloca a Bert Hellinger en religión y espiritualidad, con el espíritu definido como estado del ser y no como práctica o rito. Sus 352 páginas en Rigden Edit lo sitúan como lectura extensa para quien sigue a Bert Hellinger en ese terreno espiritual.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rigden Edit lo publica en tapa blanda, con 352 páginas. Ese formato permite leer por tramos, subrayar frases y volver a capítulos sin el peso de una tapa dura; al no haber Kindle, la lectura prolongada depende del ejemplar en papel.",
+      "texto": "Rigden Edit ofrece El amor del espíritu: Un estado del ser. en 352 páginas en tapa blanda de Bert Hellinger. No consta Kindle ni audiolibro, de modo que este volumen espiritual solo se lee en ese impreso en castellano.",
       "evidencias": [
         "editorial",
+        "titulo",
+        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Breve historia de la alquimia: El arte que unió química, magia y espíritu también menciona el espíritu en su subtítulo. El amor del espíritu: Un estado del ser. se diferencia porque centra el título en el amor del espíritu como estado.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388395031"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "578c0e7085f87188",
+  "fuente_hash": "69a5a86cc57d04af",
   "origen": "meta-web"
 }

@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca narrativa contemporánea breve, en 126 páginas de Charo Santana. El título lo identifica como el n.º 1, así que quien prefiera una novela larga y cerrada en un solo tomo extenso encontrará aquí una extensión menor.",
+      "texto": "Charo Santana publica Flores que crecen en la sombra: 1 (Ficción) como narrativa contemporánea de solo 126 páginas. El título lo identifica como el n.º 1 dentro de Ficción, con una extensión breve para quien no busca una novela larga.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para una lectura de 126 páginas y fácil de llevar encima. Para regalar o prestar, esa edición en papel de Letrame es la única opción entre los formatos disponibles.",
+      "texto": "Letrame S.l. fechó el 2026-03-24 Flores que crecen en la sombra: 1 (Ficción), de Charo Santana, en tapa blanda y en castellano. Son solo 126 páginas, con ISBN 9791370296940, para esta narrativa contemporánea numerada en Ficción. Kindle y audiolibro no aparecen entre las opciones de compra recogidas.",
       "evidencias": [
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "idioma",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En la hora y en la hora: 1 (Ficción), de Germán Borda, comparte la marca Ficción y la numeración en el título. Sinsentido: 01 (Ficción), de María Sánchez, también se numera, con otra palabra central.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370290696",
+        "isbn-9791399080452"
       ]
     }
   ],

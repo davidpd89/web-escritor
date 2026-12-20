@@ -4,33 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la ficción reconfortante, la recuperación emocional y las historias sobre personas que afrontan experiencias dolorosas. Se distancia de la narrativa estrictamente realista porque recurre a poderes sobrenaturales para representar el sufrimiento, el arrepentimiento y la posibilidad de sanar.",
+      "texto": "La lavandería de almas de Marigold: El best seller coreano que ha vendido más de 250.000 ejemplares, de Yoon Jeong-eun, utiliza la magia para tratar el dolor emocional y los recuerdos difíciles. Jieun atiende a personas que arrastran conflictos sentimentales y familiares mientras intenta comprender sus propios poderes. La narración combina historias personales con un elemento sobrenatural relacionado con la memoria.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Ofrece una narración de carácter introspectivo que utiliza la magia como representación del dolor emocional. Las experiencias de cinco clientes introducen conflictos relacionados con las aspiraciones profesionales, las relaciones sentimentales y la insatisfacción personal, mientras Jieun afronta sus propias heridas.",
+      "texto": "La lavandería de Marigold transforma el sufrimiento de sus clientes en manchas visibles sobre prendas de ropa. Jieun escucha sus experiencias y utiliza una lavadora mágica que convierte esas marcas en pétalos. La estructura reúne las historias de cinco visitantes, entre ellos un cineasta, una influencer y un fotógrafo, mientras la protagonista afronta la desaparición de su familia.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Books4pocket contiene 224 páginas y permite conservar o regalar un ejemplar físico. Kindle facilita la lectura en dispositivos electrónicos con tamaño de letra ajustable. El audiolibro permite seguir las distintas historias personales durante paseos, desplazamientos o tareas cotidianas.",
+      "texto": "La lavandería de almas de Marigold: El best seller coreano que ha vendido más de 250.000 ejemplares cuenta con tapa blanda, Kindle y audiolibro. Books4pocket publica la edición impresa de Yoon Jeong-eun en castellano, con 224 páginas e ISBN 9791388001246. Kindle ofrece el texto digital y el audiolibro permite escuchar la narración.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde hay más luz, de Sualzo, y La lavandería de almas de Marigold: El best seller coreano que ha vendido más de 250.000 ejemplares, de Yoon Jeong-eun, relacionan la memoria con los vínculos afectivos. Donde hay más luz presenta a un librero cuya esposa lo ha olvidado tras perder la memoria; la historia de Jieun plantea la posibilidad de borrar recuerdos dolorosos mediante una lavandería mágica. La diferencia está entre una pérdida involuntaria y una intervención sobrenatural sobre el recuerdo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388003394"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6212166938398e2c",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

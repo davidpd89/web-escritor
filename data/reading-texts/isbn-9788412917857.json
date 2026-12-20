@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Howard Phillips Lovecraft reúne aquí cuentos de ciencia ficción en un volumen extenso, pensado para quien lee relatos por piezas. Quien busque una novela breve o una historia única y cerrada tendrá que contar con 740 páginas de cuentos.",
+      "texto": "Howard Phillips Lovecraft reúne Cuentos de Ciencia Ficción y el título lo identifica como el n.º 2. Su clasificación reúne Terror, Ciencia ficción y Relatos, así que la lectura es de piezas breves de género.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "740 páginas pesan en tapa blanda, aunque el formato permite marcar cuentos y volver a ellos en casa. No figura Kindle, de modo que no hay opción ligera para llevarlo entero en el móvil.",
+      "texto": "Anomalía Editorial publica 740 páginas en tapa blanda, con fecha 2026-01-26, para Howard Phillips Lovecraft. Los formatos disponibles recogen únicamente tapa blanda en este volumen de cuentos.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "autores",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Canciones que cantan los muertos: 32, de George R. R. Martin, también agrupa piezas breves de un autor de género. Cuentos de Ciencia Ficción: 2 se atribuye a Howard Phillips Lovecraft y nombra la ciencia ficción en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418701177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8cbb6e1b447ab005",
+  "fuente_hash": "1b38582445042e4c",
   "origen": "meta-web"
 }

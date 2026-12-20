@@ -1,30 +1,44 @@
 {
   "id": "isbn-9788410855854",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Género y derecho desde una visión interdisciplinar ocupan 776 páginas de Pilar Jiménez Blanco e Isabel Rodríguez-Uría Suárez. Quien busque una sola rama jurídica encontrará un planteamiento que cruza disciplinas.",
+      "texto": "Pilar Jiménez Blanco e Isabel Rodríguez-Uría Suárez firman Género y derecho: una visión interdisciplinar para quien estudia esa relación desde varias disciplinas. Civitas lo publica dentro de derecho, con un planteamiento que cruza género y norma jurídica.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pilar Jiménez Blanco e Isabel Rodríguez-Uría Suárez firman 776 páginas de Género y derecho: una visión interdisciplinar, recogidas por Civitas en tapa dura. La cubierta rígida protege un volumen de consulta que se abrirá muchas veces y que conviene dejar en biblioteca o mesa de trabajo. Su extensión hace poco práctico transportarlo a diario; gana en uso continuado en un sitio fijo.",
+      "texto": "Civitas publica Género y derecho: una visión interdisciplinar en tapa dura, con 776 páginas y fecha editorial del 28 de febrero de 2026. Esos 776 folios en castellano forman la única opción recogida, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
         "titulo",
         "editorial",
-        "formatos_disponibles"
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Tratado de Derecho administrativo: Volumen II. Estructuras. Formas (Administración Pública y Derecho), centrado en estructuras administrativas, este volumen cruza género y derecho. También se distingue de Lecciones de Derecho Internacional Público, cuyo eje es el ámbito internacional y no esa visión interdisciplinar.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387913359",
+        "isbn-9788430976508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "462f119664e14109",
+  "fuente_hash": "ae34c0130419fa32",
   "origen": "meta-web"
 }

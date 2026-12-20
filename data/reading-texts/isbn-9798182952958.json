@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de narrativa romántica interesados también en el misterio y el suspense. Su combinación temática encaja menos con quienes buscan historias de investigación completamente ajenas a las relaciones sentimentales.",
+      "texto": "Samara Reed titula Indelible una novela en castellano de 262 páginas, publicada por Samara Reed. Esa extensión y un título ligado a lo que no se borra apuntan a una historia de vínculos y tensión sostenida, no a un relato corto.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "idioma",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Indelible se presenta en tapa blanda y tiene 262 páginas. La encuadernación flexible permite transportarlo durante los desplazamientos habituales y repartir la lectura entre distintas sesiones.",
+      "texto": "Indelible, de Samara Reed, consta en tapa blanda y en castellano, con fecha 2026-10-21. Son 262 páginas en papel, sin edición en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cicatrices comparte con Indelible un título de una sola palabra ligado a una marca que permanece. Cada tarde a las ocho, en cambio, pone el acento en una hora repetida, mientras Samara Reed titula con lo indeleble.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412957297",
+        "isbn-9791387973131"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4ae072e76089fe1d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

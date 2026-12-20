@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para primeros lectores que disfrutan de historias de fantasía con protagonista infantil y búsqueda. Paula y Corazón en busca del pétalo perdido, de Patricia Hernández Calatayud, con 35 páginas, funciona como lectura breve compartida. No encaja con quien busca una novela larga o temas fuera de lo infantil.",
+      "texto": "Paula y Corazón buscan el pétalo perdido, búsqueda que da título al libro de Patricia Hernández Calatayud. La editorial lo incluye en fantasía e infantil, en castellano. Paula y Corazón son los dos nombres que encabezan esa búsqueda del pétalo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda sus 35 páginas se sostienen bien en mano pequeña y aguantan la relectura. En Kindle se lleva entero en el móvil y permite leer Paula y Corazón en busca del pétalo perdido sin añadir peso.",
+      "texto": "35 páginas tiene Paula y Corazón en busca del pétalo perdido en tapa blanda. También hay tapa dura y Kindle entre los formatos disponibles para el libro de Patricia Hernández Calatayud. La publicación editorial es 2026-10-31.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Academia Unicornio. El Lago Destellos: Narrativa 2 sitúa su acción nominal en una academia y un lago, El Lago Destellos. Paula y Corazón en busca del pétalo perdido se define por una búsqueda, la del pétalo perdido, con Paula y Corazón en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408314684"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "395e01c4f2724c15",
+  "fuente_hash": "1e10446b21e1c21b",
   "origen": "meta-web"
 }

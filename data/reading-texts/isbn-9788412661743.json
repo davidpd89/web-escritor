@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio y thriller y ciencia ficción que buscan una novela de 240 páginas de Malka Older. Quien prefiera un relato extenso o una novela realista sin elementos especulativos encontrará aquí una lectura más breve y con otro marco.",
+      "texto": "Malka Older firma La imitación de éxitos ya conocidos, incluida por Crononauta en misterio y thriller y ciencia ficción. El título pone la imitación de éxitos en el centro para un lector adulto de género.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Crononauta ofrece tapa blanda y Kindle, en castellano, con 240 páginas. La tapa blanda sirve para leer la novela de Malka Older en papel y marcar el punto donde se deja la lectura. El Kindle lleva las 240 páginas en el móvil, por lo que quien lea en trayectos puede continuar la misma novela sin llevar el ejemplar impreso.",
+      "texto": "Crononauta publica La imitación de éxitos ya conocidos, de Malka Older, en tapa blanda y en Kindle. El impreso tiene 240 páginas en castellano, fecha 2023-10-25 e ISBN 9788412661743. La elección real está entre ese volumen y la lectura en Kindle.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
-        "idioma",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Robolex, de Juan Manuel Sánchez, comparte estantería de género con La imitación de éxitos ya conocidos, de Malka Older. Anfitrión cero: 17 (Quasar), de Antonio Arteaga, se diferencia por llevar el número 17 y la colección Quasar en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412985993",
+        "isbn-9791388037771"
       ]
     }
   ],

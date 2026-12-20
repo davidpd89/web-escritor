@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aventuras y fantasía en clave juvenil definen El Hijo del Traidor (El Sendero del Guardabosques, Libro 1) (JUVENIL), de Pedro Urvi, el título lo identifica como el n.º 1. Quien busque no ficción, ensayo técnico o un tomo autoconclusivo sin continuidad no encontrará aquí lo que espera.",
+      "texto": "El Hijo del Traidor (El Sendero del Guardabosques, Libro 1) (JUVENIL), de Pedro Urvi, se presenta como fantasía juvenil de aventuras. El título lo identifica como el n.º 1 de El Sendero del Guardabosques, una referencia directa para localizar el comienzo numerado de la serie. La figura del hijo de un traidor constituye el motivo central anunciado por el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato disponible para El Hijo del Traidor (El Sendero del Guardabosques, Libro 1) (JUVENIL). Sus 432 páginas en edición de Harpercollins ofrecen una lectura física manejable para llevar en mochila o regalar a seguidores de la serie.",
+      "texto": "El Hijo del Traidor (El Sendero del Guardabosques, Libro 1) (JUVENIL) se ofrece en tapa dura y tapa blanda. La edición de Harpercollins identificada con el ISBN 9788410646889 corresponde a la tapa blanda, tiene 432 páginas y está publicada en castellano. La tapa dura constituye la otra opción de encuadernación.",
       "evidencias": [
         "titulo",
         "editorial",
+        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El secreto del rey: (El Sendero del Guardabosques, Libro 2) (JUVENIL), de Pedro Urvi, comparte autoría, universo y registro juvenil como continuación directa de la serie. Acero y magia 1 - El aprendiz de Argéntea, de Carlos Rubio Palao, se aproxima por fantasía de iniciación, con otro equipo creativo y mundo.",
+      "texto": "El secreto del rey: (El Sendero del Guardabosques, Libro 2) (JUVENIL), de Pedro Urvi, comparte con El Hijo del Traidor (El Sendero del Guardabosques, Libro 1) (JUVENIL) la serie El Sendero del Guardabosques y su orientación fantástica juvenil. La diferencia está en la numeración y el asunto anunciado: El Hijo del Traidor lleva el número 1, mientras que El secreto del rey lleva el número 2 y desplaza la atención hacia un secreto relacionado con el rey.",
       "evidencias": [
+        "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410646896",
-        "isbn-9791387517175"
+        "isbn-9788410646896"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c9ba68b1df8e3a6",
-  "origen": "gemini-web"
+  "fuente_hash": "d1f0078c4e402642",
+  "origen": "copilot-web"
 }

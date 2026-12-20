@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a Henry David Thoreau en castellano en texto breve de 116 páginas sobre Poder y política y Filosofía. No encaja con quien busca novela, ni con quien quiere un manual actual de política y actualidad extenso.",
+      "texto": "Ciento dieciséis páginas reúnen el ensayo y una selección de citas en Sobre el deber de la desobediencia civil y selección de citas, pensado para lectores de teoría política. Henry David Thoreau encabeza un volumen breve publicado por Tundra el 15 de octubre de 2026.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, edición de Tundra en tapa blanda. Sus 116 páginas se llevan fácil y se subrayan sin peso, sin versión en tapa dura o escucha.",
+      "texto": "Tapa blanda define la única presentación disponible de Sobre el deber de la desobediencia civil y selección de citas. Esta edición de Tundra ofrece 116 páginas en castellano sin alternativa digital ni sonora en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En contraste con Caminar, Sobre el deber de la desobediencia civil y selección de citas suma un compendio de citas y gira hacia el conflicto entre conciencia individual y poder. Respecto a Aperturas al pensamiento político posfundacional (fuera de colección), ofrece un texto clásico breve en lugar de un estudio académico contemporáneo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388557019",
+        "isbn-9788425454059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5ff7837024d3c516",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

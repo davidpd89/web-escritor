@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788496296251",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer sobre Jesús el nazareno desde una mirada de religión y espiritualidad y el tema de la injusticia. No encaja con quien busca biografía histórica académica o novela, porque Jesús el nazareno o la injusticia universal de Francisco Kintana Ruiz (Caín) es un ensayo de 300 páginas en esa temática.",
+      "texto": "Jesús el nazareno o la injusticia universal plantea su asunto desde el título, entre una figura concreta y la injusticia universal. Francisco Kintana Ruiz (Caín) lo firma dentro de religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 300 páginas se leen de forma seguida y permiten anotar citas y referencias. Al estar solo en tapa blanda, es el formato para tener en casa y prestar, sin opción en tapa dura, Kindle o audiolibro.",
+      "texto": "Editorial Anaga publica Jesús el nazareno o la injusticia universal en tapa blanda, con 300 páginas en castellano y fecha 2026-11-09. Es la única opción disponible, sin versión en Kindle ni en audio.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la mesa con Jesús | Softcover | At the Table with Jesus: 66 días para acercarte a Cristo y fortalecer tu fe propone un recorrido de 66 días. Jesús el nazareno o la injusticia universal, en cambio, formula su eje como una alternativa entre Jesús el nazareno y la injusticia universal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9780829771541"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "acec26c249a7d28d",
+  "fuente_hash": "9c3070197fe2fa26",
   "origen": "meta-web"
 }

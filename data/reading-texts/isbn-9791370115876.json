@@ -1,41 +1,50 @@
 {
   "id": "isbn-9791370115876",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien consulta el Código de comercio y Leyes Mercantiles con legislación complementaria. Sus 966 páginas no encajan con quien busca una lectura ligera o una síntesis mercantil.",
+      "texto": "966 páginas convierten Código de comercio y Leyes Mercantiles en una consulta extensa de Derecho para quien reúne código, leyes mercantiles y legislación complementaria. S.L. Editorial Colex lo presenta como texto legal basico en castellano, fechado el 2025-01-01. Su ISBN es 9791370115876.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "categorias",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Código de comercio, Leyes Mercantiles y legislación complementaria son los tres componentes nombrados por S.L. Editorial Colex. Concordancias, modificaciones resaltadas e índices analíticos organizan un conjunto de 966 páginas en castellano. Colex lo fecha el 2025-01-01, con ISBN 9791370115876.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Colex consta solo en tapa blanda, un volumen grueso de 966 páginas en castellano para consultar el Código de comercio y Leyes Mercantiles en despacho. En papel se trabaja con índices analíticos, concordancias, modificaciones resaltadas y legislación complementaria marcando artículos concretos. Llevarlo encima resulta incómodo por su extensión, y no figura Kindle entre los formatos disponibles.",
+      "texto": "Colex concentra las 966 páginas de Código de comercio y Leyes Mercantiles en una tapa blanda fechada el 2025-01-01. S.L. Editorial Colex firma esta edición en castellano, identificada con el ISBN 9791370115876. Tapa dura, Kindle y audiolibro no figuran entre los formatos disponibles.",
       "evidencias": [
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con Constitución Española y Ley Orgánica del Tribunal Constitucional: Contiene concordancias, modificaciones resaltadas e índices analíticos (texto legal basico), de S.L. Editorial Colex. Comparten formato, pero este reúne derecho mercantil.",
-      "evidencias": [
         "titulo",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791370115425"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "autores",
+        "sinopsis_editorial",
+        "isbn13"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae4d93f927a8f1e9",
+  "fuente_hash": "f25c3254d30b191f",
   "origen": "meta-web"
 }

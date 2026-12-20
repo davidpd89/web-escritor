@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que leen poesía y prefieren libros breves, porque La torre tiene 82 páginas. Quien busque una novela con trama seguida no encontrará aquí ese tipo de lectura.",
+      "texto": "82 páginas de poesía en castellano componen La torre, de Yolanda Rosado, publicado por Platero Editorial el 6 de mayo de 2026. Quien compara volúmenes poéticos por extensión tiene aquí un libro corto, sin subtítulo ni indicación de serie en el título.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para las 82 páginas de La torre. La edición de Platero Editorial se lleva con facilidad y se presta a la relectura de poemas sueltos.",
+      "texto": "Platero Editorial lo edita en tapa blanda con 82 páginas en castellano. Esa es la opción registrada para La torre.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cielo femenino no existe, de Cristina Peris García, anuncia su tema en una frase completa, mientras La torre, de Yolanda Rosado, lo concentra en una sola imagen. Ambos títulos se presentan sin subtítulo de serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387720155"
       ]
     }
   ],

@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos preocupados por las señales del cuerpo y por prevenir enfermedades, que es lo que anuncia el subtítulo de Dr. Aurelio Rojas. Quien busque ficción o un recetario encontrará un enfoque de salud y bienestar en 256 páginas.",
+      "texto": "Dr. Aurelio Rojas pone el corazón y las señales del cuerpo en el centro de Tu corazón tiene algo que decirte. Sus 256 páginas se dirigen a quien quiere entender avisos corporales para prevenir enfermedades y ganar en salud.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción es tapa blanda, cómoda para leer por capítulos y volver a apartados concretos de sus 256 páginas. No se ofrece en pantalla ni en audio, así que el uso es el del libro en papel.",
+      "texto": "Zenith edita las 256 páginas en tapa blanda y también en Kindle. No hay audiolibro de Tu corazón tiene algo que decirte entre los formatos de esta edición.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Energía vital: La sorprendente conexión entre la glucosa, el metabolismo y la inflamación para una salud sin límites (Vivir Mejor), de Casey Means, Calley Means, parte de glucosa y metabolismo. Tu corazón tiene algo que decirte parte del corazón y de las señales del cuerpo, un órgano concreto frente a Sonidos para tu bienestar: La ciencia del sonido para la mente y el cuerpo, de Jordi A. Jauset.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788449345319",
+        "isbn-9791388080005"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2d726754964ff1ad",
+  "fuente_hash": "3d7e32fb3fe66a21",
   "origen": "meta-web"
 }

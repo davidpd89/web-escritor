@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de biografías y memorias que aceptan una extensión de 304 páginas. No encaja con quien busca una novela de ficción o una lectura breve de consulta rápida.",
+      "texto": "Biografías y memorias es la clasificación de Motivos tradicionales, de Luis Caro Figueroa. Sus 304 páginas lo sitúan en una extensión media dentro de ese ámbito. El adjetivo tradicionales del título orienta el contenido hacia motivos heredados o acostumbrados.",
       "evidencias": [
         "categorias",
+        "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Motivos tradicionales, de Luis Caro Figueroa, consta solo en tapa blanda en la edición de Lulu.com. Sus 304 páginas quedan en un volumen flexible, más ligero para leer en casa, llevar en un bolso grande o prestar sin cargar una cubierta rígida. Si se va a releer o conservar en estantería, conviene protegerlo de dobleces en la cubierta.",
+      "texto": "304 páginas tiene Motivos tradicionales en tapa blanda de Lulu.com. La edición en castellano está fechada el 2025-02-05 y es la única recogida. El ISBN 9781300552734 corresponde a la presentación de Luis Caro Figueroa.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
-        "autores",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "12 canastas: 1 (Autor) y 1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo) usan cifras muy visibles en sus títulos. Motivos tradicionales no lleva número ni nombre propio en el título, solo el sustantivo motivos y el adjetivo tradicionales. Esa sobriedad nominal lo diferencia de ambos afines.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387719883",
+        "isbn-9791388032813"
       ]
     }
   ],

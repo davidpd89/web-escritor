@@ -1,30 +1,45 @@
 {
   "id": "isbn-9788412983944",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Senderos de caza de Marqués de la Serna Íñigo Moreno de Arteaga y quiere un texto de Ocio y tiempo libre en castellano de Real de Catorce. No encaja con quien evita el tiempo libre ligado a la caza o prefiere una extensión distinta a 281 páginas.",
+      "texto": "Aficionados a la caza y a las lecturas de ocio tienen en Senderos de caza un volumen de Marqués de la Serna Íñigo Moreno de Arteaga. Su planteamiento encaja con quien busca tiempo libre temático centrado en esa práctica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 281 páginas que en la edición de Real de Catorce se manejan bien para lectura por tramos y anotaciones. Ese formato ligero permite llevarlo al campo y consultarlo sin necesidad de soporte rígido.",
+      "texto": "Real de Catorce comercializa Senderos de caza en tapa blanda con 281 páginas en castellano. Al no constar audiolibro, e-book ni cartoné, la única opción disponible corresponde a la publicación del 2026-10-01.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Fernando VII, sus comienzos, Senderos de caza abandona el foco regio para centrarse en el ocio cinegético, aunque mantiene el mismo autor. A diferencia de Journal de tenis de mesa, traslada la práctica deportiva a otro terreno y a una extensión de 281 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788412983951",
+        "isbn-9788409962310"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58fd7b2627bbf9ba",
-  "origen": "meta-web"
+  "fuente_hash": "06dd769ef0de1440",
+  "origen": "gemini-web"
 }

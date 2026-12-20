@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en comprender la inteligencia artificial desde una perspectiva política. Su planteamiento como diccionario responde a necesidades de consulta conceptual, frente a quienes buscan aprender programación o desarrollar aplicaciones mediante instrucciones técnicas.",
+      "texto": "Natalia Zuazo reúne en Diccionario político de inteligencia artificial una consulta breve de 192 páginas publicada por Ediciones Godot. Sirve a lectores que buscan definiciones vinculadas a política y actualidad con una estructura de diccionario.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Kindle, la función de búsqueda permite localizar términos concretos dentro del diccionario sin recorrer todas sus páginas. La tapa blanda, de 192 páginas, facilita mantener una copia física de consulta junto a otros materiales de lectura o estudio sobre política y tecnología.",
+      "texto": "Ediciones Godot publica este título en tapa blanda de 192 páginas y también en Kindle. La edición impresa en castellano lleva fecha del 2026-11-01, mientras que el formato digital ofrece el mismo texto en archivo electrónico.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Los magos de la oscuridad: Los nuevos señores del poder: inteligencia artificial y tecnocésares (NO FICCIÓN), de Cristina Martín Jiménez, esta obra adopta el formato de diccionario en vez de un ensayo corrido. Frente a Aperturas al pensamiento político posfundacional (fuera de colección), de Laura Llevadot, acota sus entradas al vocabulario de la inteligencia artificial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427055704",
+        "isbn-9788425454059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "af6b906e73e02fd0",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

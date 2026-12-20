@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica y narrativa contemporánea, según la clasificación editorial. Sus 320 páginas no encajan con quien busque una lectura muy corta o de fantasía.",
+      "texto": "Hasta que acabe la guerra, de Bruno Puelles, se presenta como novela histórica con componente de aventuras. Con 320 páginas, desarrolla una narración extensa centrada en un conflicto bélico anunciado desde el título.",
       "evidencias": [
-        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Plata se transporta bien para leer a diario y dejar marcada la página. En Kindle, las 320 páginas quedan en el móvil o en el lector, sin peso añadido en la mochila. Para regalar o conservar en estantería, el papel tiene presencia; para leer en transporte, la opción digital ocupa menos.",
+      "texto": "Hasta que acabe la guerra consta en tapa blanda y Kindle, según los formatos disponibles de Plata. El impreso tiene 320 páginas e ISBN 9788410439115. Su publicación editorial es el 3 de febrero de 2026.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La puerta del fin del mundo: 29 (Las puertas de lo posible) también lleva la firma de Bruno Puelles. A diferencia de ese título vinculado a una serie, Hasta que acabe la guerra se clasifica como novela histórica y aventuras.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419453532"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9950b1268d0f2ca3",
+  "fuente_hash": "e358df81013cd044",
   "origen": "meta-web"
 }

@@ -1,28 +1,55 @@
 {
   "id": "isbn-9788408182351",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con viajeros que preparan una estancia en la costa oeste de EE UU y necesitan consultar información sobre un ámbito geográfico regional. Resulta menos ajustada a quienes buscan exclusivamente una guía urbana o prefieren relatos personales sobre viajes.",
+      "texto": "Costa oeste de EE UU 1 abarca esa franja completa en Guías de Región Lonely Planet, con Hugh McNaughtan, Brett Atkinson y Loren Bell al frente del equipo. Sus 496 páginas de Geoplaneta, de 2018, cubren una región y no un estado aislado. Conviene para planificar etapas a lo largo de la costa oeste de EE UU con una sola guía en castellano.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Geoplaneta sitúa el volumen en Guías de Región Lonely Planet y el título lo identifica como el n.º 1. El territorio es la costa oeste de EE UU, tratado por un equipo encabezado por Hugh McNaughtan.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El volumen en tapa blanda reúne 496 páginas en castellano. Por su extensión, puede utilizarse tanto para preparar el recorrido desde casa como para realizar consultas puntuales durante el desplazamiento, reservando espacio para transportarlo en el equipaje.",
+      "texto": "496 páginas en tapa blanda de Geoplaneta forman Costa oeste de EE UU 1, publicado en 2018. Los formatos disponibles se quedan en ese impreso de Guías de Región Lonely Planet, sin Kindle asociado. Hugh McNaughtan y Brett Atkinson firman una edición pensada solo en papel.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "California 4 (Guías de País Lonely Planet) estrecha el territorio a California frente a la costa oeste de EE UU. Las mejores rutas en coche y cámper por California 1 cambia la guía regional por rutas en coche y cámper.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408181798",
+        "isbn-9788408282792"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71dabdc2ec516eba",
-  "origen": "chatgpt-web"
+  "fuente_hash": "135f37d4a047f223",
+  "origen": "meta-web"
 }

@@ -1,28 +1,44 @@
 {
   "id": "isbn-9788410632905",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que desean comprender la función del Antiguo Testamento en las celebraciones de Adviento, especialmente desde una perspectiva pastoral. Su atención a este periodo litúrgico responde menos a quienes buscan una introducción general a las escrituras cristianas o una lectura religiosa de carácter narrativo.",
+      "texto": "Adviento y Antiguo Testamento guían a quien prepara liturgia o acción pastoral. Pierfrancesco Cocco titula ese recorrido El tiempo de la promesa: El Antiguo Testamento en la liturgia de Adviento (Acción pastoral).",
       "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "280 páginas en tapa blanda ofrece Editorial Verbo Divino desde el 2026-09-16, en castellano, para Pierfrancesco Cocco. Kindle es la otra vía recogida para El tiempo de la promesa: El Antiguo Testamento en la liturgia de Adviento (Acción pastoral). No consta audiolibro entre los formatos disponibles de este título de religión y espiritualidad.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "autores",
+        "formatos_disponibles",
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial Verbo Divino contiene 280 páginas y permite realizar anotaciones durante la preparación de actividades pastorales. La versión Kindle facilita la consulta de los textos desde un dispositivo electrónico durante el Adviento, sin necesidad de transportar el ejemplar físico.",
+      "modulo": "lecturas_afines",
+      "texto": "Jesús, el mesías anunciado: Adviento, Navidad y tiempo ordinario (29 noviembre 2026 a 7 febrero 2027) (Eucaristía) comparte Adviento como tiempo litúrgico. El libro de Pierfrancesco Cocco se diferencia al mirar el Antiguo Testamento dentro de esa liturgia.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410632981"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "50bebfa805d89039",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b04ed93314ba19f9",
+  "origen": "meta-web"
 }

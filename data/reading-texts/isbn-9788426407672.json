@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca humor en cómic y novela gráfica de Albalez, en 160 páginas. No encaja con quien prefiera solo prosa o lectura infantil, porque Soy Albalez figura en humor y cómic y novela gráfica.",
+      "texto": "Soy Albalez pone al propio Albalez en el título y en la autoría, en un libro de 160 páginas. Lumen lo incluye en cómic y novela gráfica y en humor. Salió el 2021-04-15 con esa presentación en primera persona del título.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Lumen suma 160 páginas en castellano de Albalez para hojear en papel de principio a fin. En Kindle, Soy Albalez se lee en pantalla y no añade peso al llevarlo encima. Para hojear y prestar, el papel; para transportarlo con otros libros, la pantalla.",
+      "texto": "160 páginas reúne el tapa blanda de Lumen fechado el 2021-04-15. Kindle es la alternativa a ese impreso de Soy Albalez.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lola Vendetta. Una habitación propia con wifi, de Raquel Riba Rossy, nombra a Lola Vendetta frente al Albalez del título propio. Guerra y paz (La pequeña filosofía de Mafalda), de Quino, se apoya en Mafalda y en su colección La pequeña filosofía de Mafalda.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426407658",
+        "isbn-9788426433954"
       ]
     }
   ],

@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica interesados en la vida y el destino del general Campins. Quien busque una historia contemporánea sin un personaje histórico en el centro encontrará aquí otro planteamiento, desarrollado en 320 páginas.",
+      "texto": "Con nadie: Vida y destino del general Campins (Áncora & Delfín), de Lorenzo Silva, centra su interés en la figura del general Campins. Su clasificación como novela histórica sitúa el relato en la ficción vinculada a acontecimientos y personajes del pasado. El planteamiento corresponde a una lectura adulta interesada en la relación entre trayectoria personal e historia.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 320 páginas de Con nadie: Vida y destino del general Campins (Áncora & Delfín) se conservan mejor para relectura o regalo. En Kindle, el mismo texto se lleva en el móvil o en un lector sin cargar el volumen.",
+      "texto": "Con nadie: Vida y destino del general Campins (Áncora & Delfín) se ofrece en tapa dura y Kindle. La edición impresa de Ediciones Destino tiene 320 páginas en castellano y lleva el ISBN 9788423369577. Kindle constituye la alternativa digital a esta presentación de la novela de Lorenzo Silva.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "idioma",
+        "isbn13",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carta blanca (Áncora & Delfín) y Con nadie: Vida y destino del general Campins (Áncora & Delfín) comparten autor, Lorenzo Silva, y la referencia editorial Áncora & Delfín. Con nadie identifica expresamente al general Campins como figura central y se clasifica como novela histórica. Carta blanca aparece presentada como novela dentro de la misma colección, sin esa referencia biográfica en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423336029"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0dce0d34feb7f204",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

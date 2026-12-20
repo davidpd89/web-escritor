@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en historia y en Huelva a partir de una breve historia ilustrada. Sus 258 páginas pueden no encajar con quien busca ficción o un panorama de otro territorio.",
+      "texto": "Huelva protagoniza Huelva Ilustrada: Breve Historia ..., de Juan Agustín de Mora Negro Y Garrocho. Quien busca la historia de ese lugar en 258 páginas tiene un volumen centrado en un solo nombre.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa blanda para Huelva Ilustrada: Breve Historia ..., de Juan Agustín de Mora Negro Y Garrocho, publicado por Legare Street Press. Sus 258 páginas en papel permiten subrayar lugares, marcar periodos y consultar pasajes sobre Huelva sin pantalla. Es un volumen manejable para llevar en una bolsa, aunque rinde más en lectura tranquila con notas al margen.",
+      "texto": "258 páginas en tapa blanda trae Huelva Ilustrada: Breve Historia ..., de Juan Agustín de Mora Negro Y Garrocho, en Legare Street Press. Salió en castellano el 2023-07-18 y es el único formato disponible para esta breve historia de Huelva.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Datos Para Varios Estudios, Recogidos, Volumes 3-4..., aquí manda Huelva y una breve historia. Allí se anuncian varios estudios recogidos en Volumes 3-4, sin un lugar único en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021295675"
       ]
     }
   ],

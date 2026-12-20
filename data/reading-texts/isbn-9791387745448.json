@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "126 páginas de poesía en castellano, firmadas por Yolanda Castaño en Visor Libros, se prestan a leer pocos textos, cerrar La falsa autónoma: 1314 y volver sobre ellos otro día. Quien ya lea poesía y busque un volumen breve tiene aquí esa medida concreta. Quien espere capítulos, personajes y una trama seguida encontrará una lectura por piezas, no una novela.",
+      "texto": "Yolanda Castaño titula La falsa autónoma: 1314 su libro de poesía de 126 páginas en Visor Libros. La figura de la falsa autónoma da el motivo central del título, acompañado por la cifra 1314. Es un poemario breve, de una sola autora.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "titulo"
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 126 páginas, la tapa blanda resulta ligera para llevarla en un bolso y leerla a ratos. Es el único formato recogido para La falsa autónoma: 1314.",
+      "texto": "Visor Libros publica La falsa autónoma: 1314, de Yolanda Castaño, en tapa blanda con 126 páginas. La edición del 2026-06-03 no ofrece Kindle ni audiolibro. La lectura de estos poemas queda ligada a ese único impreso.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Baluarte: 1303, de Elvira Sastre, también lleva una cifra junto al título, 1303. Canción del agua a solas: Poesía reunida: 1296, de Vicente Gallego, se anuncia como poesía reunida, frente al título único de Yolanda Castaño.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387745332",
+        "isbn-9791387745967"
       ]
     }
   ],

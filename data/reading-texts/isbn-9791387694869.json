@@ -1,30 +1,49 @@
 {
   "id": "isbn-9791387694869",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en conocer la figura artística de Norma Bessouet y explorar motivos relacionados con la infancia, los animales y la identidad. Su enfoque se aleja de los manuales destinados al aprendizaje práctico de técnicas artísticas y de las introducciones generales al diseño.",
+      "texto": "Norma Bessouet centra este trabajo de María Siquier Herrera sobre jóvenes calvas, animales diminutos y niñas eternas. Sus 310 páginas se orientan a quien sigue estudios de arte centrados en una artista y sus identidades pasajeras.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Jóvenes calvas y animales diminutos aparecen junto a niñas eternas en el subtítulo de Norma Bessouet: la artista ensoñada. María Siquier Herrera ordena esas figuras en torno a las identidades pasajeras anunciadas también en el título.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda comprende 310 páginas en castellano. El soporte físico permite alternar la lectura con anotaciones sobre los motivos artísticos tratados y conservar referencias para consultas posteriores.",
+      "texto": "Sílex Ediciones publica Norma Bessouet: la artista ensoñada en tapa blanda, con 310 páginas. No figuran Kindle ni audiolibro entre los formatos disponibles para esta obra de María Siquier Herrera.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atrapados por la prehistoria: Investigación sobre el arte y los tiempos modernos (PIGMALION) comparte el interés por el arte, aunque Maria Stavrinaki lo vincula a la prehistoria y los tiempos modernos. Norma Bessouet: la artista ensoñada, en cambio, se concentra en una artista y en figuras como las niñas eternas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399236422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1929eeffc70cc57b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "98738acfb12e827d",
+  "origen": "meta-web"
 }

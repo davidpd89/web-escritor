@@ -4,21 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños pequeños que empiezan a nombrar animales y a jugar con libros que se tiran y se escuchan. No encaja con lectores que buscan una historia larga, porque Mascotas (Tira y escucha), de Equipo Todolibro, tiene 10 páginas y se incluye en infantil.",
+      "texto": "Equipo Todolibro dedica Mascotas a público infantil dentro de Tira y escucha, con 10 páginas en tapa dura. Todolibro lo publica en castellano y el tema queda limitado a las mascotas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 10 páginas aguantan mejor las manos pequeñas y el uso repetido en casa o en el coche. Es la única presentación disponible y su formato rígido ayuda a que el libro dure cuando se tira y se escucha una y otra vez.",
+      "texto": "Mascotas (Tira y escucha), de Equipo Todolibro, se vende solo en tapa dura con 10 páginas en castellano. Todolibro lo fecha el 2026-06-22 y lo clasifica en infantil y juvenil. Tapa blanda, Kindle y audiolibro separado no están disponibles.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El bosque (Tira y escucha), de Equipo Todolibro, comparte serie y gesto de tirar y escuchar. Frente al bosque de aquel título, aquí el contenido son las mascotas, en las 10 páginas de Mascotas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410695702"
       ]
     }
   ],

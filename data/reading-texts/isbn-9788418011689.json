@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el liderazgo, la superación personal y las experiencias de deportistas profesionales. El aprendizaje nace de la trayectoria de Jaime Nava en el rugby, por lo que su enfoque es biográfico y no está orientado a quienes buscan exclusivamente técnicas de gestión empresarial.",
+      "texto": "El recorrido de Jaime Nava en el rugby y la selección española conecta con quienes buscan un testimonio deportivo sobre disciplina y derrotas compartidas. Su relato parte de una adolescencia difícil y del choque frente a selecciones más fuertes, sin esquivar los reveses.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "sinopsis_editorial"
@@ -13,16 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 192 páginas y permite señalar físicamente los pasajes relacionados con el liderazgo y el trabajo en equipo. En Kindle, el contenido puede consultarse desde dispositivos electrónicos y admite subrayados digitales durante la lectura.",
+      "texto": "Con 192 páginas en castellano, la edición impresa de Editorial Diéresis llega en tapa blanda y convive con la versión Kindle. La publicación fechada el 2026-12-07 mantiene el mismo recuento de páginas en su referencia física.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Cuando el corazón llora: Hacer las paces con el pasado para mejorar tu presente y disfrutar del futuro comparte el foco en mirar atrás tras etapas duras, aunque Capitán: La conquista del liderazgo (Crecimiento personal) ancla ese proceso en el rugby y el vestuario. Frente a Atrévete a vivir: Un viaje espiritual para renacer sin miedo (Primera persona), el libro de Jaime Nava sitúa el cambio en la competición de selecciones y no en un planteamiento espiritual.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788403527140",
+        "isbn-9788419802248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9a8a3400c6ef3474",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

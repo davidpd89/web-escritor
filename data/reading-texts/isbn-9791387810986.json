@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica que acepten una lectura larga, porque El abrazo del siroco, de Bianca Aparicio Vinsonneau, tiene 560 páginas. Esa extensión exige varias sesiones y guardar el hilo entre una y otra. Quien busque una novela breve o terminar en pocos días puede encontrarlo demasiado extenso.",
+      "texto": "Bianca Aparicio Vinsonneau firma El abrazo del siroco como novela histórica de 560 páginas. Quien busca una lectura extensa de época, publicada por Contraluz, encuentra aquí ese planteamiento en castellano.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege un volumen de 560 páginas de Bianca Aparicio Vinsonneau y se presta al regalo y a guardarlo de pie. En Kindle se evita cargar ese peso y se lee en el móvil en trayectos largos. En audiolibro se escucha sin sostener el tomo, útil si la extensión en papel resulta incómoda.",
+      "texto": "Contraluz ofrece El abrazo del siroco en tapa dura, Kindle y audiolibro. Las 560 páginas corresponden a la edición impresa en tapa dura, mientras que el audiolibro cambia la lectura por escucha.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las naves de Tarsis, de María Gudín, comparte el terreno de la novela histórica con El abrazo del siroco. Amor Lejano, de Marco Antonio Albanés Santana, desplaza el acento hacia el amor que anuncia su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388337024",
+        "isbn-9798952810419"
       ]
     }
   ],

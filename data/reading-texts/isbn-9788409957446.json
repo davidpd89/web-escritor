@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a adultos interesados en comprender los olvidos, la niebla mental y las dificultades de concentración a partir de los 40. Su enfoque se centra en el bienestar cognitivo, por lo que responde a una búsqueda distinta de la relacionada exclusivamente con la alimentación o el ejercicio físico.",
+      "texto": "A partir de los 40 sitúa Dr. Pablo Quiroga Subirana la niebla mental, la falta de foco y los olvidos. ¿Será la edad? formula la duda que ordena esos tres síntomas. Ciencia y salud son las clasificaciones editoriales, en 206 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 206 páginas en tapa blanda permiten alternar la lectura continuada con consultas puntuales sobre los temas tratados. La edición física también facilita subrayar pasajes y anotar cuestiones relacionadas con la memoria y la concentración.",
+      "texto": "Pablo Quiroga edita en tapa blanda y en castellano ¿Será la edad?: La niebla mental, la falta de foco y los olvidos a partir de los 40. El libro suma 206 páginas y se publica el 10 de diciembre de 2026. Dr. Pablo Quiroga Subirana es el autor firmado.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El tiempo a nuestro favor: La ciencia de la longevidad (Ciencia y Tecnología) comparte la preocupación por el paso del tiempo. ¿Será la edad?: La niebla mental, la falta de foco y los olvidos a partir de los 40 se concreta en foco, olvidos y niebla mental.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387904494"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "69a48c836a61c58d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

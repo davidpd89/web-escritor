@@ -1,35 +1,47 @@
 {
   "id": "isbn-9791370387105",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera una introducción a la economía social y solidaria desde el enfoque de Ágora. No encaja con quien busque manual fiscal extenso, porque Economía social y solidaria tiene 156 páginas y está incluida en economía, no en fiscalidad.",
+      "texto": "Rafael Chaves Ávila desarrolla Economía social y solidaria (Ágora) para quien busca ese modelo económico nombrado en el título. Tirant Humanidades lo incluye en economía, según la ficha editorial. Sus 156 páginas acotan el recorrido a un volumen breve en castellano.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Economía social y solidaria (Ágora) solo figura en tapa blanda en Tirant Humanidades, con 156 páginas. Son 156 páginas en castellano publicadas el 2026-10-01, una extensión corta que se lee en dos tardes y deja anotar al margen. Como título incluido en economía por la editorial, el formato blando facilita llevarlo a clase y consultarlo durante el curso.",
+      "texto": "Tirant Humanidades edita Economía social y solidaria (Ágora), de Rafael Chaves Ávila, con 156 páginas en tapa blanda. La edición en castellano, del 2026-10-01, no suma Kindle ni audiolibro a los formatos disponibles. Su ISBN es 9791370387105.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Por qué cada vez es más difícil tener casa? (Plural), de Juan Manuel Rodilla, pregunta por la dificultad de tener casa. Economía social y solidaria (Ágora), de Rafael Chaves Ávila, nombra directamente la economía social y solidaria.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370383923"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca35dbf75a8f4f9b",
+  "fuente_hash": "497d0c5aa05968db",
   "origen": "meta-web"
 }

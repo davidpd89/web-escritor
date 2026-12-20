@@ -1,28 +1,54 @@
 {
   "id": "isbn-9788410121089",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Management en 20 Minutos HBR: Claves para el éxito: Cómo ser más productivo - Cómo mantener una conversación difícil - Los 9 secretos de la gente exitosa, de Harvard Business Review, encaja con quien trabaja en gestión y quiere pautas breves sobre productividad, conversaciones difíciles y hábitos de la gente exitosa. No encaja con quien busca un tratado largo de economía ni una lectura de ficción.",
+      "texto": "Harvard Business Review reúne en un estuche claves de productividad, conversación difícil y éxito. Quien busque Management en 20 Minutos HBR en formato breve tiene aquí tres asuntos agrupados.",
+      "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Estuche Management en 20 Minutos HBR agrupa productividad, conversación difícil y Los 9 secretos de la gente exitosa. Harvard Business Review firma el conjunto y Reverté Management (rem) lo sitúa en economía y empresa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 386 páginas reúnen los tres temas del estuche en un volumen manejable para consultar en el trabajo. En Kindle, ese mismo contenido se lleva en el móvil para leerlo en ratos cortos.",
+      "texto": "386 páginas tiene Estuche Management en 20 Minutos HBR en tapa blanda de Reverté Management (rem), publicado el 2026-04-29 en castellano. Harvard Business Review reúne productividad, conversación difícil y Los 9 secretos de la gente exitosa. Kindle figura como alternativa digital del mismo estuche clasificado en Economía y empresa.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Más agudo, más rápido y mejor: Los secretos para ser más productivo en la vida y en el trabajo se concentra en la productividad, uno de los tres asuntos del estuche. Inteligencia emocional, 4ª Edición ampliada: Cómo las emociones intervienen en nuestra vida personal y profesional comparte a Harvard Business Review entre sus firmas y trata las emociones.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410121607",
+        "isbn-9788416029402"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3604aed92b8ab4c9",
+  "fuente_hash": "b519755bc7d221b2",
   "origen": "meta-web"
 }

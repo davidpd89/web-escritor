@@ -1,27 +1,46 @@
 {
   "id": "isbn-9788410544734",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes y profesionales interesados en el cálculo mercantil, especialmente en las operaciones relacionadas con préstamos y empréstitos. Su ámbito temático es más específico que el de una introducción general a la economía o una lectura sobre finanzas personales.",
+      "texto": "Los estudiantes de cálculo mercantil encuentran un texto centrado en las operaciones de financiación. María Pilar García Rodríguez delimita la materia a los préstamos y los empréstitos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 72 páginas dedicadas al cálculo mercantil. Su extensión reducida facilita llevar el ejemplar a clase, consultarlo durante el estudio y realizar anotaciones junto al contenido impreso.",
+      "texto": "Las 72 páginas del manual de María Pilar García Rodríguez corresponden a un volumen especializado en dos operaciones financieras: préstamos y empréstitos. Monsalvez2007 publica el texto en castellano, con encuadernación en tapa blanda. La edición de septiembre de 2026 presenta una extensión propia de un manual monográfico sobre cálculo mercantil.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "idioma",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual Práctico del IVA - 3ª Edición actualización legislativa 2019 comparte el tratamiento especializado de materias económicas, aunque desde la fiscalidad. Criptoactivos, inteligencia artificial y sistema financiero europeo (monografico) también estudia cuestiones financieras, pero centradas en las tecnologías y el sistema financiero europeo, en lugar del cálculo de operaciones crediticias.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370115128",
+        "isbn-9788494975295"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca382425bc2fc02e",
+  "fuente_hash": "fe5c24eef441ffbd",
   "origen": "chatgpt-web"
 }

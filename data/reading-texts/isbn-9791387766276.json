@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca narrativa contemporánea en un volumen corto, de 114 páginas, firmado por Gloria Fernández Rozas. Encaja menos con quien espera una novela larga con una única trama desarrollada durante cientos de páginas.",
+      "texto": "Gloria Fernández Rozas parte de Casos de ovejas muertas por perros (Más que narrativa), con ovejas y perros en el centro del título. Son 114 páginas de relatos en Más que narrativa.",
       "evidencias": [
+        "titulo",
         "autores",
         "numero_paginas",
-        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, adecuada para un libro de 114 páginas que se puede llevar y terminar en pocas sesiones. Para regalar o conservar, esa misma ligereza hace que la cubierta necesite más cuidado que una edición rígida.",
+      "texto": "Ya Lo Dijo Casimiro Parker ofrece Casos de ovejas muertas por perros (Más que narrativa) solo en tapa blanda. El volumen tiene 114 páginas, sin alternativa en tapa dura, Kindle o audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Del natural y otros cuentos: 9 (Bolsilibros Clásicos) coincide en reunir cuentos breves. Casos de ovejas muertas por perros (Más que narrativa), de Gloria Fernández Rozas, se distingue por los casos con ovejas y perros anunciados en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399016116"
       ]
     }
   ],

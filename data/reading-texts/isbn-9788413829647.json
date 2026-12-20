@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788413829647",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estudiantes y profesionales que necesitan neurociencia con aplicaciones básicas y clínicas tienen 608 páginas de Duane E. Haines PhD FAAAS FAAA. Quien busca divulgación breve o psicología general sin base clínica no.",
+      "texto": "Neurociencia con aplicaciones básicas y clínicas es el campo que anuncia Duane E. Haines PhD FAAAS FAAA. Elsevier lo clasifica en Manuales y formación y lo vincula con ciencia y psicología. La edición en castellano se fecha el 14 de febrero de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "608 páginas en tapa blanda pesan para consulta en mesa de estudio. Kindle evita ese volumen y permite llevar Principios de neurociencia: Aplicaciones básicas y clínicas en el móvil.",
+      "texto": "Aplicaciones básicas y clínicas forman el subtítulo del volumen de Duane E. Haines PhD FAAAS FAAA. Elsevier lo publica en castellano el 14 de febrero de 2026, con 608 páginas. Las presentaciones recogidas son Tapa blanda y Kindle.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inmunología se sitúa junto a Principios de neurociencia: Aplicaciones básicas y clínicas como manual científico de Elsevier. Cambia el objeto: inmunología frente a neurociencia con aplicaciones básicas y clínicas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370030230"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd17ecd3abf88d82",
+  "fuente_hash": "1976dda820cf850a",
   "origen": "meta-web"
 }

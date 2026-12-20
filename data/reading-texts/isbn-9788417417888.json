@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan humor en una novela de Cynthia Híjar, El príncipe de Salsipuedesberg. Quien espere un libro infantil de chistes debe fijarse en que la edición se sitúa en narrativa contemporánea.",
+      "texto": "Un príncipe y Salsipuedesberg dan nombre a la narrativa contemporánea de Cynthia Híjar. Quien busca una novela de 328 páginas con ese personaje en el título tiene aquí su referencia.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee como edición impresa de Caballo de Troya, con 328 páginas. En Kindle se lleva en el móvil y evita cargar el volumen completo.",
+      "texto": "Caballo de Troya ofrece El príncipe de Salsipuedesberg en tapa blanda, de 328 páginas, y también en Kindle. La diferencia es entre esa edición impresa concreta y la versión Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Galápagos, de Fátima Vélez, pone un topónimo en el título como hace Salsipuedesberg, aunque sin príncipe. El vampiro de la colonia Roma sitúa en cambio a un vampiro en la colonia Roma.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417417772",
+        "isbn-9788417417741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6914085baac19b90",
+  "fuente_hash": "af31a711960143ea",
   "origen": "meta-web"
 }

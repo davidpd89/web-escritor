@@ -4,41 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todo se puede entrenar: Edición limitada a precio especial (Colección Especial), de Toni Nadal Homar, encaja con lectores adultos que buscan contenidos de autoayuda relacionados con el entrenamiento personal. Su clasificación en desarrollo personal y tiempo libre lo aleja de la narrativa de ficción y de los manuales académicos especializados.",
+      "texto": "Lectores atraídos por la mentalidad competitiva y el enfoque de Toni Nadal Homar encuentran en Todo se puede entrenar: Edición limitada a precio especial (Colección Especial) una propuesta de bolsillo. El volumen se sitúa entre el desarrollo personal y el ocio. La fecha de publicación corresponde al 26 de agosto de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publica esta versión como libro de bolsillo dentro de su Colección Especial, con la indicación de edición limitada a precio especial. El volumen contiene 256 páginas en castellano, tiene tapa blanda y salió el 26 de agosto de 2026. Su ISBN es 9788413445458.",
+      "texto": "Dentro de Colección Especial de Booket, Todo se puede entrenar: Edición limitada a precio especial (Colección Especial) sale como edición promocional de bolsillo. Mantiene el texto en castellano bajo el sello habitual del grupo.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Una edición de bolsillo en tapa blanda de 256 páginas concentra todo lo ofrecido para Todo se puede entrenar: Edición limitada a precio especial (Colección Especial). Booket no registra edición Kindle ni audiolibro en este catálogo.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
         "numero_paginas",
-        "fecha_publicacion",
-        "formato_edicion",
-        "idioma",
-        "isbn13"
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se comercializa en tapa blanda y tamaño de bolsillo, con 256 páginas. Esta presentación permite llevar el libro en desplazamientos y consultar sus contenidos de desarrollo personal en papel. La extensión también facilita distribuir la lectura entre diferentes momentos de tiempo libre.",
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Bajo el aro: Aprender del éxito y del fracaso (Best Seller | No Ficción), de Pau Gasol, este título parte de la perspectiva de Toni Nadal Homar en formato de colección especial. Con Este libro te hará vivir más (o por lo menos mejor): Elige buenos hábitos, adapta tus rutinas y mejora tu bienestar (Vivir Mejor), de Tamara Pazos, coincide en el trabajo de hábitos pero no en el anclaje deportivo.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408297543",
+        "isbn-9788466369466"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "74fe23d69aedec74",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

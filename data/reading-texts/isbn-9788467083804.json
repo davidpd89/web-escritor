@@ -4,30 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que leen poesía y se reconocen en una generación hiperconectada y exhausta. No encaja con quien busque novela, ensayo argumentativo o poemas alejados de internet, el trabajo y la precariedad.",
+      "texto": "Generación hiperconectada y exhausta es el territorio de Millennial cantabile, de Martín Rodríguez-Gaona. Deseo, cultura, trabajo, amor e identidad aparecen atravesados por internet y la precariedad.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Millennial cantabile, de Martín Rodríguez-Gaona, propone una lectura poética sobre la conciencia millennial. Recorre la vida afectiva, la cultura, el empleo y la identidad en un mundo marcado por la conexión permanente, la imagen y la inestabilidad laboral.",
+      "texto": "Martín Rodríguez-Gaona traza un mapa poético de la conciencia millennial. Internet, la estetización cotidiana y la precariedad atraviesan deseo, trabajo, amor e identidad en 224 páginas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 224 páginas se prestan a la lectura pausada y a volver sobre los poemas. En Kindle permite llevar el libro entero en el móvil y leer un poema en cualquier pausa del día.",
+      "texto": "Millennial cantabile tiene 224 páginas en rústica con solapas de Editorial Espasa, con fecha 2026-10-14. Kindle permite leer en digital la cartografía millennial de Martín Rodríguez-Gaona, atravesada por internet y precariedad. No hay audiolibro para este libro de poesía en castellano.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Catulo / Marcial, de Ernesto Cardenal, trae erotismo, sátira y crítica social desde la antigua Roma. Millennial cantabile mira en cambio a internet, la precariedad y la conciencia millennial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467084320"
       ]
     }
   ],

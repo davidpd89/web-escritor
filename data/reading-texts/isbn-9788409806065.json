@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antoine y su aventura en el tiempo: Libro 1, de David Rubio de Mingo, propone una aventura temporal en 120 páginas. Encaja con lectores jóvenes que prefieren libros breves; quien busque una novela larga y cerrada debe tener en cuenta que el título lo identifica como el n.º 1.",
+      "texto": "Antoine y su aventura en el tiempo: Libro 1 es una historia infantil de aventuras y ciencia ficción centrada en un viaje temporal. David Rubio de Mingo identifica expresamente este volumen como Libro 1, y el catálogo incluye también Antoine y su aventura en el tiempo: Libro 2. La numeración permite distinguir ambos títulos dentro de la misma propuesta narrativa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "120 páginas se leen bien en tapa blanda para quien quiere el ejemplar en papel de David Rubio de Mingo. Kindle conviene si se prefiere llevar Antoine y su aventura en el tiempo: Libro 1 en el móvil o en un lector electrónico.",
+      "texto": "Antoine y su aventura en el tiempo: Libro 1 puede elegirse en tapa blanda o Kindle. La edición impresa tiene 120 páginas y está publicada en castellano, con David Rubio de Mingo como autor y editorial. Ambos formatos corresponden al volumen identificado como Libro 1.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cleopatra en el espacio 3 - El secreto de las tablas del tiempo (Ficción Kids) comparte con Antoine y su aventura en el tiempo: Libro 1 la combinación de aventura y referencias temporales. Mike Maihack sitúa a Cleopatra en el espacio y vincula el conflicto anunciado a unas tablas del tiempo, mientras que David Rubio de Mingo presenta una aventura temporal protagonizada por Antoine. La diferencia está en el escenario espacial del primero y el viaje en el tiempo anunciado por el segundo.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "titulo"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399267556",
+        "isbn-9788427222847"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "679d0b1d752f9581",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

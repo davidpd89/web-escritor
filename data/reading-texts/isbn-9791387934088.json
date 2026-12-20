@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cocina o quiere cocinar cocina italiana y busca un volumen amplio sobre el tema, firmado por François-Régis Gaudry. No encaja con quien busque un recetario breve o centrado en otra cocina, porque el libro se dedica a Tutta la cucina italiana.",
+      "texto": "La cocina italiana constituye el tema de Sabores de Italia: Tutta la cucina italiana (GASTRONOMIA), de François-Régis Gaudry. El título anuncia un tratamiento amplio de la gastronomía de Italia, con una extensión de 448 páginas dedicada a esta tradición culinaria.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura aguanta bien el uso en la cocina y la consulta repetida de sus 448 páginas. Esa presentación de Cinco Tintas también lo hace adecuado para tenerlo a mano como libro de referencia y para regalar.",
+      "texto": "Cinco Tintas presenta Sabores de Italia: Tutta la cucina italiana (GASTRONOMIA) en tapa dura. El volumen tiene 448 páginas en castellano y su publicación editorial está fechada el 22 de junio de 2026.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cocina casera vietnamita: 100 recetas, técnicas y consejos para que cocines en casa co (GASTRONOMIA), de Hà Nội 1988, comparte con Sabores de Italia: Tutta la cucina italiana (GASTRONOMIA) el interés por una tradición culinaria nacional. La diferencia está en el alcance anunciado: el primero concreta 100 recetas, técnicas y consejos de cocina vietnamita, mientras que François-Régis Gaudry plantea un recorrido general por la cocina italiana.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387934019"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b9d6ca95ea6147d4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

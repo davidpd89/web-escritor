@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quizás vivir sea esto (Edición actualizada) (Obras diversas) encaja con lectores interesados en las experiencias personales abordadas desde la literatura biográfica. Su orientación hacia las memorias responde a intereses distintos de los de quienes buscan una novela de ficción o un manual de instrucciones.",
+      "texto": "Quizás vivir sea esto, de Jorge Egocheaga, se presenta en edición actualizada dentro de Obras diversas y en biografías y memorias. Plaza & Janés lo deja en 248 páginas en castellano, una memoria breve frente a biografías extensas de ocio y tiempo libre.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición actualizada en tapa blanda contiene 248 páginas y permite disponer de la obra en papel para leerla por sesiones. El formato físico facilita señalar pasajes, recuperar fragmentos mediante marcadores y entregar el volumen como regalo.",
+      "texto": "Jorge Egocheaga solo consta en tapa blanda en Plaza & Janés para esta edición actualizada de Obras diversas. El volumen impreso suma 248 páginas en castellano, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "autores",
+        "formatos_disponibles",
+        "editorial",
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alpinismo de secano: La esencia de la escalada natural se centra en la escalada natural, según su subtítulo. Quizás vivir sea esto, de Jorge Egocheaga, se presenta como biografías y memorias en edición actualizada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788498297461"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "540fd6c7995f9978",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

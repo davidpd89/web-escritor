@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para seguidores del misterio y la narrativa contemporánea que busquen una novela de largo aliento firmada por May R. Ayamonte. Quien espere no ficción, textos técnicos o una trama breve quedará fuera de su registro.",
+      "texto": "May R. Ayamonte pasa aquí al misterio con El latido de las mariposas, de 464 páginas. Quien busca una novela de misterio extensa tiene esa cifra como primera medida del compromiso lector.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 464 páginas, la tapa blanda resulta cómoda para lectura prolongada en casa, y Kindle facilita consultar o continuar la historia en el móvil. No figura en tapa dura ni en audiolibro dentro de este catálogo.",
+      "texto": "Contraluz publica El latido de las mariposas en tapa blanda, con 464 páginas, y también en Kindle. La alternativa digital evita el volumen impreso de May R. Ayamonte sin cambiar de título.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El maullido de la marisma. Premio EDEBÉ de Literatura JUVENIL 2026, de May R. Ayamonte, comparte autora con El latido de las mariposas. La diferencia está en el público que anuncia aquel título, juvenil, frente al misterio de este.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788468379111"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "158c89810f35e537",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

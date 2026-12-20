@@ -1,44 +1,44 @@
 {
   "id": "isbn-9791388200243",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la serie El pop-rock de los 60' - Capítulo XV de Daniel Muneta y busca entregas breves centradas en arte y diseño. No encaja con quien espera una novela o un manual general de música, porque es el capítulo XV de una colección temática.",
+      "texto": "Capítulo XV lleva a una entrega avanzada la serie de Daniel Muneta sobre el pop-rock de los 60'. Encaja con quien ha seguido la numeración desde los primeros capítulos. Su posición tardía lo convierte en lectura de continuidad, no de inicio.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 98 páginas. Ese formato de El pop-rock de los 60' - Capítulo XV resulta manejable para consulta rápida y para llevarlo en mochila.",
+      "texto": "98 páginas suma este Capítulo XV de El Séptimo Cielo. El formato es tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El pop-rock de los 60' - Capítulo I y El pop-rock de los 60' - Capítulo II, del mismo Daniel Muneta, mantiene autoría y enfoque en arte y diseño. La diferencia está en que este es el Capítulo XV, mientras aquellos son capítulos iniciales de la misma serie.",
+      "texto": "El pop-rock de los 60' - Capítulo IX pertenece a la misma serie de Daniel Muneta con una posición anterior. Este volumen se diferencia por estar más adelante en la secuencia de capítulos. Ambos comparten el mismo recorrido por el pop-rock de los 60'.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388200106",
         "isbn-9791388200113",
         "isbn-9791388200120",
         "isbn-9791388200137",
-        "isbn-9791388200182"
+        "isbn-9791388200182",
+        "isbn-9791388200144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d0c382bcce02147d",
+  "fuente_hash": "caa4540751bcf32f",
   "origen": "meta-web"
 }

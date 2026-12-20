@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tiempo de exposición, de Mer Domínguez, encaja con quien busca narrativa contemporánea con foco en familia y crianza. Queda lejos de quien quiere ensayo técnico o aventura juvenil, porque la obra se presenta como ficción actual de 312 páginas.",
+      "texto": "Tiempo de exposición es narrativa contemporánea de Mer Domínguez, con 312 páginas. La editorial también lo vincula a familia y crianza en su clasificación, además de narrativa contemporánea. Esa doble adscripción orienta sobre el terreno temático sin resumir la trama.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 312 páginas de Tiempo de exposición permiten lectura pausada y marcado de páginas. En Kindle, el mismo contenido se lleva en el móvil y ocupa menos en desplazamientos.",
+      "texto": "María Mercedes Domínguez López figura como editora de la tapa blanda de 312 páginas, con Kindle como alternativa. Esas dos son las presentaciones disponibles.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ama de casa (Narrativa), de Maria Roig, nombra un rol doméstico en el título. Tiempo de exposición usa una expresión temporal, y Papá nos quiere, de Leticia G. Domínguez, pone a Papá en primer plano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788426424785",
+        "isbn-9788417417642"
       ]
     }
   ],

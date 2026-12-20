@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Misterio y thriller y de Clásicos que acepten una novela extensa de Wilkie Collins, de 656 páginas. No encaja con quien busque una lectura breve o un título infantil.",
+      "texto": "La dama de blanco (Narrativa), de Wilkie Collins, se incluye en clásicos y novela histórica. Sus 656 páginas marcan una novela larga, con la dama de blanco como figura central nombrada en el título.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La dama de blanco (Narrativa), de Wilkie Collins, se ofrece en Tapa blanda como único formato disponible, en la edición de Ediciones Obelisco en castellano. Son 656 páginas en un solo volumen, así que encaja mejor para leer en casa y avanzar por sesiones que para llevarlo a diario en el bolso. Quien prefiera leer en el móvil o escuchar la novela tendrá que valorar que aquí la lectura es en papel.",
+      "texto": "656 páginas en tapa blanda, Kindle y Audiolibro son las tres opciones de Ediciones Obelisco para La dama de blanco. Wilkie Collins firma la edición en castellano del 13 de abril de 2026, con audiolibro además de la impresa.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
+        "titulo",
+        "autores",
         "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El misterio de las hermanas Flowers pone a unas hermanas en el centro, frente a la dama de blanco de Wilkie Collins. Beltenebros: 560 (Letras Hispánicas), de Antonio Muñoz Molina, pertenece a Letras Hispánicas, otra colección.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788437621456",
+        "isbn-9788410479371"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ab1bf0bf3dabf48",
+  "fuente_hash": "ee2d90a60ea653dd",
   "origen": "meta-web"
 }

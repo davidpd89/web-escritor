@@ -4,36 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan del romance clásico de Jane Austen en una edición cuidada. La abadía de Northanger (Austral Singular), con 352 páginas, no encaja con quien busque una novela contemporánea o una lectura muy breve.",
+      "texto": "La abadía de Northanger pertenece a la narrativa clásica de Jane Austen y está destinada al público adulto. Austral Editorial la incluye entre sus clásicos narrativos y también la relaciona con el terror, una combinación que distingue su clasificación de la de otras obras de la autora.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura y en Kindle, así que se puede elegir entre la edición rígida de 352 páginas y la lectura en el móvil. La tapa dura conviene para conservar y regalar; el Kindle, para llevar la novela sin peso.",
+      "texto": "La abadía de Northanger ofrece dos formatos: tapa dura y Kindle. El volumen físico de Austral Editorial contiene 352 páginas en castellano; Kindle permite acceder a la obra de Jane Austen mediante lectura electrónica.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mansfield Park (Clásicos), de Jane Austen, comparte autora y época, pero con otra historia y otros personajes. Persuasión (Clásicos románticos), también de Jane Austen, comparte el romance clásico, mientras La abadía de Northanger es otro título distinto de la autora.",
+      "texto": "Mansfield Park (Clásicos) comparte con La abadía de Northanger la autoría de Jane Austen y su pertenencia a los clásicos narrativos. La diferencia documentada está en la clasificación de La abadía de Northanger, que Austral Editorial también vincula al terror, y en su presentación concreta de 352 páginas en tapa dura.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ],
       "enlaces": [
-        "isbn-9788410481206",
-        "isbn-9791370310288"
+        "isbn-9788410481206"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e267ec30a90a834",
-  "origen": "meta-web"
+  "fuente_hash": "e91b65c8c57a98cd",
+  "origen": "copilot-web"
 }

@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con seguidores del cómic de acción que buscan una entrega de Universo Transformers: G.I. Joe - Vol. 4 - La Búsqueda del Energon, firmada por Joshua Williamson, Tom Reilly y Andrea Milana. Quien prefiera novela tradicional, ensayo largo o una historia independiente sin vínculo con la serie notará otro planteamiento.",
+      "texto": "G.I. Joe y la búsqueda del Energon centran Universo Transformers: G.I. Joe - Vol. 4 - La Búsqueda del Energon. Joshua Williamson, Tom Reilly y Andrea Milana firman este volumen, cuyo título lo identifica como Vol. 4.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible en tapa blanda reúne 144 páginas, un grosor manejable para leer de una sentada o llevar en la mochila. Es la opción práctica si buscas una lectura ligera en papel de Moztros Producciones.",
+      "texto": "Moztros Producciones publica Universo Transformers: G.I. Joe - Vol. 4 - La Búsqueda del Energon solo en Tapa blanda. Son 144 páginas en castellano para este Vol. 4. No consta edición en tapa dura de La Búsqueda del Energon.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Void Rivals Vol 5 - Universo Transformers, de Robert Kirkman y Andrei Bressan, comparte Universo Transformers en el título. Universo Transformers: G.I. Joe - Vol. 4 - La Búsqueda del Energon se diferencia por G.I. Joe y por el Energon como objetivo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388484056"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3991be5fe65e8c5",
-  "origen": "gemini-web"
+  "fuente_hash": "62056cbd307cb4b8",
+  "origen": "meta-web"
 }

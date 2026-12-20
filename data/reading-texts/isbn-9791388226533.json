@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una lectura corta de narrativa contemporánea en castellano para una tarde. No encaja con quien busque una novela larga o un libro de poemas, porque Alto perfil, de Esperanza García Aguilar, tiene 84 páginas y la editorial lo incluye en narrativa contemporánea.",
+      "texto": "Alto perfil, de Esperanza García Aguilar, se presenta como narrativa contemporánea en Con M de Mujer Editorial. Sus 84 páginas marcan una lectura breve frente a novelas de varios cientos de páginas, con el perfil del título como referencia central.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para una lectura breve y para llevarlo encima sin peso. Con 84 páginas, se lee de una sentada y se presta a la relectura inmediata.",
+      "texto": "84 páginas en tapa blanda forman el ejemplar de Alto perfil publicado por Ediciones CON M de Mujer. No figura Kindle ni audiolibro entre los formatos disponibles para la narrativa de Esperanza García Aguilar.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gorriona (Otras narrativas) pone un animal en el título, frente al perfil que nombra Alto perfil. Voy a hablar de la esperanza anuncia hablar de la esperanza, mientras Esperanza García Aguilar titula su libro con la idea de perfil.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410286702",
+        "isbn-9791387753740"
       ]
     }
   ],

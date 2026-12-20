@@ -4,18 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con adultos que crían y buscan una guía práctica y emocional sobre la crianza. Quien busque una novela o un libro infantil para leer con niños no encontrará aquí ese tipo de obra.",
+      "texto": "Criar con calma es la promesa literal de José María Carmona en Criar con calma: Guía práctica y emocional para hacerlo lo mejor posible (HARPER NO FICCIÓN). Madres y padres que buscan bajar el tono de la crianza tienen aquí guía práctica y emocional a la vez.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 256 páginas que permiten leerlo por secciones y consultarlo cuando surge una situación concreta. Ese formato facilita tenerlo a mano en casa y marcar las páginas útiles.",
+      "texto": "Harpercollins NF lo saca solo en tapa blanda de 256 páginas. Criar con calma: Guía práctica y emocional para hacerlo lo mejor posible (HARPER NO FICCIÓN) no está en Kindle ni en audiolibro.",
       "evidencias": [
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adictos a las pantallas (Padres e hijos) se ocupa de las pantallas; Criar con calma: Guía práctica y emocional para hacerlo lo mejor posible (HARPER NO FICCIÓN) se ocupa de la calma al criar. Los dos hablan a familias, uno desde un problema concreto y otro desde el tono general.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788448049089"
       ]
     }
   ],

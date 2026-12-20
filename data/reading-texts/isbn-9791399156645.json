@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo interesados en la lectura de Nabokov y en el análisis literario contemporáneo. No encaja con quien busca novela, poesía o manual práctico, porque el libro se presenta como ensayo de 298 páginas.",
+      "texto": "Adecuado para quienes leen ensayo literario y crítico con interés en el cruce entre Nabokov y el Final de Partida. Sigi Jöttkandt desarrolla El efecto Nabokov: Leyendo en el Final de Partida a lo largo de 298 páginas editadas por Mármol-izquierdo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 298 páginas en edición de Mármol-izquierdo en castellano. Al tratarse de El efecto Nabokov: Leyendo en el Final de Partida, de Sigi Jöttkandt, incluido en ensayo, el papel permite subrayar citas y volver atrás entre capítulos. Sus 298 páginas lo hacen manejable para llevar en mochila y consultar sin pantalla.",
+      "texto": "Mármol-izquierdo ofrece El efecto Nabokov: Leyendo en el Final de Partida en tapa blanda, con 298 páginas en castellano. La ficha de 2026-10-05 no contempla edición en tapa dura ni versión electrónica.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
         "titulo",
-        "autores",
-        "categorias"
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cerca de Filosofía y tecnología, de Roberto Finelli por su tono especulativo, este volumen ancla su lectura en la obra de Nabokov y en el Final de Partida. Respecto a Compasión: Historia de un sentimiento, de Antonio Prete, se separa de un recorrido conceptual sobre un afecto para centrarse en un ejercicio de lectura crítica.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399156638",
+        "isbn-9788412837650"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7e8cef7c2f2565f7",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

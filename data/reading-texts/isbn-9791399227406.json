@@ -4,25 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles interesados en las novelas de misterio y suspense con temática criminal. Sus 400 páginas plantean una lectura de mayor extensión que los pasatiempos de investigación o las recopilaciones breves de enigmas.",
+      "texto": "Con 400 páginas en el sello Motus Thriller, El asesino del metro se sitúa en el cruce de misterio y novela juvenil que firma Andrew Reid. Su publicación fechada el 2027-01-06 llega en castellano con el ISBN 9791399227406 para lectores atraídos por tramas de investigación.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 400 páginas en papel y conservar el ejemplar en una biblioteca personal. La edición Kindle reduce el espacio necesario para transportarlo y permite ajustar el tamaño de letra durante sesiones prolongadas de lectura.",
+      "texto": "Alterna entre Tapa blanda y Kindle para El asesino del metro, con la edición impresa de Motus Thriller fijada en 400 páginas. La ficha de tapa blanda reúne el texto en castellano bajo el ISBN 9791399227406, mientras Kindle ofrece la vía digital sin sumar papel.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a American rancio (El asesino de las Holy Cards), de Julio Muñoz Gijón, El asesino del metro comparte un título centrado en la figura del asesino, aunque allí el caso se vincula a las Holy Cards y en este volumen el eje es el metro. También dialoga con Hermana desaparecida/ Sister, Missing: La impactante secuela del thriller juvenil superventas y multipremiado \"Chica desaparecida\", que ha vendido más ... de ejemplares.: 2 (Trilogía Desaparecida), de Sophie McKenzie, por el componente de thriller juvenil, frente a una secuela de trilogía.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419188816",
+        "isbn-9788419898548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "41d5a33049bd0d53",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

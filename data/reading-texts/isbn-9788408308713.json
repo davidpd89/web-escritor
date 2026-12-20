@@ -4,18 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en el fútbol y con lecturas breves antes de dormir. Quien no siga este deporte o busque una única historia larga encontrará otro tipo de libro.",
+      "texto": "50 historias de fútbol para antes de dormir (Libros ilustrados), de Joe Farré González, reúne relatos breves infantiles sobre fútbol. El propio título fija el momento de lectura: antes de dormir.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 112 páginas aguantan mejor el uso repetido y el regalo. En Kindle se lleva en el móvil o en un lector electrónico sin ocupar espacio en la mesilla.",
+      "texto": "50 historias de fútbol para antes de dormir (Libros ilustrados), de Joe Farré González, suma 112 páginas en tapa dura de Destino Infantil & Juvenil. También está en Kindle, de modo que las historias ilustradas pueden leerse en papel o en pantalla.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Modo carrera 1. Tercera división: Crea tu club (Libros de entretenimiento), de Guillermo Aramberri, también trata el fútbol para público infantil. 50 historias de fútbol para antes de dormir se organiza como historias para antes de dormir, no como creación de un club.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408295266"
       ]
     }
   ],

@@ -1,27 +1,40 @@
 {
   "id": "isbn-9781021290564",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con instructores y lectores interesados en un método teórico-práctico de gramática castellana para escuelas de Cataluña. No encaja con quien busca narrativa o un curso general sin ese destino escolar concreto.",
+      "texto": "Gramática castellana para las escuelas de Cataluña: ese es el uso que declara Guía Del Instructor Catalán: Método Teórico-práctico De Gramática Castellana Para Uso De Las Escuelas De Cataluña... de Mariano Brosa Y Arnó. El método se califica de teórico-práctico en el propio título.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Tapa blanda de 212 páginas encaja con su uso como guía del instructor: se abre por apartados al preparar gramática castellana para escuelas de Cataluña. En papel se pueden anotar ejemplos al margen y comparar una regla con la siguiente sin cambiar de pantalla. No es un libro para leer de corrido, sino para tenerlo a mano durante la clase o la preparación.",
+      "texto": "Mariano Brosa Y Arnó aparece en tapa blanda con 212 páginas en Legare Street Press. Esa es la única presentación disponible de Guía Del Instructor Catalán: Método Teórico-práctico De Gramática Castellana Para Uso De Las Escuelas De Cataluña...",
       "evidencias": [
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Compendio De Retórica Y Poética, Ó, Nociones Elementales De Literatura... trata retórica, poética y literatura, mientras esta guía se limita a la gramática castellana para escuelas de Cataluña. Las dos obras ordenan materia de lengua, pero una apunta al aula catalana y la otra a nociones elementales de literatura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021238528"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0685748dcb4d9870",
+  "fuente_hash": "09cb43151b21d921",
   "origen": "meta-web"
 }

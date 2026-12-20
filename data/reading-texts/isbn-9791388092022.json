@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de biografías y memorias que quieren las memorias de Lena Dunham en español. Sus 432 páginas quedan lejos de quien busque una lectura breve o infantil.",
+      "texto": "Memorias en primera persona de Lena Dunham dan cuerpo a Famesick: Unas memorias (Biografías y Memorias), una obra de 432 páginas. Interesa al público adulto que sigue la trayectoria de la autora y busca textos situados entre la biografía, el ensayo y el arte y diseño.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda sirve para leer en casa y prestar el volumen de 432 páginas. Kindle evita cargar ese grosor y permite seguir en el móvil.",
+      "texto": "Debate saca Famesick: Unas memorias (Biografías y Memorias) en tapa blanda en castellano con 432 páginas el 2026-09-23 y cuenta también con edición Kindle. La versión impresa y la electrónica comparten la misma extensión de 432 páginas editada por Debate.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el mismo catálogo figuran Cassen bromeando con mi padre (Ensayo y biografias), de Sonia Sendra Crespo, y Correr el tupido velo (Hispánica), de Pilar Donoso. El volumen de Lena Dunham se publica como unas memorias directas de la propia autora, a diferencia del retrato familiar que construye Sonia Sendra Crespo sobre Cassen o del enfoque recogido en el título de Pilar Donoso.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412421057",
+        "isbn-9788420455570"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e85f07c55c4347ca",
-  "origen": "meta-web"
+  "fuente_hash": "ed203f0c7f250bc9",
+  "origen": "gemini-web"
 }

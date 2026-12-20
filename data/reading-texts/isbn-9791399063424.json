@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sergio Mars escribe La ley del trueno: 33 como fantasía y aventuras de 368 páginas, editada por Insólita Editorial. Encaja con quien busca una novela fantástica extensa; quien quiera fantasía infantil breve o romance como eje encontrará otra propuesta.",
+      "texto": "Sergio Mars plantea La ley del trueno: 33 como fantasía y aventuras en 368 páginas, con Insólita Editorial. El trueno convertido en ley da la clave del mundo anunciado y el 33 numera el volumen. Su extensión corresponde a una novela de fantasía desarrollada, no a un relato breve.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "368 páginas de fantasía y aventuras constan solo en tapa blanda en Insólita Editorial. Ese formato aligera una novela gruesa para llevarla en la mochila; al no constar Kindle, la lectura en el móvil queda fuera.",
+      "texto": "La ley del trueno: 33, de Sergio Mars, sale con Insólita Editorial en tapa blanda y en castellano. Son 368 páginas, sin Kindle ni tapa dura entre los formatos disponibles. La novela de fantasía solo figura en ese impreso.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "categorias",
         "formatos_disponibles",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Brujas de arena: 17, de Marina Tena Tena, comparte fantasía numerada y sustituye el trueno por brujas y arena. El tallador de jade de Yanlún: 30, de Fonda Lee, sitúa su oficio y su lugar, Yanlún, en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412104332",
+        "isbn-9788412682090"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2d724b82ea8fcb44",
+  "fuente_hash": "b09458ecd3d7e0f0",
   "origen": "meta-web"
 }

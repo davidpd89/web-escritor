@@ -1,44 +1,46 @@
 {
   "id": "isbn-9788411960304",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Susaeta - El hombre invisible encaja con lectores juveniles que busquen ciencia ficción en una adaptación de 72 páginas. La firma de H.G. Wells aparece junto a la adaptación de Olga M Yuste, un dato útil para quien quiera una versión breve. Quien prefiera un texto extenso sin adaptar encontrará una extensión muy distinta.",
+      "texto": "La adaptación de Olga M Yuste de El hombre invisible, de H.G. Wells, está orientada al público infantil y juvenil dentro de la ciencia ficción. Susaeta - El hombre invisible presenta una versión adaptada de la obra, centrada en la figura de un hombre invisible.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa dura, en edición de Susaeta Ediciones de 2023, con 72 páginas. Esa cubierta aguanta mejor el uso repetido, el préstamo y el regalo a un lector juvenil. Si se busca leer en pantalla, la lista de formatos recoge solo el volumen físico.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Susaeta - El hombre invisible tiene 72 páginas en una edición de tapa dura de Susaeta Ediciones. El volumen está publicado en castellano, lleva el ISBN 9788411960304 y tiene fecha editorial del 26 de diciembre de 2023.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El hombre invisible y con La isla del doctor Moreau, de H.G. Wells. La coincidencia está en la autoría; Susaeta - El hombre invisible indica adaptación de Olga M Yuste.",
+      "texto": "El hombre invisible, de H.G. Wells, comparte con Susaeta - El hombre invisible el título principal y la autoría original, pero la edición de Susaeta incorpora expresamente la adaptación de Olga M Yuste. La guerra de los mundos: Ediciones icónicas, también de H.G. Wells, pertenece a la ciencia ficción, aunque cambia el asunto anunciado de la invisibilidad por una guerra entre mundos.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788491055419",
-        "isbn-9788408289197"
+        "isbn-9788491056522",
+        "isbn-9788491055419"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b32102a24964672",
-  "origen": "meta-web"
+  "fuente_hash": "db2439aeaf387bd9",
+  "origen": "copilot-web"
 }

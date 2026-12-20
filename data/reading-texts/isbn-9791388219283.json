@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desnuda se dirige a lectores interesados en la poesía en castellano. Sus 140 páginas ofrecen una alternativa a la lectura de novelas para quienes prefieren dedicar sus ratos libres al género poético.",
+      "texto": "Desnuda reúne poesía de Concepción Corcobado Márquez en un volumen breve. Quien busca un poemario en castellano de una sola autora encuentra aquí esa propuesta, sin narrativa ni ensayo intercalados.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 140 páginas en un volumen de extensión reducida. El soporte impreso permite marcar versos, incorporar anotaciones personales y regresar a fragmentos concretos durante la relectura.",
+      "texto": "140 páginas componen Desnuda en tapa blanda, publicado por Editamás, Edición de Contenidos Digitales. No hay otro formato entre los disponibles para esta edición en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la noche, de Ugo Foscolo, comparte con Desnuda el terreno del poema breve frente a un libro completo de Concepción Corcobado Márquez. Amanecer en Bilbao, de Joseba Sasía Muñoz, sitúa su título en Bilbao, mientras Desnuda no anuncia un lugar en el suyo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370332082",
+        "isbn-9791387806583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "246ac44bc00b4f3c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

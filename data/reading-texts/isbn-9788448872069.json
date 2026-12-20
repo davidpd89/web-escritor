@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bluey. Recopilatorio de cuentos - Más cuentos de 5 minutos (edición en español): 6 cuentos en 1 solo libro (Cuentos infantiles) encaja con público infantil para lecturas cortas. No encaja con quien busque un libro juguete manipulable.",
+      "texto": "Más cuentos de 5 minutos reúne 6 cuentos en 1 solo libro de Bluey, dentro de Cuentos infantiles. Sus 160 páginas y la fecha del 20 de noviembre de 2025 lo sitúan como recopilatorio amplio frente a los cuentos únicos de la misma colección.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, la edición de Beascoa reúne 160 páginas y 6 cuentos en 1 solo libro, cómoda para leer en casa y guardar el recopilatorio. En Kindle, esos cuentos de 5 minutos se llevan en el móvil o en una tableta para leer uno fuera de casa sin cargar el volumen.",
+      "texto": "160 páginas tiene el recopilatorio impreso en tapa dura de Beascoa. La alternativa disponible es Kindle.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Bluey. Libro juguete - Bluey y sus amigos. Pequeña biblioteca (edición en español) (Pequeñas manitas) por compartir personaje. Aquí hay recopilatorio de cuentos, frente al formato de libro juguete.",
+      "texto": "Bluey. Un cuento - Con amor de Bluey (Cuentos infantiles) ofrece un cuento único frente a los 6 cuentos reunidos aquí. Bluey. Libro juguete - Bluey y sus amigos. Pequeña biblioteca (Pequeñas manitas) se diferencia por su planteamiento de libro juguete.",
       "evidencias": [
         "afines_catalogo",
         "titulo"
       ],
       "enlaces": [
+        "isbn-9788448865108",
+        "isbn-9788448869991",
         "isbn-9788448870355",
-        "isbn-9788448870812",
-        "isbn-9788448872823",
-        "isbn-9788448874292"
+        "isbn-9788448870812"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0124ccbae8411f8f",
+  "fuente_hash": "00c4f4f0051992d8",
   "origen": "meta-web"
 }

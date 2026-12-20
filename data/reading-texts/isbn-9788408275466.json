@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan un libro breve, de 40 páginas, titulado Un mal reloj (Baobab), de Carlos J. Navarro Romero. La edición es de Destino Infantil & Juvenil, lo que lo sitúa en lectura infantil y juvenil. No encaja con quien busca una novela larga, un libro de actividades o una lectura para adultos.",
+      "texto": "Carlos J. Navarro Romero firma Un mal reloj dentro de Baobab. Es un libro infantil de 40 páginas en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, la edición de Destino Infantil & Juvenil tiene 40 páginas y aguanta mejor que la tapa blanda el uso repetido, el préstamo y guardarlo en una estantería infantil. En Kindle se lleva en una tableta o en el móvil para leer fuera de casa sin cargar el ejemplar. Para regalar o releer en casa pesa más la tapa dura; para viajar, el Kindle.",
+      "texto": "Destino Infantil & Juvenil ofrece Un mal reloj en tapa dura con 40 páginas y también en Kindle. La decisión queda entre el álbum impreso de Baobab y la versión digital, sin tapa blanda entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cartero simpático (Baobab), de Janet Ahlberg y Allan Ahlberg, comparte la colección Baobab y sigue a un cartero que reparte cartas. El jardín (Baobab), de Beatriz Martín Vidal, mantiene Baobab pero cambia el reloj del título por un jardín.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408231158",
+        "isbn-9788408260127"
       ]
     }
   ],

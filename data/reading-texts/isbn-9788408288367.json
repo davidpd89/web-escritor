@@ -1,27 +1,50 @@
 {
   "id": "isbn-9788408288367",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a viajeros que desean organizar por su cuenta una estancia en Alemania mediante itinerarios, mapas y orientaciones prácticas. Su función es facilitar la planificación turística, más que ofrecer una lectura dedicada exclusivamente a la historia del país.",
+      "texto": "Alemania es el destino de esta guía nacional de Lonely Planet, concebida para preparar recorridos por distintas zonas del país. Andrea Schulte-Peevers, Marc Di Duca y los demás autores reúnen propuestas de rutas, mapas y consejos especializados para organizar las visitas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Alemania 7: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) combina itinerarios, cartografía y selección de experiencias. La estructura anunciada corresponde a Guías de País Lonely Planet, con Alemania como ámbito geográfico de los recorridos.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 664 páginas, incluidos mapas y propuestas de recorridos. El soporte físico permite marcar destinos y consultar la cartografía sin depender de una conexión a internet durante el desplazamiento.",
+      "texto": "Las 664 páginas de Alemania 7: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) se publican en tapa blanda. Geoplaneta presenta esta edición en castellano, fechada el 10 de septiembre de 2024 y registrada con el ISBN 9788408288367.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Berlín 9: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Ciudad Lonely Planet) comparte con Alemania 7: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) la planificación mediante rutas y mapas. La obra de Andrea Schulte-Peevers se centra en Berlín como guía urbana, mientras la segunda cubre Alemania como destino nacional.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408201465"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "940cef9abcac6f9a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fb4eed20600f0562",
+  "origen": "copilot-web"
 }

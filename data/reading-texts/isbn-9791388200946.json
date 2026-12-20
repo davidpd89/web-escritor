@@ -1,46 +1,48 @@
 {
   "id": "isbn-9791388200946",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a quienes buscan publicaciones musicales de Flor de Espino con especial interés por los crooners. El título lo identifica como el n.º III, un dato relevante para coleccionistas de su obra, pero su enfoque artístico se aparta de la lectura de novelas convencionales.",
+      "texto": "Obra musical flor de espino: Vol. III - los crooners III pertenece al conjunto de publicaciones musicales de Flor de Espino relacionadas con los crooners. El título lo identifica como el n.º III y permite distinguir esta entrega de las demás obras numeradas de la autora.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El volumen se publica en tapa blanda, con 86 páginas en castellano. Su extensión permite manejarlo como una publicación musical breve, transportarlo con facilidad y guardarlo junto a las demás entregas impresas de Flor de Espino.",
+      "texto": "Con 86 páginas, Obra musical flor de espino: Vol. III - los crooners III tiene una edición en tapa blanda publicada por El Séptimo Cielo. El volumen está en castellano, lleva el ISBN 9791388200946 y figura con fecha de publicación 2026-10-01.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los títulos Obra musical flor de espino: Vol. II - los crooners II y Obra musical flor de espino: Vol. IV + los crooners IV comparten el interés por los crooners y la autoría de Flor de Espino. Sus respectivas numeraciones permiten localizar las entregas inmediatamente anterior y posterior a la de este volumen.",
+      "texto": "Obra musical flor de espino: Vol. II - los crooners II comparte con Obra musical flor de espino: Vol. III - los crooners III la referencia a los crooners y su pertenencia a la obra musical de Flor de Espino. Los títulos identifican entregas diferentes: el primero lleva el número II y el segundo el III, aunque esa numeración no determina por sí misma un orden obligatorio de lectura.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388200922",
         "isbn-9791388200939",
         "isbn-9791388200953",
-        "isbn-9791388476334"
+        "isbn-9791388476334",
+        "isbn-9791388200960"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f2b45ecdf5cff07e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0dd4d1eaa9e425c4",
+  "origen": "copilot-web"
 }

@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectoras y lectores juveniles que buscan humor en formato no ficción juvenil y un libro breve de 128 páginas de Alexis Ortiz. No encaja con quien espera una novela juvenil de trama o con quien evita el tono de lista y consejos en clave humorística.",
+      "texto": "111 cosas que podrías hacer en lugar de depilarte convierte esa enumeración en el centro del libro de Alexis Ortiz. Molino lo presenta como No ficción juvenil y lo clasifica en juvenil y humor, en 128 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 128 páginas se leen y subrayan con comodidad y sirven para regalo o para tener a mano. En Kindle, el mismo texto se lleva entero en el móvil para consultas rápidas.",
+      "texto": "111 cosas que podrías hacer en lugar de depilarte (111 cosas) (No ficción juvenil), de Alexis Ortiz, tiene 128 páginas en Molino. Publicado el 2023-02-16 en castellano, consta en tapa blanda y Kindle, sin tapa dura ni audiolibro citados.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hasta el toto: 30 cosas por las que ya no paso, de Sara López (Sarusqui), también cuenta cosas en el título, 30 frente a 111. La filosofía de Deadpool (No ficción friki), de Marvel, cambia la depilación por Deadpool.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387809102",
+        "isbn-9788445009628"
       ]
     }
   ],

@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que está aprendiendo a dibujar con Aprendo a dibujar (Biblioteca creativa), de Equipo Susaeta. Sus 128 páginas se orientan a practicar y a hacer actividades creativas, no a seguir una historia con personajes. Quien prefiera cuentos leídos en voz alta o una lectura narrada encontrará aquí un libro práctico de otro tipo.",
+      "texto": "Equipo Susaeta plantea aprender a dibujar dentro de Biblioteca creativa, en un título infantil de 128 páginas. La actividad central es el dibujo, no la magia ni los dinosaurios de otros volúmenes cercanos.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es tapa blanda para Aprendo a dibujar (Biblioteca creativa), práctica para apoyar en la mesa, pasar páginas y dibujar sin pelear con unas cubiertas rígidas. Con 128 páginas, el volumen resulta ligero para uso frecuente en casa o para llevarlo en la mochila. El papel es la opción natural si se va a trabajar directamente sobre las actividades.",
+      "texto": "Aprendo a dibujar (Biblioteca creativa), de Equipo Susaeta, se publica solo en tapa blanda con 128 páginas. Susaeta Ediciones fecha esa edición en castellano el 2026-04-14. No se registra Kindle ni audiolibro, así que el aprendizaje de dibujo queda en el impreso.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dibujar es fácil (Biblioteca creativa) es el título más cercano por colección y por dibujo. Mi libro de magia (Biblioteca creativa) mantiene la colección, pero cambia el dibujo por la magia.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370342302",
+        "isbn-9791370342289"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08d22eedf9f67a8a",
+  "fuente_hash": "7e73ccdf768e40cf",
   "origen": "meta-web"
 }

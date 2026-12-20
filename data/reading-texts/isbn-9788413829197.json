@@ -1,29 +1,41 @@
 {
   "id": "isbn-9788413829197",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Profesionales y estudiantes que necesitan anamnesis y exploración física tienen un compendio de 258 páginas de Francesc Cardellach, José César Milisenda y Ana Matas Matas García. Quien busca divulgación sanitaria general queda fuera.",
+      "texto": "Anamnesis y exploración física delimitan el contenido de este compendio de Francesc Cardellach, José César Milisenda y Ana Matas Matas García. Sirve como referencia clínica sobre esos dos procedimientos, no sobre una especialidad concreta.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Francesc Cardellach, José César Milisenda y Ana Matas Matas García firman Compendio de anamnesis y exploración física en 258 páginas y solo en tapa blanda. Sirve para consulta en mesa, clase o traslado en mochila sin el volumen de un manual mucho más grueso. No hay Kindle para buscar en digital ni llevarlo en el móvil. Su uso queda en papel, con subrayado y apertura plana como ventajas.",
+      "texto": "Compendio de anamnesis y exploración física reúne 258 páginas en castellano en tapa blanda de Elsevier, con ISBN 9788413829197. Kindle aparece además entre los formatos disponibles, sin tapa dura ni audiolibro. La publicación editorial consta el 15 de febrero de 2026.",
       "evidencias": [
-        "autores",
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "isbn13",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inmunología se acerca como manual sanitario dentro del catálogo. Difiere en el objeto tratado: inmunología frente a anamnesis y exploración física, los dos ejes nombrados en este compendio.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370030230"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1ef325149bc2726",
+  "fuente_hash": "10743a0efbc24a7a",
   "origen": "meta-web"
 }

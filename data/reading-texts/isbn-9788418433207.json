@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El loco de Nueva York: 18 (Empero), de Michael D. O'Brien, encaja con quien busca narrativa contemporánea en castellano y una lectura de 360 páginas. No encaja con quien prefiera un relato breve o un género distinto al que señala la editorial.",
+      "texto": "Michael D. O'Brien sitúa El loco de Nueva York en la ciudad que nombra el título. Ediciones Cinca lo incluye como número 18 de Empero y en narrativa contemporánea. Sus 360 páginas lo colocan como novela de extensión media.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El loco de Nueva York: 18 (Empero) resulta manejable para llevar sus 360 páginas en la lectura diaria. Es la única opción que aparece entre los formatos de esta edición de Ediciones Cinca.",
+      "texto": "Ediciones Cinca edita El loco de Nueva York: 18 (Empero) en tapa blanda. Son 360 páginas en castellano de Michael D. O'Brien, publicadas el 2021-06-30. Es el tomo impreso de esa colección.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alto perfil, de Esperanza García Aguilar, ofrece un título breve frente al loco neoyorquino de Michael D. O'Brien. Anomal (Narrativa), de Blanca Morel, marca expresamente su condición narrativa en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388226533",
+        "isbn-9791387753863"
       ]
     }
   ],

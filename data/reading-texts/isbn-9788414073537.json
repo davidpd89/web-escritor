@@ -4,37 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un cuento navideño muy corto de Sophie de Mullenheim dentro de Infantil y juvenil. Con 12 páginas en libro de cartón, se dirige a primera infancia que escucha historias con un zorrito como protagonista. No encaja con quien necesita trama extensa o lectura autónoma larga.",
+      "texto": "Primeros lectores de la franja infantil encuentran en ¡Feliz Navidad, Zorrito! una propuesta breve centrada en la festividad navideña. Sophie de Mullenheim firma este título de 12 páginas editado por Editorial Luis Vives.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Se utiliza como libro de cartón de Editorial Luis Vives, de 12 páginas y edición en tapa dura. Se abre en brazos, se pasa página con el dedo y se nombra lo navideño que aparece. Su brevedad invita a releerlo varias veces seguidas en la misma sesión.",
-      "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
         "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa dura como libro de cartón de Editorial Luis Vives. Sus 12 páginas resisten tirones y uso en alfombra o cuna de viaje. Es el formato que se espera para manipular sin romper y para regalo de temporada.",
+      "modulo": "como_se_utiliza",
+      "texto": "Doce páginas de cartón permiten pasar hojas con facilidad durante una lectura compartida en torno a ¡Feliz Navidad, Zorrito!. Editorial Luis Vives (edelvives) publica esta edición en castellano el 15 de octubre de 2026.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Editorial Luis Vives edita ¡Feliz Navidad, Zorrito! en tapa dura, con formato de libro de cartón y 12 páginas. El ISBN 9788414073537 identifica esta tirada en castellano del 15 de octubre de 2026.",
+      "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Busca busca en el bosque (Álbumes ilustrados), de Caroline Dall'Ava comparte el protagonismo animal y el formato breve de lectura guiada, pero prescinde del marco navideño de ¡Feliz Navidad, Zorrito!. El koala que pudo (Álbumes ilustrados), de Rachel Bright también gira en torno a un animal, con otro planteamiento narrativo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414065990",
+        "isbn-9788414066836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6076b3883cfc129d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

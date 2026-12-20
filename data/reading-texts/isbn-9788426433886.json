@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos de narrativa contemporánea interesados en historias relacionadas con el entorno profesional y editorial. Por su naturaleza literaria, encaja menos con quienes buscan formación técnica sobre la edición de libros o instrucciones para trabajar en el sector.",
+      "texto": "El ámbito del trabajo editorial constituye la referencia temática de La asistente editorial (Narrativa), de Caroline Wahl. La novela pertenece a la narrativa contemporánea y sitúa una ocupación profesional concreta en el centro de su identidad, con la figura de la asistente editorial como elemento distintivo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Lumen en tapa blanda presenta la obra completa en 328 páginas en castellano. Su extensión permite repartir la lectura entre varias jornadas y el encuadernado flexible facilita sostener el volumen durante sesiones prolongadas.",
+      "texto": "Las 328 páginas de La asistente editorial (Narrativa), de Caroline Wahl, se presentan en tapa blanda, el formato de compra recogido para esta obra. Lumen publica el volumen en castellano el 17 de septiembre de 2026, dentro de su catálogo de narrativa contemporánea. Esta presentación corresponde al ISBN 9788426433886 y reúne la novela completa en una edición impresa.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "formato_edicion",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ama de casa (Narrativa), de Maria Roig, comparte con La asistente editorial (Narrativa) la referencia a una ocupación o función personal como eje del título. Caroline Wahl sitúa esa referencia en el trabajo editorial, mientras que Maria Roig la vincula al ámbito doméstico; ambas obras pertenecen a la narrativa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788426424785"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2c33215b72867bda",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

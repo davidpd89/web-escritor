@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Clara Cábez y Olivia Cábez reúnen 120 páginas de cómic con humor en COLS - La cara B. Quien busque una novela en prosa o un thriller dibujado encontrará otro tono y otro formato visual.",
+      "texto": "COLS - La cara B reúne a Clara Cábez y Olivia Cábez en Autsaider Cómics, con humor y cómic y novela gráfica como adscripciones. Quien sigue el humor gráfico firmado por dos autoras, y no por una sola, tiene esa doble firma en 120 páginas. La cara B del título marca el ángulo de esta entrega frente a una cara principal.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "COLS - La cara B, de Clara Cábez y Olivia Cábez, viene en tapa blanda de Autsaider Cómics con 120 páginas. En un cómic de humor, el papel mantiene el tamaño de la viñeta y permite hojear hacia atrás sin ampliar pantalla. No hay edición digital entre los formatos disponibles, así que el dibujo se disfruta solo en el ejemplar físico.",
+      "texto": "Autsaider Cómics edita 120 páginas en tapa blanda, sin otros formatos consignados. COLS - La cara B queda solo en esa edición impresa.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los f*cking 30 (Zenith Original), de Ana Oncina Tortosa, comparte cómic y humor generacional en el título. COLS - La cara B se diferencia por la doble firma de Clara Cábez y Olivia Cábez y por la cara B que anuncia.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408216117"
       ]
     }
   ],

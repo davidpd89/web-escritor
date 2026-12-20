@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida corriendo hermosa hacia los desagües: 27 (Aura) encaja con quienes buscan poesía en castellano y prefieren una extensión de 220 páginas. No responde a la búsqueda de una novela de aventuras o de una narración organizada alrededor de una trama convencional.",
+      "texto": "220 páginas de poesía reúne La vida corriendo hermosa hacia los desagües: 27 (Aura), de Carlos Barral Álvarez. Quien busca un poemario extenso en la colección Aura tiene aquí su número 27.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "categorias",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 220 páginas, La vida corriendo hermosa hacia los desagües: 27 (Aura) ofrece una lectura en papel de mayor extensión que un poemario breve. Eolas Ediciones lo publica en tapa blanda, un formato que permite consultar y releer sus páginas sin depender de un dispositivo electrónico.",
+      "texto": "220 páginas en tapa blanda componen La vida corriendo hermosa hacia los desagües: 27 (Aura), de Carlos Barral Álvarez, en Eolas Ediciones. El 27 lo identifica dentro de Aura y la publicación editorial es el 9 de febrero de 2026. No figura Kindle ni audiolibro como formato disponible.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "editorial",
         "formatos_disponibles",
-        "categorias"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La belleza de la palabra poética: 34 pone la belleza de la palabra poética en primer plano. La vida corriendo hermosa hacia los desagües: 27 (Aura) se diferencia por la imagen de la vida corriendo hacia los desagües y por la colección Aura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387753719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bf1558a65da58db7",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

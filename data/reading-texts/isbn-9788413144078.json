@@ -4,31 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio en una novela de 208 páginas de David Gistau. El subtítulo anuncia un pasado de hooligan que amenaza el presente, así que no encaja con quien busca una historia sin ese conflicto.",
+      "texto": "El pasado de hooligan que amenaza el presente constituye el conflicto central anunciado en Ruido de fondo: Su pasado de hooligan amenaza su presente... (Best Seller | Ficción). La novela de David Gistau se sitúa entre el misterio y la narrativa contemporánea, con una tensión construida alrededor de las consecuencias de una vida anterior.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Penguin Bolsillo, de 2021-12-02, es un libro de bolsillo en tapa blanda con 208 páginas en castellano. Ese tamaño facilita llevar la novela de misterio de David Gistau en un bolso o una mochila, leer en trayectos y guardarla sin ocupar el sitio de una edición grande. La contrapartida está en la conservación y el regalo, porque un bolsillo en tapa blanda se marca antes si circula entre lectores o se relee muchas veces.",
+      "texto": "Ruido de fondo: Su pasado de hooligan amenaza su presente... (Best Seller | Ficción) tiene 208 páginas en formato de bolsillo con encuadernación de tapa blanda. Penguin Bolsillo publicó esta edición de David Gistau en castellano, en diciembre de 2021.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
+        "titulo",
+        "autores",
         "edicion",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias",
-        "autores"
+        "formato_edicion",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo matar a tu familia (Best Seller | Ficción), de Bella Mackie, permite comparar dos conflictos que vinculan la violencia con el entorno personal. Ruido de fondo: Su pasado de hooligan amenaza su presente... (Best Seller | Ficción) sitúa la amenaza en los antecedentes de hooligan de su protagonista, mientras que el título de Bella Mackie apunta a la violencia dentro de la familia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466374798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d17cf1ee09f4015b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

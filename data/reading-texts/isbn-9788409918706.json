@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de La torre más alta - Ramón Barbado de Ramón Barbado que buscan Biografías y memorias y Desarrollo personal contado en primera persona. Con 405 páginas pide tiempo seguido, por lo que no encaja con quien quiere una lectura muy breve o una novela juvenil de trama.",
+      "texto": "Ramón Barbado titula su libro La torre más alta - Ramón Barbado y la editorial lo sitúa en novela juvenil. Sus 405 páginas piden un lector juvenil dispuesto a una historia larga en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 405 páginas de La torre más alta - Ramón Barbado de Ramón Barbado se sostienen bien para subrayar y prestar. En Kindle, el mismo texto viaja entero en el móvil y permite buscar fragmentos y llevar marcas.",
+      "texto": "Editorial Sílaba Tónica publica La torre más alta - Ramón Barbado en tapa blanda y Kindle. La versión impresa suma 405 páginas; la de Kindle prescinde de esa encuadernación.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Raíces y alas, de Laura Gallart Cladera, se acerca por el lenguaje metafórico de crecimiento que también sugiere la torre de Ramón Barbado. 1 de 700. Mi historia, de Rocío Ortega López, se presenta en cambio como historia personal desde el subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388202995",
+        "isbn-9791388202933"
       ]
     }
   ],

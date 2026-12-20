@@ -4,19 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El origen del universo (La clave secreta del universo 3): Una nueva aventura por el cosmos (Best Seller | Ficción), de Lucy Hawking y Stephen Hawking, encaja con lectores infantiles a los que les gustan las aventuras y el cosmos. No encaja con quien busque una lectura adulta de divulgación sin trama, porque la editorial lo incluye en aventuras e infantil.",
+      "texto": "Lucy Hawking y Stephen Hawking firman El origen del universo (La clave secreta del universo 3), identificado como el n.º 3 de La clave secreta del universo. Penguin Bolsillo lo clasifica en aventuras e infantil, como aventura por el cosmos.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 248 páginas se leen con comodidad en casa o en el colegio. En Kindle se lleva entero en el móvil y resulta práctico para continuar la aventura fuera de casa.",
+      "texto": "Penguin Bolsillo ofrece El origen del universo en libro de bolsillo, recogido como tapa blanda, y también en Kindle. Lucy Hawking y Stephen Hawking suman 248 páginas en la edición impresa.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Cómo empezó todo?: Breves respuestas, grandes preguntas (Biblioteca Stephen Hawking), de Stephen Hawking, comparte origen y autor con El origen del universo. Stephen Hawking formula allí una pregunta, frente a la aventura por el cosmos de Lucy Hawking y Stephen Hawking.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408315711"
       ]
     }
   ],

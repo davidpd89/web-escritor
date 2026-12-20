@@ -1,30 +1,42 @@
 {
   "id": "isbn-9788428363297",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cata de alimentos en hostelería (Hostelería y Turismo), de Rafael Medina Moreno, se sitúa en formación hostelera. Sus 194 páginas atienden a quien se forma en cata y no a quien busca recetas domésticas.",
+      "texto": "Cata de alimentos en hostelería sitúa su tema en Hostelería y Turismo, con firma de Rafael Medina Moreno. Ediciones Paraninfo lo clasifica en Manuales y formación. La edición en castellano se fecha el 16 de febrero de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rafael Medina Moreno presenta Cata de alimentos en hostelería (Hostelería y Turismo) en tapa blanda de Ediciones Paraninfo, con 194 páginas. En formación de hostelería, ese formato aguanta consulta frecuente en aula y anotaciones de cata. No es una edición pensada para lucir en estantería, sino para trabajar con ella.",
+      "texto": "194 páginas tiene Cata de alimentos en hostelería (Hostelería y Turismo) en Tapa blanda. Ediciones Paraninfo publica esa edición.",
       "evidencias": [
-        "autores",
+        "numero_paginas",
         "titulo",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "MP 1782. Nivel básico de Prevención de riesgos laborales (Hostelería y Turismo) comparte Hostelería y Turismo con Cata de alimentos en hostelería (Hostelería y Turismo). Su tema es prevención de riesgos laborales, frente a cata de alimentos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788428377355"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c9d810dd47094fe",
+  "fuente_hash": "3a9bf2d9cf40e1ed",
   "origen": "meta-web"
 }

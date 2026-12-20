@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pablo Rodríguez Canfranc firma un libro breve de poesía, de 60 páginas, para quien lee poemas en sesiones cortas. Quien espera una novela juvenil con trama continuada no encontrará ese tipo de lectura.",
+      "texto": "Los senderos del viento: 331 (Ites) es una publicación poética de Pablo Rodríguez Canfranc. El título la identifica con el número 331 de Ites, una referencia para lectores adultos interesados en poesía y en los volúmenes de esta línea editorial.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los senderos del viento: 331 (Ites) tiene 60 páginas, así que la Tapa blanda de Olé Libros da un librito ligero para llevar y abrir por cualquier poema. Esa brevedad también lo hace sencillo de regalar a quien lee poesía sin entregar un tomo que imponga. Para relectura en casa, el papel permite volver a una página marcada sin depender de una pantalla.",
+      "texto": "Las 60 páginas de Los senderos del viento: 331 (Ites) se presentan en tapa blanda. Olé Libros publicó esta edición en castellano el 16 de febrero de 2026, con Pablo Rodríguez Canfranc como autor.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "titulo",
         "formatos_disponibles",
         "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con todo tu corazón: Una oda al amor: 334 (ITES) comparte con Los senderos del viento: 331 (Ites) la pertenencia a Ites y su identificación mediante un número. El libro de Ana Fernández Marín anuncia una oda amorosa, mientras que el de Pablo Rodríguez Canfranc utiliza los senderos y el viento como imágenes centrales de su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387951665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0dac18863b8d12fc",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

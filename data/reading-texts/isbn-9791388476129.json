@@ -1,30 +1,46 @@
 {
   "id": "isbn-9791388476129",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la colección de Flor de Espino sobre estilos populares y busca el volumen dedicado a el country VI. No encaja con quien espere compositores clásicos: son 105 páginas centradas en country y firmadas por Flor de Espino.",
+      "texto": "Obra musical flor de espino: Vol. XXI + el country VI corresponde a lectores interesados en la colección musical de Flor de Espino. El título identifica esta entrega mediante dos referencias concretas, el volumen XXI y el country VI, que permiten localizarla dentro de la producción de la autora.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda entre los formatos disponibles, con 105 páginas de El Séptimo Cielo. Ese formato resulta práctico para consultar el Vol. XXI de Flor de Espino fuera de casa y guardar anotaciones.",
+      "texto": "Obra musical flor de espino: Vol. XXI + el country VI tiene 105 páginas y encuadernación en tapa blanda. La edición de El Séptimo Cielo está publicada en castellano y lleva el ISBN 9791388476129.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "titulo"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical flor de espino: Vol. XXII + el country VII es una referencia cercana dentro de la producción de Flor de Espino: ambos títulos vinculan un volumen numerado con una entrega de country. La diferencia es concreta: Obra musical flor de espino: Vol. XXI + el country VI identifica el volumen XXI y el country VI, mientras que el otro título identifica el volumen XXII y el country VII.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388476105",
+        "isbn-9791388476082",
+        "isbn-9791388476419",
+        "isbn-9791388476136",
+        "isbn-9791388476143"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf2d0c279100690d",
-  "origen": "meta-web"
+  "fuente_hash": "98fdb8688c6c3071",
+  "origen": "copilot-web"
 }

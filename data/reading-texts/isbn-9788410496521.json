@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 4 de la serie Colomba y Dante, una opción directa para seguidores del misterio y thriller de 392 páginas. Quien busque una historia autoconclusiva o un volumen ligero puede notar el peso de la entrega.",
+      "texto": "Colomba y Dante dan nombre a la serie y el título lo identifica como el n.º 4 en Matar a un rico (Colomba y Dante 4). Quien sigue a Sandrone Dazieri en esa serie de misterio encuentra aquí la cuarta entrega señalada en el título. Quien empiece por este volumen entra directamente en ese punto de la serie.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Audiolibro encaja en trayectos o escuchas en movimiento para las 392 páginas de Sandrone Dazieri. Tapa blanda mantiene el formato impreso de partida y Kindle concentra toda la entrega en un lector digital.",
+      "texto": "392 páginas en tapa blanda publica Alfaguara para Matar a un rico (Colomba y Dante 4), de Sandrone Dazieri. También hay Kindle y audiolibro, así que este volumen de Colomba y Dante se puede leer en papel, leer en digital o escuchar. Es uno de los casos con tres formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alguien más, de Guillaume Musso, se sitúa en el terreno del misterio contemporáneo como Matar a un rico (Colomba y Dante 4). La diferencia es la serie Colomba y Dante de Sandrone Dazieri frente a una obra sin serie en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387596477"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b500434e5e9a2453",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

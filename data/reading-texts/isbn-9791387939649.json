@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta apropiado para lectores de Poesía que busquen un volumen contenido de 112 páginas firmado por Miguel Mas; no encaja con quien espere una trama extensa o un manual práctico. El sello Editorial Renacimiento sitúa La costumbre de ser alguien: 166 en una línea editorial reconocible.",
+      "texto": "Miguel Mas reúne poesía en La costumbre de ser alguien: 166, con 112 páginas en Editorial Renacimiento. El título pone el foco en ser alguien y en la costumbre, y el 166 identifica el volumen. Es un libro poético breve para lectores adultos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato recogido para La costumbre de ser alguien: 166, adecuado para hojear sus 112 páginas en sesiones breves o llevarlo encima. Al no contar con Kindle ni audiolibro en esta ficha, no resuelve la lectura en el móvil ni la escucha.",
+      "texto": "112 páginas en tapa blanda y en castellano tiene La costumbre de ser alguien: 166, de Miguel Mas, en Editorial Renacimiento. Consta únicamente en ese formato, sin Kindle ni audiolibro. Es el impreso breve de poesía identificado por el 166.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo más frágil: 238 (Otros títulos), de Teresa Garbí, comparte editorial, Editorial Renacimiento, y condición poética. Teresa Garbí titula desde la fragilidad, mientras Miguel Mas lo hace desde la costumbre de ser alguien.",
+      "evidencias": [
+        "afines_catalogo",
+        "editorial",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387939656"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3b752e2d3b13fd1b",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

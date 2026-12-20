@@ -4,35 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cocina para compartir y quiere combinar recetas con rituales alrededor de la mesa, como plantea Cosas ricas: Recetas y rituales para compartir con la gente que quieres.(NeoPerson Cook). No encaja con quien busca solo recetas rápidas sin contexto, porque el libro de Samin Nosrat y Aya Brackett incluye también la parte de rituales.",
+      "texto": "Samin Nosrat y Aya Brackett escriben Cosas ricas: Recetas y rituales para compartir con la gente que quieres.(NeoPerson Cook) para quienes cocinan con intención de reunirse alrededor de la mesa. Pertenece a la colección NeoPerson Cook, dedicada a la cocina y al tiempo libre.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Reúne recetas y rituales pensados para compartir con la gente que quieres, en una edición de Neo Person en castellano. Con 464 páginas en tapa dura, funciona como libro de cocina para planificar comidas y sobremesas, no como recetario de consulta puntual.",
+      "texto": "Bajo el sello Neo Person, el volumen reúne recetas junto con rituales pensados para compartir con familia o invitados. Se extiende a lo largo de 464 páginas publicadas en castellano el 21 de mayo de 2026.",
       "evidencias": [
         "titulo",
         "editorial",
         "numero_paginas",
-        "formato_edicion",
         "idioma",
-        "sinopsis_editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 464 páginas aguantan bien el uso en cocina y el regalo; ocupa sitio pero resiste manchas y aperturas continuas. En Kindle se lleva entero en el móvil para comprar ingredientes y repasar pasos sin cargar el volumen.",
+      "texto": "Neo Person ofrece estos 464 páginas en tapa dura y en Kindle. La edición impresa encuadernada en tapa dura permite consultar el recetario sobre la encimera, mientras que la versión Kindle da acceso al texto en pantalla digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte colección con Pizza Napoli: Recetas e historias de la ciudad donde nació la pizza. (NeoPerson Cook), de Dave Brown, Elliot, James y Thom, Thom Elliot, aunque ese título se enfoca en un único plato y su ciudad mientras que el de Samin Nosrat y Aya Brackett reúne recetas y rituales para compartir. También se acerca por temática de cocina para invitados a La cocina de Martín Berasategui: 100 recetas para compartir en familia (CAMPAÑAS), de Martín Berasategui.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419509512",
+        "isbn-9788466359689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3b1651e3ce171609",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

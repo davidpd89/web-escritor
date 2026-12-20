@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recuerdos Del Alma: Poemas, Cuentos Cortos Del Alma, Del Corazón Y Buen Humor, de Maria Elena (Malena) Peñalosa, encaja con quien lee poemas y cuentos cortos en sesiones breves. Quien busque una novela con trama continua encontrará aquí piezas cortas.",
+      "texto": "Recuerdos Del Alma: Poemas, Cuentos Cortos Del Alma, Del Corazón Y Buen Humor combina poesía y relatos breves en una misma obra. Maria Elena (Malena) Peñalosa reúne textos vinculados a los recuerdos, los sentimientos y el humor, según los asuntos que identifica el propio título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Recuerdos Del Alma: Poemas, Cuentos Cortos Del Alma, Del Corazón Y Buen Humor, de Maria Elena (Malena) Peñalosa, solo está disponible en tapa blanda, en una edición de 88 páginas en castellano. Como reúne poemas y cuentos cortos, el papel permite abrirlo por una pieza, leerla y cerrarlo sin buscar el punto donde se quedó. Su tamaño corto lo hace fácil de llevar encima y de terminar en varias lecturas breves.",
+      "texto": "Recuerdos Del Alma: Poemas, Cuentos Cortos Del Alma, Del Corazón Y Buen Humor tiene 88 páginas en tapa blanda. Palibrio publicó esta edición en castellano el 2021-08-02, con ISBN 9781506537863. El volumen reúne poemas y cuentos cortos bajo una misma encuadernación.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El jardín de los sentidos comparte con Recuerdos Del Alma: Poemas, Cuentos Cortos Del Alma, Del Corazón Y Buen Humor la combinación de poemas y relatos relacionados con los sentimientos y los recuerdos. La diferencia está en el enfoque declarado: Luis Moya Vallejo incorpora también reflexiones sobre la vida en general, mientras que Maria Elena (Malena) Peñalosa destaca expresamente el buen humor.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388477560"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0f91c2d4cc5ffbc0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

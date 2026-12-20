@@ -1,30 +1,39 @@
 {
   "id": "isbn-9788490447789",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El universo temático de los villancicos de la Catedral de Toledo: 22 (INVESTIGACIÓN Y PATRIMONIO MUSICAL), de R. Javier Moreno Abad, encaja con quien investiga o estudia el patrimonio musical y los villancicos de la Catedral de Toledo. No encaja con quien busque una novela, un repertorio para cantar o una introducción general a la música.",
+      "texto": "Villancicos de la Catedral de Toledo centran la investigación de R. Javier Moreno Abad. El n.º 22 de INVESTIGACIÓN Y PATRIMONIO MUSICAL sitúa el volumen en esa serie.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única versión indicada es la de tapa blanda, publicada por la universidad manchega. Sus 268 páginas permiten consultarlo por partes y tenerlo cerca mientras se estudia el repertorio toledano.",
+      "texto": "268 páginas reúne el estudio de R. Javier Moreno Abad sobre los villancicos de la Catedral de Toledo. El ejemplar va con cubierta flexible y es el único formato registrado. Kindle y audiolibro no aparecen para este n.º 22 de INVESTIGACIÓN Y PATRIMONIO MUSICAL.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
+        "autores",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La catedral de aire: La Música de la seo de Orihuela y Mathías Navarro: 5 (Patrimoni musical valencià), de Juan Pérez Berná, también une catedral y música. El universo temático de los villancicos de la Catedral de Toledo se limita a los villancicos toledanos.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788448271787"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8855e92cc7ee22f5",
+  "fuente_hash": "53124c6bcf1fec3d",
   "origen": "meta-web"
 }

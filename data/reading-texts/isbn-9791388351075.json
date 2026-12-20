@@ -1,28 +1,45 @@
 {
   "id": "isbn-9791388351075",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a tutores de prácticas, docentes y profesionales responsables de acompañar procesos de aprendizaje en entornos laborales. Su atención a la calidad de la tutoría lo diferencia de las publicaciones destinadas a estudiantes que buscan orientación general para acceder al mercado de trabajo.",
+      "texto": "Quienes trabajan en el acompañamiento formativo de prácticas hallan en La tutoría profesional de prácticas: Claves para un acompañamiento formativo de calidad una obra de referencia docente. Está firmada por Enrique Correa Molina, Laura Méndez Zaballos, Nuria Manzano Soto, Ana María Martín Cuadrado, Cristina Sánchez Figueroa, José Manuel Martínez Gimeno y María Antonia Cano Ramos. Publicada el 2026-10-22 por Editorial Sanz y Torres, responde a un enfoque formativo más que a una lectura recreativa.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 508 páginas dedicadas al acompañamiento formativo durante las prácticas profesionales. Por su extensión y especialización, el ejemplar físico admite tanto una lectura distribuida en varias sesiones como su utilización para consultas recurrentes, con anotaciones y marcadores sobre cuestiones relacionadas con la tutoría.",
+      "texto": "Editorial Sanz y Torres, S.l. edita este volumen en castellano con 508 páginas y encuadernación en tapa blanda. No se ofrecen alternativas digitales ni de cubierta rígida dentro de los formatos listados para el título.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Deficiencia auditiva e implante coclear en niños. Rehabilitacion auditiva, centrada en la rehabilitación clínica e infantil, La tutoría profesional de prácticas: Claves para un acompañamiento formativo de calidad se enfoca en el seguimiento de prácticas formativas. Con Métodos y diseños de investigación en contextos socioeducativos coincide en el ámbito socioeducativo, aunque prioriza las claves de tutoría frente al diseño metodológico.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781409256571",
+        "isbn-9788410409446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd01656f515f842e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8463a392bf505c52",
+  "origen": "gemini-web"
 }

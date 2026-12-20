@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que lee en castellano álbumes breves. Tiene 48 páginas y un insecto como punto de partida según el título, así que no encaja con quien busca capítulos largos.",
+      "texto": "Beginner Books(R) marca el nivel de Y todo porque un insecto hizo ¡achís! (Because a Little Bug Went Ka-Choo!) (Beginner Books(R)), de Rosetta Stone. Sus 48 páginas lo sitúan como lectura infantil breve en castellano.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "titulo",
-        "idioma"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa dura, resistente para uso repetido en casa o en clase y para manos que todavía doblan las esquinas. Sus 48 páginas en castellano se leen en poco tiempo y el ejemplar se guarda bien en la estantería infantil. No hay opción digital indicada para leerlo en tableta.",
+      "texto": "Random House Books For Young Readers lo publica en tapa dura, único formato registrado. El volumen suma 48 páginas y corresponde a la edición de 2021-01-05.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¡Cuántos, cuántos Pies! (The Foot Book): El libro de opuestos alocados de Dr. Seuss (Bright & Early Board Books(TM)) trabaja los opuestos, mientras aquí el título parte de un insecto y un estornudo. Ambos se presentan como libros infantiles breves con juego verbal en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9780593651032"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc0592775d274677",
+  "fuente_hash": "30a2acc8890ec692",
   "origen": "meta-web"
 }

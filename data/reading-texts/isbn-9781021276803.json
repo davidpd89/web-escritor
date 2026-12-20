@@ -1,28 +1,49 @@
 {
   "id": "isbn-9781021276803",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Saint John (of Avila), José Fernández Montaña y Luis (De Granada) y busca textos incluidos en Religión y espiritualidad. No encaja con quien quiere narrativa de ficción, porque la obra reúne tratados espirituales y no novela.",
+      "texto": "Beato Juan De Avila, Apóstol De Andalucía, reúne once tratados y cinco tratados para la venida del Espíritu Santo. Con 694 páginas, Saint John (of Avila), José Fernández Montaña y Luis (De Granada) firman una recopilación extensa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Once tratados abren la Nueva Edición De Las Obras Del Beato Juan De Avila, seguidos por cinco sobre la venida del Espíritu Santo. También figuran lecciones leídas por el Maestro Avila.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 694 páginas, resulta manejable para subrayado y lectura seguida de tratados extensos. Al estar solo en Tapa blanda, no hay alternativa en tapa dura o digital para este título.",
+      "texto": "694 páginas de las obras del Beato Juan De Avila se ofrecen en tapa dura y en tapa blanda. La tapa blanda corresponde a Legare Street Press, en castellano y con fecha 2023-07-18; la elección es solo de encuadernación.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guía De Pecadores: En La Cual Se Contiene Una Larga Y Copiosa Exhortación A La Virtud Y Guarda De Los Mandamientos Divinos... exhorta a la virtud según Luis (De Granada). Las obras del Beato Juan De Avila, en cambio, agrupan once tratados y cinco del Espíritu Santo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021247568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b13578bb41345250",
+  "fuente_hash": "e68c8490bb93f53d",
   "origen": "meta-web"
 }

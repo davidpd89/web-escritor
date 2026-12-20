@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños y niñas a partir de 3 años a quienes se lee un cuento rimado sobre la identidad de género. Sus 40 páginas lo sitúan en una lectura breve compartida. No encaja con quien busque una historia larga o un libro de preguntas y respuestas.",
+      "texto": "A partir de 3 años, Mi sombra es violeta aborda la identidad de género con texto rimado. Scott Stuart lo plantea como cuento infantil, con una sombra violeta como imagen central del título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, en la edición de Editorial el Pirata. Ese formato protege mejor un cuento de 40 páginas pensado para manos pequeñas y relecturas. Para leer en el móvil no consta otra opción entre los formatos disponibles.",
+      "texto": "40 páginas en tapa dura forman Mi sombra es violeta: Un cuento infantil sobre la identidad de género, de Scott Stuart, en Editorial el Pirata. El texto rimado para niños y niñas a partir de 3 años queda en ese único formato impreso en castellano, sin Kindle ni audiolibro entre los formatos disponibles. La fecha editorial es el 25 de marzo de 2026.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Necesito tanto tanto hacer caca: Un cuento disparatado y divertidísimo para reírse (y tirarse pedos) sin parar! Texto rimado. Para niños y niñas a partir de 3 años.: 16 (Álbumes ilustrados), de Karl Newson, coincide en la rima y en la edad de 3 años. Mi sombra es violeta cambia el humor escatológico por la identidad de género.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387948191"
       ]
     }
   ],

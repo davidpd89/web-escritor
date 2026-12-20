@@ -1,27 +1,56 @@
 {
   "id": "isbn-9781021196989",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en textos de religión cristiana de carácter polémico, organizados en cinco tratados. No encaja con quien busca espiritualidad práctica o una lectura devocional breve.",
+      "texto": "Cinco tratados de controversia doctrinal componen Impugnacion Contra El Talmud De Los Judios, Al Coran De Mahoma, Y Contra Los Hereges, Y Segunda Parte De La Religion Christiana, Apostolica, Catholica Y Romana: Diuidese En Cinco Tratados ..., obra de Félix de Alamin. Interesa a lectores centrados en polémica teológica e historia de las disputas religiosas en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Cinco tratados estructuran la obra de Félix de Alamin, centrada en la controversia frente al Talmud, las doctrinas asociadas a Mahoma y las corrientes heréticas. Su planteamiento se inscribe en la historia de la religión y en la tradición apologética en español.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Tapa blanda reúne 432 páginas divididas en cinco tratados, un volumen para consultar en casa más que para transportar. El papel facilita ir a un tratado concreto, marcar una impugnación y compararla con otra parte del libro. Quien lo lea seguido necesitará apoyarlo, porque no es un formato ligero de bolsillo.",
+      "texto": "Con 432 páginas en tapa blanda, el catálogo solo recoge la impresión en castellano de Legare Street Press (ISBN 9781021196989). Salió el 2023-07-18 bajo la etiqueta Tapa blanda · Legare Street Press, sin alternativa en tapa dura, Kindle ni audiolibro. Quien busque el tratado de Félix de Alamin en este catálogo depende exclusivamente de ese volumen físico.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "idioma",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "edicion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conclusiones Breves Y Claras, Theologico-medico-legales Contra La Dissertacion Medico-theologica Que Dio A Luz Diego Matheo Zapata comparte el tono de réplica doctrinal, aunque el tratado de Félix de Alamin apunta a disputas interreligiosas y heresiológicas más amplias. Frente a Nueva Edición De Las Obras Del Beato Juan De Avila, Apóstol De Andalucía: Once Tratados. Cinco Tratados Para La Venida Del Espíritu Santo. De Las ... Leídas Por El Maestro Avila Sobre La..., centrada en compilación de tratados espirituales, aquí pesa el carácter refutatorio del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021276803",
+        "isbn-9781021227713"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fae3763dd363e95e",
-  "origen": "meta-web"
+  "fuente_hash": "7059baf66239252d",
+  "origen": "gemini-web"
 }

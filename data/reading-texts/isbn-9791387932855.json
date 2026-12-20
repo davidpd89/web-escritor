@@ -1,31 +1,48 @@
 {
   "id": "isbn-9791387932855",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para quien necesita entender el contrato menor de suministro en el sistema sanitario público y trabaja con Derecho y Manuales y formación. El Contrato Menor de Suministro en el Sistema Sanitario Público no encaja con quien busca novela o divulgación general, porque son 72 páginas técnicas de Mercedes Latorre Delgado en tapa blanda.",
+      "texto": "Mercedes Latorre Delgado examina El Contrato Menor de Suministro en el Sistema Sanitario Público en 72 páginas. Es una monografía jurídica breve sobre contratación menor de suministro en sanidad pública.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
         "autores",
-        "formato_edicion"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda reúne las 72 páginas de El Contrato Menor de Suministro en el Sistema Sanitario Público en un cuaderno corto de Grupo Editor RCA. Ese tamaño permite llevarlo a la mesa de trabajo, marcar artículos y consultarlo junto a expedientes, sin versión Kindle entre los formatos disponibles.",
+      "texto": "El Contrato Menor de Suministro en el Sistema Sanitario Público, de Mercedes Latorre Delgado, sale en Grupo Editor RCA en tapa blanda de 72 páginas en castellano. Su ISBN es 9791387932855 y la fecha recogida, el 2026-11-30, para esta monografía breve de derecho.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Declaración de obra nueva y su constancia registral trata un trámite registral concreto, mientras que El Contrato Menor de Suministro en el Sistema Sanitario Público se ocupa de suministro sanitario. Conflictos entre socios en la disolucion y liquidacion 2ªed se centra en socios, un ámbito societario distinto al contrato público de Mercedes Latorre Delgado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399188288",
+        "isbn-9791399188264"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "576f3fe642123b9b",
+  "fuente_hash": "8663b012cd6711db",
   "origen": "meta-web"
 }

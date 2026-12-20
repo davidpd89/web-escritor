@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige al público infantil que disfruta de los libros breves y las lecturas compartidas. Sus 24 páginas encajan con sesiones cortas de lectura, frente a las preferencias de quienes buscan historias infantiles de mayor extensión.",
+      "texto": "Truco o trato, de Hannah Campling, es un título infantil de solo 24 páginas. Esa extensión lo sitúa en lecturas muy breves para público infantil, lejos de una novela juvenil por capítulos.",
       "evidencias": [
-        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en tapa blanda, con 24 páginas en castellano. Su reducida extensión facilita el manejo del ejemplar durante la lectura compartida y permite guardarlo o transportarlo sin ocupar demasiado espacio.",
+      "texto": "Truco o trato, de Hannah Campling, se publica en castellano en tapa blanda de Susaeta Ediciones, con fecha 2026-10-21. Sus 24 páginas quedan solo en papel, sin tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "idioma",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 cuentos cortos reúne muchos relatos, mientras Truco o trato concentra su propuesta en 24 páginas y un solo título. Bajo el mar, por su parte, se describe con láminas de animales del mar y marco magnético, un planteamiento de actividad distinto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791370343132",
+        "isbn-9791370343163"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2b32f6e0fb19867d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

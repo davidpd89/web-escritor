@@ -4,37 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el teatro y en el estudio de la obra de Tirso de Molina. Su naturaleza dramática y la presencia de notas responden a una experiencia de lectura distinta de la novela convencional.",
+      "texto": "Tirso de Molina es el autor de El burlador de Sevilla, presentado con prólogo y notas en 176 páginas. Quien lea teatro con apoyo editorial, y no solo el texto dramático, encuentra aquí ese acompañamiento.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La incorporación de un prólogo y notas distingue esta edición de una publicación que contenga únicamente el texto dramático. Editorial Letra Minúscula presenta la obra en un volumen de 176 páginas en castellano.",
+      "texto": "Prólogo y notas enmarcan El burlador de Sevilla en Editorial Letra Minúscula, en tapa blanda. Esa presentación distingue la versión de Tirso de Molina de una reproducción sin aparato editorial.",
       "evidencias": [
         "titulo",
         "editorial",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "edicion",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un volumen de 176 páginas manejable para la lectura y el estudio. El soporte físico permite alternar entre el texto teatral y las notas, además de incorporar anotaciones personales.",
+      "texto": "176 páginas en tapa blanda de Editorial Letra Minúscula forman la única opción registrada para El burlador de Sevilla. No constan Kindle ni audiolibro para esta edición con prólogo y notas de Tirso de Molina.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "edicion",
+        "editorial",
+        "formatos_disponibles",
         "titulo",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casa de muñecas / Hedda Gabler: Edición con prólogo y notas, de Henrik Ibsen, comparte prólogo y notas, pero reúne dos obras de Ibsen. Don Álvaro o la fuerza del sino: Edición con prólogo y notas, de Duque de Rivas, mantiene teatro español con el mismo aparato.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410907652",
+        "isbn-9788410907607"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b35792725f992ccb",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta del arte, la historia y los viajes a través de Madrid en el Prado, de Sonia Taravilla. No encaja con quien busque una novela, porque es un libro de no ficción sobre arte, historia y viajes.",
+      "texto": "Madrid y el Prado dan título a la obra de Sonia Taravilla, situada por Editorial Espasa entre arte y diseño, historia y viajes. Quien busca esa combinación concreta de ciudad y museo tiene aquí el eje del libro.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 296 páginas se llevan con comodidad para consultar el libro durante una visita. En Kindle, el mismo texto viaja entero en el móvil sin cargar con el ejemplar en papel.",
+      "texto": "296 páginas componen Madrid en el Prado (NO FICCIÓN) en tapa blanda. Kindle es la otra opción registrada, sin audiolibro.",
       "evidencias": [
         "numero_paginas",
+        "titulo",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Itálica (Arte y patrimonio), de Rosa García Perea, comparte con Madrid en el Prado (NO FICCIÓN) el interés por el patrimonio y los lugares. Capitales de cine (Fuera de coleccion), de Pepe Alfaro, Paco Collado, Pablo Perez Rubio, Ada Salas, Pedro Triguero Lizana, mira a ciudades desde el cine en vez de a Madrid y al Prado.",
+      "texto": "Itálica (Arte y patrimonio), de Rosa García Perea, comparte el interés por el patrimonio, con calles, mosaicos, termas, teatro y anfiteatro de Santiponce. Madrid en el Prado (NO FICCIÓN), de Sonia Taravilla, traslada ese foco a Madrid y al Prado.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791370205577",
-        "isbn-9788409762361"
+        "isbn-9791370205577"
       ]
     }
   ],

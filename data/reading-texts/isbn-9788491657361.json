@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788491657361",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Obras pastorales de san José María Tomasi reúne textos pastorales vinculados a ese nombre. Quien busque una introducción general a la espiritualidad encontrará una recopilación concreta de 164 páginas.",
+      "texto": "Obras pastorales de san José María Tomasi: 289 (Cuadernos Phase) reúne obras pastorales vinculadas a san José María Tomasi. El número 289 de Cuadernos Phase y sus 164 páginas lo sitúan como cuaderno de estudio pastoral. Quien trabaja religión y espiritualidad desde textos pastorales tiene aquí ese corpus concreto.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "164 páginas de Obras pastorales de san José María Tomasi en tapa blanda dan un volumen de religión y espiritualidad manejable para consulta pastoral y lectura por partes. Para tenerlo a mano junto a otros materiales de trabajo, su tamaño en papel facilita abrirlo por un texto concreto y dejarlo marcado. Quien busque llevarlo en el móvil tendrá que contar solo con el ejemplar físico.",
+      "texto": "164 páginas en tapa blanda publica Centre de Pastoral Litúrgica de Obras pastorales de san José María Tomasi: 289 (Cuadernos Phase). La edición en castellano es del 9 de marzo de 2026. Entre los formatos disponibles aparece solo la tapa blanda.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ministerios litúrgicos para las unidades Pastorales: 56 (CPL Libri) también trata ministerios y pastoral, aunque orientado a unidades Pastorales. La liturgia Signo e instrumento de salvacion (Cuadernos phase) comparte colección, pero su objeto es la liturgia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491656517",
+        "isbn-9788491655596"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2bbc621fbdbd8f55",
+  "fuente_hash": "af9ba623a99816c1",
   "origen": "meta-web"
 }

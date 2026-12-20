@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fernando Royuela firma Un invierno (Las Hespérides), de 298 páginas, ubicado por la editorial en narrativa contemporánea. Quien llegue buscando romance de época conviene que tenga presente esa ubicación antes de elegirlo.",
+      "texto": "Fernando Royuela titula Un invierno un libro de Las Hespérides situado por la editorial en narrativa contemporánea. Quien busca esa colección y una estación como título tiene aquí su referencia.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "298 páginas en tapa blanda resultan manejables para lectura continuada en casa o en transporte. No consta Kindle, así que quien lea solo en pantalla no tiene esa vía aquí.",
+      "texto": "La Huerta Grande edita Un invierno (Las Hespérides), de Fernando Royuela, en tapa blanda con 298 páginas en castellano. No figura Kindle ni audiolibro para este título de Las Hespérides, con fecha 2026-01-21.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas a Pierre, de Laura Redondo Sánchez, anuncia cartas y un destinatario, Pierre. Un invierno, de Fernando Royuela, anuncia una estación y se presenta en Las Hespérides, sin destinatario en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399302516"
       ]
     }
   ],

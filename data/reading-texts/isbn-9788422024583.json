@@ -1,31 +1,43 @@
 {
   "id": "isbn-9788422024583",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "IA y teología: Una relación a construir se dirige a lectores adultos interesados en las implicaciones religiosas y antropológicas de la inteligencia artificial. Carlos Simón examina los cambios tecnológicos desde el pensamiento cristiano y la dignidad de la persona. No es un manual práctico para aprender a desarrollar sistemas de IA.",
+      "texto": "La relación entre inteligencia artificial y teología, apoyada en el Magisterio de la Iglesia y en Magnifica humanitas, define IA y teología: Una relación a construir, de Carlos Simón. Sus 320 páginas convienen a lectores interesados en el debate doctrinal sobre la revolución digital y la centralidad de la persona.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "IA y teología: Una relación a construir se publica en tapa blanda, con 320 páginas editadas por Biblioteca Autores Cristianos. La edición impresa permite señalar argumentos sobre tecnología, antropología y pensamiento religioso para consultarlos posteriormente. El formato físico resulta adecuado para trabajar con anotaciones al margen durante una lectura de estudio.",
+      "texto": "Biblioteca Autores Cristianos lo ofrece únicamente en tapa blanda, con 320 páginas publicadas el 2026-10-12. Quien busque el volumen en el catálogo no dispone de variante en tapa dura ni en formato electrónico.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "editorial",
         "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Obras completas IX/1, de Joseph Ratzinger, centrada en la fe ante la revelación en la Escritura y la tradición, Carlos Simón proyecta la reflexión teológica hacia el impacto de la IA. Con Habitar la ciudad: Hacia una teología urbana, tiempos y espacios de mujeres (Aletheia), de Martina Bär, Montserrat Escribano Cárcel, Miren Junkal Guevara Llaguno, Amparo Navarro Salvador, Sofia Nikitaki, María Carmen Román Martínez, comparte la lectura de los signos de los tiempos, pero sin el foco en la automatización.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410632882",
+        "isbn-9788422024590"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "19f67f0b8851f939",
-  "origen": "chatgpt-web"
+  "fuente_hash": "275c4eacece4adb2",
+  "origen": "gemini-web"
 }

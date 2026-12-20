@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Denis Pierre Filippi y Roger Vidal enfrentan a Sherlock Holmes contra Arsene Lupin en 96 páginas de cómic. Quien busque una novela larga en prosa o evite los personajes clásicos de misterio no encajará igual.",
+      "texto": "Sherlock Holmes contra Arsene Lupin 01: Tras la eternidad enfrenta a Sherlock Holmes y Arsene Lupin desde el título. Denis Pierre Filippi y Roger Vidal firman un cómic de 96 páginas, y el título lo identifica como el n.º 01.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "96 páginas en tapa blanda hacen un álbum ligero para llevar y leer de una vez sin cargar un integral. Al ser el único formato disponible, no hay tapa dura para coleccionar ni Kindle.",
+      "texto": "Norma Editorial edita Sherlock Holmes contra Arsene Lupin 01: Tras la eternidad en tapa blanda. El volumen tiene 96 páginas en castellano y no consta en otro formato.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Chainsaw man 21 y Sherlock Holmes contra Arsene Lupin 01: Tras la eternidad son tomos numerados de cómic. Tatsuki Fujimoto aparece con el 21, mientras Denis Pierre Filippi y Roger Vidal abren aquí con el 01 y dos nombres clásicos en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467982114"
       ]
     }
   ],

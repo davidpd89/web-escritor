@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poemas de la niña, de Stephanie Merino Cruz, encaja con quien busca poesía en castellano en formato breve. Con 81 páginas y encuadre en Poesía, no encaja con quien espera novela o relato largo.",
+      "texto": "Poemas de la niña, de Stephanie Merino Cruz, se presenta como un libro de poesía breve. Su extensión de 81 páginas lo sitúa como una lectura poética concentrada, no como un volumen extenso de otro género.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Poemas de la niña, de Stephanie Merino Cruz, solo está en Tapa blanda en esta edición de Lulu.com. Con 81 páginas en tapa blanda, es un volumen fino que se guarda sin ocupar sitio y se lee en ratos breves, y conserva mejor el maquetado de poesía que la lectura en móvil.",
+      "texto": "Poemas de la niña llega de Lulu.com en tapa blanda, con 81 páginas en castellano y fecha de 2022-03-05. Stephanie Merino Cruz firma un volumen breve de poesía, y esa brevedad es el dato práctico frente a poemarios más extensos. La presentación recogida es ese único tomo impreso.",
       "evidencias": [
         "titulo",
-        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "autores",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poemas, de Alfonsina Storni, comparte la forma breve anunciada en el título, pero procede de otra autora y otra época editorial. Poemas alternos, de Julio Gorga Carbonaro, mantiene el foco poético y se diferencia por la firma y por el calificativo alternos.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798313254234",
+        "isbn-9781506531748"
       ]
     }
   ],

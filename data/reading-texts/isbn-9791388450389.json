@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y humor que siguen series largas de instituto demoníaco en formato cómic y novela gráfica. No encaja con quien busca una historia autoconclusiva o no sigue colecciones de Osamu Nishi.",
+      "texto": "El título lo identifica como el n.º 19; Osamu Nishi continúa su serie de fantasía y humor juvenil en esta entrega. Con 320 páginas, Iruma-Kun, En el Instituto Demoniaco 19 ofrece una extensión amplia dentro de este género.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda. Sus 320 páginas lo hacen más grueso que otros tomos de Editorial Ivrea y pide estantería, aunque sigue siendo ligero para el transporte.",
+      "texto": "Iruma-Kun, En el Instituto Demoniaco 19 sale únicamente en Tapa blanda. Reúne 320 páginas en castellano en esta presentación.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se emparenta por autor con Ichi the Witch 01 ED. Promocional (Manga) e Ichi the Witch 04: 4, donde Osamu Nishi trabaja junto a Shiro Usazaki, y por tono humorístico de fantasía con Konosuba 11, de Masahito Watari. Mientras que Konosuba 11 gira en torno a Kazuma Sato, este volumen se centra en la saga del instituto demoniaco y alcanza la entrega 19.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467980783",
+        "isbn-9788467980820",
+        "isbn-9791388487972"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3ea45eed5860d1ff",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

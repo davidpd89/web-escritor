@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio y thriller que siguen series y quieren continuar con la entrega que el título identifica como el n.º 3, la Serie Anaïs Stewart. No encaja con quien evita las sagas a medias, porque requiere conocer el recorrido previo de la protagonista.",
+      "texto": "El faro de las almas perdidas: 3 (Serie Anaïs Stewart) encaja con quien sigue entregas seriadas de intriga; el título lo identifica como el n.º 3. Helen Flix firma esta entrega de 203 páginas publicada por HF Books en octubre de 2026.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 203 páginas, es una edición ligera para leer de una sentada y fácil de guardar en la estantería de serie. La edición de HF Books mantiene el formato habitual de la colección.",
+      "texto": "Tapa blanda define la edición disponible de El faro de las almas perdidas: 3 (Serie Anaïs Stewart), con 203 páginas en castellano. HF Books edita este volumen bajo el ISBN 9788409920006 sin alternativa en formato digital o audio.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "idioma",
         "editorial",
-        "titulo"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cueste Lo Que Cueste: Spanish Translation of Whatever It Takes: 13 (La Serie de Thrillers de Danny Pearson) coincide en el formato de entrega numerada dentro de una serie de suspense. Frente a la extensión de esa traducción de Stephen Taylor, aquí Helen Flix concentra la trama en 203 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9781917616973"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d0479dc42fc67703",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

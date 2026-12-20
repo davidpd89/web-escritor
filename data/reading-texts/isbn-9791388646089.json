@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las aventuras de lois por el mundo: Un caniche toy negro azabache se dirige a lectores interesados en los animales domésticos y, especialmente, en los caniches. Su título sitúa a un perro en el centro de las aventuras. No responde a la búsqueda de un manual de adiestramiento o cuidados veterinarios.",
+      "texto": "lois, un caniche toy negro azabache, protagoniza Las aventuras de lois por el mundo, de Cati Ferragut. Quien busca biografías y memorias con un perro viajero como centro tiene aquí 82 páginas. El subtítulo precisa el tipo de perro, y el título sitúa sus aventuras por el mundo, no en un solo lugar.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las aventuras de lois por el mundo: Un caniche toy negro azabache está disponible en tapa blanda, con 82 páginas. Es una edición física de Azur Grupo Editorial en castellano. Su extensión permite transportarlo sin el volumen de una obra de varios cientos de páginas.",
+      "texto": "Azur Grupo Editorial publica Las aventuras de lois por el mundo: Un caniche toy negro azabache en tapa blanda. Son 82 páginas en castellano, sin otro formato en la ficha.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carta de amor a mi perro muerto también pone un perro en el centro, pero desde una carta y la muerte. Las aventuras de lois por el mundo se diferencia por el viaje y por describir a lois como caniche toy negro azabache.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370671952"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5397b01841929f94",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

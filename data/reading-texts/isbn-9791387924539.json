@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "BarcelonAventura: El parque temático de tu vida mezcla humor con poder y política en 192 páginas de Carlos Ramírez (La Calva Tatuada). Quien prefiera una novela seria, sin referencias a la actualidad, o una historia larga de ficción puede buscar otro registro.",
+      "texto": "BarcelonAventura: El parque temático de tu vida, de Carlos Ramírez (La Calva Tatuada), mezcla en Montena narrativa contemporánea, poder y política y ciencia ficción. El subtítulo presenta ese escenario como parque temático.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "192 páginas en tapa blanda de Montena se leen por ratos y se llevan bien en trayectos cortos. Al ser la única opción entre los formatos disponibles, conviene pensar en préstamo y relectura en papel, no en lectura en pantalla.",
+      "texto": "Montena publica BarcelonAventura: El parque temático de tu vida en tapa blanda. Son 192 páginas en castellano.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fatal, gracias, de Oti Corona Bonet, comparte brevedad de título con BarcelonAventura, pero sin subtítulo sobre un parque temático. Las pruebas de mi inocencia (Panorama de narrativas), de Jonathan Coe, lleva la colección Panorama de narrativas, ausente en el libro de Carlos Ramírez (La Calva Tatuada).",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788494704390",
+        "isbn-9788433949295"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "025c686306babe83",
+  "fuente_hash": "e70c0a6117d18c35",
   "origen": "meta-web"
 }

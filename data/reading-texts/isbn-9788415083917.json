@@ -3,31 +3,46 @@
   "familia": "residual",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, Guerra y Paz sostiene mejor sus 512 páginas y el uso continuado en mesa. En Kindle, esos mismos contenidos se llevan en el móvil y permiten búsquedas de nombres y pasajes. Los dos formatos aparecen para este título.",
+      "modulo": "para_quien",
+      "texto": "León Tolstói es el autor de Guerra y Paz en la edición de Alba Editorial. Sus 512 páginas lo convierten en una lectura adulta extensa en castellano. Guerra y paz, enfrentadas en el título, resumen su eje.",
       "evidencias": [
+        "autores",
         "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Alba Editorial ofrece Guerra y Paz, de León Tolstói, en encuadernación dura con 512 páginas e ISBN 9788415083917. También consta en Kindle, sin encuadernación blanda entre los formatos disponibles. La edición impresa en castellano lleva fecha editorial 2026-11-11.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "isbn13",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Relatos de Sebastopol: 22 (Clásicos), también de León Tolstói, Guerra y Paz comparte autoría y fondo de conflicto bélico, pero con una trama de novela histórica más amplia. Con Смерть Ивана Ильича: 1 (Universales), del mismo autor, coincide en la voz de Tolstói y en el público adulto, y se diferencia en que uno es un relato centrado en un personaje y el otro una novela larga.",
+      "texto": "Relatos de Sebastopol: 22 (Clásicos), de León Tolstói, comparte autor y ambiente bélico en Sebastopol. Guerra y Paz, en cambio, se presenta con 512 páginas en esta edición de Alba Editorial.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "numero_paginas",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788483597286",
-        "isbn-9791370198152"
+        "isbn-9788483597286"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "045d53d45c36eb34",
+  "fuente_hash": "47453d08efdec715",
   "origen": "meta-web"
 }

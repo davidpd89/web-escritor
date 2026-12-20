@@ -4,43 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La luna (Hispánica) se dirige a lectores adultos que buscan narrativa contemporánea en castellano. Su clasificación literaria la diferencia de las obras concebidas como manuales prácticos, libros de consulta o textos de divulgación temática.",
+      "texto": "La tensión entre inmortalidad y maternidad vertebra La luna (Hispánica), firmada por Marina Yuszczuk. Conviene a quienes busquen vampirismo gótico con el dilema de Alma respecto a su hijo adolescente, Santiago. Tras diez años de existencia sobrenatural, el relato cruza voces y desplaza el conflicto desde Buenos Aires hasta zonas heladas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "idioma"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La luna (Hispánica) se publica en tapa blanda, con 288 páginas y texto en castellano. Esta edición de Alfaguara permite leer la obra en papel y conservarla en una biblioteca sin el volumen de una encuadernación rígida.",
-      "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Historia natural y La luna (Hispánica) comparten autora, Marina Yuszczuk, por lo que permiten explorar dos títulos de una misma trayectoria literaria. La luna (Hispánica) figura como narrativa contemporánea y cuenta con una edición de 288 páginas en Alfaguara; la comparación se establece por la autoría, no por una equivalencia temática.",
+      "modulo": "encaje_documentado",
+      "texto": "La luna (Hispánica) combina relato de vampiros con una trama de deudas antiguas, rituales y divinidades. Marina Yuszczuk cruza el presente de Alma con una mitología oscura donde el deseo y la supervivencia chocan. Es una lectura de corte gótico contemporáneo enfocada en la disputa por los cuerpos y la memoria.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Alfaguara ofrece La luna (Hispánica) en tapa blanda con 288 páginas, sin otras variantes. La edición corresponde al ISBN 9791388473098 en castellano y tiene fecha prevista del 2027-02-11.",
+      "evidencias": [
+        "titulo",
         "editorial",
-        "afines_catalogo"
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Historia natural, de Marina Yuszczuk, La luna (Hispánica) incorpora explícitamente el pacto vampírico y el ajuste de cuentas ancestral. Frente a Las lunas que se han ido (Conrad), de María Asunción Mateo, que gira en torno a una espera de treinta años, aquí el motor es una huida sobrenatural.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399109757"
+        "isbn-9791399109757",
+        "isbn-9791387811747"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b1d3ff4f10edf8fd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3cb68815b767bd51",
+  "origen": "gemini-web"
 }

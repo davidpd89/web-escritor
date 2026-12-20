@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "MiniDISEÑADORES, de Joséphine Seblon, encaja con lectores infantiles que disfrutan del dibujo y del diseño como actividad creativa. No encaja con quien busque una novela para leer seguida, porque su propuesta es practicar y crear con 96 páginas.",
+      "texto": "Aproxima el diseño y la creación visual a lectores infantiles mediante una propuesta de Joséphine Seblon vinculada a la práctica artística. Funciona para quienes buscan actividades creativas breves antes que una narración extensa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, MiniDISEÑADORES resulta manejable para dibujar y llevar a clase o a casa con sus 96 páginas. Al ser el único formato disponible, la elección es directa: tapa blanda para usarlo como cuaderno de actividades.",
+      "texto": "Coco Books edita MiniDISEÑADORES en rústica con 96 páginas en castellano, sin alternativa digital ni en cartoné en el catálogo. La referencia editorial consta como Coco Books, S.l. con fecha del 21 de octubre de 2026.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Universo kawaii: Más de 100 ideas y dibujos adorables paso a paso (Lettering y caligrafía), de Chelen Écija, este volumen parte de la idea de diseño de Joséphine Seblon más que de un repertorio de caligrafía. Con Cómo dibujar cualquier cosa para niños: 365 animales, personajes, comida y mucho más para dibujar paso a paso, de Christopher Hart, coincide en el enfoque práctico para menores pero cambia el volumen y el planteamiento de catálogo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788498748239",
+        "isbn-9791387695422",
+        "isbn-9780241821305"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1583d05cc5399006",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

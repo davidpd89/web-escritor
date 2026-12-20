@@ -1,27 +1,46 @@
 {
   "id": "isbn-9791399315905",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en comprender la gestión pública y su relación con la vida cotidiana. Su temática económica y política responde a intereses distintos de los de quien busca una lectura de ficción.",
+      "texto": "Conceptos cotidianos de gestión pública estructuran Gestión pública para todos: Conceptos para el día a día, de Hugo Gabriel Amarillo Cordero. Publicado por Ediciones 1968 en octubre de 2026, reúne nociones vinculadas a la economía y el poder estatal.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 97 páginas y permite consultar los conceptos sobre papel. La versión Kindle facilita la lectura desde dispositivos electrónicos sin transportar el ejemplar físico.",
+      "texto": "Ediciones 1968 ofrece Gestión pública para todos: Conceptos para el día a día en tapa blanda, con 97 páginas, y también en Kindle. La edición impresa fija el recorrido de 97 páginas en castellano, mientras que Kindle aporta la versión digital del mismo título.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Elección Pública: Un Manual para los Políticamente Sobrios, de John Cobin, comparte el enfoque sobre decisiones públicas, aunque adopta un formato de manual frente a las 97 páginas de Gestión pública para todos: Conceptos para el día a día. Así no es / That's Not Right, de Viri Ríos, desplaza el foco hacia el debate social y la crónica frente a los conceptos de gestión de Hugo Gabriel Amarillo Cordero.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798905937378",
+        "isbn-9798890986726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b0de03351267aa4a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6a43fad77783be0a",
+  "origen": "gemini-web"
 }

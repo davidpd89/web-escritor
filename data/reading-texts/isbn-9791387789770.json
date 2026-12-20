@@ -1,34 +1,36 @@
 {
   "id": "isbn-9791387789770",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia latín y necesita una gramática de referencia en castellano. Nueva gramática de la lengua latina (Estudios clásicos), de Álvaro Cancela Cilleruelo, Eveling Garzón Fontalvo, Pedro Riesco García y otros, pertenece a Manuales y formación y acumula 720 páginas, así que no es una introducción breve.",
+      "texto": "El estudio de la gramática latina constituye el objetivo de Nueva gramática de la lengua latina (Estudios clásicos). La obra pertenece a Estudios clásicos y está firmada por Álvaro Cancela Cilleruelo, Eveling Garzón Fontalvo, Pedro Riesco García, Cristina Tur Altarriba, Iván López Martín, María Isabel Jiménez Martínez y Guillermo Salas Jiménez. Su materia corresponde al aprendizaje y estudio académico del latín.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Con 720 páginas es un volumen de consulta para tener en mesa y subrayar, publicado por Guillermo Escolar Editor el 2026-09-18.",
+      "texto": "Nueva gramática de la lengua latina (Estudios clásicos) se presenta en tapa blanda, con 720 páginas en castellano. Guillermo Escolar Editor publica esta edición el 18 de septiembre de 2026, identificada mediante el ISBN 9791387789770. Su extensión corresponde a un volumen dedicado específicamente a la gramática latina.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "fecha_publicacion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Para comparar, Texto y contexto en griego antiguo y latín (Estudios clásicos) comparte colección y autoría de Pedro Riesco García, pero se centra en texto y contexto, mientras que Nueva gramática de la lengua latina (Estudios clásicos) es gramática sistemática. Ambos están en Estudios clásicos y en castellano.",
+      "texto": "Texto y contexto en griego antiguo y latín (Estudios clásicos), de Pedro Riesco García, Elsa González Oslé y Dalia Alonso Secades, comparte con Nueva gramática de la lengua latina (Estudios clásicos) el estudio del latín dentro de Estudios clásicos. El primero incorpora también el griego antiguo y relaciona texto y contexto; la obra colectiva de Álvaro Cancela Cilleruelo y sus coautores concentra su materia en la gramática latina.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "idioma"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387789701"
@@ -37,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ac5d63be4463fe2",
-  "origen": "meta-web"
+  "fuente_hash": "974c1ff83b7ad383",
+  "origen": "copilot-web"
 }

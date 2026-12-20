@@ -1,43 +1,41 @@
 {
   "id": "isbn-9788411024747",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes e investigadores que necesitan ordenar búsqueda y gestión de información científica con herramientas TIC. No encaja con quien busca ficción o ensayo general, porque Búsqueda y Gestión de la información científica con herramientas TIC es un manual de 250 páginas publicado por Fundación Universitaria Iberoamericana.",
+      "texto": "Buscar y gestionar información científica con herramientas TIC es lo que enseñan Leticia Victoria Fraga Colman, Silvia Pueyo Villa y Martín Elíseo Tamayo Ancona. Quien trabaja con fuentes científicas encuentra aquí ese procedimiento como tema único.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 250 páginas resisten el uso en biblioteca y aula y queda bien como material de consulta permanente. Es el formato recogido para esta edición de Fundación Universitaria Iberoamericana.",
+      "texto": "250 páginas en tapa dura recogen el trabajo de Leticia Victoria Fraga Colman, Silvia Pueyo Villa y Martín Elíseo Tamayo Ancona sobre información científica y herramientas TIC. Fundación Universitaria Iberoamericana firma esa presentación. No hay tapa blanda ni Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "autores",
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Realidad extendida e inteligencia artificial, de Leticia Victoria Fraga Colman, Antonio Pantoja Vallejo, Juan Antonio Gil Pascual, Carmen Lilí Rodríguez Velasco, Silvia Pueyo Villa, comparte autora y enfoque de herramientas para investigación, pero aquel amplía a realidad extendida. Frente a Seminario de iniciación a la investigación en la neuroeducación y bienestar socioemocional, también de Silvia Pueyo Villa y Leticia Victoria Fraga Colman, coincide en iniciación investigadora y difiere en centrarse en gestión documental con TIC.",
+      "texto": "Realidad extendida e inteligencia artificial comparte autoras, Leticia Victoria Fraga Colman y Silvia Pueyo Villa, y el interés por la tecnología. La diferencia está en el objeto: allí la realidad extendida y la inteligencia artificial; aquí, la información científica y las herramientas TIC.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411024754",
-        "isbn-9788411024709"
+        "isbn-9788411024754"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b1f2fe9f4ebadd6",
+  "fuente_hash": "6d1a8f3dc1d0c06b",
   "origen": "meta-web"
 }

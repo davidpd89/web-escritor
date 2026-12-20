@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alfred Sonnenfeld aborda en Cómo recuperar la alegría: Reflexiones neurobiológicas y espirituales un recorrido de 184 páginas entre la psicología y el desarrollo personal. Conviene a quien busca un enfoque reflexivo sobre el bienestar emocional; no encaja con quien espera protocolos clínicos detallados ni novelas.",
+      "texto": "Alfred Sonnenfeld combina reflexiones neurobiológicas y espirituales sobre recuperar la alegría. Ese doble enfoque define a quien busca desarrollo personal con base neurobiológica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 184 páginas se presentan en tapa blanda con Editorial Espasa para una lectura ligera en desplazamientos, y también en Kindle. La versión digital facilita llevar el texto en el móvil o ajustar el tamaño de letra, mientras que el papel resulta cómodo para anotar ideas.",
+      "texto": "Cómo recuperar la alegría: Reflexiones neurobiológicas y espirituales reúne 184 páginas en tapa blanda de Editorial Espasa, en castellano. Kindle es el otro formato citado para el libro de Alfred Sonnenfeld, entre desarrollo personal y religión y espiritualidad. No aparecen tapa dura ni audiolibro entre las opciones disponibles.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anandamida, el neurotransmisor de Dios: La evidencia científica del despertar espiritual, de Borja Vilaseca, también cruza ciencia y espiritualidad. Cómo recuperar la alegría lo aplica a la alegría desde reflexiones neurobiológicas y espirituales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410467637"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e36073eefc2a008e",
-  "origen": "gemini-web"
+  "fuente_hash": "27edc0ca09c30a95",
+  "origen": "meta-web"
 }

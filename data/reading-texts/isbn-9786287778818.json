@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica y narrativa contemporánea que buscan una obra extensa de Ricardo Silva Romero. No encaja con quien prefiera relatos breves o lectura infantil, porque Mural (Spanish Edition) tiene 424 páginas.",
+      "texto": "Mural, de Ricardo Silva Romero, combina novela histórica y narrativa contemporánea en la clasificación editorial. Sus 424 páginas lo sitúan como una novela larga de Alfaguara, no como una lectura breve entre una obra y otra del autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en Tapa blanda, de Alfaguara, con 424 páginas. Es un formato pensado para leer en casa o transportar en mochila, con el peso propio de una novela larga en papel.",
+      "texto": "Alfaguara presenta Mural en castellano, en tapa blanda y con 424 páginas. Entre los formatos disponibles solo consta la tapa blanda, de modo que no hay alternativa en Kindle ni en audiolibro para esta edición.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Historia oficial del amor (Ed. Conmemorativa) / Official History of Love (Commemorative Edition), también de Ricardo Silva Romero. Frente a 1898-El padre ausente, de Alfonso De Sas, la diferencia principal para elegir es el autor y el título, Mural (Spanish Edition).",
+      "texto": "Historia oficial del amor (Ed. Conmemorativa) / Official History of Love (Commemorative Edition), también de Ricardo Silva Romero, permite seguir su narrativa desde otro título. Mural se presenta como novela histórica; aquel título pone el amor en primer plano.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786287880740",
-        "isbn-9791387643850"
+        "isbn-9786287880740"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c847d99baa40adb4",
+  "fuente_hash": "9b4bbbb5516350f7",
   "origen": "meta-web"
 }

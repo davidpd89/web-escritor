@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791399181821",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la espiritualidad del Seidr, particularmente en sus manifestaciones corporales y su simbolismo serpentino. Se aleja de las lecturas destinadas a quienes buscan exclusivamente formación doctrinal cristiana o entretenimiento de ficción.",
+      "texto": "Jan Fries desarrolla Los caminos del Seidr con sacudidas, balanceos y misterios serpentinos en el subtítulo. Sus 402 páginas indican un tratamiento extenso de esa práctica espiritual.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Aurora Dorada presenta 402 páginas en tapa blanda y en castellano. Su extensión permite distribuir la lectura en varias sesiones, mientras que el soporte físico facilita marcar pasajes relacionados con las sacudidas, los balanceos y el simbolismo serpentino.",
+      "texto": "402 páginas en tapa blanda desarrollan Los caminos del Seidr: Sacudidas, balanceos y misterios serpentinos. Aurora Dorada lo publica en castellano el 21 de diciembre de 2026 como n.º 1 de Mercurio, firmado por Jan Fries. No consta en tapa dura ni en digital, así que ese recorrido espiritual extenso va en un único volumen.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "titulo"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ceremonias y Caminos de Oddé, de Ernesto Valdés Jane, comparte la idea de caminos ceremoniales. ADAD: El Rugido Celestial (Mesopotamia), de Cristina Lobo y Manuel Rodsua, traslada el foco a Mesopotamia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781105021763",
+        "isbn-9798237202588"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "023d94d56e6405a7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d03563468d3e0937",
+  "origen": "meta-web"
 }

@@ -4,44 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance contemporáneo que siguen a María Vaquero y buscan una novela en castellano. Quien no lee romance o prefiere relatos breves encontrará sus 448 páginas una lectura larga.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Melodía de medianoche (Matchstories Romántica Contemporánea), de María Vaquero, solo está disponible en tapa blanda en la edición de Esencia. Sus 448 páginas forman una novela de extensión media, cómoda para leer en casa en sesiones largas y para regalar. La tapa blanda conviene a quien prefiere el papel y guarda la novela en la estantería.",
+      "texto": "María Vaquero firma Melodía de medianoche (Matchstories Romántica Contemporánea) para quienes buscan una historia romántica de 448 páginas publicada por Esencia. La etiqueta Matchstories Romántica Contemporánea marca el tono del volumen desde el propio título.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda y Kindle son las dos opciones registradas para este título de Esencia, con 448 páginas en la edición impresa en castellano. El ejemplar físico figura como Tapa blanda · Esencia desde el 15 de abril de 2026.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y romance con El cielo que nos une (Novela), de María Vaquero. Melodía de medianoche (Matchstories Romántica Contemporánea) pertenece a Matchstories Romántica Contemporánea, mientras El cielo que nos une (Novela), de María Vaquero se presenta como novela de la misma autora.",
+      "texto": "El cielo que nos une (Novela), de María Vaquero comparte autoría y se sitúa en un registro cercano al de Melodía de medianoche (Matchstories Romántica Contemporánea). Reencuentro en Helsinki (Matchstories Romántica Contemporánea), de Isabelle Parrish coincide en la marca Matchstories Romántica Contemporánea, aunque cambia la firma y el escenario geográfico del título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408319993"
+        "isbn-9788408319993",
+        "isbn-9788408320326"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59fd7a3a48624a01",
-  "origen": "meta-web"
+  "fuente_hash": "adc619f9d45ba005",
+  "origen": "gemini-web"
 }

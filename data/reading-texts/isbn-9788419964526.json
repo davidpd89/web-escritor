@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio que disfrutan siguiendo una pista durante 288 páginas en La pista: 56, de Carolyn Wells. La editorial lo incluye en misterio, así que no encaja con quien busca romance o fantasía como centro. Tampoco es la opción para quien quiere casos muy breves resueltos en pocas páginas.",
+      "texto": "La búsqueda de una pista es el elemento de intriga anunciado por La pista: 56, de Carolyn Wells. La obra figura entre los títulos de misterio y thriller, aunque su descripción editorial también la relaciona con la narrativa contemporánea y juvenil; el número 56 forma parte de su identificación bibliográfica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite llevar La pista: 56 en el bolso y retomarlo en una pausa sin cargar una cubierta dura. Con 288 páginas, avanzar por sesiones resulta cómodo y el lomo flexible se adapta a leer en transporte. Para prestarlo a otro lector de misterio, el ejemplar en papel se entrega y se recupera con facilidad.",
+      "texto": "Menoscuarto Ediciones publica La pista: 56 en tapa blanda, con 288 páginas en castellano. El volumen de Carolyn Wells corresponde a la edición fechada el 28 de septiembre de 2026 y presenta el número 56 integrado en el título.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El coleccionista: 11 (SeisDoble), de Rafa Melero Rojo, comparte con La pista: 56, de Carolyn Wells, su vinculación con la narrativa de misterio y la identificación mediante un número en el título. El primero presenta la figura de un coleccionista y pertenece a SeisDoble, mientras que el segundo destaca una pista como elemento central de la intriga.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419964410"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cc7e2cf122a08137",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta obra de Carmen Galvañ Bernabé se dirige a lectores juveniles interesados en la fantasía y las aventuras. Sus 206 páginas permiten abordar una lectura de extensión moderada, aunque encaja menos con quienes prefieren historias realistas o ajenas a los elementos fantásticos.",
+      "texto": "Las leyendas de hesperia arrancan con El origen: Los héroes del oráculo: Las leyendas de hesperia. Volumen I: 1, de Carmen Galvañ Bernabé. El título lo identifica como el n.º 1, así que marca el punto de entrada.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura ofrece una cubierta rígida que protege las 206 páginas de la novela. Este formato facilita la conservación del ejemplar como parte de una colección, especialmente porque el título lo identifica como el volumen I.",
+      "texto": "El origen: Los héroes del oráculo: Las leyendas de hesperia. Volumen I: 1 llega en tapa dura de Fílide Ediciones, con 206 páginas en castellano. Carmen Galvañ Bernabé abre ahí Las leyendas de hesperia y la publicación del 12 de marzo de 2026 no suma tapa blanda ni Kindle para ese Volumen I.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jano y el talismán del trueno (MR Narrativa), de Damián Mollá, comparte el impulso aventurero juvenil con El origen: Los héroes del oráculo: Las leyendas de hesperia. Volumen I: 1. Aquí el arranque se organiza como Volumen I de Las leyendas de hesperia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427054868"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "21595cb3645f4204",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

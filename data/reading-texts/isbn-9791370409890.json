@@ -1,28 +1,41 @@
 {
   "id": "isbn-9791370409890",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en las relaciones internacionales, la política exterior europea y la seguridad regional. Su carácter monográfico y su extensión de 594 páginas lo alejan de quienes buscan una introducción breve a la actualidad internacional.",
+      "texto": "Ricardo Gómez Laorga analiza en La Política Europea de Vecindad como instrumento rector de las relaciones entre la UE y el Magreb. Tres décadas de hitos y carencias en una relación clave para la seguridad europea (Monografías) tres décadas de hitos y carencias entre la UE y el Magreb. La monografía cruza Derecho y seguridad europea en una lectura especializada.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 594 páginas y permite trabajar sobre un ejemplar físico durante sesiones de estudio y consulta. Kindle reduce el espacio necesario para transportar la monografía y facilita la localización de conceptos políticos mediante búsquedas digitales.",
+      "texto": "Editorial Tirant Lo Blanch ofrece La Política Europea de Vecindad como instrumento rector de las relaciones entre la UE y el Magreb. Tres décadas de hitos y carencias en una relación clave para la seguridad europea (Monografías) en Tapa blanda con 594 páginas y también en Kindle. La edición impresa de referencia mantiene esa extensión de 594 páginas.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Fundamentos e implicaciones de la política europea de vecindad, De la definición de la Unión al límite de sus fronteras, de Luis Rodrigo de Castro, esta monografía concentra el análisis en tres décadas con el Magreb. Con Los límites al poder del estado: Diez reglas fiscales (Derecho y Libertad), de Ricardo Manuel Rojas coincide el marco jurídico, pero sin el enfoque de vecindad exterior de la UE.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370475659",
+        "isbn-9786316631664"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cba6ff3332343bcf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "043760c643f14934",
+  "origen": "gemini-web"
 }

@@ -4,32 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la intimidad, el aislamiento voluntario y los límites de la exposición pública. Quienes busquen una novela de catástrofes centrada en la supervivencia física encontrarán aquí un conflicto orientado hacia la presión mediática y el derecho a permanecer al margen.",
+      "texto": "Masoto vive solo en Shiomura, ciudad evacuada tras un desastre nuclear, rodeado de perros. Quien se pregunta por negarse a opinar y mostrarse sigue a la periodista Akiyama en su encargo de averiguar quién es.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de ficción contemporánea con un componente de reflexión social. El encuentro entre un habitante de una ciudad evacuada y una periodista sirve para explorar cómo la atención mediática transforma una decisión personal en un asunto sometido al juicio colectivo.",
+      "texto": "Un reportaje se convierte en fenómeno de millones de pantallas y la decisión de Masoto deja de pertenecerle. Marina Perezagua contrapone exposición constante y derecho a permanecer al margen.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Galaxia Gutenberg contiene 168 páginas, una extensión que permite distribuir la lectura en pocas sesiones y conservar el ejemplar con una cubierta rígida. Kindle ofrece una alternativa digital para leer fuera de casa o ajustar el tamaño de letra.",
+      "texto": "Galaxia Gutenberg publica el 2026-10-21 una edición en tapa dura de 168 páginas y también una versión en Kindle. La historia de Masoto y la periodista Akiyama, de Marina Perezagua, queda así entre volumen rígido y pantalla, sin audiolibro.",
       "evidencias": [
         "editorial",
+        "fecha_publicacion",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La ciudad y sus muros inciertos plantea franquear muros como aventura de una vida. El derecho a quedarse quieto invierte el gesto: Masoto se queda en Shiomura pese a la radiación y a las pantallas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411078337"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b69a00bd30cd990f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

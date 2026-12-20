@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Flor encaja con lectores interesados en las biografías y la literatura memorialística. Su adscripción a estos géneros la sitúa entre las opciones de lectura para quienes prefieren los testimonios personales frente a las historias de ficción.",
+      "texto": "E R aparece como firma de La Flor, clasificada en biografías y memorias por Grupo Editorial Círculo Rojo. Quien busca un relato de vida con un título breve y floral tiene aquí esa propuesta de 270 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "categorias",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de La Flor tiene 270 páginas en castellano. El formato permite transportarla durante los desplazamientos habituales y distribuir su lectura en varias sesiones sin depender de dispositivos electrónicos.",
+      "texto": "270 páginas suma La Flor en la presentación de Grupo Editorial Círculo Rojo SL, con tapa blanda. No consta otra opción entre los formatos recogidos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carta de amor a mi perro muerto, de Juan M. Pradas, anuncia en el título una carta dirigida a un perro muerto. Crónicas de un Estudiante de Medicina, de Diego De la hoz López, se sitúa en la etapa de estudiante de Medicina, mientras que La Flor, de E R, concentra su título en una flor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370671952",
+        "isbn-9791370606954"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9b76e7071966e67f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

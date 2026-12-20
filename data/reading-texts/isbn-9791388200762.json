@@ -1,32 +1,47 @@
 {
   "id": "isbn-9791388200762",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien colecciona Obra musical eme moragues: Vol. Xxxii + el Blues - IV de Eme Moragues y quiere el volumen dedicado al blues dentro de la serie. Al estar encuadrado en arte y diseño y tener 71 páginas, no encaja con quien busca novela narrativa o ensayo largo.",
+      "texto": "El Blues - IV marca el Vol. Xxxii de Eme Moragues, clasificado en Arte y diseño. Quien recorre esa subserie en orden llega a la cuarta parte en la edición de El Séptimo Cielo fechada el 2026-10-01. Debe buscarse por Xxxii y por el IV final para situarlo entre las demás entregas del Blues.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 71 páginas en edición de El Séptimo Cielo. Ese formato facilita tener Obra musical eme moragues: Vol. Xxxii + el Blues - IV de Eme Moragues a mano junto a otros volúmenes y guardarlo en estantería de partituras o libros de arte.",
+      "texto": "71 páginas suma el tomo en tapa blanda publicado por El Séptimo Cielo. Para el Blues - IV solo figura ese formato.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical eme moragues: Vol. XXXI + el Blues - III es el paso previo y Obra musical eme moragues: Vol. Xxxiii + el Blues - V, el siguiente. Este Vol. Xxxii queda entre ambos como el Blues - IV.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388200731",
+        "isbn-9791388200748",
+        "isbn-9791388200755",
+        "isbn-9791388200779",
+        "isbn-9791388200526"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa3d0ec8f16f4894",
+  "fuente_hash": "ecbc027ba55f7c99",
   "origen": "meta-web"
 }

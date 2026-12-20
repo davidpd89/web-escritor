@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles a quienes les atraen la fantasía, las aventuras y el cómic y novela gráfica, con un primer volumen para entrar en la serie. No encaja con quien busque una novela sin imágenes, porque la editorial lo incluye en cómic y novela gráfica.",
+      "texto": "Mathland: El enigma del talismán aritmético: 1, de Pedro A. Martínez, combina fantasía, aventuras y cómic y novela gráfica en 160 páginas. El título lo identifica como el n.º 1 y el enigma gira en torno a un talismán aritmético, con las matemáticas en el centro.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar sus 160 páginas y leer el primer volumen sin cargar peso. Quien prefiera tapa dura, Kindle o audiolibro no tiene aquí otra opción de formato.",
+      "texto": "160 páginas en tapa blanda componen la edición de Devir de Mathland: El enigma del talismán aritmético: 1, de Pedro A. Martínez. No consta en tapa dura, Kindle ni audiolibro, así que solo aparece el tomo impreso en tapa blanda.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blue exorcist 01 también abre una serie en viñetas, como Mathland: El enigma del talismán aritmético: 1. La diferencia está en el enigma aritmético de Mathland frente al exorcista de Blue exorcist 01.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467906394"
       ]
     }
   ],

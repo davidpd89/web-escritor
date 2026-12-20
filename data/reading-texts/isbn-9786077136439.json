@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en política y actualidad, derecho y ensayo sobre la corrupción sistémica en México. Quien busque ficción o una lectura de ocio sin análisis institucional quedará fuera de esta propuesta.",
+      "texto": "Cómo erradicar la corrupción sistémica en México es la pregunta del subtítulo de El estado capturado, de Mauricio Merino. Son 176 páginas de ensayo y política y actualidad. Terracota lo publicó en castellano el 2024-11-18.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 176 páginas, en la edición de Terracota. Para un ensayo sobre corrupción que se puede subrayar, anotar y consultar por capítulos, el papel flexible resulta manejable en una mesa de trabajo o en un bolso. No hay Kindle entre los formatos disponibles para buscar términos en pantalla o llevarlo en el móvil.",
+      "texto": "176 páginas en tapa blanda tiene El estado capturado: Cómo erradicar la corrupción sistémica en México en Terracota. La edición en castellano tiene fecha 2024-11-18. No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
+        "formatos_disponibles",
         "titulo",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El laberinto de la corrupción: Claves para no perderse comparte la corrupción como problema central. Este libro la sitúa en México y la califica de sistémica, con Mauricio Merino como autor único.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432321818"
       ]
     }
   ],

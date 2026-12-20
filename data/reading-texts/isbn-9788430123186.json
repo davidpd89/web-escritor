@@ -1,27 +1,44 @@
 {
   "id": "isbn-9788430123186",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores que desean incorporar la palabra de Dios a su rutina espiritual durante 2027. Su propósito religioso y cotidiano lo diferencia de las lecturas centradas en la historia de las religiones o el estudio comparado de las creencias.",
+      "texto": "La lectura religiosa organizada alrededor de cada día de 2027 es el interés al que responde La Palabra de Dios cada día - 2027: 194 (Nueva Alianza). Vincenzo Paglia presenta una obra de espiritualidad cristiana vinculada a la Palabra de Dios, destinada a lectores adultos que buscan contenidos religiosos asociados a ese año.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El volumen de 352 páginas en tapa blanda puede utilizarse como ejemplar personal de consulta cotidiana durante 2027. La edición impresa permite mantenerlo junto a otros libros de lectura espiritual y marcar los pasajes que se deseen recuperar posteriormente.",
+      "texto": "Las 352 páginas de La Palabra de Dios cada día - 2027: 194 (Nueva Alianza) se publican en tapa blanda. Ediciones Sígueme presenta esta obra de Vincenzo Paglia en castellano, con el ISBN 9788430123186.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Palabras de la vida interior: Lessico della vita interiore. Le parole della spiritualità: 198 (Nueva Alianza), de Enzo Bianchi, comparte con La Palabra de Dios cada día - 2027: 194 (Nueva Alianza) el interés por la espiritualidad y la pertenencia a Nueva Alianza. Enzo Bianchi organiza su propuesta alrededor del vocabulario de la vida interior, mientras Vincenzo Paglia vincula la Palabra de Dios con una secuencia diaria correspondiente a 2027.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788430122844"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c26b3082d54902a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "593751bdfc5e8b5b",
+  "origen": "copilot-web"
 }

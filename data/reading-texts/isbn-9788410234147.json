@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea breve y quiere probar a Catalina Navas sin una novela larga. El movimiento en la crisálida tiene 184 páginas en la edición de La Navaja Suiza Editores de 2025-05-14. No encaja con quien prefiera más de 184 páginas, otro género o una lectura de varios días.",
+      "texto": "El movimiento en la crisálida, de Catalina Navas, es narrativa contemporánea de 184 páginas. El título pone el movimiento dentro de la crisálida como imagen central, un dato útil frente a novelas cuyo título anuncia un lugar o un personaje. La Navaja Suiza Editores lo publicó el 2025-05-14.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
+        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato ligero para sus 184 páginas y para leer en papel. Quien lea habitualmente en el móvil no tiene Kindle entre los formatos disponibles.",
+      "texto": "184 páginas suma la edición en tapa blanda de La Navaja Suiza Editores para El movimiento en la crisálida. Está en castellano y fechada el 2025-05-14. De Catalina Navas, para este título, el formato recogido es ese impreso.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuántas noches son esta noche, de Juan Domingo Aguilar, aparece junto a El movimiento en la crisálida en el catálogo. Frente al título de Catalina Navas centrado en la crisálida, aquel pone el foco en las noches.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410234086"
       ]
     }
   ],

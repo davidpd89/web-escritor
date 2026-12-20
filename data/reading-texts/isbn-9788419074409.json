@@ -4,21 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio y thriller que buscan una novela en castellano de Francesca Cala. Sus 364 páginas piden una lectura seguida, no un relato breve. Quien no disfrute del suspense puede dejarla pasar.",
+      "texto": "Francesca Cala titula su novela 4 mentiras y el catálogo la sitúa en misterio y thriller. Punto Rojo Libros la publica en castellano con 364 páginas. Esa extensión y ese género marcan una lectura de intriga sostenida, no un relato breve.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, así que la decisión es llevarse esa edición. Sus 364 páginas la hacen manejable para leer en casa o fuera. La tapa blanda también facilita prestarla o guardarla en la estantería.",
+      "texto": "Punto Rojo Libros S.l. edita en castellano las 364 páginas de Francesca Cala en tapa blanda. La fecha editorial es 2026-10-28. No constan tapa dura, Kindle ni audiolibro para 4 mentiras.",
       "evidencias": [
+        "edicion",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Angel negro (FICCIÓN), de Manuel Gago, comparte el terreno de la ficción con un título breve y oscuro. Frente a ese ángel negro, Francesca Cala construye su relato alrededor de 4 mentiras. La diferencia visible está en el motivo del título y en las 364 páginas de esta novela de misterio y thriller.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788417302276"
       ]
     }
   ],

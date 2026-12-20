@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788413685625",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Descubrir la voz de Dios es el eje de Oigo en mi corazón. Descubrir la voz de Dios, de José Manuel Horcajo Lucas. Quien no busque espiritualidad cristiana o prefiera ensayo histórico encontrará un enfoque más interior.",
+      "texto": "Reconocer la voz de Dios en el propio corazón es la cuestión que plantea Oigo en mi corazón. Descubrir la voz de Dios, de José Manuel Horcajo Lucas. Su enfoque pertenece a la espiritualidad religiosa y relaciona la experiencia interior con la búsqueda de una comunicación personal con Dios.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,19 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "José Manuel Horcajo Lucas publica Oigo en mi corazón. Descubrir la voz de Dios en tapa blanda, con 224 páginas de Ediciones Palabra. Cabe en una bolsa para leer por tramos fuera de casa y admite marcas en pasajes de religión y espiritualidad, mientras la opción digital no aparece entre los formatos disponibles.",
+      "texto": "Oigo en mi corazón. Descubrir la voz de Dios cuenta con 224 páginas en tapa blanda. Ediciones Palabra publica esta edición en castellano, con el ISBN 9788413685625. El volumen corresponde a José Manuel Horcajo Lucas y mantiene el título centrado en el reconocimiento de la voz de Dios.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jesús desde el corazón (Espiritualidad), de Manuel Fernández Muñoz, comparte con Oigo en mi corazón. Descubrir la voz de Dios el interés por la relación interior con lo divino. La diferencia está en el centro de atención: Manuel Fernández Muñoz presenta a Jesús desde una perspectiva vinculada al corazón, mientras que José Manuel Horcajo Lucas plantea cómo reconocer la voz de Dios. Ambos títulos sitúan la experiencia religiosa en el ámbito personal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370202156"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5a97653e7359971",
-  "origen": "meta-web"
+  "fuente_hash": "dc97780fd66f23fe",
+  "origen": "copilot-web"
 }

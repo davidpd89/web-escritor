@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Erasmo de Rotterdam aparece en Sentencias para la vida (Los secretos de Diotima) para quien busca filosofía en formato breve. Quien quiera una novela o un tratado extenso tendrá aquí 88 páginas de sentencias.",
+      "texto": "Erasmo de Rotterdam entra en Filosofía con Sentencias para la vida (Los secretos de Diotima), también incluido por la editorial en ensayo. Sus 88 páginas lo hacen un volumen breve de Los secretos de Diotima, distinto de un tratado extenso.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "88 páginas en tapa blanda permiten llevar Sentencias para la vida (Los secretos de Diotima) en el bolsillo de una chaqueta amplia. Es un formato pensado para consultar y releer fragmentos en papel.",
+      "texto": "Guillermo Escolar Editor publica Sentencias para la vida (Los secretos de Diotima) únicamente en Tapa blanda. Son 88 páginas en castellano, con ISBN 9791387789480 y fecha 2026-02-18.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sobre el amor (Los secretos de Diotima), de Platón, comparte colección con Sentencias para la vida (Los secretos de Diotima), pero acota su asunto al amor. El arte de tener razón (Los secretos de Diotima), de Arthur Schopenhauer, también pertenece a Los secretos de Diotima y desplaza el foco hacia tener razón.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387789602",
+        "isbn-9788419782120"
       ]
     }
   ],

@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de historia militar que buscan profundizar en una batalla concreta. Su delimitación temática encaja menos con quienes desean una panorámica histórica de distintos periodos o una novela ambientada en tiempos de guerra.",
+      "texto": "David Garth y Charles H Taylor centran Saint-lô. La batalla del bocage en un episodio bélico delimitado por su escenario y combate. Resulta adecuado para quienes siguen historia militar y campañas concretas con detalle operativo. Queda lejos de una panorámica general sin foco en el frente.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 156 páginas, una extensión contenida para un volumen dedicado a un episodio militar. Su formato permite transportarlo con facilidad y consultarlo junto a otras lecturas históricas.",
+      "texto": "HRM Ediciones edita Saint-lô. La batalla del bocage en tapa blanda con 156 páginas y fecha del 27 de enero de 2027. El volumen reúne las 156 páginas en rústica según los formatos disponibles del catálogo. No consta edición alternativa en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A Força Aerea Portuguesa en Africa, 1961-74, de Charles Barrett guarda proximidad con Saint-lô. La batalla del bocage por el enfoque en operaciones militares, aunque se sitúa en el ámbito aéreo del periodo 1961-74. Por su parte, 1776: El nacimiento de una nación, de David McCullough amplía el marco hacia un proceso fundacional completo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388328022",
+        "isbn-9798237728583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c8c967fbb436ef85",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Romance y Clásicos en castellano de Jane Austen. Sentido y sensibilidad: 1 (Clásicos Libres) tiene 374 páginas, por lo que no encaja con quien quiere relato corto contemporáneo o poesía.",
+      "texto": "Jane Austen firma Sentido y sensibilidad, identificado como 1 (Clásicos Libres) por Ed. Perelló. La edición suma 374 páginas, fecha 2026-11-17, y se incluye en clásicos y narrativa contemporánea. El número 1 de Clásicos Libres ayuda a ubicarla dentro de esa colección.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aparece únicamente en Tapa blanda, edición de Ed. Perelló en tapa blanda. Las 374 páginas se leen cómodas en papel y ocupan poco en estantería, sin opción en tapa dura o Kindle en esta ficha.",
+      "texto": "374 páginas en tapa blanda, Kindle y audiolibro son las opciones para Sentido y sensibilidad: 1 (Clásicos Libres). Ed. Perelló recoge impreso, digital y audio.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y encuadre de clásicos con Emma y con Emma: Edición especial con cantos tintados (Alianza Clásicos). Emma presenta otra historia de Jane Austen con protagonista distinta, mientras que Sentido y sensibilidad: 1 (Clásicos Libres) mantiene su propio reparto en 374 páginas. La edición con cantos tintados es una versión de Emma, no de este título.",
+      "texto": "Emma (Pocket), de Jane Austen, comparte autoría con Sentido y sensibilidad: 1 (Clásicos Libres). La diferencia visible está en el título y en la colección, Pocket frente a Clásicos Libres.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399290813",
-        "isbn-9791370094430"
+        "isbn-9788491057345",
+        "isbn-9788408304852",
+        "isbn-9791387752606"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e1d3b15a3269129b",
+  "fuente_hash": "5e3fb8f4f449e85b",
   "origen": "meta-web"
 }

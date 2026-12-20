@@ -4,33 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro de sonidos con efectos tipo rebote para primera infancia. Susaeta - ¡Boing! (Un libro de sonidos), de Susaeta Ediciones, es un libro de cartón de 12 páginas para infantil, no para quien quiere texto narrativo extenso.",
+      "texto": "¡Boing! (Un libro de sonidos) anuncia desde el título un efecto sonoro concreto, repartido en 12 páginas. Está pensado para anticipar ese ¡Boing!, escucharlo y repetirlo, más que para seguir personajes o una historia. Quien busque sonidos variados encontrará aquí un solo efecto como centro del juego.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se utiliza pulsando el botón de sonido para reproducir el efecto y relacionarlo con la escena de la página. Susaeta - ¡Boing! (Un libro de sonidos), de Susaeta Ediciones, plantea esa interacción en 12 páginas de libro de cartón en castellano, para escuchar, imitar y pasar a la siguiente.",
+      "texto": "La lectura combina pasar las páginas de cartón con escuchar los sonidos de ¡Boing!. Repetir el efecto forma parte del juego a lo largo de sus 12 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
         "edicion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Únicamente está en Tapa dura como libro de cartón. Sus 12 páginas en tapa dura mantienen el libro rígido y protegen el módulo sonoro durante la manipulación repetida.",
+      "texto": "12 páginas, cartón y tapa dura componen ¡Boing! (Un libro de sonidos), de Susaeta Ediciones, fechado el 2026-06-19. La edición en castellano es única y mantiene el libro sonoro como objeto físico que se hojea. No consta tapa blanda ni versión digital entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "edicion",
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - Risas (Un libro de sonidos) comparte colección, pero centra el sonido en Risas frente a ¡Boing!. Susaeta - 100 sonidos de animales amplía el repertorio a sonidos de animales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370343736",
+        "isbn-9788410848276"
       ]
     }
   ],

@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bazar de estados fallidos: 13 (México Ultramarino), de Karim Hauser, se encuadra en la poesía y tiene 200 páginas. Responde a quien busca una obra poética en castellano con una extensión considerable dentro de este género. No corresponde a quien busca una novela de aventuras, un manual o un estudio histórico sobre los estados fallidos.",
+      "texto": "Bazar de estados fallidos: 13 (México Ultramarino) es una obra poética de Karim Hauser. El título la identifica como el n.º 13 de México Ultramarino y sitúa los estados fallidos como referencia temática, por lo que se orienta a lectores adultos interesados en poesía relacionada con cuestiones políticas y sociales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 200 páginas de Bazar de estados fallidos: 13 (México Ultramarino) están editadas en tapa blanda por Editorial Ultramarina C&d. Es una presentación física que permite transportar el libro y volver a pasajes concretos durante la lectura. Frente a una encuadernación rígida, la cubierta flexible responde a un uso más ligero y cotidiano.",
+      "texto": "Las 200 páginas de Bazar de estados fallidos: 13 (México Ultramarino) se presentan en tapa blanda. Editorial Ultramarina C&d publicó esta edición de Karim Hauser en castellano el 19 de febrero de 2026, dentro de la línea México Ultramarino.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "titulo",
         "formatos_disponibles",
         "editorial",
-        "edicion"
+        "autores",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La tierra se levanta. Mapa geopoético: 11 (México Ultramarino) comparte con Bazar de estados fallidos: 13 (México Ultramarino) la colección y el uso de referencias territoriales en sus títulos. La primera obra anuncia un mapa geopoético y reúne varias firmas, mientras que Karim Hauser utiliza la expresión «estados fallidos» en un volumen de autoría individual.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412861662"
       ]
     }
   ],

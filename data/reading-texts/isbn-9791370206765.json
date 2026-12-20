@@ -4,28 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que busquen un acercamiento histórico a la transición con el respaldo de un volumen extenso. No encaja con quien prefiera relatos breves, divulgación ligera o ficción ambientada en ese periodo. Luis Palacios Bañuelos firma este título en el catálogo de Almuzara.",
+      "texto": "Historia de la transicion permite estudiar cómo España sustituyó el régimen franquista por instituciones democráticas. Luis Palacios Bañuelos reconstruye las negociaciones entre dirigentes y oposición, así como la participación ciudadana en un proceso condicionado por la violencia y la incertidumbre. También examina sus consecuencias para la sociedad española.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Luis Palacios Bañuelos analiza la democratización española como resultado de acuerdos políticos, reformas legales y conflictos sociales. Dedica atención a la Constitución de 1978, los Pactos de la Moncloa y el 23-F, junto con las actuaciones de Juan Carlos I y Adolfo Suárez. También estudia la evolución de la prensa, la enseñanza y la organización territorial del Estado.",
       "evidencias": [
         "autores",
-        "categorias",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, con 504 páginas en castellano editadas por Almuzara. Su amplitud lo convierte en un libro de escritorio o de estudio prolongado más que en una lectura rápida de viaje. Tampoco cuenta con ediciones en tapa dura, Kindle o audiolibro.",
+      "texto": "Las 504 páginas de Historia de la transicion se presentan en tapa blanda. Almuzara publica esta edición en castellano, con el estudio de Luis Palacios Bañuelos sobre la transformación política y social de España tras el franquismo.",
       "evidencias": [
         "titulo",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "editorial",
+        "idioma",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "España. 50 años después comparte con Historia de la transicion el análisis de los cambios experimentados por España desde el franquismo hasta la democracia. William Chislett ofrece una perspectiva sobre cincuenta años de transformación social, mientras Luis Palacios Bañuelos reconstruye el proceso político mediante las negociaciones, las reformas institucionales y los acontecimientos que marcaron la Transición.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467085068"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "02e14d71be301245",
-  "origen": "gemini-web"
+  "fuente_hash": "f311136a6475313d",
+  "origen": "copilot-web"
 }

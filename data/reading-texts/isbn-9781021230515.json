@@ -1,31 +1,39 @@
 {
   "id": "isbn-9781021230515",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La legislación constitucional, civil, penal y procesal es el contenido de Constitución Política Y Códigos Civil, Penal Y De Procedimientos Civiles Del Distrito Federal: Con Las Reformas Correspondientes.... Sus 156 páginas interesan a quienes estudian textos jurídicos y sus reformas, pero no responden a la búsqueda de una novela ni de una guía general de derecho español.",
+      "texto": "Constitución política y códigos civil, penal y de procedimientos civiles del Distrito Federal se reúnen en un mismo volumen. Interesa a quien busca esos textos juntos, con las reformas correspondientes.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias",
-        "autores"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 156 páginas en tapa blanda, Constitución Política Y Códigos Civil, Penal Y De Procedimientos Civiles Del Distrito Federal: Con Las Reformas Correspondientes... ofrece un volumen físico de extensión contenida. La edición de Legare Street Press está en castellano y permite consultar en papel los textos jurídicos y las reformas mencionadas en su título.",
+      "texto": "156 páginas en tapa blanda reúnen Constitución Política Y Códigos Civil, Penal Y De Procedimientos Civiles Del Distrito Federal: Con Las Reformas Correspondientes... Legare Street Press publica esa compilación en castellano el 2023-07-18, sin otra presentación disponible para separar los códigos.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
         "editorial",
-        "idioma"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Código Penal Del Estado De México... se limita por su título al código penal de ese estado. Este volumen combina constitución política con códigos civil, penal y de procedimientos civiles del Distrito Federal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021210913"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bca49fa3fcd11626",
-  "origen": "copilot-web"
+  "fuente_hash": "97c5021e9f97e424",
+  "origen": "meta-web"
 }

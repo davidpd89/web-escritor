@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un dia me converti en princesa 07: 7, de Spoon y Plutus, combina fantasía y romance dentro del cómic juvenil. Sus 272 páginas corresponden a una entrega cuyo título la identifica como el n.º 7; por su formato narrativo y su pertenencia a una serie, se aleja de quien busca una novela independiente escrita únicamente en prosa.",
+      "texto": "Spoon y Plutus firman un tomo cuyo título lo identifica como el n.º 07 de Un dia me converti en princesa. La lectura juvenil de romance y fantasía en cómic exige seguir el orden de la serie para situar este volumen.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 272 páginas de Un dia me converti en princesa 07: 7 se ofrecen en tapa blanda. Norma Editorial publica esta edición en castellano, un formato físico que permite seguir la narración gráfica sobre papel y conservar el volumen junto a otras entregas de la serie.",
+      "texto": "Norma Editorial publica este 07 en tapa blanda con 272 páginas en castellano. Es el único formato disponible para Un dia me converti en princesa 07: 7.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un dia me converti en princesa 08: 8 es la continuación inmediata de Spoon y Plutus tras este 07. Yona 45, princesa del amanecer también pone a una princesa en el título, pero llega al tomo 45 de Mizuho Kusanagi.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467983050",
+        "isbn-9788467982206"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "78f882a57f867897",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

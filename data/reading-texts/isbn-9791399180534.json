@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y acepta un libro breve, de 84 páginas, firmado por Alex Balsells. No es la opción para quien busca una historia narrada en capítulos o información práctica paso a paso.",
+      "texto": "Éramos sábanas, ¿Recuerdas?, de Alex Balsells, se presenta como poesía en In-verso Ediciones de Poesía. Tiene 84 páginas, una extensión contenida para leer poemas de una sola firma.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, un formato cómodo para un volumen de 84 páginas. Se guarda bien en una bolsa y permite marcar páginas y volver a poemas concretos sin manejar un ejemplar pesado.",
+      "texto": "Alex Balsells aparece solo en tapa blanda con Éramos sábanas, ¿Recuerdas?. Son 84 páginas en castellano publicadas por In-verso Ediciones de Poesía.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asuntos del cielo, de Miguel Hernández, también es un título poético breve en su formulación, pero firma Miguel Hernández y mira al cielo. Éramos sábanas, ¿Recuerdas? firma Alex Balsells y formula una pregunta en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412680058"
       ]
     }
   ],

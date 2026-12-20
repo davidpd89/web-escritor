@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere una memoria extensa en castellano, con 514 páginas, centrada en una vida. No encaja con quien busca ficción breve o un ensayo de actualidad.",
+      "texto": "514 páginas ocupa El peculiar charfolé de Enrique Jorge Montenegro Rúa, dentro de biografías y memorias. Es una lectura larga centrada en esa figura nombrada como charfolé en el título.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda en Ondina Ediciones, con 514 páginas. Ese grosor pide atril o mesa y marca de lectura, porque no es un tomo para llevar entero en el móvil. La edición de 2026-10-28 en castellano concentra el texto de Enrique Jorge Montenegro Rúa en un solo volumen.",
+      "texto": "514 páginas en tapa blanda ocupa El peculiar charfolé de Enrique Jorge Montenegro Rúa en Ondina Ediciones, en castellano. No hay tapa dura, Kindle ni audiolibro para este volumen de biografías y memorias.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
+        "edicion",
+        "titulo",
         "autores",
+        "editorial",
         "idioma",
-        "formato_edicion"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "José María Romero Martínez: De rimar la vida a tomarle el pulso. Vol. I (1893-1914) acota años y volumen en el título, frente a El peculiar charfolé sin fechas en la cubierta. Enrique Sánchez Romero firma aquel y Enrique Jorge Montenegro Rúa este de 514 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388205569"
       ]
     }
   ],

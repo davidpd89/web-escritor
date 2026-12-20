@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue relatos de viajes en primera persona como Yo He Visto, de Hugo Villa, incluido por Ediciones Lilium en viajes. No encaja con quien busca guía práctica de destinos y no un recuento personal de 318 páginas.",
+      "texto": "Yo He Visto, de Hugo Villa, encaja con quien busca un relato de viajes en castellano con 318 páginas. Publicado por Ediciones Lilium el 2026-10-05, reúne una crónica vinculada al desplazamiento y al testimonio personal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Yo He Visto está en Tapa blanda y en Kindle y suma 318 páginas. La tapa blanda queda para lectura en casa y préstamo; el Kindle permite llevarlo entero en el móvil y continuar en cualquier desplazamiento.",
+      "texto": "Tapa blanda y Kindle son las dos opciones de Yo He Visto en esta ficha. La edición impresa de Ediciones Lilium suma 318 páginas bajo el ISBN 9786316521699, mientras que Kindle ofrece la versión digital del mismo título.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Del nacimiento al mar: Diario de un caminante por el Guadalquivir (Otras narrativas), de Fernando Morales Astola y Nunca llegamos a Lisboa: 8 (Narraciones de un naúfrago), de Valencia Sonia comparten con Yo He Visto el foco en recorridos y crónicas de tránsito. A diferencia de esos títulos anclados en el Guadalquivir o en Lisboa, la obra de Hugo Villa no especifica en sus datos un itinerario geográfico concreto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410286658",
+        "isbn-9791388299377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aad7f7af8d5677be",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

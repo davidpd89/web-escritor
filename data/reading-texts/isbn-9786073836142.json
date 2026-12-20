@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan la vida de Gustavo Cerati contada por Sergio Marchi en un volumen extenso. Sus 608 páginas lo alejan de quien quiere una lectura breve o una novela.",
+      "texto": "Sergio Marchi firma una vida de Gustavo Cerati de 608 páginas, publicada por Grijalbo el 2024-04-23. Encaja en la búsqueda de quien quiere seguir a Gustavo Cerati en un relato biográfico extenso, no en una semblanza breve. El título bilingüe, con Algún tiempo atrás y Some Time Ago, marca ya ese alcance de vida completa.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata la vida de Gustavo Cerati, como indica el subtítulo La vida de Gustavo Cerati. El enfoque es biográfico y lo firma Sergio Marchi, con una extensión de 608 páginas que permite un recorrido amplio.",
+      "texto": "Algún tiempo atrás. La vida de Gustavo Cerati / Some Time Ago. The Life of Gusta vo Cerati: La vida de Gustavo Cerati/ the Life of Gustavo Cerati anuncia una vida como objeto central. El título combina castellano e inglés en esa presentación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato manejable para un libro de 608 páginas que se lee en casa o se transporta en una bolsa. Al no figurar Kindle entre los formatos disponibles, la lectura es en el ejemplar impreso de Grijalbo.",
+      "texto": "Grijalbo lo publicó el 2024-04-23 en tapa blanda, con 608 páginas en castellano. Es el único formato disponible para esta biografía de Sergio Marchi sobre Gustavo Cerati. La decisión, por tanto, no es entre soportes, sino asumir ese volumen impreso de 608 páginas.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antoni Gaudí, vida y obra (Biografía) también recorre una vida y una obra en formato biográfico. Algún tiempo atrás se ocupa de Gustavo Cerati; Antoni Gaudí, vida y obra (Biografía) se ocupa de Antoni Gaudí.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387833732"
       ]
     }
   ],

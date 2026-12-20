@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensada para el público juvenil que busca historias centradas en vínculos cercanos, Diana, la promesa de quererse. Amistad en curso reúne 160 páginas de extensión breve. Cristina Prieto Solano firma un título que encaja menos con quienes prefieren sagas extensas o ensayos especializados.",
+      "texto": "Diana protagoniza una historia juvenil de amistad y romance firmada por Cristina Prieto Solano. Sus 160 páginas sitúan la lectura en una extensión breve dentro de Amistad en curso.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible únicamente en tapa blanda, este volumen de 160 páginas resulta ligero para llevar en mochila o bolso a diario. Quien busque lectura en pantalla o escucha en audio no encontrará alternativas digitales en esta ficha.",
+      "texto": "Santillana Educación publica esta entrega en tapa blanda, con 160 páginas. No figura otra opción entre los formatos disponibles para Diana, la promesa de quererse. Amistad en curso.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Noa, popular a cualquier precio. Amistad en curso comparte serie y pone a Noa en el centro, mientras Diana encabeza esta entrega. Sin reglas (Game On 1) (Ficción juvenil), también de Cristina Prieto Solano, cambia la amistad en curso por partidos que se ganan.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788427258808",
+        "isbn-9788491226277"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d68a310758ca4965",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

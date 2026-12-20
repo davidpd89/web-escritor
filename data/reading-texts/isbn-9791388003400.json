@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Taxi! Historias desde el asiento trasero, de Aimée de Jongh, encaja con quien disfruta del cómic y novela gráfica y del ensayo con base visual. Con 98 páginas en tapa blanda, no encaja con quien busca un ensayo largo solo textual o un manual de referencia.",
+      "texto": "Aimée de Jongh reúne Historias desde el asiento trasero bajo el título ¡Taxi!. Quien busque cómic construido desde ese punto de vista encuentra aquí su planteamiento.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¡Taxi! Historias desde el asiento trasero está en Tapa blanda, con 98 páginas que facilitan la lectura de viñetas y el transporte. La edición de Elephant Books en ese formato permite abrirlo plano y conservarlo sin depender de dispositivos.",
+      "texto": "98 páginas en tapa blanda componen ¡Taxi! Historias desde el asiento trasero. Elephant Books limita los formatos disponibles a esa tapa blanda en castellano. Aimée de Jongh firma la edición fechada el 2026-10-22.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de la fuerza sobrehumana, de Alison Bechdel, comparte el terreno del cómic de autor. Alison Bechdel titula desde la fuerza sobrehumana; Aimée de Jongh sitúa sus historias en el asiento trasero de un taxi.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418052125"
       ]
     }
   ],

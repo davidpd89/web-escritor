@@ -4,36 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que leen cómic romántico con protagonistas adultas y ambiente de bar de copas. No encaja con quien busque una historia infantil o un relato romántico sin encuentros de una sola noche en su planteamiento.",
+      "texto": "Lectores de manga romántico con ambientación nocturna encuentran en Tu Lado Oculto 02: 02 la continuación de Misa, anfitriona de un bar de copas. Flowerchild sitúa el cruce de la protagonista con un local lésbico de encuentros de una sola noche. Sus 200 páginas mantienen un desarrollo ágil propio de entrega seriada.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Tu Lado Oculto 02: 02, de Flowerchild, propone una lectura en cómic centrada en Misa, anfitriona de un bar de copas. El título lo identifica como el n.º 02, así que la historia continúa una serie ya iniciada.",
+      "texto": "El cruce entre vida nocturna y vínculo afectivo define la propuesta de Flowerchild en este segundo volumen. La historia gira en torno a la doble presencia de Misa entre su trabajo como anfitriona y las visitas a un local de encuentros puntuales. Combina la cadencia visual del cómic con un conflicto romántico urbano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda, con 200 páginas, se maneja con comodidad para leer una entrega de cómic de una sentada. Al ser la única presentación disponible, la elección se centra en ese formato y no en comparar con otras ediciones.",
+      "texto": "Doscientas páginas en tapa blanda identifican la edición de Editorial Ivrea en castellano para Tu Lado Oculto 02: 02. El registro corresponde a la publicación de 2026-11-02 sin alternativas en tapa dura, Kindle ni audiolibro. La encuadernación flexible acompaña el formato habitual de tomo seriado.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La luna en una noche de lluvia 8 (Yuri), este tomo parte de un entorno de bar de copas y encuentros nocturnos de Misa en lugar de una relación centrada en el ámbito escolar. Con Mis 100 novias que me quieren mogollon mogollon 16 difiere en tono, ya que Flowerchild no plantea una comedia de bachillerato con cien confesiones.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419686220",
+        "isbn-9791388487880"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ac9021260df4fd92",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

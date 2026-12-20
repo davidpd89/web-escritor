@@ -4,19 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es un libro de poesía breve, de 56 páginas, para lectores adultos que aceptan textos cortos y relecturas. Quien busque una novela o un argumento continuado no lo encontrará en este formato.",
+      "texto": "Marta Boronat Redondo presenta Infundio (cuentos del Coco) como poesía en solo 56 páginas. La referencia al Coco en el subtítulo aporta el motivo infantil del título a un libro breve.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 56 páginas se leen de una sentada y se prestan a volver sobre los poemas. En Kindle cabe en el móvil para leer un texto suelto en cualquier momento.",
+      "texto": "Infundio (cuentos del Coco), de Marta Boronat Redondo, puede leerse en tapa blanda de 56 páginas o en Kindle. La Bella Varsovia lo publicó en castellano el 2025-10-01, así que la versión digital acompaña a un volumen impreso muy breve de poesía.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amarilla, de Marta Sanz, comparte un título de una palabra y el nombre Marta en la autoría, pero no lleva subtítulo con el Coco. Balada de los esqueletos, de Allen Ginsberg, nombra esqueletos y una balada frente a los cuentos del Coco.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433947727",
+        "isbn-9788433929464"
       ]
     }
   ],

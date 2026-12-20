@@ -1,32 +1,39 @@
 {
   "id": "isbn-9798295897450",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores hispanohablantes interesados en formarse en el ámbito del control del tráfico aéreo mediante un manual bilingüe. Su especialización responde a necesidades de aprendizaje técnico, frente a quienes buscan relatos de aviación o lecturas recreativas sobre aeronaves.",
+      "texto": "El control del tráfico aéreo es la especialidad de Controlador Aéreo / Air Traffic Controller: Manual bilingüe para hispanohablantes, de Facundo Conforti. La obra está orientada al estudio de esta actividad aeronáutica mediante una presentación bilingüe. Su título incorpora las denominaciones española e inglesa de la profesión.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El manual se presenta en tapa blanda y tiene 182 páginas. La edición física permite trabajar con anotaciones, marcar pasajes relacionados con el aprendizaje bilingüe y recuperar contenidos durante las sesiones de estudio.",
+      "texto": "Las 182 páginas de Controlador Aéreo / Air Traffic Controller: Manual bilingüe para hispanohablantes se presentan en tapa blanda. Aviation Bookstore LLC publica esta edición de Facundo Conforti en castellano, con fecha 2026-06-08. El volumen lleva el ISBN 9798295897450.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "edicion",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Meteorología para Pilotos / Weather for pilots: Manual bilingüe para hispanohablantes comparte con este libro la autoría de Facundo Conforti y el enfoque formativo bilingüe aplicado a la aviación. La diferencia reside en la especialización: meteorología orientada a pilotos frente al estudio del control del tráfico aéreo.",
+      "texto": "Meteorología para Pilotos / Weather for pilots: Manual bilingüe para hispanohablantes, de Facundo Conforti, comparte con Controlador Aéreo / Air Traffic Controller: Manual bilingüe para hispanohablantes la formación aeronáutica y el enfoque bilingüe para hispanohablantes. La diferencia está en la especialidad: el primero trata la meteorología para pilotos y el segundo se centra en el control del tráfico aéreo.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9798295848094"
@@ -35,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41e22d9369e5c935",
-  "origen": "chatgpt-web"
+  "fuente_hash": "610f7fc40781296f",
+  "origen": "copilot-web"
 }

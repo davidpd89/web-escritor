@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788411024686",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes de telecomunicaciones que buscan base sobre transmisores y receptores, por su inclusión en ciencia como Manuales y formación. No encaja con quien busca divulgación general, porque Transmisores y receptores de telecomunicaciones de José Rafael Fermin Sánchez, Patricia Soledad Morantes Ventura, Rónald Sael Rivas Suárez es un texto formativo de 144 páginas.",
+      "texto": "Los transmisores y receptores de telecomunicaciones constituyen la materia de estudio de este manual. José Rafael Fermin Sánchez, Patricia Soledad Morantes Ventura y Rónald Sael Rivas Suárez firman una obra dirigida a lectores adultos interesados en la formación técnica sobre equipos de transmisión y recepción de señales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa dura, con 144 páginas en edición de Fundación Universitaria Iberoamericana. La tapa dura resiste mejor el uso en aula y biblioteca, y el volumen compacto se consulta sin peso extra.",
+      "texto": "Transmisores y receptores de telecomunicaciones se publica en tapa dura, con 144 páginas. Fundación Universitaria Iberoamericana presenta esta edición en castellano, identificada con el ISBN 9788411024686, dedicada a los sistemas de transmisión y recepción.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estadística I comparte con Transmisores y receptores de telecomunicaciones su orientación hacia el aprendizaje de materias técnicas y científicas. Silvia Fajardo Sebastián, Jorge Crespo Álvarez y Mónica Lizbeth Bautista Rodríguez centran su obra en estadística, mientras el manual de José Rafael Fermin Sánchez, Patricia Soledad Morantes Ventura y Rónald Sael Rivas Suárez se ocupa de equipos de telecomunicaciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788411024808"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84deab3060beac10",
-  "origen": "meta-web"
+  "fuente_hash": "b89a59e36a420cf0",
+  "origen": "copilot-web"
 }

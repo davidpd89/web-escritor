@@ -1,30 +1,52 @@
 {
   "id": "isbn-9781915725233",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la vacuidad, la interdependencia, Mahamudra y Dzogchen, temas nombrados en el título de Ringu Tulku. Con 80 páginas, no es la opción para quien busque una novela o una exposición extensa.",
+      "texto": "Como sueños y nubes se dirige a quien estudia vacuidad e interdependencia con Ringu Tulku. Mahamudra & Dzogchen y la Colección la Sabiduría del Corazón acotan ese interés en solo 80 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Vacuidad e interdependencia aparecen unidas a Mahamudra & Dzogchen en el subtítulo de Como sueños y nubes. Ringu Tulku lo sitúa en la Colección la Sabiduría del Corazón, publicada por Bodhicharya Publications CIC.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Como sueños y nubes: Vacuidad e interdependencia, Mahamudra & Dzogchen (Colección la Sabiduría del Corazón) queda en un cuaderno de 80 páginas de Ringu Tulku, cómodo para anotar al margen y volver a un pasaje concreto. En Kindle se lee en pantalla y se lleva junto a otros títulos sin añadir peso, aunque las anotaciones dependen del dispositivo. Para regalar o prestar, el papel resulta más directo; para leer en trayectos, la versión digital evita cargar el ejemplar.",
+      "texto": "Kindle y tapa blanda son los dos formatos de Como sueños y nubes de Ringu Tulku. La versión impresa de Bodhicharya Publications CIC tiene 80 páginas y fecha 2024-03-14.",
       "evidencias": [
+        "formatos_disponibles",
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apariencia y vacuidad: 09 (Biblioteca de Sabiduría y Compasión) también pone la vacuidad en el centro. Como sueños y nubes añade interdependencia, Mahamudra y Dzogchen, con firma de Ringu Tulku.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788495094995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4193846cc6e74ee2",
+  "fuente_hash": "bcb9601bc6672800",
   "origen": "meta-web"
 }

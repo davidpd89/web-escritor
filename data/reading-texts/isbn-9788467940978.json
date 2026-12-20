@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic y humor que quieren un volumen integral y no un tomo suelto y breve. Sus 404 páginas, con Alan Martin entre los autores, piden varias sesiones y sitio en la estantería. Lo aleja de quien busca una lectura de una tarde, un álbum infantil o una novela solo con texto.",
+      "texto": "El Integral De Lo aún más nuevo de Tank Girl reúne una propuesta de lectura gráfica centrada en Tank Girl. Su condición de integral y sus 404 páginas lo distinguen de una entrega breve; Alan Martin, Rufus Dayglo, Christian Krank y Sofie Dodgson figuran como autores.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ayuda a sostener y conservar un tomo integral de 404 páginas que se abre y se cierra muchas veces. Es el único formato indicado, así que la lectura es en papel y conviene leerlo en mesa o en sillón. No consta una opción digital para llevarlo ligero en trayectos.",
+      "texto": "Las 404 páginas de El Integral De Lo aún más nuevo de Tank Girl se presentan en un volumen de tapa dura. Norma Editorial publicó esta edición en castellano el 11 de diciembre de 2020, bajo el ISBN 9788467940978.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La mazmorra. Integral 7 y El Integral De Lo aún más nuevo de Tank Girl comparten su presentación como integrales de cómic. La diferencia más clara está en las obras que reúnen: La mazmorra en el primer caso y Tank Girl en el segundo, cuyo volumen alcanza las 404 páginas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467979145"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "112d4370da1d2c9e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

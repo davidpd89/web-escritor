@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791387873103",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de los periplos por el Mediterráneo y de recorrer islas como Ústica o San Pietro con calma. No encaja con quien busque una guía práctica de viaje ni con quien prefiera una narración de ficción.",
+      "texto": "Lucio Bellomo recorre un periplo mediterráneo desde Ústica hasta San Pietro en 33 islas. Quien busca un relato de viaje centrado en islas encuentra ese itinerario como hilo conductor.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "33 islas: Un periplo mediterráneo. De Ústica a San Pietro., de Lucio Bellomo, solo está disponible en tapa blanda, un formato que se lleva bien en la mochila durante un viaje. Sus 432 páginas piden leer por tramos, de isla en isla, y permiten marcar el punto donde se quedó la lectura.",
+      "texto": "Editorial Almayer reúne 33 islas: Un periplo mediterráneo. De Ústica a San Pietro. en un solo volumen de 432 páginas en tapa blanda. Lucio Bellomo firma esta edición en castellano, fechada el 2026-09-22, sin otra opción entre los formatos citados.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "33 islas: Un periplo mediterráneo. De Marettimo a Venecia., también de Lucio Bellomo, continúa el mismo recorrido insular con otro tramo. Este volumen va de Ústica a San Pietro, de modo que cambia el tramo mediterráneo narrado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387873127"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f7146f5ebf57319",
+  "fuente_hash": "af3ed6815e9a64dd",
   "origen": "meta-web"
 }

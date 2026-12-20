@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "John Milton reúne en Poesía lírica: 1304 una propuesta centrada en el verso para lectores habituados a la lírica. Quien prefiera trama narrativa o prosa expositiva encontrará un registro muy distinto. Sus 160 páginas permiten lecturas breves y relecturas espaciadas.",
+      "texto": "John Milton firma Poesía lírica: 1304 en Visor Libros, con el número 1304 incorporado al título. La editorial lo incluye en poesía, y la precisión lírica delimita el tipo de poesía anunciado.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda define la edición de Poesía lírica: 1304 en Visor Libros. Las 160 páginas hacen que el ejemplar sea ligero para llevar encima o regalar en formato físico, sin edición Kindle ni audiolibro.",
+      "texto": "Visor Libros edita a John Milton en castellano el 29 de abril de 2026, en tapa blanda de 160 páginas, ISBN 9791387745349. Poesía lírica: 1304 registra únicamente tapa blanda. El volumen 1304 se ofrece, según ese registro, en ese impreso de 160 páginas.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "isbn13",
+        "titulo",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mares y halagos: Variaciones poéticas: 1301, de Carmen Verde Arocha, comparte numeración cercana, 1301 frente a 1304. Poesía lírica: 1304 se distingue por la autoría de John Milton.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387745318"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ec4546401d2bdc48",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -1,27 +1,42 @@
 {
   "id": "isbn-9788487673894",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a profesionales de la odontología y estudiantes interesados en los retratamientos implantológicos y la reversibilidad de las intervenciones clínicas. Su enfoque especializado responde a necesidades de formación sanitaria, más que a las de pacientes que buscan una explicación introductoria sobre los implantes dentales.",
+      "texto": "Implantología y práctica clínica reversible definen Retratamientos en implantología: Fundamentos de una práctica clínica reversible, de Eduardo Anitua Aldecoa. Su lector es profesional o en formación clínica, por el vocabulario técnico del título.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 346 páginas de contenido especializado en implantología. La rigidez de las cubiertas aporta protección frente al desgaste asociado a las consultas frecuentes, una característica útil para conservar el volumen en una biblioteca profesional o en un espacio de estudio.",
+      "texto": "Team Work Media España S.l. edita Retratamientos en implantología: Fundamentos de una práctica clínica reversible en tapa dura, con 346 páginas en castellano. Eduardo Anitua Aldecoa firma el volumen clínico, publicado el 2026-11-02. La presentación recogida es únicamente esa tapa dura.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatomía de la Mano: Fundamentos anatómicos para la práctica clínica comparte la referencia a la práctica clínica. Retratamientos en implantología: Fundamentos de una práctica clínica reversible se limita a los retratamientos en implantología.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788417309329"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce88482b756faff0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b77aef4c2cfd563a",
+  "origen": "meta-web"
 }

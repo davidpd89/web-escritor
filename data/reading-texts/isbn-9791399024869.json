@@ -1,31 +1,44 @@
 {
   "id": "isbn-9791399024869",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El grabado es el elemento que identifica Bullerengue, grabados, de Antonio Santos. Con 50 páginas y una clasificación vinculada al arte, encaja con lectores interesados en esta disciplina visual y en publicaciones de extensión breve; no responde a la búsqueda de una novela extensa ni de un manual general sobre todas las técnicas artísticas.",
+      "texto": "Bullerengue, grabados presenta a Antonio Santos en un volumen breve de arte y diseño. Las 50 páginas y la mención expresa a los grabados lo dejan como pieza visual corta, no como ensayo extenso sobre arte.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bullerengue, grabados reúne 50 páginas en una edición de tapa blanda publicada por Graphica. Su extensión permite manejar el volumen como una publicación breve dedicada al grabado, tanto para una consulta puntual como para conservarlo junto a otros libros de arte.",
+      "texto": "Antonio Santos edita Bullerengue, grabados en tapa blanda con Graphica. El libro tiene 50 páginas en castellano y se ofrece en ese formato impreso.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "categorias"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algunos detalles del románico. Mirar viendo II, de Antonio García Omedes, comparte el interés por mirar formas artísticas. Bullerengue, grabados se diferencia porque Antonio Santos lo define por los grabados y suma 50 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788483216514"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9d8a4b3087a1e9d",
-  "origen": "copilot-web"
+  "fuente_hash": "7facc8df486a705a",
+  "origen": "meta-web"
 }

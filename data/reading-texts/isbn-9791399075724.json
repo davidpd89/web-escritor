@@ -4,21 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee ensayo, filosofía e historia y acepta un libro a dos manos de Ana Aranda Vasserot y Daniel Tubau. Son 304 páginas en castellano, para leer con calma y volver atrás. No encaja con quien busque ficción, un texto breve o una guía práctica inmediata.",
+      "texto": "Ana Aranda Vasserot y Daniel Tubau firman a cuatro manos Los días escritos en el cielo. Días y cielo orientan una lectura de pensamiento sobre el tiempo y lo que se escribe en el cielo.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Rosamerón lo ofrece en tapa blanda, práctica para subrayar, doblar una esquina y llevarlo en la mochila. Con 304 páginas, el peso es asumible para un ensayo que se consulta por partes. Si se prefiere leer en móvil, aquí no consta esa opción.",
+      "texto": "304 páginas en tapa blanda publica Editorial Rosamerón. No hay otro formato registrado para Los días escritos en el cielo.",
       "evidencias": [
+        "numero_paginas",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Auge y caída de imperios I: Consideraciones filosóficas (Pensamiento) anuncia imperios y filosofía en el título, mientras Los días escritos en el cielo une días y cielo. Ambas obras se acercan por el pensamiento, con objetos distintos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399179316"
       ]
     }
   ],

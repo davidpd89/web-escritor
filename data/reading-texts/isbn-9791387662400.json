@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectoras y lectores adultos interesados en el crecimiento personal desde la propuesta de Sonia Rico. No encaja con quien busca una novela o un manual técnico con ejercicios pautados.",
+      "texto": "Mi aguafiestas y yo (Crecimiento personal), de Sonia Rico, plantea el desarrollo personal a partir de una relación expresada en primera persona con un aguafiestas. El título introduce esa figura como elemento central de la reflexión. La obra pertenece a Crecimiento personal y se sitúa en el ámbito de la autoayuda.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,15 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 192 páginas se leen en sesiones cortas y se subrayan con facilidad. En Kindle se lleva entero en el móvil y en audiolibro se escucha mientras se camina o se conduce.",
+      "texto": "Urano publica Mi aguafiestas y yo (Crecimiento personal) en tapa blanda, con 192 páginas, y ofrece también Kindle y audiolibro. La edición impresa en castellano lleva el ISBN 9791387662400. Las opciones permiten acceder a la obra de Sonia Rico mediante texto impreso, formato electrónico o audio.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro que tu cerebro no quiere leer: Cómo reeducar el cerebro para ser más feliz y vivir con plenitud (Crecimiento personal), de David del Rosario, comparte con Mi aguafiestas y yo (Crecimiento personal) el interés por revisar aspectos de la experiencia personal. La diferencia está en el enfoque anunciado: David del Rosario se centra en reeducar el cerebro, mientras que Sonia Rico utiliza la figura del aguafiestas como eje de su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387662363"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "82532462c52508d2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corona de mentiras y ceniza encaja con quien busca fantasía en castellano y dispone de tiempo para una lectura larga. Sus 510 páginas piden constancia, así que no encaja con quien prefiera relatos breves o lecturas ligeras.",
+      "texto": "Corona, mentiras y ceniza anuncian la fantasía de David del Nacimiento Vallejo en Corona de mentiras y ceniza. Las 510 páginas marcan novela larga de fantasía, también clasificada junto a narrativa contemporánea en la ficha editorial.",
       "evidencias": [
         "titulo",
         "categorias",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Aliar 2015 Ediciones, publicada el 2026-08-06 en castellano. Sus 510 páginas la hacen una lectura para avanzar por tramos y subrayar en papel, más que un libro para llevar en un bolsillo. Quien quiera empezar la fantasía de David del Nacimiento Vallejo en este catálogo tiene ese formato como punto de partida.",
+      "texto": "510 páginas en tapa blanda, en castellano, componen Corona de mentiras y ceniza en Aliar 2015 Ediciones, S.l. David del Nacimiento Vallejo no tiene Kindle ni audiolibro en esta edición del 6 de agosto de 2026, así que la fantasía extensa se lee en papel.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
         "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo",
+        "edicion",
         "autores",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Memorias de una alquimista II: En el borde del tiempo, de Liseet Mata Martínez, también anuncia fantasía seriada. Corona de mentiras y ceniza no marca número en el título y se presenta en 510 páginas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388282447"
       ]
     }
   ],

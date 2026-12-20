@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jota, de Eliana Clara Argote Saavedra, encaja con lectores de narrativa contemporánea que buscan una novela en castellano. No encaja con quien busque un libro de relatos o un ensayo.",
+      "texto": "310 páginas de narrativa contemporánea firma Eliana Clara Argote Saavedra con un título de una palabra, Jota. Lulu.com lo publicó en castellano en 2023 como novela de extensión media. Quien busque narrativa actual sin serie ni subtítulo explicativo tiene esa propuesta desnuda desde la cubierta.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "categorias",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Jota, de Eliana Clara Argote Saavedra, solo está en tapa blanda, sin Kindle ni audiolibro en los formatos disponibles. La edición de Lulu.com tiene 310 páginas de narrativa contemporánea, así que conviene leerla en casa en sesiones continuadas y con marcapáginas. Por su extensión, es un volumen para avanzar capítulo a capítulo más que para una lectura de una sentada.",
+      "texto": "Jota llega en tapa blanda de Lulu.com, con 310 páginas en castellano. La edición de Eliana Clara Argote Saavedra es de 2023 y se limita a ese impreso. No hay Kindle ni audiolibro para alternar la lectura de esta narrativa contemporánea.",
       "evidencias": [
         "titulo",
-        "autores",
+        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cadaunadas (Narrativa), de José Antonio Pastor Sáez, también presenta un título de una palabra frente a Jota. Barrio Venecia: Casi una historia obrera (Episodios Nacionales), de Alberto Santamaría, se diferencia porque anuncia barrio e historia obrera en el propio título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788483812839",
+        "isbn-9788412942286"
       ]
     }
   ],

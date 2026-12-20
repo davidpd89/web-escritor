@@ -4,23 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que disfrutan de las historias románticas contadas mediante viñetas. El título lo identifica como el n.º 12, una circunstancia que interesa especialmente a quienes siguen colecciones numeradas y menos a quienes prefieren obras independientes.",
+      "texto": "Hitorijime My Hero 12, de Memeco Arii, es un manga romántico cuyo título lo identifica como el n.º 12. Su combinación de romance y cómic lo sitúa entre las lecturas centradas en relaciones sentimentales desarrolladas mediante narrativa gráfica.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite incorporar este volumen de 200 páginas a una colección física. Su extensión facilita transportarlo y leerlo en distintos momentos del día sin cargar con varios tomos.",
+      "texto": "Hitorijime My Hero 12 se presenta en tapa blanda, con 200 páginas en castellano. Editorial Ivrea publica esta edición de Memeco Arii con el ISBN 9791388450907, correspondiente al 22 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mis 100 novias que me quieren mogollon mogollon 16, de Rikito Nakamura y Yukiko Nozawa, comparte con Hitorijime My Hero 12 el romance desarrollado en formato manga. La primera parte de la situación de Rentaro Aijo, rechazado por las 100 chicas a las que se declaró; la obra de Memeco Arii se identifica como el volumen 12 de otra serie romántica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388487880"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f9516aed79dbf5f6",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

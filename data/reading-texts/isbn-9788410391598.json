@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance que quieran 384 páginas de Ashley Poston en castellano. Quien busque fantasía como elemento central puede encontrar aquí una clasificación más centrada en el romance.",
+      "texto": "El jardín de algún día deja su jardín para algún día en el título de Ashley Poston, con 384 páginas. Titania lo clasifica en romance y fecha la publicación el 2026-08-25. Está en castellano y supera en extensión a A siete años de ti en páginas recogidas aquí.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda en la edición de Titania, sin opción en pantalla entre los formatos citados. Sus 384 páginas piden hueco en la bolsa y se leen mejor apoyado en casa o en un trayecto largo que de pie. Como regalo funciona como ejemplar físico, aunque la cubierta flexible se marca antes que una rígida.",
+      "texto": "Titania presenta El jardín de algún día, de Ashley Poston, en tapa blanda de 384 páginas. La fecha recogida es 2026-08-25 y el texto está en castellano, dentro de romance según la clasificación editorial. No figura Kindle ni audiolibro entre los formatos disponibles, así que la lectura queda en ese volumen impreso extenso.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A siete años de ti, de Ashley Poston, mide siete años frente al algún día de El jardín de algún día. El sonido del amor (Titania fresh), de Ashley Poston, desplaza el jardín al sonido del amor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410391154",
+        "isbn-9788410391246"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c9c6337de85be5c1",
+  "fuente_hash": "ea79ea40b253ae2e",
   "origen": "meta-web"
 }

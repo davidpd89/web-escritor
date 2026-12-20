@@ -1,26 +1,44 @@
 {
   "id": "isbn-9788433877123",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la conservación y en la superficie pictórica desde el arte. Quien busque una lectura general de divulgación puede encontrarlo demasiado especializado.",
+      "texto": "Carlos Bayod Lucini aborda el relieve de la pintura desde la conservación, según el subtítulo de El Relieve de la pintura. Sus 400 páginas y la serie Arte y Arqueología apuntan a un uso especializado.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 400 páginas forman un volumen de consulta para trabajar sobre una mesa. Es el formato disponible para quien necesita volver a pasajes concretos durante el estudio.",
+      "texto": "El Relieve de la pintura: una nueva aproximación a la superficie pictórica desde la conservación (Arte y Arqueología), de Carlos Bayod Lucini, corresponde al ISBN 9788433877123. Editorial Universidad de Granada lo publicó el 2025-07-23 en tapa blanda, con 400 páginas en castellano. Para un estudio de esa extensión no hay Kindle, audiolibro ni tapa dura entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "isbn13",
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vidrieras históricas: estudio, catalogación y conservación comparte el interés por la conservación, pero se centra en vidrieras históricas. El Relieve de la pintura se concentra en la superficie pictórica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433876171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a5c7e8ebc8b7103",
+  "fuente_hash": "c98572009ff7c6f4",
   "origen": "meta-web"
 }

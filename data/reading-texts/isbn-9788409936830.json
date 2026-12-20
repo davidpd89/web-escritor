@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para familias que buscan un cuento corto para la hora de dormir. La princesa traviesa y el hada de los sueños: Un cuento para ayudar a los niños a dormir en sus camas, de Sra. Catalina Carrasco Álvarez-Ossorio, con 44 páginas de fantasía e infantil, trabaja el hábito de dormir en la cama; no encaja si se quiere novela juvenil larga o manual.",
+      "texto": "Dormir en su propia cama es el asunto central para niños que escuchan cuentos antes de acostarse. Sra. Catalina Carrasco Álvarez-Ossorio pone a una princesa traviesa junto al hada de los sueños en una historia breve de fantasía.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda. Con 44 páginas, la tapa blanda se lee en voz alta y se deja en la mesilla; es la edición de Agencia del Isbn de España de 2026-11-09.",
+      "texto": "44 páginas en tapa blanda componen la edición de Agencia del Isbn de España de La princesa traviesa y el hada de los sueños, en castellano. Sra. Catalina Carrasco Álvarez-Ossorio no tiene aquí alternativa en tapa dura, Kindle o audiolibro, así que la elección se reduce a ese cuento impreso breve.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion"
+        "titulo",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rosa, la dragona Ramona y el gato Rosalino: Un cuento para dormir de Rosa y Rosalino: 11 comparte el cuento para dormir, con Rosa y Rosalino como protagonistas nombrados. Aquí el conflicto gira en torno a la princesa traviesa y el hada de los sueños, mientras aquel título se apoya en una dragona y un gato.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399320022"
       ]
     }
   ],

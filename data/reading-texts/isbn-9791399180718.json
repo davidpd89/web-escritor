@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que disfrutan de las aventuras en un marco del pasado. Quien busque historia ensayística o una trama ambientada en el presente encontrará otro tipo de libro en Confianza Agustina, de José Ignacio Díaz Lucas.",
+      "texto": "José Ignacio Díaz Lucas firma Confianza Agustina, una novela de 376 páginas situada entre la novela histórica y las aventuras. Quien busca ficción de época con recorrido aventurero tiene aquí ese cruce concreto, sin que el título anuncie una serie.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en edición de Editorial Fanes. Con 376 páginas, ese formato se presta a la lectura continuada de una novela histórica larga y a guardarla en la estantería.",
+      "texto": "Editorial Fanes publica Confianza Agustina en tapa blanda, con 376 páginas en castellano. No consta otra encuadernación ni edición digital entre los formatos disponibles para este ISBN.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desterrados de castilla: Aventura, traición y venganza en las Indias, de Antonio Ortega Castro, comparte con Confianza Agustina el eje de aventura histórica. La diferencia visible está en el escenario que anuncia aquel título, las Indias, frente al nombre propio Agustina que centra este.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410907478"
       ]
     }
   ],

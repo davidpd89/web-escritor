@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y busca Movimiento Abrazo Trigo: 13 (Lengua de agua) de Susana Obrero en edición de Eolas Ediciones. No encaja con quien espera novela o manual extenso, porque son 64 páginas incluidas en poesía.",
+      "texto": "Susana Obrero firma Movimiento Abrazo Trigo: 13 (Lengua de agua), un poemario breve identificado con el número 13 dentro de Lengua de agua. Quien sigue esa colección puede situarlo por esa numeración antes que por una trama o unos personajes.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda, con 64 páginas que se leen en una sentada y se regalan con facilidad. Al ser de Eolas Ediciones en tapa blanda, es cómodo para llevar y releer sin depender de pantalla.",
+      "texto": "Eolas Ediciones lo publica en tapa blanda con 64 páginas. No figura otra encuadernación ni versión en Kindle o audiolibro entre los formatos disponibles para esta edición en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Traje de Aire: 12 (Lengua de agua), de Samuel Bossini, es la comparación más cercana por compartir colección y numeración inmediata, 12 frente a 13. La diferencia visible está en la autoría y en el título, Movimiento Abrazo Trigo frente a Traje de Aire.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387753979"
       ]
     }
   ],

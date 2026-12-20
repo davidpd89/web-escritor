@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para niños que disfrutan buscando elementos escondidos, recordando detalles y resolviendo retos de observación. Requiere una participación más activa que un cuento convencional, pues seguir la historia implica también prestar atención a los objetos y personajes.",
+      "texto": "Lucas busca a su amor página a página mientras el lector observa detalles, busca un pajarito y memoriza unas gafas. Mia Cassany convierte Mogollón en retos de observación, no solo en la aventura de Lucas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 44 páginas durante las sucesivas búsquedas y revisiones de detalles. El formato impreso permite mantener una página abierta mientras varios lectores intentan localizar los elementos propuestos.",
+      "texto": "Mosquito Books Barcelona lo edita en tapa dura con 44 páginas, en castellano. Es el único formato disponible de Mogollón (Nuevo): Retos para hacer explotar tu cabeza. Su ISBN es 9788410417526.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "titulo",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Dónde está Matilda?: Un libro de busca y encuentra comparte el juego de buscar en la página. Mogollón añade la historia de Lucas buscando a su amor y retos de memoria como las gafas y el pajarito.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388277719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2f118758650eee9a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

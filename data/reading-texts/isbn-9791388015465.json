@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca romance con toque de fantasía ambientado en librerías y historias perdidas. La Librería de las historias perdidas (GRANDES EMOCIONES), de So Seo-rim, encaja con lectoras de romantasy. No es para quien evita elementos fantásticos o quiere thriller puro.",
+      "texto": "La Librería de las historias perdidas (GRANDES EMOCIONES), de So Seo-rim, combina elementos de fantasía y romance. La librería y las historias perdidas constituyen las referencias centrales de su título, mientras que su clasificación incluye romantasy. Esta combinación interesa a lectores que buscan ficción romántica con componentes fantásticos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, con 256 páginas que resisten relectura y quedan bien como regalo. La edición de Newton Compton Editores en tapa dura facilita tenerlo a mano en estantería y abrirlo sin que se cierre.",
+      "texto": "La Librería de las historias perdidas (GRANDES EMOCIONES) cuenta con 256 páginas en tapa dura. Newton Compton Editores publica esta edición en castellano, fechada el 31 de agosto de 2026. El volumen pertenece a GRANDES EMOCIONES y lleva el ISBN 9791388015465.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De traiciones y té, de Rebecca Thorne, comparte con La Librería de las historias perdidas (GRANDES EMOCIONES) su vinculación con la ficción fantástica y romántica. La diferencia temática aparece en los títulos: el primero destaca las traiciones y el té, mientras que el segundo sitúa una librería y las historias perdidas como referencias centrales de su propuesta.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387749170"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3f5277ef6efaee8e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

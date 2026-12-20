@@ -1,40 +1,45 @@
 {
   "id": "isbn-9798218110048",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en religión y espiritualidad y en una propuesta breve de Neil Kennedy. Quien busque ficción o un ensayo de otro tema encontrará menos afinidad.",
+      "texto": "96 páginas dedica Neil Kennedy a Varóncincoestrellas, texto de religión y espiritualidad publicado en 2022 por Fivestarman. El varón del título marca el destinatario del planteamiento. Es una lectura corta dentro de ese ámbito, no un tratado extenso.",
       "evidencias": [
+        "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 96 páginas de Varóncincoestrellas forman un ejemplar corto para leer en papel, anotar al margen y releer pasajes concretos de religión y espiritualidad. En Kindle se lleva en el móvil y se retoma en cualquier momento, útil si se prefiere no cargar un libro físico aunque sea breve.",
+      "texto": "Varóncincoestrellas se ofrece en tapa blanda y en Kindle desde Fivestarman. El impreso de Neil Kennedy tiene 96 páginas, así que ambas opciones corresponden a un texto breve. No consta tapa dura ni audiolibro.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con 2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah, por compartir el ámbito religioso. Se diferencia por la autoría de Neil Kennedy y por un título centrado en la figura del varón.",
+      "texto": "2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah, comparte el terreno religioso con Varóncincoestrellas. A la mesa con Jesús | Softcover | At the Table with Jesus: 66 días para acercarte a Cristo y fortalecer tu fe plantea en cambio un recorrido de 66 días.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788413686349"
+        "isbn-9788413686349",
+        "isbn-9780829771541"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d33f3f965ddd515d",
+  "fuente_hash": "101f9207e2a28643",
   "origen": "meta-web"
 }

@@ -1,29 +1,45 @@
 {
   "id": "isbn-9788409930319",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere empezar en inteligencia artificial sin programar y busca una guía práctica para aprender, crear y automatizar, como indica el título completo de Jean Pierre Nono. Su extensión de 554 páginas apunta a consulta pausada, no a lectura rápida; no encaja con quien busca código o teoría académica.",
+      "texto": "Sin programar, este manual de Jean Pierre Nono orienta a quienes buscan crear, automatizar y generar oportunidades con inteligencia artificial. Hospitalidad Ediciones lo publica en castellano con 554 páginas orientadas a un aprendizaje aplicado.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 554 páginas permiten tener el manual a mano para prácticas; en Kindle se lleva entero en el móvil y permite búsquedas rápidas del contenido.",
+      "texto": "Con 554 páginas en castellano, la edición impresa de Hospitality Ediciones llega en tapa blanda y el catálogo también contempla Kindle. El formato en papel fija la paginación de la obra, mientras que el soporte digital ofrece alternativa de lectura electrónica.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a IA práctica para crear ingresos: Cómo convertir la inteligencia artificial en tiempo, productividad y nuevas fuentes de ingresos sin ser programador, de S.L. Alesia Ventures, este título comparte el enfoque sin programación pero abarca creación, automatización y oportunidades en 554 páginas. También se aparta de Diseño asistido por IA: Guía práctica de inteligencia artificial para creativos (TÍTULOS ESPECIALES), de Anna María López López, centrado en perfiles creativos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399316704",
+        "isbn-9788441552890"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f635bef2d104fab6",
-  "origen": "meta-web"
+  "fuente_hash": "2c83cb4ed5f9397a",
+  "origen": "gemini-web"
 }

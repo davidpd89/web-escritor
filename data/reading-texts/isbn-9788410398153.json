@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "María Lavezzi plantea en un álbum ilustrado la búsqueda de un novio para una abuela, tema familiar para lectura infantil compartida. Quien quiera preguntas y curiosidades sueltas preferirá un libro de datos.",
+      "texto": "María Lavezzi anuncia en el título a una abuela y a un novio para ella, dentro de ALBUMES ILUSTRADOS. Apila Ediciones lo incluye en infantil con 40 páginas en castellano, fechado el 1 de marzo de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "María Lavezzi firma Un novio para mi abuela (ALBUMES ILUSTRADOS) en 40 páginas con tapa dura de Apila Ediciones. Ese formato soporta que el álbum pase de un adulto a manos infantiles, se deje abierto sobre una mesa y se relea sin doblarse con facilidad. La extensión corta permite terminarlo de una vez y repetir las páginas que más conversación generen sobre la abuela del título.",
+      "texto": "40 páginas en tapa dura forman la edición de Apila Ediciones. No figura Kindle ni tapa blanda entre los formatos disponibles.",
       "evidencias": [
-        "autores",
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mago (ALBUMES ILUSTRADOS), de Joaquín Camp, comparte colección de álbumes con este título de María Lavezzi. La diferencia está en la figura anunciada: un mago frente a la abuela y su novio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410398160"
       ]
     }
   ],

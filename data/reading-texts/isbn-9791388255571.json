@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con familias que quieren disfrutar juntas de la tecnología con 42 aventuras guiadas por Guille Lorbada y Rafa Llanes. No encaja con quien busque un manual técnico de IA para especialistas.",
+      "texto": "Las 42 aventuras tecnológicas de IA en familia. 42 aventuras tecnológicas para disfrutar en familia plantean una aproximación compartida a la inteligencia artificial. Guille Lorbada y Rafa Llanes firman esta propuesta de divulgación científica centrada en actividades familiares relacionadas con la tecnología.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, con 320 páginas y el sello de Exlibric. Las 42 aventuras tecnológicas de Guille Lorbada y Rafa Llanes permiten elegir una cada vez y seguirla en familia sin tener que leer el libro de principio a fin. El formato físico facilita dejarlo en casa, marcar la aventura en curso y retomarla en la siguiente sesión.",
+      "texto": "Exlibric reúne IA en familia. 42 aventuras tecnológicas para disfrutar en familia en un volumen de tapa blanda de 320 páginas. La publicación está fechada el 30 de abril de 2026, se presenta en castellano y lleva el ISBN 9791388255571.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ciencia 5.0: Ciencia exponencial en la era de la IA (Ciencia Hoy), de Jorge Bravo Abad, comparte con IA en familia. 42 aventuras tecnológicas para disfrutar en familia el interés por la inteligencia artificial. El primero sitúa la IA en el contexto de la ciencia exponencial, mientras que Guille Lorbada y Rafa Llanes organizan su propuesta alrededor de 42 aventuras tecnológicas familiares.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788436851502"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1a166818b766f9e5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

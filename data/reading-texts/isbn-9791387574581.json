@@ -4,33 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores que buscan historias optimistas sobre la amistad, la reinvención profesional y la recuperación de proyectos abandonados. Aunque incorpora una desaparición, su tratamiento emocional y esperanzador lo distancia del suspense criminal centrado en la amenaza o la violencia.",
+      "texto": "Kim Ho-Yeon vuelve a Daejeon y al videoclub Don Quijote, con Sol y Han-Bin buscando al señor Don desaparecido. Quien busque sueños, amistad y segundas oportunidades tiene ahí el núcleo.",
       "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El club de los soñadores combina narrativa reconfortante con una búsqueda personal que introduce una incógnita argumental. La nostalgia por un antiguo videoclub, las referencias a libros y películas y la reconstrucción de vínculos afectivos sostienen una historia sobre la posibilidad de empezar de nuevo.",
+      "texto": "Daejeon a comienzos de los años 2000 y quince años después articulan el regreso de Sol a su ciudad natal. El sótano intacto del videoclub Don Quijote da pie a un canal de YouTube sobre libros y películas.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Duomo Ediciones tiene 336 páginas y permite conservar un ejemplar físico para prestar o regalar. Kindle ofrece una alternativa para leer durante desplazamientos, ajustar la tipografía y retomar la historia desde distintos dispositivos compatibles.",
+      "texto": "Duomo Ediciones presenta El club de los soñadores, de Kim Ho-Yeon, en tapa blanda de 336 páginas y en Kindle. No consta audiolibro para la historia de Sol, Han-Bin y el videoclub Don Quijote en Daejeon. Su fecha editorial es 2026-06-22.",
       "evidencias": [
         "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Regreso a Trieste trata heridas de la guerra de los Balcanes y preguntas sobre lealtades y hogar. El club de los soñadores se mueve en cambio entre Daejeon, el videoclub Don Quijote y la búsqueda del señor Don.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388111075"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "73d7593e59fb8635",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

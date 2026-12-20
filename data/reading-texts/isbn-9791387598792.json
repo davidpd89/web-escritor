@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectoras juveniles interesadas en amor, amistad y confesiones, temas que el título de Astrid Millán pone en primer plano. No encaja con quien busque una novela con trama cerrada o un libro dirigido a adultos.",
+      "texto": "Astrid Millán reúne amor, amistad y confesiones en Entre nosotras, dentro de Lo más visto. Es una lectura juvenil de 192 páginas sobre esos tres ejes.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entre nosotras: Amor, amistad y confesiones (Lo más visto) solo está en tapa blanda, en la edición de Montena en castellano. Con 192 páginas, el libro de Astrid Millán se lleva en la mochila y se abre por cualquier parte para releer sobre amor, amistad y confesiones. En papel también se pueden marcar páginas y pasarlo a una amiga sin compartir una cuenta de lectura.",
+      "texto": "Montena lo publica solo en tapa blanda, con 192 páginas en castellano. No figura Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amigos mejores: Construye amistades sanas, suelta las que no lo son y cura las heridas del pasado (GROU) se concentra en la amistad, uno de los ejes de Astrid Millán. Cuídate para crecer: 100 herramientas psicológicas para desarrollar la autoestima que mereces (GROU) se ordena en herramientas para la autoestima.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419501820",
+        "isbn-9788410050044"
       ]
     }
   ],

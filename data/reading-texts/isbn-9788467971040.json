@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles de cómic y aventuras que siguen la serie Minecraft, de Kazuyoshi Seto. El título lo identifica como el n.º 07, por lo que conviene conocer los tomos anteriores. No encaja como primer contacto si se busca empezar la serie desde el principio.",
+      "texto": "Minecraft 07: 7, de Kazuyoshi Seto, se clasifica en infantil y juvenil y en cómic y novela gráfica. El título lo identifica como el n.º 7, dato clave para seguir la serie en orden.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,13 +13,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en la edición de Norma Editorial en castellano. Tiene 188 páginas, un tomo manejable para mochila y lectura en papel. Es el formato a elegir para coleccionarlo junto a otros tomos de la serie.",
+      "texto": "Kazuyoshi Seto aparece en Norma Editorial con 188 páginas en tapa blanda. Minecraft 07: 7 no figura en otros formatos disponibles, por lo que la edición es ese volumen impreso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "idioma",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Minecraft 09, de Kazuyoshi Seto, continúa la misma serie y menciona a Niko, sus amigos y el Dragón de Ender. Frente a Minecraft 07: 7, su numeración lo coloca más adelante en la secuencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467985375"
       ]
     }
   ],

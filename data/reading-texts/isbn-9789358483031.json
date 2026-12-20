@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a Hermann Hesse en una edición breve, de 90 páginas, dentro de la narrativa contemporánea. Quien busque una novela larga encontrará en Siddhartha (Spanish Edition) una extensión mucho menor.",
+      "texto": "Siddhartha, de Hermann Hesse, llega aquí en la edición de Pages Planet Publishing. Quien busca ese título sin indicación de colección en la cubierta tiene esta versión en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor un ejemplar corto de 90 páginas pensado para conservar o regalar. Al ser el único formato disponible, no hay opción en pantalla para esta edición concreta.",
+      "texto": "90 páginas suma la tapa dura de Pages Planet Publishing. Es el único formato disponible para este Siddhartha.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede contrastar con 25 últimos veranos (Memorias) porque aquel se presenta como memorias y este como obra de Hermann Hesse. También se diferencia de 4 Pecados capitales en la autoría, ya que aquel es de Manuel Amores Torrijos.",
+      "texto": "El arte de curar, de Alexios, aparece como título afín sin compartir autor con Hermann Hesse. The Old Man The Sea, de Ernest Hemingway, se presenta con título en inglés, frente al Siddhartha en castellano de Pages Planet Publishing.",
       "evidencias": [
         "autores",
+        "titulo",
+        "idioma",
+        "editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388136023",
-        "isbn-9791388477720"
+        "isbn-9788468598925",
+        "isbn-9789361901782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2591d8618eded24a",
+  "fuente_hash": "03a035bf608a2cdb",
   "origen": "meta-web"
 }

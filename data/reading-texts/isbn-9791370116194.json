@@ -1,28 +1,42 @@
 {
   "id": "isbn-9791370116194",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita resolver dudas sobre retribuciones no monetarias y su fiscalidad en el trabajo diario. Quien busque una visión general de impuestos personales encontrará un tema mucho más concreto, centrado en las rentas en especie.",
+      "texto": "Retribuciones no monetarias y sus implicaciones fiscales son el núcleo del manual de Departamento de Documentación Iberley. Aclara la fiscalidad de las rentas en especie, no la de una retribución dineraria.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Colex, con 182 páginas, pensada para consultar las claves de las retribuciones no monetarias junto a la nómina o el contrato. Al ser papel, permite subrayar cada tipo de renta en especie y dejar marcadores por supuesto. No es un volumen para leer de corrido en el móvil, sino para abrirlo cuando surge una retribución concreta.",
+      "texto": "182 páginas en castellano, fechadas el 1 de enero de 2025, tratan la fiscalidad de las retribuciones no monetarias. Colex y Departamento de Documentación Iberley limitan esa guía sobre rentas en especie a la tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "sinopsis_editorial",
+        "titulo",
+        "editorial",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fiscalidad de la cesión gratuita del uso de vehículos a socios, administradores y empleados. Paso a paso: Todas las claves sobre el tratamiento en ... que sea el concepto por el que se haga acota el tema al uso de vehículos por socios, administradores y empleados. Donar bienes y dinero: implicaciones fiscales para ambas partes. Paso a paso: Claves tributarias para donantes y donatarios: Tratamiento de las donaciones en el ISD y otros tributos se centra en donantes y donatarios y en el ISD.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370651848",
+        "isbn-9791370116620"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4fa9f98175294bc5",
+  "fuente_hash": "0676edb396450c01",
   "origen": "meta-web"
 }

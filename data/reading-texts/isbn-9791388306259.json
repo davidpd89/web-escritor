@@ -1,41 +1,53 @@
 {
   "id": "isbn-9791388306259",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dos casos clínicos se dirige a lectores adultos interesados en el psicoanálisis y en el estudio de los trastornos psicológicos a través de pacientes concretas. Su enfoque histórico y clínico se aleja de los manuales de autoayuda y de las guías prácticas de bienestar emocional.",
+      "texto": "Quienes estudian los orígenes clínicos del psicoanálisis disponen aquí de dos historiales fundacionales firmados por Sigmund Freud. Dos casos clínicos reúne los seguimientos de Catalina e Isabel de R. con un tratamiento narrativo propio de los primeros escritos del autor.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Dos casos clínicos reúne 104 páginas, una extensión manejable para consultar y releer los estudios en papel. La versión Kindle permite llevar ambos casos en un lector electrónico o en el móvil, con la comodidad de acceder al texto sin transportar el volumen físico.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La relación entre síntomas corporales, conflicto psíquico y violencia padecida por mujeres estructura el análisis de Dos casos clínicos. Nórdica Libros edita el volumen en castellano el 2026-09-14 con atención a la forma literaria de los historiales.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Entre Tapa blanda y Kindle, la edición impresa de Nórdica Libros fija el texto en 104 páginas. La versión digital prescinde del objeto físico de 104 páginas y mantiene el mismo contenido de Dos casos clínicos.",
+      "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Inhibición, síntoma y angustia (Bilingüe) comparte con Dos casos clínicos la autoría de Sigmund Freud y el interés por los procesos psicológicos. Mientras aquel texto examina la elaboración teórica de la angustia, Dos casos clínicos aborda el análisis de dos pacientes y sus trastornos. Ambos permiten acercarse al pensamiento freudiano desde perspectivas distintas.",
+      "texto": "Con Tres ensayos sobre la teoría sexual comparte el corpus teórico inicial de Sigmund Freud, aunque Dos casos clínicos privilegia el estudio de caso frente a la exposición doctrinal. A diferencia de Inhibición, síntoma y angustia (Bilingüe), no plantea una revisión metapsicológica tardía ni formato bilingüe.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791399280098",
         "isbn-9791399156607"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "545fc6addaa21045",
-  "origen": "chatgpt-web"
+  "fuente_hash": "37e40c2c6f4d072f",
+  "origen": "gemini-web"
 }

@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Vacío y Espesura, de Lucila Bodelón, un libro de 60 páginas encuadrado en arte y diseño por Non Finito Ediciones. No encaja con quien quiere novela larga o cómic narrativo, porque es una edición breve en tapa blanda.",
+      "texto": "Vacío y Espesura, de Lucila Bodelón, pertenece al ámbito del arte y el diseño. Su título contrapone el vacío y la espesura, dos conceptos que permiten identificar el planteamiento nominal de la obra. Non Finito Ediciones publica este volumen dentro de su catálogo artístico.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda con 60 páginas, formato que facilita hojearlo y transportarlo. Al ser una edición corta de Non Finito Ediciones, no hay versión en tapa dura, Kindle o audio en los formatos disponibles.",
+      "texto": "Vacío y Espesura reúne 60 páginas en tapa blanda. Non Finito Ediciones publica esta obra de Lucila Bodelón en castellano, con fecha editorial de 2026-09-30. El volumen corresponde al ISBN 9791399162042.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de obra comparte con Vacío y Espesura la autoría de Lucila Bodelón y su vinculación con el arte. La diferencia identificable está en el planteamiento de los títulos: Diario de obra remite a un registro del trabajo artístico, mientras que Vacío y Espesura contrapone conceptos espaciales. Ambas publicaciones pertenecen al catálogo de Non Finito Ediciones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399162059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1673defb34f1f794",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

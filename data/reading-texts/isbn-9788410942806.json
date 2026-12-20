@@ -4,34 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Historia y Divulgación científica una lectura sobre crímenes del pasado leídos con mirada forense. No encaja con quien espera una novela o unas memorias personales, porque Enigmas sangrientos de la arqueología: Un viaje forense por los crímenes que explican quiénes somos (HISTORIA) se presenta como ensayo histórico.",
+      "texto": "Pedro Pérez se dirige a quien busca crímenes explicados desde la arqueología. Su enfoque forense conecta esos casos con quiénes somos, según el subtítulo. El recorrido ocupa 360 páginas en HISTORIA.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda crímenes antiguos para explicar quiénes somos, desde la arqueología con enfoque forense. El título lo sitúa en HISTORIA y el texto editorial lo incluye en ensayo e historia, con 360 páginas de desarrollo.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Con 360 páginas, resulta manejable para subrayar y llevar, y mantiene el formato de La Esfera de los Libros de esta edición.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Enigmas sangrientos de la arqueología cruza delito, restos y lectura forense. La pregunta de fondo es qué explican esos crímenes sobre quiénes somos. La Esfera de los Libros lo sitúa en HISTORIA.",
       "evidencias": [
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La Esfera de los Libros edita Enigmas sangrientos de la arqueología en tapa blanda y Kindle. La versión impresa de Pedro Pérez suma 360 páginas dentro de HISTORIA. Su fecha es el 25 de marzo de 2026. El ISBN de esa tapa blanda es 9788410942806.",
+      "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "edicion"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Memento mori: Arqueología de la muerte: ritos, mitos y memoria (Somos B) comparte el terreno arqueológico, centrado en ritos y memoria. Dinosaurios en la cena: Cómo un grupo de personajes excéntricos puso el mundo patas arriba con el hallazgo de unos fósiles (DIVULGACIÓN) gira en cambio sobre fósiles y sus descubridores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466686105",
+        "isbn-9788411005173"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96c45e207b1a4136",
+  "fuente_hash": "3805e6107341e614",
   "origen": "meta-web"
 }

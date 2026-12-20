@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que buscan ficción vinculada a la historia y disponen de tiempo para una novela de 308 páginas. Encaja menos con quienes prefieren consultar acontecimientos históricos mediante obras de carácter documental.",
+      "texto": "Prisionera del viento, de José Marro, se clasifica como novela histórica. Quien busca ficción de época con una prisionera como figura titular tiene aquí esa combinación, en 308 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 308 páginas en una edición física. Es un formato pensado para la lectura continuada que también permite marcar pasajes y retomar el libro en distintas sesiones.",
+      "texto": "308 páginas en tapa blanda dan cuerpo a Prisionera del viento, de José Marro, publicado por Cultura Red S.l en castellano el 2026-11-30. Esa extensión en papel corresponde a su condición de novela histórica.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El olor de las especias (Tezontle) evoca las especias desde el título, frente al viento y la prisionera de José Marro. La Casa Neville. Yo soy el viento: 3 (Romántica Histórica) comparte la palabra viento, pero se presenta como romántica histórica y como tercer volumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788437508603",
+        "isbn-9788408323211"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d2c3165f26169012",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

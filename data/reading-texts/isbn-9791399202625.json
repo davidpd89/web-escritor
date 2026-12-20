@@ -4,25 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Caparazón se dirige a lectores adultos interesados en la narrativa contemporánea de extensión contenida. Sus 208 páginas permiten optar por una lectura más breve frente a obras narrativas de varios volúmenes o libros de gran extensión.",
+      "texto": "Perrine Tripier firma Caparazón, una obra de narrativa contemporánea publicada por Sigilo Editorial el 14 de octubre de 2026. Sus 208 páginas se dirigen a quienes buscan relatos breves dentro de este sello sin que consten franjas de edad específicas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 208 páginas, la edición en tapa blanda ofrece un ejemplar manejable para leer en casa o llevar fuera. El formato Kindle permite adaptar la presentación del texto a las preferencias del lector y continuar la lectura desde dispositivos compatibles.",
+      "texto": "Sigilo Editorial ofrece Caparazón en tapa blanda y Kindle. La edición impresa reúne 208 páginas, mientras que el formato digital replica el texto en lector electrónico con publicación fechada el 14 de octubre de 2026.",
       "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8fa18dd2d587bb2a",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

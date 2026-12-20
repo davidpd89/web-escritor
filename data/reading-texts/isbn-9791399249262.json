@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en artículos de Ernesto López-Parra escritos entre 1916 y 1935. Sus 372 páginas piden lectura pausada y no encajan con quien busque una novela o un texto breve de actualidad.",
+      "texto": "Artículos escritos entre 1916 y 1935 articulan Pluma y pensamiento. Artículos escogidos (1916-1935): 1 (Filológica), de Ernesto López-Parra, pensado para lectores de ensayo con interés en la hemeroteca y el periodo indicado. Ediciones Orígenes sitúa su publicación el 30 de diciembre de 2026 como primera entrega de esta selección.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, una opción manejable para leer y anotar sus 372 páginas en casa o llevarlas en una bolsa. No hay alternativa en tapa dura, Kindle o audiolibro entre los formatos disponibles.",
+      "texto": "Ediciones Orígenes edita Pluma y pensamiento. Artículos escogidos (1916-1935): 1 (Filológica) en tapa blanda, en castellano y con 372 páginas, con ISBN 9791399249262. No constan otras modalidades como Kindle o audiolibro en los datos de la edición.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Benito Arias Montano: En la escondida senda (Ensayo), de Luis Gómez Canseco, Benito Arias Montano coincide en el registro ensayístico, pero se concentra en una figura histórica concreta frente a la compilación periodística de Ernesto López-Parra. Miguel de Unamuno: Angustia, nostalgia, melancolía y sed de inmortalidad (Manuales prácticos), de Ernesto López Méndez orienta la lectura hacia un manual temático en lugar de una selección de artículos de 1916-1935.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788436851489",
+        "isbn-9791388127298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7e2b3470980da723",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

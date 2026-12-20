@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791370597931",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita La resurrección del laudo (Monografías Maior -Perú-), de Andrea Espejo Donaire, José Luis Repetto Deville, como monografía de derecho en 454 páginas. No encaja con quien busca una introducción general al derecho o una novela con trama judicial.",
+      "texto": "Andrea Espejo Donaire y José Luis Repetto Deville dedican 454 páginas a la resurrección del laudo en Monografías Maior -Perú-. Es una monografía jurídica extensa sobre ese instrumento concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La resurrección del laudo (Monografías Maior -Perú-) está en Tapa blanda y Kindle, con 454 páginas de consulta. La tapa blanda de Editorial Tirant Lo Blanch aguanta el uso de estudio; el Kindle permite llevar el volumen completo y hacer búsquedas internas.",
+      "texto": "Andrea Espejo Donaire y José Luis Repetto Deville se ofrecen en tapa blanda, 454 páginas, o en Kindle con Editorial Tirant Lo Blanch. La resurrección del laudo (Monografías Maior -Perú-) está en castellano, fechada el 2026-11-23. No consta audiolibro para esa monografía.",
       "evidencias": [
-        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La transparencia pública activa (Monografías) comparte el formato de monografía jurídica, pero trata la transparencia pública. La resurrección del laudo (Monografías Maior -Perú-) se centra en el laudo y se ubica en la serie de Perú.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370590079"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad9ae41b16a1eafd",
+  "fuente_hash": "f863f8360c4a76b3",
   "origen": "meta-web"
 }

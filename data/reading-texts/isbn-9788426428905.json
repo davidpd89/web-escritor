@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de novela histórica y narrativa contemporánea que aceptan una lectura larga. Con 520 páginas, no encaja con quien busque una novela breve para terminar en pocos días.",
+      "texto": "Hay ríos en el cielo (Narrativa), de Barral, se incluye en narrativa contemporánea y novela histórica. Sus 520 páginas lo sitúan como lectura extensa dentro de Narrativa. Lumen lo publicó el 2024-11-07.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda de Lumen, con 520 páginas. Es una novela larga para leer en casa apoyada en una mesa o en el regazo, no un libro cómodo para llevar a diario en un bolso pequeño, y no consta edición para el móvil.",
+      "texto": "520 páginas en tapa blanda componen Hay ríos en el cielo (Narrativa), de Barral. Lumen lo edita en castellano y no consta Kindle ni audiolibro entre los formatos disponibles. La fecha editorial es 2024-11-07.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La marca del agua (Narrativa), de Montserrat Iglesias, comparte colección Narrativa y una imagen de agua en el título. Hay ríos en el cielo (Narrativa), de Barral, desplaza esa agua a los ríos del cielo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788426410436"
       ]
     }
   ],

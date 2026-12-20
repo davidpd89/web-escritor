@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio en una novela de 264 páginas de Ivan Mourin. No encaja igual con quien prefiera fantasía, romance o una lectura infantil, porque su planteamiento se sitúa en el misterio.",
+      "texto": "Perverso, de Ivan Mourin en Fabula Nova, se clasifica en misterio y thriller y suma 264 páginas. Quien busca ese género en una novela de esa extensión, publicada el 2024-03-07, tiene aquí el título directo que anuncia el tono.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda sirve para leer las 264 páginas en papel y llevar el ejemplar encima. Kindle permite leerlo en pantalla y el audiolibro permite escucharlo sin tener el libro en las manos.",
+      "texto": "Ivan Mourin aparece en Fabula Nova con tres vías para Perverso: tapa blanda de 264 páginas, Kindle y Audiolibro, desde el 2024-03-07. El impreso se identifica como Tapa blanda · Fabula Nova, frente a leerlo en Kindle o escucharlo en Audiolibro.",
       "evidencias": [
+        "autores",
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A ciegas: 51 (Noches Negras), de Josh Malerman, comparte el clima de misterio sugerido por Noches Negras. Ivan Mourin resume su propuesta en Perverso, frente al título A ciegas: 51 (Noches Negras) de Josh Malerman.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387690458"
       ]
     }
   ],

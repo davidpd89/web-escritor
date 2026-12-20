@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles de cómic y novela gráfica, fantasía y aventuras, en 80 páginas. El título lo identifica como el n.º 2, así que quien empiece la serie debe tenerlo en cuenta.",
+      "texto": "Los héroes gemelos y la magia de la canción presenta a unos gemelos héroes y la magia de la canción. El título lo identifica como el n.º 2 de Leyendas de la Serpiente Emplumada, de David Bowles.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en edición de Cinco Puntos Pr, con 80 páginas. Es un cómic ligero para manos infantiles, para mochila y para leer de una sentada o por partes. El título lo identifica como el n.º 2, dato útil al guardarlo junto al resto de la serie.",
+      "texto": "Cinco Puntos Pr lo imprime en castellano con encuadernación en tapa blanda. El volumen suma 80 páginas y su fecha de publicación es 2025-04-15, sin versión en Kindle ni en audiolibro registrada.",
       "evidencias": [
+        "editorial",
+        "idioma",
         "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "categorias",
-        "titulo"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los gemelos héroes y el Reino del Temor/ The Hero Twins in the Realm of Fright: The Hero Twins in the Realm of Fright (Tales of the Feathered Serpent #3), de David Bowles, continúa con los gemelos en el Reino del Temor. Este volumen, el n.º 2, se centra en la magia de la canción.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781947627758"
       ]
     }
   ],

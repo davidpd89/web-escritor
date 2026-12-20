@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410358379",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Les McKeown plantea Lidera: Comparte tu visión. Inspira a otros. Logra lo imposible. (Do Books) para quien trabaja el liderazgo en empresa. Quien busque teoría económica general o ficción encontrará un libro breve y orientado a liderar.",
+      "texto": "Compartir una visión e inspirar a otros son las dos acciones que Les McKeown coloca en el subtítulo de Lidera. Dentro de Do Books, el planteamiento se dirige a quien busca un texto breve sobre liderazgo en el ámbito de la empresa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ediciones Koan ofrece Lidera en tapa blanda y en Kindle, con solo 112 páginas de Les McKeown para consultar antes de una reunión o durante un trayecto. En papel se subraya una idea y se deja el librito sobre la mesa; en Kindle se busca una frase y se lleva entero en el móvil. Quien lo use como recordatorio frecuente ganará con el digital, y quien anote a mano, con el ejemplar impreso.",
+      "texto": "112 páginas tiene el impreso de Ediciones Koan en tapa blanda. Kindle figura como segunda vía, sin audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "LAIdership: Gestiona como una máquina, lidera como un humano también trata el liderazgo, pero su título lo vincula a gestionar como una máquina. Lidera, en cambio, formula su propuesta como compartir visión e inspirar a otros.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388282850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "883e8233c66409f5",
+  "fuente_hash": "844239f39d5e2c82",
   "origen": "meta-web"
 }

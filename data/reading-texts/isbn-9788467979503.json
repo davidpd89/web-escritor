@@ -4,24 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan misterio y ciencia ficción en cómic, en un tomo que el título identifica como el n.º 02. Quien prefiera romance juvenil o una historia cerrada en un solo volumen encontrará aquí una propuesta distinta y seriada.",
+      "texto": "El título lo identifica como el n.º 02: El barco de teseo 02, de Toshiya Higashimoto. Conviene situarlo dentro de su serie antes de leerlo, porque no se presenta como volumen único.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El barco de teseo 02 viene en tapa blanda en castellano, una elección manejable para un tomo de 380 páginas que se lee en varias sesiones. Permite transportarlo y guardarlo junto a otros volúmenes de Toshiya Higashimoto sin el volumen extra de la tapa dura, aunque la cubierta flexible se marca con más facilidad. Es el formato de esta edición de Norma Editorial, publicada el 2026-04-02.",
+      "texto": "380 páginas componen El barco de teseo 02 en la edición de Norma Editorial. Figura solo en tapa blanda, así que no hay alternativa en tapa dura, Kindle o audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El barco de teseo 05: 5, de Toshiya Higashimoto, pertenece al mismo título seriado y se sitúa por su numeración después de El barco de teseo 02. La comparación sirve para ordenar la lectura, no para cambiar de historia.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467979534"
       ]
     }
   ],

@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Minecraft. Pequeño diario de un aldeano pringao 3: Narrativa, de Cube Kid, encaja con lectores infantiles que juegan a Minecraft y disfrutan de las aventuras en formato breve. Sus 96 páginas permiten lecturas cortas y seguidas. No encaja con quien busca una novela larga sin relación con el videojuego.",
+      "texto": "Cube Kid continúa el pequeño diario con un volumen que el título identifica como el n.º 3. La lectura es de aventuras infantiles en 96 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 96 páginas resultan manejables para manos pequeñas y para llevar en la mochila. En Kindle, el libro completo se lee en el móvil o en la tableta. La edición en papel conviene para releer y compartir en casa.",
+      "texto": "Tapa blanda o Kindle son las dos opciones de Planeta Junior para estas 96 páginas. La edición en papel lleva fecha de 2023-07-05.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Minecraft. Pequeño diario de un aldeano pringao 2: Narrativa precede a este volumen en la serie pequeña. La diferencia inmediata es el orden que marca el título, n.º 3 frente a n.º 2, con Cube Kid en ambos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408269694"
       ]
     }
   ],

@@ -4,26 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de novela gráfica interesados en la literatura y las relaciones de poder. Su temática resulta más próxima a las inquietudes literarias y sociales que a quienes buscan exclusivamente aventuras de acción o entretenimiento infantil.",
+      "texto": "Kafka: Los mecanismos del poder utiliza el cómic para examinar las relaciones de autoridad presentes en la obra de Franz Kafka. Tiphaine Rivière plantea situaciones familiares, laborales y políticas que permiten reconocer formas de dominación y las dificultades para desobedecerlas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Garbuix Books contiene 280 páginas en castellano. El soporte impreso permite seguir la composición visual de la novela gráfica y regresar a páginas anteriores para relacionar imágenes y texto.",
+      "modulo": "encaje_documentado",
+      "texto": "La metamorfosis sirve de referencia literaria para Kafka: Los mecanismos del poder, una narración gráfica de Tiphaine Rivière. Los conflictos se distribuyen entre un hijo sometido a su padre, una madre condicionada por su empresa y ciudadanos enfrentados al Estado. El humor acompaña una reflexión sobre la obediencia en la familia, el trabajo y la política.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Garbuix Books publica Kafka: Los mecanismos del poder en tapa blanda, con 280 páginas en castellano. Esta edición de Tiphaine Rivière, fechada el 27 de enero de 2027, presenta en formato de cómic su interpretación de los conflictos de autoridad vinculados a Franz Kafka.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
         "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Angela Davis: 0 y Kafka: Los mecanismos del poder permiten acercarse mediante el cómic a cuestiones vinculadas con figuras reconocibles y su contexto social. El primero identifica a Angela Davis como figura central, mientras Tiphaine Rivière toma La metamorfosis de Franz Kafka como punto de partida para examinar la autoridad familiar, empresarial y estatal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788416763665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4015a1257587a9a0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "19bc9d5b0f5630f7",
+  "origen": "copilot-web"
 }

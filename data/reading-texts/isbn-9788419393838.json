@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una entrada visual a la economía a través de Homo Economicus: Una breve historia de la economía de Daniel Cohen. Con 192 páginas y edición en tapa blanda de Garbuix Books, no encaja con quien espera un manual técnico extenso o una biografía al uso.",
+      "texto": "La historia de la economía contada en viñetas vertebra Homo Economicus: Una breve historia de la economía, de Daniel Cohen, con etiquetas editoriales de cómic y novela gráfica, biografías y memorias y juvenil. Con 192 páginas en Garbuix Books, encaja con quien busca conceptos económicos apoyados en secuencialidad gráfica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "editorial",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda. Con 192 páginas, ese soporte permite ver las viñetas con más tamaño que en móvil y llevarlo doblado en mochila sin añadir peso.",
+      "texto": "Tapa blanda · Garbuix Books reúne las 192 páginas de Homo Economicus: Una breve historia de la economía como única opción del catálogo. Su ficha en castellano corresponde al ISBN 9788419393838 y fecha de publicación 2026-10-07.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Como ser millonario: Una historia verídica. Tú también puedes serlo, de Antonio Prieto: Como ser millonario: Una historia verídica., Homo Economicus: Una breve historia de la economía aborda el dinero desde una síntesis histórica en viñetas de 192 páginas en lugar de un testimonio individual. También difiere de Despierta: Una visión sobre la innovación desde el corazón de Silicon Valley, de Fernando Domínguez Pinuaga: Despierta: Una visión sobre la innovación desde el corazón de Silicon Valley, de Fernando Domínguez Pinuaga., por su resolución en formato gráfico de Garbuix Books.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409859313",
+        "isbn-9788498756197"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a4a8b88ce0ec07da",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

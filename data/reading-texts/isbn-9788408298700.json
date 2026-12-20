@@ -4,41 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en ciencia ficción y clásicos en novela gráfica. No encaja con quien busque únicamente texto o una obra extensa, porque tiene 160 páginas.",
+      "texto": "Ray Bradbury y Víctor Santos firman Fahrenheit 451 en versión de novela gráfica. Sus 160 páginas lo orientan a quien busca ese título en formato gráfico, no como novela solo en texto.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fahrenheit 451 (novela gráfica), de Ray Bradbury y Víctor Santos, se ofrece en tapa blanda con Austral Editorial. Sus 160 páginas se llevan bien en la mochila y permiten leerlo en una o dos sesiones. La cubierta flexible favorece hojearlo, aunque protege menos si se presta o se guarda entre tomos grandes.",
+      "texto": "Austral Editorial publica Fahrenheit 451 (novela gráfica), de Ray Bradbury y Víctor Santos, en tapa blanda con 160 páginas. Es el único formato registrado para esta edición en castellano. Su fecha de publicación es el 19 de febrero de 2025.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Fahrenheit 451: ediciones icónicas, de Ray Bradbury, por compartir título principal y autoría. Otras crónicas marcianas, también de Ray Bradbury, cambia el asunto anunciado y no lleva la indicación de novela gráfica.",
+      "texto": "Otras crónicas marcianas, de Ray Bradbury, comparte autor con Fahrenheit 451. La diferencia visible está en el formato: este título se anuncia expresamente como novela gráfica, con Víctor Santos también acreditado.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411404273",
-        "isbn-9788466346818",
-        "isbn-9788491058151",
         "isbn-9791399205572"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41e2c6d6bde8a9e3",
+  "fuente_hash": "9ad49008ae1f0153",
   "origen": "meta-web"
 }

@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores infantiles interesados en las historias de fantasmas y el terror. La temática sobrenatural puede resultar menos adecuada para menores sensibles a los elementos inquietantes o que prefieren lecturas alejadas del miedo.",
+      "texto": "Luis y Caro se enfrentan a fantasmas de la ciudad en un volumen que el título lo identifica como el n.º 2. Veka Duncan y Chuy Campos firman una historia infantil de terror de 200 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 200 páginas y está escrita en castellano. El ejemplar físico permite repartir la lectura en varias sesiones, utilizar un marcapáginas y retomarla sin necesidad de dispositivos electrónicos.",
+      "texto": "200 páginas en tapa blanda reúnen esta segunda entrega de Luis y Caro contra los fantasmas de la ciudad, firmada por Veka Duncan y Chuy Campos. Penguin Random House Grupo Editorial la presenta con título en castellano e inglés y sin otra encuadernación disponible.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Billy, el monstruo comecalcetines / Billy, the Sock-Eating Monster presenta un monstruo singular, mientras Luis y Caro tratan con fantasmas de la ciudad en su segunda entrega. Isadora Moon y la magia de los deseos / Isadora Moon Makes a Wish: 14 gira en torno a deseos y magia, no a fantasmas urbanos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073865128",
+        "isbn-9786073870771"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9c94e8f73bd07336",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

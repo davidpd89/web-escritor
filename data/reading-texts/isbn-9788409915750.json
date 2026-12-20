@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de desarrollo personal y psicología interesados en el equilibrio que anuncia el título. Sus 388 páginas no encajan con quien busque una lectura rápida o una novela.",
+      "texto": "Habitar el equilibrio es el eje que anuncia Silvia Caselles Martínez en Bienestar: Habitar el equilibrio. Quien busque autoayuda vinculada también a psicología y salud encontrará esa orientación desde el propio título.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bienestar: Habitar el equilibrio, de Silvia Caselles Martínez, viene en tapa blanda con 388 páginas. Ese formato permite subrayar, dejar marcadores y retomar capítulos de desarrollo personal y psicología en sesiones separadas. Es la única opción recogida, así que la lectura será en papel y el ejemplar ocupará un hueco apreciable en la mochila.",
+      "texto": "Bienestar: Habitar el equilibrio, de Silvia Caselles Martínez, se publica en tapa blanda con Ediciones Conversaciones. El volumen alcanza 388 páginas en castellano, fechado el 18 de octubre de 2026, sin otra opción entre los formatos disponibles.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conciencia: Despertar a lo que somos comparte autora, Silvia Caselles Martínez, con Bienestar: Habitar el equilibrio. Una obra nombra el equilibrio y la otra el despertar, de modo que el punto de partida temático cambia aunque la firma sea la misma.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409915774"
       ]
     }
   ],

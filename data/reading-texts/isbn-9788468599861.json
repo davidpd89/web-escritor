@@ -1,32 +1,44 @@
 {
   "id": "isbn-9788468599861",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan psicología y ensayo aplicado a cambio personal y quieren un texto de 205 páginas en castellano. No encaja con quien busca novela, misterio o libro infantil. Transformación Personal, de Patricia Santos De Azevedo, se incluye en psicología, ensayo.",
+      "texto": "Transformación Personal centra el tema en el cambio personal y lo adscribe a psicología. Patricia Santos De Azevedo lo desarrolla en 205 páginas, también vinculado a ensayo por la editorial. Bubok Publishing lo publica en castellano.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
+        "autores",
         "numero_paginas",
         "sinopsis_editorial",
+        "editorial",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en tapa blanda, un formato que permite subrayar ejercicios y llevar sus 205 páginas como cuaderno de trabajo. La edición de Bubok Publishing facilita anotaciones al margen. Al no listar Kindle ni audiolibro, la consulta es en papel.",
+      "texto": "205 páginas en tapa blanda es la única presentación de Bubok Publishing. Transformación Personal no figura en Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando la vida nos duele: Construir la salud mental y recuperar la felicidad (Crecimiento personal), de Jaume Funes, parte del dolor y la salud mental. Transformación Personal nombra directamente el cambio personal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425364341"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4800b23571810e3",
+  "fuente_hash": "1ba695a473424a71",
   "origen": "meta-web"
 }

@@ -1,31 +1,42 @@
 {
   "id": "isbn-9788413964188",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La fabricación y la puesta en obra del hormigón constituyen el campo de estudio de Fabricación y puesta en obra del hormigón (Manual de referencia). Por su enfoque técnico y sus 452 páginas, se orienta a lectores que necesitan estudiar estos procesos constructivos. No responde a quien busca divulgación científica general o una introducción a disciplinas ajenas a la construcción.",
+      "texto": "Víctor Yepes Piqueras trata la fabricación y la puesta en obra del hormigón como manual de referencia. Quien trabaja o estudia ese proceso constructivo tiene aquí su materia concreta.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias",
-        "autores"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fabricación y puesta en obra del hormigón (Manual de referencia) tiene 452 páginas en tapa blanda. La edición de Universitat Politècnica de València permite trabajar con un ejemplar físico, consultar apartados y volver a ellos durante el estudio. Su extensión corresponde a un manual de consulta prolongada, más que a un folleto introductorio.",
+      "texto": "9788413964188 identifica Fabricación y puesta en obra del hormigón (Manual de referencia), de Víctor Yepes Piqueras, publicado por Universitat Politècnica de València el 18 de mayo de 2026. El manual en castellano suma 452 páginas y consta solo en tapa blanda, sin Kindle ni audiolibro registrados. Consultar la fabricación y puesta en obra del hormigón exige aquí el volumen impreso.",
       "evidencias": [
+        "isbn13",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "autores",
         "editorial",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia de la construcción. Origen y consolidación de una disciplina. Homenaje al profesor Santiago Huerta (Institucional), de Joaquin Antuña Bernardo y Paula Fuentes González, aborda la historia de la construcción. Fabricación y puesta en obra del hormigón (Manual de referencia) se centra en cambio en fabricar y poner en obra hormigón.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788413964683"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "63288e35b4704cc4",
-  "origen": "copilot-web"
+  "fuente_hash": "8e97ad8881595ad0",
+  "origen": "meta-web"
 }

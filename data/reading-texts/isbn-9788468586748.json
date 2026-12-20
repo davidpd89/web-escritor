@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Causas pendientes, de Adolfo Hamer Flores, encaja con quien busca novela histórica en castellano de 402 páginas. Si no te interesa la novela histórica, no es tu lectura.",
+      "texto": "La ficción histórica de largo aliento de Adolfo Hamer Flores encaja con lectores dispuestos a sostener una obra de 402 páginas. Causas pendientes llega con el respaldo de Bubok Publishing.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Causas pendientes está disponible en Tapa blanda y consta de 402 páginas en edición de Bubok Publishing. Ese formato facilita subrayar y llevarlo en la mochila.",
+      "texto": "Únicamente está disponible en tapa blanda, con 402 páginas en castellano editadas por Bubok Publishing. Causas pendientes no cuenta con edición en tapa dura, Kindle ni audiolibro entre sus formatos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Causas pendientes se aproxima a Detrás de las Murallas, de Eduardo Rodríguez Martínez: Detrás de las Murallas, de Eduardo Rodríguez Martínez por su anclaje en la reconstrucción de época, pero se separa por su extensión de 402 páginas. Con Carolina, una mujer de su tiempo, de Sindo Carbó: Carolina, una mujer de su tiempo, de Sindo Carbó comparte el cruce entre historia y relato, aunque el volumen de Adolfo Hamer Flores concentra su propuesta en una sola entrega.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788468599700",
+        "isbn-9791399336108"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8900ff583312fc14",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

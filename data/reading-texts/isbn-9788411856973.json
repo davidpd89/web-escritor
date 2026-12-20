@@ -1,40 +1,42 @@
 {
   "id": "isbn-9788411856973",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a quienes estudian o trabajan en el montaje de sistemas telefónicos y redes de comunicación interior. Su enfoque resulta más específico que el de una introducción general a las telecomunicaciones, pues delimita el aprendizaje a la instalación de estos sistemas.",
+      "texto": "Montaje es la operación central de UF0427 Montaje de Instalaciones de Telefonía y Comunicación Interior. El manual de Euroinnova Editorial S.L. trata instalaciones de telefonía y comunicación interior.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 100 páginas en tapa blanda permiten disponer de un manual físico de extensión reducida dedicado al montaje de sistemas de comunicación. El soporte en papel facilita señalar contenidos y consultarlos durante las sesiones de formación técnica.",
+      "texto": "Euroinnova Editorial edita UF0427 Montaje de Instalaciones de Telefonía y Comunicación Interior en tapa blanda. El manual en castellano tiene 100 páginas, fecha de 2026-09-18 e ISBN 9788411856973. No figura ninguna otra presentación entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "UF0426 Instalaciones de Telefonía y Comunicación Interior estudia los mismos sistemas, mientras que este volumen delimita su contenido al montaje. UF0424 Montaje de Instalaciones de Recepción y Distribución de Señales de Radiodifusión comparte esa orientación técnica, pero cambia el tipo de instalación hacia los sistemas de radiodifusión.",
+      "texto": "UF0428 Mantenimiento y Reparación de Instalaciones de Telefonía y Comunicación Interior comparte las instalaciones de telefonía y comunicación interior. UF0427 Montaje de Instalaciones de Telefonía y Comunicación Interior se centra en el montaje, frente al mantenimiento y la reparación de UF0428 Mantenimiento y Reparación de Instalaciones de Telefonía y Comunicación Interior.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788411856942",
-        "isbn-9788411856966"
+        "isbn-9788411856980"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "efbe9199342d2266",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1496c23dff635069",
+  "origen": "meta-web"
 }

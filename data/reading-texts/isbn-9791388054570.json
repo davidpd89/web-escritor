@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía breve en castellano y busca un libro manejable. Vida privada de la muerte (La Cruz del Sur), de José María Parreño, no encaja con quien quiera narrativa larga, novela o ensayo explicativo.",
+      "texto": "Quienes siguen el catálogo de Editorial Pre-Textos en verso encuentran en Vida privada de la muerte (La Cruz del Sur) una entrega breve de José María Parreño. Sus 116 páginas se presentan en castellano y se inscriben en la colección La Cruz del Sur.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vida privada de la muerte (La Cruz del Sur), de José María Parreño, figura solo en Tapa blanda, con 116 páginas. Ese formato fino y ligero cabe en bolsillo, facilita leer un poema suelto y llevarlo a clase o recital. Al ser breve, no exige elegir entre digital y físico por peso.",
+      "texto": "Con 116 páginas y encuadernación en tapa blanda, el único formato registrado para Vida privada de la muerte (La Cruz del Sur) es el impreso de Editorial Pre-Textos. La publicación figura fechada el 2026-11-11 bajo el ISBN 9791388054570.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a A solas, de María Jesús Martínez Ramos, el volumen de José María Parreño comparte el registro poético del catálogo pero se identifica con la serie La Cruz del Sur. También convive en el repertorio con A solo un paso: 108 (Los Versos de Cordelia), de José María RosalVelázquez-Gaztelu, con una extensión de 116 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
-        "categorias"
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410907539",
+        "isbn-9791387599454"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "530f2bc2ce1ab583",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea extensa en castellano de Rosa Tomás: La circunstancia de Gloria tiene 468 páginas. Pide tiempo de novela larga y lectura seguida en casa. No encaja con quien quiere algo muy breve, infantil o para terminar en una tarde.",
+      "texto": "La circunstancia de Gloria es una obra de narrativa contemporánea de Rosa Tomás, centrada nominalmente en Gloria. Su extensión de 468 páginas corresponde a una novela larga, por lo que interesa a lectores que buscan una narración de mayor recorrido.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "autores",
         "titulo",
+        "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, pese a sus 468 páginas. Conviene para leer en papel en casa y avanzar por sesiones largas.",
+      "texto": "Las 468 páginas de La circunstancia de Gloria se presentan en tapa blanda. Ed. Xavier Mollà i Revert publicó esta edición en castellano el 2021-08-04, identificada con el ISBN 9788412115932. El volumen reúne la obra de Rosa Tomás en una única edición impresa.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El diario de gloria comparte con La circunstancia de Gloria la presencia de Gloria como referente del título. La diferencia está en el planteamiento anunciado: María Isabel Teruel Tomás utiliza la forma del diario, mientras que Rosa Tomás presenta la circunstancia de Gloria sin identificar esa estructura narrativa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789893818268"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1120f7e0886e38f7",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

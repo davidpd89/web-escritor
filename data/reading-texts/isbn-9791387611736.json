@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El arte de Ahoravive encaja con lectores interesados en el crecimiento personal y la espiritualidad desde una perspectiva vinculada a la escritura biográfica. Se distancia de las preferencias de quienes buscan exclusivamente ficción de entretenimiento.",
+      "texto": "Joel Iglesias firma El arte de Ahoravive, un título de 142 páginas publicado por Editorial Metamorfosis. Su lectura se orienta por ese nombre propio, Ahoravive, que marca el tema central anunciado.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer sus 142 páginas en papel, marcar pasajes y conservar anotaciones manuscritas. La edición Kindle facilita la consulta desde dispositivos compatibles y el ajuste del tamaño de letra según las preferencias del lector.",
+      "texto": "142 páginas componen la edición en tapa blanda de Editorial Metamorfosis. También consta Kindle para El arte de Ahoravive, así que la alternativa es entre ese impreso y el formato Kindle.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "He vuelto a nacer, de María del Mar Cardona Moreno, anuncia un nuevo comienzo desde su título. El arte de Ahoravive, de Joel Iglesias, pone el acento en Ahoravive como arte, no en ese renacer formulado en primera persona.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387715694"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5c9994d281a1d1e7",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

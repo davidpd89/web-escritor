@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Servitud. Edición integral, de Fabrice David, Eric Bourgier, encaja con lectores de cómic y novela gráfica que buscan fantasía y aventuras en un volumen largo. No encaja con quien prefiera entregas sueltas o historias sin mundo secundario.",
+      "texto": "Servitud. Edición integral reúne en un volumen una propuesta de fantasía y aventuras en formato cómic. Fabrice David y Eric Bourgier firman esta obra, cuyo título destaca su condición de edición integral. Esa presentación resulta relevante para quien busca Servitud en una recopilación y no mediante entregas identificadas por separado.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura de Norma Editorial reúne 384 páginas en un solo tomo, más estable para la relectura y para tener la integral completa. Al ser edición integral, evita comprar por separado.",
+      "texto": "Servitud. Edición integral se publica con 384 páginas y encuadernación en tapa dura. Norma Editorial presenta el volumen en castellano, con fecha del 21 de agosto de 2026. La denominación Edición integral forma parte del título de esta publicación.",
       "evidencias": [
-        "formato_edicion",
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mercenario. Integral 02 comparte con Servitud. Edición integral la combinación de fantasía, aventura y una presentación editorial identificada como integral. La diferencia visible está en la numeración: El mercenario señala una entrega 02, mientras que Servitud no incorpora un número de volumen. The legend OF zelda 04 a link TO the past también pertenece al terreno de las aventuras fantásticas, pero su título identifica una entrega numerada y una historia concreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467985627",
+        "isbn-9788467901153"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "da3ee0458cf4c6e7",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

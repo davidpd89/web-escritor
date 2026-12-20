@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Muerte en la mina (Novela) encaja con lectores que buscan ficción contemporánea vinculada al misterio. Sus 282 páginas ofrecen una lectura de extensión media, orientada a quienes prefieren una novela de intriga frente a otros géneros, como la fantasía o el romance.",
+      "texto": "Una muerte en la mina da título a la novela de Acelino Ramos Ruiz, dentro de misterio y thriller. Quien busca misterio ligado a una mina parte de ese escenario nombrado, desarrollado en 282 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 282 páginas de la novela en castellano. Es un formato físico manejable para alternar la lectura en casa con los desplazamientos y permite prestar el ejemplar o conservarlo en una biblioteca personal.",
+      "texto": "Ediciones Beta III Milenio publica Muerte en la mina (Novela), de Acelino Ramos Ruiz, en tapa blanda con 282 páginas en castellano. Es el formato único recogido para esta novela de misterio y thriller.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "sinopsis_editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El asesino que murió de viejo (Novela), de Ángel Barrios Begoña, comparte la novela de misterio, pero su título se centra en un asesino. Bilbao. Fiebre y veneno (Novela), de Santiago Valcárcel Alonso, traslada el escenario nominal a Bilbao.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387673406",
+        "isbn-9791387673437"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b62fdb9242611a53",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

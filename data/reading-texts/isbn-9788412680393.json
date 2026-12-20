@@ -4,23 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en aventuras y ciencia ficción en 314 páginas. Quien busque no ficción o una historia estrictamente realista no encontrará aquí ese planteamiento.",
+      "texto": "Cuando el mundo era de otros colores, de José Vázquez, se sitúa entre la ciencia ficción y las aventuras, con una perspectiva retrospectiva sugerida por su título. La editorial también lo relaciona con los relatos y la narrativa contemporánea, por lo que reúne referencias a distintas formas de ficción.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, adecuada para leer en papel y prestar el ejemplar. Sus 314 páginas dan una extensión media, sin el peso de una novela muy larga.",
+      "texto": "Huso Editorial presenta Cuando el mundo era de otros colores en tapa blanda, con 314 páginas. Esta edición en castellano de José Vázquez está identificada con el ISBN 9788412680393 y tiene fecha de publicación del 2026-07-04.",
       "evidencias": [
+        "edicion",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Si no te veo en 25 horas, me muero comparte con Cuando el mundo era de otros colores la autoría de José Vázquez y el uso de una referencia temporal en el título. La diferencia está en su planteamiento anunciado: el primero establece un plazo de 25 horas asociado a una ausencia, mientras que el segundo remite a una época pasada caracterizada por otros colores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412146554"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2c1d2578cf960abe",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788412362244",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales y estudiantes que trabajan con psicología y necesitan el planteamiento de REN-MEMORA: Reconsolidación Emocional Narrativa de la Memoria: 3 (Manual técnico) de Nerea Betisa Bárez Palomo. No encaja con quien busca narrativa o autoayuda general, porque es un manual técnico de 300 páginas.",
+      "texto": "Nerea Betisa Bárez Palomo presenta REN-MEMORA: Reconsolidación Emocional Narrativa de la Memoria: 3 (Manual técnico) como un recurso de trabajo técnico en psicología. El título lo sitúa como tercera entrega de una serie orientada a profesionales que aplican procesos narrativos sobre la memoria.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda. Con 300 páginas, REN-MEMORA: Reconsolidación Emocional Narrativa de la Memoria: 3 (Manual técnico) funciona para tenerlo abierto en consulta y anotar.",
+      "texto": "Volumen en rústica de 300 páginas bajo el sello Ediciones Psicointegradora, en castellano y con fecha de 2026-10-29. No figuran ediciones en tapa dura, audiolibro ni lector digital para este manual técnico.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casos clínicos desde las terapias contextuales (Psicología), de Luis Valero Aguayo, Antonio Ruiz García, Davinia María Resurrección Mena, se acerca al terreno aplicado desde viñetas de consulta, mientras REN-MEMORA: Reconsolidación Emocional Narrativa de la Memoria: 3 (Manual técnico) sistematiza un marco narrativo de memoria. Las huellas del apego: Cómo promover el bienestar y la seguridad emocional en la infancia y la adolescencia (Manuales prácticos), de María Josefa Lafuente Benaches, María José Cantero López, acota el trabajo a etapas tempranas y adolescentes.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788436851816",
+        "isbn-9788436849967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40f892230eba2962",
-  "origen": "meta-web"
+  "fuente_hash": "4558e5e6784d2f59",
+  "origen": "gemini-web"
 }

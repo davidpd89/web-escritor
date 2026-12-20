@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que quieren conocer a Ariadna y el hilo del laberinto en 12 páginas. Quien busque fantasía en formato novela larga encontrará aquí una lectura mucho más corta.",
+      "texto": "Ariadna, el hilo y el laberinto dan nombre a esta entrega infantil de Ricardo Gómez Gil dentro de Fábulas, leyendas y mitos. Con 12 páginas, plantea un único mito en lectura breve para público infantil. Quien busque fábulas, leyendas y mitos en entregas cortas encuentra aquí el episodio de Ariadna.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fábulas, leyendas y mitos: Ariadna y el hilo del laberinto, de Ricardo Gómez Gil, viene en edición grapada de Editorial Luis Vives, con 12 páginas en castellano. Su formato de cuadernillo facilita leerlo de una vez, guardarlo con otros títulos de Fábulas, leyendas y mitos y llevar varios juntos sin apenas peso. Quien prefiera tapa dura para conservarlo o Kindle para leer en el móvil no encontrará esa opción en esta ficha.",
+      "texto": "Grapado, en castellano y con 12 páginas se publica Fábulas, leyendas y mitos: Ariadna y el hilo del laberinto en Editorial Luis Vives. Los formatos disponibles se limitan a la tapa blanda, sin versión en Kindle ni audiolibro. Es, por extensión y encuadernación, un cuadernillo infantil de un solo mito.",
       "evidencias": [
-        "titulo",
-        "autores",
         "edicion",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fábulas, leyendas y mitos: La creación del Sol y de la Luna sigue la misma línea de relatos míticos para público infantil. Cristina Benito Sánchez aborda un origen cósmico, mientras Ricardo Gómez Gil se centra en Ariadna y el laberinto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788414073643",
+        "isbn-9788414073629",
+        "isbn-9788414073605"
       ]
     }
   ],

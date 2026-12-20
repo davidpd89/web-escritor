@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788466246163",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca pasatiempos de palabras para ratos sueltos y quiere un volumen amplio, con más de 350 sopas de letras en 320 páginas. No encaja con quien busca una historia, personajes o lectura seguida, porque Más de 350 Sopas de Letras: 1, de Equipo Editorial Libsa, es un libro de actividad.",
+      "texto": "Más de 350 Sopas de Letras: 1 anuncia en el título más de 350 pasatiempos y el número 1 de la serie de Equipo Editorial Libsa. Libsa lo clasifica en tiempo libre y en ocio y aficiones, con publicación el 2026-03-31. Es un cuaderno de sopas de letras, sin trama anunciada en portada.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "categorias",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda, un formato manejable para abrirlo en una mesa y trabajar sobre sus 320 páginas. Al ser un libro de pasatiempos, ese soporte físico facilita marcar letras y retomarlo por cualquier punto sin depender de una pantalla.",
+      "texto": "Libsa lo publica en tapa blanda con 320 páginas. Ese formato impreso es el único disponible para Más de 350 Sopas de Letras: 1.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Más de 350 Sopas de Letras. 2, de Equipo Editorial Libsa, continúa este volumen 1 con la misma cantidad anunciada. Sopas de letras gourmet (XL) (Cuadrados XL), de Miquel Sesé, cambia el planteamiento hacia lo gourmet y el formato XL.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466246378",
+        "isbn-9791387752347"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "abce218460e4830a",
+  "fuente_hash": "ddc288be1415b56e",
   "origen": "meta-web"
 }

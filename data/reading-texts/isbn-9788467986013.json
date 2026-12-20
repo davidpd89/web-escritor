@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los días encaja con lectores interesados en la ciencia ficción contada mediante narrativa gráfica. Sus 136 páginas se ajustan a quienes buscan una lectura de extensión moderada, frente a quienes prefieren novelas largas escritas exclusivamente en prosa.",
+      "texto": "Los días, firmado por Agustin Comotto, combina ciencia ficción y cómic y novela gráfica en una publicación en castellano fechada el 2026-10-23. Encaja con quien prefiere una narración gráfica breve con aire especulativo antes que una novela extensa.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 136 páginas y permite conservar la obra con una cubierta rígida que protege el interior. Es un formato físico adecuado para la lectura en casa, la relectura y la conservación en una colección de narrativa gráfica.",
+      "texto": "Con 136 páginas bajo el sello de Norma Editorial, Los días solo figura en Tapa dura. Esa elección de cubierta fija el carácter del ejemplar al no ofrecerse en tapa blanda ni en formatos electrónicos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "titulo",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lenin: El hombre que cambió el mundo (Coedición con Capitán Swing), de Agustin Comotto, comparte autoría con Los días, pero este último se sitúa en la ciencia ficción frente al retrato histórico-político. Con Aprendiz de cuervo (Comic europeo), de DANIDE, coincide en el formato de historieta europea, aunque cambia de firma y de planteamiento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410200388",
+        "isbn-9788467981995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4ac3857b8aaad296",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

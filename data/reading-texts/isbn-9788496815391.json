@@ -1,30 +1,49 @@
 {
   "id": "isbn-9788496815391",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic y novela gráfica de Paco Roca que aceptan también el cruce con biografías y memorias y ensayo que marca la clasificación. Arrugas [Español] suma 104 páginas en tapa dura de Astiberri Ediciones, una extensión breve para leer de una sentada. No encaja con quien busque novela en prosa extensa o lectura infantil.",
+      "texto": "Paco Roca firma Arrugas [Español], una obra de 104 páginas publicada por Astiberri Ediciones en 2021. Quien busca cómic y novela gráfica en castellano encuentra aquí ese formato editorial concreto.",
       "evidencias": [
-        "categorias",
         "autores",
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 104 páginas quedan protegidas para relectura y para regalo. Quien lo lea en desplazamientos llevará un volumen breve y rígido, pensado para conservarse en estantería.",
+      "texto": "104 páginas en tapa dura forman el ejemplar de Astiberri Ediciones fechado el 2021-03-22. Arrugas [Español], de Paco Roca, se ofrece en castellano y no figura en Kindle ni en audiolibro.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cisneros, de Gol. Jota y Juan Alvarez, comparte terreno gráfico con Arrugas [Español], pero su título remite a Cisneros frente a las arrugas de Paco Roca. Danubio rojo, de Óscar Ezquerra, desplaza el referente al Danubio, mientras este libro se nombra desde Arrugas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399295290",
+        "isbn-9791399175837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bbf6d6d476b69411",
+  "fuente_hash": "269317995c90a791",
   "origen": "meta-web"
 }

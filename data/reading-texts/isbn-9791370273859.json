@@ -1,45 +1,41 @@
 {
   "id": "isbn-9791370273859",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cursa el certificado AGA_C_001_3B y necesita el contenido de AGA_A_3051_02. Recepción del material vegetal. AGA_C_001_3B, de José Luis Sánchez Jiménez, editado por IC Editorial. No encaja con quien busca divulgación general sobre plantas, porque pertenece a Manuales y formación y consta de 118 páginas.",
+      "texto": "Recepción del material vegetal es el contenido de la unidad AGA_A_3051_02, firmada por José Luis Sánchez Jiménez. Forma parte del código AGA_C_001_3B, el mismo marco formativo del vivero. Sus 118 páginas acotan el tema a esa recepción del material.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 118 páginas de AGA_A_3051_02. Recepción del material vegetal. AGA_C_001_3B se subrayan y se llevan a clase o al vivero. En Kindle, el mismo texto de IC Editorial se consulta en el móvil y ocupa menos espacio en la mochila.",
+      "texto": "118 páginas se ofrecen en tapa blanda y en Kindle por IC Editorial para Recepción del material vegetal. La edición es en castellano y pertenece a AGA_C_001_3B. La alternativa queda entre papel blando y lectura digital.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "titulo",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con ADG_A_0648_01. Empresa como comunidad de personas. ADG_C_004_5B, de José Luis Sánchez Jiménez, trata empresa y personas mientras este de 118 páginas trata recepción de material vegetal de IC Editorial.",
+      "texto": "AGA_A_3053_02. Instalación de infraestructuras básicas de un vivero. AGA_C_001_3B comparte el código AGA_C_001_3B. AGA_A_3051_02. Recepción del material vegetal. AGA_C_001_3B se limita a la recepción del material vegetal.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "numero_paginas",
-        "editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9791370275105"
+        "isbn-9791370273347"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a710e330a5b9fa93",
+  "fuente_hash": "f2d1795f285a99a3",
   "origen": "meta-web"
 }

@@ -1,42 +1,48 @@
 {
   "id": "isbn-9798182963473",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita Tratado Completo de Electrónica Libro I de Eugenio Roque de Escobar como manual de formación en electrónica y estudio sistemático. No encaja con quien busca novela o ensayo divulgativo breve, porque la obra consta de 826 páginas en tapa blanda.",
+      "texto": "Libro I abre la numeración de Tratado Completo de Electrónica Libro I, de Eugenio Roque de Escobar. Editorial Regina lo incluye en ensayo y ciencia, con 826 páginas en castellano. La publicación está fechada el 23 de octubre de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, formato que sostiene las 826 páginas para consulta con marcadores y subrayado. Al ser la única opción listada, no hay alternativa en Kindle o audiolibro para este Libro I.",
+      "texto": "826 páginas en tapa blanda componen la referencia 9798182963473 de Editorial Regina. Este Libro I de Eugenio Roque de Escobar figura en castellano, con fecha 2026-10-23. Kindle y audiolibro quedan fuera de los formatos registrados.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "isbn13",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tratado Completo de Electrónica Libro II -, de Eugenio Roque de Escobar continúa la misma materia y autoría, con foco en el siguiente volumen del tratado. Tratado Completo de Programación, de Eugenio Roque de Escobar mantiene al autor y el carácter de manual, pero desplaza el tema de la electrónica a la programación.",
+      "texto": "Tratado Completo de Electrónica Libro II -, de Eugenio Roque de Escobar, lleva la numeración al Libro II. Este volumen es el Libro I, con 826 páginas de Editorial Regina. Autor, materia y fórmula Tratado Completo coinciden; cambia el número que cierra el título.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9798182990691",
-        "isbn-9798183027624"
+        "isbn-9798182990691"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d73386b664338390",
+  "fuente_hash": "663fe313b9e5e70a",
   "origen": "meta-web"
 }

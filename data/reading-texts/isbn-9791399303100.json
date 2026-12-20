@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791399303100",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la tradición islámica y en la noción de nobleza de carácter que propone La Futuwah: La nobleza de carácter en el Islam. No encaja con quien busca una introducción general a varias religiones o un devocional cristiano, porque es un texto centrado en el Islam de Imam al-Sulamī.",
+      "texto": "La Futuwah: La nobleza de carácter en el Islam, de Imam al-Sulamī, se centra en la nobleza de carácter dentro del Islam. Sus 140 páginas y su clasificación en Religión y espiritualidad lo sitúan como texto espiritual breve.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda y con 140 páginas, es una lectura breve que se termina en pocas sesiones y cabe en cualquier bolso. La edición de Lauh Editorial mantiene el texto en castellano sin añadidos de gran formato.",
+      "texto": "La Futuwah: La nobleza de carácter en el Islam, de Imam al-Sulamī, tiene 140 páginas en tapa blanda con Lauh Editorial. Su fecha de publicación es 2026-10-13 y los formatos disponibles recogen solo esa presentación. Por tanto, este texto de Religión y espiritualidad no ofrece alternativa en Kindle, audiolibro ni tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Místicos y santos del islam: Vidas y enseñanzas de los maestros sufíes (El velo de Isis) comparte el ámbito islámico, pero se organiza en vidas y enseñanzas de maestros sufíes. Del atlas al niger. La genesis del islam en el bilad as-sudan (Ss.Xi-xvi) (Historia de las dinámicas sociales, culturales y políticas) adopta una perspectiva histórica y geográfica.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410527201",
+        "isbn-9788413055602"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37a782c112411632",
+  "fuente_hash": "f1102f431e478416",
   "origen": "meta-web"
 }

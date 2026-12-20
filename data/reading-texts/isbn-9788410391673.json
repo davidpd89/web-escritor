@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vicio, de Nina Sweet, encaja con quien busca romance como centro y también acepta el componente de misterio que acompaña a la novela en su clasificación. Son 384 páginas de Titania, una extensión para leer durante varios días y no una historia breve de una sola sesión. No encaja con quien quiera misterio sin romance, evite ese género o busque una novela corta para terminar en una tarde.",
+      "texto": "Nina Sweet titula Vicio una novela de romance publicada por Titania. Sus 384 páginas desarrollan esa palabra única del título.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "editorial",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Titania es solo en tapa blanda, así que las 384 páginas se leen en un ejemplar flexible que se puede llevar en la mochila, prestar o dejar en la mesilla. Frente a una tapa dura, se marca más en las esquinas si se transporta a diario sin funda. Quien lea en Kindle o en el móvil no tiene edición digital entre los formatos disponibles y tendrá que decidir si le compensa el papel.",
+      "texto": "Titania publica Vicio en tapa blanda, con 384 páginas. No figura edición en Kindle para Nina Sweet.",
       "evidencias": [
+        "titulo",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cicatrices, de Eva Mayro, comparte un título breve y corporal con Vicio, de Nina Sweet. Cada tarde a las ocho, de Víctor M. del Pozo, se diferencia por fijar una hora en el título frente al vicio de Nina Sweet.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412957297",
+        "isbn-9791387973131"
       ]
     }
   ],

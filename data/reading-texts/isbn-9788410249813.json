@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Giulia Caminito titula su novela Ese dolor que no existe y la desarrolla en 272 páginas. Quien lea narrativa actual centrada en el dolor que anuncia el título tiene ese eje; quien busque aventura o misterio cerrado puede elegir otro género.",
+      "texto": "Giulia Caminito titula su novela Ese dolor que no existe, con la negación de un dolor como eje del título. Sus 272 páginas la sitúan como narrativa contemporánea de extensión media.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Giulia Caminito publica Ese dolor que no existe en tapa blanda, con 272 páginas. Es una extensión media de narrativa contemporánea que se puede llevar en el bolso y leer en trayectos sin que el volumen resulte incómodo. El papel favorece además subrayar frases y volver a escenas concretas tras terminarla.",
+      "texto": "272 páginas componen Ese dolor que no existe en tapa blanda, el único formato disponible para la novela de Giulia Caminito. No consta Kindle ni audiolibro en su lista de formatos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "David y el hombre que no existe, de Braulio Calle, comparte la fórmula de algo que no existe. Ese dolor que no existe, de Giulia Caminito, niega un dolor, mientras que David y el hombre que no existe niega a un hombre junto a David.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410909168"
       ]
     }
   ],

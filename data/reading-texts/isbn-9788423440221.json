@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuestionar el impulso de compra y el consumismo convierte este libro de Gema Gómez de Pablo en una lectura útil para quienes quieren revisar hábitos de gasto. No responde a las expectativas de quien busca novela, historia académica o fórmulas rápidas de inversión bursátil.",
+      "texto": "La manipulación del consumismo es el blanco de Shopping detox: Libera tu mente de la manipulación del consumismo, de Gema Gómez de Pablo. Quien se pregunta por sus compras encuentra ese detox formulado desde la mente.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 240 páginas, la tapa blanda de Deusto facilita volver sobre apartados concretos y prestar el ejemplar. Kindle conviene para consultas rápidas en el móvil y el audiolibro encaja para repasar ideas mientras se camina o se conduce.",
+      "texto": "Gema Gómez de Pablo suma 240 páginas en castellano con Deusto, desde el 15 de abril de 2026. Shopping detox: Libera tu mente de la manipulación del consumismo consta en tapa blanda, Kindle y audiolibro. Escuchar es posible; buscarlo en tapa dura, no, porque ese formato no figura.",
       "evidencias": [
-        "editorial",
+        "autores",
         "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arrogante: El libro de mentalidad de Isra Bravo se anuncia como libro de mentalidad; Shopping detox: Libera tu mente de la manipulación del consumismo se anuncia contra el consumismo. Ambos trabajan la mente, uno desde Isra Bravo y otro desde las compras.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788413444666"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "51758d23037fe671",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

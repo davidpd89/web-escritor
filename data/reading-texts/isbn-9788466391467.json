@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la investigación científica sobre la longevidad y los mecanismos del envejecimiento. Su planteamiento se aleja de los libros dedicados exclusivamente a dietas, recetas saludables o rutinas de ejercicio.",
+      "texto": "El envejecimiento y las posibilidades científicas de controlarlo, frenarlo y revertirlo son el eje de esta obra de divulgación. Sus autores examinan la longevidad desde la ciencia y relacionan ese proceso con la salud y el bienestar.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo de Penguin Bolsillo ofrece 544 páginas en tapa blanda y en castellano. Por su extensión, permite distribuir la lectura en varias sesiones y utilizar marcadores para recuperar los pasajes relacionados con el envejecimiento.",
+      "texto": "Las 544 páginas de esta obra sobre el envejecimiento se presentan en tapa blanda y formato de bolsillo. Penguin Bolsillo publica la edición en castellano, identificada con el ISBN 9788466391467.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "numero_paginas",
         "edicion",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El fin del Alzheimer: El primer programa para prevenir y revertir el deterioro cognitivo (Best Seller | No Ficción) comparte con esta obra el interés por intervenir sobre procesos relacionados con la salud. El primero se centra en el Alzheimer y el deterioro cognitivo, mientras que el segundo examina las posibilidades científicas de controlar, frenar y revertir el envejecimiento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466376587"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2eb6b6580b7c85b0",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

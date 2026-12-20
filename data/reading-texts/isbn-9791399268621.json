@@ -1,30 +1,42 @@
 {
   "id": "isbn-9791399268621",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Opciones Financieras: Manual de estrategias y secretos para inversores y traders, de David Cánovas Expósito, encaja con quien quiere un manual en castellano sobre opciones financieras para inversores y traders. No encaja con quien busca novela o con quien evita los manuales de economía.",
+      "texto": "David Cánovas Expósito dirige Opciones Financieras a inversores y traders, como manual de estrategias. El título delimita tanto el instrumento, las opciones financieras, como el público profesional al que se orienta el manual.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda dentro de los formatos disponibles. Las 333 páginas en tapa blanda de Lotus Trading Academy permiten tener esquemas y estrategias a mano para estudio y anotación.",
+      "texto": "Opciones Financieras, de David Cánovas Expósito, ocupa 333 páginas en tapa blanda de Lotus Trading Academy. El manual para inversores y traders está en castellano, fechado el 2026-09-16, sin versión Kindle.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El crack de 1929: La burbuja, el pánico y las lecciones que todo inversor y trader debería conocer., de David Cánovas Expósito, mira a un episodio histórico concreto. Opciones Financieras se presenta en cambio como manual de estrategias para inversores y traders.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399268638"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9d75c49ad618778",
+  "fuente_hash": "7798b826fb5cd5e4",
   "origen": "meta-web"
 }

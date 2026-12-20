@@ -1,27 +1,52 @@
 {
   "id": "isbn-9788410633001",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere estudiar Éxodo 1,15-22 a través de Sifrá y Puá, las valientes parteras que salvaron al pueblo: Narración, análisis y recepción de Éxodo 1,15-22, dentro de Religión y espiritualidad. No encaja con quien busca ficción bíblica novelada o un devocionario general sin foco en un pasaje concreto.",
+      "texto": "Quienes trabajan la exégesis o la lectura bíblica detenida hallan en Sifrá y Puá, las valientes parteras que salvaron al pueblo: Narración, análisis y recepción de Éxodo 1,15-22 (Profundizar en la Palabra), de Facundo Mela, un estudio breve de 96 páginas. Su foco se ciñe a un pasaje concreto de Éxodo 1,15-22.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El recorrido examina narración, análisis y recepción de Éxodo 1,15-22 dentro de la colección Profundizar en la Palabra. Editado por Editorial Verbo Divino el 2026-09-22, queda adscrito a Religión y espiritualidad.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 96 páginas de Editorial Verbo Divino que permiten anotar y llevarlo a grupo de estudio. Al no haber Kindle ni audiolibro, la consulta se hace en papel.",
+      "texto": "La ficha solo contempla Tapa blanda para esta edición en castellano de Editorial Verbo Divino, con 96 páginas. El asiento Tapa blanda · Editorial Verbo Divino fija el formato físico sin alternativa digital.",
       "evidencias": [
         "formatos_disponibles",
+        "idioma",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El tiempo de la promesa: El Antiguo Testamento en la liturgia de Adviento (Acción pastoral), de Pierfrancesco Cocco, este estudio prioriza el comentario de un pasaje bíblico frente al uso litúrgico estacional. Con Evangelio 2027 (Fuera de colección (Salesianos)), de José Gómez Palacios, se aparta del calendario diario de lecturas para centrarse en un solo episodio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410632905",
+        "isbn-9788428844192"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a2b4a2d017601fd0",
-  "origen": "meta-web"
+  "fuente_hash": "848137b26bc0add0",
+  "origen": "gemini-web"
 }

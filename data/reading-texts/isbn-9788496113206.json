@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la relación entre las invenciones y la imagen de España. Su enfoque en el arte y el diseño encaja menos con quienes buscan un manual práctico para desarrollar sus propios inventos.",
+      "texto": "O.A. Oficina Española de Patentes y Marcas firma La imagen de España a través de sus invenciones. Quien quiere mirar España desde sus invenciones, y no desde un reinado o una guerra, tiene el enfoque en el título y 450 páginas para desarrollarlo.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 450 páginas en un volumen físico. Este tipo de encuadernación facilita la consulta sobre una mesa y permite colocar marcadores para recuperar los pasajes de interés.",
+      "texto": "O.A. Oficina Española de Patentes y Marcas respalda un volumen extenso de 450 páginas en tapa blanda sobre las invenciones de España. Esa magnitud impresa en castellano no tiene contrapartida en Kindle ni en audiolibro dentro de los formatos disponibles.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia del cine en España: El nacimiento de una industria cultural (1896-1931): 47 (Hispanoscope) también reconstruye una imagen de España desde un sector concreto. La imagen de España a través de sus invenciones cambia el cine por las invenciones como hilo conductor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399033120"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cc1147b04d051971",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

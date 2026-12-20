@@ -4,35 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos que disfrutan de las novelas de misterio con elementos románticos. Su combinación de suspense y romance se distancia de las preferencias de quienes buscan una lectura exclusivamente sentimental.",
+      "texto": "Quienes busquen intriga psicológica con cruce romántico hallarán en Colleen Hoover una propuesta de 416 páginas bajo el sello Editorial Planeta. Verity. La sombra de un engaño: Edición especial con cantos tintados reúne las etiquetas de Romance y Misterio y thriller. El relato mantiene el foco en el engaño como eje narrativo.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El rasgo distintivo de esta edición especial son los cantos tintados, un acabado decorativo aplicado a los bordes de las páginas. Editorial Planeta presenta la obra en castellano, con encuadernación en tapa dura y una extensión de 416 páginas.",
+      "texto": "Cantos tintados y encuadernación en tapa dura distinguen este ejemplar de Editorial Planeta frente a tiradas convencionales. El título completo es Verity. La sombra de un engaño: Edición especial con cantos tintados, con 416 páginas en castellano. Su registro corresponde al ISBN 9788408325161.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "idioma",
+        "edicion",
         "formato_edicion",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege el volumen de 416 páginas y conserva su estructura durante el uso habitual. Los cantos tintados aportan un elemento ornamental de interés para quienes buscan una edición física de colección o destinada a regalo.",
+      "texto": "Tapa dura define la única opción disponible en esta ficha de 416 páginas editada por Editorial Planeta. El registro indica castellano, sin alternativa en tapa blanda ni electrónica. La mención a cantos tintados forma parte de la propia edición impresa.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "idioma",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Layla: Por la autora de Romper el círculo, de Colleen Hoover, comparte autoría pero aquí el reclamo explícito gira en torno a un engaño con edición especial en tapa dura. Con 9 de noviembre (Bestseller), de Colleen Hoover, difiere en el planteamiento de partida al situar el misterio y el thriller junto al romance.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408319375",
+        "isbn-9788408328100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9f4ab96dbdef1a7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "31bf5a9445994e2a",
+  "origen": "gemini-web"
 }

@@ -4,18 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan cómic de fantasía y aventuras, con un componente de terror señalado en su clasificación editorial. No es la opción para quien prefiere una novela solo en texto o una historia sin elementos fantásticos.",
+      "texto": "El espejo de las mil caras abre Lili Ghost, identificado en el título como nº 01 dentro de Cómic infantil juvenil. Jc Deveney 84372, Sébastien Spagnolo y David Dany firman este inicio de serie.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa dura, un formato resistente para un cómic de 80 páginas que se va a releer o prestar. Esa extensión breve también lo hace manejable para leerlo de una sentada y guardarlo en una estantería infantil.",
+      "texto": "Planeta Cómic lo publica en tapa dura, con 80 páginas en castellano. Esa encuadernación es la única recogida en los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La bibliotecaria nocturna nº 01: 1 (Cómic infantil juvenil), de Christopher Lincoln, comparte colección y arranque numerado. Lili Ghost nº 01: El espejo de las mil caras: 1 (Cómic infantil juvenil) se diferencia por centrar su título en ese espejo y en Lili Ghost.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411613392"
       ]
     }
   ],

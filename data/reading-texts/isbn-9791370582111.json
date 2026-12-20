@@ -4,38 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que disfrutan de las aventuras contadas mediante viñetas y buscan una lectura de extensión moderada. Sus 160 páginas se ajustan menos a quienes prefieren novelas extensas narradas en prosa.",
+      "texto": "Novela gráfica juvenil de Gabe Soria y Sandy Jarrell encuadrada en la línea DC Young Adults. Recoge Jimmy Olsen's SuperCyclopedia y gira en torno a Jimmy Olsen, el mejor amigo de Superman, en su día a día como chico corriente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Aventuras en clave juvenil centradas en un protagonista humano que siente vivir a la sombra de un compañero volador y heroico como Superman. El punto de partida se aleja de los grandes combates cósmicos para atender a la perspectiva de Jimmy Olsen.",
       "evidencias": [
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de formato bunko reúne 160 páginas de cómic de aventuras en castellano. Su tamaño compacto y su cubierta flexible facilitan llevarla en la mochila sin ocupar demasiado espacio. Para un lector juvenil, su extensión permite repartir la lectura entre trayectos, descansos o ratos de ocio sin cargar con un tomo voluminoso.",
+      "texto": "Formato bunko en tapa blanda de 160 páginas para la edición en castellano de Gabe Soria y Sandy Jarrell, identificada con el ISBN 9791370582111. Panini DC fija su lanzamiento editorial el 2026-12-17 y no ofrece variantes en tapa dura, Kindle o audiolibro dentro del catálogo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
+        "editorial",
         "edicion",
-        "categorias",
-        "idioma"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Archie y Sabrina 2 (SIN COLECCION) la participación de Sandy Jarrell. La diferencia está en los personajes que protagonizan cada título y en la colaboración de Gabe Soria frente al equipo creativo de Archie y Sabrina 2 (SIN COLECCION).",
+      "texto": "Comparte a Sandy Jarrell en el apartado artístico con Archie y Sabrina 2 (SIN COLECCION), además de un enfoque juvenil de personajes de cómic. En contraste, Biblioteca los nuevos titanes 01, de Marv Wolfmann y George Perez, recopila cómics clásicos de equipos como DC Comics Presents 26 y The New Teen Titans 1-8 con un tono superheroico distinto.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788467944020"
+        "isbn-9788467944020",
+        "isbn-9791370582036"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1caa3e27220de9c3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "de7086bf48d26e2a",
+  "origen": "gemini-web"
 }

@@ -1,27 +1,45 @@
 {
   "id": "isbn-9789564077901",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en estudiar las relaciones entre el derecho y la literatura. Su naturaleza de tratado jurídico lo aleja de las novelas de temática judicial y de las lecturas destinadas exclusivamente al entretenimiento.",
+      "texto": "La relación entre derecho y literatura es el tema de Tratado De Derecho Y Literatura, de Gonzalo Ana Dobratinich. La obra se orienta a lectores adultos interesados en el estudio jurídico y en sus conexiones con la creación literaria, dentro de un planteamiento de tratado.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 416 páginas del tratado y permite trabajar directamente sobre el texto. Es un formato que facilita el subrayado, la incorporación de notas y la consulta de pasajes durante sesiones de estudio.",
+      "texto": "Tratado De Derecho Y Literatura se presenta en tapa blanda, con formato Bunko y 416 páginas. Ediciones Olejnik publica esta edición de Gonzalo Ana Dobratinich en castellano, con el ISBN 9789564077901.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Argumentacion Juridica, de Carlos Parma, comparte con Tratado De Derecho Y Literatura el interés por el estudio conceptual del derecho. Carlos Parma delimita su obra a la argumentación jurídica; Gonzalo Ana Dobratinich examina la relación entre el derecho y la literatura mediante un tratado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789564078014"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0cda78e85a3c6cd0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "319d0abe888695b8",
+  "origen": "copilot-web"
 }

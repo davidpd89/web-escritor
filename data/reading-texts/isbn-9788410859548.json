@@ -1,27 +1,45 @@
 {
   "id": "isbn-9788410859548",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja con tributos y necesita consultar la jurisprudencia casacional del año 2025 reunida en un solo volumen. No encaja con quien busca una introducción general al derecho fiscal ni con quien no maneja el lenguaje jurídico tributario.",
+      "texto": "Jurisprudencia casacional en materia tributaria. Año 2025 (Gran Monografía), de Diego Marin-Barnuevo Fabo, se centra en la jurisprudencia de casación sobre cuestiones fiscales correspondiente a 2025. Su objeto es el estudio de decisiones judiciales en materia tributaria, dentro de una monografía jurídica de 550 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que aguanta bien la consulta frecuente y la permanencia en la biblioteca de despacho. Sus 550 páginas lo hacen un volumen de referencia para tener a mano, más que un libro para llevar en cada desplazamiento.",
+      "texto": "Aranzadi presenta Jurisprudencia casacional en materia tributaria. Año 2025 (Gran Monografía) en tapa dura, con 550 páginas en castellano. La edición de Diego Marin-Barnuevo Fabo tiene fecha de publicación del 28 de junio de 2026 y corresponde al volumen dedicado a la jurisprudencia de 2025.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho tributario en la era de la Inteligencia artificial: Un análisis desde el ordenamiento jurídico español (Monografía), de Carlos Pedrosa Lopez, comparte con Jurisprudencia casacional en materia tributaria. Año 2025 (Gran Monografía) el estudio especializado del Derecho tributario. La diferencia está en el objeto: Carlos Pedrosa Lopez examina la inteligencia artificial en la Administración tributaria española y sus límites jurídicos, mientras que Diego Marin-Barnuevo Fabo se centra en la jurisprudencia casacional correspondiente a 2025.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370610586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61f624397c418e0a",
-  "origen": "meta-web"
+  "fuente_hash": "9fa4bde2715eca1f",
+  "origen": "copilot-web"
 }

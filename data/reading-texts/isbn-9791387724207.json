@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público juvenil que consulta récords de Fórmula 1 en un libro ilustrado de referencia de Montse Triviño González. World Fórmula 1 Records 2026 (No ficción ilustrados) suma 192 páginas de Montena, orientadas a ocio y aficiones. Quien busque ficción o una biografía narrada encontrará datos para hojear por apartados.",
+      "texto": "Montse Triviño González firma World Fórmula 1 Records 2026 (No ficción ilustrados) para público juvenil. Quien busca récords de Fórmula 1 en libro ilustrado tiene el año 2026 marcado en portada.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, en la edición de Montena. Para un volumen ilustrado de 192 páginas sobre Fórmula 1, la tapa dura protege mejor la consulta repetida y el uso compartido. También se presenta mejor como regalo juvenil que una tapa blanda.",
+      "texto": "192 páginas suma el volumen de Montena en tapa dura. No consta en tapa blanda ni en Kindle.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "World Football Records 2026 (No ficción ilustrados), de Miguel Trujillo Fernández, comparte 2026 y No ficción ilustrados, pero trata fútbol frente a la Fórmula 1 de Montse Triviño González. LaLiga. Anuario oficial temporada 21-22: Estadísticas, datos, rankings y mucho más (No ficción ilustrados), de LaLiga, se limita a LaLiga y a la temporada 21-22.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387598167",
+        "isbn-9788418798948"
       ]
     }
   ],

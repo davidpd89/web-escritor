@@ -1,27 +1,45 @@
 {
   "id": "isbn-9788410871625",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita un manual de dermatología de consulta rápida y sistemática. No encaja con quien busca narrativa o divulgación general, por tratarse de Manuales y formación con 384 páginas de contenido clínico.",
+      "texto": "La dermatología es la materia específica del Manual Washington de dermatología (The Washington Manual®), dirigido a lectores que estudian esta especialidad médica o necesitan formación sobre ella. Martha Laurin Council, David Sheinbein MD y Lynn A. Cornelius MD firman este manual técnico de la colección The Washington Manual®.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda. Con 384 páginas, funciona como libro de bolsillo de bata, fácil de hojear entre consultas y de transportar frente a ediciones más pesadas.",
+      "texto": "Manual Washington de dermatología (The Washington Manual®) se publica en tapa blanda, con 384 páginas en castellano. Lippincott Williams & Wilkins edita este volumen de Martha Laurin Council, David Sheinbein MD y Lynn A. Cornelius MD. La encuadernación corresponde a una edición impresa de formación médica.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lippincott. Histología de bolsillo y Manual Washington de dermatología (The Washington Manual®) comparten su orientación hacia el estudio de materias médicas. Lisa M.J. Lee PhD centra el primero en la histología y lo presenta como obra de bolsillo, mientras que Martha Laurin Council, David Sheinbein MD y Lynn A. Cornelius MD dedican el segundo a la dermatología dentro de The Washington Manual®.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410871007"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b6c4c7f5b060b02",
-  "origen": "meta-web"
+  "fuente_hash": "ba0ce760cde4477c",
+  "origen": "copilot-web"
 }

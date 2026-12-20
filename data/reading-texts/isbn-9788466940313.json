@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en historia de la ciencia y en el papel de las ilustradoras científicas en la Universidad Central, como recogen Ana Cabeza Llorca y Victoria López-Acevedo Cornejo. No encaja con quien busca un libro de técnicas de dibujo actual sin contexto histórico.",
+      "texto": "Ana Cabeza Llorca y Victoria López-Acevedo Cornejo recuperan a las ilustradoras científicas llamadas dibujantas en la Universidad Central. Quien busque historia de la ilustración científica y de las mujeres que la ejercieron tiene ahí su foco.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la figura de las dibujantas en la Universidad Central y su trabajo como ilustradoras científicas en la sombra. Lo hace dentro de la colección Hemisferios de Igualdad, en una edición de 165 páginas incluida en arte y diseño e historia.",
+      "texto": "Dibujantas en la Universidad Central es la expresión que concreta el tema de las ilustradoras científicas en la sombra. 8 (Hemisferios de Igualdad) indica su lugar dentro de esa colección.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 165 páginas permiten ver las ilustraciones con buen tamaño y llevar el volumen a archivo o biblioteca. Al estar solo en ese formato, no hay alternativa en Kindle o audiolibro para este título.",
+      "texto": "165 páginas en tapa blanda edita Ediciones Complutense para el estudio de Ana Cabeza Llorca y Victoria López-Acevedo Cornejo. Las dibujantas de la Universidad Central ocupan ese volumen, número 8 de Hemisferios de Igualdad. No consta Kindle ni audiolibro.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rita Hayworth en la España de Franco: estrellas de Hollywood, feminidad y nacionalcatolicismo: 2 (Arte(s)) también examina la representación de las mujeres, pero desde el cine y una estrella concreta. Aquí las protagonistas son ilustradoras científicas de la Universidad Central.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466939621"
       ]
     }
   ],

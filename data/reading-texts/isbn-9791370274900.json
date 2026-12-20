@@ -1,39 +1,43 @@
 {
   "id": "isbn-9791370274900",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a estudiantes y profesionales interesados en la comercialización de servicios turísticos y la atención informativa al visitante. No responde a las necesidades de quienes buscan itinerarios vacacionales o recomendaciones sobre destinos concretos.",
+      "texto": "Productos y servicios turísticos locales, su promoción y su comercialización, ocupan el HOTI0108 de Elsa Rubio Duce. Encaja en la formación de quien informa al visitante y promociona un destino local.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El formato en tapa blanda reúne 212 páginas destinadas al estudio de la promoción turística local. La edición impresa permite incorporar anotaciones durante la formación y señalar contenidos para su consulta posterior.",
+      "texto": "212 páginas en tapa blanda edita IC Editorial para HOTI0108, en castellano y con fecha 2026-10-19. Elsa Rubio Duce firma Promoción y comercialización de productos y servicios turísticos locales en ese único volumen impreso. No aparece Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora e interés por la comercialización con Psicología de ventas en pequeños establecimientos comerciales-COMT0107, de Elsa Rubio Duce. Mientras ese manual aborda la dimensión psicológica de la venta en comercios, este se concentra en la promoción de servicios turísticos locales y la información al visitante.",
+      "texto": "Planes de emergencia y evacuación en locales de ocio nocturno-SEAD307PO comparte autoría de Elsa Rubio Duce y formato de curso codificado. Aquel planifica emergencias en ocio nocturno; este HOTI0108 promociona productos y servicios turísticos locales e informa al visitante.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788411354721"
+        "isbn-9791388586842"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d0d97c837d799d1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4a42cfc8e9d673ca",
+  "origen": "meta-web"
 }

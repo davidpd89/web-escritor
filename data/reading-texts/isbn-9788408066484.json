@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yo soy el Diego: 1 (Biografías y Memorias), de Diego Armando Maradona, encaja con quien quiere conocer la vida del futbolista contada por él mismo. No encaja con quien busca una biografía escrita por un tercero, porque el autor es el propio protagonista.",
+      "texto": "Diego Armando Maradona firma Yo soy el Diego: 1 (Biografías y Memorias) en primera persona desde el título. Las 384 páginas sitúan el relato en biografías y memorias con extensión amplia.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Yo soy el Diego: 1 (Biografías y Memorias), de Diego Armando Maradona, se publica en libro de bolsillo en la edición de Booket. Con 384 páginas, pide varias sesiones de lectura seguida para recorrer la vida del protagonista. El bolsillo cabe en el abrigo o la mochila y permite leer en trayectos sin cargar con un volumen pesado.",
+      "texto": "Booket lo sacó en junio de 2021 como libro de bolsillo flexible: Yo soy el Diego: 1 (Biografías y Memorias), de Diego Armando Maradona. Pese al formato de bolsillo, suma 384 páginas en castellano, así que sigue siendo un tomo consistente de biografías y memorias. El ISBN 9788408066484 no lleva Kindle asociado para leerlo en pantalla.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "edicion",
+        "formatos_disponibles",
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "categorias",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Yo sostenido: Historia de un juguete casi roto (Biografías y Memorias), de Víctor Elías, comparte colección Biografías y Memorias y el yo en el título. Yo soy el Diego: 1 (Biografías y Memorias) se atribuye a Diego Armando Maradona y lleva el número 1.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408315445"
       ]
     }
   ],

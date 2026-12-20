@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Resident Evil death Island ED. Cartone (Manga) en formato manga y en castellano. Sus 240 páginas lo sitúan como una lectura gráfica extensa, menos adecuada para quien prefiera una novela solo en texto.",
+      "texto": "Resident Evil death Island ED. Cartone (Manga) lleva las firmas de CAPCOM, Death Island Film Partners y ZINO. Es manga vinculado por su título a Resident Evil, con 240 páginas en castellano.",
       "evidencias": [
         "titulo",
-        "idioma",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en castellano de Norma Editorial se ofrece en tapa dura, con 240 páginas. Esa cubierta rígida protege mejor un manga de ese grosor si se va a releer, prestar o guardar en una estantería junto a otros tomos. Para llevarlo a diario resulta menos práctico, porque mantiene su forma y ocupa más en una mochila pequeña que un ejemplar flexible.",
+      "texto": "Norma Editorial lo edita en tapa dura, sin otra opción en los formatos disponibles. El volumen suma 240 páginas y se identifica en el título como ED. Cartone (Manga).",
       "evidencias": [
+        "titulo",
         "editorial",
-        "idioma",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Animales humanos nº 01: 1 (Manga Seinen), de Takuya Okada, comparte el terreno del manga, pero se identifica como Manga Seinen y como nº 01. Resident Evil death Island ED. Cartone (Manga) se distingue por nombrar Resident Evil y a CAPCOM entre sus autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387779429"
       ]
     }
   ],

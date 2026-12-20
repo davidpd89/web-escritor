@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere 24 historias navideñas románticas en formato relato corto. 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, suma 474 páginas de Romance y Relatos. No encaja con quien no busca una antología centrada en Navidad.",
+      "texto": "24 historias para enamorarte en navidad reúne relatos navideños de Patricia Bonet. La editorial lo incluye en romance y aventuras, con la Navidad como marco de cada pieza. Quien busca romance en relatos cortos navideños encuentra esa estructura numerada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda sus 474 páginas se leen como libro de mesa y de préstamo. En Kindle, 24 historias para enamorarte en navidad: Relatos navideños permite llevar las 24 historias en el móvil y retomar cada relato por separado.",
+      "texto": "474 páginas en tapa blanda publica Patricia Rozalén Bonet en castellano. Kindle acompaña a 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet. El tomo impreso reúne los 24 relatos en un volumen extenso.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un deseo por Navidad: 24 días para enamorarte (Lit - New Adult) comparte Navidad, enamoramiento y el número 24, pero con varios autores. Patricia Bonet firma en solitario sus 24 historias.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370310226"
       ]
     }
   ],

@@ -4,33 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la poesía y las preguntas filosóficas sobre el universo y los límites del conocimiento. Por su planteamiento interrogativo y abstracto, se aleja de los libros orientados a explicaciones prácticas o instrucciones concretas.",
+      "texto": "Carlos Blanco firma un volumen breve de 122 páginas orientado a lectores interesados en la indagación filosófica y poética sobre el misterio. Quienes busquen narrativa lineal, argumentos sistemáticos o manuales prácticos no encontrarán ese desarrollo en esta entrega de ARS NOVA.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
         "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El eje temático es la relación entre lo que se conoce del universo y aquello que permanece fuera de la experiencia humana. Las preguntas del título sitúan el misterio y los límites de la percepción en el centro de una obra clasificada dentro de la poesía y la filosofía.",
+      "texto": "Las preguntas sobre universos aún no explorados y la persistencia de un misterio mayor que lo pensado guían el recorrido del texto. Su enfoque parte de la formulación abierta en castellano bajo el sello Ars Poetica, sin desarrollar tratados exhaustivos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en tapa blanda, con 122 páginas en castellano y edición de Ars Poetica. Su extensión permite abordar el volumen por partes y volver físicamente a los pasajes que interesen durante la lectura.",
+      "texto": "La única edición registrada corresponde a tapa blanda publicada por Ars Poetica el 2026-10-21 con 122 páginas. El ejemplar reúne el texto en castellano bajo el ISBN 9788418536939, sin variantes digitales ni de cubierta rígida.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En las esquinas del firmamento: ¿Qué universos aún no hemos explorado? ¿Cómo no sentir que subsiste un misterio siempre más grande que todo lo pensado y todo lo percibido?: 4 (ARS NOVA) comparte el registro contemplativo con El profeta, de Kahlil Gibran: El profeta, de Kahlil Gibran. Frente a la forma aforística y moral de Sentencias De P. Siro, D. Laberio, Seneca Y De Algunos Otros Antiguos: Comprehendidas Cada Una En Un Verso Yambico Por Orden Alfabetico, de Decio Laberio: Sentencias De P., este título se articula en torno a preguntas cosmológicas numeradas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411191296",
+        "isbn-9781021175199"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "77c69d41b1cb3e75",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

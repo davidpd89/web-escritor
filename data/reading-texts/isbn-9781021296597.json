@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de los relatos y quiere leer cuentos de Federico Degetau Y González en castellano. Quien busque una novela larga con una sola trama seguida no encontrará ese formato, porque aquí la lectura se organiza en cuentos y suma 252 páginas.",
+      "texto": "Cuentos reunidos para el viaje dan título a Cuentos Para El Viaje..., de Federico Degetau Y González. Quien prefiere relatos breves frente a una novela larga encuentra aquí esa estructura de cuentos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Legare Street Press. Sus 252 páginas permiten leer un cuento en cada sesión sin cargar con un volumen grande, y la edición se guarda bien en una estantería.",
+      "texto": "252 páginas ocupa Cuentos Para El Viaje... en tapa blanda. Legare Street Press no ofrece otro formato disponible para esta edición.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obras De Rabindranath Tagore: Mashi, Y Otros Cuentos... nombra a Mashi antes de anunciar otros cuentos de Rabindranath Tagore. Los Mil Y Un Dias: Cuentos Persas, Indios, Turcos Y Chinos. Ed., Ilustrada... agrupa en cambio cuentos persas, indios, turcos y chinos. Cuentos Para El Viaje..., de Federico Degetau Y González, ordena los suyos bajo la idea del viaje, sin procedencia geográfica en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021230836",
+        "isbn-9781021174192"
       ]
     }
   ],

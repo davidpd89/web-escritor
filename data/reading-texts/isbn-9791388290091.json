@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca una novela de 370 páginas que combina misterio y ciencia ficción en castellano. No llegará sola, de Jorge Esperón, está editada por Platero CoolBooks en tapa blanda y la editorial la incluye en ciencia ficción y novela juvenil, por lo que puede no encajar si se quiere thriller realista sin componente especulativo.",
+      "texto": "Jorge Esperón firma No llegará sola, incluida en ciencia ficción y novela juvenil según la descripción editorial. Sus 370 páginas la alejan de una lectura juvenil breve y la acercan a una novela de recorrido largo. Platero CoolBooks la publica en castellano.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda en formatos disponibles, en la edición de Platero CoolBooks con 370 páginas en castellano. Con ese número de páginas en blanda resulta cómodo de sostener para una novela de ciencia ficción y misterio que se lee seguida, y ocupa poco en estantería. La edición es del 2026-09-09, pensada para transporte y lectura diaria sin el peso de la tapa dura.",
+      "texto": "No llegará sola, de Jorge Esperón, se ofrece únicamente en tapa blanda de Platero CoolBooks. El volumen suma 370 páginas, por lo que la decisión no es entre soportes, sino sobre ese ejemplar impreso concreto. No aparece Kindle entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
         "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "categorias",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El legado de Ilión, de Michi Villalba Grao, comparte el espacio de la ficción especulativa juvenil del catálogo. No llegará sola se diferencia por la firma de Jorge Esperón y sus 370 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388391378"
       ]
     }
   ],

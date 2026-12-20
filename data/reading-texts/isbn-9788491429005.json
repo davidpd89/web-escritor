@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historias De Miedo (Calcetín), de Angela Sommer-Bodenburg, encaja con lectores jóvenes que disfrutan de los relatos de miedo en formato corto. Sus 128 páginas permiten leer una historia cada vez sin tener que seguir una trama larga. No encaja con quien busque una novela extensa o prefiera evitar los sustos y las escenas inquietantes.",
+      "texto": "Angela Sommer-Bodenburg reúne Historias De Miedo en la colección Calcetín, con 128 páginas y orientación juvenil. El plural historias anuncia relatos de miedo, no una novela única y larga.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Historias De Miedo (Calcetín), de Angela Sommer-Bodenburg, se lleva con facilidad y se lee en ratos cortos, con sus 128 páginas repartidas en relatos. En tapa dura, el ejemplar aguanta mejor la relectura y el préstamo, y queda más protegido en la mochila. La elección depende de si se prioriza llevarlo encima o conservarlo.",
+      "texto": "Historias De Miedo (Calcetín), de Angela Sommer-Bodenburg, tiene 128 páginas y sale en tapa dura y tapa blanda con Algar Editorial. La elección se limita a esas dos encuadernaciones para la colección Calcetín, sin Kindle ni audiolibro en los formatos disponibles.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Horrores invisibles: 13 (centellas), de Gertrude Barrows, comparte el miedo y el horror en el título. Historias De Miedo (Calcetín) se diferencia por la colección Calcetín y la firma de Angela Sommer-Bodenburg.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419550187"
       ]
     }
   ],

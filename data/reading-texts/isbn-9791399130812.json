@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados en una novela de Keyi Sheng de 384 páginas. Quien busque una lectura breve o un libro práctico de familia e historia encontrará aquí una obra de ficción extensa.",
+      "texto": "Keyi Sheng titula su novela Las chicas del Norte y la desarrolla en 384 páginas. Editorial Más Al Este la publica en castellano dentro de narrativa contemporánea. El norte del título y las chicas nombradas marcan su foco nominal.",
       "evidencias": [
         "autores",
+        "titulo",
         "numero_paginas",
+        "editorial",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 384 páginas forman un volumen manejable para leer en casa o transportar en una bolsa. En Kindle se lleva completo en el móvil, una opción práctica si se lee en trayectos cortos.",
+      "texto": "384 páginas en tapa blanda forman Las chicas del Norte de Keyi Sheng. Editorial Más Al Este ofrece también la versión en Kindle en castellano. No figura audiolibro ni tapa dura entre las opciones.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cada mes de mayo: 222 (Narrativa), de Carmen López, comparte el marco narrativo con una referencia temporal en el título. Cometas en el cielo / The Kite Runner, de Khaled Hosseini, presenta título en castellano e inglés, frente al título único de Keyi Sheng.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388263729",
+        "isbn-9786073865692"
       ]
     }
   ],

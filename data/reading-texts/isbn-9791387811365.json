@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Martín Garrido plantea en Las diez muertes de Francisco franco (Contemporáneos) un cruce de novela histórica y misterio y thriller para público adulto habituado a lecturas largas de 504 páginas. Quien busque un ensayo breve o ficción sin componente de intriga quedará fuera de su registro.",
+      "texto": "Martín Garrido plantea Las diez muertes de Francisco franco (Contemporáneos) como eje narrativo. Quien busca misterio en torno a Francisco franco encuentra ese nombre y ese número, diez, en el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 504 páginas, la edición en tapa blanda de Editorial Berenice ofrece un volumen de sobremesa para lectura continuada en casa. La opción Kindle permite consultar la obra en pantalla y trasladarla en el móvil sin cargar con el tomo.",
+      "texto": "Editorial Berenice ofrece tapa blanda y Kindle para las 504 páginas recogidas. La tapa blanda es la edición en castellano identificada en edición.",
       "evidencias": [
-        "numero_paginas",
         "editorial",
-        "formatos_disponibles"
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los suicidios de Gardel (Narrativa) pone los suicidios de Gardel en el centro, frente a las diez muertes de Francisco franco. Cielo rojo sobre Glasgow (Serie Joseph Gunner 1) (Andanzas) sitúa su cielo rojo sobre Glasgow y se identifica como Serie Joseph Gunner 1.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388019838",
+        "isbn-9788411077958"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "34cc8080cdf32545",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

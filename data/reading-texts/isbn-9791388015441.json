@@ -4,24 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio y quiere leer La habitación de las voces (KING) de Dreda Say Mitchell. No encaja con quien espera ensayo o libro práctico, porque la editorial lo incluye en misterio y en Misterio y thriller.",
+      "texto": "Dreda Say Mitchell construye el misterio alrededor de una habitación de voces, en KING. Quien busca misterio y thriller centrado en un espacio concreto tiene aquí ese punto de partida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, La habitación de las voces (KING) suma 416 páginas que piden marcapáginas y aguantan bien la lectura prolongada. Es el único formato, publicado por Newton Compton Editores en castellano el 2026-10-12.",
+      "texto": "416 páginas alcanza el volumen de Newton Compton Editores. Figura solo en tapa blanda, así que no hay elección entre impreso y digital.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El orfanato del lago (KING) comparte colección KING, pero traslada el foco a un orfanato. La habitación de las voces (KING) mantiene el misterio en una habitación, con Dreda Say Mitchell como autora.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388015427"
       ]
     }
   ],

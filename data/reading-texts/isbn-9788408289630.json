@@ -1,27 +1,49 @@
 {
   "id": "isbn-9788408289630",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien prepara la visita a Países Bajos con rutas detalladas, mapas y consejos de expertos. No sirve como guía de otro destino, porque sus 296 páginas se centran en Países Bajos.",
+      "texto": "Países Bajos es el territorio cubierto por esta guía de Lonely Planet, destinada a planificar recorridos por el país. Barbara Woolsey, Abigail Blasi, Mark Elliott, Catherine Le Nevez y Sara van Geloven presentan rutas detalladas, mapas y consejos de expertos para organizar las visitas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Países Bajos 2: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) organiza su propuesta alrededor de itinerarios y lugares de interés. Su enfoque combina cartografía y orientaciones prácticas para conocer Países Bajos desde una perspectiva de guía nacional.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda con 296 páginas. Ese formato se dobla y se consulta mejor durante el viaje que una cubierta rígida.",
+      "texto": "Geoplaneta publica Países Bajos 2: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) en tapa blanda. El volumen contiene 296 páginas en castellano, con fecha del 18 de septiembre de 2024 e ISBN 9788408289630.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ámsterdam 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Ciudad Lonely Planet) comparte con Países Bajos 2: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) el uso de mapas e itinerarios. La primera concentra su contenido en Ámsterdam como guía de ciudad; la segunda amplía el ámbito a Países Bajos mediante una guía de país.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408225652"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3fa9fe8cae1177ce",
-  "origen": "meta-web"
+  "fuente_hash": "6e77e2111cb44c51",
+  "origen": "copilot-web"
 }

@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de la fantasía y las aventuras y quiere leer De donde viene la magia, de Patricia Macías, en 236 páginas y en castellano. La editorial también la asocia al terror, así que conviene a quien acepte pasajes oscuros dentro de una historia de magia. No encaja con quien busque terror puro sin fantasía o una novela realista sin elementos mágicos.",
+      "texto": "De donde viene la magia, de Patricia Macías, se clasifica en fantasía y también en aventuras y terror. Esa mezcla marca una lectura de 236 páginas para quien busca lo fantástico con ese borde.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 236 páginas, en la edición de LiterUp Ediciones. El formato resulta cómodo para una lectura seguida y para llevar el libro fuera de casa.",
+      "texto": "LiterUp Ediciones presenta De donde viene la magia, de Patricia Macías, en tapa blanda como única presentación registrada. La referencia 9788412254488, del 2021-10-01, tiene 236 páginas en castellano y se clasifica en fantasía.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Baby Unicorns 2 - Nora y Chispas: Unidas por la magia, de Vanesa Pérez-Sauquillo, nombra a Nora y Chispas y la magia que las une. De donde viene la magia pregunta en cambio por el origen de la magia, sin protagonistas en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419868756"
       ]
     }
   ],

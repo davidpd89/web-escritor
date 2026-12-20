@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con seguidores de fantasía y aventuras que siguen manga por entregas y buscan un primer tomo. La corona del ladrador, vol. 1, de SHINACHIKU, tiene 208 páginas y la editorial lo sitúa en fantasía y cómic y novela gráfica. No encaja con quien quiera una novela solo en texto o una obra cerrada sin continuidad.",
+      "texto": "SHINACHIKU firma un primer volumen de fantasía y aventuras en formato cómic; el título lo identifica como el n.º 1. Con 208 páginas publicadas por Milky Way Ediciones el 2026-10-29, se dirige a quienes siguen entregas iniciales de series ilustradas.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, que es la edición de Milky Way Ediciones. Con 208 páginas, la tapa blanda aligera el tomo y facilita llevar el vol. 1 en la mochila. Para esta colección, el formato blando es el habitual de lectura y estantería.",
+      "texto": "Milky Way Ediciones edita La corona del ladrador, vol. 1 en tapa blanda con 208 páginas en castellano. Es la única opción recogida en la ficha, con fecha de publicación del 2026-10-29.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "titulo"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Albus cambia el mundo vol. 3, de Akihisa Maki, Miki Yatsubo: Albus cambia el mundo vol., La corona del ladrador, vol. 1 arranca como primer volumen de SHINACHIKU. También comparte estantería con Drifting dragons, vol. 21, de Taku Kuwabara: Drifting dragons, vol., aunque el título lo identifica como el n.º 1 frente a entregas avanzadas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388055898",
+        "isbn-9791388495137"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "95f463c3a4951992",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

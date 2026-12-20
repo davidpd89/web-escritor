@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que siguen Las aventuras de Lolota y quieren una entrega situada, según el título, en Nueva Zelanda. Con 40 páginas, no encaja con quien busca una novela larga de aventuras para leer durante varios días.",
+      "texto": "Ángel Fernández Fermoselle lleva a Lolota a Nueva Zelanda en la entrega que el título identifica como la 18 de Las aventuras de Lolota. Kailas Editorial lo incluye en infantil y lo fecha el 2026-04-09. Son 40 páginas en castellano centradas en ese destino concreto.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lolota en Nueva Zelanda: 18 (Las aventuras de Lolota), de Ángel Fernández Fermoselle, se ofrece solo en tapa dura en la edición de Kailas Editorial. Al ser un libro infantil de 40 páginas, esa cubierta resiste mejor que se abra muchas veces, se lea en el suelo o pase de un niño a otro. Si se busca algo muy ligero para llevar de viaje, conviene tener en cuenta que no hay una edición en tapa blanda ni en Kindle entre los formatos disponibles.",
+      "texto": "Kailas Editorial ofrece Lolota en Nueva Zelanda solo en tapa dura, sin Kindle entre los formatos disponibles. La entrega 18 de Las aventuras de Lolota está fechada el 2026-04-09. El volumen infantil suma 40 páginas en castellano.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hormitrópolis: La ciudad de las hormigas, de Angel Manuel Montero Anaya, construye su mundo alrededor de hormigas frente al viaje de Lolota a Nueva Zelanda. Los BuscaPistas 3 - El caso del robo de la Mona Louisa (Jóvenes lectores), de Teresa Blanch y José Ángel Labari, plantea un caso de robo en su entrega 3.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409897506",
+        "isbn-9788490430040"
       ]
     }
   ],

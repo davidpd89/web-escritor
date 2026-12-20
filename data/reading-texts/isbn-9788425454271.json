@@ -1,30 +1,55 @@
 {
   "id": "isbn-9788425454271",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la contemplación y la espiritualidad; quienes busquen ficción o un manual técnico encontrarán otro enfoque. Javier Melloni firma una obra breve de 160 páginas editada por Herder Editorial en castellano. El título lo identifica como el n.º I dentro de esta serie.",
+      "texto": "Voces de la mística I: Invitación a la contemplación (Fuera de Colección) reúne textos de distintas tradiciones para examinar la experiencia de lo trascendente. Javier Melloni propone una lectura que atraviesa épocas y culturas, desde Lao Tse hasta Carlos Castaneda, con especial atención a la contemplación y las diferentes formas de comprender la realidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La mística se examina como una experiencia que trasciende las divisiones entre credos en Voces de la mística I: Invitación a la contemplación (Fuera de Colección). Javier Melloni selecciona treinta y tres escritos aparecidos en El Ciervo y los dispone según su antigüedad. El recorrido parte del Tao te king, atribuido a Lao Tse, y alcanza a Carlos Castaneda, con una reflexión sobre la unidad que subyace a la realidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 160 páginas resultan manejables para subrayar o guardar en una estantería tras la lectura. En Kindle, el mismo texto cabe en el móvil o en el lector electrónico para consultarlo en desplazamientos.",
+      "texto": "Herder Editorial publica Voces de la mística I: Invitación a la contemplación (Fuera de Colección) en tapa blanda, con 160 páginas en castellano. También figura en formato Kindle, por lo que la selección de textos de Javier Melloni puede leerse tanto en la edición impresa como en versión digital.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Voces de la mística II (Fuera de Colección) prolonga la recopilación de escritos espirituales iniciada por Javier Melloni en Voces de la mística I: Invitación a la contemplación (Fuera de Colección). El primer volumen presenta treinta y tres textos procedentes de El Ciervo y organizados por época, mientras el segundo incorpora otra selección centrada en las experiencias de trascendencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425454288"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48a55d9fd8cc7a2e",
-  "origen": "gemini-web"
+  "fuente_hash": "ab7b87fad730d4bd",
+  "origen": "copilot-web"
 }

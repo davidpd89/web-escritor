@@ -1,28 +1,43 @@
 {
   "id": "isbn-9791388279201",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan ocio interactivo y deducción, no una novela al uso. El asesino no es Alice: El librojuego con más de 46.600 sospechosos (Voces de hoy) propone investigar con 216 páginas, así que no es para quien quiere solo leer sin decidir.",
+      "texto": "Más de 46.600 sospechosos plantea El asesino no es Alice: El librojuego con más de 46.600 sospechosos (Voces de hoy). Iris Starling lo convierte en un librojuego de misterio y tiempo libre.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda. Con 216 páginas, El asesino no es Alice: El librojuego con más de 46.600 sospechosos (Voces de hoy) permite ir y venir entre páginas, anotar y jugar en papel, algo más engorroso en pantalla.",
+      "texto": "Temas de Hoy publica El asesino no es Alice: El librojuego con más de 46.600 sospechosos (Voces de hoy) en tapa blanda. Iris Starling reúne 216 páginas en castellano para este librojuego fechado el 22 de julio de 2026. Kindle y audiolibro quedan fuera.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Murdle: Muchos más crímenes por resolver: 100 acertijos nuevos para agudizar tu lógica y desenmascarar al asesino (Voces de hoy) reparte la deducción en 100 acertijos. El asesino no es Alice concentra el reto en más de 46.600 sospechosos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387869953"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b336b4946c44fb92",
+  "fuente_hash": "09edc215453ff822",
   "origen": "meta-web"
 }

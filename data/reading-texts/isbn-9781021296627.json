@@ -1,29 +1,43 @@
 {
   "id": "isbn-9781021296627",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que necesitan formularios arreglados a la ley de enjuiciamiento civil, incluidos jurisdicción voluntaria y casación. No encaja con quien busca teoría jurídica sin modelos de escritos.",
+      "texto": "Formularios para jurisdicción voluntaria, segunda instancia, recursos de fuerza y casación reúnen Santos Hidalgo y Baldomero Blanco. Los usa quien necesita modelos arreglados a la Ley De Enjuiciamiento Civil.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 112 páginas de formularios arreglados a la ley de enjuiciamiento civil, de Santos Hidalgo y Baldomero Blanco. En papel se localiza un formulario de jurisdicción voluntaria, segunda instancia o casación y se tiene a la vista mientras se redacta. Su brevedad también permite llevarlo junto a otros documentos de trabajo.",
+      "texto": "112 páginas en tapa blanda reúnen los formularios de Santos Hidalgo y Baldomero Blanco para la Ley De Enjuiciamiento Civil. Legare Street Press los publicó en castellano el 2023-07-18. Jurisdicción voluntaria, segunda instancia, fuerza y casación se consultan en ese único tomo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "autores",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tratado Elemental Del Derecho De Obligaciones Según El Libro Iv Del Código Civil Español..., de Julio Otero Y Valentín, expone obligaciones según un código. Santos Hidalgo y Baldomero Blanco ofrecen formularios de enjuiciamiento civil, no un tratado de obligaciones.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021230553"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bbc19c0c3fee89bd",
+  "fuente_hash": "e3b60d585fddf40a",
   "origen": "meta-web"
 }

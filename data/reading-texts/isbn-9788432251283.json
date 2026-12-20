@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de thriller con trasfondo de poder y política que buscan una novela de 368 páginas. No encaja con quien prefiera ensayo histórico o relato corto, porque El estafador (Biblioteca Formentor) es una narración de ficción en tapa blanda.",
+      "texto": "El estafador (Biblioteca Formentor), de Francesco Casolo, se sitúa en el terreno del misterio y el thriller, con una clasificación que también lo relaciona con el poder y la política. Sus 368 páginas corresponden a una novela de extensión media, publicada dentro de Biblioteca Formentor.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 368 páginas de Francesco Casolo se leen seguidas y aguantan el subrayado. En Kindle, el mismo texto de Seix Barral se lleva entero en el móvil para leer en trayectos.",
+      "texto": "El estafador (Biblioteca Formentor) tiene una edición en tapa blanda de 368 páginas publicada por Seix Barral y una alternativa en Kindle. El volumen impreso forma parte de Biblioteca Formentor y está editado en castellano; Kindle ofrece el título en formato electrónico.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El estafador (Biblioteca Formentor) puede compararse con Cinco Esquinas (Contemporánea | Narrativa), de Mario Vargas Llosa, por la relación de ambas obras con la narrativa y el poder político. El libro de Francesco Casolo figura entre los títulos de misterio y thriller vinculados al poder y la política; Cinco Esquinas se presenta dentro de la narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466343121"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1d6a501225bf1af4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nanbanjin encaja con quien busca cómic y novela gráfica en tapa dura y con ambientación de Novela histórica. Sus 480 páginas de Cyril Pedrosa, Taiyou Matsumoto piden tiempo de lectura visual pausada. Quien espere una novela solo en texto o una historia contemporánea breve no lo encontrará aquí.",
+      "texto": "Cyril Pedrosa y Taiyou Matsumoto firman Nanbanjin como una propuesta de historieta con marco histórico. Quien busque una obra extensa en formato de cómic y novela gráfica con trasfondo de época tiene aquí una referencia publicada por Norma Editorial. Su extensión de 480 páginas apunta a una lectura sostenida más allá de una grapa breve.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa dura, con 480 páginas de Norma Editorial. La cubierta rígida protege mejor el dibujo a doble página y aguanta la relectura. Para llevarla en el móvil no hay en este catálogo otra edición disponible.",
+      "texto": "La encuadernación en tapa dura es la única opción registrada para Nanbanjin en Norma Editorial. Reúne 480 páginas en castellano bajo una presentación de Tapa dura · Norma Editorial, con fecha de publicación del 2026-10-23.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja, de Xavier Dorison, Thimothee Montaigne: 1629..., Nanbanjin comparte el cruce entre historieta y pasado, mientras que aquí figura como un tomo único de 480 páginas. Frente a Azúcar negro, de Virginie Ollagnier, Miguel Bonnefoy, Ricard Efa: Azúcar negro, de Virginie Ollagnier, Miguel Bonnefoy, Ricard Efa., la propuesta de Cyril Pedrosa y Taiyou Matsumoto se concentra en el formato de Norma Editorial.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467985542",
+        "isbn-9788467985290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "af09fc18aed393af",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

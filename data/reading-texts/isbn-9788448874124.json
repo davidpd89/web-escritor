@@ -4,32 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores pequeños que empiezan con libros juguete y reconocen a Elmer, de David McKee. No es para quien busca texto largo, ya que consta de 16 páginas en libro de cartón.",
+      "texto": "Elmer protagoniza un libro juguete de la colección Pequeñas manitas, presentado también como libro puzle para manipular. David McKee firma esta propuesta infantil de Beascoa en libro de cartón, con 16 páginas y fecha editorial 2026-10-22.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formato_edicion"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa como libro puzle de la colección Pequeñas manitas: piezas para manipular y encajar. El formato libro de cartón de Beascoa permite abrir, montar y volver a empezar en lecturas cortas.",
+      "texto": "Puzle y libro juguete definen el uso: manipular las piezas dentro de un volumen de cartón de 16 páginas. El título lo presenta como Elmer. El libro puzle dentro de Pequeñas manitas.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa dura como libro de cartón de Beascoa, dentro de Pequeñas manitas. Con 16 páginas, está pensado para manipular a diario y resiste mejor que la tapa blanda el uso de Elmer. Elmer. El libro puzle (Pequeñas manitas).",
+      "texto": "Beascoa consta con tapa dura y precisa libro de cartón para sus 16 páginas, dentro de Pequeñas manitas. No aparecen Kindle ni audiolibro entre los formatos disponibles de Elmer, cuyo uso como puzle queda ligado al ejemplar físico.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
         "editorial",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Busca y encuentra los dinosaurios también es un libro de cartón, pero su juego es buscar dinosaurios en medio del lío. Elmer. Libro juguete - Elmer. El libro puzle (Pequeñas manitas) se organiza como puzle en torno a Elmer.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370346270"
       ]
     }
   ],

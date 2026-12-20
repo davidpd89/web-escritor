@@ -4,38 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores juveniles interesados en la fantasía con elementos románticos. Piedra y oscuridad: Edición limitada a precio especial (Colección Especial), de Natalia Torvisco, se aleja de las lecturas realistas y de quienes buscan una historia centrada exclusivamente en el romance.",
+      "texto": "464 páginas de Natalia Torvisco combinan fantasía, Romantasy, romance y público juvenil en Piedra y oscuridad. Booket la ubica en Colección Especial, así que la decisión pasa también por esa presentación limitada.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Booket pertenece a la Colección Especial y se comercializa como una edición limitada a precio especial. Publicada en octubre de 2026, contiene 464 páginas en castellano y se presenta en formato de bolsillo con tapa blanda.",
+      "texto": "Edición limitada a precio especial y Colección Especial son las dos marcas que Booket pone en el título de Piedra y oscuridad. El soporte es libro de bolsillo en castellano, con 464 páginas y fecha 2026-10-07.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
         "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para esta edición de 464 páginas. Su presentación de bolsillo permite transportarla en una bolsa y leerla fuera de casa sin recurrir a un dispositivo electrónico.",
+      "texto": "Booket deja Piedra y oscuridad solo en tapa blanda, como libro de bolsillo de 464 páginas. Ni Kindle ni audiolibro acompañan a esta edición limitada a precio especial de Natalia Torvisco.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el corazón del monstruo: Edición con cantos tintados (Ficción), de Natalia Torvisco, apuesta por tapa dura con cantos tintados frente al bolsillo de Piedra y oscuridad. Aurora (La Academia, 2): Edición limitada a precio especial (Colección Especial), de Nerea Llanes, comparte colección y tipo de edición con otra autora.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408324461",
+        "isbn-9788408325635"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "035f6549e8431de3",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

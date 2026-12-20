@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791370118983",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desafíos al principio de inmediación en el proceso penal. Presencia telemática, videoconferencia y prueba preconstituida: COLECCIÓN «CONSTITUCIÓN Y PROCESO» (monografico), de Abdalla Khalaf Reda, encaja con lectores de derecho interesados en proceso penal y en la colección Constitución y Proceso. No encaja con quien busca narrativa general o divulgación no jurídica, porque la editorial lo incluye en derecho.",
+      "texto": "El principio de inmediación en el proceso penal es el objeto de estudio de Abdalla Khalaf Reda. La monografía se orienta a lectores adultos con interés académico o profesional en derecho procesal, especialmente en la presencia telemática, la videoconferencia y la prueba preconstituida.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 470 páginas según la edición de Colex. Ese volumen en tapa blanda facilita el subrayado, las anotaciones al margen y el transporte a clase o despacho.",
+      "texto": "Las 470 páginas de esta monografía jurídica se presentan en tapa blanda. El volumen de Colex está encuadernado en este formato y contiene el estudio de Abdalla Khalaf Reda sobre los desafíos al principio de inmediación.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La prueba en el proceso penal. Análisis jurídico-procesal: 60 (Ética, Justicia y Proceso), de Montserrat López Melero, comparte con la monografía de Abdalla Khalaf Reda el estudio de la prueba penal. La primera plantea un análisis jurídico-procesal de la prueba; Abdalla Khalaf Reda delimita su investigación a la inmediación, la videoconferencia y la prueba preconstituida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370474454"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "663f412857e75b83",
-  "origen": "meta-web"
+  "fuente_hash": "b6fc690b797f3e88",
+  "origen": "copilot-web"
 }

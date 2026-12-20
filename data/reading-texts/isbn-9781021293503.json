@@ -1,27 +1,50 @@
 {
   "id": "isbn-9781021293503",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de devoción que buscan discursos sobre las virtudes y privilegios de S. Joseph para inspirar devoción y amor a este santo. El título lo dirige a todo el mundo, pero su centro es muy concreto y repetido a lo largo de los discursos. No encaja con quien busca un tratado general de espiritualidad o una biografía sin ese enfoque devocional.",
+      "texto": "Virtudes y privilegios de S. Joseph para inspirar devocion y amor a este gran santo definen su público. Joseph Verthamont ((S I )) firma los discursos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Discursos sobre virtudes y privilegios de S. Joseph buscan inspirar devocion y amor a este gran santo. Joseph Verthamont ((S I )) los presenta como propios para todo el mundo. La forma discursiva organiza ese propósito devocional.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en Tapa blanda suma 534 páginas de discursos, así que funciona mejor como libro de casa que como lectura para llevar. En papel se puede elegir un discurso, marcarlo y volver a él en otra ocasión sin perder el sitio. Su grosor aconseja leerlo apoyado y por partes, no de una sentada.",
+      "texto": "534 páginas en tapa blanda publica Legare Street Press para Joseph Verthamont ((S I )), ISBN 9781021293503, el 2023-07-18. Es el único formato disponible en castellano. No constan Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Buena Muerte: Fervosas Suplicas, Y Tiernas Alabanzas A Maria Santisima Nuestra Dulce Madre, Implorando Su Patrocinio Para Alcanzar La Gracia De Una Buena Muerte se dirige a Maria Santisima por una buena muerte. Estos discursos se centran en S. Joseph y sus virtudes y privilegios.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021290120"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "caf8509b2fd8ed9b",
+  "fuente_hash": "e784526d2980518a",
   "origen": "meta-web"
 }

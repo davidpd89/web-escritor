@@ -4,31 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de teatro interesados en los conflictos familiares, la contracultura musical y las transformaciones sociales posteriores al franquismo. Encaja menos con quienes prefieren relatos cronológicos donde los recuerdos y los hechos ofrecen una versión inequívoca del pasado.",
+      "texto": "Dos hermanos crecen en un camping serrano bajo la sombra de Cuelgamuros, entre franquismo y fábula familiar. Teodoro construye su mito y Segismundo lo combate con punk, drogas, humor y fantasía.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La obra adopta una estructura inspirada en las dos caras de un casete y combina testimonios que pueden contradecirse. La oralidad, la música punk y la incertidumbre sobre lo sucedido sirven para examinar cómo se construyen los mitos familiares y colectivos.",
+      "texto": "Cara A y cara B de un casete ordenan recuerdos a veces complementarios y a veces contradictorios. Conciertos, camerinos, cárceles, desapariciones y reencuentros forman la trayectoria de Verborrea.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta el texto en un volumen de 108 páginas. Su extensión facilita tanto la lectura individual como la consulta de fragmentos durante una lectura compartida o un trabajo de análisis teatral.",
+      "texto": "108 páginas en tapa blanda contienen la historia de Teodoro, Segismundo y la banda Verborrea. Es el número 78 de Libros robados, de Pablo Remón. Ediciones la Uña Rota lo publica en castellano el 2026-11-12.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Trilogía de los olores: Un olor viejo, conocido / Pelea entre olores / Olores: 33 (ÓmnibusTeatro) reúne tres obras sobre María y un patio de Barcelona. Verborrea: 78 (Libros robados) se ordena como casete y sigue a Segismundo y su banda.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387624699"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aada29a378adf62d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

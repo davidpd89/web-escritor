@@ -1,29 +1,44 @@
 {
   "id": "isbn-9786280146898",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que estudian teología reformada y quieren empezar por los prolegómenos de Herman Bavinck. El título lo identifica como Volumen 1, así que sirve como puerta a una obra mayor y no como lectura cerrada breve. Quien busque devoción diaria o consejos prácticos encontrará un tomo de estudio de 548 páginas.",
+      "texto": "Herman Bavinck abre Dogmática Reformada Volumen 1: Prolegómenos, identificado como Volumen 1. Quien estudia dogmática reformada desde sus prolegómenos tiene 548 páginas de religión y espiritualidad.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible y sostiene mejor un tomo de 548 páginas pensado para consulta repetida. Resulta más de mesa de estudio, con notas y subrayados cerca, que de bolso o trayecto. Si se va a citar o repasar por apartados, esa rigidez ayuda a mantenerlo abierto.",
+      "texto": "548 páginas en tapa dura reúne Dogmática Reformada Volumen 1: Prolegómenos, de Herman Bavinck y Monte Alto Editorial. Monte Alto Editorial lo publicó el 2024-11-28 en castellano, identificado como Volumen 1. Los formatos disponibles se limitan a esa tapa dura de 548 páginas.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Volumen de la Ley Sagrada y la Palabra Perdida: Historia, Universalidad, Simbolismo Y Misterio Masónico, de Conrado Milanes, comparte volumen y materia sagrada en el título. Dogmática Reformada Volumen 1: Prolegómenos se centra en cambio en dogmática reformada y sus prolegómenos.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798995434078"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29fb945becfe59e7",
+  "fuente_hash": "232ed07c08c4b8c9",
   "origen": "meta-web"
 }

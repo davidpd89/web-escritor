@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía contemporánea en castellano en formato breve. La luna en el cuenco roto: 6 (Artemisa de poesía), de Gregorio Dávila de Tena, consta de 88 páginas; no encaja con quien quiera novela o ensayo.",
+      "texto": "La lectura de poesía de Gregorio Dávila de Tena es el interés al que responde La luna en el cuenco roto: 6 (Artemisa de poesía). El libro pertenece a Artemisa de poesía y se presenta como una obra para lectores adultos interesados en este autor y en las publicaciones de la colección.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda. La luna en el cuenco roto: 6 (Artemisa de poesía), de Gregorio Dávila de Tena, consta de 88 páginas, así que cabe en bolsillo y se lee en trayectos cortos. La edición de Calixto Torres Perales en castellano facilita la relectura y el préstamo entre lectores de poesía.",
+      "texto": "La luna en el cuenco roto: 6 (Artemisa de poesía) ocupa 88 páginas y se publica en tapa blanda. Calixto Torres Perales edita esta obra de Gregorio Dávila de Tena en castellano, con fecha del 10 de noviembre de 2026 y el ISBN 9788410279636.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
         "editorial",
+        "autores",
         "idioma",
-        "formato_edicion"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El reloj del minotauro: 6 (Artemisa de primer poemario), de Iskren Kirilov, comparte con La luna en el cuenco roto: 6 (Artemisa de poesía) su pertenencia a colecciones poéticas identificadas con Artemisa. El título de Iskren Kirilov lo sitúa en Artemisa de primer poemario, mientras la obra de Gregorio Dávila de Tena pertenece a Artemisa de poesía; ambos títulos se identifican como el n.º 6 de sus respectivas colecciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410279643"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ccf44365e19fa184",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

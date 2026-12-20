@@ -4,36 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños pequeños interesados en el entorno de la granja y con familias que buscan libros para utilizar fuera de casa. Sus 10 páginas de cartón responden a una lectura breve, alejada de los libros informativos sobre actividades agrícolas.",
+      "texto": "La granja es el único escenario de este Libros para llevar de Susaeta Ediciones, en 10 páginas de cartón. Quien busca la granja sin mezclarla con la selva o con piratas encuentra aquí ese tema acotado. La brevedad de 10 páginas lo deja en una primera mirada a la granja.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
         "edicion",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Puede utilizarse durante desplazamientos o momentos de lectura compartida fuera de casa. La temática de la granja permite acompañar cada sesión con preguntas y conversaciones sobre el entorno rural.",
+      "texto": "Libros para llevar presenta La granja como un libro de cartón de 10 páginas para mirar su escenario página a página. El adulto nombra la granja en cada vuelta y el niño se detiene en ese mismo lugar. No hay actividades anunciadas en el título más allá de esa mirada.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura y las 10 páginas de cartón conforman una edición pensada para la manipulación infantil. La resistencia del material resulta funcional cuando el libro se transporta y se utiliza con frecuencia fuera de casa.",
+      "texto": "Cartón en tapa dura, con 10 páginas, es la presentación de Susaeta Ediciones para La granja. Solo la tapa dura consta entre los formatos disponibles.",
       "evidencias": [
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - La selva (Libros para llevar) comparte colección y brevedad, pero cambia la granja por la selva. Susaeta - La granja (Libros para llevar) se acerca en tema a Animales de la granja (Libro con asa), aunque este último se presenta como libro con asa.",
+      "evidencias": [
         "titulo",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370341251",
+        "isbn-9791370342968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0747d8214f8e11bd",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

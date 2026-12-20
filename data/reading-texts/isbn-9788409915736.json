@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Fernando Salgado López y busca narrativa contemporánea en castellano, con una lectura contenida de 283 páginas. No encaja con quien busca ensayo académico o quiere una novela juvenil corta.",
+      "texto": "Fernando Salgado López centra El niño bajo el sombrero: Donde nacen los aplausos en ese niño bajo el sombrero. La editorial lo incluye en ensayo, narrativa contemporánea y relatos, con 283 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "idioma",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 283 páginas se leen como libro físico único de Fernando Salgado y se guardan fácil en estantería. En Kindle se lleva entero en el móvil y permite búsquedas rápidas del texto.",
+      "texto": "283 páginas en tapa blanda de Fernando Salgado corresponden a El niño bajo el sombrero: Donde nacen los aplausos, de Fernando Salgado López. La fecha editorial es 2026-11-17. Kindle figura como alternativa, sin audiolibro registrado.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "También fuimos silencio, de Fran López Galán, pone el silencio en el título, frente a los aplausos de El niño bajo el sombrero: Donde nacen los aplausos. El verano eterno (Narrativa), de Franziska Gänsler, se distingue por ese verano eterno.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387605032",
+        "isbn-9788425368004"
       ]
     }
   ],

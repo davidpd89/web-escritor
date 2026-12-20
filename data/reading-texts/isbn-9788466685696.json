@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance en castellano de Irene Morales y una novela de 448 páginas en tapa blanda. No encaja con quien busca misterio y thriller o con quien quiere otro tipo de narrativa fuera de romance.",
+      "texto": "El novio ideal (Ediciones B), de Irene Morales, es una novela romántica cuyo título sitúa las expectativas sobre la pareja en primer plano. Sus 448 páginas ofrecen una extensión considerable para una historia de romance, dirigida a lectores interesados en relaciones sentimentales y en la idea de la pareja ideal.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 448 páginas de Ediciones B permiten lectura continuada y anotaciones a mano. En Kindle, ese mismo texto se lleva completo en el móvil y facilita ajustar el tamaño de letra en 448 páginas.",
+      "texto": "Ediciones B ofrece El novio ideal (Ediciones B) en tapa blanda y Kindle. La edición impresa en castellano tiene 448 páginas, mientras que Kindle permite acceder al texto en formato digital. Ambos formatos corresponden a la novela romántica de Irene Morales.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 citas y un café (ACTUAL), de Laura Alonso, comparte con El novio ideal (Ediciones B) el interés por las relaciones románticas y las expectativas sentimentales. El título de Laura Alonso concreta su propuesta en 25 citas y un café, mientras que Irene Morales centra la referencia de su novela en la figura del novio ideal, dentro de una obra de 448 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399120578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "764b60359415e7f7",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

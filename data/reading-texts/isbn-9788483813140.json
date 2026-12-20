@@ -1,26 +1,41 @@
 {
   "id": "isbn-9788483813140",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enrique Morente, Lagartija Nick, Leonard Cohen y Federico García Lorca se cruzan en la historia oral que firma Bruno Galindo. Quien no tenga interés por ese álbum o busque una novela quedará fuera del centro del libro.",
+      "texto": "Bruno Galindo construye una historia oral pensada para quienes siguen el cruce entre flamenco, rock y poesía en Omega. El volumen conecta a Enrique Morente, Lagartija Nick, Leonard Cohen y Federico García Lorca dentro de la colección Cara B. Sus 192 páginas resultan manejables para una lectura centrada en testimonios.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El álbum Omega y las relaciones entre Enrique Morente, Lagartija Nick, Leonard Cohen y Federico García Lorca centran esta crónica coral. El enfoque de historia oral prioriza las voces en torno a la obra frente al análisis puramente técnico o discográfico.",
       "evidencias": [
         "titulo",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "192 páginas en tapa blanda permiten leer los testimonios seguidos o saltar entre voces con el ejemplar en la mano. Para regalarlo a quien sigue a esos nombres, el papel es la única vía indicada.",
+      "texto": "Tapa blanda · Lengua de Trapo es la única edición registrada en el catálogo para Omega: Historia oral del álbum que unió a Enrique Morente, Lagartija Nick, Leonard Cohen y Federico García Lorca (Cara B). Consta de 192 páginas en castellano, con fecha de publicación 2026-03-25 y sin alternativa en tapa dura, ebook o audiolibro. Queda identificada con el ISBN 9788483813140 y la firma de Bruno Galindo.",
       "evidencias": [
+        "edicion",
+        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "autores"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9ca270b26b90c6f",
-  "origen": "meta-web"
+  "fuente_hash": "db9d7dda5ab4ea0e",
+  "origen": "gemini-web"
 }

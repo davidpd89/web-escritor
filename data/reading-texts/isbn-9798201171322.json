@@ -1,47 +1,45 @@
 {
   "id": "isbn-9798201171322",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tipos de Juntas Bridadas, de Gustavo Cinca, encaja con quien trabaja en montaje de tuberías y necesita un manual corto de consulta. No encaja con quien busca narrativa o divulgación general, por enfoque técnico y 112 páginas.",
+      "texto": "Gustavo Cinca dedica Tipos de Juntas Bridadas a ese componente técnico, en un manual de 112 páginas clasificado en manuales y formación. La editorial lo incluye en ciencia, un encuadre útil para quien busca un tema muy delimitado y no un tratado general.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Tipos de Juntas Bridadas de Gustavo Cinca tiene 112 páginas en edición Tapa blanda de Gustavo Cinca, útil para tener a mano en obra o mesa de estudio. En Kindle, el texto en castellano del 2022-07-22 se lleva en el móvil y permite localizar un tipo de junta sin cargar el ejemplar físico.",
+      "texto": "Tipos de Juntas Bridadas, de Gustavo Cinca, figura en tapa blanda y en Kindle, publicado el 2022-07-22 en castellano. El impreso suma 112 páginas de un manual clasificado en manuales y formación e incluido en ciencia, mientras Kindle recoge el mismo título técnico en formato digital.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "idioma",
+        "formatos_disponibles",
         "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Claves para Preparar Ofertas Competitivas y Rentables en Construcción y Montaje, de Gustavo Cinca, comparte autor y ámbito profesional con Tipos de Juntas Bridadas, pero trata ofertas, no juntas. Ejemplos de Presupuesto - Piping (Segunda Edición), del mismo autor, sigue en piping y cálculo de horas-hombre, con más detalle de presupuesto.",
+      "texto": "Claves para Preparar Ofertas Competitivas y Rentables en Construcción y Montaje: Recomendado para iniciados, recién recibidos o para quienes deseen repasar fundamentos claves, de Gustavo Cinca, se orienta a ofertas, no a juntas. Tipos de Juntas Bridadas se diferencia por centrarse en ese elemento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9786310096124",
-        "isbn-9786310106830"
+        "isbn-9786310096124"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "760e60635cb8008e",
+  "fuente_hash": "f615a60ef5be17fa",
   "origen": "meta-web"
 }

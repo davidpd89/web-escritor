@@ -1,31 +1,40 @@
 {
   "id": "isbn-9791387510534",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los errores cometidos durante la práctica psicoterapéutica y los aprendizajes derivados de ellos constituyen el tema de Errores en psicoterapia. Aprendizajes desde la práctica clínica. Felipe E. García firma un libro de 258 páginas vinculado a la psicología y la formación; su enfoque profesional lo aleja de las lecturas de autoayuda general y de las novelas sobre conflictos psicológicos.",
+      "texto": "Felipe E. García parte de los errores en psicoterapia y de aprendizajes desde la práctica clínica. El planteamiento interesa a quien trabaja en clínica y revisa su práctica a partir de fallos concretos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para consultar sus 258 páginas, Errores en psicoterapia. Aprendizajes desde la práctica clínica ofrece tapa blanda y Kindle. El ejemplar físico permite trabajar con un volumen de consulta sobre la práctica clínica, mientras que Kindle facilita transportarlo y acceder a su contenido digitalmente. Ambas opciones corresponden al libro de Felipe E. García.",
+      "texto": "258 páginas en tapa blanda conviven con la versión Kindle de Errores en psicoterapia. Aprendizajes desde la práctica clínica. La editorial Psicología no lista audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
-        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casos clínicos desde las terapias contextuales (Psicología) organiza su material en casos desde las terapias contextuales. Felipe E. García, en cambio, ordena el suyo alrededor de errores en psicoterapia y aprendizajes de la práctica clínica.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788436849967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f05796d0725f840e",
-  "origen": "copilot-web"
+  "fuente_hash": "5ef7bc4257d0cde4",
+  "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con hombres ocupados que duermen sin descansar, tiran de café para aguantar y compran suplementos sin saber cuáles funcionan de verdad. Quien busque un plan de entrenamiento o una dieta cerrada no lo encontrará aquí, porque el foco es recuperar energía sin malgastar dinero.",
+      "texto": "Hombres con poco tiempo que duermen mal, recurren al café para aguantar y entrenan cuando pueden tienen en este manual de Felipe Martín Núñez un filtro frente al marketing de suplementos. El enfoque busca ayudar a distinguir qué productos funcionan de verdad para recuperar la energía sin malgastar dinero.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 224 páginas se consultan con calma en casa y se subrayan sin prisa. En Kindle se lleva entero en el móvil para revisar qué suplemento merece la pena antes de comprarlo.",
+      "texto": "Alienta Editorial ofrece 224 páginas en rústica con solapas junto a la alternativa en Kindle. Esta extensión moderada funciona tanto en tapa blanda como en soporte digital para revisar qué suplementos interesan.",
       "evidencias": [
+        "editorial",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Protocolos, de Andrew Huberman, también reúne pautas prácticas de salud, aunque desde la neurociencia y para un público general. Frente a ello, Stop cortisol e inflamación, de Maria de Lluc Martorell, centra su propuesta en regular el cortisol y la inflamación a través de la comida.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788448049409",
+        "isbn-9788408327370"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "89918041d5703a6d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

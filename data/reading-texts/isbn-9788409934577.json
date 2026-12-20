@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados a la fantasía de aventuras que buscan una lectura extensa dentro de una serie. El título lo identifica como el n.º 5 de Leyendas de la ciudad blanca, por lo que responde menos a quienes prefieren comenzar una colección por su primera entrega.",
+      "texto": "ARAS. Leyendas de la ciudad blanca 5. Las Mil Islas se identifica en el título como el n.º 5 de la serie. Jaume Castejón lo sitúa en fantasía y aventuras, con 422 páginas. Conviene llegar con los tomos anteriores de Leyendas de la ciudad blanca ya leídos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 422 páginas en un volumen que puede conservarse junto a las demás entregas de la serie. Kindle permite leer la obra en dispositivos compatibles, ajustar la letra y evitar el peso del ejemplar durante los desplazamientos.",
+      "texto": "Kal Ediciones ofrece 422 páginas en tapa blanda y también Kindle. La elección es entre el volumen impreso de esa extensión y la versión Kindle de Las Mil Islas.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aras. Leyendas de la ciudad blanca: IV El trono de Aras precede en numeración romana a este n.º 5. Cuatro lunas 4: Sombras de plata, de Laura Gallego, también marca su lugar con un 4 en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788491155249",
+        "isbn-9788410557703"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4ca1aafe2b6acfa5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

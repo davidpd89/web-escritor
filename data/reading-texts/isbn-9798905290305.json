@@ -1,27 +1,39 @@
 {
   "id": "isbn-9798905290305",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con juristas interesados en el procedimiento sancionatorio venezolano y en la garantía del derecho a la defensa. No encaja con quien busque novela o divulgación general, porque Violaciones del derecho a la defensa en el procedimiento sancionatorio venezolano, de Flavia Pesci Feltri, es un trabajo encuadrado en derecho.",
+      "texto": "El procedimiento sancionatorio venezolano y las violaciones del derecho a la defensa delimitan el estudio de Flavia Pesci Feltri. Juristas e investigadores del derecho administrativo venezolano son quienes tienen aquí un objeto tan preciso.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La Tapa blanda, de 234 páginas, facilita subrayar y citar; el Kindle permite llevar esas 234 páginas en el móvil y localizar términos al instante.",
+      "texto": "234 páginas ocupa la versión impresa, encuadernada en tapa blanda por el Centro para la Integracion. También existe en Kindle, así que la elección queda entre ese tomo y la edición digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los referendos en el ordenamiento constitucional venezolano comparte el marco jurídico venezolano, pero estudia los referendos. Flavia Pesci Feltri se ocupa del procedimiento sancionatorio y del derecho a la defensa dentro de él.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798905290183"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b931e97be8d2b783",
+  "fuente_hash": "7087cb10c95700c9",
   "origen": "meta-web"
 }

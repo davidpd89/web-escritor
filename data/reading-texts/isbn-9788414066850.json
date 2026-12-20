@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores infantiles que buscan humor visual en formato cómic, con 46 páginas de extensión. Quien prefiera prosa extensa o tramas para adultos encontrará aquí una propuesta breve y centrada en el chiste.",
+      "texto": "Gato Pachorro: ¡Superpachorro!: 4 (Edelvives - Cómic), de Ronan Badel, está pensado para el público infantil que disfruta del humor contado mediante cómics. El título lo identifica como el n.º 4 de Gato Pachorro, una referencia útil para situarlo dentro de la colección.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato disponible para Gato Pachorro: ¡Superpachorro!: 4 (Edelvives - Cómic), de Ronan Badel. Sus 46 páginas lo hacen manejable para llevar en mochila y consultar sin peso extra.",
+      "texto": "Gato Pachorro: ¡Superpachorro!: 4 (Edelvives - Cómic) tiene 46 páginas y se publica en tapa blanda. La edición en castellano corresponde a Editorial Luis Vives, con fecha de publicación del 15 de marzo de 2026.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gato Pachorro: Vida pachorra: 3 (Edelvives - Cómic) es la comparación más directa con Gato Pachorro: ¡Superpachorro!: 4 (Edelvives - Cómic), porque ambos pertenecen a la misma colección de Ronan Badel. Los títulos los identifican como los números 3 y 4, respectivamente, y distinguen sus propuestas mediante Vida pachorra y ¡Superpachorro!.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414066843",
+        "isbn-9788414074237"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8afe8bbfdd1d067f",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

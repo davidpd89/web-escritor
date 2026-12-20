@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para quien disfruta de piezas breves y de la firma de Luis Mario en Reservoir Books, menos indicado para quienes exigen una trama continua de largo aliento. Sus 192 páginas en castellano permiten alternar lecturas en ratos sueltos.",
+      "texto": "Luis Mario elige una imagen precisa, Libro azul con mosca, para un volumen clasificado como relatos. Son 192 páginas publicadas por Reservoir Books el 2026-09-03. La forma breve y esa extensión lo separan de una novela de Luis Mario.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
+        "categorias",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se registra en Tapa blanda, formato ligero para sus 192 páginas y cómodo para llevar encima. No ofrece alternativas en tapa dura, Kindle ni audiolibro dentro de los datos catalogados.",
+      "texto": "Reservoir Books edita Libro azul con mosca en tapa blanda como única variante, fechada el 2026-09-03. Son 192 páginas en castellano de Luis Mario, con ISBN 9791387740696. No se registra una segunda opción en tapa dura o en Kindle.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Animal print, de Irene Cuevas, usa un título breve en inglés, frente a Libro azul con mosca. 43 Relatos cortos e incomodos, de Gerardo Cosp Oliva, cifra los relatos en 43 en el título, dato que Luis Mario no anuncia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410352346",
+        "isbn-9791388391033"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d212a2c9a0fdc76e",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

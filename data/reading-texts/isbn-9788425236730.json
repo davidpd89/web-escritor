@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un recorrido por la arquitectura mexicana con Historia de la arquitectura mexicana de Enrique X. de Anda Alanis. No encaja si espera ficción o manual práctico, porque la obra se incluye en historia, arte y diseño y consta de 400 páginas.",
+      "texto": "Enrique X. de Anda Alanis recorre la arquitectura mexicana en un volumen de historia de 400 páginas. El enfoque territorial lo distingue de una historia general de la arquitectura.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 400 páginas de Editorial GG aguantan como libro de consulta para subrayar y tener a mano. En Kindle se lleva entero en el móvil para consultas rápidas; ambos formatos figuran y mantienen la edición en castellano.",
+      "texto": "400 páginas tiene Historia de la arquitectura mexicana en tapa blanda de Editorial GG, y también existe en Kindle. La elección es entre el impreso de Editorial GG y esa edición digital.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "titulo",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arquitectura. Toda la historia, de Denna Jones, abarca toda la historia, mientras Enrique X. de Anda Alanis se limita a la arquitectura mexicana. Baukunst (1795): Goethe y la arquitectura (Monografías) se concentra en Goethe y en 1795, un marco mucho más acotado.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388023903",
+        "isbn-9788497179492"
       ]
     }
   ],

@@ -4,15 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "rupi kaur reúne aquí reflexiones sobre el amor para quien ya conoce otras maneras de usar la boca o el sol y sus flores. El volumen suma introducción e ilustraciones nuevas a textos procedentes de cuatro libros anteriores.",
-      "evidencias": [
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Poemas de amor (Los Tres Mundos) selecciona textos amorosos de cuatro libros de rupi kaur. Entre ellos figuran otras maneras de usar la boca y palabras para sanar, con introducción e ilustraciones nuevas.",
+      "texto": "El amor, sus contradicciones y la relación con uno mismo articulan Poemas de amor (Los Tres Mundos), de rupi kaur. Es una recopilación poética que recupera textos de cuatro libros anteriores e incorpora una introducción y nuevas ilustraciones, en lugar de desarrollar una narración continua.",
       "evidencias": [
         "titulo",
         "autores",
@@ -20,32 +12,44 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Seix Barral ofrece 144 páginas en tapa dura y también Kindle. La tapa dura corresponde a la edición con introducción e ilustraciones nuevas citadas para este volumen.",
+      "modulo": "encaje_documentado",
+      "texto": "Poemas de amor (Los Tres Mundos) adopta la forma de una antología temática, con composiciones de rupi kaur procedentes de cuatro publicaciones anteriores. La selección explora distintas facetas del vínculo amoroso, desde sus conflictos hasta el afecto hacia uno mismo, y añade una presentación inicial y dibujos creados para este volumen.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Poemas de amor (Los Tres Mundos) se publica en tapa dura y también figura en Kindle. El volumen físico de Seix Barral contiene 144 páginas y reúne los poemas seleccionados junto con una introducción e ilustraciones nuevas.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La poesía es el nuevo punk, de Claudia Masin, comparte el terreno poético contemporáneo, pero no es una recopilación de libros previos de su autora. La Fuente del Encanto (Edición corregida y aumentada) alterna verso y prosa en una antología comentada, frente a la selección amorosa de rupi kaur.",
+      "texto": "Antología queer: Poemas, cartas y textos de Konstantínos reúne distintas formas de escritura, mientras que Poemas de amor (Los Tres Mundos) selecciona poesía de rupi kaur alrededor del amor. La Fuente del Encanto (Edición corregida y aumentada) también tiene carácter antológico, pero Andrés Trapiello combina verso y prosa comentada para construir un autorretrato.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791399280692",
         "isbn-9788419132956",
-        "isbn-9788417453718",
-        "isbn-9791387745462"
+        "isbn-9788417453718"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f34792fdcb6ba33a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

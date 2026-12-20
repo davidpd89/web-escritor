@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una introducción a la física en castellano sin entrar en manual universitario. El Pequeño Libro De La Fisica, de Jordi Mazón Bueso, tiene 152 páginas, así que no encaja si buscas un tratado extenso o ejercicios resueltos.",
+      "texto": "Jordi Mazón Bueso resume la física en El Pequeño Libro De La Fisica, divulgación científica de 152 páginas. Amat Editorial lo incluye en ciencia y el título anuncia un acercamiento breve. No se presenta como manual universitario ni como libro de ejercicios.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tienes tapa blanda y Kindle. La tapa blanda de Amat Editorial, con 152 páginas, sirve para anotar y prestar; en Kindle se lleva entero en el móvil y permite buscar términos rápido.",
+      "texto": "152 páginas tiene la tapa blanda de Amat Editorial para El Pequeño Libro De La Fisica, con edición también en Kindle. El impreso conserva el planteamiento de libro pequeño de Jordi Mazón Bueso; el Kindle ofrece el mismo contenido digital. No figura audiolibro ni tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Pequeño Libro Del Espacio, de Norman Ferguson, aplica la misma fórmula de libro pequeño al espacio. Dos ramas, una única ciencia: Física y Matemáticas, de Sara Benito Benito Pascual, relaciona física y matemáticas, mientras este título se limita a la física.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410451933",
+        "isbn-9781291166309"
       ]
     }
   ],

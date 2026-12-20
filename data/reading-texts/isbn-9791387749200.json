@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Luces blancas, de Lauren Kate, se sitúa entre la fantasía y el romance, con 416 páginas. Encaja con quien busca ficción que combine elementos fantásticos y relaciones sentimentales en una novela de extensión media. No es la elección correspondiente a una búsqueda de narrativa realista sin fantasía o de relatos breves.",
+      "texto": "Lauren Kate pone unas luces blancas como imagen de portada verbal en Luces blancas. Quien busca una historia adulta construida alrededor de ese motivo luminoso, firmada por Lauren Kate, tiene aquí el título que lo anuncia.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Luces blancas se publica en tapa blanda, con 416 páginas y edición de Umbriel. La cubierta flexible permite manejar el ejemplar durante la lectura y conservarlo en papel. Su extensión es inferior a la de otras novelas más largas del mismo ámbito fantástico, aunque sigue tratándose de un volumen de varios centenares de páginas.",
+      "texto": "416 páginas alcanza Luces blancas, de Lauren Kate, en la edición de Umbriel. Su fecha consignada es 2026-09-01 y el idioma es castellano. El único formato listado es tapa blanda.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ciudad fracturada, de Kate Golden, y La maldición del dragón, de Elise Kova, aparecen como lecturas cercanas a Luces blancas. Frente a la ciudad fracturada y al dragón de esos títulos, el de Lauren Kate nombra unas luces blancas como imagen central.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "categorias"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387749217",
+        "isbn-9791387749095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c0c6c9a19494ab89",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de relatos breves sobre duelo, vejez y segundas decisiones vitales. No encaja con quien busque una novela larga, coral o centrada en personajes jóvenes.",
+      "texto": "Rafael enviuda, se encierra en sí mismo y a sus setenta años decide recorrer el Ebro en bicicleta. Quien busca una historia corta sobre duelo y salida del encierro tiene ese desplazamiento como eje. Francisco Hermoso de Mendoza firma Beatus Iberus.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Beatus Iberus, de Francisco Hermoso de Mendoza, propone una narrativa contemporánea breve sobre un hombre de setenta años que vive replegado tras perder a su mujer. La historia arranca cuando decide atravesar el Ebro en bicicleta.",
+      "texto": "La muerte de su esposa deja a Rafael encerrado hasta que elige seguir el Ebro en bicicleta. Sus setenta años convierten el recorrido en decisión tardía, no en aventura juvenil. El río ordena el movimiento frente a la inmovilidad anterior.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 90 páginas se leen en una o dos sesiones y se llevan sin peso en una mochila o un bolso. Es el único formato disponible entre los recogidos, así que la elección pasa por ese ejemplar en papel.",
+      "texto": "90 páginas en tapa blanda publica Ápeiron Ediciones para Beatus Iberus, de Francisco Hermoso de Mendoza. Es una novela breve centrada en Rafael, su viudez y el Ebro. La edición en castellano está fechada el 6 de noviembre de 2026.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El eco de lo que fui comparte un título vuelto hacia lo que una persona fue. Aquí ese balance se concreta en Rafael a sus setenta años, viudo y decidido a recorrer el Ebro en bicicleta. La diferencia está en el río como recorrido físico de Beatus Iberus.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387720407"
       ]
     }
   ],

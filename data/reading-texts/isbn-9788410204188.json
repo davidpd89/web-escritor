@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan un libro breve, de 68 páginas, de Aura Jiménez. Quien busque una novela larga o una trama continuada encontrará aquí otro tipo de lectura, por piezas.",
+      "texto": "Romance del pájaro dormido, de Aura Jiménez, responde a lectores de poesía que buscan un poemario breve de 68 páginas. Ediciones en el Mar lo edita en castellano sin acotar una franja escolar concreta.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la Tapa blanda de Ediciones en el Mar para Romance del pájaro dormido, de Aura Jiménez, un libro de poesía en castellano de 68 páginas. Con ese número de páginas cabe bien en un bolso, se sostiene con una mano y permite volver a un poema concreto sin cargar un volumen grueso. Para regalo es ligero de enviar y de entregar, aunque la cubierta flexible se marca antes que una rígida si va suelto entre otros objetos.",
+      "texto": "Tapa blanda concentra las 68 páginas de Romance del pájaro dormido en el sello Ediciones en el Mar. Carece de variantes en Kindle o audiolibro dentro de los formatos disponibles registrados.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Amorfosis, de Lucía Ramírez Reina coincide en la brevedad poética en castellano, pero Romance del pájaro dormido sale por Ediciones en el Mar con 68 páginas. Frente a Cantos de experiencia, de William Blake se distancia por su procedencia clásica traducida frente a la obra de Aura Jiménez.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "numero_paginas",
-        "categorias",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388599415",
+        "isbn-9788412085464"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "868a543b5d0764e4",
-  "origen": "meta-web"
+  "fuente_hash": "18089f5420ab1d71",
+  "origen": "gemini-web"
 }

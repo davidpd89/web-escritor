@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en historia y en biografías y memorias, en un volumen de 336 páginas de Julián Moreiro Prieto. Quien busque ficción o una lectura breve para público infantil encontrará aquí otro tipo de libro.",
+      "texto": "Españoles, en plural, y excesivos definen el enfoque de Españoles excesivos, de Julián Moreiro Prieto. Sus 336 páginas se mueven entre biografías y memorias e historia, para quien prefiere varias figuras españolas reunidas antes que la vida de una sola persona. Dragón Colección lo publica en castellano.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, un formato ligero para llevar y leer fuera de casa pese a sus 336 páginas. Para regalar o conservar, conviene valorar que la cubierta es flexible y se marca con más facilidad.",
+      "texto": "Dragón Colección publica Españoles excesivos en tapa blanda, con 336 páginas en castellano. Ese impreso es el único formato disponible.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Concepción Arenal: La caminante y su sombra (Españoles Eminentes) se centra en Concepción Arenal. Españoles excesivos amplía el foco a varios españoles, según indica su título en plural.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788430619283"
       ]
     }
   ],

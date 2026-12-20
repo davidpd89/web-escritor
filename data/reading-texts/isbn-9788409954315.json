@@ -1,31 +1,45 @@
 {
   "id": "isbn-9788409954315",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A fuego lento: La confianza no se comunica, se cocina de Rodrigo Martinez Revilla encaja con quien busca un texto breve de economía y empresa sobre confianza. Con 108 páginas, plantea un tema de gestión y comunicación; puede no encajar con quien busca novela o un manual técnico extenso.",
+      "texto": "Rodrigo Martinez Revilla defiende en el subtítulo que la confianza no se comunica, se cocina. A fuego lento se cataloga en economía y empresa. El planteamiento ocupa 108 páginas en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 108 páginas se leen en una tarde y se anotan con facilidad; en Kindle se lleva entero en el móvil para consulta rápida. Ambos figuran de esta edición de Rodrigo Martínez Revilla, sin edición en tapa dura.",
+      "texto": "108 páginas tiene el impreso en tapa blanda de A fuego lento. También existe Kindle para el libro de Rodrigo Martinez Revilla. La referencia lleva ISBN 9788409954315 y fecha 2026-11-23.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "titulo",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Capital Trascendente: El capital sin sentido carece de valor, de Keko Martínez, habla de capital frente a la confianza que se cocina en A fuego lento. AFIRE: Las empresas crecen con estrategia. Las culturas crecen con fuego., de Janan Knust, usa el fuego para empresas y culturas, no para la confianza.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789689743361",
+        "isbn-9791388080043"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6cb3a0ff5720286",
+  "fuente_hash": "2d53ff692eb6bb69",
   "origen": "meta-web"
 }

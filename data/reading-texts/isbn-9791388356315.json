@@ -4,35 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía contemporánea que conectan con textos íntimos sobre relaciones dañinas, olvido, duda y reconstrucción personal. No es una opción para quien busque prosa narrativa, humor ligero ni versos métricos clásicos.",
+      "texto": "Carlota Viejo escribe sobre lo que queda cuando desaparece quien absorbía la esencia de otra persona. Olvido, dolor de ayer y mentiras repetidas atraviesan Galería del desencuentro: 629.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Galería del desencuentro: 629, de Carlota Viejo, es un poemario centrado en lo que permanece y lo que se pierde cuando una persona deja tu vida. Reúne imágenes cotidianas y emocionales —un mirlo, una flor de bolsillo, las nubes, la mentira y un amor inesperado— para trazar el recorrido interior de la autora.",
+      "texto": "Un mirlo, una flor de bolsillo, el horizonte y las nubes aparecen junto a un amor inesperado. Duda y vértigo acompañan ese paso de lo que fue a la persona en la que se convirtió la autora.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro se ofrece únicamente en tapa blanda, editado por Valparaíso Ediciones el 2026-11-03. Sus 180 páginas en papel permiten una lectura pausada, volver a poemas concretos, marcar versos o destinar el ejemplar a regalo.",
+      "texto": "Valparaíso Ediciones reúne Galería del desencuentro: 629 en tapa blanda de 180 páginas. Carlota Viejo desarrolla ahí olvido, dolor de ayer y mentiras repetidas tras la desaparición de una persona que absorbía la esencia de otra. Un mirlo, una flor de bolsillo, el horizonte, las nubes, un amor inesperado, la duda y el vértigo completan ese recorrido.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mordiendo la tierra en la era de la IA entrelaza memoria, amor, naturaleza y condición humana. Galería del desencuentro: 629 se centra en el olvido tras una persona que desaparece y en un amor inesperado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388445682"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e9712f5d8d7bd50f",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

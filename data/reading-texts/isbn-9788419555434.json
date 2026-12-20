@@ -1,37 +1,38 @@
 {
   "id": "isbn-9788419555434",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en arte y diseño, en un volumen breve de 88 páginas. Quien busque narrativa de ficción encontrará un libro centrado en Vicente Larrea y firmado por Sonia Díaz, Felipe Taborda y Gabriel Martínez.",
+      "texto": "Vicente Larrea da título a un volumen de Arte y diseño firmado por Sonia Díaz, Felipe Taborda y Gabriel Martínez. Sus 88 páginas lo sitúan como monografía breve sobre el nombre que encabeza la cubierta.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vicente Larrea, de Sonia Díaz, Felipe Taborda y Gabriel Martínez, se edita en tapa blanda de Experimenta, con 88 páginas. Al ser un volumen breve de arte y diseño, la cubierta blanda facilita hojearlo sobre una mesa, llevarlo a una clase o guardarlo junto a otros títulos afines. Quien lo quiera como pieza de consulta frecuente debe protegerlo del roce, porque no lleva cubierta rígida.",
+      "texto": "Vicente Larrea, de Sonia Díaz, Felipe Taborda y Gabriel Martínez, sale en Experimenta solo en Tapa blanda. Son 88 páginas en castellano de Arte y diseño, con fecha 2025-10-09 y sin alternativa digital registrada.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "categorias",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Quim Marin, de Sonia Díaz, Felipe Taborda, Gabriel Martínez, porque repite el equipo autoral. Vicente Larrea cambia el nombre protagonista del título y mantiene las 88 páginas.",
+      "texto": "Quim Marin comparte autores, Sonia Díaz, Felipe Taborda y Gabriel Martínez, y también centra el título en un nombre propio. Vicente Larrea se diferencia porque el nombre protagonista es Vicente Larrea.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788419555687"
@@ -40,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14bdf7815166e671",
+  "fuente_hash": "55ecf174d598b547",
   "origen": "meta-web"
 }

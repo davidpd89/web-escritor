@@ -1,42 +1,46 @@
 {
   "id": "isbn-9788470577147",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el pensamiento religioso y la espiritualidad de Romano Guardini. Sus 706 páginas plantean una lectura extensa, alejada de lo que busca quien prefiere una introducción breve a cuestiones religiosas.",
+      "texto": "706 páginas en castellano hacen de El Señor una lectura extensa de Romano Guardini dentro de OBRAS SELECTAS Y HOMENAJES. Ediciones Cristiandad lo incluye en religión y espiritualidad, con fecha editorial 2026-05-29.",
       "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 706 páginas en castellano. Por su extensión, resulta más apropiada para sesiones de lectura en casa y consultas pausadas que para llevarla habitualmente durante desplazamientos cortos.",
+      "texto": "El Señor llega en tapa blanda de Ediciones Cristiandad y alcanza 706 páginas. Romano Guardini y la colección OBRAS SELECTAS Y HOMENAJES quedan identificados en el propio título del volumen.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Formacion liturgica, que aborda el Movimiento Litúrgico a través del Congreso de Liturgia de Asís. El ocaso de la edad moderna (OBRAS SELECTAS Y HOMENAJES) pertenece a la misma colección de Romano Guardini, aunque su título plantea una cuestión histórica y cultural distinta del interés religioso de El Señor (OBRAS SELECTAS Y HOMENAJES).",
+      "texto": "El poder (OBRAS SELECTAS Y HOMENAJES) comparte colección y autor con El Señor. Formacion liturgica, también de Romano Guardini, se centra en el Congreso de Liturgia de Asís, un asunto distinto al anunciado por El Señor.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788491657897",
-        "isbn-9788470577208"
+        "isbn-9788470577192"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "749210509430ddb6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5eb3bec7f61a4bd5",
+  "origen": "meta-web"
 }

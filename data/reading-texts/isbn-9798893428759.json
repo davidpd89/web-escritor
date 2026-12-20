@@ -1,29 +1,43 @@
 {
   "id": "isbn-9798893428759",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos del ámbito del derecho interesados en un análisis doctrinario de obra jurisprudencial. Con 544 páginas, no encaja con quien busque una lectura breve o de ficción.",
+      "texto": "Belén RAMÍREZ LANDAETA y María Amparo GRAU analizan la obra jurisprudencial de Josefina calcaño de temeltas. Quien estudia derecho y esa figura concreta encuentra un análisis doctrinario anunciado en el título.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Editorial Jurídica Venezolana International, pese a reunir 544 páginas de análisis doctrinario. Ese grosor lo hace más cómodo para consultar en mesa, marcar pasajes y volver a apartados concretos que para llevarlo a diario. Al no constar Kindle, quien necesite buscar términos y subrayar en pantalla tendrá que trabajar sobre el papel.",
+      "texto": "544 páginas en tapa blanda suma Josefina calcaño de temeltas. Análisis doctrinario de su emblemática obra jurisprudencial en Editorial Jurídica Venezolana International, de 2024-03-11. Belén RAMÍREZ LANDAETA y María Amparo GRAU quedan en ese único volumen jurídico impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho constitucional comparado. Tomo XVII. Colección Tratado de Derecho Constitucional, de Allan R Brewer-Carías, comparte el ámbito jurídico. Belén RAMÍREZ LANDAETA y María Amparo GRAU se centran en Josefina calcaño de temeltas, frente al derecho constitucional comparado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798896925132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "533d747e649e8bd6",
+  "fuente_hash": "f5a728812d3bc72a",
   "origen": "meta-web"
 }

@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El don de la tristeza: 1307, de Alfonso Brezmes, es poesía en 88 páginas con Visor Libros. Encaja con quien lee poemas en sesiones cortas, vuelve a una página concreta y acepta la tristeza como eje anunciado. Quien busque trama narrativa, personajes en acción o un ensayo argumentado no encontrará ese recorrido aquí.",
+      "texto": "Alfonso Brezmes titula El don de la tristeza el n.º 1307 publicado por Visor Libros en castellano. La fecha editorial es el 15 de abril de 2026, dato que lo sitúa junto a otros números cercanos de la misma secuencia. Don y tristeza forman la imagen que el título pone en primer plano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "editorial",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 88 páginas, El don de la tristeza: 1307 se edita en Tapa blanda con Visor Libros. Queda un volumen ligero para llevar, abrir al azar y releer un poema sin cargar peso. En papel, dejar marcadores entre páginas facilita volver a los textos señalados.",
+      "texto": "Visor Libros reúne El don de la tristeza, de Alfonso Brezmes, con ISBN 9791387745370 y 88 páginas en tapa blanda. El n.º 1307 y la fecha 2026-04-15 identifican esta edición en castellano. Kindle y audiolibro no figuran junto a la tapa blanda.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "isbn13",
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Baluarte: 1303 comparte numeración cercana con El don de la tristeza: 1307. Elvira Sastre titula Baluarte; Alfonso Brezmes une don y tristeza.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387745332"
       ]
     }
   ],

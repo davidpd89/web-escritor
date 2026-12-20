@@ -1,31 +1,50 @@
 {
   "id": "isbn-9791387888145",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara en castellano el curso de formación de acceso al ROAC 2026: Contabilidad con Ejercicios y soluciones, curso de formación de acceso al ROAC 2026: Contabilidad de Instituto de Censores Jurados de Cuentas de España. No encaja con quien busque lectura narrativa o introducción breve, porque consta de 1500 páginas y se incluye en economía.",
+      "texto": "El Instituto de Censores Jurados de Cuentas de España firma los ejercicios de Contabilidad para el curso de formación de acceso al ROAC 2026. Es material adulto de preparación, con 1500 páginas.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Ejercicios y soluciones de Contabilidad forman el contenido anunciado para el acceso al ROAC 2026. El volumen se organiza como curso de formación, no como tratado general de economía.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa dura, edición de Instituto de Censores Jurados de Cuentas de España. Con 1500 páginas, la tapa dura sostiene mejor el uso intensivo y la consulta continua sobre mesa.",
+      "texto": "1500 páginas en tapa dura forman el tomo de Contabilidad del Instituto de Censores Jurados de Cuentas de España, en castellano. La fecha editorial indicada es 2026-10-02. Kindle y audiolibro no figuran entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ejercicios y soluciones, curso de formación de acceso al ROAC 2026: Auditoría comparte curso e institución, pero cambia la materia a Auditoría. Este tomo se diferencia por dedicarse a Contabilidad y por sus 1500 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387888138"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "056af9e758ecf06a",
+  "fuente_hash": "5c1478e2b416e94f",
   "origen": "meta-web"
 }

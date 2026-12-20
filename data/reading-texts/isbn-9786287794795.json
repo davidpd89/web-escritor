@@ -1,31 +1,39 @@
 {
   "id": "isbn-9786287794795",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Nicolás Samper Camargo y quiere 232 páginas de historias de fútbol en castellano, dentro de Ocio y tiempo libre y Ocio y aficiones. No encaja con quien busca reglamento, táctica o una biografía única de un club.",
+      "texto": "Historias asombrosas del fútbol centran el volumen de Nicolás Samper Camargo, empezando por el arquero que murió en la cancha. Son relatos breves sobre episodios del deporte, no un manual de entrenamiento ni una crónica de una temporada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda para El arquero que murió en la cancha y otras historias asombrosas del fútbol / The Goalkeeper Who Died on the Pitch and Other Startling Soccer Stories, con 232 páginas. Ese formato aligera el transporte y facilita la lectura por capítulos.",
+      "texto": "Con 232 páginas, el volumen sale únicamente en tapa blanda. No figura Kindle ni audiolibro entre los formatos disponibles de El arquero que murió en la cancha y otras historias asombrosas del fútbol / The Goalkeeper Who Died on the Pitch and Other Startling Soccer Stories.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Mi vida es el fútbol / Soccer Is My Life, de Raúl Orvañanos, aquí el eje son varias historias asombrosas y no una vida ligada al fútbol. El árbitro / The Referee, de Augusto Cruz, desplaza el foco hacia el arbitraje, mientras este título lo pone en sucesos protagonizados por jugadores como el arquero.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073868129",
+        "isbn-9786073877817"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f76cb5569359105",
+  "fuente_hash": "166d615ce79a1a01",
   "origen": "meta-web"
 }

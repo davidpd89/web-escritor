@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos que disfrutan de los relatos contemporáneos en castellano. Sus 168 páginas ofrecen una extensión contenida para quienes prefieren la narrativa breve a las novelas largas.",
+      "texto": "Jordi Puntí firma Los castellanos (Narrativas hispánicas), una obra breve de narrativa contemporánea. Sus 168 páginas marcan una lectura concentrada dentro de la colección Narrativas hispánicas de Editorial Anagrama.",
       "evidencias": [
-        "sinopsis_editorial",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 168 páginas de la edición de Editorial Anagrama en un volumen de extensión reducida. Permite llevar el ejemplar durante los desplazamientos y conservarlo para futuras relecturas.",
+      "texto": "Los castellanos (Narrativas hispánicas), de Jordi Puntí, llega en tapa blanda de Editorial Anagrama con 168 páginas. La edición en castellano tiene fecha editorial 2026-09-16 y es la única opción de formato para este título de Narrativas hispánicas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dónde puedo dejarlo (Narrativas hispánicas), de Alejandra Costamagna, comparte colección con Los castellanos (Narrativas hispánicas). La diferencia inmediata está en la autoría y en el título: Jordi Puntí nombra a los castellanos, mientras Alejandra Costamagna formula una pregunta sobre dónde dejar algo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788433949332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0f5558d8d23279ee",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

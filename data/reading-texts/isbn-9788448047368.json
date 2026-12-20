@@ -4,19 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ingredientes (Salud y bienestar), de The Ordinary, encaja con lectores adultos interesados en salud y tiempo libre que quieren entender qué contiene lo que usan o consumen. Quien busque recetas paso a paso o un relato personal puede encontrarlo demasiado centrado en los componentes.",
+      "texto": "The Ordinary firma Ingredientes (Salud y bienestar), un título que pone los ingredientes en el centro. Quien quiere entender qué lleva un producto de salud y bienestar parte de esa pregunta concreta.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para consultar en casa y marcar páginas. Con 256 páginas, da para una consulta pausada sin convertirse en un volumen pesado de sobremesa.",
+      "texto": "Libros Cúpula lo publica solo en tapa blanda, con 256 páginas. Ingredientes (Salud y bienestar) no tiene Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El poder del tupper: Medicina y placer para cada día (Salud y bienestar) gira en torno al tupper diario; Ingredientes (Salud y bienestar) gira en torno a los ingredientes. Comparten colección y bienestar, pero uno organiza la comida y el otro examina componentes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788448049249"
       ]
     }
   ],

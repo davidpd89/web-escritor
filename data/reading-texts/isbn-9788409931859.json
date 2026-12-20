@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cocina en castellano y quiere explorar el garbanzo en 227 páginas, de la mano de Marta Vilches Martínez del Prado. No encaja con quien busque novela o un manual de técnica profesional extensa.",
+      "texto": "Garbanzo Infinito: Una semilla. Una mesa entera de posibilidades gira en torno al garbanzo como ingrediente central, con firma de Marta Vilches Martínez del Prado. Aporta 227 páginas dedicadas a recetas y preparaciones culinarias.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, que para Garbanzo Infinito: Una semilla. Una mesa entera de posibilidades con 227 páginas resulta práctico en cocina y para regalo. El formato resiste uso con manchas y se abre bien junto a fogones.",
+      "texto": "Tapa blanda de 227 páginas editada por Marta Vilches en castellano el 2026-11-23 es la única opción listada. Carece de edición en tapa dura, Kindle o audiolibro dentro de este catálogo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de 100 recetas especial niños: En un plis plas, de Éditions Larousse, centrado en un recetario infantil rápido, aquí el foco está en explotar una sola legumbre. También se aparta de Cocina para los orishas, de Elena Martínez Linares, por no articularse alrededor de un repertorio ritual.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388158636",
+        "isbn-9791387520885"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4c2d35c509224142",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

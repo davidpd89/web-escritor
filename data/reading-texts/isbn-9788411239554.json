@@ -1,27 +1,53 @@
 {
   "id": "isbn-9788411239554",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la fotografía urbana, el patrimonio industrial y la evolución arquitectónica de Bilbao. Su combinación de imágenes y artículos sobre economía, industria y urbanismo responde a un interés documental más que a la búsqueda de una guía turística práctica.",
+      "texto": "Bilbao industrial y Bilbao de servicios, cultura y turismo estructuran Gran Bilbao, de Martin Mendo, con texto en español e inglés. Fotografías del Museo Guggenheim, el Palacio Euskalduna y Zorrotzaurre se combinan con diecinueve artículos urbanísticos, industriales, económicos y financieros.",
       "evidencias": [
-        "categorias",
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Museo Guggenheim, Puente y Palacio Euskalduna, Museo de Bellas Artes y Zorrotzaurre aparecen en las fotografías de Martin Mendo. Comercio portuario, minería del hierro, siderurgia, astilleros y banca explican el trasfondo en diecinueve artículos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 220 páginas que combinan fotografías y artículos sobre la evolución urbana. La encuadernación rígida facilita su conservación como volumen de consulta y permite alternar la observación de imágenes con la lectura detenida de los textos explicativos.",
+      "texto": "220 páginas en tapa dura forman Gran Bilbao, de Martin Mendo, con fotografías y diecinueve artículos. Bod - Books On Demand lo publica el 2026-11-02, ISBN 9788411239554, como único formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Madrid.: Retrato de una ciudad. (Libros de Autor) también retrata fotográficamente una ciudad, como Gran Bilbao retrata Bilbao. Martin Mendo combina sus fotografías con diecinueve artículos sobre industria, banca y reconversión de los años ochenta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387960476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "325e9af7c5f2e97f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "232f4cc1be09876e",
+  "origen": "meta-web"
 }

@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en biografías contadas en cómic y en relatos de aventuras. No encaja con quien busca una biografía solo en texto, porque aquí la narración es gráfica.",
+      "texto": "Musashi: 0 convierte una vida en cómic y novela gráfica, con Séan Michael Wilson como autor y también clasificación en biografías y memorias. Quien lee biografías dibujadas tiene 176 páginas centradas en Musashi, con el 0 del título como marca de esta entrega de La Otra H.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de La Otra H, con 176 páginas de cómic biográfico y de aventuras. Al ser flexible, se abre mejor que un tomo rígido para seguir las viñetas sin forzar el lomo y cabe en una mochila para leer fuera de casa. A cambio, la cubierta se marca antes si se lleva suelta entre otros libros, así que conviene guardarla en una funda o en un compartimento separado.",
+      "texto": "La Otra H edita Musashi: 0 en tapa blanda, con 176 páginas en castellano de Séan Michael Wilson. La referencia 9788416763689 salió el 2021-10-05 y se clasifica en biografías y memorias y en cómic y novela gráfica. No figura en tapa dura ni en Kindle, así que el volumen gráfico sobre Musashi se compra en esa única encuadernación impresa.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Angela Davis: 0, de Mel Zohar, comparte el 0 del título y el retrato de una figura nombrada. Musashi: 0 cambia esa figura por Musashi, manteniendo el planteamiento biográfico gráfico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788416763665"
       ]
     }
   ],

@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Distancia (Contemporáneos), de Ivan Vladislavic, encaja con lectores adultos que buscan narrativa contemporánea en castellano. Quien prefiera tramas con un conflicto definido o lecturas juveniles no encontrará aquí ese planteamiento.",
+      "texto": "La Distancia (Contemporáneos), de Ivan Vladislavic, pertenece a la narrativa contemporánea publicada por Editorial Berenice. Su inclusión en la colección Contemporáneos permite identificarla como una obra de ficción literaria para lectores adultos interesados en esta línea editorial.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 256 páginas se llevan con facilidad y se guardan en cualquier estantería. En Kindle, ese mismo texto de 256 páginas se lee en el móvil sin cargar con el ejemplar físico.",
+      "texto": "La Distancia (Contemporáneos) ofrece dos opciones: tapa blanda y Kindle. El volumen impreso de Editorial Berenice tiene 256 páginas y está fechado el 28 de abril de 2026; Kindle constituye la alternativa digital del mismo título.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando bailan las luciérnagas (Contemporáneos), de Aisha Hassan, comparte con La Distancia (Contemporáneos) su pertenencia a la colección Contemporáneos. La diferencia identificable está en la autoría y en el título de cada obra: Ivan Vladislavic firma La Distancia (Contemporáneos), mientras que Aisha Hassan firma Cuando bailan las luciérnagas (Contemporáneos).",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387811112"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c999294fa4369910",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

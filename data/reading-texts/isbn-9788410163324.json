@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La isla de los longevos 2 es para quien ya lee a Hiro Tomono y sigue cómics de misterio y ciencia ficción. El título lo identifica como el n.º 2, así que no es punto de entrada si no se conoce lo anterior.",
+      "texto": "Hiro Tomono firma La isla de los longevos 2, incluido en cómic y novela gráfica. El título lo identifica como el n.º 2, así que el orden importa antes de empezar por este volumen de 176 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La isla de los longevos 2 está en Tapa blanda, con 176 páginas, de Editorial Hidra en castellano. Esa extensión corta propia de cómic y novela gráfica permite leerlo de una sentada y llevarlo en mano. Al ser tapa blanda, mantiene la colección de Hiro Tomono uniforme en estantería.",
+      "texto": "La isla de los longevos 2 consta en tapa blanda de Editorial Hidra, con ISBN 9788410163324 y fecha 2026-07-27. Hiro Tomono firma este volumen en castellano de 176 páginas, clasificado en cómic y novela gráfica, sin Kindle ni audiolibro registrados.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma",
+        "isbn13",
+        "fecha_publicacion",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El barco de teseo 02, de Toshiya Higashimoto, comparte con La isla de los longevos 2 la condición de volumen numerado dentro de una serie gráfica. La isla de los longevos 2 lleva la firma de Hiro Tomono y suma 176 páginas en Editorial Hidra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467979503"
       ]
     }
   ],

@@ -1,41 +1,49 @@
 {
   "id": "isbn-9788412678888",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Al bell mig de l'avenc, de Xavier Mollà i Revert, encaja con quien quiere una pieza breve de arte y diseño del autor, sin comprometerse con un volumen extenso. Sus 56 páginas no bastan para quien busque un recorrido amplio por su obra.",
+      "texto": "Con 56 páginas, Al bell mig de l'avenc ofrece una lectura breve de Xavier Mollà i Revert. Quien siga su trabajo en arte y diseño encontrará aquí un volumen mucho más corto que otros suyos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda acompaña bien sus 56 páginas y lo hace fácil de llevar, consultar y regalar. Es un formato pensado para una lectura corta, no para la consulta prolongada de un gran repertorio.",
-      "evidencias": [
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparado con La sort de trobar un trèvol, también de Xavier Mollà i Revert, Al bell mig de l'avenc se lee en mucho menos tiempo, con 56 páginas. El otro título ofrece más desarrollo; este funciona como una aproximación puntual al autor.",
+      "modulo": "que_formato_elegir",
+      "texto": "56 páginas separan Al bell mig de l'avenc de volúmenes más extensos de Xavier Mollà i Revert. Ed. Xavier Mollà i Revert lo publica solo en tapa blanda, en castellano, con ISBN 9788412678888. Su fecha, 2023-11-30, también lo distingue de La sort de trobar un trèvol, citado entre sus afines.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "720 retrats anuncia retratos desde el título y comparte autor, Xavier Mollà i Revert, con Al bell mig de l'avenc. Unánime: Cocina y fotografía, de Bernd H. Knöller y Xavier Mollà i Revert, desplaza el foco hacia cocina y fotografía. Frente a ambos, Al bell mig de l'avenc queda como el volumen breve de 56 páginas en arte y diseño.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412115994"
+        "isbn-9788412678802",
+        "isbn-9788494520242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9a168baac06942e",
+  "fuente_hash": "221c51ed6ad52aef",
   "origen": "meta-web"
 }

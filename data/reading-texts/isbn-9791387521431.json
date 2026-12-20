@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de la poesía en castellano y de libros breves de José Miguel Gómez Acosta. Quien busque una novela con trama continua o un poemario infantil no encontrará aquí ese planteamiento.",
+      "texto": "El hombre de la ola es una obra de poesía de José Miguel Gómez Acosta publicada por Abada Editores. Sus 168 páginas corresponden a un libro de creación poética para lectores adultos interesados en este género y en la obra del autor.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para sus 168 páginas y fácil de llevar. Esa edición de Abada Editores se presta a la lectura pausada y a la relectura de poemas sueltos.",
+      "texto": "Abada Editores publica El hombre de la ola en tapa blanda, con una extensión de 168 páginas. Esta edición en castellano está fechada el 29 de abril de 2026 y tiene como identificador el ISBN 9791387521431.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las antípodas de un hombre (Rara Avis), de Santiago Vicente Gómez, comparte con El hombre de la ola su clasificación poética y la referencia a un hombre en el título. La diferencia está en su identificación editorial: Las antípodas de un hombre pertenece a Rara Avis, mientras que El hombre de la ola aparece publicado por Abada Editores y firmado por José Miguel Gómez Acosta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
         "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399087536"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "91df02ac7c63e380",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

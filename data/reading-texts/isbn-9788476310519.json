@@ -1,29 +1,47 @@
 {
   "id": "isbn-9788476310519",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien lee religión y espiritualidad y quiere el testimonio de Fray Marcos Marcos Rodriguez Robles O P en Esto soy yo. No encaja con quien busca narrativa de ficción o ensayo secular, porque la editorial lo incluye en religión y espiritualidad.",
+      "texto": "Orientado a lectores interesados en Religión y espiritualidad, Esto soy yo reúne una obra firmada por Fray Marcos Marcos Rodriguez Robles O P. Publicada por Feadulta.com FE Adulta el 2026-10-01 en castellano, presenta un volumen de 350 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esto soy yo circula en Tapa blanda, en edición de Feadulta.com FE Adulta, con 350 páginas. Ese volumen en papel sostiene la lectura continuada y el marcado de capítulos. Al figurar solo Tapa blanda entre los formatos disponibles, no hay versión en Kindle o audiolibro listada.",
+      "texto": "Únicamente en Tapa blanda figura esta edición de Feadulta.com FE Adulta, identificada con el ISBN 9788476310519. El ejemplar reúne 350 páginas en castellano bajo el sello Tapa blanda · Feadulta.com FE Adulta.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "editorial",
+        "isbn13",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Bailar con dios (EL POZO DE SIQUEM): 505 (El Pozo de Siquén), de José María Rodríguez Olaizola, comparten el marco espiritual del catálogo, aunque el título de comparación incorpora numeración de serie. Con Budismo para no budistas: 52 (Espiritualidad), de Juan José Trigás Rodríguez, la diferencia reside en el enfoque de otra tradición frente a la firma de Fray Marcos Marcos Rodriguez Robles O P.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788429333244",
+        "isbn-9791388385292"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de224f2c57602cb1",
-  "origen": "meta-web"
+  "fuente_hash": "2e8fd42c789fee87",
+  "origen": "gemini-web"
 }

@@ -4,40 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta al público juvenil interesado en la narrativa contemporánea y en obras de extensión contenida. Sus 207 páginas encajan con quienes prefieren lecturas de menor extensión frente a novelas juveniles de varios cientos de páginas.",
+      "texto": "Maurice Farías sitúa El Ocaso de Ernest - Edición Especial en Juvenil y Narrativa juvenil, con una extensión moderada de 207 páginas. El sello Lulu.com publicó esta entrega el 2022-02-18 en castellano. Encaja con lectores que prefieren una novela breve de registro juvenil frente a sagas extensas.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El Ocaso de Ernest - Edición Especial, de Maurice Farías, corresponde a la publicación de Lulu.com del 18 de febrero de 2022. Esta versión reúne 207 páginas en castellano, tiene encuadernación en tapa blanda y se identifica mediante el ISBN 9781678005757.",
+      "texto": "El Ocaso de Ernest - Edición Especial corresponde a la tirada en tapa blanda de Lulu.com, fechada el 2022-02-18 y con 207 páginas. Está identificada mediante el ISBN 9781678005757 en idioma es. Su rasgo distintivo frente a una edición estándar es la propia mención de edición especial en el título y el sello indicado.",
       "evidencias": [
         "titulo",
-        "autores",
+        "formatos_disponibles",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial",
-        "formato_edicion",
-        "isbn13"
+        "isbn13",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite transportar las 207 páginas de esta edición en una mochila y continuar la lectura fuera de casa. El soporte físico también facilita conservar el ejemplar identificado como Edición Especial dentro de una colección personal de narrativa juvenil.",
+      "texto": "Lulu.com distribuye este título exclusivamente en tapa blanda con 207 páginas. El catálogo no registra alternativa en tapa dura, audiolibro ni Kindle.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Ben: 106 (Periscopio), se sitúa en el mismo tramo juvenil aunque sin el respaldo de colección indicado en ese título. Frente a El polizón del Ulises (LITERATURA JUVENIL - Clásicos Modernos), corresponde a una publicación de 2022 y no a un clásico moderno.",
+      "evidencias": [
+        "afines_catalogo",
+        "fecha_publicacion"
+      ],
+      "enlaces": [
+        "isbn-9788468351582",
+        "isbn-9788467860870"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7f60a5543fd6c643",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

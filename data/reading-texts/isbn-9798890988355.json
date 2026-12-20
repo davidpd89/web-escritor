@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Romance firmado por Rachel Reid dentro del universo Game Changers de El Partido Más Largo / The Long Game (Game Changers). No encaja con quien evita las historias centradas en romance o espera otro género distinto al que indica la editorial Montena.",
+      "texto": "Rachel Reid continúa Game Changers con El Partido Más Largo / The Long Game (Game Changers). Sus 520 páginas de romance piden conocer antes esa serie de Montena.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
         "categorias",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 520 páginas de la edición de Montena se sostienen como ejemplar físico para lectura prolongada y préstamo. En Kindle, el mismo texto se lleva completo en el móvil sin añadir volumen.",
+      "texto": "520 páginas en tapa blanda tienen también Kindle y audiolibro. Montena ofrece así tres vías para El Partido Más Largo / The Long Game (Game Changers).",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cambiar el juego (Game Changers 1): Game Changer (Lo más visto) abre la misma serie de Rachel Reid. El Partido Más Largo / The Long Game (Game Changers) llega después dentro de Game Changers, con 520 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387972554"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4f57d3bf41ef9ac",
+  "fuente_hash": "216c80464282c2b2",
   "origen": "meta-web"
 }

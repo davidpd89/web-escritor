@@ -4,40 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en los cómics de ciencia ficción y en las recopilaciones con participación de distintos autores. Por sus 392 páginas y su planteamiento de relatos, encaja menos con quienes buscan una aventura gráfica breve.",
+      "texto": "Los seguidores de la ciencia ficción y el cómic superheroico de Panini DC encuentran en Archivos dc: relatos del green lantern corps una recopilación de varias etapas clásicas. Reúne historias firmadas por Len Wein, Gil Kane, Alan Moore, Mike W. Barr y Kevin O'neill.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La recopilación agrupa los números 1 a 3 de Tales of the Green Lantern Corps junto a los tres Annual de esa misma cabecera. Además incorpora entregas concretas de Green Lantern vol. 2, desde el número 148 hasta el 190.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda en formato bunko permite reunir 392 páginas sin añadir el peso de una cubierta rígida. Su extensión permite repartir la lectura de los relatos en varias sesiones sin manejar volúmenes separados.",
+      "texto": "Panini DC publica Archivos dc: relatos del green lantern corps en castellano en un único tomo de tapa blanda (Bunko). El volumen reúne 392 páginas y tiene fecha de publicación el 2026-12-17.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tiene en común con Archivos dc watchmen la participación de Alan Moore y con Flesh la de Kevin O'neill. Frente a esos títulos, este volumen reúne relatos centrados en el cuerpo de personajes que identifica su título y cuenta también con Len Wein y Gil Kane.",
+      "texto": "Con Archivos dc watchmen comparte a Alan Moore en el equipo creativo y el sello editorial, pero mientras aquella se centra en la obra de Moore y Dave Gibbons, Archivos dc: relatos del green lantern corps reúne a cinco autores sobre el cuerpo de Green Lantern. También coincide con Flesh en la participación de Kevin O'neill, aunque dentro de un proyecto distinto junto a Pat Mills y Felix Carrión.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388441158",
-        "isbn-9791370132880"
+        "isbn-9791370132880",
+        "isbn-9791388441158"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "33f1fd31e6387f7b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b64450d621da76d6",
+  "origen": "gemini-web"
 }

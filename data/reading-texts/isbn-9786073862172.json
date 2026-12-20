@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alex Toledo firma un romance juvenil de 312 páginas titulado El invierno entre nosotros / A Winter Between Us. Quien busque terror, fantasía o una historia infantil encontrará un registro distinto.",
+      "texto": "Alex Toledo firma El invierno entre nosotros / A Winter Between Us, incluido en romance y novela juvenil. El título bilingüe y el invierno marcan su identidad dentro de ese ámbito juvenil.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para leerlo en varios ratos, sus 312 páginas en tapa blanda se transportan mejor que un volumen rígido. También funciona como regalo juvenil sin el tamaño de una edición de colección.",
+      "texto": "312 páginas en tapa blanda forman El invierno entre nosotros, de Alex Toledo. Penguin Random House Grupo Editorial lo publica en castellano con fecha de 2026-01-06. No consta Kindle ni audiolibro para esta novela juvenil de romance.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo inevitable de nosotros / The Inevitability of Us: La Casa/ the House comparte el título bilingüe con nosotros en su formulación. El invierno entre nosotros / A Winter Between Us se diferencia por el invierno que nombra su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073864305"
       ]
     }
   ],

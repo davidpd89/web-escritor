@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta cercano para lectores, familias y jóvenes que buscan un testimonio directo sobre adicciones al juego y a sustancias, superación y fe; encaja peor con quien prefiera un tratado clínico o ficción sin componente espiritual. Borja Poal-Manresa narra su caída desde los dieciséis o diecisiete años, su ingreso el 22 de septiembre de 2018 y la fundación de B de Bocata.",
+      "texto": "Borja Poal-Manresa cuenta su adicción al juego, la marihuana y la cocaína, y su entrada en un centro de desintoxicación el 22 de septiembre de 2018. Familias y jóvenes con la droga y el juego cerca son los lectores a los que se dirige ese testimonio.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda, con 96 páginas, prioriza la ligereza y una lectura seguida en pocas sesiones. Es un formato práctico para prestar o llevar encima, con menos presencia de regalo que una encuadernación rígida.",
+      "texto": "Plan B: El obstáculo como camino: 17 se editó en Trayectos el 23 de noviembre de 2026 con 96 páginas en tapa blanda. Es un relato breve en castellano, identificado por el ISBN 9791399300000, sin versión digital ni en tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los sueños no soñados: Del duelo al consuelo: 15 trata la muerte de un ser querido y el duelo. Plan B parte de la adicción y llega a la fe y a B de Bocata, la empresa fundada por Borja Poal-Manresa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399250930"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0a8bc89015540ec5",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

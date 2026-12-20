@@ -1,28 +1,39 @@
 {
   "id": "isbn-9791370119065",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o ejerce en el ámbito del Derecho Internacional Privado y necesita un cuaderno de trabajo monográfico para practicar. No encaja con quien busca narrativa o divulgación general, porque Cuaderno de trabajo de Derecho Internacional Privado (monografico), de Gloria Esteban de la Rosa, se inscribe en derecho.",
+      "texto": "Gloria Esteban de la Rosa firma un cuaderno de trabajo de Derecho Internacional Privado (monografico). Quien estudia Derecho Internacional Privado con un cuaderno de trabajo tiene ese formato de estudio en el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 232 páginas que permiten subrayar, anotar y llevar a clase. Ese soporte de Cuaderno de trabajo de Derecho Internacional Privado (monografico) funciona bien como material de trabajo continuado y para guardar en la estantería del despacho.",
+      "texto": "Colex publica 232 páginas en tapa blanda. Cuaderno de trabajo de Derecho Internacional Privado (monografico) no consta en otro formato.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho internacional privado y nuevas tecnologías: COLECCIÓN «DERECHO INTERNACIONAL PRIVADO» (monografico), de Antonio Merchán Murillo, comparte el Derecho internacional privado y el rótulo monografico. Aquel añade las nuevas tecnologías, mientras Cuaderno de trabajo de Derecho Internacional Privado (monografico) se presenta como cuaderno de trabajo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370115180"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d93643c556f0dbc9",
+  "fuente_hash": "26f418899821d9e2",
   "origen": "meta-web"
 }

@@ -4,25 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en reflexionar sobre la relación humana con la naturaleza desde una perspectiva científica y filosófica. Sus 432 páginas se ajustan menos a quienes prefieren lecturas breves o buscan exclusivamente entretenimiento narrativo.",
+      "texto": "Cuatrocientas treinta y dos páginas componen esta obra de Masanobu Fukuoka pensada para lectores de ensayo y filosofía con interés científico. Descontrol Editorial I Impremta la publicó en castellano el 1 de julio de 2026.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 432 páginas. Su encuadernación flexible reduce el peso añadido de las cubiertas rígidas y permite distribuir la lectura en distintas sesiones sin renunciar al formato físico.",
+      "texto": "Descontrol Editorial I Impremta ofrece Volver a la naturaleza: Recuperando el paraíso perdido en tapa blanda como formato único en esta ficha. Mantiene 432 páginas en castellano bajo el ISBN 9791387791100.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La revolucion de una brizna de paja comparte autoría de Masanobu Fukuoka y adscripción científica con Volver a la naturaleza: Recuperando el paraíso perdido. Caos y Orden, de Antonio Escohotado, figura entre las obras vinculadas en el catálogo con un enfoque propio de ensayo y filosofía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399274530",
+        "isbn-9781730958878"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3504e08c56ca4f45",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

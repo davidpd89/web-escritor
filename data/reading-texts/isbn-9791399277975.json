@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un volumen de 104 páginas de Philippe Belmonte sobre Jonás en tapa blanda. No encaja si espera novela larga, porque es una obra de Logos Ediciones centrada en religión y espiritualidad y pensada para lectura breve.",
+      "texto": "Jonás, de Philippe Belmonte, se sitúa en religión y espiritualidad con 104 páginas. Su brevedad lo separa de tratados extensos y lo deja como una lectura corta centrada en ese nombre.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
         "categorias",
-        "formato_edicion",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 104 páginas de Logos Ediciones se leen en una sentada y ocupan poco en la mochila. Al aparecer solo Tapa blanda, concentra la lectura, el préstamo y la conservación.",
+      "texto": "104 páginas suma Logos Ediciones en tapa blanda para Jonás, de Philippe Belmonte, con fecha editorial 2026-09-30. Es un volumen corto en castellano, sin Kindle ni audiolibro entre los formatos disponibles. La decisión se reduce a aceptar esa presentación impresa breve.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "editorial",
         "formatos_disponibles",
-        "formato_edicion"
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La travesía del desierto, de Manuel Coronado, comparte el terreno de religión y espiritualidad. El viaje espiritual de tu vida, de Juan E: Piccoli, plantea el recorrido en segunda persona, mientras Jonás se anuncia con un solo nombre propio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399277968",
+        "isbn-9791399277937"
       ]
     }
   ],

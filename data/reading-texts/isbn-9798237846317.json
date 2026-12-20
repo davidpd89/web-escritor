@@ -4,32 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores preocupados por la fiabilidad del conocimiento histórico ante el desarrollo de la inteligencia artificial. Encaja menos con quienes buscan aprender programación o adquirir conocimientos técnicos para desarrollar sistemas de inteligencia artificial.",
+      "texto": "Los casos en que la Inteligencia Artificial altera relatos históricos centran las 330 páginas de Kai Colaminno, pensadas para lectores de ensayo y divulgación científica. El título lo identifica como el n.º 3 de Casos Asombrosos, orientado a quienes siguen el impacto económico y documental de estas herramientas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La cuestión central es la capacidad de la inteligencia artificial para alterar la representación del pasado. El enfoque vincula el desarrollo tecnológico con la autenticidad de la información histórica y los problemas que plantea su falsificación.",
+      "texto": "La falsificación de la Historia mediante Inteligencia Artificial se examina desde las intersecciones entre ensayo, economía y divulgación científica. Kai Colaminno reúne episodios concretos en 330 páginas bajo Nyxenlabs Editorial.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 330 páginas y permite distribuir la lectura en varias sesiones. El formato impreso facilita subrayar argumentos, tomar notas y volver sobre cuestiones relacionadas con la fiabilidad de la información.",
+      "texto": "Nyxenlabs Editorial edita este título en castellano con 330 páginas en tapa blanda, con fecha de publicación del 26 de octubre de 2026. Tapa blanda es el único formato disponible en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al lado de Las crónicas de IAG: La carrera por la inteligencia artificial general (Crónica y Periodismo), de Kevin Roose, coincide en el seguimiento de la tecnología, pero aquí el problema se concreta en la falsificación de la Historia. Con Sin energía: Pequeña guía para el Gran Descenso (SIN COLECCION), de Antonio Turiel, se acerca en el tono de advertencia, aunque trata otro ámbito.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388092787",
+        "isbn-9788417951320"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "91e8818c1635c379",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

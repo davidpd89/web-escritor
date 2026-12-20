@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca humor en cómic y novela gráfica firmado por BABAS, en un volumen breve de 144 páginas para hojear y releer por partes. No encaja igual con quien prefiera una novela larga solo en texto o una historia sin el componente gráfico que marca esta edición de Lumen.",
+      "texto": "BABAS plantea Cómo domesticar a un humano desde el humor de domesticar a un humano. Humano es el objeto de esa domesticación anunciada por BABAS.",
       "evidencias": [
+        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Lumen es en tapa dura, con 144 páginas, así que resiste mejor el hojeo repetido y queda bien como libro de regalo en papel. Al ser la presentación disponible, quien lo quiera para dejarlo a mano y volver a sus páginas tiene en esta tapa dura la referencia.",
+      "texto": "144 páginas tiene Cómo domesticar a un humano en tapa dura de Lumen. Tapa dura es la única presentación citada, sin Kindle ni audiolibro entre sus formatos. BABAS firma ese volumen, con ISBN 9788426425553. La fecha citada para esta edición es el 11 de mayo de 2023.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida según Mafalda, de Quino, comparte humor gráfico con Cómo domesticar a un humano. BABAS se centra en domesticar a un humano, mientras Quino titula el suyo La vida según Mafalda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426428851"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e639ac80d76e421a",
+  "fuente_hash": "9bdf5494a2f08d6e",
   "origen": "meta-web"
 }

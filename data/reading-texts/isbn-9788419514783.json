@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El feminismo explicado para adolescentes es el tema explícito de No me des la chapa: Feminismo para adolescentes, de Pamela Palenciano. Sus 192 páginas plantean una lectura de ensayo juvenil sobre cuestiones sociales y políticas. No es una novela ni un manual académico especializado, por lo que responde a una búsqueda distinta de la ficción o el estudio universitario.",
+      "texto": "Feminismo para adolescentes define el destinatario de No me des la chapa: Feminismo para adolescentes, de Pamela Palenciano. Son 192 páginas de ensayo dirigidas a ese público adolescente nombrado en el subtítulo.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 192 páginas y dos formatos, No me des la chapa: Feminismo para adolescentes permite elegir entre tapa blanda y Kindle. El papel facilita prestar el ejemplar y señalar pasajes durante una lectura compartida; Kindle permite llevar el texto en un dispositivo compatible. Ambos formatos corresponden a la obra de Pamela Palenciano.",
+      "texto": "Nube de Tinta ofrece No me des la chapa: Feminismo para adolescentes, ISBN 9788419514783, en tapa blanda y Kindle. Pamela Palenciano suma 192 páginas en la edición impresa en castellano, sin audiolibro entre los formatos disponibles. La fecha editorial registrada es 2026-04-30.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "isbn13",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo de feminismo (Serie Great Ideas), de Emilia Pardo Bazán, comparte el feminismo como tema, pero no nombra adolescentes en su título. Pamela Palenciano sí los sitúa en el subtítulo de No me des la chapa: Feminismo para adolescentes.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "autores"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430629152"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9cc22d3ffd6a5d8c",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

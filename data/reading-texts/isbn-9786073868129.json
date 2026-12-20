@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a aficionados al fútbol interesados en la dimensión personal de este deporte y en las lecturas autobiográficas. Su planteamiento se distingue del de los manuales de entrenamiento, las guías de reglamento y las recopilaciones de estadísticas deportivas.",
+      "texto": "Mi vida es el fútbol / Soccer Is My Life, de Raúl Orvañanos, presenta una trayectoria personal vinculada al fútbol. Su clasificación como biografía y memorias sitúa la experiencia vital en primer plano, mientras que el título identifica el deporte como eje de esa experiencia. La lectura combina el interés biográfico con el mundo futbolístico.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 328 páginas en castellano. Su extensión permite distribuir la lectura autobiográfica en varias sesiones, con un ejemplar físico que puede incorporarse a una colección de memorias deportivas.",
+      "texto": "Mi vida es el fútbol / Soccer Is My Life cuenta con 328 páginas en tapa blanda. Penguin Random House Grupo Editorial publica el libro de Raúl Orvañanos en castellano. El ISBN 9786073868129 identifica esta edición impresa de carácter biográfico.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "idioma",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mis años con los Yankees / The Yankee Years, de Joe Torre, Tom Verducci, comparte con Mi vida es el fútbol / Soccer Is My Life el tratamiento de experiencias personales relacionadas con el deporte. Joe Torre y Tom Verducci sitúan su relato en los años vinculados a los Yankees, mientras que Raúl Orvañanos presenta una trayectoria vital cuyo eje declarado es el fútbol.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "titulo"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780307476678"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6d7bb72eb267eed3",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

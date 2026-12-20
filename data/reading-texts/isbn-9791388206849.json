@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los gatos de ETA se dirige a lectores interesados en el misterio con una dimensión histórica. Su referencia a ETA desde el propio título lo diferencia de las lecturas de intriga destinadas a quienes prefieren argumentos alejados de asuntos políticos.",
+      "texto": "ETA aparece en el título junto a los gatos en la novela de Celestino Alcázar. Quien busca misterio con ese referente histórico español en primer plano tiene aquí la combinación ya anunciada.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los gatos de ETA se presenta en tapa blanda y tiene 274 páginas. Su extensión intermedia permite distribuir la lectura en varias sesiones y disponer de un ejemplar físico manejable para alternar entre casa y los desplazamientos.",
+      "texto": "Celestino Alcázar publica Los gatos de ETA en castellano en tapa blanda de Avant Editorial, con 274 páginas y fecha editorial 2026-10-19. Es el único formato disponible, sin Kindle ni audiolibro, así que la novela se compra en ese impreso de Avant Editorial.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatomía de una coartada, de Ashley Elston, comparte el misterio construido sobre una pieza que hay que desmontar. Alcázar nombra a ETA y a los gatos; Elston concentra el enigma en la coartada.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387845568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5ee0a36da4bf15ef",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

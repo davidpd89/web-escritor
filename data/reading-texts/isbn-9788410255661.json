@@ -4,39 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en una crónica gráfrica de la Barcelona rebelde, como indica el subtítulo, en 224 páginas de Roc Blackblock. No encaja con quien busque una novela en prosa o un ensayo sin componente gráfico.",
+      "texto": "Los murales de Barcelona y la memoria colectiva de Roc Blackblock encajan con lectores interesados en crónica gráfica militante y movimientos sociales. Quien busque un estudio académico desapegado o ficción narrativa convencional encontrará un enfoque más cercano al testimonio de calle.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El arte urbano como herramienta de comunicación política articula el recorrido desde 1999, cuando Roc Blackblock pintó su primer mural en la calle. La obra entrelaza la memoria colectiva de vecinos y movimientos sociales con textos firmados por Mar Carrera, Jesús Rodríguez y otros autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Las calles son nuestras: Una crónica gráfrica de la Barcelona rebelde: 19 (De l'ull al dit) se maneja como volumen gráfico de 224 páginas para leer en papel. No hay Kindle entre los formatos disponibles, así que la lectura en móvil no es una opción aquí.",
+      "texto": "Pol·len Edicions publica este volumen en tapa blanda, en castellano, con 224 páginas y fecha de publicación del 20 de enero de 2027. Es la única opción recogida en el catálogo para consultar la crónica gráfica de Barcelona.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "formato_edicion",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con La ciudad de los 15 minutos: Una solución para recuperar nuestro tiempo y nuestro planeta (Pensamiento), de Carlos Moreno, por el interés común en la ciudad que muestran ambos títulos. Se diferencia de Las balas de Washington: (O cómo los Estados Unidos han intentando jodernos desde siempre) porque Roc Blackblock se centra en Barcelona y en una crónica gráfrica.",
+      "texto": "Con La ciudad de los 15 minutos: Una solución para recuperar nuestro tiempo y nuestro planeta (Pensamiento), de Carlos Moreno comparte el debate sobre el espacio urbano, pero centra su propuesta en el urbanismo y no en la gráfica mural. Frente a El rey que fue / The King He Was: 276 (Teatro), de Albert Boadella, Ramon Fontserè, se aleja del formato escénico para apoyarse en la viñeta y el activismo callejero.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788410255074",
-        "isbn-9788430628346"
+        "isbn-9788430628346",
+        "isbn-9788410060715"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "517b84cf6325ad59",
-  "origen": "meta-web"
+  "fuente_hash": "3304b6d5b3e2d915",
+  "origen": "gemini-web"
 }

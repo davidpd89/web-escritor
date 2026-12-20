@@ -4,20 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica que aceptan una extensión media de 352 páginas de Juan Manuel Del Valle Pascual. Pide varias sesiones y gusto por el pasado como marco narrativo, así que no encaja con quien busca ciencia ficción, cómic o una lectura infantil breve. Tampoco es para quien prefiere relatos sueltos que se puedan abandonar entre uno y otro sin perder el hilo.",
+      "texto": "Juan Manuel Del Valle Pascual escribe Acaso haya esquinas sin embustes como novela histórica publicada por Editorial Amarante el 2021-11-01. La editorial la relaciona además con historia y narrativa contemporánea. Sus 352 páginas piden una lectura seguida de novela, con más extensión que un libro de relatos.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, en la edición de Editorial Amarante de 352 páginas. Ese formato se transporta con más comodidad que una tapa dura y se flexiona mejor para leer en el sofá o en la cama durante sesiones largas. A cambio, un lomo de ese grosor sufre si se abre en exceso, así que conviene apoyarlo y no forzarlo al pasar páginas.",
+      "texto": "352 páginas en tapa blanda componen la edición de Editorial Amarante de Acaso haya esquinas sin embustes, en castellano. La fecha de publicación recogida es 2021-11-01 y el autor es Juan Manuel Del Valle Pascual. No figura otro formato impreso ni digital para esta novela histórica.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "idioma",
+        "fecha_publicacion",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ANIMAL: Barcelona a sangre y pólvora: 1 (LC Ediciones - Lectura Masiva), de Carlos Polo Prieto, sitúa su acción en Barcelona desde el título. Acaso haya esquinas sin embustes, de Juan Manuel Del Valle Pascual, no anuncia lugar en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412524321"
       ]
     }
   ],

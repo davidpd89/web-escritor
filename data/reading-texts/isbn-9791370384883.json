@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791370384883",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La obra de J. Francisco Aguirre González encaja con lectores interesados en las relaciones entre el poder político y la economía mundial. Su planteamiento se centra en el control económico a escala global, un ámbito distinto del que buscan quienes se interesan principalmente por las finanzas personales o la gestión empresarial.",
+      "texto": "Disputa por el control de la economía global (Plural -México-) atiende a lectores interesados en el pulso económico y político que plantea J. Francisco Aguirre González. El libro reúne 198 páginas bajo el sello Tirant Humanidades.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 198 páginas dedicadas a la cuestión del control de la economía global. El soporte físico permite subrayar conceptos, incorporar anotaciones y recuperar pasajes concretos al relacionar cuestiones económicas y políticas durante la lectura.",
+      "texto": "Kindle y tapa blanda figuran para Disputa por el control de la economía global (Plural -México-). Su edición en castellano de Tirant Humanidades alcanza 198 páginas y salió el 30 de noviembre de 2026.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Capitalismo extractivo: Cómo las materias primas y el amiguismo impulsan la economía global comparte con Disputa por el control de la economía global (Plural -México-) el examen de las dinámicas económicas globales. El título de J. Francisco Aguirre González se inscribe en la serie Plural -México- y suma 198 páginas, a diferencia del enfoque centrado en China de A toda máquina: China y la gran carrera por el futuro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410424647",
+        "isbn-9788410424470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca9f5957cbcc8ed5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "aa7caf3f4cf16b75",
+  "origen": "gemini-web"
 }

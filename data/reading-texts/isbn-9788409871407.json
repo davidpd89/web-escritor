@@ -1,11 +1,12 @@
 {
   "id": "isbn-9788409871407",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el arte y el diseño que buscan una publicación de Alejandra Pombo. Sus 584 páginas encajan con una lectura pausada o de consulta, más que con la búsqueda de una introducción breve a una disciplina artística.",
+      "texto": "Alejandra Pombi. Private - Public, de Alejandra Pombo, pertenece al ámbito del arte y el diseño. Su título plantea la relación entre lo privado y lo público, y la obra cuenta con una extensión de 584 páginas.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "numero_paginas"
@@ -13,16 +14,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación rígida para un volumen de 584 páginas dedicado al arte y al diseño. Por su extensión, resulta más apropiado para conservar en una biblioteca personal, consultar sobre una mesa o regalar que para transportar a diario.",
+      "texto": "Carafernalia,editorial publica Alejandra Pombi. Private - Public en tapa dura, con 584 páginas en castellano. El volumen de Alejandra Pombo lleva el ISBN 9788409871407 y tiene fecha de publicación del 2026-11-02.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desarrolla tu creatividad en 1' comparte con Alejandra Pombi. Private - Public su vinculación con el ámbito creativo. La obra de Sra Arantxa Ferrer Carrasco anuncia desde el título un enfoque de desarrollo de la creatividad, mientras que la de Alejandra Pombo se presenta bajo la relación entre lo privado y lo público, dentro del arte y el diseño.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409671052"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ea1c28fe9fc5140",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9e7548ab0004843b",
+  "origen": "copilot-web"
 }

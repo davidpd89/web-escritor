@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788415448877",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue el cine y quiere un volumen dedicado a Paul Schrader, escrito por Pablo Ruzafa Palomar y Jordi Puigdomènech López. Quien busque una novela o un libro general sobre diseño encontrará un enfoque más específico, centrado en un director.",
+      "texto": "Paul Schrader es el eje de este volumen firmado por Pablo Ruzafa Palomar y Jordi Puigdomènech López. Forma parte de Directores de Cine como número 76, dato útil para ubicarlo en la colección.",
       "evidencias": [
         "titulo",
         "autores"
@@ -12,15 +12,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 192 páginas, un tamaño cómodo para leer de una sentada o consultar por partes. Es el formato disponible para llevarlo a una sesión de cine o dejarlo junto a otros libros de directores.",
+      "texto": "Ediciones JC lo edita en tapa blanda con 192 páginas. No figuran Kindle ni audiolibro para Universo Paul Schrader: 76 (Directores de Cine).",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Charles Chaplin. El genio del cine (Clásicos), de Manuel Villegas López, también se centra en una figura del cine nombrada en el título. Aquí el director estudiado es Paul Schrader y la colección es Directores de Cine.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788415448822"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fee7822881948414",
+  "fuente_hash": "44d4467d46eb7d0f",
   "origen": "meta-web"
 }

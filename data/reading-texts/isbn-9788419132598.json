@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poemas y quiere 136 páginas de Juan Bonilla en castellano, para avanzar texto a texto y releer. El título habla de días heterónomos, así que pide atención a la voz y a las imágenes más que a una trama. Quien busque una historia con personajes y desenlace encontrará aquí otra clase de lectura.",
+      "texto": "Los días heterónomos: XV Premio Iberoamericano de poesía Hermanos Machado (VANDALIA) es un volumen de poesía de Juan Bonilla. Sus 136 páginas forman parte de una edición de Fundación José Manuel Lara vinculada a VANDALIA y al XV Premio Iberoamericano de poesía Hermanos Machado.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "autores",
-        "idioma",
-        "titulo"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda sirve para leer en papel y conservar el ejemplar. El Kindle sirve para llevar las 136 páginas en pantalla y consultar poemas fuera de casa.",
+      "texto": "Fundación José Manuel Lara publica Los días heterónomos: XV Premio Iberoamericano de poesía Hermanos Machado (VANDALIA) en tapa blanda, con 136 páginas, y también figura una versión Kindle. La edición impresa en castellano lleva el ISBN 9788419132598 y está fechada el 2025-06-04.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Topografía marina: XVI Premio Iberoamericano de Poesía Hermanos Machado (VANDALIA), de Jorge Fernández Gonzalo, comparte con Los días heterónomos: XV Premio Iberoamericano de poesía Hermanos Machado (VANDALIA) la colección VANDALIA y la referencia al Premio Iberoamericano de Poesía Hermanos Machado. Los títulos identifican ediciones distintas del premio: XVI en Topografía marina y XV en la obra de Juan Bonilla.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419132871"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f95016df301707b7",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

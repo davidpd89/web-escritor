@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue biografías y memorias y política y actualidad y quiere un relato en primera persona sobre conflicto con instituciones. Estado Paralelo: Cómo el Estado intentó destruir a un ciudadano, de Evan Rexton, con 198 páginas, pide interés por testimonio; no encaja si se busca fantasía o manual técnico.",
+      "texto": "El relato de Evan Rexton en Estado Paralelo: Cómo el Estado intentó destruir a un ciudadano interesa a lectores atraídos por el choque entre un individuo y el aparato estatal. Combina el registro de memorias con el examen del poder y la política.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece Tapa blanda. Con 198 páginas, la edición en tapa blanda de Carlos Lozano Tardaguila se lee en pocas sesiones y se guarda sin ocupar mucho.",
+      "texto": "Únicamente la tapa blanda está disponible para Estado Paralelo: Cómo el Estado intentó destruir a un ciudadano, con 198 páginas en castellano. El sello Carlos Lozano Tardaguila firma la edición registrada el 2026-10-24 bajo el ISBN 9788409925285, sin alternativa digital ni cubierta rígida en el catálogo. Quien busque el texto de Evan Rexton en este soporte cuenta con la referencia Tapa blanda · Carlos Lozano Tardaguila.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contra el poder: La historia documentada de una persecución política se acerca en el eje de persecución y poder, pero adopta una forma documental distinta a la de Evan Rexton. Adolfo Suárez: La opción más difícil (Biografías) recorre una trayectoria institucional, lejos del enfrentamiento individual que plantea Estado Paralelo: Cómo el Estado intentó destruir a un ciudadano.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430628537",
+        "isbn-9789564242354"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aa9be5e65ddbbea9",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

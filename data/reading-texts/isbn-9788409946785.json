@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para lectores de ciencia ficción que prefieran títulos breves, de 142 páginas, publicados de forma independiente. Quien busque sagas extensas o géneros ajenos a la especulación científica no encontrará aquí su terreno.",
+      "texto": "Ciencia ficción en 142 páginas caracteriza a Kronos, de Rafael Godecasa, una opción directa para lectores que quieren especulación sin largos desarrollos. Su extensión corta favorece una lectura seguida centrada en el concepto del título.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 142 páginas resultan manejables para lectura rápida y de bolsillo. La opción Kindle permite leerlo en dispositivo electrónico sin cargar con el ejemplar impreso.",
+      "texto": "Kindle acompaña a la tapa blanda en Kronos, con 142 páginas en la edición en castellano de Rafael Godecasa. Quien decida entre ambas opciones de 2026-11-11 elige entre el soporte electrónico y el ejemplar impreso.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "2.350, ¡El año del contacto!, de Carlos García Barbé, aparece como referencia afín a Kronos dentro del catálogo de ciencia ficción. La obra de Rafael Godecasa mantiene un formato de 142 páginas frente al planteamiento temporal explícito de Carlos García Barbé.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560809582"
       ]
     }
   ],

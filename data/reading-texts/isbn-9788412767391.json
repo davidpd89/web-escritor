@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía de Ángel Martínez en un volumen corto de 74 páginas, para sesiones breves o relecturas por partes. La edición de Bookman Poesía lo sitúa solo en poesía, sin historia seguida. No encaja con quien busque narrativa extensa, una trama con personajes o un libro para ocupar varias tardes seguidas.",
+      "texto": "Ángel Martínez titula Francisca un libro de poesía de 74 páginas publicado por Bookman Poesía. El nombre propio concentra el título, sin subtítulo que añada tema o lugar. Salió el 2025-05-29 en castellano, en un volumen breve para leer de una sentada o por partes.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
         "numero_paginas",
-        "autores",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Bookman Poesía de 74 páginas, así que no hay elección entre papel y pantalla. Es un ejemplar ligero para llevar en un bolso, marcar poemas y releerlos sin cargar un volumen grueso. Quien prefiera leer en el móvil tendrá que conformarse con el papel.",
+      "texto": "Bookman Poesía presenta Francisca en tapa blanda con 74 páginas y fecha 2025-05-29. El texto está en castellano. Los formatos disponibles no incluyen Kindle ni audiolibro, así que la elección queda en ese volumen impreso.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A solas, de María Jesús Martínez Ramos, titula desde la soledad frente al nombre propio Francisca. Almendro Amargo, de Ángel Guinda, sustituye ese nombre por un almendro calificado como amargo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410907539",
+        "isbn-9791399002584"
       ]
     }
   ],

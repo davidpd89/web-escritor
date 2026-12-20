@@ -1,29 +1,51 @@
 {
   "id": "isbn-9788410650558",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de manuales y formación y arte y diseño que sigan a Floriane Schmitt y busquen La biblia de la manipulación de tejidos. Técnicas de plisado, fruncido, corte y acolchado. No encaja con quien busque ficción o ensayo sin aplicación práctica, porque es un manual de técnicas textiles.",
+      "texto": "Floriane Schmitt dirige La biblia de la manipulación de tejidos. Técnicas de plisado, fruncido, corte y acolchado a quienes trabajan la superficie textil mediante plisado, fruncido, corte y acolchado. Encaja con costureras, patronistas o creadores que buscan un repertorio técnico de acabados sobre tela.",
+      "evidencias": [
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "El manual reúne métodos de manipulación textil centrados en el plisado, el fruncido, el corte y el acolchado. Funciona como consulta técnica para resolver texturas y volúmenes en proyectos de taller.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 320 páginas en la edición de Hoaki. Ese volumen ilustrado pide mesa amplia y manejo a dos manos, más cómodo en papel que en pantalla pequeña.",
+      "texto": "Hoaki publica La biblia de la manipulación de tejidos. Técnicas de plisado, fruncido, corte y acolchado (ISBN 9788410650558) en tapa blanda (bunko), con 320 páginas en castellano. La referencia editorial indica Tapa blanda (Bunko) · Hoaki y fecha de publicación 2026-09-28. Solo figura Tapa blanda como formato disponible, sin variante en tapa dura ni digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "titulo"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cómo crear y consolidar tu propia marca de joyería, de Jose Luis Fettolini: Cómo crear y consolidar tu propia marca de joyería, de Jose Luis Fettolini., se enfoca en la técnica material sobre el tejido y no en la construcción de marca ni en la orfebrería. Con Acabados para cerámica: Óxidos. Guía práctica del lavado con óxidos. Más de 740 fórmulas para ceramistas, de Philippe Pirard: Acabados para cerámica: Óxidos., comparte el enfoque de oficio y acabados, pero sustituye los esmaltes cerámicos por intervenciones textiles.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410650534",
+        "isbn-9788410650688"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cfd2bc56cecb7867",
-  "origen": "meta-web"
+  "fuente_hash": "d3d74b08865738fb",
+  "origen": "gemini-web"
 }

@@ -1,45 +1,47 @@
 {
   "id": "isbn-9791399036299",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Castillo de la Reina Velada: 3 (Corny Groń), de Kuba Skurzyński, encaja con quien sigue ocio y tiempo libre y busca una entrega corta de 44 páginas en castellano. El título lo identifica como el n.º 3 de la serie, así que no funciona como punto de entrada si quien lee quiere empezar por el principio.",
+      "texto": "El título lo identifica como el n.º 3 de Corny Groń, una entrega firmada por Kuba Skurzyński y publicada por Outremer Ediciones. Quien busque un volumen breve de ocio y tiempo libre en castellano tiene aquí una pieza fechada el 2026-10-26.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con 44 páginas en edición de Outremer Ediciones. Ese formato de pocas páginas facilita consultarlo en mesa y llevarlo a partida, sin lectura en pantalla ni escucha.",
+      "texto": "Outremer Ediciones publica El Castillo de la Reina Velada: 3 (Corny Groń) en tapa blanda con 44 páginas. Es el único formato que figura en la ficha de este volumen en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Más allá de Corny Groń: Guía del Aventurero: 2, de Kuba Skurzyński, comparte autor y serie y se diferencia en que uno es guía numerada y El Castillo de la Reina Velada: 3 es entrega numerada de la línea principal. Ambos constan en tapa blanda y en pocas páginas, frente a títulos de aficiones más extensos.",
+      "texto": "Frente a Más allá de Corny Groń: Guía del Aventurero: 2, de Kuba Skurzyński, comparte universo y autoría, aunque este título funciona como guía en vez de como tercera entrega numerada. Con 100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, difiere en el enfoque deportivo y en la extensión de sus entregas.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas",
-        "formato_edicion"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399036275"
+        "isbn-9791399036275",
+        "isbn-9791399036282",
+        "isbn-9788418735479"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a7da2144229fdf69",
-  "origen": "meta-web"
+  "fuente_hash": "a7c5fe052a8c0a0d",
+  "origen": "gemini-web"
 }

@@ -1,28 +1,42 @@
 {
   "id": "isbn-9791370116620",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita resolver la fiscalidad de la cesión gratuita del uso de vehículos a socios, administradores y empleados. Es un texto de Departamento de Documentación Iberley centrado en ese tratamiento concreto, por lo que no sirve como lectura general sobre vehículos ni como introducción amplia al derecho.",
+      "texto": "Cesión gratuita del uso de vehículos a socios, administradores y empleados: su fiscalidad se examina sea cual sea el concepto. Departamento de Documentación Iberley lo plantea paso a paso.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 166 páginas en la edición de Colex. Ese formato facilita llevarlo a una reunión o consultarlo sobre la mesa, aunque para subrayar y volver a apartados concretos conviene tenerlo siempre a mano en papel.",
+      "texto": "166 páginas en tapa blanda examinan la fiscalidad de ceder gratuitamente vehículos a socios, administradores y empleados. Colex editó el volumen en castellano el 2026-03-05, con ISBN 9791370116620, como única presentación de formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fiscalidad de la retribución de socios y administradores de sociedades pyme no cotizadas. Paso a paso 2.ª edición 2026: Claves para conocer su ... y aplicarlo adecuadamente en la práctica comparte socios y administradores como sujetos fiscales. Aquí el hecho gravado es ceder gratis vehículos, también a empleados.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370115975"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "762f6c30a52460f6",
+  "fuente_hash": "0df4711835c7bbee",
   "origen": "meta-web"
 }

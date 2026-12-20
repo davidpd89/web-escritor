@@ -4,19 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue al Racing y quiere leer sobre José Alberto y el retorno a la élite en solo 160 páginas. No encaja con quien busque una historia general del fútbol sin ese protagonista y ese retorno como centro.",
+      "texto": "El retorno del Racing a la élite marca el asunto de José Alberto. Rock & Roll de Primera: Las entrañas del retorno del Racing a la élite (Fuera de colección). Marcos Menocal lo firma en El Desvelo para quien sigue ese ascenso concreto.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa blanda, formato ligero para un libro de 160 páginas que se puede llevar y prestar con facilidad. No consta Kindle, así que la lectura queda ligada al ejemplar en papel.",
+      "texto": "160 páginas componen el volumen de Marcos Menocal en tapa blanda. El Desvelo lo publica en ese único formato impreso.",
       "evidencias": [
+        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Genios del mundial 2026 / The Geniuses of the 2026 World Cup, centrado en un mundial, este libro se concentra en el Racing y en José Alberto. 12 canastas: 1 (Autor) cambia el fútbol por las canastas que anuncia su título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073870467",
+        "isbn-9791387719883"
       ]
     }
   ],

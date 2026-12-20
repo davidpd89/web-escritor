@@ -1,30 +1,45 @@
 {
   "id": "isbn-9791388402845",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con personas que trabajan la lecto-escritura y necesitan una referencia breve y práctica. No encaja con quien busque una novela ni un ensayo extenso, porque son 72 páginas centradas en las dificultades en la lecto-escritura.",
+      "texto": "Maider Berrio Goñi aborda las dificultades en la lecto-escritura en solo 72 páginas. El enfoque monográfico conviene a quien estudia ese problema concreto de aprendizaje, sin un temario educativo general.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 72 páginas que se consultan en una sentada y se localizan rápido cuando surge una duda sobre la lecto-escritura. El libro de Maider Berrio Goñi, editado por Palmito Books, cabe en una mochila o en un cajón del aula para tenerlo a mano durante la sesión. Al no haber Kindle, la consulta depende de llevar el ejemplar en papel.",
+      "texto": "72 páginas componen Dificultades en la lecto-escritura, de Maider Berrio Goñi, en tapa blanda. Palmito Books lo edita en castellano con fecha 2026-10-21, dentro de Manuales y formación. Sin Kindle ni audiolibro, queda solo ese volumen impreso breve sobre lecto-escritura.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
         "titulo",
         "autores",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Competencia digital docente: guía práctica para enseñar en la era digital. comparte el ámbito docente, pero trata la competencia digital. Dificultades en la lecto-escritura se limita a leer y escribir, un problema más específico que el de Construir para comprender: experimentación y tecnología en el taller de Educación Primaria.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388608032",
+        "isbn-9791388502385"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce84ed4e89fcd83f",
+  "fuente_hash": "2bcc250451a83bbc",
   "origen": "meta-web"
 }

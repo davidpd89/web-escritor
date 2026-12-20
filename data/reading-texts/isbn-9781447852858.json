@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Siembra, de Joan Cid i Mulet, encaja con quien busca novela histórica en castellano, con presencia de familia y crianza y narrativa contemporánea según la editorial. No encaja con quien busque un ensayo o un libro de consejos de crianza.",
+      "texto": "Siembra, de Joan Cid i Mulet, pertenece a la novela histórica y presenta una vinculación editorial adicional con la narrativa contemporánea y los temas familiares. Su título utiliza la siembra como imagen central, mientras que la clasificación permite situarla entre las obras de ficción relacionadas con contextos históricos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,19 +14,36 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Lulu.com, así que la elección es entre este formato o no comprar el libro en este catálogo. Con 200 páginas, Siembra, de Joan Cid i Mulet, es un volumen de grosor medio para leer en casa o llevar en la bolsa sin que pese. La tapa blanda lo hace cómodo para una lectura continuada de novela histórica, sin el cuerpo de una edición rígida.",
+      "texto": "Lulu.com publica Siembra en tapa blanda, con 200 páginas en castellano. Esta edición de Joan Cid i Mulet tiene fecha de publicación 2023-04-15. El volumen corresponde a una obra clasificada como novela histórica y presentada en una extensión de 200 páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
         "titulo",
         "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de La Perfección: Un puente de historia y sentimientos entre Galicia y América (HARPERBOLSILLO), de Lola Fernández Pazos, comparte con Siembra la combinación de referencias históricas y vínculos personales. La primera anuncia expresamente una conexión entre Galicia y América, mientras que la obra de Joan Cid i Mulet se identifica como novela histórica y también se relaciona editorialmente con la familia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410644083"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bc91049f61b5d20b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

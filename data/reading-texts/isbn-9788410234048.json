@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos que buscan biografías y memorias en un volumen de 120 páginas de Aloma Rodríguez. Quien quiera una novela de ficción extensa encontrará aquí una extensión mucho menor.",
+      "texto": "Aloma Rodríguez titula Los idiotas prefieren la montaña un libro de biografías y memorias, también situado en narrativa contemporánea. La montaña ordena esa preferencia en 120 páginas, un relato personal breve con ese paisaje como referencia.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los idiotas prefieren la montaña, de Aloma Rodríguez, se ofrece en tapa blanda y no consta en Kindle, con 120 páginas. En papel se lee en pocas sesiones, se subraya y se presta con facilidad, y ocupa poco en la bolsa. Quien prefiera pantalla tendrá que adaptarse al ejemplar físico, porque no hay formato digital entre los disponibles.",
+      "texto": "La Navaja Suiza Editores publica Los idiotas prefieren la montaña en tapa blanda, sin tapa dura, Kindle ni audiolibro recogidos. Son 120 páginas en castellano en la edición del 2024-03-20, identificada con el ISBN 9788410234048 como única presentación disponible.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las muertes chiquitas, de Margarita Posada, comparte un título breve y personal con Los idiotas prefieren la montaña. Margarita Posada habla de muertes chiquitas; Aloma Rodríguez de idiotas que prefieren la montaña.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410234178"
       ]
     }
   ],

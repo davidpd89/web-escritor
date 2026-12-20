@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791399156607",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Inhibición, síntoma y angustia (Bilingüe) se dirige a lectores adultos interesados en la teoría psicoanalítica de Sigmund Freud. Su atención a las modificaciones conceptuales sobre la angustia lo aleja de los manuales de ejercicios prácticos para gestionar emociones o de las explicaciones introductorias de psicología.",
+      "texto": "Lectores familiarizados con la metapsicología de Sigmund Freud encontrarán en Inhibición, síntoma y angustia (Bilingüe) el seguimiento de un giro conceptual clave. El texto exige atención a los desplazamientos terminológicos entre angustia, síntoma e inhibición.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,32 +13,41 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Inhibición, síntoma y angustia (Bilingüe) está disponible en tapa blanda y audiolibro. La edición impresa de Mármol-izquierdo tiene 300 páginas y permite consultar pasajes concretos de la argumentación; el audiolibro ofrece la alternativa de escuchar el texto durante desplazamientos o actividades compatibles con la escucha.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Las vacilaciones de redacción y la Adenda de 1926 articulan la lectura de Inhibición, síntoma y angustia (Bilingüe). Mármol-izquierdo publica el 2026-09-07 esta edición en castellano centrada en cómo la teoría de la angustia desplaza a los otros dos conceptos del título.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
+        "fecha_publicacion",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Inhibición, síntoma y angustia (Bilingüe) comparte autor con Dos casos clínicos, de Sigmund Freud, pero cambia el objeto de estudio. Mientras el primero examina la elaboración teórica de la angustia y sus revisiones, Dos casos clínicos reúne estudios sobre Catalina e Isabel de R., con atención a casos individuales.",
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda con 300 páginas y Audiolibro son las dos vías de Inhibición, síntoma y angustia (Bilingüe) en Mármol-izquierdo. El papel permite cotejar el aparato bilingüe de 300 páginas, mientras que el Audiolibro ofrece escucha sin apoyo visual directo sobre el texto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Dos casos clínicos, coincide en el autor y en el marco psicoanalítico, pero cambia el registro del historial clínico por la elaboración teórica de Inhibición, síntoma y angustia (Bilingüe). Con El yo y los mecanismos de defensa: Las estrategias inconscientes de nuestra mente (Esenciales de Psicología) comparte el interés por las defensas psíquicas, aunque aquí prima el cotejo bilingüe y la revisión del manuscrito.",
+      "evidencias": [
+        "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388306259"
+        "isbn-9791388306259",
+        "isbn-9788449346200"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "35e177f3eb726452",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5b3ffd8030c87401",
+  "origen": "gemini-web"
 }

@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos que quieren conocer a los búhos desde su historia natural, como anuncia el subtítulo de Jennifer Ackerman. No encaja con quien busque una novela o un manual breve de identificación de aves.",
+      "texto": "La sabiduría de los búhos: Una historia natural de las aves más enigmáticas del mundo (Divulgación) trata la historia natural de los búhos. Jennifer Ackerman lo desarrolla en 408 páginas de ciencia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La sabiduría de los búhos: Una historia natural de las aves más enigmáticas del mundo (Divulgación), de Jennifer Ackerman, está en tapa blanda en la edición de bolsillo de Booket. Con 408 páginas es un libro grueso para su formato: se transporta mejor que una edición grande, pero conviene apoyarlo al leerlo durante ratos largos y guardarlo sin doblar la cubierta.",
+      "texto": "Jennifer Ackerman aparece en Booket con La sabiduría de los búhos como libro de bolsillo en tapa blanda. Los formatos disponibles se limitan a esa opción en castellano. Son 408 páginas, fechadas el 2026-03-18, con ISBN 9788434440296.",
+      "evidencias": [
+        "autores",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gracias a la vida: La naturaleza indispensable (Divulgación), de Miguel Delibes de Castro, comparte colección Divulgación y mirada a la naturaleza. La sabiduría de los búhos acota esa mirada a los búhos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423369539"
       ]
     }
   ],

@@ -4,26 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en Historia y en Ocio y aficiones que quieran relatos cortos sobre deporte local. Lo que fue: Pequeños relatos para entender la historia del deporte pontevedrés, de David Acevedo López, tiene 246 páginas, así que no encaja con quien busque una biografía individual extensa o una guía de entrenamiento.",
+      "texto": "Pontevedra y su deporte protagonizan los pequeños relatos de David Acevedo López, desde la Escuela Naval Militar de Marín hasta ‘El Caníbal’. Interesa a quien busca memoria local contada a partir de conversaciones y búsquedas concretas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Un forzudo italiano con alma gallega, un gimnasio de Marín y mujeres que lucharon por mejorar su sociedad aparecen entre los episodios. Cada relato parte a menudo de una conversación que derivó en investigación sobre el pasado pontevedrés.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lo que fue: Pequeños relatos para entender la historia del deporte pontevedrés está en Tapa blanda con 246 páginas. Ese formato resulta cómodo para leer por relatos sueltos y para llevarlo a partidos o a biblioteca sin el volumen de una edición en tapa dura.",
+      "texto": "246 páginas en tapa blanda reúnen los pequeños relatos de David Acevedo López sobre el deporte pontevedrés. Libros del Futuro firma esa única edición impresa. Kindle y audiolibro no figuran entre sus formatos.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia del remo: Pasado y presente de las traineras y otras modalidades de remo (Otros deportes) también reconstruye el pasado de una práctica deportiva. Aquí el foco no es una modalidad, sino Pontevedra, con episodios de Marín y de ‘El Caníbal’.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387955304"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "338e6eb4baa12d7d",
+  "fuente_hash": "3f00d4552b18a50c",
   "origen": "meta-web"
 }

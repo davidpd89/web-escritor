@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una cosa salvaje que conoce la muerte de Lina María Parra Ochoa encaja con quien busca relatos de 172 páginas que Editorial Tránsito sitúa entre ensayo, narrativa contemporánea y novela juvenil. No encaja con quien evita textos que tratan la muerte como eje.",
+      "texto": "Muerte y una cosa salvaje nombran los relatos de Lina María Parra Ochoa en 172 páginas. Una cosa salvaje que conoce la muerte se clasifica en relatos, formato breve frente a una novela extensa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda en edición de Editorial Tránsito, con 172 páginas. Ese formato deja Una cosa salvaje que conoce la muerte como volumen breve para llevar y anotar.",
+      "texto": "Editorial Tránsito publica 172 páginas en tapa blanda el 2026-09-16, en castellano, de Lina María Parra Ochoa. Una cosa salvaje que conoce la muerte, clasificado en relatos, queda recogido solo en ese impreso breve. No consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "autores",
+        "titulo",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los niños tontos comparte brevedad narrativa como referencia del catálogo, con Ana María Matute como autora. Una cosa salvaje que conoce la muerte se distingue por poner la muerte en su título y por la firma de Lina María Parra Ochoa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788437635712"
       ]
     }
   ],

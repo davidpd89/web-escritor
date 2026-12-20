@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren conocer la versión de Yurena sobre su propia trayectoria, contada en 208 páginas y presentada como NO FICCIÓN. El interés está en el relato personal y en el subtítulo Toda la verdad de una mujer inmortal, no en una trama inventada ni en personajes de ficción. No encaja con quien busque una biografía escrita por un tercero o un recorrido breve para leer en una tarde sin implicarse en esa voz en primera persona.",
+      "texto": "Yurena firma Yurena. Toda la verdad de una mujer inmortal (NO FICCIÓN), con su propio nombre al frente. Quien lee biografías y memorias en primera persona encuentra aquí esa promesa de verdad sobre sí misma.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Magazzini Salani conviene si se quiere leer Yurena. Toda la verdad de una mujer inmortal (NO FICCIÓN) en papel, prestarlo o dejarlo visible en casa tras terminar sus 208 páginas. El Kindle encaja mejor para leer en el móvil en trayectos, en la cama o fuera de casa sin cargar el ejemplar físico. Para regalar, el papel tiene presencia; para avanzar a ratos cortos en cualquier sitio, el formato digital resulta más práctico.",
+      "texto": "208 páginas en tapa blanda edita Magazzini Salani de Yurena. Toda la verdad de una mujer inmortal (NO FICCIÓN). También hay Kindle para el texto de Yurena, publicado en castellano el 9 de marzo de 2026. La elección queda entre impreso de 208 páginas y Kindle.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando el deporte te abandona (No Ficción) comparte la etiqueta de no ficción, aunque su tema es el abandono del deporte. Isabel Zendal: La mujer que llevó la vacuna de la viruela al fin del mundo (Biblioteca de Historia) también centra una mujer, pero en clave de historia y vacuna.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410075238",
+        "isbn-9791387812447"
       ]
     }
   ],

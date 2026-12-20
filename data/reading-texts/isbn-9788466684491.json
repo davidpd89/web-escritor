@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores que buscan ficción centrada en el componente romántico y disponen de tiempo para una lectura extensa. Con 416 páginas, encaja menos con quienes prefieren relatos amorosos cortos o historias cuyo interés principal se encuentra fuera del romance.",
+      "texto": "Bésame antes de volar (Ediciones B) pertenece a la narrativa romántica y utiliza un beso y una partida como referencias de su título. Natalia Brown firma esta novela, cuyo planteamiento editorial la sitúa en el romance y cuya formulación apunta a una relación sentimental vinculada a una despedida.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 416 páginas para quienes disfrutan de la lectura en papel. Kindle reduce el espacio necesario para transportar el libro y permite continuar la lectura en el móvil o en un lector electrónico compatible.",
+      "texto": "Bésame antes de volar (Ediciones B) se publica en tapa blanda y Kindle. La edición impresa de Ediciones B tiene 416 páginas, está escrita en castellano y lleva fecha del 18 de junio de 2026. Ambas opciones corresponden a la novela romántica de Natalia Brown.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "36 días en Londres (Phoebe) comparte con Bésame antes de volar (Ediciones B) el interés por las relaciones sentimentales y las referencias a desplazamientos o estancias. Louise Bay sitúa su título en Londres y delimita una duración de 36 días, mientras Natalia Brown utiliza un beso previo a un vuelo como referencia romántica. La diferencia está en la concreción temporal y geográfica frente al momento de partida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388504327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0187d2cc35fd3da0",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

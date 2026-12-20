@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía interesados en Blas de Otero y en un título como En castellano (Blas de otero). El libro tiene 122 páginas, suficientes para una lectura pausada por sesiones. Quien prefiera narrativa, historia contada como novela o literatura infantil no encontrará aquí ese tipo de texto.",
+      "texto": "Quien busque poesía de Blas de Otero en castellano tiene En castellano (Blas de otero) en El Gallo de ORO. La clasificación editorial es poesía y el título subraya la lengua, sin presentarlo como narrativa ni ensayo.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "idioma",
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa blanda de El Gallo de ORO. Para 122 páginas, ese formato facilita transportarlo y leerlo en distintos lugares sin el peso de una tapa dura. No aparece una edición en Kindle ni en audiolibro en los formatos disponibles.",
+      "texto": "122 páginas en tapa blanda forman el volumen de El Gallo de ORO fechado el 14 de diciembre de 2026. Está en castellano y se identifica con el ISBN 9791399321401, sin otra encuadernación citada.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amanecer en Bilbao, de Joseba Sasía Muñoz, comparte terreno poético y un título ligado a un lugar, Bilbao. En castellano (Blas de otero) se distingue por poner la lengua y a Blas de Otero en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387806583"
       ]
     }
   ],

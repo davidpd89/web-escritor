@@ -1,32 +1,44 @@
 {
   "id": "isbn-9788419501226",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en casos reales de crimen contados en 160 páginas. No encaja con quien evite crímenes reales o busque una novela inventada con protagonistas de ficción.",
+      "texto": "Estela Naïad reúne casos reales de true crime en Monstruos criminales: Los casos reales más bestias de la historia del true crime. El planteamiento es documental, centrado en crímenes reales y no en una trama de ficción con protagonista único.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Montena tiene 160 páginas en castellano, una extensión manejable para leer Monstruos criminales: Los casos reales más bestias de la historia del true crime por casos, marcar el punto con un separador y prestarlo a otro lector juvenil. En Kindle, el libro de Estela Naïad se lleva en el móvil, se retoma en trayectos cortos y no añade peso a la mochila, aunque no se podrá subrayar sobre el papel ni dejarlo visible en una estantería. Si se va a leer en casa y comentar casos concretos, el ejemplar impreso facilita volver a una página; si se lee fuera, la pantalla gana en transporte.",
+      "texto": "Montena sacó el 2023-09-28 Monstruos criminales: Los casos reales más bestias de la historia del true crime, de Estela Naïad, en tapa blanda con 160 páginas en castellano. También está en Kindle, así que estos casos reales se pueden leer en ese impreso breve o en digital.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "categorias",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Encuentros cercanos, de Anabel Colazo, este título se apoya en casos reales de true crime señalados en su propio subtítulo. También se distingue de Caminando con la muerte 2 (Seinen), de ryoko, porque aquí el eje son los casos reales reunidos por Estela Naïad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416400799",
+        "isbn-9788410305816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90dc0c7bd06665a4",
+  "fuente_hash": "21857f7d396f772d",
   "origen": "meta-web"
 }

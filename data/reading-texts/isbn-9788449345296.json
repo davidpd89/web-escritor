@@ -1,29 +1,45 @@
 {
   "id": "isbn-9788449345296",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro sobre cine organizado en lecciones de directores, firmado por Laurent Tirard. Sus 224 páginas lo sitúan en una lectura de ensayo y arte, no en una novela ni en un manual técnico de rodaje.",
+      "texto": "Lecciones de cine recoge clases de directores en el volumen de Laurent Tirard para Ediciones Paidós, dentro de la colección Contextos. La editorial lo clasifica en manuales y formación y en arte y diseño, en castellano desde el 1 de abril de 2026. Sus 224 páginas reúnen esas lecciones sobre cine.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "categorias",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Ediciones Paidós permite subrayar y volver a las 224 páginas con el libro en la mano. En Kindle, el mismo contenido se lleva en el móvil o en un lector para consultar una lección fuera de casa sin cargar el volumen.",
+      "texto": "Ediciones Paidós ofrece Lecciones de cine en tapa blanda con 224 páginas y también en Kindle. Laurent Tirard firma el volumen de la colección Contextos, en castellano y fechado el 1 de abril de 2026. La elección queda entre ese impreso y la edición en Kindle.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Humanismo, Arte Y Música: Formación Y Transformación A Través De La Belleza: 5 (Ciencias de la Educación) comparte la formación a través del arte, centrada en música. Lecciones de cine: Clases magistrales de grandes directores (Contextos) se concentra en directores de cine.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387860677"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "010931fbf812fbc8",
+  "fuente_hash": "e074f34fd7a8a48a",
   "origen": "meta-web"
 }

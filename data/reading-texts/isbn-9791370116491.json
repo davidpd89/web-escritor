@@ -1,27 +1,42 @@
 {
   "id": "isbn-9791370116491",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien se enfrenta a un procedimiento sancionador tributario y necesita conocer su regulación. No sustituye a una guía de gestión ordinaria, porque el momento es el de la sanción.",
+      "texto": "Procedimiento sancionador tributario y su regulación se analizan paso a paso en este título. Departamento de Documentación Iberley se ciñe a esa fase sancionadora, no a todo el sistema tributario.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición registrada es tapa blanda de Colex, 128 páginas sobre la regulación del procedimiento sancionador tributario. Es breve para llevarla junto al expediente sancionador y revisar cada trámite sin cargar un tratado. Al no constar formato digital, las notas sobre alegaciones o plazos quedan en el propio ejemplar.",
+      "texto": "128 páginas en tapa blanda analizan la regulación del procedimiento sancionador tributario paso a paso. Colex editó el título en castellano el 2026-02-27, con ISBN 9791370116491, como única opción de formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El procedimiento de inspección tributaria. Paso a paso: Análisis práctico del procedimiento de inspección tributaria comparte ámbito tributario y orden paso a paso. Se separan por fase: inspección frente a procedimiento sancionador.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370116132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df1a36c458bbac66",
+  "fuente_hash": "e1f16ecefa62d120",
   "origen": "meta-web"
 }

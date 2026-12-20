@@ -1,28 +1,41 @@
 {
   "id": "isbn-9788479916992",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesorado universitario que quiere diseñar experiencias educativas con asistentes de inteligencia artificial generativa para activar el razonamiento. No encaja con quien busca tutorial general de tecnología o historia de la disciplina, porque el contenido se sitúa en la universidad y en el diseño pedagógico.",
+      "texto": "Cinco firmas, entre ellas Lindsay Michelle Vázquez y Lionel Sánchez-Bolívar, tratan los asistentes de inteligencia artificial generativa en la universidad. El subtítulo apunta al diseño de experiencias educativas para activar el razonamiento.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda de Editorial Universitas, S.l., con 180 páginas que se consultan bien sobre la mesa y se marcan con pósits. El blando resulta práctico para llevar a clase y tener a mano durante la preparación de actividades.",
+      "texto": "Asistentes de inteligencia artificial generativa en la universidad: diseño de experiencias educativas para activar el razonamiento sale el 2026-11-10 en castellano. Editorial Universitas, S.l. lo publica en tapa blanda, con 180 páginas y sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Metaverso, gamificación e inteligencia artificial: nuevas fronteras para prevenir el acoso escolar y el ciberacoso también une tecnología y educación. Asistentes de inteligencia artificial generativa en la universidad: diseño de experiencias educativas para activar el razonamiento se ciñe a la universidad y al razonamiento.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370066802"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb80bd141927ee2a",
+  "fuente_hash": "97ab272ba354bf4d",
   "origen": "meta-web"
 }

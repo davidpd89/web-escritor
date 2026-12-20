@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ciencia ficción y fantasía en castellano con mundo propio, como propone Luis Carlos Barragán en Eidolónica. No encaja con quien quiere un relato breve, porque son 524 páginas incluidas en Fantasía y Ciencia ficción.",
+      "texto": "Ficción especulativa en el cruce de Fantasía y Ciencia ficción firmada por Luis Carlos Barragán, pensada para quienes buscan una obra extensa de 524 páginas con aire de ensayo y relatos. Publicada por Ediciones Vestigio el 2026-10-04, encaja con lectores habituados a mundos conceptuales sin trama convencional.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Eidolónica está en Tapa blanda, con 524 páginas. Ese formato aligera un volumen extenso para leer por capítulos largos y llevarlo en la bolsa sin añadir peso de tapa dura.",
+      "texto": "Ediciones Vestigio reúne Eidolónica en una encuadernación de tapa blanda con 524 páginas en castellano. El catálogo registra Tapa blanda como única presentación disponible para este ISBN.",
       "evidencias": [
         "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Adviento Fantástico, de Ana Saiz, David Fernández Vaamonde y Estación Catorce: 25, de Albert Franquesa Valcárcel, Eidolónica concentra el desarrollo en un único volumen de 524 páginas de Luis Carlos Barragán. Mientras los títulos comparados reparten el foco entre entregas o voces corales, aquí manda una sola firma de Ediciones Vestigio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798298825436",
+        "isbn-9788412682052"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "365a05d6c07392bd",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

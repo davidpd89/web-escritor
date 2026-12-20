@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que leen cómic y misterio en álbumes cortos, de 52 páginas. El título lo identifica como el n.º 5 de Mimosa y Sam, así que no es el punto de entrada si se quiere empezar la serie por el principio.",
+      "texto": "Mimosa y Sam protagonizan La casa desaparecida: 5 (Mimosa y Sam), de Cathon, cuyo título lo identifica como el n.º 5. El caso de la casa desaparecida se resuelve en 52 páginas de cómic infantil de misterio.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa dura de Bindi Books, sin Kindle ni tapa blanda para elegir. Con 52 páginas en castellano, La casa desaparecida: 5 (Mimosa y Sam) se lee como álbum de cómic infantil: la cubierta rígida protege las esquinas en la mochila, aguanta relecturas y se sostiene mejor abierto sobre una mesa. Quien busque llevarlo en el móvil o en un lector tendrá que optar por el ejemplar en papel.",
+      "texto": "Bindi Books edita las 52 páginas de La casa desaparecida: 5 (Mimosa y Sam) en tapa dura. Cathon firma este volumen y no consta otra presentación entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "idioma",
         "titulo",
-        "categorias"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Eva y Oso Holmes: El caso de la flor desaparecida (Los misterios de Eva y Oso Holmes), de Kristyna Litten, comparte el planteamiento de una desaparición por resolver. Aquí desaparece una casa y la pareja investigadora es Mimosa y Sam, mientras que allí el caso gira en torno a una flor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788414065471"
       ]
     }
   ],

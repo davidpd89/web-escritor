@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Las amantes, de Patricia Castro, romance en castellano de 252 páginas editado por Editorial Dosmanos. No encaja con quien busca ensayo o infantil, porque la editorial lo incluye en narrativa contemporánea y romance.",
+      "texto": "Las amantes reúne 252 páginas de romance y narrativa contemporánea firmadas por Patricia Castro. Resulta adecuada para lectores que buscan vínculos sentimentales desarrollados en una extensión media. Editorial Dosmanos la edita en castellano el 2026-11-11.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 252 páginas de Las amantes, de Patricia Castro, sirven para lectura continuada y para tener el ejemplar de Editorial Dosmanos en estantería. Al ser el formato disponible, es la vía para conservar el texto en papel.",
+      "texto": "Tapa blanda define la única edición disponible de Las amantes, con 252 páginas en castellano. Editorial Dosmanos registra el volumen como Tapa blanda · Editorial Dosmanos con fecha 2026-11-11.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde aún late el verano: Cuando el amor deja de esconderse: 2 (Un amor de verano) se acerca a Las amantes por el conflicto de los afectos ocultos, aunque Tatiana C.R. lo ancla en una continuación estival. Frente a 31 días para enamorarte: Cada día, una carta, estructurada en cartas diarias de Sophie Jomain, la novela de Patricia Castro prescinde de ese marco epistolar.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409928682",
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "37e72020c7425fd5",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

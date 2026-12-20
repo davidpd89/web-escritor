@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la escritura biográfica y memorialística dentro de la narrativa contemporánea. Su enfoque resulta menos afín a quienes buscan aventuras fantásticas, ficción de género o manuales sobre experiencias personales.",
+      "texto": "Nada se opone a la noche, de Delphine de Vigan, se sitúa en Panorama de narrativas con 376 páginas. Frente a títulos breves de esa colección, este volumen de Delphine de Vigan apuesta por una extensión mayor. La noche del título marca su imagen central anunciada.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 376 páginas y permite conservar un ejemplar físico para releer o prestar. Kindle reduce el espacio necesario para transportar la obra y facilita adaptar el tamaño del texto durante sesiones prolongadas de lectura.",
+      "texto": "Nada se opone a la noche (Panorama de narrativas) sale en Editorial Anagrama en tapa blanda y Kindle. Delphine de Vigan firma 376 páginas en el impreso. Su publicación consta el 2026-08-26.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La noche en el corazón, de Nathacha Appanah, también pone la noche en su título, unida al corazón. Nada se opone a la noche, de Delphine de Vigan, formula esa noche como algo a lo que nada se opone.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387596538"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4e72030e9554fb3b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

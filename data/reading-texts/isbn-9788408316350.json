@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio en clave de narrativa contemporánea firmado por Verónica Sanz. No encaja con quien espera un relato juvenil o una lectura breve, porque se trata de una novela de 448 páginas.",
+      "texto": "Verónica Sanz titula Gente bien y lo publica en Autores Españoles e Iberoamericanos, la colección citada entre paréntesis. Editorial Planeta lo incluye en misterio y narrativa contemporánea. La novela llega a 448 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 448 páginas se conservan mejor para la relectura y el regalo. En Kindle, el mismo texto de Gente bien (Autores Españoles e Iberoamericanos) se lleva entero en el móvil.",
+      "texto": "Editorial Planeta ofrece 448 páginas en tapa dura en castellano y también Kindle para Gente bien. Autores Españoles e Iberoamericanos identifica la colección del impreso, fechado el 2026-05-27. Tapa blanda y audiolibro no aparecen citados.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Misterio en el Barrio Gótico: Premio de Novela Fernando Lara 2025 (Autores Españoles e Iberoamericanos), de Sergio Vila-Sanjuán, comparte colección y nombra Barrio Gótico. Gente bien, de Verónica Sanz, no nombra lugar en el título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408305910"
       ]
     }
   ],

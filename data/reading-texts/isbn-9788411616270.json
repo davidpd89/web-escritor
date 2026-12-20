@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que busquen Planeta Manga: Perfeddion (Universo Planeta Manga), de Dani Bermúdez y Fidel de Tovar, en la edición de Planeta Cómic. Sus 272 páginas piden una lectura gráfica continuada, con tiempo para seguir el dibujo página a página, y no una novela solo en prosa. Queda fuera quien prefiera texto sin dibujo, una lectura infantil breve o un género ajeno al cómic y al terror.",
+      "texto": "Universo Planeta Manga acoge Perfeddion, firmado por Dani Bermúdez y Fidel de Tovar y catalogado en terror y en cómic y novela gráfica. Son 272 páginas en castellano, publicadas por Planeta Cómic el 2024-11-13. La decisión pasa por buscar manga de terror con autoría compartida, no una novela en prosa.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Planeta Manga: Perfeddion (Universo Planeta Manga), de Dani Bermúdez y Fidel de Tovar, consta en tapa blanda de Planeta Cómic, con 272 páginas. Ese formato en papel permite abrir el tomo, pasar las páginas y apreciar el dibujo sin reducirlo a la pantalla del móvil. Es la opción para leerlo en casa o guardarlo con otros cómics, ya que no consta una alternativa en Kindle.",
+      "texto": "272 páginas en tapa blanda reúne Planeta Manga: Perfeddion (Universo Planeta Manga) en Planeta Cómic. La edición citada es en castellano, con fecha 2024-11-13, y corresponde a la obra de Dani Bermúdez y Fidel de Tovar. No figura Kindle ni audiolibro entre los formatos disponibles, así que la elección queda en ese volumen impreso.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "As the Gods will 1 (Shônen): Universo Manga comparte universo manga y formato de serie numerada. Perfeddion no lleva número de tomo en el título y firma española de Dani Bermúdez y Fidel de Tovar.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410305717"
       ]
     }
   ],

@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea y novela juvenil que aceptan una extensión de 336 páginas. Quien busque un libro breve o una obra de consulta encontrará en El hielo de los suyos una propuesta distinta, firmada por Montse Sánchez Alonso.",
+      "texto": "El hielo de los suyos corresponde a lectores adultos interesados en ficción histórica con elementos de aventura. Montse Sánchez Alonso firma una obra clasificada dentro de ambos géneros, cuyo título relaciona el hielo con un grupo identificado como los suyos. La combinación de historia y aventura define su orientación narrativa.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 336 páginas se leen en papel y se transportan sin depender de pantalla. En Kindle, el mismo texto se lleva en el móvil o en un lector y ocupa menos espacio en viajes largos.",
+      "texto": "El hielo de los suyos ofrece tapa blanda y Kindle. La edición impresa de Editorial Tránsito tiene 336 páginas y se publicó en castellano en marzo de 2025, con ISBN 9788412901856. Kindle constituye la alternativa digital de la obra de Montse Sánchez Alonso.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El trono vacante (VIII) -: Sajones, vinkingos y normandos: 514 comparte con El hielo de los suyos su vinculación con la novela histórica y las aventuras. Bernard Cornwell identifica expresamente a sajones, vinkingos y normandos como referencias históricas, mientras que Montse Sánchez Alonso utiliza el hielo y la pertenencia a un grupo como elementos del título. La diferencia está en el marco histórico anunciado frente a una referencia temática más abierta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788435021685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3af82588c3b2f3bb",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en La Aljafería y en Il Trobatore, por el tema que anuncia su título. Quien busque ficción o un texto breve puede encontrarlo menos ajustado, porque se trata de una obra de 238 páginas de ensayo, historia, arte y diseño.",
+      "texto": "La representación de la Aljafería en Il Trobatore es el objeto de estudio de Imaginario De La Aljafería En Il Trobatore. Marta Vela relaciona un espacio arquitectónico concreto con una obra artística, dentro de un enfoque que combina historia y arte. Su tema interesa a lectores que investigan las relaciones entre lugares históricos y sus representaciones culturales.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para consultar en casa o llevar a una biblioteca. Sus 238 páginas permiten una lectura seguida sin que el volumen resulte pesado.",
+      "texto": "Pregunta Ediciones publica Imaginario De La Aljafería En Il Trobatore en tapa blanda, con 238 páginas. El volumen de Marta Vela está editado en castellano y lleva el ISBN 9788419766991. Esta edición reúne el estudio sobre la Aljafería y su relación con Il Trobatore.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fantasmas de Pompeya: Un viaje al neoclásico (Ensayo), de Manuel Gregorio González, comparte con Imaginario De La Aljafería En Il Trobatore el interés por las relaciones entre lugares históricos y manifestaciones artísticas. La diferencia está en el objeto de estudio: Marta Vela se centra en la Aljafería y su representación en Il Trobatore, mientras que Manuel Gregorio González vincula Pompeya con el neoclásico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388127274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "275d517682d0ae7b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

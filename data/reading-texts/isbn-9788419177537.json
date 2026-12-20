@@ -4,15 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos de manga que buscan comedia de contenido erótico y situaciones centradas en el deseo sexual. No encaja con quienes prefieren historias románticas sin contenido sexual o buscan un cómic para menores.",
+      "texto": "Kosuke Atami y Shizuka Himenogi protagonizan las aventuras eróticas y cómicas de U-JIN en Kunitachi. Shizuka regresa tras trece años para retomar secundaria y reencontrarse con su primer amor.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Angel combina la comedia erótica con los conflictos sentimentales propios de sus personajes adolescentes. El reencuentro entre dos amigos de la infancia introduce una sucesión de situaciones en las que intervienen el deseo y las relaciones personales.",
+      "texto": "Angel encadena situaciones en las que Kosuke Atami intenta ayudar a distintas mujeres y termina en encuentros sexuales. El humor procede de su libido desbordante frente a la vuelta de Shizuka Himenogi.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
@@ -20,17 +20,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 1202 páginas de manga en castellano. Por su extensión, requiere considerar el espacio de almacenamiento y la comodidad de manejo durante sesiones prolongadas de lectura.",
+      "texto": "U-JIN concentra las aventuras de Kosuke Atami y Shizuka Himenogi en 1202 páginas en tapa blanda de Locura Mangaline. Angel se edita en castellano, con fecha 2026-10-27, como volumen único recogido.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dogsred, vol. 2 sigue a Rô Shirakawa, expulsado del patinaje artístico, mientras Angel gira en torno a Kosuke Atami y Shizuka Himenogi en Kunitachi. Ambos son manga con jóvenes, pero uno es deportivo y el otro erótico y cómico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388495090"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "50fa6e15c81ef954",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

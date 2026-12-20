@@ -1,39 +1,44 @@
 {
   "id": "isbn-9788419620910",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para quien quiere leer sobre Aries en clave astrológica, en una guía de Astrid Carvel. Sus 128 páginas no buscan abarcar todo el zodiaco, así que encaja menos con quien quiera una visión general.",
+      "texto": "Aries es el signo zodiacal al que se dedica Guía astrológica de Aries: Todos los secretos de tu signo del zodiaco (FUERA DE ESCENA). Astrid Carvel centra esta guía en las interpretaciones astrológicas asociadas a ese signo, dentro de una propuesta de ocio y espiritualidad para lectores adultos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece el libro físico de 128 páginas, cómodo para regalar o consultar. Kindle permite llevar la guía en el móvil y abrirla en ratos cortos.",
+      "texto": "Guía astrológica de Aries: Todos los secretos de tu signo del zodiaco (FUERA DE ESCENA) puede elegirse en tapa blanda o Kindle. La edición impresa de Newton Compton Editores tiene 128 páginas y está publicada en castellano. Ambos formatos corresponden a la obra de Astrid Carvel.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guía astrológica de Capricornio: Todos los secretos de tu signo del zodiaco (FUERA DE ESCENA) comparte autora, Astrid Carvel, y planteamiento por signo. La diferencia es clara: Aries frente a Capricornio como centro de cada guía.",
+      "texto": "Guía astrológica de Capricornio: Todos los secretos de tu signo del zodiaco (FUERA DE ESCENA) y Guía astrológica de Cáncer: Todos los secretos de tu signo del zodiaco (FUERA DE ESCENA) comparten con la obra dedicada a Aries una estructura de guía individual por signo. Astrid Carvel mantiene el subtítulo y la identificación FUERA DE ESCENA en los tres títulos. Para comparar sus contenidos, el criterio concreto es el signo tratado: Capricornio, Cáncer o Aries, sin que la numeración de los volúmenes determine un orden de lectura.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410359673"
+        "isbn-9788410359673",
+        "isbn-9788419620866"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "695905fc0d9f58f5",
-  "origen": "meta-web"
+  "fuente_hash": "dafd4c7dffd28511",
+  "origen": "copilot-web"
 }

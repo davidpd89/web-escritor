@@ -4,21 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan de la ciencia ficción en formato de cómic y novela gráfica. No encaja con quien busque narrativa contemporánea o un relato sin elementos de ciencia ficción, porque este libro se presenta en cómic y novela gráfica y en ciencia ficción. Tiene 120 páginas y la autoría de Martín Pardo y Manuel de Pedrolo, y el título lo identifica como el n.º 1.",
+      "texto": "Martín Pardo y Manuel de Pedrolo firman Mecanoscrito del segundo origen como novela gráfica. El título lo identifica como el n.º 1 de esa versión.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción disponible es la tapa dura de Planeta Cómic. Con 120 páginas, el cartoné protege mejor las ilustraciones para la relectura y para conservar la novela gráfica en la estantería.",
+      "texto": "Planeta Cómic lo reúne en tapa dura con 120 páginas. No consta Kindle para esta novela gráfica.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mecanoscrito del segundo origen (Contemporánea) comparte título y a Manuel de Pedrolo con esta novela gráfica. Aquella se presenta en Contemporánea; Martín Pardo y Manuel de Pedrolo aparecen aquí bajo Novela gráfica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408148173"
       ]
     }
   ],

@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de romance que ya siguen a Bal Khabra o que aceptan entrar en una serie por un título que lo identifica como el n.º 3. Sus 480 páginas no encajan con quien busca una historia corta o autoconclusiva breve.",
+      "texto": "Revolve: Fuera del Juego #3 (Collide), de Bal Khabra, se incluye en romance. El título lo identifica como el n.º 3 de Fuera del Juego y sus 480 páginas marcan una entrega larga dentro de Collide.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hay tapa blanda de Vera y Kindle, y la diferencia práctica está en las 480 páginas de Revolve: Fuera del Juego #3 (Collide). En papel encaja si se quiere guardar junto a otros títulos de Bal Khabra o prestarlo, aunque pesa más para llevarlo a diario. En Kindle se lee en el móvil o en un lector, se retoma en trayectos cortos y no ocupa sitio en la estantería.",
+      "texto": "480 páginas en tapa blanda y versión en Kindle ofrece Vera para Revolve: Fuera del Juego #3 (Collide). Bal Khabra firma la edición en castellano del 13 de abril de 2026, con esas dos opciones recogidas.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
         "titulo",
-        "autores"
+        "autores",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cambiar el juego (Game Changers 1): Game Changer (Lo más visto), de Rachel Reid, abre su serie con el 1 frente al #3 de Bal Khabra. Match Point: El amor es un juego que nadie quiere perder (Matchstories Romántica Contemporánea) convierte el amor en juego desde el subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387972554",
+        "isbn-9788427055131"
       ]
     }
   ],

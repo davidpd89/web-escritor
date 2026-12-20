@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fiera: Lo más salvaje es ser fiel a quien eres (Serres), de Annabel Tempest, se orienta al público infantil y plantea desde su título la fidelidad a la propia identidad. Sus 32 páginas corresponden a una lectura breve, dentro de una clasificación que también incluye poesía y autoayuda. Encaja menos con quien busca una novela extensa de aventuras.",
+      "texto": "Ser fiel a quien eres es el mensaje de Fiera: Lo más salvaje es ser fiel a quien eres (Serres), de Annabel Tempest. Es un álbum infantil breve, de 32 páginas, en la colección Serres.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 32 páginas están disponibles en tapa dura y Kindle. La tapa dura de Fiera: Lo más salvaje es ser fiel a quien eres (Serres) permite conservar un ejemplar físico para compartir o regalar; Kindle ofrece una alternativa digital para leerlo en dispositivos compatibles. La edición física corresponde a Molino.",
+      "texto": "Molino publica Fiera: Lo más salvaje es ser fiel a quien eres (Serres), de Annabel Tempest, en tapa dura de 32 páginas y en Kindle. La edición en castellano del 2026-05-14 mantiene la colección Serres en ambas opciones. Para un álbum de 32 páginas, la decisión es entre tapa dura impresa y pantalla.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tu sonrisa eres tú: Sonríe, cuídate y quiérete (Serres), de Lucía Baquero, comparte colección Serres con Annabel Tempest. Lucía Baquero pone el foco en la sonrisa y el cuidado; Annabel Tempest, en ser fiel a quien eres.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427256491"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ebc69c2486fbc9b8",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

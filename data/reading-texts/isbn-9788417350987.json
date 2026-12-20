@@ -4,49 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Buscar un cuaderno de arte abstracto lleva a Cuaderno arte abstracto, firmado por Varios autores. Boncahier lo incluye en Ocio y tiempo libre y Ocio y aficiones, con publicación editorial 2026-10-01. Tiene 144 páginas en tapa blanda e idioma es. Su ISBN es 9788417350987.",
+      "texto": "Cuaderno arte abstracto, de Varios autores, se relaciona con el interés por la abstracción artística dentro del ocio. Boncahier lo incluye entre sus cuadernos de temática artística, y su título utiliza el concepto general de arte abstracto como elemento diferenciador.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Las 144 páginas de Cuaderno arte abstracto se presentan en una edición de tapa blanda publicada por Boncahier. El cuaderno está en castellano, figura bajo la autoría de Varios autores y lleva fecha 2026-10-01. Es la presentación impresa correspondiente a este título de ocio y aficiones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuaderno surrealismo y Cuaderno arte abstracto comparten la presentación como cuadernos de temática artística dentro de la oferta de Boncahier. La diferencia está en el alcance del concepto anunciado: Cuaderno surrealismo remite a un movimiento artístico específico, mientras que Cuaderno arte abstracto utiliza una denominación más amplia.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "categorias",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Cuaderno cubismo comparte Cuaderno, pero nombra cubismo frente a arte abstracto y este suma 144 páginas. Cuaderno surrealismo se identifica por surrealismo. Cuaderno impresionismo cambia arte abstracto por impresionismo.",
-      "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788417350994",
-        "isbn-9791387947002",
         "isbn-9788417350970"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "144 páginas forman la edición en tapa blanda de Cuaderno arte abstracto. Boncahier no ofrece otro formato.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial"
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "9a6180a41340befa",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

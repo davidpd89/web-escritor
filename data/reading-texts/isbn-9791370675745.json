@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lugares que dejamos, de Juanlu Ruiz, encaja con quien busca biografías y memorias vinculadas a viajes en 138 páginas. No encaja con quien evita los relatos personales breves centrados en lugares dejados atrás.",
+      "texto": "Juanlu Ruiz titula su libro Los lugares que dejamos, con los lugares abandonados como materia de memoria. Quien lea biografías y memorias ligadas al desplazamiento encontrará ese punto de partida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 138 páginas que se leen en una o dos sentadas. Ese formato de Grupo Editorial Círculo Rojo resulta práctico para llevar de viaje y para subrayar.",
+      "texto": "Grupo Editorial Círculo Rojo lo edita en tapa blanda con 138 páginas. No hay otro formato disponible en esta edición en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas desde Estambul: 3 (Meridianos), de Lady Mary Wortley Montagu, adopta la forma de cartas desde una ciudad concreta. Los lugares que dejamos, en cambio, nombra en plural los lugares dejados atrás.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399142549"
       ]
     }
   ],

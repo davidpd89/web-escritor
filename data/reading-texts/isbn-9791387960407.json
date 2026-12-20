@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de Alberto Barreiro se dirige a lectores interesados en el ensayo vinculado al arte y al diseño. Por su orientación temática, encaja menos con quienes buscan una narración de ficción o un manual de aprendizaje de técnicas artísticas.",
+      "texto": "Abrazar al monstruo. (Blow Up), de Alberto Barreiro, se clasifica como ensayo y arte y diseño, con el monstruo como figura a abrazar. Sus 220 páginas lo dirigen a quien sigue debates de cultura visual y quiere un ensayo, no una novela.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de La Fábrica Editorial contiene 220 páginas en castellano. Su cubierta flexible facilita el transporte y permite alternar la lectura continuada con sesiones breves de consulta y anotación.",
+      "texto": "220 páginas en tapa blanda, en castellano, forman la edición de La Fábrica Editorial del 5 de agosto de 2026. Abrazar al monstruo. (Blow Up) no sale en Kindle ni en audiolibro, así que Alberto Barreiro se lee solo en ese impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Black Mirror: Miedo y distopía. La nueva ciencia ficción también trabaja el miedo desde la cultura audiovisual. Abrazar al monstruo. (Blow Up) lo formula como abrazo al monstruo, no como distopía televisiva.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412917383"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "187b1fe8431605e8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

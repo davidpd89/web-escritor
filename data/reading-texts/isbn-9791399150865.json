@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Hola, sueño (LES PLAQUETTES), de Manuel Ibáñez Amargós, en ensayo. No encaja con quien quiere ficción narrativa o literatura infantil, por género y planteamiento.",
+      "texto": "Hola, sueño (LES PLAQUETTES) corresponde a la línea de ensayo de Manuel Ibáñez Amargós, con fecha de publicación 2026-10-19. Su extensión de 176 páginas en castellano encaja con lectores interesados en textos breves de reflexión.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hola, sueño (LES PLAQUETTES), de Manuel Ibáñez Amargós, circula en Tapa blanda, con 176 páginas, en castellano y en edición de SD Edicions. El blando permite subrayar y llevarlo de un sitio a otro. Publicación editorial: 2026-10-19.",
+      "texto": "SD Edicions edita Hola, sueño (LES PLAQUETTES) en tapa blanda con 176 páginas y el ISBN 9791399150865. Solo consta esta encuadernación en castellano dentro del catálogo.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formato_edicion",
+        "numero_paginas",
+        "isbn13",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El oscuro sueño de Manuel Álvarez Ortega. Acercamientos a su obra poética (Homenaje a Manuel Álvarez Ortega en su Centenario): 36, de Laurenca Breysse-Chanet coincide en el motivo del sueño, pero Hola, sueño (LES PLAQUETTES) se presenta como ensayo de 176 páginas. Con 25 de 25: Conversaciones sobre el primer cuarto de siglo XXI (Fuera de colección), de Manuel Bellido difiere en el formato dialogado frente al texto de Manuel Ibáñez Amargós.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418993381",
+        "isbn-9788419132697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "66e000b9cb4762fb",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

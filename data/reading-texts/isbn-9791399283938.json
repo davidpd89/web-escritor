@@ -4,27 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atón la gran sombra del roble, de Mikel Begoña, GASTON, encaja con quien busca una obra de 115 páginas incluida en Cómic y novela gráfica y en Biografías y memorias. Quien espere un ensayo sin imágenes o una novela solo textual no encaja con este planteamiento gráfico.",
+      "texto": "Mikel Begoña y GASTON construyen Atón la gran sombra del roble en 115 páginas ilustradas. Editado por Harriet Ediciones, responde a quienes buscan biografías y memorias en formato de cómic y novela gráfica.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa dura, con 115 páginas en la edición de Harriet Ediciones. Ese formato de tapa dura facilita la lectura de viñetas a doble página y conserva mejor el ejemplar en estantería.",
+      "texto": "Con 115 páginas en tapa dura y castellano (ISBN 9791399283938), Atón la gran sombra del roble llega firmado por Mikel Begoña y GASTON a través de Harriet Ediciones. La ficha marca su publicación el 2026-10-29 sin variantes en tapa blanda ni e-book. Es una extensión intermedia dentro del catálogo de cómic y novela gráfica, pensada para quienes prefieren un único tomo impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
         "edicion",
-        "editorial"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "69875d5bf058af83",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -1,29 +1,47 @@
 {
   "id": "isbn-9788496140714",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el diseño y la ejecución de centrales hidroeléctricas reversibles a través de la obra de Carlos López Jimeno. No resulta adecuada para quien busca una narración de ficción ni una introducción ligera sin enfoque técnico.",
+      "texto": "Carlos López Jimeno reúne en 350 páginas criterios de diseño y ejecución aplicados a centrales hidroeléctricas reversibles. Responde a perfiles técnicos o de ingeniería que buscan una referencia extensa sobre esta infraestructura.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura disponible en tapa blanda, con 350 páginas en castellano. Ese formato facilita la consulta de datos y el transporte diario frente a ediciones de mayor volumen, aunque no ofrece versión digital ni de audio.",
+      "texto": "Carlos López Jimeno firma y edita esta edición en Tapa blanda de 350 páginas bajo el ISBN 9788496140714, sin alternativa en Kindle ni audiolibro. La referencia corresponde a Guía de Diseño y Ejecución de Centrales Hidroeléctricas Reversibles, en castellano y con fecha del 2026-12-15. Quien necesite el manual debe contar con ese volumen impreso de extensión amplia.",
       "evidencias": [
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "isbn13",
+        "titulo",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a CIENCIA de los ALIMENTOS: Diseño experimental, de Cristian Rojas, Davide Ballabio, comparte la orientación metodológica aplicada, aunque se circunscribe a la ingeniería hidráulica. Con Algoritmos de la inteligencia artificial. Ejemplo de modelos, de Yolanda López Benítez, difiere en disciplina y extensión, con 350 páginas dedicadas a ejecución de obra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791370275617",
+        "isbn-9788420013541"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ccfc2c38b00fd3e1",
+  "fuente_hash": "62d16f0f98501b82",
   "origen": "gemini-web"
 }

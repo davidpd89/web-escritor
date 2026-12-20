@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles interesados en las historias románticas vinculadas a la temática corsaria. El título lo identifica como el n.º I de una saga, por lo que encaja menos con quienes prefieren lecturas independientes de cualquier serie.",
+      "texto": "El título lo identifica como el n.º I de la saga corsarios, por lo que Exitus [saga corsarios I]: Una atracción inevitable, de Naiara Ruz Redondo, encaja con lectores juveniles de romance que buscan arrancar la serie. Sus 362 páginas sostienen una historia centrada en el vínculo amoroso.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 362 páginas ofrecen una lectura en papel de extensión suficiente para repartir entre varias sesiones. Kindle permite continuar la novela desde el móvil o un lector electrónico sin llevar consigo el ejemplar físico.",
+      "texto": "Tapa blanda y Kindle son los formatos disponibles para Exitus [saga corsarios I]: Una atracción inevitable, con 362 páginas en castellano. La edición de Naiara Ruz Redondo permite elegir entre el ejemplar en rústica de 2026-11-11 o el archivo digital.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "31 días para enamorarte: Cada día, una carta, de Sophie Jomain, figura entre las comparaciones de Exitus [saga corsarios I]: Una atracción inevitable por su enfoque romántico juvenil. La obra de Naiara Ruz Redondo plantea un marco de corsarios frente al formato epistolar diario de Sophie Jomain.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "594c6cb57010f9a8",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

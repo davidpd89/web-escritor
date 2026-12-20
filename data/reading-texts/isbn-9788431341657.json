@@ -1,32 +1,42 @@
 {
   "id": "isbn-9788431341657",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien estudia Sistemas normativos de prensa: Valores y modelos mediáticos: de la imprenta al algoritmo (Apuntes), de Marta Martín Llaguno, Manuel Martín Algarra, Esteban López-Escobar Fernández. Con 148 páginas en tapa blanda, encaja con trabajo de clase sobre prensa; no con quien busca reportaje periodístico o manual técnico de otra área.",
+      "texto": "De la imprenta al algoritmo recorre Sistemas normativos de prensa: Valores y modelos mediáticos: de la imprenta al algoritmo (Apuntes). Marta Martín Llaguno, Manuel Martín Algarra y Esteban López-Escobar Fernández lo firman.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en Tapa blanda. Son 148 páginas editadas por Ediciones Universidad de Navarra, S.a. el 2026-08-28, un formato manejable para tomar apuntes y anotar en márgenes.",
+      "texto": "148 páginas en tapa blanda van de la imprenta al algoritmo en Sistemas normativos de prensa: Valores y modelos mediáticos: de la imprenta al algoritmo (Apuntes). Marta Martín Llaguno, Manuel Martín Algarra y Esteban López-Escobar Fernández firman la edición en castellano del 2026-08-28. No hay Kindle registrado.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "formato_edicion"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Empresario y competencia (Manuales de Derecho) comparte el carácter de manual, pero trata de empresario y competencia. Control automático (Apuntes) también lleva Apuntes en el título y cambia la prensa por el control automático.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431341671",
+        "isbn-9788431341527"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c0567ef2b85c6ba1",
+  "fuente_hash": "b0e6a54e09db3572",
   "origen": "meta-web"
 }

@@ -4,39 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Soy un hámster (Brilla en la oscuridad) está dirigido al público infantil y se centra en un animal doméstico. Sus 10 páginas de cartón ofrecen una lectura breve para quienes muestran interés por los animales. No responde a quien busca una novela juvenil extensa o una narración dirigida a adultos.",
+      "texto": "Quien busca un animal concreto como centro encontrará al hámster de Soy un hámster (Brilla en la oscuridad), clasificado por Susaeta Ediciones en aventuras e infantil. Su publicación editorial es el 14 de abril de 2026 y el texto consta en castellano.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Apagar la luz forma parte del juego anunciado por Brilla en la oscuridad: primero se mira al hámster y después se comprueba el efecto luminoso. El recorrido completo ocupa 10 páginas de cartón.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
         "edicion"
       ]
     },
     {
-      "modulo": "como_se_utiliza",
-      "texto": "Soy un hámster (Brilla en la oscuridad) se utiliza como libro de lectura y exploración de páginas de cartón. El título introduce al hámster como protagonista y hace referencia a la oscuridad, mientras que sus 10 páginas permiten recorrerlo en una sesión breve. Puede compartirse con un adulto o manipularse durante la lectura infantil.",
+      "modulo": "que_formato_elegir",
+      "texto": "9791370342951 identifica la presentación en Tapa dura de Soy un hámster (Brilla en la oscuridad). No figura una segunda presentación para ese código, así que la elección se reduce a aceptar esa edición de Susaeta Ediciones.",
       "evidencias": [
+        "isbn13",
+        "formatos_disponibles",
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Soy un hámster (Brilla en la oscuridad) está disponible en tapa dura, en una edición de cartón de Susaeta Ediciones. Sus 10 páginas forman un libro físico de extensión reducida, manejable para sesiones cortas de lectura infantil. Es una opción para quien prefiere pasar páginas y compartir el libro en lugar de leer en una pantalla.",
+      "modulo": "lecturas_afines",
+      "texto": "Soy un zorro (Brilla en la oscuridad) repite la fórmula de animal protagonista y el mismo reclamo luminoso del título. Aquí el animal es un hámster, mientras que Soy un gato (Brilla en la oscuridad) cambia ese protagonista por un gato.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "autores",
-        "categorias"
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370342944",
+        "isbn-9791370342937"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "701eb8a85ac7f191",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

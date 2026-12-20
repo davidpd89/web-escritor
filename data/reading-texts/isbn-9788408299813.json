@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de clásicos que quieren leer a Elizabeth Gaskell en un solo volumen de 464 páginas. Quien busque una novela breve y actual encontrará aquí textos reunidos bajo el rótulo de clásica en el título.",
+      "texto": "Elizabeth Gaskell reúne Confesiones del señor Harrisson, Cranford y Milady Ludlow en Las crónicas de Cranford: Confesiones del señor Harrisson / Cranford / Milady Ludlow (Clásica). La colección indicada es Clásica.",
       "evidencias": [
         "autores",
-        "categorias",
-        "numero_paginas",
         "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace más manejable un volumen de 464 páginas para leer en casa o llevar de viaje. Es el único formato disponible, sin alternativa en pantalla.",
+      "texto": "Austral Editorial fecha el 2025-03-05 esta tapa blanda de 464 páginas, con ISBN 9788408299813. Las crónicas de Cranford: Confesiones del señor Harrisson / Cranford / Milady Ludlow (Clásica) no lista Kindle ni tapa dura. El volumen impreso reúne los tres títulos nombrados.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amok (Clásicos), de Stefan Zweig, y A la sombra de las muchachas en flor (En busca del tiempo perdido 2) (Literaturas), de Marcel Proust, son vecinos clásicos de catálogo. Las crónicas de Cranford reúne Confesiones del señor Harrisson, Cranford y Milady Ludlow de Elizabeth Gaskell en un solo volumen. Frente a Amok, aquí hay tres títulos reunidos bajo Cranford.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410299290",
+        "isbn-9791387833510"
       ]
     }
   ],

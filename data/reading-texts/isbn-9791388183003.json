@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791388183003",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita un catálogo de referencia de manualidades y juegos para tienda, taller o aula; Libro Catálogo de Manualidades y Juegos Niefenver / Kluger 2026 reúne 203 páginas de productos de ocio. No encaja con quien busca novela o instrucciones paso a paso de una sola técnica.",
+      "texto": "Codexpapel S.L firma Libro Catálogo de Manualidades y Juegos Niefenver / Kluger 2026, un repertorio de 203 páginas publicado el 18 de noviembre de 2026. Orientado a quienes consultan propuestas de juegos y manualidades en un índice extenso.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda con 203 páginas, formato manejable para consulta en mostrador y anotaciones. Al estar solo en tapa blanda, no hay versión en tapa dura para regalo de fondo ni edición Kindle para móvil.",
+      "texto": "Codexpapel edita este catálogo en Tapa blanda con 203 páginas y código ISBN 9791388183003. La ficha recoge únicamente la encuadernación Tapa blanda · Codexpapel.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "isbn13",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, de Osvaldo Ibáñez Muñoz: 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, de Osvaldo Ibáñez Muñoz, ambos tratan de dinámicas lúdicas, pero este volumen adopta la forma de catálogo anual de Codexpapel S.L. Frente a Calendario agricultura biodinámica 2027: El original desde hace 65 años., de Maria Thun: Calendario agricultura biodinámica 2027: El original desde hace 65 años., de Maria Thun, no gira en torno a ciclos agrícolas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399267525",
+        "isbn-9788418919619"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34b289c9b5365094",
-  "origen": "meta-web"
+  "fuente_hash": "66c398dba4f25967",
+  "origen": "gemini-web"
 }

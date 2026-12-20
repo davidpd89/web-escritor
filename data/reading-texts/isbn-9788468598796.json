@@ -1,33 +1,42 @@
 {
   "id": "isbn-9788468598796",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuidados básicos y atención integral del paciente dependiente, de Sumia Salmi Amjahad, encaja con lectores que necesitan un manual de cuidados en castellano. No encaja con quien busca narrativa o ensayo general, porque es un texto de formación breve.",
+      "texto": "Sumia Salmi Amjahad centra su manual en cuidados básicos y atención integral del paciente dependiente. Bubok Publishing lo presenta como una obra breve de formación, no como un tratado hospitalario amplio. El foco queda en la dependencia y en la atención continuada a esa persona.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "titulo",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuidados básicos y atención integral del paciente dependiente, de Sumia Salmi Amjahad, circula en Tapa blanda con 88 páginas, extensión de consulta rápida para llevar a clase o a prácticas. La edición de Bubok Publishing en tapa blanda y en castellano facilita el subrayado y las anotaciones al margen frente a una lectura en pantalla.",
+      "texto": "Bubok Publishing publica Cuidados básicos y atención integral del paciente dependiente en tapa blanda. La extensión es de 88 páginas y no hay otro formato registrado.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "formato_edicion",
-        "idioma"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Papel de la enfermeria en la atencion al paciente hemodinamicamente inestable en la unidad de cuidados intensivos se sitúa en cuidados intensivos. Cuidados básicos y atención integral del paciente dependiente pone el foco en la dependencia y la atención integral.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388349553"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1a636a6f88933f29",
+  "fuente_hash": "192a1db431306afb",
   "origen": "meta-web"
 }

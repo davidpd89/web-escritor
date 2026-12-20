@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio en castellano y quiere Nunca entres allí de Philips H. Scott, con 424 páginas. No encaja con quien prefiere novela breve, porque esta edición de Editorial Autografía supera las cuatrocientas páginas.",
+      "texto": "Nunca entres allí es una obra de misterio de Philips H. Scott cuyo título plantea una prohibición relacionada con un lugar. La lectura parte de esa advertencia, que funciona como principal referencia al conflicto. Su clasificación corresponde al misterio y thriller.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda y en Kindle. La Tapa blanda sostiene las 424 páginas para lectura larga en casa; el Kindle guarda esas 424 páginas en un solo archivo y facilita retomar la lectura.",
+      "texto": "Nunca entres allí puede elegirse en tapa blanda o Kindle. La edición impresa de Editorial Autografía reúne 424 páginas en castellano y está fechada el 19 de noviembre de 2026. Kindle ofrece la alternativa digital del título de Philips H. Scott.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde nunca nos encuentren (Salem) y Nunca entres allí comparten títulos que sitúan un lugar en el centro de una advertencia o una posibilidad inquietante. Dioni Arroyo y Javier Rauela identifican Salem como referencia de su obra, mientras Philips H. Scott construye el título alrededor de una prohibición de entrada. La comparación se sostiene en ese planteamiento espacial, no en una trama compartida.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399022087"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9c586660d1aef924",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

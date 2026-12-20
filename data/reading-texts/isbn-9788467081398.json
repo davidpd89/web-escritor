@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La educación del monstruo: premio Primavera de Novela de 2026 se orienta a lectores adultos de narrativa contemporánea que buscan una novela extensa de Elvira Mínguez. Sus 456 páginas la alejan de las lecturas breves y de los relatos independientes. Quien busque una novela juvenil o una historia corta encontrará aquí una propuesta de mayor extensión.",
+      "texto": "El premio Primavera de Novela de 2026 identifica La educación del monstruo, de Elvira Mínguez. Es una novela extensa, con 456 páginas en Editorial Espasa.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 456 páginas de La educación del monstruo: premio Primavera de Novela de 2026 pueden leerse en tapa dura, Kindle o escucharse en audiolibro. La tapa dura permite conservar un ejemplar físico de Editorial Espasa y regalarlo; Kindle facilita llevar la novela en un dispositivo de lectura. El audiolibro cambia la lectura por la escucha durante desplazamientos o actividades cotidianas.",
+      "texto": "Editorial Espasa lo edita en tapa dura con 456 páginas. También hay Kindle y Audiolibro de La educación del monstruo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El silencio de la reina, de Fiona Davis, aparece como lectura afín de novela. La educación del monstruo se distingue por llevar en el título el premio Primavera de Novela de 2026 y la firma de Elvira Mínguez.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467081589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ee049bc432fb53e4",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

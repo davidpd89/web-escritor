@@ -1,29 +1,40 @@
 {
   "id": "isbn-9786076393130",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que trabajan en Poder y política y buscan en castellano la 2a Ed. de Estrategia Política: Secretos de la Formulación, Estrategia Y Marketing Político. No encaja con quien evita los manuales de estrategia y marketing político o no quiere el enfoque de Economía y empresa.",
+      "texto": "Formulación, estrategia y marketing político son los ejes que anuncia Julio Ligorría Carballido en Estrategia Política. El título indica además que se trata de una segunda edición.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle, con 240 páginas en la edición de Editorial Planeta. La tapa blanda sirve para anotar y la versión Kindle para consultar fuera y llevar el texto completo.",
+      "texto": "Editorial Planeta ofrece tapa blanda y Kindle para esta obra de 240 páginas. La tapa blanda es la edición impresa recogida; Kindle es la alternativa digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Ilustración Oscura: ¿Y si la democracia fuese un error? (Pensamiento político) cuestiona la democracia, mientras Estrategia Política se centra en formulación y marketing político. Los grandes desafíos de México: Estrategía, desarrollo y futuro acota su mirada a México, un marco que no nombra Julio Ligorría Carballido.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388243530",
+        "isbn-9791370203979"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b0e7b592fd5800bc",
+  "fuente_hash": "4954f9267bbebed9",
   "origen": "meta-web"
 }

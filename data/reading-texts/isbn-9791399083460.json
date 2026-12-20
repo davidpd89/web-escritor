@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera una lectura corta en castellano de Vercors, con 88 páginas que se leen en una sentada. La editorial lo incluye en clásicos y narrativa contemporánea, así que no encaja con quien busque una novela larga o una historia con muchos personajes.",
+      "texto": "Vercors firma El silencio del mar: 42 (Pequeños Placeres), incluido entre clásicos y novela histórica. Sus 88 páginas lo convierten en una lectura histórica muy breve, de una sola sentada larga.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, una edición de Ediciones Invisibles en castellano. Sus 88 páginas lo hacen fácil de llevar en el bolsillo o en el bolso y de regalar, sin opción de Kindle ni audiolibro en este catálogo.",
+      "texto": "Ediciones Invisibles fecha El silencio del mar: 42 (Pequeños Placeres) el 19 de mayo de 2026, con ISBN 9791399083460. Vercors suma 88 páginas en tapa blanda y en castellano. No consta Kindle ni audiolibro junto a Pequeños Placeres.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "formatos_disponibles",
+        "isbn13",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El paciente inglés / The English Patient, de Michael Ondaatje, comparte el marco de novela histórica en el catálogo. El silencio del mar: 42 (Pequeños Placeres) se distingue por sus 88 páginas y por la firma de Vercors.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073880053"
       ]
     }
   ],

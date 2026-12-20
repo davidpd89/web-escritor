@@ -4,35 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de 9 a 12 años interesados en la amistad, los secretos compartidos y los problemas escolares tratados con humor. El conflicto gira alrededor de situaciones personales y académicas, por lo que se aleja de las historias centradas en grandes aventuras fantásticas.",
+      "texto": "De 9 a 12 años es la franja de El caos de Beca 3. Vale, este no era el plan, con Beca de doce años como narradora. El título lo identifica como el n.º 3, entre Nico, sus amigas, exámenes y campamento del insti.",
       "evidencias": [
         "edad_recomendada",
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La edad recomendada comprende de 9 a 12 años y la edición en cartoné tiene 224 páginas. Su extensión permite distribuir la lectura autónoma en varias sesiones. El título lo identifica como el n.º 3 de El caos de Beca.",
+      "texto": "224 páginas en tapa dura sin s/cub. (cartoné) de Destino Infantil & Juvenil encuadran esta entrega para De 9 a 12 años. Raquel Díaz Reguera cuenta el robo del cuaderno de secretos de Beca y sus amigas.",
       "evidencias": [
-        "edad_recomendada",
-        "edicion",
         "numero_paginas",
-        "titulo"
+        "edicion",
+        "editorial",
+        "edad_recomendada",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura sin sobrecubierta proporciona una encuadernación rígida para proteger las 224 páginas durante el uso cotidiano. Kindle permite ajustar el tamaño de letra y transportar el libro en un dispositivo electrónico sin añadir peso a la mochila.",
+      "texto": "Destino Infantil & Juvenil ofrece tapa dura y Kindle para El caos de Beca 3. Vale, este no era el plan, de Raquel Díaz Reguera. El impreso es tapa dura sin s/cub. (cartoné), con 224 páginas en castellano para De 9 a 12 años. No consta tapa blanda ni audiolibro, así que la alternativa al cartoné es solo Kindle.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El caos de Beca 4. ¿Y ahora qué hago? continúa la numeración de Beca tras este título identificado como el n.º 3. Aquí el conflicto es el cuaderno robado, con exámenes y campamento del insti de fondo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408331278"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eafd3c1a4da37b51",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

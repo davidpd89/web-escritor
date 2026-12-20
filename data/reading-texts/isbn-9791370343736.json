@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro sonoro sobre risas y gestos para manipular. Susaeta - Risas (Un libro de sonidos), de Susaeta Ediciones, es un libro de cartón de 12 páginas para infantil, no para quien quiere una historia larga para leer seguido.",
+      "texto": "Risas (Un libro de sonidos) concentra su propuesta en escuchar risas, no en seguir personajes ni una trama, a lo largo de 12 páginas de cartón de Susaeta Ediciones. El título ya avisa del efecto que se repite: quien busque sonidos variados de animales o de la granja encontrará aquí un solo tipo de sonido como centro. Resulta concreto para una sesión breve de escucha, imitación de la risa y vuelta a empezar.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "categorias"
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se utiliza activando los sonidos y observando las situaciones que provocan risas. Susaeta - Risas (Un libro de sonidos) está planteado en 12 páginas de libro de cartón para pulsar, escuchar y repetir.",
+      "texto": "Activar el sonido y relacionarlo con lo que se ve en la página es el uso de Risas. Las 12 páginas permiten anticipar cuándo llegará la risa, escucharla y repetirla antes de seguir. Esa repetición convierte la escucha en juego: primero se oye, después se imita y luego se busca de nuevo.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en Tapa dura como libro de cartón. Las 12 páginas en tapa dura protegen el mecanismo de sonido y resisten el uso cotidiano en manos pequeñas.",
+      "texto": "Un libro de sonidos como Risas se edita en tapa dura y cartón, por Susaeta Ediciones, con fecha del 2026-06-19. Son 12 páginas en castellano en una única presentación física. No hay tapa blanda ni edición digital que sustituya el manejo del libro sonoro página a página.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas"
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - ¡Boing! (Un libro de sonidos) comparte colección sonora y cambia Risas por el efecto ¡Boing!. En la granja (Dibuja en la pizarra) añade dibujo con rotulador y 12 sonidos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370343729",
+        "isbn-9791370344160"
       ]
     }
   ],

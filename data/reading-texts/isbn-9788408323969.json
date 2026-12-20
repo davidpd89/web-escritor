@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Tea Stilton y quiere una aventura de fantasía con las chicas del Club de Tea y animales fantásticos amenazados por un hielo invernal. No encaja con quien busca ensayo, terror adulto o una historia sin componente fantástico.",
+      "texto": "Las chicas del Club de Tea investigan un hielo invernal que cubre el reino de los animales fantásticos en El secreto de los unicornios: Especial Unicornios 2 (Tea Stilton). El título lo identifica como el n.º 2 de Especial Unicornios, dentro de las historias de Tea Stilton.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 288 páginas de la edición de Destino Infantil & Juvenil resisten mejor el uso infantil y el préstamo. En Kindle, El secreto de los unicornios: Especial Unicornios 2 (Tea Stilton) se lee en el móvil sin llevar el tomo encima.",
+      "texto": "Destino Infantil & Juvenil edita El secreto de los unicornios: Especial Unicornios 2 (Tea Stilton) en tapa dura, con 288 páginas. La otra opción registrada es Kindle, sin que conste una versión en tapa blanda de esta edición.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
+        "titulo",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter), de J.K. Rowling, también gira en torno a animales fantásticos, pero se presenta como compendio de Newt Scamander. Aquí, en cambio, el Club de Tea busca al responsable del hielo que amenaza a las criaturas del reino.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466395687"
       ]
     }
   ],

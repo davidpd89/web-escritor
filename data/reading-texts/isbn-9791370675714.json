@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la ciencia ficción y en los cruces entre motivos históricos y especulativos; encaja menos con quien busca un relato breve o un cómic. Cuenta con 290 páginas escritas por Hipólito Sánchez Morejón.",
+      "texto": "Brujas y epidemias comparten título en Tiempos de brujas y epidemias, de Hipólito Sánchez Morejón, incluido en ciencia ficción. Grupo Editorial Círculo Rojo lo publica con esa doble amenaza ya en la cubierta.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de 290 páginas ofrece una lectura de extensión media cómoda para llevar a diario. Editada por Grupo Editorial Círculo Rojo en castellano el 2026-11-12, es el único formato disponible en este catálogo.",
+      "texto": "Hipólito Sánchez Morejón aparece en tapa blanda con las 290 páginas de Tiempos de brujas y epidemias, editadas por Grupo Editorial Círculo Rojo. No consta Kindle entre los formatos disponibles, por lo que esta ciencia ficción de brujas y epidemias se lee en impreso.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "titulo",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Beïllum: La historia de los Príncipes, de Ricardo Domingo Nacher, anuncia príncipes y un mundo nombrado Beïllum. Tiempos de brujas y epidemias desplaza el conflicto hacia brujas y epidemias, sin príncipes en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370603519"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "85ccd592db5ebcd8",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

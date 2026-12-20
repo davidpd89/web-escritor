@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791370610401",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en el Derecho procesal español y el funcionamiento de los procedimientos judiciales. Su contenido se centra en el proceso monitorio, la práctica judicial y la incorporación de herramientas digitales, por lo que se aleja de la narrativa jurídica divulgativa o de las lecturas de ficción.",
+      "texto": "Proceso monitorio español y transformación digital guían a Santiago-Francisco Rodriguez Rios. Su análisis es doctrinal y práctico, con atención a automatización e inteligencia artificial.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 370 páginas en un volumen físico de consulta, adecuado para trabajar con el contenido y volver a apartados concretos. Es el formato disponible de El proceso monitorio. Naturaleza, práctica judicial y su transformación digital (Monografía), publicado por Aranzadi.",
+      "texto": "370 páginas dedica Santiago-Francisco Rodriguez Rios al proceso monitorio y su transformación digital. Aranzadi ofrece esa monografía en castellano solo en tapa blanda, sin versión digital registrada.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "autores",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cooperación Judicial Internacional y Cibercrimen: Especialidades de la tutela cautelar (Monografía) trata la conservación de pruebas digitales en la cooperación judicial. Aquí la digitalización se aplica al proceso monitorio español y a su práctica judicial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370610692"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a44e1caf834f28c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "352cce123513aefd",
+  "origen": "meta-web"
 }

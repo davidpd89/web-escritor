@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía, romance y aventuras que siguen a Alix E. Harrow y buscan una novela en castellano de 424 páginas. No encaja con quien evita el romance dentro de la fantasía o prefiere relato breve.",
+      "texto": "Runas en el título sitúa Eterna dentro de una serie de Alix E. Harrow con fantasía, romance y aventuras. Quien siga esa línea de la autora encuentra aquí un volumen de 424 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 424 páginas de Alianza Editorial de Eterna (Runas) aguantan mejor el uso en estantería y la relectura. En Kindle, esas mismas 424 páginas en castellano se llevan en el móvil sin peso extra.",
+      "texto": "424 páginas en tapa dura componen el impreso de Eterna en Alianza Editorial, con salida en 2026. La alternativa es Kindle, sin tapa blanda registrada. Para seguir la serie Runas de Alix E. Harrow en papel, la única vía es esa tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
         "titulo",
-        "idioma",
-        "formato_edicion"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El espejo enmendado (Novela) y La rueca resquebrajada (Novela) comparten autora, Alix E. Harrow, con Eterna. Frente a esos títulos, Eterna se presenta con Runas en el título y con romance entre sus ejes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419283627",
+        "isbn-9788418870279"
       ]
     }
   ],

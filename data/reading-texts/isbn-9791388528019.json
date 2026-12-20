@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que prefieren alternar textos literarios breves con momentos de reflexión y relectura. Sus 56 páginas ofrecen una extensión reducida frente a otras publicaciones literarias y responden a un interés distinto del que busca una historia desarrollada mediante capítulos narrativos.",
+      "texto": "Nacho Pérez Cerón publica Espacios liminales como n.º 48 de Letra Bastarda, la colección de Letraversal. Son 56 páginas de poesía en castellano, un volumen breve para quien sigue esa colección numerada.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 56 páginas en tapa blanda, esta edición ocupa poco espacio y permite llevar el libro durante desplazamientos cotidianos. Su formato físico facilita señalar versos, volver sobre determinados pasajes y distribuir la lectura en sesiones breves.",
+      "texto": "Letraversal reúne 56 páginas en tapa blanda, único formato recogido. Corresponde al n.º 48 de Letra Bastarda.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las tarántulas: 41 (Letra Bastarda) y Vértebra: 42 (Letra Bastarda) preceden en numeración a Espacios liminales: 48 (Letra Bastarda). Comparten colección, con títulos e imágenes centrales distintos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399098419",
+        "isbn-9791399098426"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "49eb2be5a9b56b41",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

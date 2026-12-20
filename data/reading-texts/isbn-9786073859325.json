@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de novela histórica con un componente religioso, en 208 páginas de Alejandro Páez Varela. Quien evite la religión y la espiritualidad en la ficción puede buscar otra novela histórica.",
+      "texto": "Alejandro Páez Varela firma Los vendedores de almas / Sellers of Souls, con título bilingüe y vínculo con religión y espiritualidad. Sus 208 páginas lo sitúan como una novela de extensión media en castellano.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "autores"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los vendedores de almas / Sellers of Souls, de Alejandro Páez Varela, consta en tapa blanda con 208 páginas. Esa extensión hace que la novela histórica se lleve bien en trayectos y se lea en pocas sesiones sin ocupar mucho en un bolso. La contrapartida es la protección: si se presta o se guarda entre libros grandes, la cubierta flexible puede doblarse por las esquinas.",
+      "texto": "Penguin Random House Grupo Editorial publica Los vendedores de almas / Sellers of Souls en tapa blanda. El volumen consta de 208 páginas y no figura en Kindle entre los formatos disponibles.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El evangelio secreto de José de Nazaret (Narrativa), de Raúl M. Mir Coll, comparte la referencia religiosa presente en Los vendedores de almas / Sellers of Souls. El libro de Alejandro Páez Varela se distingue por su título bilingüe y por centrar la imagen en los vendedores de almas.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428575058"
       ]
     }
   ],

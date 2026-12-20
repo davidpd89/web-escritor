@@ -1,28 +1,42 @@
 {
   "id": "isbn-9788854062252",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una guía de Perú para organizar visitas por regiones, que es lo que ofrece Perú - Guía National National Geographic Traveler de Rob Rachowiecki. No encaja con quien quiere una novela o un diario personal, porque el libro está planteado como obra de consulta incluida en Viajes.",
+      "texto": "Perú centra esta guía de Rob Rachowiecki dentro de National Geographic Traveler. 336 páginas dan espacio a un destino concreto, Perú, tratado como guía de viaje.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo en Tapa blanda, con 336 páginas en la edición de National Geographic. Ese formato es el habitual para guías que se meten en la mochila y se abren sobre la marcha, y aguanta el uso en ruta mejor que un libro más voluminoso.",
+      "texto": "National Geographic edita Perú - Guía National National Geographic Traveler en Tapa blanda. 336 páginas componen la única presentación recogida en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corea del Sur: National Geographic Traveler repite la fórmula de guía por país de Perú - Guía National National Geographic Traveler. Rob Rachowiecki firma el volumen de Perú y Lucia Grilli firma el de Corea del Sur.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788854062269"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e45c83a1948afe2f",
+  "fuente_hash": "0e94948229c7cd4d",
   "origen": "meta-web"
 }

@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aquende lo extenso. Menos es todo, de Alberto Benito Fernández, es para quien quiere Relatos breves en castellano y textos de extensión contenida. No encaja con quien busca novela larga o cómic.",
+      "texto": "Alberto Benito Fernández titula Aquende lo extenso. Menos es todo con una tensión entre lo extenso y lo breve. Esa oposición marca una lectura de relatos donde la extensión misma forma parte del planteamiento.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aquende lo extenso. Menos es todo, de Alberto Benito Fernández, está en Tapa blanda en la edición de Platero CoolBooks, con 164 páginas. Esa extensión permite leer un relato suelto por sesión y llevarlo en cualquier bolsa. Al ser tapa blanda, facilita retomar cuentos sin marcar mucho el lomo.",
+      "texto": "Aquende lo extenso. Menos es todo se publica en tapa blanda de Platero CoolBooks, con 164 páginas en castellano. Alberto Benito Fernández no aparece en Kindle ni en audiolibro entre los formatos disponibles. La edición lleva fecha editorial de 2026-09-01.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Allende lo breve, de Alberto Benito Fernández, dialoga por el título con Aquende lo extenso. Menos es todo en torno a brevedad y extensión. Comparten autor, pero cada título invierte el acento: lo breve frente a lo extenso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387720186"
       ]
     }
   ],

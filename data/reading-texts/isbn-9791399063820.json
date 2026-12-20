@@ -4,20 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de relatos que prefieren entrar y salir de piezas separadas en El secreto, de Paco Sabater. El volumen suma 200 páginas, así que permite leer una parte sin comprometer varias tardes con una sola trama. No encaja con quien busque una novela seguida ni con quien quiera poesía o ensayo.",
+      "texto": "El secreto reúne relatos de Paco Sabater en 200 páginas publicadas por Milmadres en 2025. Esa adscripción a relatos permite entrar por piezas y retomar el libro sin seguir un único hilo novelesco de principio a fin.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, práctica para leer sus 200 páginas por partes y llevarla encima. Para una biblioteca de relectura frecuente, la cubierta es menos resistente que una tapa dura.",
+      "texto": "9791399063820 marca el ejemplar en tapa blanda de Milmadres para El secreto. Paco Sabater suma 200 páginas en castellano y no hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "isbn13",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "43 Relatos cortos e incomodos, de Gerardo Cosp Oliva, cuantifica su contenido en el título y califica los relatos de cortos e incomodos. El secreto, de Paco Sabater, oculta esa cifra tras un solo sustantivo y se extiende hasta 200 páginas de relatos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388391033"
       ]
     }
   ],

@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No quiero dormir encaja con quien busca un cuento de noche sobre dos hermanas, una que no tiene sueño y otra que busca el cuento ideal. Con 38 páginas en tapa dura, de David Navalón Bernabéu, dentro de poesía e infantil, no encaja si se quiere novela larga o sin lectura en voz alta.",
+      "texto": "A Isabel no le entra el sueño en No quiero dormir y su hermana busca un cuento para calmarla, un planteamiento infantil breve de David Navalón Bernabéu. La obra se sitúa en la familia infantil de la colección y gira en torno a esa petición nocturna.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formato_edicion",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura con 38 páginas, pensado para manos pequeñas y lectura antes de dormir. La tapa dura resiste la manipulación repetida y permite apoyar el libro abierto mientras se cuenta.",
+      "texto": "Fílide Ediciones edita No quiero dormir en tapa dura con 38 páginas en castellano y fecha de publicación 2026-12-18. La ficha recoge únicamente la edición Tapa dura · Fílide Ediciones, sin versión en tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "formato_edicion",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "fecha_publicacion",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Rosa, el dinosaurio Hilario y el gato Rosalino: Un cuento para dormir de Rosa y Rosalino: 9 (Rosa y el gato Rosalino), de David Valcárcel Crespo coincide en la temática de acostarse, aunque allí el foco recae en un reparto animal numerado. También se acerca a Buenas noches, bosque: Un cuento tierno infantil con rimas para dormir, ideal para bebés y niños pequeños (Buenas Noches, Naturaleza), de Emily Johnson, que plantea un entorno natural frente al diálogo entre hermanas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399320008",
+        "isbn-9783912159028"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "21bf1c87c78f41b6",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

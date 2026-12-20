@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con madres que buscan en castellano un espacio breve, de 119 páginas, para volver a encontrarse, firmado por Manuela Marín García y Juan Camilo Higuita Restrepo. Quien espera una novela o un manual técnico no lo encontrará, porque la editorial lo sitúa en familia y crianza y desarrollo personal.",
+      "texto": "Manuela Marín García y Juan Camilo Higuita Restrepo plantean Para ti, mamá (sí, para ti): Un espacio para volver a encontrarte en el terreno de Desarrollo personal ligado a la maternidad. Quien busque una lectura breve centrada en ese vínculo encuentra aquí un volumen de 119 páginas publicado por Pedacito de Luz el 2026-10-27.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aparece en Tapa blanda y en Kindle para Para ti, mamá (sí, para ti): Un espacio para volver a encontrarte, de Manuela Marín García y Juan Camilo Higuita Restrepo, con 119 páginas. La tapa blanda de 119 páginas sirve para anotar, dejar en la mesilla y prestar; en Kindle se lleva entero en el móvil y permite leer en ratos cortos sin cargar peso.",
+      "texto": "Entre Tapa blanda y Kindle, la edición impresa de Pedacito de Luz fija el recorrido en 119 páginas bajo el ISBN 9788409938278. El formato digital prescinde de la encuadernación física de la obra publicada el 2026-10-27.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Ser mamá y otras formas de perderse, de Paola Dimcheva, el volumen de Manuela Marín García y Juan Camilo Higuita Restrepo comparte el eje de la experiencia materna. También dialoga con Cómo aprender a querer (me), de María Victoria Dávila Royo, aunque aquí el propio título acota el foco en la maternidad desde el 2026-10-27.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "fecha_publicacion"
+      ],
+      "enlaces": [
+        "isbn-9791388424373",
+        "isbn-9788409896073"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fa80d79c2bf03c55",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

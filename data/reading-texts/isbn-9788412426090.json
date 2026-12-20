@@ -1,28 +1,42 @@
 {
   "id": "isbn-9788412426090",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de arte y diseño interesados en una casa concreta, Casa Arteaga / House in Arteaga. No encaja con quien busque novela o un manual general de decoración.",
+      "texto": "Casa Arteaga / House in Arteaga presenta su asunto con título bilingüe y tres firmas: Emiliano López, Mónica Rivera y Jesús Vasallo. El foco es una casa concreta, Arteaga, no un panorama general.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el único formato y conviene para un libro de arte y diseño de 126 páginas centrado en Casa Arteaga / House in Arteaga. Se hojea, se conserva y se regala mejor que una edición blanda si se va a consultar a menudo. No hay versión digital para verlo en pantalla.",
+      "texto": "Fabulatorio publica Casa Arteaga / House in Arteaga en tapa dura, con 126 páginas en castellano. Emiliano López, Mónica Rivera y Jesús Vasallo firman el volumen de título bilingüe. Su fecha editorial es 2026-11-02 y no se recoge otra encuadernación.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "categorias",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "85 VPO / 85 Social Housing Units también usa título bilingüe y trata vivienda. Casa Arteaga / House in Arteaga se concentra en una casa nombrada, frente a las 85 unidades del otro título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399010039"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8eadea232ae3acad",
+  "fuente_hash": "b1142cc8aaa49474",
   "origen": "meta-web"
 }

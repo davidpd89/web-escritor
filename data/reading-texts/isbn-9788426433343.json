@@ -4,24 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de un misterio alrededor de libreros y de un círculo que guarda libros. No encaja con quien busca una novela sobre librerías sin misterio ni una historia fuera del misterio y el thriller.",
+      "texto": "Sylvie Baron abre El Círculo de los Últimos Libreros (El Círculo de los Últimos Libreros 1) (Narrativa) con los libreros como grupo del título. El título lo identifica como el 1 de El Círculo de los Últimos Libreros.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Lumen en tapa blanda reúne 304 páginas en castellano y abre El Círculo de los Últimos Libreros 1. En papel, el volumen sirve para leer la historia seguida y volver a pasajes sobre el círculo de libreros. En Kindle, el mismo texto se lleva entero en el móvil para leer entre trayectos sin cargar el libro.",
+      "texto": "304 páginas tiene la edición de Lumen en tapa blanda, además de Kindle. Esas son las dos vías recogidas para El Círculo de los Últimos Libreros (El Círculo de los Últimos Libreros 1) (Narrativa).",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma",
+        "editorial",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asesinato en la Casa Rosa (Los crímenes de Loeiro 1) (Narrativa), de Arantza Portabales, también se identifica como inicio de serie con un 1. El de Sylvie Baron gira en torno a un círculo de libreros, mientras el de Arantza Portabales nombra un asesinato en la Casa Rosa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788426426710"
       ]
     }
   ],

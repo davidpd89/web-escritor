@@ -1,32 +1,45 @@
 {
   "id": "isbn-9788411635875",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien investiga sufragio y democracia digital y necesita un estudio breve en castellano sobre autonomía del voto. No encaja con quien busque un manual de campañas electorales o de marketing político. La autonomía del sufragio en la democracia digital (Estudios), de Rubén Miranda Gonçalves, consta de 160 páginas en edición de Aranzadi en tapa blanda.",
+      "texto": "La autonomía del voto en un entorno de democracia digital constituye el objeto de La autonomía del sufragio en la democracia digital (Estudios). Rubén Miranda Gonçalves relaciona el ejercicio del sufragio con la transformación digital de los procesos democráticos, dentro de una obra situada entre el derecho y la política.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 160 páginas que se leen en pocas sesiones y caben en cualquier bolso para consulta rápida. El formato de Aranzadi permite subrayar y llevarlo a seminarios sin añadir peso.",
+      "texto": "La autonomía del sufragio en la democracia digital (Estudios) se presenta en tapa blanda, con 160 páginas. Aranzadi publica esta edición en castellano, identificada mediante el ISBN 9788411635875 y fechada editorialmente el 28 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Derecho administrativo de la inteligencia artificial (Estudios) comparte con La autonomía del sufragio en la democracia digital (Estudios) el análisis jurídico de actividades afectadas por la tecnología digital. Maria del Lidon Lara Ortiz examina la automatización en el sector público y sus garantías; Rubén Miranda Gonçalves concentra su estudio en la autonomía del sufragio dentro de la democracia digital.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370610081"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "70c6d5761b47951b",
-  "origen": "meta-web"
+  "fuente_hash": "98b2a2ba6ab955bd",
+  "origen": "copilot-web"
 }

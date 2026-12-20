@@ -4,26 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que aceptan una novela de 336 páginas con componente de aventuras. Quien busque romance o fantasía como eje principal encontrará aquí otro tipo de intriga.",
+      "texto": "336 páginas de misterio y aventuras firma Ann Cleeves en Huesos rojos. Principal de los Libros lo publica en castellano con fecha editorial del 24 de noviembre de 2025, para quien busca una novela extensa de misterio.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "titulo",
+        "editorial",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Huesos rojos, de Ann Cleeves, tiene 336 páginas y está en tapa blanda y en Kindle. En papel, la tapa blanda hace manejable una novela de misterio de esa extensión para leer en casa, llevarla de viaje o prestarla después. En Kindle se sigue en el móvil o en un lector sin cargar el volumen impreso.",
+      "texto": "Principal de los Libros ofrece Huesos rojos en tapa blanda y en Kindle. La edición impresa tiene 336 páginas, frente a la versión digital del mismo título de Ann Cleeves.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación natural es Cuervo negro, de Ann Cleeves, por compartir autora y terreno de misterio. Se diferencia en el título y en la extensión de esta edición, Huesos rojos, con 336 páginas.",
+      "texto": "Destello azul, de Ann Cleeves, comparte autora con Huesos rojos y también se presenta con un título breve centrado en una imagen. Huesos rojos se diferencia por la referencia a los huesos y por sus 336 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -31,12 +36,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410424098"
+        "isbn-9788410424548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5be7b6f6ec26b899",
+  "fuente_hash": "e866441030baea2e",
   "origen": "meta-web"
 }

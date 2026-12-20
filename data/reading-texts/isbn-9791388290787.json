@@ -4,32 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio en castellano de Mav Alonso con 314 páginas. La editorial lo sitúa en misterio y novela juvenil, así que no encaja con quien evita el thriller juvenil. Nepente Aurora se lee como novela de género, no como manual.",
+      "texto": "Nepente Aurora, de Mav Alonso, pertenece al misterio juvenil. Su clasificación editorial lo sitúa dentro de la novela juvenil y el misterio, por lo que interesa a lectores que buscan intriga narrativa en ese ámbito. Platero CoolBooks publica esta obra en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda en los formatos disponibles de Platero CoolBooks. Con 314 páginas en castellano, la edición en tapa blanda se lleva cómoda en mochila y permite subrayar sin preocuparse por la pantalla. Es la edición de 2026-09-01 de Nepente Aurora de Mav Alonso, incluida en misterio y novela juvenil.",
+      "texto": "Nepente Aurora tiene 314 páginas en tapa blanda. Platero CoolBooks publica esta edición en castellano, fechada el 2026-09-01. El volumen de Mav Alonso está identificado con el ISBN 9791388290787 y pertenece al ámbito del misterio juvenil.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
         "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "autores",
+        "idioma",
+        "isbn13",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Y juré mi venganza. La sombra de Bécquer, de David Alfonso González, comparte con Nepente Aurora su orientación hacia el misterio juvenil. La primera obra anuncia expresamente la venganza y una referencia a Bécquer como elementos de intriga, mientras que Nepente Aurora presenta su misterio bajo un título centrado en dos términos de carácter evocador.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388290589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4d9b9f002a0971c7",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

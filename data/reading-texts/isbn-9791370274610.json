@@ -1,32 +1,33 @@
 {
   "id": "isbn-9791370274610",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a docentes y alumnado de certificados de profesionalidad que preparan operaciones básicas en viveros y centros de jardinería. Incluye guía para el docente y solucionarios en 272 páginas, por lo que pide trabajo didáctico. No encaja con quien busca jardinería como afición sin estructura formativa.",
+      "texto": "Quienes imparten formación vinculada a AGA_C_001_3B hallan en este libro guía docente y solucionarios sobre viveros y centros de jardinería. Miguel Ángel Sánchez Maza orienta el contenido a la práctica docente de operaciones básicas del sector.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda. Con 272 páginas y solucionarios, resulta práctico para corrección en aula y para archivar como material de curso. El título identifica el código AGA_C_001_3B.",
+      "texto": "IC Editorial edita este ejemplar en tapa blanda con 272 páginas en castellano. La ficha solo contempla Tapa blanda, de modo que no existe variante impresa en tapa dura ni edición digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "formato_edicion",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se alinea con Actividades auxiliares de almacenaje. COM_C_001_3B - Guía para el docente y solucionarios y con Sanidad vegetal y control fitosanitario. AGA_C_008_4B - Guía para el docente y solucionarios, del mismo autor y con el mismo planteamiento de guía docente. Cambia el sector: aquí viveros y jardinería, allí almacén o sanidad vegetal.",
+      "texto": "Frente a Sanidad vegetal y control fitosanitario. AGA_C_008_4B - Guía para el docente y solucionarios, de Miguel Ángel Sánchez Maza: Sanidad vegetal y control fitosanitario comparte el código de guía docente y solucionario, pero acota el trabajo a plagas y sanidad en lugar de operaciones generales de vivero. Con Actividades auxiliares de almacenaje. COM_C_001_3B - Guía para el docente y solucionarios, de Miguel Ángel Sánchez Maza: Actividades auxiliares de almacenaje coincide en el autor y en el apoyo al docente, cambiando el sector agrario por la logística.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791370274597",
@@ -36,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb2c1ab22bda9c2f",
-  "origen": "meta-web"
+  "fuente_hash": "7db5063f228e5f47",
+  "origen": "gemini-web"
 }

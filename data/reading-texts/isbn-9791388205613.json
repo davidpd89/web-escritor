@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791388205613",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Francisco Galindo firma un volumen centrado en el universo de Walter Hill: Héroes, forajidos y luces de neón para quienes buscan arte y diseño de autor. Queda fuera del interés de quien prefiera narrativa de ficción o temas ajenos a esta disciplina.",
+      "texto": "Walter Hill es el centro de este estudio cinematográfico de Francisco Galindo. El título destaca héroes, forajidos y luces de neón como elementos de su universo creativo, de modo que el interés del libro reside en una figura concreta del cine y en los motivos asociados a ella.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en Tapa blanda, una opción práctica para consultar sus 562 páginas en casa o en el escritorio. Publicado por Sílex Ediciones el 2026-09-09, el formato en rústica concentra todo el volumen en un único ejemplar físico.",
+      "texto": "Con 562 páginas, Walter Hill: Héroes, forajidos y luces de neón tiene una extensión considerable para un estudio dedicado a un cineasta. Sílex Ediciones publica la obra de Francisco Galindo en castellano y tapa blanda, con el ISBN 9791388205613.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
         "editorial",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Denis Villeneuve: Dune y otras alquimias (Cine/Claqueta), de Juan Laborda Barceló, también sitúa a un cineasta en el centro de su estudio. Francisco Galindo se ocupa de Walter Hill mediante las referencias a héroes, forajidos y luces de neón, mientras que el libro de Juan Laborda Barceló toma como figura principal a Denis Villeneuve y señala Dune como una de sus referencias.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388205873"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10df774682fe59b4",
-  "origen": "gemini-web"
+  "fuente_hash": "c2acbe88e4f261b7",
+  "origen": "copilot-web"
 }

@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los búnkeres del Pirineo son el asunto central de Línea P. Los bunkers del Pirineo.: New York 1969-1989. (Libros de autor), de Iñaki Bergera. Sus 140 páginas pueden interesar a quienes buscan publicaciones sobre construcciones defensivas desde una perspectiva histórica o artística. Por su temática, queda lejos de las lecturas de ficción centradas en personajes y conflictos narrativos.",
+      "texto": "Iñaki Bergera firma Línea P. Los bunkers del Pirineo.: New York 1969-1989. (Libros de autor), un volumen de arte y diseño centrado en los bunkers del Pirineo. El subtítulo sitúa además New York y el periodo 1969-1989 como referencias del trabajo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato de Línea P. Los bunkers del Pirineo.: New York 1969-1989. (Libros de autor). La edición de La Fábrica Editorial reúne 140 páginas en castellano y ofrece una encuadernación rígida para conservar el volumen y consultarlo repetidamente. Por su extensión, también permite una lectura relativamente breve.",
+      "texto": "140 páginas en tapa dura forman Línea P. Los bunkers del Pirineo.: New York 1969-1989. (Libros de autor), de Iñaki Bergera, publicado por La Fábrica Editorial el 5 de marzo de 2026. La edición es en castellano y se incluye en arte y diseño. Entre los formatos disponibles solo aparece la tapa dura.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Brujas. (FOTOGRAFIA), de Judith Prat y Alana S. Portero, comparte el terreno visual de Línea P. Los bunkers del Pirineo.: New York 1969-1989. (Libros de autor). La diferencia está en el objeto: aquí mandan los bunkers del Pirineo, mientras que aquel título se anuncia desde Brujas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410024298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b985b0c81e7eb38e",
-  "origen": "copilot-web"
+  "fuente_hash": "302cc9f061adca34",
+  "origen": "meta-web"
 }

@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren aplicar protocolos concretos para mejorar su salud y su vida diaria, con la mirada de un neurocientífico. No encaja con quien busque una lectura breve o una teoría sin pautas, porque el libro reúne protocolos para poner en práctica.",
+      "texto": "Huberman Lab aparece en la presentación de Protocolos como el fenómeno creado por Andrew Huberman, neurocientífico según esa misma presentación. El libro reúne sus protocolos de salud en 640 páginas para público adulto. Editorial Planeta lo sitúa en desarrollo personal y nutrición y bienestar. Es, por extensión, un volumen de consulta por apartados más que una lectura de una sentada.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 640 páginas funcionan como manual de consulta para volver a cada protocolo cuando haga falta. En Kindle se lleva entero en el móvil, y en audiolibro permite escuchar los protocolos mientras se camina o se hacen otras tareas.",
+      "texto": "Editorial Planeta lo presenta en rústica con solapas, dentro de tapa blanda, con 640 páginas. También constan Kindle y audiolibro para Protocolos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Protocolos: La Hoja de Ruta Hacia El Bienestar / Protocols: An Operating Manual for the Human Body repite autor y protocolos con subtítulo de manual del cuerpo. A la mierda la dieta: Una guía sobre cómo sanar tu relación con la comida y tu cuerpo (Sin límites), de Julia Fernández-Renau, se centra en comida y cuerpo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073950466",
+        "isbn-9791387949624"
       ]
     }
   ],

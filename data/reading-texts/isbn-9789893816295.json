@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan un libro breve en castellano. No encaja con quien busca narrativa o ensayo, porque Perdón escrito contra el dios del tiempo, de Ciro Gómez Parssian, está incluido por la editorial en poesía.",
+      "texto": "Perdón y dios del tiempo forman la imagen central de la poesía de Ciro Gómez Parssian. Con 150 páginas, Perdón escrito contra el dios del tiempo se extiende más que un poemario breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle, con 150 páginas en edición de Ibera. La tapa blanda sirve para lectura pausada y regalo; en Kindle se lleva entero en el móvil y permite ajustar letra.",
+      "texto": "Ciro Gómez Parssian sale con Ibera en tapa blanda de 150 páginas y también en Kindle. La edición en castellano de Perdón escrito contra el dios del tiempo está fechada el 2026-10-15, sin audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando dejó de llover comparte poesía y una imagen temporal o atmosférica en el título. Yago Gómez Duro nombra el cese de la lluvia, mientras Ciro Gómez Parssian escribe el perdón contra el dios del tiempo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388007248"
       ]
     }
   ],

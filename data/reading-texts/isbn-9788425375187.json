@@ -1,27 +1,44 @@
 {
   "id": "isbn-9788425375187",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales y responsables de negocios interesados en planteamientos de innovación empresarial. Su enfoque resulta menos adecuado para quienes buscan una biografía musical o una lectura centrada exclusivamente en la trayectoria artística de Taylor Swift.",
+      "texto": "La innovación aplicada a los negocios es el asunto de El método Taylor Swift: Y otros antimanuales de innovación extrema para potenciar tu negocio (Crecimiento personal). Nicolás Pimentel utiliza a Taylor Swift como referencia de un planteamiento que reúne distintos antimanuales de innovación. El enfoque se dirige a personas interesadas en desarrollar negocios mediante ideas de innovación empresarial.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 192 páginas en un volumen manejable para alternar la lectura con la actividad profesional. El soporte físico permite subrayar conceptos y recuperar anotaciones durante sesiones de trabajo.",
+      "texto": "El método Taylor Swift: Y otros antimanuales de innovación extrema para potenciar tu negocio (Crecimiento personal) tiene 192 páginas en tapa blanda. Grijalbo publica esta edición en castellano, identificada con el ISBN 9788425375187. El volumen de Nicolás Pimentel reúne el contenido dedicado a la innovación empresarial en ese formato impreso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arte de hacer preguntas: El método socrático para triunfar en la vida y en los negocios (Crecimiento personal), de Mario Borghino, comparte con El método Taylor Swift: Y otros antimanuales de innovación extrema para potenciar tu negocio (Crecimiento personal) su aplicación de métodos al ámbito empresarial. El primero se centra en las preguntas y el método socrático; el segundo utiliza a Taylor Swift como referencia para abordar la innovación extrema en los negocios.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788425374470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bf49be0dfb9917e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "708ae96c24aedf80",
+  "origen": "copilot-web"
 }

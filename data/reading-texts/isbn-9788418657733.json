@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Madera de cedro: y Otros relatos (LA HESPÉRIDES), de Beatriz Olivenza, Varios autores, encaja con lectores que prefieren relatos cortos con fondo histórico. Sus 74 páginas permiten leer un relato completo en una sentada. Quien busque una novela larga y continuada no encontrará aquí esa estructura.",
+      "texto": "Madera de cedro: y Otros relatos (LA HESPÉRIDES), de Beatriz Olivenza y Varios autores, se presenta como una colección de relatos vinculada a la narrativa histórica. Su título distingue Madera de cedro del resto de las narraciones incluidas. La obra pertenece a LA HESPÉRIDES y adopta una estructura de relatos en lugar de una novela única.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de La Huerta Grande. Su extensión de 74 páginas lo hace un volumen ligero para llevar y leer por relatos. También resulta cómodo para regalar a quien lee en ratos cortos.",
+      "texto": "La Huerta Grande edita Madera de cedro: y Otros relatos (LA HESPÉRIDES) en tapa blanda, con 74 páginas. Esta edición en castellano lleva el ISBN 9788418657733. El volumen reúne el título Madera de cedro con otros relatos dentro de LA HESPÉRIDES.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La traición de tenesoya y otros relatos, de Varios autores, comparte con Madera de cedro: y Otros relatos (LA HESPÉRIDES) una estructura anunciada mediante un relato destacado y otras narraciones. La diferencia está en la pieza que da nombre a cada conjunto: La traición de tenesoya y otros relatos destaca una traición, mientras que Madera de cedro: y Otros relatos (LA HESPÉRIDES) toma como referencia la madera de cedro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370205478"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3ee04433d321c8ea",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

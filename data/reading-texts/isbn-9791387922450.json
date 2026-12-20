@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En Y me llevo una, Joseángel Murcia conecta con lectores atraídos por la divulgación científica en un volumen de 280 páginas. Quien busque un tratado académico especializado o narrativa de ficción pura encontrará otro registro. Nórdica Libros publica esta edición en castellano.",
+      "texto": "Joseángel Murcia firma Y me llevo una, clasificado en divulgación científica. Quien busca ciencia en un volumen de 280 páginas de un solo autor tiene aquí esa propuesta de Nórdica Libros.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura aporta mayor resistencia física para las 280 páginas y conserva mejor el lomo ante relecturas en casa. Nórdica Libros no dispone de versión Kindle ni audiolibro en este título. Es una edición pensada para lectura en papel.",
+      "texto": "280 páginas en tapa dura componen Y me llevo una, de Joseángel Murcia, publicado por Nórdica Libros el 23 de marzo de 2026. Es una edición en castellano sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Por qué no se cae la luna?: Y otras 52 preguntas sobre ciencia, de Dennis Siva, se organiza como preguntas sobre ciencia. Y me llevo una, de Joseángel Murcia, no anuncia ese formato de preguntas en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387922351"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7912a58ef0d46aef",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

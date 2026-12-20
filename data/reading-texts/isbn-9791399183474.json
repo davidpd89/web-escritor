@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que prefieren terminar un libro en pocas sesiones: Disuria, de Daniel Toca, tiene 112 páginas. El título breve y seco no anuncia romance, aventura ni saga, así que conviene a quien busca ficción actual sin una promesa de género muy marcada. No encaja con quien quiera una novela larga para semanas ni con quien busque lectura infantil.",
+      "texto": "Daniel Toca firma Disuria, una obra breve de narrativa contemporánea de 112 páginas. Su extensión la sitúa por debajo de una novela larga y pide una lectura concentrada en ese título único.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el único formato y convierte sus 112 páginas en un volumen fino para llevar encima, leer en trayectos cortos y prestar después. En papel se marca y se retoma con facilidad si se lee por partes. Al no haber Kindle, no es la opción para quien solo lee en móvil.",
+      "texto": "112 páginas y tapa blanda definen Disuria, de Daniel Toca, en Las afueras. La edición es en castellano y breve para narrativa contemporánea. Quien lo busque en otro soporte no encontrará tapa dura, Kindle ni audiolibro entre los formatos recogidos.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Andar, de Thomas Bernhard, ofrece otro título breve y verbal frente a Disuria, de Daniel Toca. Consumida, de Alison Bechdel, cambia de autora y de planteamiento nominal, mientras Disuria se anuncia solo con esa palabra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412856750",
+        "isbn-9788419940865"
       ]
     }
   ],

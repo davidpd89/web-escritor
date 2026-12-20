@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corazón valiente se dirige a lectores interesados en la autoayuda y el desarrollo personal. Su planteamiento editorial se ajusta menos a quienes buscan una novela de ficción o un manual académico especializado.",
+      "texto": "Corazón valiente, de Alicia Lidón, se incluye en autoayuda y en desarrollo personal. Quien busca ese tipo de lectura en castellano tiene aquí 198 páginas sin subtítulo que concrete un método o un tema más específico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Corazón valiente reúne 198 páginas en castellano. El formato físico permite señalar pasajes, incorporar anotaciones personales y regresar a fragmentos durante distintas sesiones de lectura.",
+      "texto": "Editorial Autografía edita Corazón valiente solo en tapa blanda. El volumen de Alicia Lidón suma 198 páginas y no consta en Kindle entre los formatos disponibles.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprender a ser valiente / How We Learn to Be Brave, de Mariann Edgar Budde, comparte la idea de valentía, pero la formula como aprendizaje y añade título en inglés. Portal Corazón, de Itziar Azpiazu, comparte la palabra corazón, sin el adjetivo valiente que define el título de Alicia Lidón.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409953714",
+        "isbn-9786073865227"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "15ef7a8de3b06b95",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

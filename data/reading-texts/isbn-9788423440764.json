@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan María Nin Génova, María José Sánchez Yago y José Luis Vázquez plantean una IA humanista en 456 páginas de ensayo. Quien busque un manual técnico para programar o una novela sobre máquinas encontrará una reflexión general, no instrucciones prácticas.",
+      "texto": "Juan María Nin Génova, María José Sánchez Yago y José Luis Vázquez defienden una IA humanista en Sabiduría artificial. Son 456 páginas de ensayo sobre inteligencia artificial y humanismo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sabiduría artificial: Una IA humanista, de Juan María Nin Génova, María José Sánchez Yago y José Luis Vázquez, suma 456 páginas en tapa blanda de Deusto o en Kindle. Kindle ayuda a llevar el ensayo en el móvil, buscar pasajes y leerlo por partes sin cargar el tomo completo. La tapa blanda conviene a quien subraye, ponga notas al margen y deje el libro sobre la mesa para volver a capítulos concretos con la página marcada.",
+      "texto": "456 páginas en tapa blanda componen Sabiduría artificial: Una IA humanista, de Juan María Nin Génova, María José Sánchez Yago y José Luis Vázquez, en Deusto. También consta en Kindle y no hay audiolibro ni tapa dura para este ensayo.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las nuevas preguntas: moral, ética y tecnología plantea preguntas éticas sobre tecnología. Sabiduría artificial: Una IA humanista concreta ese debate en la IA y en su versión humanista.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388155499"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7986d5e0612f9a77",
+  "fuente_hash": "4020615dc257336e",
   "origen": "meta-web"
 }

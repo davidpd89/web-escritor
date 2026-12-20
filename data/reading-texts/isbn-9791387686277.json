@@ -4,39 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los sonidos del lobo (Eva Rasano), de Eva Rasano, encaja con lectores infantiles que empiezan con relatos breves en libro de cartón. No encaja con quien busque una historia larga por capítulos, porque tiene 44 páginas y un formato pensado para manipular.",
+      "texto": "Eva Rasano plantea Los sonidos del lobo (Eva Rasano) para el tramo infantil bajo el sello de Editorial Kókinos. Sus 44 páginas en castellano se sitúan entre los relatos breves orientados a primeros lectores.",
       "evidencias": [
         "titulo",
         "autores",
-        "edicion",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa como libro de cartón de 44 páginas, pasando las hojas y siguiendo los sonidos del lobo que anuncia el título. Su lectura se presta a repetir en voz alta y a que el niño lo sostenga sin que el ejemplar sea frágil.",
+      "texto": "Como libro de cartón de Editorial Kókinos, se presta a explorar el título y la escucha compartida de las 44 páginas. La edición en español salió el 2026-04-08 con el ISBN 9791387686277.",
       "evidencias": [
-        "titulo",
         "edicion",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los sonidos del lobo (Eva Rasano) se ofrece en tapa dura como libro de cartón de Editorial Kókinos, con 44 páginas en castellano. Para un lector infantil que lo va a abrir, cerrar y volver a pedir, ese cartón aguanta mejor la manipulación diaria que un álbum de hojas finas. También facilita leerlo en voz alta apoyándolo en las piernas o en el suelo sin que se doble con facilidad.",
+      "texto": "Únicamente figura en Tapa dura, con la mención de libro de cartón en la ficha de Editorial Kókinos. Aporta 44 páginas en castellano, una extensión mayor que los libros de cartón más breves del mismo sello.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "edicion",
         "editorial",
         "numero_paginas",
-        "sinopsis_editorial",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Animales del bosque (Libro con asa), de Susaeta Ediciones: Animales del bosque (Libro con asa), de Susaeta Ediciones. comparte el motivo faunístico, pero Los sonidos del lobo (Eva Rasano) se apoya en el formato de Editorial Kókinos. Frente a ¡Y yo más! (INFANTIL JUVENIL), de Tami Harel: ¡Y yo más! ofrece un recorrido más largo de 44 páginas.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387686369",
+        "isbn-9791370343064",
+        "isbn-9791370342975"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8dbd1f009d212c0e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

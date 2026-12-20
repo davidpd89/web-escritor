@@ -4,33 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que quieren El cementerio de la tierra ajena, de Ricardo Pérez García, en 338 páginas. No encaja con quien busque un libro infantil, un cómic con dibujo o una guía práctica para consultar por temas.",
+      "texto": "El cementerio de la tierra ajena, de Ricardo Pérez García, pertenece a la narrativa contemporánea para adultos. El título relaciona un cementerio con la idea de una tierra ajena, dos elementos que delimitan su identidad temática dentro de una obra publicada por Editorial Letra r.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Editorial Letra R, en castellano y con 338 páginas. Es un ejemplar en papel para leer en casa o llevar en una bolsa amplia, sin versión en pantalla para leer en el móvil ni audiolibro para escucharlo.",
+      "texto": "El cementerio de la tierra ajena tiene una edición de 338 páginas en tapa blanda. Editorial Letra r publica este volumen de Ricardo Pérez García en castellano, con fecha de publicación de marzo de 2026.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Donde vaya la vaca blanca es el afín más claro porque también es de Ricardo Pérez García y comparte editorial en el catálogo. El cementerio de la tierra ajena se diferencia por el título, que apunta a un cementerio, y por sus 338 páginas en tapa blanda.",
+      "texto": "Donde vaya la vaca blanca, de Ricardo Pérez García, comparte con El cementerio de la tierra ajena la autoría y el uso de imágenes concretas en sus títulos. La diferencia está en esas referencias: Donde vaya la vaca blanca introduce un animal y una idea de desplazamiento, mientras El cementerio de la tierra ajena relaciona un espacio funerario con la pertenencia a una tierra.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -40,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48a3350bb4eae0cd",
-  "origen": "meta-web"
+  "fuente_hash": "26b5246ad1e37152",
+  "origen": "copilot-web"
 }

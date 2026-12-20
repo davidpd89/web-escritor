@@ -1,27 +1,45 @@
 {
   "id": "isbn-9791387995348",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El castillo en el cielo. ¡No puedes vivir apartado de la tierra! se sitúa en el ámbito del arte y la cultura gráfica. Su propuesta encaja con lectores interesados en estas disciplinas y se aparta de las preferencias de quienes buscan exclusivamente narrativa literaria convencional.",
+      "texto": "Alvaro Lopez Martin firma El castillo en el cielo. ¡No puedes vivir apartado de la tierra! para quien sigue ediciones de Diabolo Ediciones sobre cómic y novela gráfica. Su extensión de 288 páginas marca una lectura larga dentro de ese ámbito.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 288 páginas se presentan en una edición en tapa dura, con cubiertas rígidas que protegen el volumen durante su conservación. Es un formato pensado para mantener el ejemplar físico en una biblioteca personal, consultarlo en casa o entregarlo como regalo.",
+      "texto": "Diabolo Ediciones encuaderna en tapa dura las 288 páginas de El castillo en el cielo. ¡No puedes vivir apartado de la tierra! La edición en castellano de Alvaro Lopez Martin lleva fecha de 2026-05-28. Ningún otro formato acompaña a esa tapa dura.",
       "evidencias": [
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dragones y mazmorras. Su historia se acerca por tratar también una obra de cultura popular desde su historia. La diferencia está en el objeto: El castillo en el cielo frente a Dragones y mazmorras.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387995393"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f48c9255236724bb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "73dbea2681180a9a",
+  "origen": "meta-web"
 }

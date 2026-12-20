@@ -4,19 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos en un volumen breve de 111 páginas, firmado por María Elena Delgado Portalanza. Quien prefiera una novela larga y continuada encontrará aquí una extensión mucho más corta.",
+      "texto": "Historias que rumora el viento agrupa historias ligadas al viento, de María Elena Delgado Portalanza. El plural historias anticipa piezas breves y separadas, no una sola trama continua.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, un formato ligero para llevar y leer en ratos cortos. Sus 111 páginas hacen que el ejemplar resulte manejable también como regalo sin ocupar mucho espacio.",
+      "texto": "111 páginas en tapa blanda edita Lulu.com. Es el único formato registrado para Historias que rumora el viento.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuerpos de estaciones (Colección Voluta), de Jeannie Gabriela Baños Salazar, comparte el aire de piezas por estaciones con las historias del viento. María Elena Delgado Portalanza titula Historias que rumora el viento; aquella nombra cuerpos y estaciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789929724792"
       ]
     }
   ],

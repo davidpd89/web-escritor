@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Desarrollo personal que quieren un texto breve sobre carácter, propósito y legado; El Arte de Ser Yo: Decisiones que construyen carácter, propósito y legado, de Jonathan Sánchez, concentra ese foco en 119 páginas. No encaja con quien busca ficción o un manual técnico, porque su planteamiento pertenece a autoayuda.",
+      "texto": "Decisiones ligadas al carácter, el propósito y el legado articulan la propuesta de Jonathan Sánchez para lectores interesados en el crecimiento personal. Su extensión de 119 páginas permite una lectura contenida desde la fecha 2026-11-20.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 119 páginas de El Arte de Ser Yo: Decisiones que construyen carácter, propósito y legado se dejan subrayar y prestar como libro corto de consulta. En Kindle, el mismo contenido se lleva entero en el móvil y permite recuperar decisiones concretas sin cargar el volumen.",
+      "texto": "Kindle y Tapa blanda figuran entre los formatos disponibles de El Arte de Ser Yo: Decisiones que construyen carácter, propósito y legado. Athena Ediciones edita la versión física en castellano con 119 páginas.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "editorial",
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Haz que Suceda: Cómo superar la duda, tomar decisiones y construir la vida que deseas, de Lupita Lorenz, el enfoque aquí prioriza el legado y el carácter frente a la superación de la duda puntual. Con Diseño humano para tomar decisiones: Guía para elegir lo mejor para ti en el trabajo, el amor y la vida. (Saber-Ser), de Erin Claire Jones, coincide en el eje de elegir mejor sin apoyarse en un sistema tipológico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789808030921",
+        "isbn-9788411082082"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4ce798245f5fc7ee",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

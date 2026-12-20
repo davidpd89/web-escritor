@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los fantasmas de Pinochet (Novela gráfica), de Félix Vega Encina y Francisco Ortega, encaja con lectores de cómic y novela gráfica interesados en biografías y memorias. Sus 136 páginas lo hacen abordable para quien busca una lectura gráfica concentrada. No encaja con quien busque una novela sin imágenes ni un relato infantil.",
+      "texto": "Félix Vega Encina y Francisco Ortega firman Los fantasmas de Pinochet (Novela gráfica) en Planeta Cómic. Pinochet y los fantasmas del título sitúan la novela gráfica en un terreno histórico y político.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 136 páginas se llevan con facilidad y se leen cómodamente en papel. En Kindle, el mismo contenido se lleva entero en el móvil o en el lector. La elección depende de si se prefiere el álbum físico o la lectura digital.",
+      "texto": "Planeta Cómic publica Los fantasmas de Pinochet (Novela gráfica), de Félix Vega Encina y Francisco Ortega, en tapa blanda y en Kindle. El impreso suma 136 páginas en castellano, con fecha 2023-11-02 e ISBN 9789569994524. La decisión está entre leer la novela gráfica en papel o en Kindle.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Palestina (Novela gráfica), de Joe Sacco, comparte la etiqueta Novela gráfica con Los fantasmas de Pinochet (Novela gráfica). Gorazde (Novela gráfica), también de Joe Sacco, se diferencia por centrar el título en Gorazde frente a Pinochet.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410492783",
+        "isbn-9788411618458"
       ]
     }
   ],

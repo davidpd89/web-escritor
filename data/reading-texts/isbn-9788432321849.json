@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Powerpaola dibuja el amor en El amor dibujado por Powerpaola: 1 (UN ELEFANTE EN LA SALA), un cómic de 96 páginas. Quien prefiera solo texto o busque un álbum infantil no encontrará ese formato aquí.",
+      "texto": "Powerpaola dibuja el amor en El amor dibujado por Powerpaola: 1 (UN ELEFANTE EN LA SALA), dentro de la serie UN ELEFANTE EN LA SALA. El título lo identifica como el n.º 1, así que marca el arranque de esa numeración.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "96 páginas ilustradas en tapa blanda se hojean con comodidad y ocupan poco en una estantería. Siglo XXI de España Editores ofrece únicamente ese formato.",
+      "texto": "Siglo XXI de España Editores publica 96 páginas en tapa blanda. Ese es el único formato de los formatos disponibles para esta edición en castellano.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Beethoven: el manga: 0, de Jun Matsuura, también se presenta con numeración en el título, allí un 0. Powerpaola abre en cambio con el 1 de UN ELEFANTE EN LA SALA y pone el amor dibujado como asunto central.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416763443"
       ]
     }
   ],

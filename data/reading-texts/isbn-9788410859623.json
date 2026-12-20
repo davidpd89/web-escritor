@@ -1,30 +1,45 @@
 {
   "id": "isbn-9788410859623",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja o estudia derecho y quiere un análisis monográfico de Matrimonio y enriquecimiento injusto (Monografías), de Francisco Javier Panizo Calvo. Sus 500 páginas y su inclusión en derecho lo alejan de quien busca ficción o una introducción breve.",
+      "texto": "La relación jurídica entre matrimonio y enriquecimiento injusto es el objeto de Matrimonio y enriquecimiento injusto (Monografías). Francisco Javier Panizo Calvo presenta una obra especializada en el ámbito del derecho, centrada en la conexión entre una institución familiar y una figura de contenido patrimonial.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 500 páginas en edición de Aranzadi. Ese formato permite subrayar, llevarlo a clase o al despacho y consultarlo como manual de trabajo.",
+      "texto": "Matrimonio y enriquecimiento injusto (Monografías) se publica en tapa blanda, con una extensión de 500 páginas. Aranzadi presenta esta edición en castellano, con el ISBN 9788410859623 y fecha editorial del 28 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La armonización del Derecho privado europeo, en especial del Derecho de familia (Monografías Jurídicas) comparte con Matrimonio y enriquecimiento injusto (Monografías) el interés por cuestiones jurídicas relacionadas con la familia. Francisco Javier Jiménez Muñoz estudia la armonización del derecho privado europeo, mientras que Francisco Javier Panizo Calvo delimita su monografía a la relación entre matrimonio y enriquecimiento injusto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387913373"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "631e5046f98da867",
-  "origen": "meta-web"
+  "fuente_hash": "e4021ea2fd51fc96",
+  "origen": "copilot-web"
 }

@@ -1,26 +1,41 @@
 {
   "id": "isbn-9788467979015",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tecnicas para mejorar el dibujo de personajes se centra en corregir errores al dibujar, según anuncia su subtítulo. Quien busque una historia gráfica para leer, y no un manual de práctica, no encontrará aquí una trama.",
+      "texto": "Corregir errores al dibujar personajes es el trabajo que plantea Yasaiko Midorihana en Tecnicas para mejorar el dibujo de personajes: Soluciones para corregir errores (Manga). El enfoque es práctico y se limita al dibujo de personajes dentro del manga.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "160 páginas en tapa blanda permiten tenerlo abierto junto al papel mientras se practica. No figura una versión digital entre los formatos disponibles para ampliar las ilustraciones en pantalla.",
+      "texto": "160 páginas forman el manual de Norma Editorial en tapa blanda. Esa encuadernación es la única disponible para Tecnicas para mejorar el dibujo de personajes: Soluciones para corregir errores (Manga).",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Personajes femeninos atractivos: Tecnicas para dibujar manos expresivas: 1 (Como dibujar manga) se centra en manos expresivas, mientras que el libro de Yasaiko Midorihana trata errores en personajes. Tecnicas de dibujo manga 05: 5 (Como dibujar manga) comparte el planteamiento técnico, pero forma parte de una serie numerada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467967395",
+        "isbn-9788467948400"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de8f94f18d0ed327",
+  "fuente_hash": "fcc265fda5225afc",
   "origen": "meta-web"
 }

@@ -4,19 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores infantiles que se acercan al electromagnetismo con un texto informativo corto. Sus 32 páginas no encajan con quien busca ficción ni con quien necesita un manual avanzado.",
+      "texto": "Elizabeth R. C. Cregan propone Investigar el electromagnetismo (Science: Informational Text) en 32 páginas. Quien busca ciencia infantil sobre electromagnetismo tiene el tema en el propio título.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, útil para consultar en el aula y marcar páginas durante una actividad. El formato impreso de 32 páginas cabe sin dificultad entre cuadernos.",
+      "texto": "Investigar el electromagnetismo (Science: Informational Text), de Elizabeth R. C. Cregan, consta solo en tapa blanda. Teacher Created Materials lo edita con 32 páginas en castellano y fecha 2024-04-02, sin Kindle registrado.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Todo sobre la luz y el sonido (Science: Informational Text), de Connie Jankowski, comparte serie y cambia el electromagnetismo por luz y sonido. Isaac Newton y las leyes del universo (Science: Informational Text), de Jane Weir, se centra en una persona y sus leyes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798765960561",
+        "isbn-9798765960646"
       ]
     }
   ],

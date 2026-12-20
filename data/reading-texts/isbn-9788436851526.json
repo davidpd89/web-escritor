@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788436851526",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con personas emprendedoras que quieren una guía práctica sobre la gestión del fracaso. Lo firman Pedro-Juan Martín Castejón, Rafael Rabadán Anta y Rosa Vigueras Abellán; quien busque ficción o un tratado teórico de economía no encontrará aquí ese enfoque.",
+      "texto": "Personas emprendedoras interesadas en afrontar el revés empresarial encontrarán en este título de Pedro-Juan Martín Castejón, Rafael Rabadán Anta y Rosa Vigueras Abellán una guía práctica dentro de la colección Empresa y Gestión. El texto aborda la gestión del fracaso desde el ámbito de la economía y la empresa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -12,18 +12,40 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 168 páginas sirven para consultar y subrayar; en Kindle se lleva entero en el móvil y se consulta entre reuniones. La edición es de Ediciones Pirámide, en castellano.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Cómo gestionar el fracaso en proyectos emprendedores es el eje de esta obra de 168 páginas editada por Ediciones Pirámide. Su enfoque es aplicado, concebido explícitamente como una guía práctica enmarcada en Empresa y Gestión.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Dos opciones conviven para los 168 páginas de Gestión del fracaso: Guía práctica para personas emprendedoras (Empresa y Gestión): tapa blanda de Ediciones Pirámide, editada en castellano, y Kindle. Ambas permiten acceder al contenido completo en papel o en pantalla según el soporte habitual de lectura.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
         "editorial",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adicciones en el trabajo: Guía práctica. Alcohol, fármacos, drogas, juego y pantallas: prevenir, detectar y actuar en la empresa sin estigmatizar, de José Luis Efraín Zeballos, comparte el tono de guía práctica para el entorno empresarial con Gestión del fracaso: Guía práctica para personas emprendedoras, pero se centra en detectar y actuar ante sustancias o pantallas en la empresa en vez del revés emprendedor. Transformación digital en la empresa. Gestión y aplicación práctica, de María José Rivas, desplaza el interés hacia la implantación tecnológica corporativa.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399320756",
+        "isbn-9791388334405"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "35bc68483fd1a3ef",
-  "origen": "meta-web"
+  "fuente_hash": "661d43e527eb3603",
+  "origen": "gemini-web"
 }

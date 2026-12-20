@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La pequeña mariposa que sí pudo (Miau) encaja con lectores infantiles que disfrutan de historias breves protagonizadas por animales. Sus 48 páginas permiten plantear una lectura compartida en familia, frente a quienes buscan narraciones juveniles de mayor extensión.",
+      "texto": "Destinado al tramo infantil, La pequeña mariposa que sí pudo (Miau) lleva la firma de Ross Burach y se resuelve en 48 páginas. Su título remite a una mariposa protagonista dentro del sello Ediciones Jaguar.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 48 páginas en castellano y está destinada al público infantil. Las cubiertas rígidas aportan resistencia frente al manejo frecuente, tanto durante la lectura acompañada por adultos como cuando los niños consultan el ejemplar por su cuenta.",
+      "texto": "Encuadernación en tapa dura es la única opción listada para La pequeña mariposa que sí pudo (Miau), de Ross Burach, con sello Ediciones Jaguar y fecha de publicación 2026-11-02. Consta de 48 páginas en castellano bajo el ISBN 9791388030208, sin edición alternativa en tapa blanda, digital o audio. Su referencia editorial aparece como Tapa dura · Ediciones Jaguar dentro de Infantil y juvenil.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "sinopsis_editorial"
+        "isbn13",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Hay una gotera en la madriguera (Miau), de Cristina Oleby, comparte extensión breve y pertenencia al sello Miau, aunque cambia el foco animal y el conflicto. Frente a La muela de Manuela (Miau), de Gracia Iglesias, mantiene el tono de cuento corto infantil pero gira en torno a una mariposa en lugar de una dolencia cotidiana.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388030390",
+        "isbn-9791388030239"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2d546e55c43bc236",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

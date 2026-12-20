@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Raíces y alas encaja con quien busca biografías y memorias y desarrollo personal firmado por Laura Gallart Cladera; con 148 páginas permite una lectura corta centrada en experiencia vivida. No encaja con quien espera novela juvenil de aventuras o ensayo académico.",
+      "texto": "Raíces y alas reúne 148 páginas firmadas por Laura Gallart Cladera en Editorial Cuadranta. Combina biografías y memorias, desarrollo personal, narrativa contemporánea y novela juvenil en una entrega publicada el 2026-10-22.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "autores",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta edición circula en tapa blanda y edición, con 148 páginas de Editorial Cuadranta; el formato ligero facilita llevarlo y anotar. No hay aquí tapa dura, Kindle o audiolibro, así que la lectura es en papel.",
+      "texto": "Tapa blanda · Editorial Cuadranta es la única edición de Raíces y alas recogida en el catálogo, con 148 páginas en castellano y ISBN 9791388202995. Laura Gallart Cladera firma este volumen registrado con fecha de publicación 2026-10-22. No hay alternativas en tapa dura, Kindle ni audiolibro dentro de este inventario.",
       "evidencias": [
+        "edicion",
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "autores",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1 de 700. Mi historia, de Rocío Ortega López, figura junto a Raíces y alas en el catálogo con un enfoque centrado en el testimonio personal. El vacío no se llena (Sin límites), de Dani Marrero, plantea otro recorrido cercano en el catálogo sin compartir autoría con Laura Gallart Cladera.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418915772",
+        "isbn-9791388202933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b582de59bcbb75b8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de aventuras y ciencia ficción, con un pirata espacial en el título. Quien busque realismo contemporáneo encontrará aquí un planteamiento espacial, en 260 páginas.",
+      "texto": "Un pirata espacial protagoniza el planteamiento de Diario de un pirata espacial: La esquirla del vacío. Héctor Peña Manterola lo escribe en forma de diario, según anuncia el título, a lo largo de 260 páginas.",
       "evidencias": [
-        "categorias",
         "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Diario de un pirata espacial: La esquirla del vacío, de Héctor Peña Manterola, solo consta en tapa blanda de Titanium Editorial. Sus 260 páginas forman un volumen de mochila para lectura juvenil continuada, sin el peso de una novela muy extensa. No consta Kindle entre los formatos.",
+      "texto": "Titanium Editorial publicó el 2025-04-11 Diario de un pirata espacial: La esquirla del vacío, de Héctor Peña Manterola. El ejemplar en castellano reúne 260 páginas, lleva el ISBN 9788412967210 y va en tapa blanda. Kindle y audiolibro no figuran entre sus formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "editorial",
+        "idioma",
         "numero_paginas",
-        "categorias"
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estación Catorce: 25, de Albert Franquesa Valcárcel, sitúa su título en una estación numerada. Diario de un pirata espacial: La esquirla del vacío pone el acento en un pirata y en el vacío, no en una estación.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412682052"
       ]
     }
   ],

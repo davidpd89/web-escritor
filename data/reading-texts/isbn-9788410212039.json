@@ -4,19 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que buscan un libro breve de 90 páginas de Carolina Calleja Martínez. No encaja con quien quiera narrativa, novela o un texto en prosa extenso.",
+      "texto": "Batir las alas, de Carolina Calleja Martínez, es un poemario de 90 páginas en La Consentida Editorial. Quien busca poesía breve en castellano, con las alas como imagen del título, tiene extensión y editorial para decidir.",
       "evidencias": [
+        "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato ligero para sus 90 páginas y para relecturas en papel. No figura en Kindle entre los formatos disponibles.",
+      "texto": "Batir las alas, de Carolina Calleja Martínez, está solo en tapa blanda de La Consentida Editorial. El poemario en castellano suma 90 páginas, lleva ISBN 9788410212039 y fecha 2024-03-25. Sin Kindle registrado, la opción es ese impreso breve de poesía.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Yo he visto el mundo con mis ojos miopes (Poesía), de Ana Martínez Pérez, pone la mirada en el título frente a las alas de Batir las alas. A solas, de María Jesús Martínez Ramos, reduce el título a una situación de soledad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410212756",
+        "isbn-9788410907539"
       ]
     }
   ],

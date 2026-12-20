@@ -1,28 +1,50 @@
 {
   "id": "isbn-9788408287988",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara itinerarios por los Balcanes Occidentales y necesita rutas, mapas y consejos de expertos. No encaja con quien busca novela o ensayo narrativo, porque es una guía de Geoplaneta incluida en viajes.",
+      "texto": "Balcanes Occidentales es el ámbito geográfico de esta guía de Lonely Planet, destinada a quienes preparan recorridos por esa región. Peter Dragicevich, Mark Baker y los demás autores presentan rutas detalladas, mapas y consejos de expertos para organizar diferentes experiencias de viaje.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Balcanes Occidentales 2: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) reúne propuestas de itinerarios y orientación cartográfica. Su planteamiento se centra en la región de los Balcanes Occidentales y combina selección de experiencias con recomendaciones prácticas de especialistas.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 392 páginas. Ese formato facilita llevarlo en la mochila y abrir los mapas sobre la marcha, frente a una edición más pesada.",
+      "texto": "Las 392 páginas de Balcanes Occidentales 2: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) se presentan en tapa blanda. Geoplaneta publica esta guía en castellano, con fecha editorial de julio de 2024 y el ISBN 9788408287988.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Croacia 9: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) comparte con Balcanes Occidentales 2: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) el formato de itinerarios y mapas. Anja Mutic, Lucie Grace e Isabel Putinja participan en ambas guías; la primera se concentra en Croacia y la segunda abarca los Balcanes Occidentales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408265450"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "93cd3fa5455e963f",
-  "origen": "meta-web"
+  "fuente_hash": "0ed4027d9ee99d24",
+  "origen": "copilot-web"
 }

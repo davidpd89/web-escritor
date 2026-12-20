@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Gran Comedia El Pintor De Su Deshonra, de Pedro Calderón de la Barca, corresponde a lectores adultos interesados en el teatro y en los textos dramáticos. Sus 30 páginas hacen de esta edición una lectura breve. No está orientada a quien busca una novela extensa ni un tratado de técnicas artísticas, aunque el título haga referencia a un pintor.",
+      "texto": "La Gran Comedia El Pintor De Su Deshonra, de Pedro Calderón de la Barca, es una obra teatral presentada expresamente como comedia. El título vincula la figura de un pintor con la deshonra, dos elementos que definen el asunto anunciado de esta pieza dramática.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 30 páginas, La Gran Comedia El Pintor De Su Deshonra se presenta en tapa blanda. La edición de Legare Street Press ofrece un volumen físico breve, manejable para leer una obra teatral o consultar sus pasajes. Su reducida extensión también permite transportarlo sin el peso de una recopilación dramática de mayor tamaño.",
+      "texto": "Las 30 páginas de La Gran Comedia El Pintor De Su Deshonra corresponden a una edición en tapa blanda de Legare Street Press. El texto está publicado en castellano, lleva el ISBN 9781021218131 y tiene fecha editorial del 18 de julio de 2023.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion",
         "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Faetonte, de Pedro Calderón de la Barca, comparte con La Gran Comedia El Pintor De Su Deshonra su autoría teatral, aunque presenta una figura titular distinta. El Amor Mas Desgraciado, Cefalo Y Procris: Comedia Famosa, de Agustín Salazar Y Torres, ofrece una comparación más concreta por su identificación como comedia: anuncia un amor desgraciado, mientras que Pedro Calderón de la Barca sitúa la deshonra de un pintor en el centro del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788498164114",
+        "isbn-9781021292766"
       ]
     }
   ],

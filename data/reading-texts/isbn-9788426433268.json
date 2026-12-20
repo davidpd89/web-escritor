@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El esplendor en las sombras (Dreaming Spires 4), de Victoria Álvarez, encaja con quien disfruta del misterio con trasfondo romántico y narrativo. El título lo identifica como el n.º 4, así que quien prefiera empezar una serie desde el principio puede no querer entrar por aquí.",
+      "texto": "Victoria Álvarez vuelve a Dreaming Spires y el título lo identifica como el n.º 4 de esa serie. Lumen lo ubica entre misterio, narrativa contemporánea y romance, una mezcla que marca el tipo de lectura. Las 480 páginas piden contar con una novela larga.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Lumen es en tapa blanda y tiene 480 páginas, un volumen de novela para leer en casa y llevar en la bolsa. Como el título lo identifica como el n.º 4 de Dreaming Spires, quien siga la serie en orden necesitará tener a mano los volúmenes anteriores.",
+      "texto": "480 páginas y tapa blanda resumen la única presentación disponible de Lumen. El esplendor en las sombras (Dreaming Spires 4) (Narrativa) consta en castellano con fecha 2026-04-16. Su ISBN es 9788426433268.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Esqueletos Confidentes y otros relatos de misterio reúne relatos, mientras Victoria Álvarez presenta una novela de 480 páginas vinculada a Dreaming Spires. El candor del padre Brown (El libro de bolsillo - Literatura) aporta el contraste de G. K. Chesterton frente a una entrega seriada contemporánea.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781409232575",
+        "isbn-9791370092238"
       ]
     }
   ],

@@ -1,31 +1,40 @@
 {
   "id": "isbn-9788408227168",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estonia, Letonia y Lituania 4 (Guías de País Lonely Planet), de Ryan Ver Berkmoes, Anna Kaminski, Hugh McNaughtan, encaja con quien prepara una estancia en Estonia, Letonia y Lituania y necesita orientarse. Quien busque una novela no encontrará aquí ese tipo de lectura.",
+      "texto": "Estonia, Letonia y Lituania reunidos en una sola guía de Ryan Ver Berkmoes, Anna Kaminski y Hugh McNaughtan sitúan el destino antes que el formato de viaje. Las Guías de País Lonely Planet ordenan esa cobertura por países, útil para comparar los tres en un mismo recorrido.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estonia, Letonia y Lituania 4 (Guías de País Lonely Planet), de Ryan Ver Berkmoes, Anna Kaminski, Hugh McNaughtan, solo se ofrece en tapa blanda en la edición de Geoplaneta. Con 456 páginas, es una guía extensa para preparar la estancia y consultar sobre la marcha, con espacio para marcar rutas y lugares. Por su grosor, conviene llevarla en la mochila de día y reservarle un hueco en la maleta.",
+      "texto": "Geoplaneta publica esta cuarta edición con 456 páginas y encuadernación en tapa blanda. No consta otra encuadernación para este ISBN, así que la elección se reduce a ese volumen impreso en castellano.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Estonia, Letonia y Lituania 5: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet), esta entrega es la anterior, identificada con el 4 en el título. Alemania 7: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) mantiene la misma serie, pero concentra el contenido en un solo país.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408323266",
+        "isbn-9788408288367"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2ed3b9742a8931a",
+  "fuente_hash": "e622f606ec725c95",
   "origen": "meta-web"
 }

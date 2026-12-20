@@ -4,32 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en comprender el funcionamiento cerebral y reconsiderar sus hábitos de descanso. Su orientación divulgativa responde a inquietudes cotidianas más que a la búsqueda de formación especializada en neurociencia.",
+      "texto": "No hacer nada, mirado desde la ciencia del cerebro en reposo, es el asunto de Joseph Jebelli. El cerebro en reposo suma 296 páginas de Ediciones Paidós para quien busca ese cruce entre reposo y vida cotidiana que anuncia el subtítulo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El descanso mental constituye el asunto central del libro de Joseph Jebelli. Su planteamiento relaciona los conocimientos científicos sobre la inactividad cerebral con las posibilidades de mejorar el bienestar cotidiano.",
+      "texto": "Reposo cerebral y arte de no hacer nada se cruzan en el planteamiento de Joseph Jebelli. Ediciones Paidós lo coloca en Divulgación y lo fecha el 2026-09-16, con la mejora de la vida como promesa del subtítulo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 296 páginas y permite realizar anotaciones directamente sobre el papel. La versión Kindle resulta práctica para consultar pasajes mediante búsquedas digitales y ajustar el tamaño de letra durante la lectura.",
+      "texto": "El cerebro en reposo se lee en tapa blanda de Ediciones Paidós, con 296 páginas, o en Kindle. Joseph Jebelli mantiene en ambos formatos el mismo subtítulo sobre ciencia y arte de no hacer nada.",
       "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dormir para vivir: La ciencia del descanso en la era del cansancio pone el acento en dormir frente al cansancio. Joseph Jebelli, en cambio, se queda en el cerebro en reposo y en no hacer nada, sin convertir el sueño en centro del libro.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387534271"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "07b45ca2178d0cba",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

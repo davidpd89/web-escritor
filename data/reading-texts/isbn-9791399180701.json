@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El anillo de Boabdil, de Antonio de Rosa, combina la novela histórica con el misterio. Sus 356 páginas encajan con lectores que buscan una narración de ficción vinculada al pasado y con elementos de intriga. Por su planteamiento, no es una lectura orientada a quien prefiere estudios históricos documentales o novelas contemporáneas alejadas del misterio.",
+      "texto": "El anillo de Boabdil, de Antonio de Rosa, combina novela histórica y Misterio y thriller en su clasificación. Boabdil y el anillo del título dan el anclaje histórico y el objeto central que orientan la elección. Con 356 páginas, es una novela extensa frente a misterios históricos más breves.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,19 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Fanes publica El anillo de Boabdil en tapa blanda y castellano. Sus 356 páginas forman una novela de extensión media que puede leerse por sesiones y transportarse en formato físico. La encuadernación flexible facilita llevar el libro durante desplazamientos sin recurrir a un dispositivo electrónico.",
+      "texto": "El anillo de Boabdil, de Antonio de Rosa, se edita en Editorial Fanes en tapa blanda y en castellano. Son 356 páginas para una novela clasificada en Novela histórica y Misterio y thriller, así que el impreso es un volumen extenso. La fecha editorial es 2026-03-05.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "formatos_disponibles",
-        "idioma",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pintor de los muertos, de Antonio Puente Mayor, también pone un oficio y los muertos en el título. El anillo de Boabdil se diferencia por nombrar a Boabdil, referencia histórica concreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788491897026"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "688108bc7c19bd3d",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

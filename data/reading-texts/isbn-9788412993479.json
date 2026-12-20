@@ -1,27 +1,50 @@
 {
   "id": "isbn-9788412993479",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la fotografía artística, la memoria cultural y las representaciones visuales de futuros distópicos. Su planteamiento conceptual lo diferencia tanto de una novela apocalíptica como de un manual destinado a aprender técnicas fotográficas.",
+      "texto": "Pablo Genovés, autor antes de Dystopia y de Antropoceno, presenta fotografías inéditas sobre museos y bibliotecas. Después de los días (Proyectos de artista) se dirige a quien sigue el fotolibro y la memoria visual contemporánea.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Futuro y apocalipsis cultural se piensan como ensayo visual y arqueología del futuro. Naturaleza hibridada con residuos de cultura visual, bibelot, decoración kitsch y obra de arte componen ese paisaje sin espectadores.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 216 páginas dedicadas al proyecto fotográfico. La encuadernación rígida favorece la conservación del volumen como libro de artista y su consulta repetida, especialmente cuando interesa detenerse en las composiciones visuales y reconocer sus referencias a la historia del arte.",
+      "texto": "216 páginas en tapa dura dan forma al libro de artista de Pablo Genovés en Exit Publicaciones, dentro de Proyectos de artista. La serie fotográfica inédita sobre museos, bibliotecas y apocalipsis cultural se publica solo en ese formato.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "titulo",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte y poder en la coleccion de la casa de alba recorre más de 100 obras de palacios de Liria y de una colección privada europea. Pablo Genovés imagina, en fotografías, los restos de museos y bibliotecas tras un apocalipsis cultural.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399292626"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4db3df8368d56d26",
-  "origen": "chatgpt-web"
+  "fuente_hash": "17d3a5e00e6a81a8",
+  "origen": "meta-web"
 }

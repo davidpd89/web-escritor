@@ -1,30 +1,50 @@
 {
   "id": "isbn-9788496290891",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un texto breve de Viajes firmado por Juan Bautista Alberdi y ambientado en los mares del Sur. No encaja con quien espera una guía actual de destinos o una novela larga, porque consta de 46 páginas en edición de tapa blanda.",
+      "texto": "Juan Bautista Alberdi sitúa Tobías, o La cárcel a la vela en los mares del Sur, como producción americana. Sus 46 páginas lo dejan como una pieza breve dentro de la colección Viajes, con el número 12.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Una cárcel a la vela y los mares del Sur dan el escenario que anuncia el título completo. Tobías nombra al protagonista o eje de esa producción americana escrita en ese espacio marítimo.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda sus 46 páginas se leen de una sentada, se guardan sin peso en la mochila y aguantan el regalo ligero. Es el único formato listado, sin versión Kindle ni audiolibro para este título.",
+      "texto": "46 páginas bastan para Tobías, o La cárcel a la vela, de Juan Bautista Alberdi, en tapa blanda. Linkgua Ediciones lo sitúa como número 12 de Viajes, según el título completo. La fecha recogida es 2004-01-01 y no figuran Kindle ni tapa dura.",
       "evidencias": [
         "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "formato_edicion"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Alpujarra: 10 (Viajes) comparte colección Viajes y numeración cercana, el 10 frente al 12 de Tobías, o La cárcel a la vela. Pedro Antonio de Alarcón se orienta a La Alpujarra; Juan Bautista Alberdi, a los mares del Sur.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788498163889"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ff127a63ca80c4b",
+  "fuente_hash": "cdd02db7c701c294",
   "origen": "meta-web"
 }

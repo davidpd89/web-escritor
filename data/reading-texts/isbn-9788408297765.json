@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue romance contemporáneo y acepta una novela de 384 páginas. El título lo identifica como el n.º 2, así que quien prefiera empezar por el principio puede tenerlo en cuenta.",
+      "texto": "Susannah Nix presenta Citas y otras teorías: 2 como segunda entrega, según el número del título, dentro del romance. Quien ya leyó El código del amor: 1 sigue aquí la secuencia.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, práctica para manejar sus 384 páginas en el día a día y llevarla sin el peso de una encuadernación rígida. Si se guarda junto a El código del amor: 1, el conjunto queda en papel y con el mismo tipo de formato. A cambio, pedirá algo más de cuidado si se presta o se relee a menudo.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con El código del amor: 1, de Susannah Nix, porque comparten autoría y numeración en los títulos. Frente a 10 citas a ciegas (Ficción), de Ashley Elston, cambia la autoría y el punto de partida.",
+      "modulo": "que_formato_elegir",
+      "texto": "384 páginas en tapa blanda tiene Citas y otras teorías: 2, de Susannah Nix, en Editorial Planeta y en castellano. La edición se cita como Tapa blanda · Editorial Planeta, fechada el 2025-01-08, dentro del romance. No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "edicion",
+        "fecha_publicacion",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El código del amor: 1, de Susannah Nix, precede a Citas y otras teorías: 2 en la numeración de los títulos. Comparten autora y el terreno de amor y citas; se diferencian por el orden, 1 frente a 2, y por el foco, código frente a teorías.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408289838",
-        "isbn-9788408234401"
+        "isbn-9788408289838"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40561263e8c9ddbb",
+  "fuente_hash": "ab87d9eb62091f53",
   "origen": "meta-web"
 }

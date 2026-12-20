@@ -1,27 +1,41 @@
 {
   "id": "isbn-9791388377167",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a estudiantes y profesionales interesados en la biomecánica, la baropodometría clínica y el control postural. Su temática especializada encaja menos con lectores que buscan consejos generales sobre postura corporal sin profundizar en sus fundamentos técnicos.",
+      "texto": "Fernando Ares aborda la baropodometría clínica desde una biomecánica integrada del control postural. Es un texto técnico de 358 páginas sobre bases clínicas, no una guía general de salud.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 358 páginas que pueden consultarse sobre una mesa de estudio y anotarse durante la formación. Kindle facilita localizar terminología biomecánica mediante búsquedas y consultar pasajes concretos sin transportar el volumen físico.",
+      "texto": "Aula Magna Proyecto Clave Mcgraw Hill publica Baropodometría clínica en tapa blanda y en Kindle. La edición impresa tiene 358 páginas.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatomía humana I: Morfología general y Miembros superior e inferior, de Cristina Verástegui Escolano y José Fernández Vivero, trata la anatomía de los miembros. Baropodometría clínica, de Fernando Ares, se centra en el control postural y la biomecánica integrada.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388377143"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3b44039d98fab50",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ffb2140fb80d97cc",
+  "origen": "meta-web"
 }

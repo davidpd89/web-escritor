@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fred Uhlman firma una novela histórica de 128 páginas. Quien busque una saga larga o una trama extensa encontrará aquí una lectura breve.",
+      "texto": "Fred Uhlman firma Reencuentro, una novela histórica breve de 128 páginas. Austral Editorial la incluye en Singular Contemporánea y la publica en castellano. Esa extensión la separa de las novelas históricas de varios cientos de páginas.",
       "evidencias": [
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "128 páginas en tapa dura de Austral Editorial, en castellano, forman el único formato disponible de Reencuentro (Singular Contemporánea). Sin Kindle para llevarlo en el móvil ni audiolibro para escucharlo, el ejemplar en papel es la vía para leerlo, prestarlo o regalarlo. Su extensión de 128 páginas lo deja como volumen corto en la estantería, frente a una novela histórica extensa en varios tomos.",
+      "texto": "128 páginas en tapa dura componen Reencuentro de Fred Uhlman en Austral Editorial. Forma parte de Singular Contemporánea y está en castellano. No aparece en tapa blanda, Kindle o audiolibro.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Chamán (Trilogía de la familia Cole 2) (Best Seller), de Noah Gordon, forma parte de una trilogía familiar, mientras Reencuentro se presenta como volumen de Singular Contemporánea. El botín, de Tania James, ofrece otro título breve sin la identificación de colección que lleva Fred Uhlman.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466394970",
+        "isbn-9788410340268"
       ]
     }
   ],

@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Colegio mayor (Éxitos), de Lucía Taboada, encaja con quien busca narrativa contemporánea centrada en vida universitaria. No encaja con quien quiere ensayo, biografía o relato fantástico.",
+      "texto": "Colegio mayor (Éxitos) coloca el colegio mayor en el centro del título de Lucía Taboada, dentro de narrativa contemporánea. Quien busque una novela en castellano ambientada en ese espacio de convivencia estudiantil tiene 264 páginas. La marca Éxitos acompaña al título en esta edición.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Colegio mayor (Éxitos), de Lucía Taboada, en Tapa blanda mantiene las 264 páginas de Plaza & Janés para subrayar y prestar. En Kindle lleva las 264 páginas en el móvil y permite buscar nombres y pasajes. En Audiolibro avanza sin tener el texto delante y sirve para trayectos.",
+      "texto": "264 páginas en tapa blanda forman el impreso de Plaza & Janés, en castellano y con fecha editorial 2026-10-08. Colegio mayor (Éxitos) también puede leerse en Kindle o escucharse en audiolibro. Es la única ficha de este grupo con esas tres vías recogidas para Lucía Taboada.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "editorial",
         "formatos_disponibles",
-        "formato_edicion"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ansiosos anónimos (Éxitos), de Eva Quevedo, comparte la marca Éxitos y pone la ansiedad y el anonimato en el título. Colegio mayor (Éxitos), de Lucía Taboada, pone en cambio un lugar de convivencia como referencia principal. Una se anuncia desde un estado compartido y la otra desde el espacio donde transcurre la vida en común.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788401035982"
       ]
     }
   ],

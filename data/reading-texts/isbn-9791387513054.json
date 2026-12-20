@@ -1,27 +1,55 @@
 {
   "id": "isbn-9791387513054",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a responsables de equipos, directivos y lectores interesados en comprender las presiones contrapuestas que afectan a las empresas. Su perspectiva sistémica del liderazgo responde a cuestiones de gestión organizativa, más que a las necesidades de quien busca formación especializada en fiscalidad o contabilidad.",
+      "texto": "Robert E. Siegel plantea El líder sistémico: Domina las presiones cruzadas que determinan el éxito o el fracaso de las empresas de hoy (Liderazgo y gestión) para quienes gestionan organizaciones sometidas a demandas simultáneas. El enfoque cruza gestión empresarial y autoayuda según la catalogación editorial.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Presiones cruzadas en la toma de decisiones corporativas articulan este volumen de Conecta, orientado a explicar qué inclina a una empresa hacia el éxito o el fracaso. Su marco se sitúa en economía y gestión de equipos más que en un caso de estudio de una sola marca.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 280 páginas sobre liderazgo y gestión empresarial. El formato físico permite señalar pasajes sobre las presiones organizativas, incorporar anotaciones propias y recuperar conceptos durante la preparación de reuniones de trabajo.",
+      "texto": "Conecta ofrece El líder sistémico: Domina las presiones cruzadas que determinan el éxito o el fracaso de las empresas de hoy (Liderazgo y gestión) únicamente en tapa blanda, con 280 páginas en castellano. La ficha registra su publicación el 11 de junio de 2026 sin edición electrónica ni sonora.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El líder estoico: Lecciones de sabiduría para triunfar en los negocios y en la vida (Liderazgo y gestión), de John Sellars y Justin Stead, comparte el terreno de la gestión, pero el libro de Robert E. Siegel pone el acento en las presiones cruzadas dentro de la empresa. Con Tu emprendedor interior: Cómo empezar, escalar y vender tu negocio (Liderazgo y gestión), de Grant Sabatier, se diferencia por centrarse en la dinámica sistémica de organizaciones ya operativas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387513238",
+        "isbn-9791387513245"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e006dcaae7f0809",
-  "origen": "chatgpt-web"
+  "fuente_hash": "08525d8fb4504546",
+  "origen": "gemini-web"
 }

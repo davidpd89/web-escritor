@@ -1,44 +1,49 @@
 {
   "id": "isbn-9791388158759",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Manuel corona, de Mónica García Martínez, una aproximación corta de 100 páginas a una figura musical desde arte y diseño. No encaja con quien espera una biografía novelada extensa, porque la propuesta es sintética y centrada en el perfil artístico.",
+      "texto": "Manuel corona da nombre a este volumen de Mónica García Martínez, clasificado en arte y diseño. La edición en castellano tiene 100 páginas. El interés se concentra en la figura que anuncia el título, no en un lugar como ocurre en otros títulos de la autora.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Manuel corona presenta sus 100 páginas en un volumen ligero que se hojea bien y sirve para consulta rápida. Al contar solo con tapa blanda en formatos disponibles, no existe versión Kindle ni audiolibro.",
+      "texto": "Manuel corona, de Mónica García Martínez, sale en tapa blanda en Ceiba World Music, en castellano. Son 100 páginas clasificadas en arte y diseño, con publicación editorial el 6 de diciembre de 2026. Kindle y audiolibro quedan fuera de los formatos disponibles para este volumen centrado en Manuel corona.",
       "evidencias": [
         "titulo",
+        "autores",
+        "edicion",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
+        "categorias",
+        "fecha_publicacion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con Carlos Gardel - la voz del tango, de Mónica García Martínez y con Sindo Garay, de Mónica García Martínez, en autora y mirada desde arte y diseño sobre músicos, pero Manuel corona se centra en Manuel Corona. Respecto a El parque y el palacio del Capricho, de Mónica García Martínez, comparte autora y se distingue por tratar música frente a patrimonio.",
+      "texto": "Carlos Gardel - la voz del tango, de Mónica García Martínez, comparte autora y un protagonista nombrado. Manuel corona cambia el foco a otra figura, sin la referencia al tango del título afín.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388158872",
-        "isbn-9791388158810",
-        "isbn-9791388158780"
+        "isbn-9791388158872"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bcb495ae54827657",
+  "fuente_hash": "eea928f38c3e661c",
   "origen": "meta-web"
 }

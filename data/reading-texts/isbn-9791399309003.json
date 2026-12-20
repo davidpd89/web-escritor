@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer una novela contemporánea en castellano de Macarena Domaica Goñi con desarrollo de personajes en el presente. No encaja con quien busque un ensayo o un relato breve, porque se trata de una narración larga de 322 páginas.",
+      "texto": "Macarena Domaica Goñi sitúa La visión de Eda en la narrativa contemporánea con una extensión de 322 páginas. Conviene a quienes buscan una novela de recorrido largo con sello de Ediciones Passer.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 322 páginas dan para una lectura de sofá y para conservar la edición de Ediciones Passer. En Kindle se lleva completa en el móvil y permite ajustar letra y búsquedas sin cargar peso.",
+      "texto": "Ediciones Passer ofrece La visión de Eda en tapa blanda y en Kindle. El ejemplar en rústica reúne 322 páginas fechadas el 11 de noviembre de 2026, frente a la opción electrónica sin encuadernación.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Beatus Iberus se acerca a La visión de Eda por su inscripción en la narrativa contemporánea, mientras que el catálogo vincula al primero con el recorrido en bicicleta por el Ebro a los setenta años. En el volumen de Macarena Domaica Goñi, la edición de 322 páginas de Ediciones Passer centra la ficha en su propia perspectiva.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399308334"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2330506a34069d09",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

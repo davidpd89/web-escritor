@@ -1,30 +1,45 @@
 {
   "id": "isbn-9788495094933",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gueshe Tamding Gyatso firma Joyas del budismo., centrado en el budismo dentro de religión y espiritualidad. Quien busque espiritualidad cristiana o una novela encontrará otro camino.",
+      "texto": "Gueshe Tamding Gyatso presenta Joyas del budismo. en 214 páginas, entre filosofía, ensayo y religión y espiritualidad. El budismo es el eje explícito y la palabra joyas sugiere una selección de enseñanzas, no una historia del budismo. Su extensión intermedia lo sitúa como lectura de estudio en castellano con Ediciones Amara.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Gueshe Tamding Gyatso reúne Joyas del budismo. en 214 páginas de Ediciones Amara. La tapa blanda permite subrayar y volver a pasajes concretos con marcadores; Kindle facilita consultarlo en momentos breves sin llevar el volumen.",
+      "texto": "Joyas del budismo., de Gueshe Tamding Gyatso, está con Ediciones Amara en tapa blanda, con 214 páginas, y también en Kindle. El impreso en castellano y la edición digital son las dos opciones recogidas. No figura tapa dura ni audiolibro para este título.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "formatos_disponibles"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apariencia y vacuidad: 09 (Biblioteca de Sabiduría y Compasión), de Dalai Lama y Thubten Chodron, acota el tema a apariencia y vacuidad. Huellas en el polvo: La vida del Buda según las fuentes más antíguas.: 2 (Tradición Theravada), de Shravasti Dhammika, se orienta a la vida del Buda.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788495094995",
+        "isbn-9791399108217"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "889ce9554d12552c",
+  "fuente_hash": "6f917bfaec6b2440",
   "origen": "meta-web"
 }

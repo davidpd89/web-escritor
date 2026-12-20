@@ -1,29 +1,44 @@
 {
   "id": "isbn-9791387667788",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue Soy consciencia (TESTIMONIOS Y VIVENCIAS), de Ignacio Rabadán España, y busca testimonios y vivencias dentro de religión y espiritualidad. No encaja con quien busque novela o un manual técnico, porque el libro se presenta con 200 páginas centrado en ese ámbito.",
+      "texto": "Ignacio Rabadán España presenta Soy consciencia dentro de TESTIMONIOS Y VIVENCIAS, con la consciencia como eje declarado. Luciérnaga CAS lo incluye en religión y espiritualidad y el volumen suma 200 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 200 páginas se leen como libro de sobremesa y de anotaciones de Soy consciencia (TESTIMONIOS Y VIVENCIAS). En Kindle, el mismo texto viaja entero en el móvil para consulta breve.",
+      "texto": "Soy consciencia (TESTIMONIOS Y VIVENCIAS) se publica en tapa blanda con 200 páginas en Luciérnaga CAS. Ignacio Rabadán España también consta en Kindle en castellano. La elección es entre ese impreso testimonial y la edición digital, sin tapa dura registrada.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amo ergo sum: Mi visión del mundo: el sentido de la vida, los estados expandidos de la consciencia y el contacto con lo trascendente (Ensayo) reflexiona sobre la consciencia desde una visión del mundo, mientras Soy consciencia se presenta como testimonios y vivencias. Coinciden en lo trascendente como horizonte, con forma ensayística en un caso y testimonial en el otro.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388182365"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "711b8f2e84aa3a6a",
+  "fuente_hash": "2bfd82499f7e9485",
   "origen": "meta-web"
 }

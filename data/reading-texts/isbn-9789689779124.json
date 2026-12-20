@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Terror que buscan relatos breves y variados, con trece historias en 204 páginas. No encaja con quien quiere una novela larga de un solo arco, porque Cuerpos Fugitivos: Trece Relatos de Terror de Javier Sainz Luna está planteado como antología.",
+      "texto": "Javier Sainz Luna reúne trece piezas de terror bajo el título Cuerpos Fugitivos, pensado para leer relatos separados en vez de una trama única. La editorial lo sitúa también entre fantasía y ciencia ficción, con una extensión total de 204 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El volumen de 204 páginas circula en Tapa blanda y en Kindle, los dos valores de los formatos disponibles. Cuerpos Fugitivos: Trece Relatos de Terror es de Javier Sainz Luna; la tapa blanda sostiene la relectura de cuentos y el Kindle deja leer un relato por noche sin peso.",
+      "texto": "Kindle y tapa blanda son las dos vías para leer los trece relatos de Javier Sainz Luna. El ejemplar impreso suma 204 páginas.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de H. P. Lovecraft reúne cuentos de un solo autor clásico del terror. Cuerpos Fugitivos: Trece Relatos de Terror hace lo mismo en estructura con Javier Sainz Luna, pero anuncia trece piezas en el propio título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445020616"
       ]
     }
   ],

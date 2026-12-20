@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las ascuas, de Teresa Gassó Bris, encaja con quien busca una historia romántica breve y en castellano. Quien prefiera tramas largas o géneros alejados del romance encontrará aquí una lectura más corta y centrada en lo sentimental.",
+      "texto": "Teresa Gassó Bris firma Las ascuas, narrativa contemporánea de 152 páginas. Quien busca una novela corta de esa línea tiene aquí una extensión reducida.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "idioma",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, así que la elección es esa edición de 152 páginas. Ese tamaño la hace fácil de llevar y de terminar en pocas sesiones, y también cómoda para regalar sin complicaciones de formato.",
+      "texto": "Editorial Cuadranta asigna el ISBN 9791388202605 a Las ascuas, con fecha del 21 de abril de 2026. Consta en tapa blanda y en castellano, con 152 páginas. Kindle y audiolibro quedan fuera para Teresa Gassó Bris.",
       "evidencias": [
+        "editorial",
+        "isbn13",
+        "titulo",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor sempiterno, de Belén Mezcua, anuncia el amor ya en el título, frente a la imagen de Las ascuas. Cartas a Marlena. De niebla y luz, de Alexandra Bertran Rabat, se presenta como cartas a Marlena.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388391118",
+        "isbn-9791388202865"
       ]
     }
   ],

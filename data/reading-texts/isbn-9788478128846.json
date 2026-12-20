@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una guía verde de Madrid para consultar, no una novela. No encaja con quien busca ficción o un libro infantil de curiosidades, porque es una guía editada por Ayuntamiento de Madrid.",
+      "texto": "Madrid en clave verde es el objeto de Guía verde de madrid/green guide OF Madrid. Francisco Muñoz García, Nuria Bautista Carrascosa, Raquel Bravo Rubio y Julián Briz Escribano firman junto al Área de Gobierno de Urbanismo, Medio Ambiente, Movilidad. Ayuntamiento de Madrid.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda Madrid desde el enfoque verde que anuncia su título, Guía verde de madrid/green guide OF Madrid. Lo firman Área de Gobierno de Urbanismo, Medio Ambiente, Movilidad. Ayuntamiento de Madrid y otros autores, con un planteamiento de guía de referencia.",
+      "texto": "Urbanismo, Medio Ambiente y Movilidad aparecen en la autoría institucional del Ayuntamiento de Madrid. El título bilingüe Guía verde de madrid/green guide OF Madrid enmarca esa mirada sobre Madrid.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, formato práctico para consultar y llevar encima. Sus 180 páginas quedan en un volumen manejable de Ayuntamiento de Madrid para revisarlo antes o durante una salida.",
+      "texto": "180 páginas en tapa blanda edita Ayuntamiento de Madrid. No hay Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guía de urbanismo, arquitectura y cambio climático en Navarra comparte forma de guía territorial y atención al urbanismo. Gorka Aranbarri Zubizarreta se centra en Navarra y cambio climático, frente a la guía verde de Madrid del Ayuntamiento de Madrid.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423537624"
       ]
     }
   ],

@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gente a cenar: 362 encaja con lectores que disfrutan del humor en textos de extensión contenida. Sus 168 páginas ofrecen una alternativa a las novelas largas para quienes prefieren el formato del relato.",
+      "texto": "Nora Ephron reúne Gente a cenar: 362 en 168 páginas de Libros del Asteroide. La cena del título marca el asunto y la extensión breve permite leerlo por piezas sin comprometerse con un volumen largo. El 362 del título ayuda a distinguir esta entrega dentro del catálogo de Libros del Asteroide.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 168 páginas en castellano. Su extensión reducida facilita llevar el libro durante los desplazamientos cotidianos o dedicarle sesiones breves de lectura.",
+      "texto": "Libros del Asteroide edita a Nora Ephron en tapa blanda, en castellano, con Gente a cenar: 362. Son 168 páginas y la fecha de publicación es 2026-03-16. No consta Kindle, audiolibro ni tapa dura, por lo que esa cena se lee en el impreso blando.",
       "evidencias": [
+        "editorial",
+        "autores",
         "formatos_disponibles",
+        "idioma",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Barbarismos: 200 (Voces / Literatura), de Andrés Neuman, comparte la brevedad numerada, aunque su título lo identifica con el 200. Breve diario, comentado, de un imbécil, de Carlos Marchena González, adopta forma de diario frente a la cena de Nora Ephron.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788483932001",
+        "isbn-9791388391279"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a74bee742dd9b1ee",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

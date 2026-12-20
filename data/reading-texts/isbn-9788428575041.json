@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788428575041",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca religión y espiritualidad centrada en la Eucaristía y la misa, en 330 páginas de Joël Guibert, encaja aquí. Quien no busca lectura religiosa o prefiere un texto breve de oración no.",
+      "texto": "Joël Guibert centra La Eucaristía: Cómo acrecentar nuestro fervor en la misa (Caminos XL) en el fervor durante la misa. Editorial San Pablo lo incluye en Religión y espiritualidad.",
       "evidencias": [
-        "categorias",
+        "autores",
         "titulo",
-        "numero_paginas",
-        "autores"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "330 páginas en tapa blanda sirven para lectura pausada en casa y consulta repetida. La Eucaristía: Cómo acrecentar nuestro fervor en la misa (Caminos XL) consta solo en tapa blanda.",
+      "texto": "330 páginas en Tapa blanda reúne Editorial San Pablo para este título de Caminos XL. La salida en castellano se fecha el 15 de febrero de 2026. No se lista una segunda presentación.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conecta contigo para encontrarte con Él: Ora, interioriza y actúa (Materiales litúrgico-pastorales) comparte el ámbito religioso con La Eucaristía: Cómo acrecentar nuestro fervor en la misa (Caminos XL). El sufrimiento: la luz dormida: Cómo hacer del dolor un camino de crecimiento personal (CAMINOS XL) coincide en Caminos XL y cambia la misa por el dolor.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788428574471",
+        "isbn-9788428576017"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16bbe9bfe0cede73",
+  "fuente_hash": "287df3c76efba7fe",
   "origen": "meta-web"
 }

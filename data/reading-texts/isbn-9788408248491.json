@@ -1,32 +1,43 @@
 {
   "id": "isbn-9788408248491",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara un viaje en coche por España y Portugal y busca rutas, experiencias y consejos de expertos. No encaja con quien busca una novela ni una guía de un solo país, porque cubre dos destinos en un mismo volumen.",
+      "texto": "España y Portugal son el territorio de En ruta por España y Portugal 2 (Guías En ruta Lonely Planet). Gregor Clark, Regis St.Louis, Duncan Garwood, Anthony Ham y John Noble firman esta guía de viajes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Geoplaneta, publicada el 27 de abril de 2022. Con 416 páginas y cinco autores, es un volumen para llevar en la mochila o en el coche y consultar las rutas durante el viaje por España y Portugal. Quien prefiera leer en el móvil o escuchar el contenido tendrá que buscar otra edición, porque aquí no hay Kindle ni audiolibro.",
+      "texto": "Geoplaneta reunió 416 páginas en tapa blanda para la presentación fechada el 2022-04-27. Lleva el ISBN 9788408248491, está en castellano y no añade Kindle ni audiolibro a los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "autores",
-        "titulo"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las mejores rutas en coche y cámper por Italia 1 comparte a Duncan Garwood y Gregor Clark y el planteamiento de rutas por carretera. Aquí el recorrido se centra en España y Portugal, mientras aquel título se centra en Italia y menciona coche y cámper.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408223634"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e770fbbc0832ddb",
+  "fuente_hash": "935a6e0ff11170b7",
   "origen": "meta-web"
 }

@@ -4,33 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de las sagas familiares donde las relaciones personales evolucionan junto a los acontecimientos políticos. La presencia de conflictos sociales, opresión y violencia lo aleja de quienes buscan una historia romántica centrada exclusivamente en la pareja.",
+      "texto": "Adultos es la edad recomendada para seguir a Clara del Valle y a Esteban Trueba dentro de su familia. Su historia cruza varias generaciones marcadas por el amor, el poder y la convulsión política.",
       "evidencias": [
         "edad_recomendada",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una saga familiar de varias generaciones en la que conviven el realismo mágico y la transformación política de la sociedad. Los fenómenos sobrenaturales forman parte de la vida doméstica, mientras las diferencias sociales y el ejercicio del poder condicionan las relaciones entre los personajes.",
+      "texto": "Realismo mágico, saga familiar y novela histórica se cruzan en la gran casa de la esquina. Clara del Valle se comunica con los espíritus mientras Esteban Trueba ejerce como terrateniente autoritario.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura con sobrecubierta ofrece una presentación física de 560 páginas apropiada para conservar o regalar. Kindle evita transportar un volumen de esa extensión y facilita continuar la lectura durante los desplazamientos. El audiolibro permite seguir la historia familiar mediante sesiones de escucha.",
+      "texto": "La casa de los espíritus, de Isabel Allende, alcanza 560 páginas en tapa dura con sobrecubierta en Plaza & Janés. Con fecha 2026-11-03 y edad recomendada Adultos, suma Kindle y audiolibro al impreso en castellano.",
       "evidencias": [
-        "edicion",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "edad_recomendada",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hija de la fortuna (Best Seller | Ficción), de Isabel Allende, comparte autora con La casa de los espíritus. Aquí el centro es la familia Trueba, con Clara del Valle y Esteban Trueba, frente al título centrado en una hija.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466360685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6856856e62644c77",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

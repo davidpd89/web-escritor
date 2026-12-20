@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de divulgación científica interesados en los números primos y en un problema matemático abierto. No encaja con quien busque una introducción breve, porque llega a 544 páginas.",
+      "texto": "Un problema matemático abierto sobre números primos articula La música de los números primos: El enigma de un problema matemático abierto: 143. Marcus Du Sautoy lo desarrolla como divulgación científica en Editorial Acantilado.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La música de los números primos: El enigma de un problema matemático abierto: 143, de Marcus Du Sautoy, consta solo en tapa blanda. Con 544 páginas es libro de mesa y lectura pausada: la cubierta flexible ayuda a abrirlo y anotar, pero el volumen no cabe como lectura de bolsillo. Quien lo quiera para estudiar divulgación científica deberá reservarle sitio fijo en estantería o escritorio.",
+      "texto": "544 páginas alcanza esta edición de Editorial Acantilado en tapa blanda. Es el formato disponible para el libro de Marcus Du Sautoy.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Armas, gérmenes y acero: Breve historia de la humanidad en los últimos trece mil años abarca trece mil años, mientras Marcus Du Sautoy se concentra en los números primos. Antropología del cerebro: Conciencia, cultura y libre albedrío (Ensayo) cambia las matemáticas por conciencia, cultura y libre albedrío.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388054129",
+        "isbn-9791388387692"
       ]
     }
   ],

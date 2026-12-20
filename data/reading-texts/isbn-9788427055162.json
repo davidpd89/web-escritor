@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La tiranía de la mentira: Desinformación, censura y caos (Actualidad), de Cristina Martín Jiménez, encaja con quien lee ensayo y sigue temas de poder y política. Sus 384 páginas dan espacio para desarrollar el tema con calma. No encaja con quien busca ficción o un texto breve de consulta rápida.",
+      "texto": "La desinformación, la censura y el caos constituyen los ejes de La tiranía de la mentira, de Cristina Martín Jiménez. Es un ensayo de política y actualidad centrado en estas cuestiones y su relación con el poder, con una extensión de 384 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda. Ese formato hace más manejables sus 384 páginas para la lectura continuada. También resulta cómodo para marcar pasajes y volver a ellos durante la lectura.",
+      "texto": "Booket publica La tiranía de la mentira en formato de bolsillo, con encuadernación de tapa blanda y 384 páginas. Esta edición en castellano de la obra de Cristina Martín Jiménez pertenece a la línea Actualidad y tiene fecha de publicación del 20 de mayo de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los magos de la oscuridad: Los nuevos señores del poder: inteligencia artificial y tecnocésares (NO FICCIÓN) comparte con La tiranía de la mentira el interés por las relaciones de poder. Ambos están firmados por Cristina Martín Jiménez, pero el primero identifica la inteligencia artificial y los tecnocésares como su asunto central, mientras que el segundo se concentra en la desinformación y la censura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c8ee32d71e39cb26",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

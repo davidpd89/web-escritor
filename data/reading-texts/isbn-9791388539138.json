@@ -1,28 +1,42 @@
 {
   "id": "isbn-9791388539138",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la modelización matemática de fenómenos marítimos. Su enfoque basado en ecuaciones y simulación se aleja de una lectura general sobre catástrofes naturales sin componente matemático.",
+      "texto": "Rafael Jiménez Guerra aborda Ecuaciones de aguas someras: aproximación a la simulación de un tsunami. El tema exige base matemática y se orienta a formación técnica sobre simulación de tsunamis.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 138 páginas y permite trabajar directamente sobre el papel. Su extensión facilita alternar la lectura con anotaciones y consultas relacionadas con las ecuaciones.",
+      "texto": "Editorial Edita publica el libro de Rafael Jiménez Guerra solo en tapa blanda. Las ecuaciones de aguas someras se desarrollan en 138 páginas impresas.",
       "evidencias": [
+        "editorial",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Procesos fisicoquímicos de depuración de aguas: Teoría, práctica y problemas resueltos, de Rafael Marín Galvín, comparte aguas y autor de nombre Rafael. Su objeto es depurar aguas, mientras que Rafael Jiménez Guerra simula un tsunami con ecuaciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788490525760"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "374a7ebfbfa6c56e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d2a6cdc7f7ddbe4d",
+  "origen": "meta-web"
 }

@@ -1,28 +1,45 @@
 {
   "id": "isbn-9791387752507",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de resolver enigmas de tema criminal en ratos sueltos, sin seguir una novela. No encaja con quien busque una historia larga o casos con desarrollo de personajes, porque el libro propone enigmas breves para matar el rato.",
+      "texto": "Enigmas criminales para matar el rato (XL) (Cuadrados XL) se centra en resolver enigmas de temática criminal como actividad de entretenimiento. Pedro Avilés firma una propuesta de ocio basada en el misterio, presentada dentro de Cuadrados XL y orientada a quienes disfrutan planteándose problemas de este tipo.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 144 páginas fáciles de llevar y de usar con lápiz. El formato XL facilita la lectura de los enunciados y la escritura de las respuestas en sesiones cortas.",
+      "texto": "Enigmas criminales para matar el rato (XL) (Cuadrados XL) tiene 144 páginas en tapa blanda. Editorial Alma publica esta edición de Pedro Avilés en castellano, con fecha de junio de 2026 y presentación identificada como XL dentro de Cuadrados XL.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crimoku: 85 nuevos enigmas de lógica y misterio comparte con Enigmas criminales para matar el rato (XL) (Cuadrados XL) el planteamiento de resolver enigmas relacionados con el misterio. Javier Asensi anuncia una selección de 85 problemas de lógica, mientras Pedro Avilés centra su propuesta en enigmas criminales y la presenta dentro de Cuadrados XL.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409923991"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "971c2589d5492d48",
-  "origen": "meta-web"
+  "fuente_hash": "86ed6fa5ac218b73",
+  "origen": "copilot-web"
 }

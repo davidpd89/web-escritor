@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un martes más tranquilo: 9 maneras de aplacar el caos y darse tiempo para lo que sí importa / Tranquility by Tuesday: 9 Ways to Calm the Chaos and ... / 9 Ways to Calm the Chaos and Make Time, de Laura Vanderkam, encaja con quien sienta caos en la semana y quiera darse tiempo para lo que sí importa. No encaja con quien busque ficción, porque propone 9 maneras de aplacar el caos.",
+      "texto": "Las nueve maneras de aplacar el caos que propone Laura Vanderkam sitúan la gestión del tiempo en el centro de esta obra. Un martes más tranquilo: 9 maneras de aplacar el caos y darse tiempo para lo que sí importa / Tranquility by Tuesday: 9 Ways to Calm the Chaos and ... / 9 Ways to Calm the Chaos and Make Time se ocupa de cómo reservar tiempo para lo importante dentro de las exigencias cotidianas.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 224 páginas sirven para leerlo por partes y aplicar las 9 maneras con calma. En Kindle se lleva entero en el móvil para consultarlo entre tareas, y en audiolibro se escucha mientras se camina o se conduce.",
+      "texto": "El ISBN 9786073827355 corresponde al volumen de Alfaguara publicado el 20 de junio de 2023, con 224 páginas y encuadernación en tapa blanda. Kindle ofrece la modalidad de lectura electrónica y el audiolibro permite escuchar el contenido; las tres opciones pertenecen al catálogo de formatos de esta obra.",
       "evidencias": [
-        "formatos_disponibles",
+        "isbn13",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo que ya sabes: La ciencia de la intuición para decidir bien (cuando no hay respuestas claras) (Autoconocimiento), de Laura Huang, también trata decisiones personales, pero se centra en la intuición ante situaciones inciertas. Atrévete a desafiar: Deja de complacer a los demás y aprende a decir «no» (Autoconocimiento), de Sunita Sah, aborda los límites personales, mientras que Laura Vanderkam organiza su propuesta alrededor de nueve maneras de gestionar el tiempo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788411193450",
+        "isbn-9788411193429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "93f819700d9232ee",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

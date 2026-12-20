@@ -1,28 +1,46 @@
 {
   "id": "isbn-9791388586279",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la formación técnica sobre energías renovables, especialmente en el aprovechamiento de la biomasa. Su temática especializada se aleja de las necesidades de quien busca una introducción general a las ciencias naturales.",
+      "texto": "Biomasa como especialidad de energías renovables centra el ENAE010PO de Elsa Rubio Duce. Sirve a quien estudia esa fuente concreta dentro de un curso codificado de 176 páginas, publicado por Ediciones Playa Blanca el 2026-10-15. El título acota el tema a biomasa, no a todas las renovables.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 176 páginas en castellano. El formato permite transportar el manual a sesiones formativas y realizar anotaciones directamente sobre el papel durante el estudio.",
+      "texto": "176 páginas componen Energías renovables: Especialidad biomasa-ENAE010PO en tapa blanda de Ediciones Playa Blanca. Elsa Rubio Duce firma la edición en castellano, con fecha 2026-10-15. ENAE010PO no figura en Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abonado y fertilización en agricultura ecológica-AGAU001PO comparte autora y planteamiento de manual codificado. Su materia es abonar cultivos ecológicos; la de ENAE010PO, la biomasa en energías renovables.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388586422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "87a19e65445de926",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fc2c5ffc6686dfb8",
+  "origen": "meta-web"
 }

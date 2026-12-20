@@ -1,28 +1,42 @@
 {
   "id": "isbn-9791370592530",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Optimización y rediseño de procesos. Diagrama Gantt, Roy, ISO, Lean Manufacturing, BPR, BPM y FPB-M (Empresas -México-) de Jorge Delgadillo Partida, Raúl Teodoro Aquino Santos, Omar Josué Aréchiga de Alba, Óscar Benavides Carrillo y trabaja economía y empresa. No encaja con quien busca narrativa o un libro de cocina.",
+      "texto": "Profesionales y estudiantes de gestión operativa hallan en Optimización y rediseño de procesos. Diagrama Gantt, Roy, ISO, Lean Manufacturing, BPR, BPM y FPB-M (Empresas -México-) un recorrido por metodologías concretas de mejora. Jorge Delgadillo Partida, Raúl Teodoro Aquino Santos, Omar Josué Aréchiga de Alba y Óscar Benavides Carrillo reúnen herramientas técnicas en 136 páginas. La mención a Empresas -México- acota el marco de referencia del volumen.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda; sus 136 páginas se manejan como manual de consulta y caben en mochila de trabajo. Optimización y rediseño de procesos. Diagrama Gantt, Roy, ISO, Lean Manufacturing, BPR, BPM y FPB-M (Empresas -México-) queda así en papel para subrayar diagramas y tablas.",
+      "texto": "Editorial Tirant Lo Blanch publica este manual de 136 páginas en tapa blanda y castellano, fechado el 2026-10-19. Solo está disponible en Tapa blanda, sin variantes en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Valuación de Empresas e Intangibles. Aspectos fiscales y financieros (Derecho tributario y fiscal -México-), de Ismael Bustamante Sámano: Valuación de Empresas e Intangibles., este libro se concentra en el rediseño operativo de procesos. También se separa de Los errores humanos en los tratamientos de datos en la empresa y su prevención (Monografías Maior), de Javier Puyol Montero, Carlos Franco Blanco: Los errores humanos en los tratamientos de datos en la empresa y su prevención (Monografías Maior), de Javier Puyol Montero, Carlos Franco Blanco. al abordar marcos como Gantt, Roy, ISO y Lean Manufacturing.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370596477",
+        "isbn-9791370407582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "273d271946f602a0",
-  "origen": "meta-web"
+  "fuente_hash": "1f72ae96e4dfafad",
+  "origen": "gemini-web"
 }

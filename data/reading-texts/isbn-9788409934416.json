@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la poesía y en volúmenes literarios de extensión reducida. Sus 74 páginas permiten alternar sesiones breves de lectura con la relectura de determinados pasajes. No responde a la búsqueda de una novela convencional con una trama continuada.",
+      "texto": "Fénix, Víbora y Dragona nombran las tres figuras que ordenan el poemario de Belén Blasco Santa Cruz. Son 74 páginas de poesía en castellano bajo el título Fénix. La brevedad y esas figuras definen una lectura poética concentrada.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 74 páginas en castellano, una extensión que facilita llevar el libro durante los desplazamientos. El formato permite disponer de un volumen físico reducido para releer pasajes o realizar anotaciones personales.",
+      "texto": "Belén Blasco Santa Cruz edita en tapa blanda las 74 páginas de Fénix (Fénix, Víbora y Dragona). La edición poética en castellano data del 2 de diciembre de 2026. No consta Kindle ni tapa dura.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo",
+        "categorias",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amanecer en Bilbao comparte la brevedad poética sugerida por un título de imagen única. Fénix (Fénix, Víbora y Dragona) se ordena en torno a tres figuras animales; aquel poemario se ancla en un amanecer y en Bilbao.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387806583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9427f31a24710125",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

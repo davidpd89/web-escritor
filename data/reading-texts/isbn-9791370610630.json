@@ -1,27 +1,44 @@
 {
   "id": "isbn-9791370610630",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en el derecho administrativo europeo y en la supervisión judicial de las sanciones públicas. Su especialización temática lo aleja de las lecturas introductorias sobre las instituciones europeas y su funcionamiento político general.",
+      "texto": "Nuria Magaldi y Manuel Izquierdo Carrasco analizan cómo sanciona la Unión Europea y cómo se controla judicialmente esa potestad. Administraciones implicadas y sectores de actuación completan el enfoque.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 700 páginas en tapa blanda, el volumen tiene una extensión adecuada para organizar su estudio en sesiones y utilizarlo como material de consulta. La edición impresa permite incorporar marcas y anotaciones durante el análisis de las cuestiones jurídicas.",
+      "texto": "700 páginas en tapa blanda reúnen la monografía de Nuria Magaldi y Manuel Izquierdo Carrasco en Aranzadi. Su ISBN es 9791370610630, en castellano y con fecha 2026-12-28. Administración sancionadora y control judicial no tienen otra encuadernación recogida.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "isbn13",
+        "idioma",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aplicaciones prácticas de la IA en la actividad administrativa y su control judicial coincide en actividad administrativa y control judicial, pero aplicada a la IA. La responsabilidad patrimonial de la Administración por el uso de VioGén en la prevención de la violencia de género (Monografía) también examina a la Administración, desde la responsabilidad patrimonial y VioGén.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370610302",
+        "isbn-9788498905465"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2475f4aa57754ee1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "632e0ee4e9457bfd",
+  "origen": "meta-web"
 }

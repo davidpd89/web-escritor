@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y busca un libro de 192 páginas de Noah Higón Bellver; Todavía soy raíz (ESPASAesPOESÍA) pertenece a poesía. No encaja con quien espera novela con trama o rechaza el verso libre.",
+      "texto": "Noah Higón Bellver publica Todavía soy raíz (ESPASAesPOESÍA), un libro de poesía de 192 páginas. La imagen de la raíz del título y la colección ESPASAesPOESÍA sitúan la lectura en el poemario contemporáneo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Todavía soy raíz (ESPASAesPOESÍA) mantiene sus 192 páginas de Editorial Espasa a mano para anotar y regalar. En Kindle, esas 192 páginas se llevan en el móvil y permiten buscar un poema concreto en segundos.",
+      "texto": "Editorial Espasa ofrece Todavía soy raíz (ESPASAesPOESÍA) en tapa blanda y en Kindle. El impreso suma 192 páginas; la otra opción disponible es Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "titulo",
-        "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mientras duela (ESPASAesPOESÍA), de Defreds, comparte colección con Todavía soy raíz (ESPASAesPOESÍA). Frente al dolor nombrado por Defreds, Noah Higón Bellver pone en el título la raíz y la permanencia que indica todavía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467081671"
       ]
     }
   ],

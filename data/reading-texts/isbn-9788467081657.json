@@ -4,39 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Romance que siguen a Megan Maxwell y quieren la historia en una edición de colección. No encaja con quien evite la narrativa romántica contemporánea, pues Las ranas también se enamoran. Edición especial. pertenece a ese registro.",
+      "texto": "Megan Maxwell firma este romance contemporáneo recogido en Biblioteca Megan Maxwell. Su extensión de 384 páginas marca una novela completa de la autora, no una entrega breve de colección.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es la Edición especial. dentro de Biblioteca Megan Maxwell, en Tapa dura por Editorial Espasa, con 384 páginas y fecha de 2026-04-15. Se distingue por el sello de biblioteca de autora y el acabado en tapa dura.",
+      "texto": "Biblioteca Megan Maxwell identifica esta versión como edición especial de Las ranas también se enamoran. Editorial Espasa la publica en tapa dura con fecha de 15 de abril de 2026.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
         "editorial",
+        "edicion",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 384 páginas aguantan mejor la relectura y luce como regalo dentro de Biblioteca Megan Maxwell. Es el formato disponible entre los formatos disponibles para esta edición especial.",
+      "texto": "Cuatro vías constan para Las ranas también se enamoran: tapa dura, tapa blanda, Kindle y audiolibro. La versión descrita de Editorial Espasa es la de tapa dura, con 384 páginas.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Melocotón loco. Edición especial. (Biblioteca Megan Maxwell), también de Megan Maxwell y en la misma colección de ediciones especiales. Ambos comparten autora y presentación, pero cada título desarrolla una trama romántica distinta dentro del catálogo de Biblioteca Megan Maxwell.",
+      "texto": "Melocotón loco. Edición especial. (Biblioteca Megan Maxwell) comparte autora, colección y condición de edición especial. La diferencia visible está en el título y en que Las ranas también se enamoran se presenta como otro romance independiente dentro de Biblioteca Megan Maxwell.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -46,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0db59e712f98bc2",
+  "fuente_hash": "4d905b753002ca7f",
   "origen": "meta-web"
 }

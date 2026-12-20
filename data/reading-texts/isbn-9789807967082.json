@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de los relatos con fantasía y buscan un volumen de 156 páginas. Mbói Jagua, de Marcelo Sánchez, se lee en pocas sesiones y permite leer un cuento cada vez. No encaja con quien busque una novela histórica extensa con un único argumento continuado.",
+      "texto": "Mbói Jagua, de Marcelo Sánchez, se clasifica en fantasía y relatos con 156 páginas en Sílfides Editorial, C.a. El título breve, sin subtítulo, y esa extensión marcan una lectura corta frente a una novela fantástica larga.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 156 páginas resultan cómodas para leer por relatos y retomar el libro sin prisa. Es la única opción disponible y conviene a quien prefiera un volumen manejable.",
+      "texto": "156 páginas en tapa blanda componen Mbói Jagua, de Marcelo Sánchez, en Sílfides Editorial, C.a. fechado el 2022-11-03. No figura Kindle para esta edición en castellano.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El diablo que murmura en mi oído: Relatos mordaces para lectores malvados, de Lorenzo Arganzuela, también se presenta como relatos con un tono marcado en el subtítulo. Mbói Jagua, de Marcelo Sánchez, no añade subtítulo explicativo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412923728"
       ]
     }
   ],

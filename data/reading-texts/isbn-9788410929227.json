@@ -1,30 +1,32 @@
 {
   "id": "isbn-9788410929227",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuada para lectores adultos atraídos por el enfoque de marca personal y los asuntos de economía y empresa que plantea Rocío Rubio Díaz. No encaja con quienes prefieren lecturas breves o ficción, dado su volumen de 400 páginas en Bod - Books On Demand.",
+      "texto": "Rocío Rubio Díaz plantea una agenda de marketing atemporal con la idea Tú eres tu marca. Economía y empresa y ocio y aficiones son las clasificaciones asociadas. Sus 400 páginas corresponden a esa agenda firmada por Rocío Rubio Díaz.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Agenda de marketing atemporal: Tú eres tu marca se ofrece en tapa dura, una encuadernación pensada para resistir el uso frecuente. Sus 400 páginas favorecen tenerla sobre la mesa de trabajo o regalarla como volumen de consulta.",
+      "texto": "400 páginas en tapa dura forman Agenda de marketing atemporal: Tú eres tu marca, de Rocío Rubio Díaz. Bod - Books On Demand lo publica en castellano el 10 de diciembre de 2026. Economía es la clasificación editorial citada.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1528f7e6b22a4b2",
-  "origen": "gemini-web"
+  "fuente_hash": "37b7d2b58a9b76fe",
+  "origen": "meta-web"
 }

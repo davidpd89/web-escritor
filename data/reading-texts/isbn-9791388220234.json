@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la industria del videojuego y en su dimensión económica abordada desde la ficción. Se ajusta menos a quienes buscan un manual de programación, una guía para jugadores o un tratado exclusivamente empresarial.",
+      "texto": "La industria del videojuego es el asunto central de la novela de Adrián Suárez Mouriño. Interesa a quien busca narrativa contemporánea sobre ese sector, con un cruce también hacia economía y empresa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 232 páginas en un ejemplar físico de extensión moderada, adecuado para leer y realizar anotaciones sobre el papel. La edición Kindle permite consultar la novela desde dispositivos compatibles y ajustar el tamaño de letra.",
+      "texto": "Lunwerg Editores ofrece 232 páginas en tapa blanda. La alternativa citada es Kindle, sin tapa dura ni audiolibro en la lista de formatos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Peligro de derrumbe (Novela), de Pedro Simón, sirve como comparación de novela contemporánea. Que se mueran los gamers se separa por situar su conflicto en la industria del videojuego, según su subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467081183"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "372de6edb0305410",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

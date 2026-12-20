@@ -4,31 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan de abrir un cuento de Navidad y ver cómo se levanta un mundo pop-up lleno de aventuras y lealtad. No encaja con quien busque una novela larga para leer solo, porque tiene 12 páginas y se disfruta sobre todo mirando y manipulando.",
+      "texto": "Un cuento de Navidad en pop-up presenta El cascanueces a lectores infantiles, con Steve Patschke y Zanna Goldhawk. Aventuras, lealtad y sorpresa aparecen como ejes de esta versión del clásico.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El cascanueces. Un cuento de Navidad en pop-up (FICCIÓN), de Steve Patschke, Zanna Goldhawk, se disfruta al abrir cada doble página y desplegar sus escenas. La parte visual corre a cargo de Zanna Goldhawk y convierte el ejemplar en un objeto para mirar y manipular.",
+      "texto": "Al abrir cada doble página, el pop-up de Zanna Goldhawk despliega escenas de El cascanueces para seguir el cuento de Navidad en 12 páginas. Steve Patschke firma esta versión donde aventuras, lealtad y sorpresa se miran en los desplegables.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura, con 12 páginas, sostiene mejor los desplegables del pop-up y aguanta el uso repetido en casa. Al ser la única presentación disponible, la elección se centra en ese formato y no en comparar con otras ediciones.",
+      "texto": "Magazzini Salani presenta El cascanueces en tapa dura con 12 páginas pop-up de Steve Patschke y Zanna Goldhawk. Ese álbum impreso en castellano es el único formato registrado.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pesadilla antes de Navidad. Voy a leer: Un cuento para leer solo también acerca un relato navideño a lectores infantiles, pensado para leer solo. El cascanueces se distingue por su pop-up de 12 páginas en tapa dura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9791387901806"
       ]
     }
   ],

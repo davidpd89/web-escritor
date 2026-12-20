@@ -4,26 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre piel y silencio está orientado a lectores que disfrutan de la poesía y conceden importancia al lenguaje literario por encima del desarrollo de una trama. Su género y su extensión de 116 páginas permiten plantear una lectura pausada, diferente de la que exige una novela centrada en la sucesión de acontecimientos.",
+      "texto": "Con 116 páginas en verso breve, Entre piel y silencio, de María Clemencia Botero Yali, responde a quien busca una lectura poética contenida en castellano. Editorial Adarve lo publicó el 15 de diciembre de 2026 con un tono íntimo centrado en la autoría individual.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 116 páginas de poesía en castellano. Su extensión reducida facilita transportarla y alternar la lectura con otros libros, mientras que el papel permite marcar fragmentos y regresar a ellos durante sucesivas relecturas.",
+      "texto": "Ciento dieciséis páginas componen la edición en tapa blanda de Entre piel y silencio, editada por Editorial Adarve. El catálogo no recoge opciones en tapa dura, edición digital Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "edicion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "33e798de60a4e6cd",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

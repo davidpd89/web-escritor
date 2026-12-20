@@ -1,42 +1,48 @@
 {
   "id": "isbn-9786073871921",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance ambientado en rancho y sigue la línea de Jessica Petterson; Cash (Spanish Edition) (Lucky River Ranch) figura en romance. No encaja con quien evita las series de rancho o prefiere romance urbano sin entorno rural.",
+      "texto": "Cash (Lucky River Ranch), de Jessica Petterson, pertenece al romance y está vinculado a Lucky River Ranch. Interesa a lectores que buscan una historia romántica identificada con ese entorno y con Cash como referencia del título. Montena publica esta obra en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 432 páginas ofrecen una lectura de largo aliento sin depender de batería; es el formato recogido para la edición de Montena. La edición en castellano facilita anotaciones y préstamo.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "categorias",
         "editorial",
         "idioma"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a 10 citas a ciegas (Ficción), de Ashley Elston, comparte el encuadre de romance pero cambia el tono juvenil y urbano por el escenario de Lucky River Ranch. Respecto a 25 citas y un café (ACTUAL), de Laura Alonso, coincide en romance contemporáneo y se diferencia por la estructura de serie vinculada a rancho y por la autoría de Jessica Petterson.",
+      "modulo": "que_formato_elegir",
+      "texto": "Cash (Lucky River Ranch) cuenta con 432 páginas en tapa blanda. Montena publica esta edición en castellano, fechada el 2026-09-01. El volumen de Jessica Petterson lleva el ISBN 9786073871921 y pertenece al ámbito de la narrativa romántica.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "idioma",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estuche Haven River Ranch: Crossroads y Sunlight (Lit - New Adult), de Devney Perry, comparte con Cash (Lucky River Ranch) la referencia a un rancho dentro de la narrativa romántica. El primero reúne Crossroads y Sunlight en un estuche identificado como New Adult, mientras que el segundo presenta una obra individual vinculada a Lucky River Ranch.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408234401",
-        "isbn-9791399120578"
+        "isbn-9791370313531"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be6f680808817fec",
-  "origen": "meta-web"
+  "fuente_hash": "585bbb2efd522593",
+  "origen": "copilot-web"
 }

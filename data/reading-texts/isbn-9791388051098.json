@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una novela extensa, porque El hotel de los sueños, de Laila Lalami, suma 400 páginas. No encaja con quien quiere una lectura breve o infantil.",
+      "texto": "El hotel de los sueños, de Laila Lalami, combina ciencia ficción y misterio. La clasificación editorial sitúa la obra entre la narrativa especulativa y los enigmas, mientras que el título identifica un hotel relacionado con los sueños. Su planteamiento corresponde a ficción para lectores adultos interesados en esa combinación de géneros.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El hotel de los sueños, de Laila Lalami, se ofrece solo en tapa blanda. Sus 400 páginas piden lectura en sesiones, y la cubierta flexible facilita abrir el libro, marcar el punto y retomarlo en casa o en transporte. Sin edición digital, no se puede aligerar el peso ni seguirlo en el móvil.",
+      "texto": "El hotel de los sueños tiene 400 páginas en tapa blanda. Narrativa publica esta edición en castellano de Laila Lalami, identificada mediante el ISBN 9791388051098. El volumen pertenece al ámbito de la ciencia ficción y el misterio, con fecha editorial 2026-10-05.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hotel del Alpinista Muerto, de Arkadiï Natanovich Strugatskiï y Boris Natanovich Strugatskiï, comparte con El hotel de los sueños la elección de un hotel como elemento central del título. La obra de Laila Lalami se clasifica entre ciencia ficción y misterio y vincula ese espacio con los sueños; El hotel del Alpinista Muerto introduce una referencia explícita a una muerte. La comparación distingue dos planteamientos asociados a un mismo tipo de escenario.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388051104"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "005f393446969912",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

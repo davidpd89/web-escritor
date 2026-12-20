@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Mario Góngora y en el periodo 1915-1946 que indica el título. No encaja con quien busca una historia general sin centrarse en una persona.",
+      "texto": "Mario Góngora entre 1915 y 1946 es el arco que recorre Patricia Arancibia Clavel en 295 páginas. Quien busque una vida acotada a esas décadas encuentra aquí biografía e historia, no una trayectoria completa posterior.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Editorial Tanto Monta, con 295 páginas, sin tapa dura ni Kindle. Es manejable para leer, subrayar y llevar a una biblioteca o clase si se trabaja sobre Mario Góngora y el periodo 1915-1946. Quien lo quiera como ejemplar de conservación tendrá que asumir la cubierta flexible.",
+      "texto": "Mario Góngora: En busca de sí mismo (1915-1946), de Patricia Arancibia Clavel, se vende en tapa blanda de Editorial Tanto Monta. Son 295 páginas en castellano, publicadas el 15 de julio de 2025, como único formato disponible.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "María de Molina, reina de Castilla (Estudios históricos La Olmeda), de María Antonia Carmona Ruiz, también sigue a una figura histórica concreta, pero en la Castilla medieval. El viaje de mi padre (Hispánica), de Julio Llamazares, plantea el pasado familiar desde otro vínculo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788420479279",
+        "isbn-9791388179426"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "afae64ead4097134",
+  "fuente_hash": "56f080714b19a167",
   "origen": "meta-web"
 }

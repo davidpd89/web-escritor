@@ -1,10 +1,10 @@
 {
   "id": "isbn-9789560849908",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja en metalurgia y quiere pasar del fundamento al uso industrial del hidrógeno, como expone Hidrógeno en procesos metalúrgicos: De la ciencia a la industria de Dr. Claudio Aguilar Ramírez. No encaja con quien busca divulgación general sobre energía, porque la edición se incluye en ciencia dentro de manuales y formación y se centra en procesos metalúrgicos.",
+      "texto": "El uso del hidrógeno en metalurgia es la materia central de Hidrógeno en procesos metalúrgicos: De la ciencia a la industria. Dr. Claudio Aguilar Ramírez plantea un contenido técnico para lectores adultos interesados en la relación entre los fundamentos científicos del hidrógeno y sus aplicaciones en procesos industriales metalúrgicos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 134 páginas de consulta directa. Ese formato permite llevar Hidrógeno en procesos metalúrgicos: De la ciencia a la industria al laboratorio y subrayar esquemas sin depender de pantalla.",
+      "texto": "Hidrógeno en procesos metalúrgicos: De la ciencia a la industria tiene 134 páginas y se publica en tapa blanda. Editorial Crae Ingeniería presenta esta edición en castellano, identificada con el ISBN 9789560849908, dedicada al estudio del hidrógeno en el ámbito metalúrgico.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Técnicas experimentales de química (UNIDAD DIDÁCTICA) comparte con Hidrógeno en procesos metalúrgicos: De la ciencia a la industria su vinculación con la formación científica y técnica. La obra de Arturo Horta Zubiaga, Soledad Esteban Santos, Raquel Navarro Delgado, Pilar Cornago Ramírez y Concepción Barthelemy González se centra en técnicas experimentales de química, mientras Dr. Claudio Aguilar Ramírez delimita su estudio al hidrógeno aplicado a procesos metalúrgicos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788436281347"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "296cf75c370efcbf",
-  "origen": "meta-web"
+  "fuente_hash": "b906af3de21831bf",
+  "origen": "copilot-web"
 }

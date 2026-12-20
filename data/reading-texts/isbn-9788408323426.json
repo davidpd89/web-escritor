@@ -4,24 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles interesados en las relaciones sentimentales dentro de la narrativa contemporánea. Encaja menos con quienes prefieren historias fantásticas o novelas en las que el componente romántico ocupa un lugar secundario.",
+      "texto": "Igualando el marcador (Novela), de Nira Strauss, pertenece al romance juvenil y utiliza una expresión relacionada con la competición como título. Su clasificación editorial combina romance y narrativa juvenil, por lo que se sitúa entre las novelas sentimentales destinadas a ese público.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda permite llevar sus 432 páginas en un volumen pensado para el transporte habitual. Resulta práctica para distribuir la lectura entre desplazamientos y sesiones en casa.",
+      "texto": "Booket publica Igualando el marcador (Novela) como libro de bolsillo en tapa blanda, con 432 páginas en castellano. Esta edición de Nira Strauss lleva el ISBN 9788408323426 y tiene fecha de publicación editorial 2026-07-15.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Scarred, de Nira Strauss, comparte con Igualando el marcador (Novela) la autoría, mientras Feral (Matchstories Romance Paranormal), también de Nira Strauss, permite comparar distintas orientaciones románticas de la autora. La diferencia identificable está en el subgénero: Feral se presenta como romance paranormal, mientras Igualando el marcador está clasificada como romance juvenil.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9798164203160",
+        "isbn-9788427055186"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6ce8e84926119b6b",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

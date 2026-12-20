@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de historia interesados en la violencia y las resistencias en la españa de posguerra. Con 424 páginas, no encaja con quien busca una síntesis breve o una novela ambientada en ese periodo.",
+      "texto": "La España de posguerra, su violencia y sus resistencias centran La guerra degenerada, de Javier Rodrigo Sánchez. El estudio histórico alcanza 424 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda deja un ejemplar de 424 páginas manejable para anotar márgenes y volver a capítulos concretos. Para quien estudia historia en casa, ese uso de consulta pesa más que llevarlo a diario en la mochila.",
+      "texto": "424 páginas en tapa blanda componen La guerra degenerada en Editorial Pasado y Presente. Javier Rodrigo Sánchez aparece con ISBN 9788412899566 y fecha 2025-08-18. Kindle y audiolibro quedan fuera, así que el estudio se lee en papel.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cruzados sin gloria: El ejército de Franco en la Guerra Civil (HISTORIA), de Miguel Alonso Ibarra, mira al ejército de Franco durante la guerra. La guerra degenerada se desplaza a la violencia y las resistencias de la posguerra.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412899528"
       ]
     }
   ],

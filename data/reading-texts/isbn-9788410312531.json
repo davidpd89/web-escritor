@@ -1,41 +1,42 @@
 {
   "id": "isbn-9788410312531",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "SemergenDOC Dolor Agudo se orienta a lectores interesados en la formación sanitaria sobre el dolor agudo. Su carácter de manual encaja con necesidades de estudio profesional antes que con la búsqueda de una lectura recreativa.",
+      "texto": "Dolor Agudo es el asunto clínico de SemergenDOC Dolor Agudo. Lo firman Antonio Alcántara Montero, Antonio Alonso Verdugo, Ana Navarro Siguero y Francisco Javier Resa López, entre otros.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 124 páginas en un volumen de extensión reducida. El soporte físico facilita las anotaciones durante el estudio y permite mantener el ejemplar a mano para consultas posteriores.",
+      "texto": "Sanidad y Ediciones presenta SemergenDOC Dolor Agudo en tapa blanda con 124 páginas. La edición en castellano tiene fecha editorial 2026-11-03. Esa tapa blanda es el único formato registrado para el manual.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Criterios de derivación y manejo integral del paciente con STUI y La atención a los pacientes con vejiga hiperactiva comparten con SemergenDOC Dolor Agudo la temática sanitaria y la participación de Antonio Alcántara Montero. Ambos abordan cuestiones urinarias, mientras que SemergenDOC Dolor Agudo centra su atención en el dolor agudo.",
+      "texto": "Criterios de derivación y manejo integral del paciente con STUI comparte a Antonio Alcántara Montero y el enfoque clínico. SemergenDOC Dolor Agudo se diferencia por centrarse en el dolor agudo.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788416831852",
-        "isbn-9788410312548"
+        "isbn-9788416831852"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5475c93dcca8082b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "12c6266cd0d23e02",
+  "origen": "meta-web"
 }

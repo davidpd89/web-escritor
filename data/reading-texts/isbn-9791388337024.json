@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las naves de Tarsis se dirige a lectores que disfrutan de la ficción histórica y disponen de tiempo para abordar novelas extensas. Sus 704 páginas encajan menos con quienes buscan una narración corta o prefieren conocer el pasado mediante textos exclusivamente documentales.",
+      "texto": "Las naves de Tarsis, de María Gudín, pertenece a la novela histórica. El título sitúa las naves y Tarsis como referencias centrales de una obra que Contraluz clasifica dentro de la narrativa histórica. Sus 704 páginas indican una lectura de extensión considerable.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación rígida para conservar las 704 páginas de la novela en la biblioteca personal o regalar el ejemplar. La versión Kindle evita transportar ese volumen físico y permite continuar la lectura en dispositivos compatibles, con un tamaño de letra ajustable.",
+      "texto": "Las naves de Tarsis ofrece tapa dura y Kindle. El ejemplar físico de Contraluz tiene 704 páginas y está editado en castellano. Kindle permite acceder a la novela de María Gudín en formato digital, mientras que la presentación impresa corresponde a la encuadernación rígida.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "autores",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blanca de Davalillo y Las naves de Tarsis comparten su vinculación nominal con referencias históricas: Davalillo en el primer título y Tarsis en el segundo. La obra de María Gudín incorpora expresamente las naves a su denominación y está clasificada como novela histórica. Blanca de Davalillo identifica a Blanca como figura central de su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388445316"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "138dbb1562d30ff1",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

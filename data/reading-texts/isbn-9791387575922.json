@@ -4,20 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance que buscan una novela de 352 páginas de Kat T. Masen. Quien prefiera relatos breves o historias sin una relación amorosa como eje encontrará otra propuesta en este título.",
+      "texto": "Finjamos que me amas (ROMÁNTICA) plantea una relación fingida desde la primera palabra del título, firmada por Kat T. Masen. Sus 352 páginas dan extensión de novela completa a ese fingimiento amoroso.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, adecuada para conservar una novela de 352 páginas y para regalarla. Su extensión hace que pese más en la mochila que una edición flexible del mismo grosor.",
+      "texto": "Newton Compton Editores publica el volumen en tapa dura. No consta Kindle ni audiolibro entre sus formatos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor entre líneas (KING), de Katie Holt, también pone el amor en el título, pero lo sitúa entre líneas. Finjamos que me amas (ROMÁNTICA), de Kat T. Masen, se diferencia porque el vínculo parte de un fingimiento declarado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387788513"
       ]
     }
   ],

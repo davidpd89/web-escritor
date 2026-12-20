@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Romance y de Ciencia ficción que siguen a H M Wolfe y buscan una novela larga en castellano. No encaja con quien evita las historias de 608 páginas o no quiere cruces de género entre romance y ciencia ficción.",
+      "texto": "H M Wolfe combina romance y ciencia ficción en Sanguinaria / Daggermouth (Corazón), editada en castellano por Plaza & Janés el 2026-10-20. Su extensión y cruce de registros encajan con lectores habituados a tramas especulativas de largo aliento.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Sanguinaria / Daggermouth (Corazón) ofrece 608 páginas en la edición de Plaza & Janés, manejable para subrayar y prestar. Al ser el único formato entre los formatos disponibles, concentra toda la circulación actual del libro.",
+      "texto": "Sanguinaria / Daggermouth (Corazón) abarca 608 páginas en su edición de Plaza & Janés y ofrece cuatro opciones: Tapa dura, Tapa blanda, Kindle y Audiolibro. La Tapa blanda marca la referencia de paginación, mientras que Audiolibro traslada las 608 páginas a escucha.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Conectada al peligro: El proyecto Krahiv 5.0, de Micol Masoni, Sanguinaria / Daggermouth (Corazón) articula su ciencia ficción con un peso explícito del romance en 608 páginas. Respecto a Crónicas de Sophixia, de Hesperia Moreno, mantiene la escala de relato especulativo sin presentarse como crónica coral.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410904132",
+        "isbn-9788409952557"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "26d4e0d9cd431383",
-  "origen": "meta-web"
+  "fuente_hash": "10110653ae1d5f3d",
+  "origen": "gemini-web"
 }

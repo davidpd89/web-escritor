@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de relatos y narrativa contemporánea que aceptan un clima de terror en 268 páginas de Jon Bilbao. No encaja con quien busque una novela unitaria o una lectura infantil.",
+      "texto": "Esta es tu casa, de Jon Bilbao, pertenece a la narrativa contemporánea en forma de relatos. Su título introduce la casa como referencia central y la clasificación editorial confirma su vinculación con la narrativa breve. Interesa a lectores que buscan relatos contemporáneos reunidos en un volumen de 268 páginas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Esta es tu casa se presta y se deja en la mesilla con facilidad: son 268 páginas de Jon Bilbao para leer relato a relato y marcar los que se quieran comentar. El papel también facilita hojear hacia atrás cuando un cuento remite a un clima anterior de narrativa contemporánea y terror. En Kindle se gana portabilidad para avanzar en el móvil o en un lector sin cargar el volumen, a cambio de perder el ejemplar físico para prestar.",
+      "texto": "Esta es tu casa se ofrece en tapa blanda y Kindle. La edición impresa de Impedimenta tiene 268 páginas y está publicada en castellano. Kindle constituye la alternativa digital, mientras que el ejemplar en papel está identificado con el ISBN 9791387641986.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "autores",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El rey ha muerto: Los relatos completos, de Walter Tevis, comparte con Esta es tu casa su vinculación con la narrativa en forma de relatos. El primero anuncia expresamente una recopilación completa de relatos, mientras que el segundo se presenta como una obra de narrativa contemporánea cuyo título sitúa la casa como referencia temática.",
+      "evidencias": [
+        "titulo",
+        "categorias",
         "sinopsis_editorial",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387641696"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e524189e789d0cb",
-  "origen": "meta-web"
+  "fuente_hash": "9539d8a96eb8d7ab",
+  "origen": "copilot-web"
 }

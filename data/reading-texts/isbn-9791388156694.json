@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Parada técnica encaja con lectores adultos interesados en la poesía en castellano y los volúmenes de extensión reducida. Sus 112 páginas permiten alternar la lectura con otras obras, frente a quienes buscan una narración extensa en prosa.",
+      "texto": "Poesía breve en castellano firmada por Alfonso Vila Francés, pensada para quien busca un poemario de lectura directa. Su extensión de 112 páginas y su publicación fechada el 2026-10-20 por Westindies definen una entrega compacta dentro del catálogo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 112 páginas en un volumen ligero que resulta fácil de transportar. El soporte impreso permite marcar versos, incorporar anotaciones y regresar a determinados pasajes durante la relectura.",
+      "texto": "Westindies publica Parada técnica en Tapa blanda con 112 páginas, bajo la edición identificada como Tapa blanda · Westindies. Es la única opción disponible en el catálogo para este título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte espacio poético con El don de la tristeza: 1307, de Alfonso Brezmes y con Vida callada (La Cruz del Sur), de Esperanza López Parada. A diferencia de estos títulos con numeración o subtítulo de colección, Parada técnica reúne sus 112 páginas bajo el sello Westindies.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387745370",
+        "isbn-9791388054624"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d65f7f6f23607ddd",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

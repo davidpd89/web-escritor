@@ -4,19 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en historias reales de poder, policía y narcotráfico. No encaja con quien busca ficción policial, porque el propio título lo presenta como la historia real de un policía.",
+      "texto": "Brais Cedeira firma Aduana, presentado como la historia real del policía que vendió el Estado al narcotráfico. El foco está en ese caso concreto y en su vínculo con el Estado, dentro de No Ficción.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 288 páginas de Aduana: La historia real del policía que vendió el Estado al narcotráfico (No Ficción) se leen bien en casa, se prestan y permiten volver sobre nombres y episodios marcando páginas. En Kindle gana quien lo lea en trayectos o quiera buscar un pasaje concreto sin cargar el volumen. Para regalar o compartir la lectura en papel, la tapa blanda resulta más directa.",
+      "texto": "288 páginas tiene la versión en tapa blanda de Editorial Planeta. También consta Kindle, así que la elección es entre ese volumen impreso y la lectura digital del mismo título.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "editorial",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El traidor: El diario secreto del hijo del Mayo, el rey del narcotráfico (Ocio, entretenimiento y viajes) comparte el narcotráfico como eje, pero se centra en el hijo del Mayo. Aduana, en cambio, pone el acento en un policía y en el Estado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425370779"
       ]
     }
   ],

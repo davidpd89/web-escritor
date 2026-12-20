@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que buscan El Librojuego de la Persecución de FJ García para decidir y jugar con 118 páginas. No encaja con quien quiere novela histórica lineal, porque propone estructura de librojuego y ocio participativo.",
+      "texto": "FJ García convierte la persecución en el eje de El Librojuego de la Persecución, dirigido al público juvenil. Sus 118 páginas y su condición de librojuego lo distinguen de una novela juvenil lineal sobre el mismo asunto. También se clasifica en ocio y aficiones, dato que refuerza su carácter de juego de lectura.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Librojuego de la Persecución figura solo en Tapa blanda. Con 118 páginas en tapa blanda de Suseya Ediciones se maneja con una mano, se anota y se lleva a partida sin pantalla.",
+      "texto": "Suseya Ediciones saca El Librojuego de la Persecución, de FJ García, en tapa blanda y en castellano. La edición juvenil tiene 118 páginas y fecha de publicación 2026-09-07. No consta Kindle ni audiolibro para jugarlo en otro soporte.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "categorias",
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Expediente Z 1. Infección, de Fernando Lafuente, Jacobo Feijóo, Raelana Dsagan, Pedro Escudero, abre un expediente numerado frente a la persecución de FJ García. El fútbol, regla a regla: Manual práctico de consulta para todos los aficionados, delegados, entrenadores y árbitros., de David Martínez García, es un manual de consulta y no un librojuego.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399249316",
+        "isbn-9788412957211"
       ]
     }
   ],

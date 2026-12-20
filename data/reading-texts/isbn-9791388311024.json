@@ -1,27 +1,45 @@
 {
   "id": "isbn-9791388311024",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a estudiantes de formación profesional para el empleo que necesitan adquirir conocimientos sobre prevención de riesgos laborales. Su finalidad didáctica responde a necesidades formativas antes que al interés por la lectura recreativa.",
+      "texto": "Laura Cano García apoya la comprensión del módulo profesional MP1782 Prevención de riesgos laborales, transversal en muchos Certificados de Profesionalidad. Sirve a quien cursa ese módulo y necesita seguir su contenido.",
       "evidencias": [
+        "autores",
         "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 116 páginas, una extensión manejable para llevar el manual a clase. El soporte impreso permite subrayar conceptos y añadir anotaciones durante las sesiones de estudio.",
+      "texto": "116 páginas en tapa blanda componen MP1782 Prevención de riesgos laborales, de Laura Cano García. Cano Pina lo edita en castellano como apoyo al módulo profesional MP1782, transversal en muchos Certificados de Profesionalidad. Ese manual blando es el formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1782. Prevención de riesgos laborales. Administración y gestión comparte el código 1782 y la prevención de riesgos laborales, pero se orienta a Administración y gestión. MP1782 Prevención de riesgos laborales, de Laura Cano García, se presenta como apoyo transversal para Certificados de Profesionalidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370272142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2d0fd79d225240b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2d313a2aea6c3014",
+  "origen": "meta-web"
 }

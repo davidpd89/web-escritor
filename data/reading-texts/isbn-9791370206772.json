@@ -1,30 +1,53 @@
 {
   "id": "isbn-9791370206772",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el vino desde una perspectiva histórica y en temas de ocio. No encaja con quien busca recetas para cocinar de inmediato ni con quien prefiere una lectura muy breve, porque tiene 304 páginas.",
+      "texto": "La evolución del vino a través de sus protagonistas es el asunto de Historia del vino, de Andres Sanchez Magro Sanchez Magro. El recorrido se dirige a lectores interesados en cómo la viticultura, el comercio y la ciencia han transformado esta bebida desde la Antigüedad hasta la industria vinícola contemporánea.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los cambios en la elaboración y comercialización del vino se explican mediante figuras como Dom Pérignon, Juan Haurie, Pasteur, Robert Mondavi y Robert Parker. Andres Sanchez Magro Sanchez Magro combina episodios religiosos, avances científicos y decisiones empresariales para reconstruir una historia que abarca ocho mil años.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Almuzara en tapa blanda reúne 304 páginas en castellano, un grosor manejable para leer por capítulos, consultar en casa o llevar de viaje sin cargar un tomo rígido. Esa flexibilidad ayuda a abrirlo sobre la mesa, aunque la cubierta se marcará antes si se usa cerca de copas, cocina o en sobremesas con trasiego. Como regalo funciona mejor para quien lo vaya a leer y anotar que para quien busque un objeto de estantería.",
+      "texto": "Historia del vino cuenta con una edición en tapa blanda de 304 páginas, publicada por Almuzara en castellano. El volumen reúne el recorrido histórico de Andres Sanchez Magro Sanchez Magro desde las primeras viñas hasta las transformaciones modernas del sector vinícola.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "idioma",
-        "titulo"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Champán: Una historia burbujeante: 466 (Libros del Tiempo) comparte con Historia del vino el interés por la historia cultural de las bebidas elaboradas a partir de la vid. Becky Sue Epstein se concentra en el champán y sus usos sociales, mientras que Andres Sanchez Magro Sanchez Magro amplía el recorrido al vino en general, desde sus antecedentes antiguos hasta las innovaciones científicas y comerciales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388032783"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c19cbb270cd0600d",
-  "origen": "meta-web"
+  "fuente_hash": "eab5d2202fc8063b",
+  "origen": "copilot-web"
 }

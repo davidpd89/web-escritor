@@ -4,36 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores adultos que quieren trasladar a su cocina doméstica platos y técnicas de restaurante. El enfoque de Jordi Cruz se centra en la práctica culinaria, por lo que no responde a quien busca una novela o una lectura sobre gastronomía exclusivamente histórica.",
+      "texto": "Jordi Cruz traslada platos y técnicas del restaurante Angle a la cocina de casa. Quien cocine buscando ese referente tiene 416 páginas en Penguin Bolsillo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "El libro aborda la preparación de platos y el dominio de técnicas vinculadas al restaurante Angle, con Jordi Cruz como autor. Sus 416 páginas ofrecen un volumen de consulta culinaria que puede utilizarse para trabajar preparaciones y técnicas en casa, dentro de una edición de bolsillo.",
+      "texto": "Platos y técnicas del restaurante Angle componen el contenido anunciado por Jordi Cruz. Penguin Bolsillo lo clasifica en cocina y tiempo libre.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "edicion"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en tapa blanda, con 416 páginas y edición de bolsillo de Penguin Bolsillo. El formato permite tener el recetario en papel para consultar platos y técnicas durante la preparación, además de guardarlo junto a otros libros de cocina sin el volumen de una encuadernación rígida.",
+      "texto": "Cocina en casa como un chef consta solo en tapa blanda como libro de bolsillo de Penguin Bolsillo, con 416 páginas e ISBN 9788466356657. La edición en castellano de febrero de 2021 recoge los platos y técnicas del restaurante Angle de Jordi Cruz. No figuran Kindle, tapa dura ni audiolibro entre sus formatos.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "titulo"
+        "editorial",
+        "numero_paginas",
+        "isbn13",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La cocina pop de El Comidista (Best Seller | Ficción) pone el acento pop de Mikel López Iturriaga (El Comidista), frente al restaurante Angle de Jordi Cruz. Mucho más de 999 recetas sin bobadas anuncia cantidad de recetas con David de Jorge y Martín Berasategui.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466359368",
+        "isbn-9788466362153"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bddbf1e08502e62c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

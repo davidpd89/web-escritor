@@ -1,39 +1,39 @@
 {
   "id": "isbn-9788491056584",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren Las aventuras de Pinocho (edición conmemorativa) en 184 páginas y en tapa dura. No encaja con quien busca una versión muy breve para primeros lectores, porque esta edición es más extensa.",
+      "texto": "Carlo Collodi firma este clásico de aventuras fantásticas catalogado en infantil y juvenil. Resulta adecuado para lectores jóvenes y adultos que busquen una edición conmemorativa del relato original.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición se distingue por presentarse como edición conmemorativa y por salir en tapa dura con Penguin Clásicos. Sus 184 páginas la sitúan por encima de las versiones cortas de bolsillo.",
+      "texto": "Penguin Clásicos publica el 26 de octubre de 2022 esta edición conmemorativa en castellano bajo el ISBN 9788491056584. Se presenta como un volumen unitario de 184 páginas dentro del sello.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Penguin Clásicos protege las 184 páginas de esta edición conmemorativa y aguanta relecturas, préstamo en familia y uso como regalo. Es un formato para conservar en estantería más que para llevar a diario en la mochila. Quien busque leer en el móvil tendrá que optar por otra edición, porque aquí la lectura es en papel.",
+      "texto": "Tapa dura es la única opción disponible para Las aventuras de Pinocho (edición conmemorativa) en este catálogo, con 184 páginas. No consta edición paralela en tapa blanda ni en formato electrónico.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Pinocho (Clásicos ilustrados de MinaLima) porque ambos recuperan a Carlo Collodi en ediciones cuidadas. Se diferencia de Las aventuras de pinocho —cuento original de Carlo Collodi—: Clásico ilustrado porque esta se anuncia como edición conmemorativa.",
+      "texto": "Las aventuras de Pinocho (Historia de un títere): Nueva edición íntegra anotada e ilustrada con los 83 dibujos originales de Enrico Mazzanti parte del mismo relato de Carlo Collodi, pero incorpora un aparato anotado y dibujos históricos ausentes en la ficha conmemorativa. Frente a El Mago de Oz (edición especial conmemorativa) (Ediciones Conmemorativas), mantiene el mismo espíritu de reedición especial centrada en el títere italiano.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -41,13 +41,12 @@
       ],
       "enlaces": [
         "isbn-9798874345143",
-        "isbn-9798358148888",
-        "isbn-9788412386189"
+        "isbn-9788491056928"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b9547514ecfe5952",
-  "origen": "meta-web"
+  "fuente_hash": "8668ca82aa8fddbf",
+  "origen": "gemini-web"
 }

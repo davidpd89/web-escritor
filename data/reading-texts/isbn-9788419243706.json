@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela breve, de 190 páginas, de Silvia Laforet. Quien prefiera novelas muy largas o de género marcado tendrá aquí otra extensión y otro enfoque.",
+      "texto": "Silvia Laforet firma Quién cuidará de ti: 76 (Tierras de la Nieve Roja), narrativa contemporánea breve. El título pone el cuidado en el centro de la pregunta que sostiene la novela.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Quién cuidará de ti: 76 (Tierras de la Nieve Roja), de Silvia Laforet, se ofrece en tapa blanda con 190 páginas. Su extensión breve y la cubierta flexible lo hacen cómodo para llevarlo y terminarlo en pocos días de lectura. La edición de Tres Hermanas en castellano es la única opción entre los formatos disponibles.",
+      "texto": "Tres Hermanas publica 190 páginas en tapa blanda como única opción. El número 76 de Tierras de la Nieve Roja identifica esta edición impresa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La certeza de tu bondad: 70 (Tierras de la Nieve Roja), de Elsa Veiga, comparte colección Tierras de la Nieve Roja. Quién cuidará de ti: 76 (Tierras de la Nieve Roja) se distingue por la autoría de Silvia Laforet y su pregunta sobre el cuidado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419243607"
       ]
     }
   ],

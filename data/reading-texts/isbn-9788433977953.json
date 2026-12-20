@@ -4,21 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que quieren seguir con Patricia Highsmith y con Ripley, identificado en el título como el n.º 4. Sus 352 páginas piden una lectura continuada; no encaja con quien busque empezar una serie desde el principio.",
+      "texto": "Ripley da nombre a La máscara de Ripley: 4 (Compactos), de Patricia Highsmith, con el título identificado como el n.º 4. Editorial Anagrama lo sitúa en misterio dentro de Compactos, con 352 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda en libro de bolsillo hace llevaderas sus 352 páginas para leer fuera de casa. Es la opción práctica si se va a transportar a diario; en casa, ese mismo formato ocupa poco en la estantería.",
+      "texto": "Editorial Anagrama presenta La máscara de Ripley: 4 (Compactos) como libro de bolsillo en tapa blanda, con 352 páginas en castellano. El ISBN 9788433977953 identifica esa edición de Patricia Highsmith, publicada el 2022-05-04.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "edicion",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El temblor de la falsificación (Compactos), de Patricia Highsmith, comparte Compactos y autora, sin Ripley en el título. La ratonera, de Agatha Christie, cambia de autora dentro del misterio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433951939",
+        "isbn-9788467065244"
       ]
     }
   ],

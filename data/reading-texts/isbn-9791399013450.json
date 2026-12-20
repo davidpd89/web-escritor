@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antoni Tàpies: La sustancia y los accidentes: 29, de Jean Frémon, centra 128 páginas en Antoni Tàpies. Interesa a quien lea sobre arte y quiera un texto breve y concreto sobre una figura nombrada. Quien no tenga interés por el arte o busque narrativa encontrará un asunto muy concreto.",
+      "texto": "Antoni Tàpies centra el ensayo de Jean Frémon Antoni Tàpies: La sustancia y los accidentes: 29, clasificado en Ensayo y Arte y diseño. Sus 128 páginas y el número 29 del título lo presentan como una aproximación breve y numerada a Tàpies, publicada el 2026-02-11.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "128 páginas en tapa blanda se hojean y consultan con facilidad en papel, sin el peso de un volumen rígido. Sirve para leerlo seguido o volver a un apartado concreto. Es el único formato ofrecido.",
+      "texto": "128 páginas en tapa blanda de Elba, ISBN 9791399013450, componen Antoni Tàpies: La sustancia y los accidentes: 29. La edición en castellano del 2026-02-11 no añade Kindle ni audiolibro.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion",
+        "isbn13",
+        "titulo",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El enredo: Cómo el arte y la filosofía nos hacen ser como somos, de Noë Alva, une arte y filosofía en su subtítulo. Antoni Tàpies: La sustancia y los accidentes: 29 se concentra en Antoni Tàpies, un solo artista nombrado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788477747413"
       ]
     }
   ],

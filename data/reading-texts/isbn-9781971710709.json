@@ -1,26 +1,43 @@
 {
   "id": "isbn-9781971710709",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la espiritualidad y las cuestiones relacionadas con la soberanía astral. Por su planteamiento temático, queda fuera de las preferencias de quienes buscan una novela fantástica o una introducción al pensamiento científico.",
+      "texto": "Quien busca un manual sobre soberanía astral y la Tierra Extendida encuentra aquí el planteamiento de Edgar Barcenas Elias. El subtítulo marca el enfoque práctico de El Despertar del Oniromante, alejado de un relato de ficción.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y marcar pasajes a lo largo de sus 626 páginas. La edición Kindle facilita el transporte de una obra extensa y permite ajustar el tamaño de letra durante la lectura.",
+      "texto": "El Despertar del Oniromante: Manual de Soberanía Astral y la Tierra Extendida llega a 626 páginas en tapa blanda de Editorial Musa. Kindle ofrece el mismo manual de Edgar Barcenas Elias sin ese volumen impreso de 626 páginas. La publicación editorial indicada para esta edición en castellano es 2026-10-22.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conciencia: Despertar a lo que somos comparte el vocabulario del despertar presente en El Despertar del Oniromante. La diferencia está en el objeto: Silvia Caselles Martínez titula su obra hacia lo que somos, mientras Edgar Barcenas Elias la presenta como manual de soberanía astral.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409915774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f0b5c91eb1275bcb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f7162d5a79d7537b",
+  "origen": "meta-web"
 }

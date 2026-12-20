@@ -1,31 +1,43 @@
 {
   "id": "isbn-9791399267525",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con educadores, monitores y facilitadores que quieren dinamizar grupos con juego colaborativo según 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, de Osvaldo Ibáñez Muñoz. Con 392 páginas, no encaja con quien busca ficción o un manual técnico de deporte competitivo.",
+      "texto": "Osvaldo Ibáñez Muñoz reúne 101 juegos colaborativos y presenta el juego como vínculo para una convivencia plena. Las 392 páginas funcionan como repertorio amplio de herramientas, no como una selección breve.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena reúne 392 páginas para consultar en sala, subrayar y llevar a campamentos o aulas. Es el único formato disponible y prioriza la consulta práctica sobre la lectura en móvil.",
+      "texto": "Libros Con Atenea edita 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena únicamente en tapa blanda. El volumen en castellano alcanza 392 páginas y su ISBN es 9791399267525. La fecha indicada es 2026-11-03, sin versión Kindle ni audiolibro entre los formatos.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "idioma",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fútbol fundamental: La revolución invisible del fútbol formativo (Educar en valores), de Iván Vázquez, trabaja los valores desde el fútbol formativo. Aquí, en cambio, el eje son 101 juegos colaborativos pensados como vínculo y convivencia, sin un deporte concreto en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388155345"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "97ee272ad0cc268e",
+  "fuente_hash": "4856c67c24fd8fb5",
   "origen": "meta-web"
 }

@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien lee poesía en castellano y sigue a Manuel Villena Ortega, con preferencia por libros breves. No encaja con quien busca narrativa con trama o un ensayo argumentativo, porque es un poemario de 54 páginas.",
+      "texto": "Con 54 páginas de poesía, Raíz y deriva encaja con quien busca una lectura breve de Manuel Villena Ortega. El título apunta a un contraste entre arraigo y desplazamiento sin desarrollar trama narrativa.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, en edición de Uno Editorial, con 54 páginas. Ese formato ligero permite leerlo de una sentada y llevarlo en el bolso sin añadir peso.",
+      "texto": "Uno Editorial edita Raíz y deriva en tapa blanda y castellano, con fecha de publicación 2026-11-10. Su extensión de 54 páginas define la única presentación recogida en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a A la deriva (Eria), de Bartolomé Ferrando, comparte la idea de deriva en el título, aunque aquí se empareja con raíz en una entrega unitaria de 54 páginas. Lejos de 100 poemas para matar el tiempo, de Manuel Vivanco, no se presenta como una acumulación numerada de cien piezas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ad21de1bfe0c617e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

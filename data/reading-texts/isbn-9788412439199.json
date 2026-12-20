@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic y novela gráfica con fantasía y ciencia ficción, firmado por Felipe Bueno Palomino. Sus 64 páginas permiten leerlo de una sentada y ver el dibujo como parte central de la experiencia. No encaja con quien prefiera una novela larga solo en texto o busque realismo sin elementos fantásticos.",
+      "texto": "La Gran Partida, de Felipe Bueno Palomino, es un cómic breve de 64 páginas entre fantasía y ciencia ficción. Editorial Chessy lo publica como volumen único, sin número de serie en el título.",
       "evidencias": [
-        "sinopsis_editorial",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Chessy es en tapa blanda, sin otra opción indicada. Con 64 páginas resulta fácil de transportar y de guardar entre otros cómics sin ocupar el espacio de una novela gráfica extensa. La tapa blanda lo hace más manejable para leer, aunque menos resistente si se presta o se relee mucho.",
+      "texto": "La Gran Partida consta en tapa blanda de Editorial Chessy, fechada el 14 de febrero de 2023. Felipe Bueno Palomino firma esas 64 páginas en castellano, registradas con el ISBN 9788412439199. Su brevedad contrasta con los tomos integrales de cómic y no tiene alternativa en tapa dura ni Kindle.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Saga Integral nº 01: 1 (Ciencia ficción), de Brian K. Vaughan y Fiona Staples, también es cómic de ciencia ficción, pero en formato integral numerado. La Gran Partida se queda en 64 páginas y un solo volumen de Felipe Bueno Palomino.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413411446"
       ]
     }
   ],

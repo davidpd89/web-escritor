@@ -1,31 +1,41 @@
 {
   "id": "isbn-9788418455506",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta afín a lectores de ocio y aficiones atraídos por el cruce entre cocina, vida cotidiana y el tono de Manuel Ruiz de Lara, donde el título lo identifica como el n.º 3. Quien busque un manual técnico estricto o una novela de trama cerrada puede encontrar otro registro.",
+      "texto": "Manuel Ruiz de Lara reúne a un chef judicial y una gata sibarita en Chef judicial y gata sibarita: 3 (Cajón de Sastre). El título lo identifica como el n.º 3 dentro de Cajón de Sastre.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de 434 páginas de Cuniep Editorial configura un volumen sustancial, más indicado para consulta pausada en casa, biblioteca personal o regalo que para llevar suelto en el bolsillo. Está editado en castellano bajo el ISBN 9788418455506 con fecha de publicación prevista para el 21 de enero de 2027. En el catálogo no figura en tapa blanda ni en formatos digitales o de audio.",
+      "texto": "Cuniep Editorial ofrece Chef judicial y gata sibarita: 3 (Cajón de Sastre), de Manuel Ruiz de Lara, solo en Tapa dura. El volumen alcanza 434 páginas en castellano. Para este n.º 3 de Cajón de Sastre no consta tapa blanda.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arte de saber dónde: Tratado del buen gusto. Agenda de un caballero: referencias y direcciones en Madrid para una vida con criterio, de Víctor Manuel Caro Gil, comparte el interés por el buen gusto que sugiere sibarita. Chef judicial y gata sibarita: 3 (Cajón de Sastre) se diferencia por la pareja de chef judicial y gata del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409944712"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9cde88d02a0866b6",
-  "origen": "gemini-web"
+  "fuente_hash": "922beb0a0d72be97",
+  "origen": "meta-web"
 }

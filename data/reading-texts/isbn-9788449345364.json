@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a lectores adultos inclinados a la reflexión filosófica sobre la madurez y resulta ajeno a quienes buscan tramas de ficción o recetas rápidas. Barbara Bleisch publica este ensayo en Ediciones Paidós dentro de la colección Contextos. Quien prefiera divulgación breve o literatura juvenil no encontrará aquí su registro.",
+      "texto": "Barbara Bleisch piensa la edad de la plenitud en En medio de la vida: Una filosofía de la edad de la plenitud (Contextos). Es filosofía sobre esa etapa vital, dentro de la colección Contextos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción catalogada es la tapa blanda, con 280 páginas editadas por Ediciones Paidós. Es un volumen de extensión media que se presta a la lectura pausada y a las anotaciones al margen. Quienes lean en Kindle o prefieran escuchar audiolibros no disponen de esos formatos.",
+      "texto": "Ediciones Paidós edita En medio de la vida: Una filosofía de la edad de la plenitud (Contextos) en tapa blanda, con 280 páginas. También está en Kindle.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sin respeto: Una crisis social (Contextos), de Byung-Chul Han, comparte la colección Contextos con En medio de la vida. Aquel se ocupa de una crisis social; Barbara Bleisch se ocupa de la edad de la plenitud.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788449345845"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b4cafca572c0328",
-  "origen": "gemini-web"
+  "fuente_hash": "6428924d42e9bc6f",
+  "origen": "meta-web"
 }

@@ -1,31 +1,42 @@
 {
   "id": "isbn-9781021224811",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca el Examen Marítimo Theórico Práctico de Jorge Juan, un tratado de mecánica aplicado a la construcción, conocimiento y manejo de los navíos y demás embarcaciones. Sus 512 páginas lo hacen una obra de estudio, no de lectura rápida. No encaja con quien busca aprender a navegar hoy con normas, instrumentos y embarcaciones actuales.",
+      "texto": "Mecánica aplicada a construcción, conocimiento y manejo de navíos centra el tratado de Jorge Juan. Quien estudie embarcaciones desde ese examen marítimo teórico práctico encuentra aquí su materia.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Legare Street Press es en tapa blanda, con 512 páginas en castellano. Es un volumen grueso para estudiar en mesa, por partes, el tratado de mecánica aplicado a la construcción, conocimiento y manejo de los navíos de Jorge Juan. No consta en Kindle ni en audiolibro, y no cabe como lectura ligera en una bolsa pequeña.",
+      "texto": "512 páginas ocupa Examen Marítimo Theórico Práctico de Jorge Juan, tratado de mecánica para navíos y demás embarcaciones. Sale en tapa blanda de Legare Street Press, en castellano y el 2023-07-18, como único formato.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
         "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Elementos De Orictognosia, Ó Del Conocimiento De Los Fósiles: Dispuestos, Según Los Principios De A. G. Wérner Para El Uso Del Real Seminario Del Minería De México comparte el tratado técnico, pero sobre fósiles y minería. Aquí la mecánica se aplica a navíos y demás embarcaciones.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021224354"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3430c2d814968f63",
+  "fuente_hash": "a74ee8af8d8b8a7d",
   "origen": "meta-web"
 }

@@ -1,26 +1,43 @@
 {
   "id": "isbn-9791387639860",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la psicología crítica, la diversidad sexual y las relaciones entre identidad y práctica clínica. Su enfoque filosófico y político se aleja de las necesidades de quien busca ejercicios de bienestar emocional o pautas concretas de intervención terapéutica.",
+      "texto": "Ismael Cerón Plaza reúne en El diván invertido: Hacia una clínica esquizo-queer (Serie General Universitaria) recorridos clínicos, filosóficos y sexológicos en diálogo con Gilles Deleuze y Félix Guattari. Encaja con lectores de formación o investigación que cuestionan la patologización del deseo.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 204 páginas en un volumen adecuado para la consulta recurrente. La rigidez de la cubierta proporciona protección adicional durante el estudio y las sucesivas relecturas.",
+      "texto": "Bellaterra Edicions edita este volumen de 204 páginas en tapa dura dentro de la Serie General Universitaria. El texto en castellano cuenta con participaciones de Carolina Meloni, Juliana Colángelo y Bruno Martínez Santiago, entre otras firmas.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Trastornos de la Personalidad: Perspectivas Clínicas Contemporáneas, de M Pilar G Molina: Trastornos de la Personalidad: Perspectivas Clínicas Contemporáneas, de M Pilar G Molina. aborda la clínica desde un marco más convencional, frente al giro esquizo-queer de este volumen. El ser (y) la letra, de Ruben Carmine Fasolino: El ser (y) la letra. comparte el interés por la subjetividad y el lenguaje, pero se aleja del diálogo con Gilles Deleuze y Félix Guattari que vertebra este libro.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399171334",
+        "isbn-9788409813186"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a125b14bdc4d71f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "600f3813a2a20d2b",
+  "origen": "gemini-web"
 }

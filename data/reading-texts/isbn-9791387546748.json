@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere un ensayo en castellano de 200 páginas sobre Teoría Crítica y Análisis del Discurso. El sentido, lo social y la semiosis: Teoría Crítica y Análisis del Discurso, de Leandro Paolicchi, se mueve entre Filosofía y Manuales y formación, no para quien busca narrativa o relato breve.",
+      "texto": "El sentido, lo social y la semiosis: Teoría Crítica y Análisis del Discurso (Filosofía y Teoría Políticas), de Leandro Paolicchi, se adentra en la teoría crítica y el análisis del discurso en la serie Filosofía y Teoría Políticas. Reúne 200 páginas bajo Miño y Dávila Editores.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 200 páginas de Miño y Dávila Editores sirven para trabajo con notas al margen. En Kindle, El sentido, lo social y la semiosis permite llevar el texto y localizar términos de Filosofía y Teoría Políticas.",
+      "texto": "Miño y Dávila Editores edita El sentido, lo social y la semiosis: Teoría Crítica y Análisis del Discurso (Filosofía y Teoría Políticas) en tapa blanda, con 200 páginas, y dispone de edición Kindle. La referencia ISBN 9791387546748 corresponde a la edición en castellano en rústica.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "editorial",
         "titulo",
-        "editorial"
+        "formato_edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En contraste con El dilema de Sofía. Problemas y juegos para desarrollar el pensamiento, de Pablo Martínez Rojas, articulado mediante problemas y juegos, El sentido, lo social y la semiosis: Teoría Crítica y Análisis del Discurso (Filosofía y Teoría Políticas) se centra en el análisis del discurso. Frente a Maquiavelo y sus enemigos.: Religión, filosofía y fundación política (Filosofía y Teoría Políticas), de Agustín Volco, comparte serie pero cambia el foco hacia la semiosis.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387546625",
+        "isbn-9789560116109"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d16fddea223c0144",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

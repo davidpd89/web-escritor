@@ -1,32 +1,36 @@
 {
   "id": "isbn-9788445021651",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Tolkien que buscan un calendario de 32 páginas, no una novela. Quien quiera una historia para leer encontrará aquí un objeto de ocio y tiempo libre.",
+      "texto": "Calendario Tolkien 2027 es un calendario para 2027 dentro de la Biblioteca Tolkien, publicado por Minotauro el 2026-09-02. Sus 32 páginas confirman que no es un libro de relatos ni un álbum extenso. Quien lo busca quiere un objeto anual de Tolkien, clasificado en ocio y aficiones.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda con 32 páginas, un formato ligero para colgarlo o apoyarlo según su uso como calendario. Al no ser un libro de lectura seguida, el peso reducido facilita cambiarlo de sitio.",
+      "texto": "32 páginas en tapa blanda forman el calendario que Minotauro fecha el 2026-09-02. Está en castellano y es la única presentación recogida para el Calendario Tolkien 2027. Su brevedad encaja con un calendario anual, no con un volumen de lectura.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Tarot Tolkien edición especial (Biblioteca J. R. R. Tolkien) por ser otro objeto vinculado a Tolkien fuera de la novela; se diferencia porque este título es un calendario de 32 páginas.",
+      "texto": "También es un objeto de ocio vinculado a Tolkien, pero en forma de tarot y con Tomás Hijo, frente al calendario anual. La comparación directa es con Tarot Tolkien edición especial (Biblioteca J. R. R. Tolkien)",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788445019771"
@@ -35,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f5cc1f5164bbcf6b",
+  "fuente_hash": "a902663554ae5cfa",
   "origen": "meta-web"
 }

@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mirar despacio: 18 (La garza roja), de Ulpiano Ros, encaja con lectores que buscan poesía contemporánea en formato breve. Con 120 páginas en tapa blanda, no encaja con quien quiere narrativa con trama o un ensayo argumentativo.",
+      "texto": "Mirar despacio lleva el 18 de La garza roja y la firma de Ulpiano Ros. Aflera lo incluye en ensayo y poesía, en castellano y con 120 páginas. Quien siga La garza roja lo ubica tras el 17 de la colección.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mirar despacio: 18 (La garza roja) está en Tapa blanda, con 120 páginas cómodas para la lectura fragmentada. La edición de Aflera en ese soporte permite llevarlo encima y releer poemas sueltos sin necesidad de pantalla.",
+      "texto": "120 páginas en tapa blanda forman Mirar despacio: 18 (La garza roja). Aflera limita los formatos disponibles a esa tapa blanda en castellano. Ulpiano Ros firma la edición con fecha editorial 2026-10-22.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La noche a solas: 17 (La garza roja) y Mirar despacio: 18 (La garza roja) se suceden dentro de la misma colección. Alfredo Buxán titula desde la noche a solas, una escena de soledad nocturna. Ulpiano Ros desplaza el foco hacia mirar despacio, una acción de atención pausada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412988840"
       ]
     }
   ],

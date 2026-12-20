@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de romance contemporáneo que buscan una novela centrada en las relaciones sentimentales. Por su género y sus 496 páginas, encaja menos con quienes prefieren relatos breves o historias en las que el componente romántico ocupa un lugar secundario.",
+      "texto": "496 páginas de romance firma Casey McQuiston en Rojo, blanco y sangre azul (Best Seller | Ficción). Es la novela previa a la correspondencia posterior de Alex y Henry, según el título afín citado en el catálogo.",
       "evidencias": [
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda presenta las 496 páginas en formato de bolsillo. Sus dimensiones compactas favorecen la lectura durante los desplazamientos, aunque la extensión del volumen también permite distribuir la lectura en varias sesiones.",
+      "texto": "Penguin Bolsillo lo edita como libro de bolsillo en tapa blanda, con 496 páginas. No constan Kindle ni audiolibro entre los formatos disponibles de esta edición.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La correspondencia privada: Un libro de Rojo, blanco y sangre azul (Ficción crossover) comparte autora y prolonga la historia de Alex y Henry más allá de esta novela. The Pairing (Menú para dos) Spanish Edition: Algunas cosas saben mejor juntas permite continuar leyendo a Casey McQuiston con un título diferente, mientras que la primera obra mantiene una relación directa con la historia original.",
+      "texto": "La correspondencia privada: Un libro de Rojo, blanco y sangre azul (Ficción crossover) retoma a Alex y Henry después de esta novela. The Pairing (Menú para dos): Algunas cosas saben mejor juntas comparte autora, Casey McQuiston, sin continuar esa historia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788427258754",
-        "isbn-9786073847872"
+        "isbn-9786073847872",
+        "isbn-9788427258754"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0913200cbb7ca5c7",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

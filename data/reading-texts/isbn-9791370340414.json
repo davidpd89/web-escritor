@@ -4,36 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños pequeños interesados en los unicornios y en sus primeros encuentros con los libros. Sus 10 páginas de cartón responden mejor a una lectura compartida que a la búsqueda de una historia extensa para lectores autónomos.",
+      "texto": "Perdido es el problema del protagonista de El unicornio perdido (Camino misterioso), dirigido a público infantil. Susaeta Ediciones lo publicó en castellano el 13 de febrero de 2026.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Seguir el Camino misterioso en busca del unicornio perdido permite preguntar en cada página si ya apareció o si hay que seguir avanzando. La búsqueda se resuelve en 10 páginas de cartón, así que el suspense se mantiene dentro de un recorrido corto. Repetirla cambia el juego: ya se sabe dónde estaba el unicornio.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
         "edicion"
       ]
     },
     {
-      "modulo": "como_se_utiliza",
-      "texto": "El libro permite una exploración compartida entre el niño y el adulto, pasando las páginas y conversando sobre el unicornio. Su construcción en cartón facilita que el pequeño participe en la manipulación del ejemplar durante la lectura.",
+      "modulo": "que_formato_elegir",
+      "texto": "El unicornio perdido (Camino misterioso) consta con 9791370340414 en Tapa dura, como Libro de cartón · Susaeta Ediciones. Son 10 páginas en castellano con fecha editorial del 13 de febrero de 2026. No figura otra presentación para ese código.",
       "evidencias": [
         "titulo",
+        "isbn13",
+        "formatos_disponibles",
         "edicion",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura presenta 10 páginas de cartón, un soporte resistente para la manipulación infantil. Sus características físicas favorecen el uso repetido y las sesiones breves de lectura acompañada.",
+      "modulo": "lecturas_afines",
+      "texto": "La llama detective (Camino misterioso) comparte Camino misterioso, pero su protagonista es una llama detective frente al unicornio perdido. La sirena curiosa (Camino misterioso) conserva la colección y cambia el centro a una sirena curiosa.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "categorias"
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370340391",
+        "isbn-9791370340407"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d78e6b6f5d61a072",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

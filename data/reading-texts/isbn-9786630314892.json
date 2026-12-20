@@ -1,31 +1,44 @@
 {
   "id": "isbn-9786630314892",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita Inteligencia artificial en el sistema penal acusatorio: Desafíos, aplicaciones y perspectivas jurídicas de Patricia Alejandra Gutiérrez Ramírez para estudiar derecho y el sistema penal acusatorio. No encaja con quien busca divulgación general o narrativa, porque es un texto de 108 páginas incluido en derecho.",
+      "texto": "La aplicación de la inteligencia artificial al sistema penal acusatorio es el asunto de Inteligencia artificial en el sistema penal acusatorio: Desafíos, aplicaciones y perspectivas jurídicas. Patricia Alejandra Gutiérrez Ramírez orienta el título hacia el estudio de los problemas y las posibilidades jurídicas que plantea esta tecnología dentro del procedimiento penal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el formato disponible para Inteligencia artificial en el sistema penal acusatorio: Desafíos, aplicaciones y perspectivas jurídicas, con 108 páginas de Editorial Academica Espanola manejables para subrayar y llevar a clase.",
+      "texto": "Editorial Academica Espanola publica Inteligencia artificial en el sistema penal acusatorio: Desafíos, aplicaciones y perspectivas jurídicas en tapa blanda. El volumen de Patricia Alejandra Gutiérrez Ramírez contiene 108 páginas en castellano y corresponde a la edición fechada el 29 de septiembre de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gobernanza algorítmica de la justicia y el delito en el marco europeo de la IA: IA, mitos, realidad y desafíos (Monografía) comparte con Inteligencia artificial en el sistema penal acusatorio: Desafíos, aplicaciones y perspectivas jurídicas el análisis de la inteligencia artificial aplicada a la justicia penal. Miriam Esther Garcia Perez estudia el marco europeo y los derechos fundamentales, mientras que Patricia Alejandra Gutiérrez Ramírez delimita su trabajo al sistema penal acusatorio y sus aplicaciones jurídicas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370610340"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fdb0d795a34981f5",
-  "origen": "meta-web"
+  "fuente_hash": "9aa316f911fb461c",
+  "origen": "copilot-web"
 }

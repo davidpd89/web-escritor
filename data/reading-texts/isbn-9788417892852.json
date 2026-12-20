@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que prefieren un volumen breve, de 112 páginas, centrado en lo cotidiano según el título. No encaja con quien busque novela, ensayo argumentativo o una antología de varios autores, porque firma Rafael Gomez Perez.",
+      "texto": "Poemas cotidianos se presenta como una obra poética centrada en lo cotidiano. Rafael Gomez Perez identifica desde el título el ámbito de sus poemas, por lo que su propuesta se relaciona con lectores adultos interesados en la expresión literaria de asuntos habituales.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 112 páginas se leen a ratos y se pueden marcar con facilidad. Es el único formato disponible, así que no hay lectura en móvil mediante Kindle para este título.",
+      "texto": "Poemas cotidianos tiene 112 páginas y se publica en tapa blanda. Ideas y Libros. Ediciones firma esta edición en castellano, fechada en octubre de 2025, con Rafael Gomez Perez como autor.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El alma de la alfalfa: Historias y poemas comparte con Poemas cotidianos el uso de la poesía para presentar asuntos vinculados a elementos reconocibles de la vida y el entorno. Rafael Raya Rasero combina historias y poemas, mientras que Rafael Gomez Perez presenta su obra directamente como un conjunto de poemas sobre lo cotidiano. La diferencia está en la combinación de formas literarias anunciada por cada título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388049590"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d66e6d03a9695c58",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

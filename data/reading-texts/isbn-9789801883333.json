@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de relatos y de novela juvenil que quieren leer a Gaba Agudo Adriani en piezas separadas. No encaja con quien busca una única novela continua, porque 13 Elefantes Rosados se incluye en relatos y tiene 180 páginas.",
+      "texto": "Relatos es la clasificación principal de 13 Elefantes Rosados, de Gaba Agudo Adriani, vinculado además a narrativa contemporánea y novela juvenil. Esa combinación sitúa el libro entre el relato breve y la lectura juvenil, con Gaba Agudo Adriani como autora única. Sánchez Molina, Yesmin Daniela lo publica en castellano el 27 de marzo de 2026.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 180 páginas se leen como libro físico ligero para llevar y retomar por relatos. En Kindle, el mismo contenido se lleva en el móvil o en un lector electrónico sin cargar el ejemplar.",
+      "texto": "180 páginas en tapa blanda forman 13 Elefantes Rosados, publicado el 27 de marzo de 2026 en castellano. Kindle es la segunda opción para los relatos de Gaba Agudo Adriani. Tapa dura no figura entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "43 Relatos cortos e incomodos anuncia relatos cortos en su título, como 13 Elefantes Rosados se clasifica en relatos. Cuentos completos, de Roald Dahl, se presenta como cuentos completos y cambia de autor.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388391033",
+        "isbn-9788420425290"
       ]
     }
   ],

@@ -1,31 +1,44 @@
 {
   "id": "isbn-9791387752187",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público juvenil que disfruta de fantasía, misterio y aventuras en 240 páginas. Quien busque una lectura adulta o sin componente fantástico encontrará aquí otro tipo de propuesta.",
+      "texto": "Anna Ruhe abre Un secreto flota en el aire, título identificado como 1, para público infantil. Fantasía, misterio y aventuras se combinan en sus 240 páginas. Esa extensión y el arranque de serie lo sitúan en lectores infantiles de capítulos largos.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura para Un secreto flota en el aire: 1, de Anna Ruhe, un formato resistente para sus 240 páginas de fantasía, misterio y aventuras. Las cubiertas rígidas aguantan mejor la mochila, los préstamos y las relecturas de público juvenil. Para regalar o para conservar el inicio de una serie en la estantería, el ejemplar físico tiene más presencia que una edición blanda.",
+      "texto": "Editorial Alma publica Un secreto flota en el aire en tapa dura con 240 páginas, en castellano. Es el único formato citado para el libro de Anna Ruhe. No constan Kindle ni tapa blanda entre las opciones disponibles.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amanda Black 1 - Una herencia peligrosa comparte el arranque de serie infantil de misterio. Un secreto flota en el aire añade fantasía al misterio, según su clasificación editorial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788417921378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a7302dbe766907b",
+  "fuente_hash": "9ca12e07244fe2f9",
   "origen": "meta-web"
 }

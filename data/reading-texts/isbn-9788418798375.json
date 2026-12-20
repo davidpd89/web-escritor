@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que lea aventuras y fantasía en cómic, con letra mayúscula indicada en el título. El título lo identifica como el n.º 1, así que no es el punto de entrada si se busca empezar más adelante.",
+      "texto": "Una mascota muy admin abre la serie de Edgar Powers y Salvatore Costanza en Hámster Máster 1 - Una mascota muy admin (Letra mayúscula). El título lo identifica como el n.º 1 y la letra mayúscula señalada en portada lo sitúa entre los primeros cómics infantiles.",
       "evidencias": [
-        "categorias",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 144 páginas se leen en papel como tomo infantil de cómic, con aventuras y fantasía y letra mayúscula anunciada en el título. Ese papel facilita compartirlo, hojear hacia atrás y seguir las viñetas sin depender de batería. En Kindle, la entrega se lleva en pantalla y evita cargar otro libro en la mochila. Conviene papel para leer en casa con calma y Kindle cuando se viaja o se llevan varias entregas.",
+      "texto": "Montena mantiene dos vías para Hámster Máster 1 - Una mascota muy admin (Letra mayúscula): tapa blanda o Kindle. El impreso de Edgar Powers y Salvatore Costanza tiene 144 páginas y fecha de 2022-02-03. Su ISBN 9788418798375 corresponde a esa edición en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "categorias",
-        "titulo"
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación inmediata es Hámster Máster 2 - Ardillas ninja challenge (Letra mayúscula), de Edgar Powers y Salvatore Costanza. Se diferencia en el número que marca el título y en el subtítulo de cada entrega.",
+      "texto": "Hámster Máster 2 - Ardillas ninja challenge (Letra mayúscula) continúa con Edgar Powers y Salvatore Costanza y mantiene la letra mayúscula, pero traslada el conflicto a las ardillas ninja. Max Miau 1 - El superhéroe gatuno también empieza una serie con un animal protagonista, aunque John Gallagher lo presenta como superhéroe gatuno.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418798498"
+        "isbn-9788418798498",
+        "isbn-9788427232488"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e9c7d1f8c0a630d6",
+  "fuente_hash": "e56ec38856edfc66",
   "origen": "meta-web"
 }

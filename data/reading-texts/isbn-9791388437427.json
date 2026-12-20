@@ -4,24 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido tanto a jóvenes como a adultos interesados en resolver casos detectivescos y examinar posibles itinerarios de fuga. Su planteamiento de investigación mediante 50 rutas encaja menos con quienes buscan una novela policiaca convencional para leer de principio a fin.",
+      "texto": "Los detectives jóvenes y adultos que disfrutan resolviendo enigmas mediante mapas son el público de CRIMEMAPS: ¿Dónde se esconde el asesino? 7 ciudades del mundo. 50 rutas de huida que investigar: Casos para detectives jóvenes y adultos. Malla Books propone casos de dificultad progresiva que exigen seguir recorridos y deducir dónde se oculta un asesino.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La mecánica de CRIMEMAPS consiste en deducir el paradero de un asesino a partir de recorridos representados gráficamente. Malla Books organiza 55 investigaciones en 7 ciudades, entre ellas Madrid, Ámsterdam y Sídney. Los mapas contienen las claves para resolver cada caso y la dificultad varía según el escenario, desde ejercicios iniciales hasta desafíos de mayor complejidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar en papel las 128 páginas dedicadas a los casos de investigación. El formato físico facilita volver a páginas anteriores y contrastar las distintas rutas de huida durante la resolución de los casos.",
+      "texto": "Alfaguara publica CRIMEMAPS: ¿Dónde se esconde el asesino? 7 ciudades del mundo. 50 rutas de huida que investigar: Casos para detectives jóvenes y adultos en tapa blanda, con 128 páginas. La edición de Malla Books incorpora mapas ilustrados a todo color que contienen las pistas necesarias para resolver los casos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Dónde está el asesino?: Rastrea pistas, descarta ciudades y caza al culpable comparte con CRIMEMAPS: ¿Dónde se esconde el asesino? 7 ciudades del mundo. 50 rutas de huida que investigar: Casos para detectives jóvenes y adultos la investigación de un asesino mediante pistas geográficas. El primero plantea descartar ciudades para localizar al culpable; el segundo distribuye 55 casos entre 7 ciudades y utiliza mapas para reconstruir rutas de huida.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425376924"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a10d9e475f3ff83",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e8a86e10feca57bd",
+  "origen": "copilot-web"
 }

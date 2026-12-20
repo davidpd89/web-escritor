@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuada para lectores interesados en ficción vinculada al arte y en volúmenes de 368 páginas en castellano. Quienes busquen guías prácticas, manuales técnicos o relatos centrados en batallas explícitas encontrarán otro enfoque.",
+      "texto": "Sue Hubbard presenta a la protagonista de Chica de blanco definida por el color blanco en el título. Son 368 páginas de novela histórica vinculada también al arte y diseño. Esa doble adscripción y esa extensión distinguen la propuesta de una novela histórica breve.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura disponible en Tapa blanda, con 368 páginas en castellano. Es un formato manejable para lectura continuada en casa o en desplazamientos y funciona como opción física para regalar.",
+      "texto": "368 páginas componen Chica de blanco, de Sue Hubbard, en tapa blanda. Las afueras fecha esta edición en castellano el 2027-05-03. No aparecen Kindle ni tapa dura entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La espía rusa comparte con Chica de blanco un título breve centrado en una mujer definida por un rasgo. Ana María López Expósito la define como espía rusa; Sue Hubbard, por el blanco. En un caso manda el oficio y el origen, y en el otro, el color que nombra el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412977356"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "553defba35b64657",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

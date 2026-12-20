@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela breve de Laia Viñas, de 200 páginas. No encaja con quien busca un libro infantil, un ensayo o una obra extensa para varias semanas.",
+      "texto": "Las cáscaras: 33 (Barlovento), de Laia Viñas, pertenece a la narrativa contemporánea para adultos. El título lo identifica con el número 33 de Barlovento, una referencia para lectores que siguen las publicaciones de esta colección de Altamarea Ediciones.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Tapa blanda resulta práctica para leer en papel una novela de 200 páginas y prestarla después. El Kindle conviene a quien prefiere llevarla en el móvil o ajustar el tamaño de letra en pantalla.",
+      "texto": "Las cáscaras: 33 (Barlovento) puede elegirse en tapa blanda o Kindle. La edición impresa de Altamarea Ediciones tiene 200 páginas y está publicada en castellano; Kindle figura como alternativa digital de la obra de Laia Viñas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hilo rojo de la felicidad, de Thais Alonso, permite comparar Las cáscaras: 33 (Barlovento) con otra obra cuyo título utiliza una imagen concreta como referencia. Thais Alonso vincula un hilo rojo con la felicidad, mientras Laia Viñas elige las cáscaras y sitúa su libro dentro de Barlovento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419619921"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "62bc4ac20322d6e7",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

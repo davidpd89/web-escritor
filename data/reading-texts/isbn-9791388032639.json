@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca narrativa contemporánea en castellano de Diego del Alcázar. Encaja con lectores que siguen la colección Nuevos Tiempos de Ediciones Siruela; no encaja con quien quiere un manual práctico.",
+      "texto": "La idea de volver: 583 (Nuevos Tiempos), de Diego del Alcázar, pertenece a la narrativa contemporánea de Ediciones Siruela. Su título introduce el regreso como referencia temática y la identifica con el número 583 de Nuevos Tiempos, una colección dedicada en este caso a la ficción contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "editorial"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 272 páginas. Ese número de páginas se lee en pocos días y el formato blando facilita llevarlo en bolso.",
+      "texto": "El volumen 583 de Nuevos Tiempos, La idea de volver: 583 (Nuevos Tiempos), se publica en tapa blanda y contiene 272 páginas. Ediciones Siruela presenta esta obra de Diego del Alcázar en castellano, con fecha editorial del 28 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A veinte años, Luz: 582 (Nuevos Tiempos), de Elsa Osorio, comparte con La idea de volver: 583 (Nuevos Tiempos), de Diego del Alcázar, su pertenencia a Nuevos Tiempos. Ambos títulos introducen referencias temporales: el primero menciona veinte años y el segundo plantea la idea del regreso. Sus números, 582 y 583, permiten distinguirlos dentro de la misma colección.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388032738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8021d8f06080ce91",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

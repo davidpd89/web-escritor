@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Joseph Ernest de Becker se ocupa de Yoshiwara, el antiguo barrio de placer de Tokio, en 368 páginas de historia y ensayo. Encaja con quien siga la historia de Tokio y acepte una lectura extensa y detallada. Quien busque ficción actual o una guía breve de viaje no encaja aquí.",
+      "texto": "Joseph Ernest de Becker concentra La ciudad sin noche en Yoshiwara, identificado en el subtítulo como el antiguo barrio de placer de Tokio. Satori Ediciones lo incluye en Historia y le da 368 páginas. El interés está en ese barrio concreto, no en una panorámica general de Tokio.",
       "evidencias": [
         "autores",
         "titulo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "368 páginas en tapa blanda de Satori Ediciones se consultan mejor en casa, con tiempo para volver a nombres, lugares y notas sobre Yoshiwara. Es el único formato disponible, sin lectura en móvil para trayectos. El papel ayuda a marcar capítulos y a usar el volumen como obra de consulta.",
+      "texto": "368 páginas en tapa blanda forman el ejemplar de Satori Ediciones para La ciudad sin noche. No aparecen Kindle ni audiolibro entre los formatos disponibles. Quien quiera leer sobre Yoshiwara en esta edición cuenta solo con el volumen impreso.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor), de Serge Hutin, también reconstruye un ámbito histórico cerrado. La ciudad sin noche se desplaza a Yoshiwara y a Tokio.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388032585"
       ]
     }
   ],

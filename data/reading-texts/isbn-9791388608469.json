@@ -1,50 +1,39 @@
 {
   "id": "isbn-9791388608469",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Personal estatutario de centros sanitarios es el destinatario que nombra el título de Aissa Al-Lal Achhoud, Malik Mohand Moh y Bochra Hach Mimon Mimun. Son 32 páginas sobre la Ley Básica Reguladora de la Autonomía del Paciente.",
+      "texto": "Aissa Al-Lal Achhoud, Malik Mohand Moh y Bochra Hach Mimon Mimun aplican la Ley Básica Reguladora de la Autonomía del Paciente al personal estatutario de los centros sanitarios. El destinatario profesional queda nombrado en el propio título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "La Ley Básica Reguladora de la Autonomía del Paciente se aplica aquí al personal estatutario de los centros sanitarios, no a los pacientes en general. Aissa Al-Lal Achhoud, Malik Mohand Moh y Bochra Hach Mimon Mimun firman un texto breve, de 32 páginas. Ese alcance concreto lo separa de un manual general de derecho sanitario.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "32 páginas publica Palmito Books en tapa blanda, un folleto breve frente a un tratado extenso. El texto de Aissa Al-Lal Achhoud, Malik Mohand Moh y Bochra Hach Mimon Mimun está en castellano. No constan Kindle ni audiolibro.",
+      "texto": "32 páginas en tapa blanda de Palmito Books forman un texto muy breve en castellano. No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "autores",
-        "sinopsis_editorial",
-        "formatos_disponibles"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuidados de la urostomía en pacientes cistectomizados por cáncer de vejiga, de Alba Mira Sánchez, también se dirige al ámbito sanitario, pero a un cuidado concreto. Este libro se centra en cambio en la Ley Básica Reguladora de la Autonomía del Paciente.",
+      "texto": "Autonomía del paciente y derechos en la atención sanitaria: Información, consentimiento y documentación clínica, de Antonio Jesús Martín Ruiz, Soufian Tourich Ouaali y Adrián Santana Álvarez, detalla información y consentimiento. La Ley Básica Reguladora de la Autonomía del Paciente aplicada al personal estatutario de los centros sanitarios se dirige a ese personal concreto.",
       "evidencias": [
         "afines_catalogo",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9791388608414"
+        "isbn-9791388535499"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15144e58cc99e507",
+  "fuente_hash": "b9ebf5bfe0366f30",
   "origen": "meta-web"
 }

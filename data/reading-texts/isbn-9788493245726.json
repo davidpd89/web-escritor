@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cocina y viajes que quieren seguir la ruta de Hernán Cortés a través de Montserrat Clavé Jové. No encaja con quien busca solo recetario urbano actual, porque el libro se presenta como El sabor en la ruta de Hernán Cortés en tapa dura con enfoque de tiempo libre.",
+      "texto": "Montserrat Clavé Jové plantea El sabor en la ruta de Hernán Cortés uniendo cocina y viajes. Quien siga esa ruta concreta encontrará el eje en Hernán Cortés, no en un recetario general.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura con 248 páginas, edición de Proveedores Varios del 13 de abril de 2022. Ese formato sostiene mejor el uso en cocina y el regalo, y aguanta el manejo de un volumen de 248 páginas.",
+      "texto": "248 páginas en tapa dura componen la presentación de Proveedores Varios fechada el 2022-04-13. Se identifica con el ISBN 9788493245726 y no suma tapa blanda, Kindle ni audiolibro a los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mesa para tres: Una ruta gastronómica por la provincia de Huelva también combina ruta y gastronomía. Difiere en el territorio, Huelva frente a la ruta de Hernán Cortés de Montserrat Clavé Jové.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399248555"
       ]
     }
   ],

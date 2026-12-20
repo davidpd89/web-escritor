@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de fantasía y aventuras dispuestos a una novela larga, de 624 páginas, de Víctor Daniel Montenegro. No encaja con quien busque una lectura corta o autoconclusiva breve, porque el título lo identifica como Reinicio del mundo I.",
+      "texto": "Víctor Daniel Montenegro abre con Sombra de Eternidad: Reinicio del mundo I una lectura clasificada en Fantasía y Aventuras. El título lo identifica como el n.º I y la extensión alcanza 624 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, así que las 624 páginas se leen en un volumen grueso pensado para casa. Quien prefiera llevar novelas largas en el móvil no encontrará Kindle entre los formatos disponibles.",
+      "texto": "Víctor Daniel Montenegro edita Sombra de Eternidad: Reinicio del mundo I con Editorial Letra Minúscula en Tapa blanda como único formato. El volumen en castellano alcanza 624 páginas de Fantasía y Aventuras, con publicación el 2025-10-08.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "numero_paginas",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "GUARDIANES SENDAI: Y la Puerta del Sol, de Oscar López, anuncia guardianes y una puerta en su título. Sombra de Eternidad: Reinicio del mundo I se diferencia al presentar el reinicio del mundo y marcarse con I.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409947201"
       ]
     }
   ],

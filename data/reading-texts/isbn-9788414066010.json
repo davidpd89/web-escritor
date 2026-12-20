@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los bichos, de Delphine Huguet, trata un asunto del entorno natural desde una publicación clasificada como infantil. Sus 75 páginas encajan con el interés por los pequeños animales, mientras que quien busque una guía científica especializada encontrará aquí una orientación editorial distinta.",
+      "texto": "Los bichos, de Delphine Huguet, está destinado al público infantil interesado en los animales que reciben ese nombre. Ideaka Edelvives publica esta obra en castellano, con 75 páginas dedicadas a un tema concreto del mundo animal.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 75 páginas y cubierta de tapa dura, Los bichos ofrece una edición física en castellano de Ideaka Edelvives. La encuadernación rígida permite conservar el volumen para consultas repetidas y prescinde de pantallas durante la lectura.",
+      "texto": "Los bichos tiene una edición de 75 páginas en tapa dura, publicada por Ideaka Edelvives. El volumen de Delphine Huguet está editado en castellano y lleva fecha de publicación del 15 de marzo de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo",
+        "editorial",
         "idioma",
-        "editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Busca busca en el bosque (Álbumes ilustrados), de Caroline Dall'Ava, permite comparar Los bichos con otra lectura infantil relacionada con la observación del entorno natural. El primero plantea una búsqueda situada en el bosque, mientras Delphine Huguet centra su libro en los bichos, sin delimitar el tema a ese escenario.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414065990"
       ]
     }
   ],

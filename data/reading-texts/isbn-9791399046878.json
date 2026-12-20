@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Nueva Persépolis se dirige a lectores adultos que buscan narrativa de ciencia ficción en castellano. La obra de Andrés García Ferreiro pertenece a ese género y cuenta con 321 páginas. No responde a la búsqueda de una novela histórica realista ni de un ensayo sobre acontecimientos documentados.",
+      "texto": "La Nueva Persépolis, escrita por Andrés García Ferreiro, sitúa su propuesta en la ciencia ficción a lo largo de 321 páginas. Encaja con quien busca una novela especulativa editada por Edit-a.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Nueva Persépolis se publica en tapa blanda, con 321 páginas en castellano. Esta edición de Edit-a permite leer la novela en papel y conservarla en una biblioteca personal. Su extensión ofrece una referencia concreta para organizar la lectura por sesiones y valorar el volumen físico que se desea transportar.",
+      "texto": "Tapa blanda concentra las 321 páginas en castellano de La Nueva Persépolis, bajo el ISBN 9791399046878. Edit-a no ofrece aquí edición en tapa dura ni archivo Kindle, por lo que no hay contraste entre formatos físicos o digitales. La obra de Andrés García Ferreiro se consulta exclusivamente en ese volumen en rústica.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
+        "titulo",
+        "isbn13",
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónicas de Gaia y 2.350, ¡El año del contacto! comparten el horizonte de la ciencia ficción con La Nueva Persépolis. El texto de Andrés García Ferreiro concentra su desarrollo en 321 páginas editadas por Edit-a, frente a propuestas de antología o series corales del catálogo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
         "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388292170",
+        "isbn-9789560809582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "434019e208ef2913",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Caos de Elena Silva Rodríguez en Poesía y quiere una lectura breve de 44 páginas. No encaja con quien espera novela larga o ensayo, porque la edición se presenta como poemario.",
+      "texto": "Caos, de Elena Silva Rodríguez, pertenece al ámbito de la poesía y plantea desde su título el desorden como concepto central. Su extensión de 44 páginas delimita una publicación poética breve, dirigida a lectores adultos interesados en obras de este género.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 44 páginas se leen en una sentada y se prestan bien al regalo o a la lectura en voz alta. Es el único formato recogido para este título.",
+      "texto": "Caos se publica en tapa blanda, con 44 páginas en castellano. La edición de Servicios de Escritura Jphc, firmada por Elena Silva Rodríguez, está fechada el 20 de octubre de 2026 y se identifica mediante el ISBN 9791399258615.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "autores",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calma desinquieta, de Carmen María Berjano Rodríguez, ofrece una comparación temática con Caos, de Elena Silva Rodríguez, a partir del contraste entre sus títulos. Ambos remiten a estados de tensión o desorden, aunque Calma desinquieta combina dos ideas contrapuestas y Caos concentra su planteamiento nominal en un único concepto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388036637"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c5f3f637eb1617fd",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

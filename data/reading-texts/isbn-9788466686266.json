@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que acompañan a mayores y necesitan en Dame la mano: Una guía para aprender a cuidar al final de la vida, de Laura Ruiz, orientación sobre dependencia, demencia y autocuidado del cuidador. No encaja con quien busque una novela o un manual centrado solo en el paciente.",
+      "texto": "Laura Ruiz orienta Dame la mano: Una guía para aprender a cuidar al final de la vida (Somos B) hacia quienes acompañan a mayores con demencia, dependencia o duelo. El libro reúne recursos sobre autocuidado, decisiones difíciles y despedida a partir de su experiencia clínica y personal. Su enfoque se centra en sostener a quien cuida sin ignorar el cansancio o la culpa.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 304 páginas ofrecen espacio para anotar y consultarlo por etapas, desde los primeros signos hasta el duelo. En Kindle, Dame la mano: Una guía para aprender a cuidar al final de la vida se lleva en el móvil para revisar recursos en el día a día.",
+      "texto": "Ediciones B publica este título de 304 páginas en tapa blanda y también cuenta con edición en Kindle. La referencia impresa corresponde a la edición de 2027-01-07 en castellano bajo el sello Somos B. Quien busque el formato digital de Ediciones B dispone de la opción Kindle junto a la encuadernación en tapa blanda.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "formato_edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Manual de supervivencia psicológica. Todo lo que nadie te enseñó sobre salud mental (Psicología y autoayuda), de Marc Garrell Mollons, este volumen acota el trabajo emocional al acompañamiento al final de la vida. Con Deja de tratarte como el culo: De la autocrítica también se sale (Vivir Mejor), de Lorena Gascón, comparte el foco en el malestar interno, aunque aquí pesa el duelo y la dependencia ajena.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788441445550",
+        "isbn-9788427055988"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ca5aaeef0ab213d3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

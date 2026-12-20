@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viaje hacia los huesos: 1311 se dirige a lectores de poesía que buscan un volumen de extensión reducida. Sus 62 páginas ofrecen una lectura poética, distinta de la experiencia narrativa que busca quien prefiere novelas o relatos.",
+      "texto": "Viaje hacia los huesos: 1311, de Pelayo Fueyo, es un libro de poesía de 62 páginas. El título lo identifica como el n.º 1311, dato útil para no confundirlo con otros volúmenes numerados. Su brevedad lo sitúa como una lectura poética corta y cerrada.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 62 páginas, por lo que ocupa poco espacio y resulta fácil de transportar. El soporte impreso permite marcar fragmentos y volver a ellos durante sucesivas lecturas.",
+      "texto": "Visor Libros publica Viaje hacia los huesos: 1311, de Pelayo Fueyo, en tapa blanda de 62 páginas. La edición en castellano es del 2026-05-13 y el título lo identifica como el n.º 1311. Solo consta ese formato impreso para este libro de poesía de 62 páginas.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Baluarte: 1303, de Elvira Sastre, lleva una numeración cercana a la de Pelayo Fueyo. Viaje hacia los huesos: 1311 se distingue por su imagen de los huesos frente al baluarte de Elvira Sastre.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387745332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1088b3b8fbc22e3d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

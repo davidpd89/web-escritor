@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan cómic y humor en 240 páginas, con Albert Monteys y John Kennedy Toole en la autoría. No encaja con quien espera solo texto narrativo sin dibujo.",
-      "evidencias": [
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La conjura de los necios (Sillón Orejero) viene en tapa dura de Astiberri Ediciones, con 240 páginas de cómic y humor. La cubierta rígida protege mejor las páginas al releer, prestarlo o colocarlo junto a otros volúmenes gráficos. También es la opción a elegir para regalar a quien sigue a Albert Monteys o conoce el título de John Kennedy Toole.",
+      "texto": "Albert Monteys y John Kennedy Toole firman La conjura de los necios (Sillón Orejero) en una edición de Astiberri Ediciones. Quien busca esa obra en formato de cómic tiene aquí 240 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Astiberri Ediciones publica La conjura de los necios (Sillón Orejero), de Albert Monteys y John Kennedy Toole, en tapa dura con 240 páginas. Es la única opción disponible, en castellano, sin Kindle ni audiolibro para esta edición fechada el 2026-10-01. El ISBN 9791387927141 identifica ese volumen impreso dentro de cómic y novela gráfica.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatomía de un esqueleto (Sillón Orejero), de Pep Brocal, comparte la referencia Sillón Orejero en el título. Frente a ese volumen, La conjura de los necios (Sillón Orejero) lleva los nombres de Albert Monteys y John Kennedy Toole.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410332379"
       ]
     }
   ],

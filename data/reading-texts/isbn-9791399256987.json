@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en biografía política española que quieran seguir la trayectoria de Jose de quintana y llanera un liberal a contracorriente en contada por Pedro Pinto y Sancristoval. No encaja con quien busca ficción breve, porque son 530 páginas de fondo histórico.",
+      "texto": "La figura de Jose de quintana y llanera y su identificación como liberal a contracorriente constituyen el asunto de Jose de quintana y llanera un liberal a contracorriente en. Pedro Pinto y Sancristoval firma una obra situada entre la biografía y la historia, con una orientación hacia el estudio de una trayectoria personal vinculada al liberalismo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 530 páginas que piden lectura con marcapáginas y notas al margen. Al ser una edición extensa de Mercurio Editorial, la tapa blanda facilita transportarlo y consultarlo.",
+      "texto": "Las 530 páginas de Jose de quintana y llanera un liberal a contracorriente en se publican en tapa blanda. Mercurio Editorial presenta esta obra de Pedro Pinto y Sancristoval en castellano, con el ISBN 9791399256987 como referencia de la edición impresa.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo la sombra del Vesubio: Vida de Plinio: 120 (Biblioteca de Ensayo / Serie mayor) comparte con Jose de quintana y llanera un liberal a contracorriente en el interés por reconstruir una trayectoria personal desde una perspectiva histórica. Daisy Dunn centra su obra en la vida de Plinio, mientras que Pedro Pinto y Sancristoval identifica a Jose de quintana y llanera mediante su relación con el liberalismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788418708459"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "49948a05dffae5fc",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

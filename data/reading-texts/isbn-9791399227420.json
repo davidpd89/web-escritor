@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles aficionados a las aventuras fantásticas y dispuestos a afrontar una novela extensa. Sus 544 páginas pueden resultar menos adecuadas para quienes buscan una lectura breve.",
+      "texto": "La tiranía de la fe: 2 (Richard Swan) está pensada para seguidores de la fantasía de largo aliento; el título lo identifica como el n.º 2. Escrita por Richard Swan y publicada por Gamon Fantasy, alcanza las 544 páginas. Responde a quienes buscan continuidad dentro de la serie y un desarrollo amplio.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda proporciona una encuadernación flexible para una novela de 544 páginas. Por su extensión, resulta práctico distribuir la lectura en varias sesiones y utilizar un marcapáginas.",
+      "texto": "Gamon Fantasy ofrece La tiranía de la fe: 2 (Richard Swan) únicamente en tapa blanda, con 544 páginas fechadas el 2026-11-04. No se registran ediciones en tapa dura, audiolibro ni Kindle en el catálogo. Es una rústica voluminosa en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Acero y magia 1 - El aprendiz de Argéntea comparte el territorio fantástico, pero este volumen llega como continuación numerada y con 544 páginas en lugar de abrir un primer arco. Frente a Adria y la esfera en el espejo (La trilogía de las esferas), se distingue por vincularse a la firma de Richard Swan y a una entrega de numeración explícita.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387517175",
+        "isbn-9781953540522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ac0608ebb64338fa",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

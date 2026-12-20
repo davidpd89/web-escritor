@@ -4,19 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con adultos que leen ensayo y política y actualidad en un libro breve de Andrea Ros. Quien busque una novela de ficción no encontrará aquí ese planteamiento.",
+      "texto": "Comadres: El secreto era estar juntas (Imago Mundi), de Andrea Ros, se clasifica en Ensayo y Política y actualidad, además de Poder y política. Ediciones Destino lo fecha el 2025-03-05, con 192 páginas. El eje anunciado es estar juntas, bajo la palabra comadres.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda sirve para subrayar y releer sus 192 páginas en papel. El Kindle conviene para leerlo en desplazamientos y llevarlo junto a otros libros.",
+      "texto": "Ediciones Destino fecha el 2025-03-05 la tapa blanda de 192 páginas, con ISBN 9788423367146. Kindle es la segunda opción registrada para Comadres: El secreto era estar juntas (Imago Mundi). No figura audiolibro ni tapa dura.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los hijos de los boomers: De la muerte de la clase media al auge de una generación antisistema (Referentes), de Estefanía Molina, comparte el terreno político y social. Andrea Ros pone el foco en las comadres y estar juntas; Estefanía Molina, en los hijos de los boomers y la clase media.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788423369263"
       ]
     }
   ],

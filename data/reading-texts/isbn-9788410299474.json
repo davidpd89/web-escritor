@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea breve, ya que TIM (Hispánica) tiene 136 páginas. Quien prefiera una novela extensa o un libro de consulta encontrará aquí una lectura mucho más corta, firmada por Ray Loriga.",
+      "texto": "TIM (Hispánica) corresponde a lectores adultos interesados en narrativa contemporánea. Ray Loriga firma esta obra publicada dentro de Hispánica, con TIM como denominación central del título. Su extensión de 136 páginas la sitúa entre los volúmenes breves de narrativa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,15 +14,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato ligero para sus 136 páginas y cómodo para llevar fuera de casa. Sin Kindle entre los formatos disponibles, quien lea en pantalla tendrá que pasar al papel en esta edición.",
+      "texto": "TIM (Hispánica) tiene 136 páginas en tapa blanda. Alfaguara publicó esta edición de Ray Loriga en castellano en marzo de 2025, con ISBN 9788410299474. El volumen pertenece a Hispánica.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amado amo (Hispánica) comparte con TIM (Hispánica) su pertenencia a Hispánica y el empleo de una denominación breve como título. Rosa Montero utiliza una expresión formada por dos palabras, mientras que Ray Loriga identifica su obra mediante TIM. La diferencia visible está en la forma de presentar cada narración, aunque ambas pertenecen al ámbito de la ficción contemporánea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387975548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3a88fd73c4aa61f9",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

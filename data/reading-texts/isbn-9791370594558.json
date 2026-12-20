@@ -1,28 +1,40 @@
 {
   "id": "isbn-9791370594558",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien aborda Evaluación de tecnologías emergentes. (Como herramienta de innovación y competitividad de la salud digital) (Monografías) de Juan Francisco Pérez Gálvez buscando una monografía jurídica sobre salud digital. No encaja con quien busca ficción o divulgación ligera, porque el libro se encuadra en Manuales y formación y Derecho.",
+      "texto": "Juan Francisco Pérez Gálvez evalúa tecnologías emergentes como herramienta de innovación y competitividad de la salud digital. La colección Monografías respalda su enfoque especializado.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 188 páginas permiten subrayar y consultar como manual de trabajo; en Kindle se transporta entero en el móvil y facilita la búsqueda de términos. Los dos figuran como Tapa blanda y Kindle.",
+      "texto": "Editorial Tirant Lo Blanch ofrece Evaluación de tecnologías emergentes en tapa blanda de 188 páginas y en Kindle. La marca Monografías aparece en el título de ambas opciones. El impreso está en castellano.",
       "evidencias": [
+        "editorial",
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Trabajo decente. Evolución y nuevas perspectivas en el ámbito internacional (Monografías), de Olga Lenzi, comparte colección y mira al ámbito internacional. Evaluación de tecnologías emergentes se centra en salud digital.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411693868"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "757b2b040847dc9f",
+  "fuente_hash": "806cc1871c7ebc03",
   "origen": "meta-web"
 }

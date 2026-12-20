@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791387913359",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José María Rodríguez De Santiago, Gabriel Doménech Pascual y Luis Arroyo Jiménez firman un tratado de Derecho administrativo centrado en estructuras y formas. Quien busque una introducción breve o divulgación general encontrará un volumen de consulta especializada.",
+      "texto": "Volumen II. Estructuras. Formas delimita esta parte del Tratado de Derecho administrativo. Lo firman José María Rodríguez De Santiago, Gabriel Doménech Pascual y Luis Arroyo Jiménez.",
       "evidencias": [
         "titulo",
         "autores"
@@ -12,15 +12,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "1164 páginas en tapa dura están pensadas para permanecer en mesa o biblioteca y consultarse por secciones. Transportarlo a diario resulta menos práctico que dejarlo como referencia fija.",
+      "texto": "Tratado de Derecho administrativo: Volumen II. Estructuras. Formas alcanza 1164 páginas en tapa dura. Marcial Pons Ediciones Jurídicas y Sociales publica en castellano a José María Rodríguez De Santiago, Gabriel Doménech Pascual y Luis Arroyo Jiménez solo en esa presentación.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual de Derecho administrativo 4ª ed. (Manuales universitarios), de Francisco Velasco Caballero y Mercé Darnaculleta Gardella, comparte materia administrativa. Este Tratado se presenta como Volumen II. Estructuras. Formas, no como manual universitario.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388286117"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "580b1aa1955d9af5",
+  "fuente_hash": "264632f43d6d8077",
   "origen": "meta-web"
 }

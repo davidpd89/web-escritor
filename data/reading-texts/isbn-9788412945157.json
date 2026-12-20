@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que aceptan un volumen breve, de 96 páginas, de Richard Siken. No encaja con quien busque una novela o relatos extensos, aunque la edición también mencione relatos.",
+      "texto": "Crush: 28, de Richard Siken, es poesía en 96 páginas de Ultramarinos Editorial, también vinculada a relatos. Quien busca un poemario breve identificado con el 28 tiene aquí esa edición en castellano, con fecha 2025-11-14. Su extensión lo sitúa lejos de una antología extensa.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "autores",
+        "editorial",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda de Ultramarinos Editorial, adecuada para un libro de poesía de 96 páginas de Richard Siken. Su brevedad lo hace fácil de llevar, abrir por cualquier parte y releer poemas sueltos sin cargar un tomo grande. No hay Kindle entre los formatos disponibles para leerlo en el móvil.",
+      "texto": "Ultramarinos Editorial edita Crush: 28, de Richard Siken, solo en tapa blanda. Las 96 páginas salieron en castellano con fecha 2025-11-14. No figuran Kindle ni audiolibro entre los formatos disponibles para este poemario.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "categorias",
-        "autores"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El siglo: 37 comparte la numeración en el título, pero cambia Crush por El siglo. Antología de la poesía taiwanesa contemporánea (Ediciones Especiales) se diferencia porque reúne poesía taiwanesa contemporánea en antología.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412945140",
+        "isbn-9791387745615"
       ]
     }
   ],

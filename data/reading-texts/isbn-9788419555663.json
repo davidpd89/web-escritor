@@ -4,18 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de arte y diseño interesados en la práctica de las tintas planas desde una mirada de ensayo breve. No encaja con quien busca un manual técnico de impresión o un libro de autoayuda general, aunque la editorial lo mencione en autoayuda.",
+      "texto": "José David López Sánchez coloca a un impostor entre tintas planas en un ensayo de 92 páginas. Un impostor entre tintas planas interesa a quien lee sobre arte y diseño en formato breve.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en Tapa blanda con 92 páginas, extensión de lectura en una tarde que funciona bien para anotar y transportar. Al ser un volumen corto, el blando resulta cómodo para consulta rápida en mesa de trabajo.",
+      "texto": "Experimenta encuaderna en tapa blanda las 92 páginas de Un impostor entre tintas planas, de José David López Sánchez. No figuran Kindle ni audiolibro entre los formatos disponibles. Es una edición en castellano con ISBN 9788419555663 y fecha editorial de 2026-10-08.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "DEFINICIÓN Y SOSTENIBILIDAD: Dos ensayos fundamentales sobre diseño industrial, de José Manuel Mateo Hernández, reúne dos ensayos sobre diseño industrial. Un impostor entre tintas planas es un ensayo único centrado en las tintas planas, y GERMINAL: Diseño de Guerrilla, de Felipe Ibáñez, anuncia un diseño de guerrilla.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419555472",
+        "isbn-9788419555588"
       ]
     }
   ],

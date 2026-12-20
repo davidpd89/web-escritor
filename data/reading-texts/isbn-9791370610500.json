@@ -1,29 +1,41 @@
 {
   "id": "isbn-9791370610500",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La salud laboral ante los riesgos emergentes: Digitalización, vulnerabilidad, clima y tutela preventiva (Monografía) está dirigido a lectores adultos interesados en la prevención laboral y su tratamiento jurídico. Su enfoque especializado se aleja de los libros generales de bienestar, salud personal o divulgación sobre el clima.",
+      "texto": "Maria Olaya Martin Rodriguez replantea la protección en el trabajo más allá del daño físico. Incorpora la salud mental y social, la gestión mediante algoritmos, el clima y la desconexión.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta sus 300 páginas en un volumen físico para lectura y consulta. Es el formato disponible para quienes prefieren trabajar con documentación impresa y conservar el libro como material profesional.",
+      "texto": "Maria Olaya Martin Rodriguez trata digitalización, vulnerabilidad y clima en 300 páginas. Aranzadi publica La salud laboral ante los riesgos emergentes: Digitalización, vulnerabilidad, clima y tutela preventiva (Monografía) en castellano y solo en tapa blanda.",
       "evidencias": [
+        "autores",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "editorial",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El teletrabajo y la conciliación de la vida familiar y laboral en España (Monografía) se ocupa del trabajo a distancia y la conciliación. La salud laboral ante los riesgos emergentes: Digitalización, vulnerabilidad, clima y tutela preventiva (Monografía) añade clima, vulnerabilidad y tutela preventiva.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370610364"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc8bb19539f7861f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b1d1399db7d8b8c2",
+  "origen": "meta-web"
 }

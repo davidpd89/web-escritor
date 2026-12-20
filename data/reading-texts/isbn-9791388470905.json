@@ -1,31 +1,47 @@
 {
   "id": "isbn-9791388470905",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca un texto breve de oración dentro de Religión y espiritualidad. Conocer a Dios por la oración, de José A. Sánchez Calzado, encaja con lectores que prefieren una lectura corta en castellano; quien espere un ensayo extenso o una guía práctica con ejercicios no lo encontrará aquí.",
+      "texto": "José A. Sánchez Calzado centra Conocer a Dios por la oración en el vínculo espiritual a través del rezo, dentro del ámbito de Religión y espiritualidad. Su extensión breve de 74 páginas apunta a una lectura contenida en castellano, publicada por Editorial Autografía el 2026-10-09. Quien busque un tratado extenso o una biografía no lo encontrará en estos datos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, en edición de Editorial Autografía. Sus 74 páginas se leen en una tarde y el formato físico facilita subrayar y llevarlo a mano.",
+      "texto": "La oferta de Conocer a Dios por la oración se limita a Tapa blanda con Editorial Autografía, en una edición de 74 páginas. El registro de ISBN 9791388470905 no recoge alternativas digitales ni de audio. Así, la decisión se reduce a adquirir este ejemplar impreso en castellano.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Comienza con la oración: 250 Oraciones de esperanza y fortaleza, Conocer a Dios por la oración comparte el eje de la oración, aunque el título de José A. Sánchez Calzado no especifica un repertorio numérico de plegarias en su cabecera. También difiere de Buscando la luz: Experiencias cercanas a la muerte y nostalgia de la eternidad: 32 (Panorama), que gira en torno a vivencias cercanas a la muerte más que al planteamiento directo del título de Editorial Autografía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788429333312",
+        "isbn-9781400239924"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3c71889b4357c0b",
-  "origen": "meta-web"
+  "fuente_hash": "9a01e0d48a6530b3",
+  "origen": "gemini-web"
 }

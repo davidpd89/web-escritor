@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388025921",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con juristas, gestores deportivos y estudiantes de Derecho que necesitan comentarios prácticos al reglamento de transferencias FIFA 2027 de Gustavo Abreu, Miguel Cardenal Carro y Gabriel César Lozano. No encaja con quien busca una crónica periodística del fútbol o una lectura de ocio.",
+      "texto": "El régimen jurídico de las transferencias reguladas por FIFA es el objeto de El reglamento de transferencias FIFA 2027: Comentarios prácticos. Gustavo Abreu, Miguel Cardenal Carro y Gabriel César Lozano centran el libro en los comentarios prácticos a una normativa deportiva identificada con 2027, un asunto de interés para el estudio y la aplicación del derecho deportivo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,20 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 358 páginas dedicadas a El reglamento de transferencias FIFA 2027: Comentarios prácticos, con autoría de Gustavo Abreu, Miguel Cardenal Carro y Gabriel César Lozano. El volumen de Ediciones Laborum, en castellano y encuadrado en Derecho, se presta al subrayado, a los posits y al uso en despacho, clase o tribunal.",
+      "texto": "Ediciones Laborum reúne El reglamento de transferencias FIFA 2027: Comentarios prácticos en 358 páginas de tapa blanda. El volumen está publicado en castellano y corresponde a la edición editorial fechada el 29 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores",
         "titulo",
         "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
         "idioma",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comentarios al Reglamento Europeo de Inteligencia Artificial comparte con El reglamento de transferencias FIFA 2027: Comentarios prácticos el enfoque de comentario sobre una regulación concreta. Moisés Barrio Andrés se ocupa del Reglamento Europeo de Inteligencia Artificial y de sus obligaciones para proveedores y usuarios, mientras que Gustavo Abreu, Miguel Cardenal Carro y Gabriel César Lozano se concentran en las transferencias reguladas por FIFA.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388078798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c4024d69da94dc8",
-  "origen": "meta-web"
+  "fuente_hash": "eb49e07e931685ca",
+  "origen": "copilot-web"
 }

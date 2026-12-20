@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de la poesía y prefieren libros de extensión reducida. Sus 94 páginas permiten alternar la lectura con otras obras, mientras que quienes buscan una novela extensa encontrarán una propuesta de otro género.",
+      "texto": "Poemas breves y contención verbal definen Un bosque de pocas palabras, firmado por Ignacio Lombo Montañés. Encaja con lectores de poesía contemporánea que prefieren composiciones recogidas frente a desarrollos extensos.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un bosque de pocas palabras se presenta en tapa blanda, con 94 páginas de poesía en castellano. Su extensión reducida y su encuadernación flexible facilitan llevarlo en el bolso o la mochila para leer durante los desplazamientos. El formato impreso también permite marcar los poemas, anotar versos al margen y volver a determinadas páginas durante la relectura.",
+      "texto": "Con 94 páginas en tapa blanda, la edición de Editorial la Fragua del Trovador sale en castellano con fecha 2026-12-01. No figura alternativa digital ni de cubierta rígida entre sus formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Bosque sin frontera: 133 (PALABRAS MAYORES), de Miguel Rosales Jaldo, este poemario de Ignacio Lombo Montañés mantiene el vínculo con la lírica del catálogo. La diferencia está en su extensión de 94 páginas y en la ausencia de numeración de serie en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399276794"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6e430510d3cdeee4",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

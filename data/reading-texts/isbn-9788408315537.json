@@ -1,29 +1,51 @@
 {
   "id": "isbn-9788408315537",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jordan B. Peterson propone una nueva perspectiva sobre una historia bíblica en 672 páginas. Va a quien lee religión y psicología con tiempo; no a quien busca una introducción breve ni ficción.",
+      "texto": "Jordan B. Peterson relee relatos bíblicos desde una clave psicológica y simbólica en un volumen extenso. Conecta con lectores atraídos por la exégesis interpretativa vinculada a la conducta humana.",
       "evidencias": [
         "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Nosotros que luchamos con Dios: Una nueva perspectiva sobre la mayor historia jamás contada (Divulgación) articula reflexión religiosa y lectura psicológica. El tono es divulgativo y de largo aliento sobre textos fundacionales.",
+      "evidencias": [
         "titulo",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Libro de bolsillo en tapa blanda para 672 páginas facilita llevar un volumen grueso sin tapa dura. Es el único formato, así que la lectura prolongada será en papel.",
+      "texto": "Booket publica Nosotros que luchamos con Dios: Una nueva perspectiva sobre la mayor historia jamás contada (Divulgación) en libro de bolsillo con 672 páginas y tapa blanda. La ficha recoge la edición Libro de bolsillo · Booket en castellano, ISBN 9788408315537, fechada el 2026-02-18. Tampoco figuran en este catálogo variantes en tapa dura, e-book o audiolibro.",
       "evidencias": [
-        "edicion",
+        "editorial",
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al comienzo era el amor: Psicoanálisis y fe (Biblioteca de Psicoanálisis), de Julia Kristeva: Al comienzo era el amor: Psicoanálisis y fe (Biblioteca de Psicoanálisis), de Julia Kristeva. cruza psicoanálisis y religión desde una tradición teórica distinta. Casados y Felices: Guía de psicología y espiritualidad para las relaciones de pareja, de John Yzaguirre, Claire Frazier-Yzaguirre: Casados y Felices: Guía de psicología y espiritualidad para las relaciones de pareja, de John Yzaguirre, Claire Frazier-Yzaguirre. adopta un formato de guía práctica para vínculos.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425454462",
+        "isbn-9781565485587"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "afbc8cd6085686c1",
-  "origen": "meta-web"
+  "fuente_hash": "06ced0cdb1d05166",
+  "origen": "gemini-web"
 }

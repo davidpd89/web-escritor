@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual de señoritas para ganar la guerra, de Annie Lyons, es novela histórica de 416 páginas con señoritas y guerra en el título. Pide gusto por ficción ambientada en el pasado y tiempo para una novela extensa. Quien busque historia sin ficción, con aparato documental, encontrará personajes y trama.",
+      "texto": "Annie Lyons titula su novela Manual de señoritas para ganar la guerra, con las señoritas y la guerra como eje visible. Editorial Planeta la clasifica como novela histórica y el volumen alcanza 416 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Annie Lyons está en tapa dura y en Kindle, con 416 páginas de referencia. La tapa dura sirve para regalo, estantería y relectura en casa. En Kindle, la novela se lleva en el móvil sin cargar el volumen.",
+      "texto": "Editorial Planeta ofrece Manual de señoritas para ganar la guerra en tapa dura y en Kindle. La versión impresa suma 416 páginas, dato que no se traslada al Kindle en los formatos disponibles.",
       "evidencias": [
-        "autores",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La esposa alemana: Una emocionante novela inspirada en hechos reales de la Segunda Guerra Mundial, de Kelly Rimmer, comparte la guerra en el título, pero precisa Segunda Guerra Mundial y hechos reales. Conspiración en Londres, de Felipe Pigna, cambia las señoritas de Annie Lyons por una conspiración situada en Londres.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408315797",
+        "isbn-9788408329688"
       ]
     }
   ],

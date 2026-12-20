@@ -1,28 +1,44 @@
 {
   "id": "isbn-9786073866163",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en conocer los principios de la negociación dentro del ámbito económico y empresarial. Su objeto de estudio es la negociación, por lo que responde a una necesidad diferente de la de quienes buscan formación especializada en fiscalidad o contabilidad.",
+      "texto": "Alfred Font Barrot ordena Las 12 leyes de la negociación / The 12 Laws of Negotiation en 12 leyes. Quien negocia en trabajo o empresa tiene aquí un esquema numerado, no una historia de casos sueltos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Debolsillo presenta 192 páginas en tapa blanda. El formato permite utilizar el ejemplar como material de consulta, señalar los principios de negociación y recuperar las anotaciones antes de preparar una reunión.",
+      "texto": "Debolsillo registra Las 12 leyes de la negociación / The 12 Laws of Negotiation el 19 de mayo de 2026, con ISBN 9786073866163. Alfred Font Barrot suma 192 páginas en tapa blanda y en castellano. Kindle y audiolibro no figuran entre sus formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Negociación y resolución de conflictos-ADGD236PO, de Tamara Cerrillo Paneque, comparte negociación como palabra central. Las 12 leyes de la negociación / The 12 Laws of Negotiation se organiza en 12 leyes, frente a la resolución de conflictos del otro título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388586002"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2083090cb3b0bcd6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "80749f4f2645d612",
+  "origen": "meta-web"
 }

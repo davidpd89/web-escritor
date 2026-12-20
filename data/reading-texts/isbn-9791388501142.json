@@ -1,29 +1,42 @@
 {
   "id": "isbn-9791388501142",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita en castellano un material breve de 16 páginas sobre trastorno obsesivo-compulsivo en la infancia y la adolescencia firmado por Emmanuel Isaías Sarmiento Hernández. No encaja con quien busca narrativa o autoayuda general, porque está incluido en Psicología y en Manuales y formación.",
+      "texto": "Trastorno obsesivo-compulsivo en la infancia y la adolescencia es el tema clínico de Emmanuel Isaías Sarmiento Hernández. Las 10 Preguntas Clave en Psiquiatría Clínica ordenan el contenido como consulta rápida.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 16 páginas que se leen de una sentada y se pueden llevar a consulta o clase. Al ser tan corto, el papel facilita marcar preguntas clave sin depender de batería.",
+      "texto": "16 páginas en tapa blanda publica Permanyer en castellano. 10 Preguntas Clave en Psiquiatría Clínica condensa en ese cuadernillo el trastorno obsesivo-compulsivo en la infancia y la adolescencia. Emmanuel Isaías Sarmiento Hernández firma un formato de consulta muy breve.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando el cuerpo habla: Un abordaje integrador del trastorno conversivo (Psicología Psiquiatría Psicoterapia) trata otro trastorno, el conversivo. Las huellas del apego: Cómo promover el bienestar y la seguridad emocional en la infancia y la adolescencia (Manuales prácticos) comparte la franja de edad, pero se centra en el apego.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788449338663",
+        "isbn-9788436851816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5db09d8d7a4cf06",
+  "fuente_hash": "929811ed1be9a85c",
   "origen": "meta-web"
 }

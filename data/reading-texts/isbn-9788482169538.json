@@ -1,31 +1,34 @@
 {
   "id": "isbn-9788482169538",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara rutas de montaña por la Sierra de la Albera y Cap de Creus y busca una guía de viaje centrada en esa zona. No sirve para quien espera una novela o una guía general de otros destinos, porque Sierra de la Albera y Cap de Creus: Guia de viaje y rutas de montaña: 73 (El mundo de los Pirineos), de Jordi Bastart i Casse, se limita a ese territorio.",
+      "texto": "Sierra de la Albera y Cap de Creus guía a quien prepara rutas de montaña por esa zona concreta. Jordi Bastart i Casse firma el volumen 73 de El mundo de los Pirineos, con 168 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato manejable para consultar las 168 páginas antes de salir y llevarlo en la mochila. Al no haber otra opción, la elección se reduce a ese ejemplar en papel de Sua Edizioak.",
+      "texto": "Sua Edizioak publica Sierra de la Albera y Cap de Creus: Guia de viaje y rutas de montaña: 73 (El mundo de los Pirineos) en tapa blanda. Jordi Bastart i Casse suma 168 páginas en castellano, con Tapa blanda como único formato disponible.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a 35 ascensiones mas bellas. Pirineo oriental: 158 (El mundo de los Pirineos), de Gorka Lopez Calleja, porque ambos títulos pertenecen a El mundo de los Pirineos y tratan rutas de montaña. Se diferencia en el ámbito: este se centra en la Sierra de la Albera y Cap de Creus, mientras que aquel anuncia ascensiones del Pirineo oriental.",
+      "texto": "35 ascensiones mas bellas. Pirineo oriental: 158 (El mundo de los Pirineos), de Gorka Lopez Calleja, comparte colección con esta guía. La diferencia está en el territorio: Pirineo oriental frente a Sierra de la Albera y Cap de Creus.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788482169699"
@@ -34,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f4a977f463038430",
+  "fuente_hash": "a9e63ac89e1d532a",
   "origen": "meta-web"
 }

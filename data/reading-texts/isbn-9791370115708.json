@@ -1,30 +1,57 @@
 {
   "id": "isbn-9791370115708",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien consulta prevención de riesgos laborales y el Reglamento de los servicios de prevención. Sus 102 páginas no encajan con quien busca un tratado amplio de derecho laboral.",
+      "texto": "Prevención de riesgos laborales es el eje para quien consulta la Ley de Prevención de Riesgos Laborales junto a su Reglamento de los servicios de prevención. S.L. Editorial Colex lo condensa en 102 páginas de texto legal basico.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Ley de Prevención de Riesgos Laborales y Reglamento de los servicios de prevención forman las dos piezas nombradas en el título de S.L. Editorial Colex. Concordancias, modificaciones resaltadas y un completo índice analítico completan un texto legal basico de 102 páginas. Colex lo fecha el 2025-01-01, con ISBN 9791370115708.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Colex consta solo en tapa blanda, con 102 páginas en castellano para llevar la Ley de Prevención de Riesgos Laborales y el Reglamento de los servicios de prevención al lugar de trabajo. En papel se usa el índice analítico, se siguen concordancias y se anotan consultas concretas al margen. Su brevedad facilita transportarlo, sin versión Kindle entre los formatos disponibles.",
+      "texto": "102 páginas en tapa blanda resumen la presentación física de Colex para Ley de Prevención de Riesgos Laborales y Reglamento de los servicios de prevención. S.L. Editorial Colex la publica en castellano el 2025-01-01, con ISBN 9791370115708. No hay tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estatuto del Trabajo Autónomo y Legislación complementaria: Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico) comparte el trabajo como ámbito, pero se centra en el trabajo autónomo. Legislación administrativa: Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico) mantiene concordancias e índice y pasa a materia administrativa.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370115685",
+        "isbn-9791370116019",
+        "isbn-9791370115500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57ba8ebf21ef9380",
+  "fuente_hash": "b906d26050270c93",
   "origen": "meta-web"
 }

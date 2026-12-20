@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en vivienda y desigualdad, los ejes que nombra el título de Javier Gil. Es un ensayo de 248 páginas publicado por Capitán Swing. No encaja con quien busque ficción o una guía práctica de compra de vivienda.",
+      "texto": "Javier Gil firma Generación inquilina: Un nuevo paradigma de vivienda para acabar con la desigualdad (Ensayo). Quien busca un ensayo sobre vivienda y desigualdad tiene el tema declarado en el subtítulo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "editorial"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en la edición de Capitán Swing. Sus 248 páginas dan un volumen intermedio para leer y subrayar en papel. Es el único formato entre los disponibles para este título.",
+      "texto": "Generación inquilina: Un nuevo paradigma de vivienda para acabar con la desigualdad (Ensayo), de Javier Gil, se edita en tapa blanda con Capitán Swing Libros. El ensayo suma 248 páginas en castellano sobre vivienda y desigualdad. La edición de 2026 no incluye Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Deconstruyendo el problema de la vivienda: Mitos, realidades y políticas para solucionarlo (Deusto), de Josep María Raya, porque ambos abordan el problema de la vivienda. Se diferencia de ¿Por qué cada vez es más difícil tener casa? (Plural), de Juan Manuel Rodilla, porque Generación inquilina: Un nuevo paradigma de vivienda para acabar con la desigualdad (Ensayo) pone el foco en la desigualdad.",
+      "texto": "¿Por qué cada vez es más difícil tener casa? (Plural), de Juan Manuel Rodilla, formula el problema de la vivienda como pregunta. Un país sin casas: Cómo el intervencionismo político rompió el mercado de la vivenda pone el acento en el intervencionismo político, frente al nuevo paradigma que anuncia Javier Gil.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788423441556",
-        "isbn-9791370383923"
+        "isbn-9791370383923",
+        "isbn-9791387649241"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "601469d934a7b6ae",
+  "fuente_hash": "82746157f0c580c8",
   "origen": "meta-web"
 }

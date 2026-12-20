@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja en bioética y quiere una base sobre persona desde filosofía. No encaja con quien busca una guía práctica de salud o una lectura de divulgación ligera sin marco académico.",
+      "texto": "Persona en bioética (Astrolabio Ciencias Sociales), de Juan Manuel Burgos, orienta su lectura hacia la reflexión filosófica sobre problemas bioéticos. Reúne 216 páginas bajo el sello de Ediciones Universidad de Navarra, S.a., con perfil académico y formativo. Conviene a quien busca fundamentación conceptual antes que casuística clínica inmediata.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda y tiene 216 páginas. Ese volumen ligero se presta a subrayar y a llevar a clase sin añadir peso.",
+      "texto": "Ediciones Universidad de Navarra, S.a. publica Persona en bioética (Astrolabio Ciencias Sociales) en tapa blanda, con 216 páginas en castellano. El catálogo registra únicamente esa encuadernación bajo el ISBN 9788431341886, fechada el 2026-11-20. No consta edición electrónica ni en tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "formato_edicion",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De lo natural a lo normativo: un diálogo posible (y necesario) entre la ética y las ciencias (Astrolabio Antropología y Ética), de María Soledad Paladino, Mariano Asla, comparte la serie Astrolabio y el cruce ético, pero centra el debate en el vínculo entre ética y ciencias. Biociencias y humanismo: Reflexiones sobre ética, tecnociencia y vida (Fuera de Colección), de Luis Montuenga Badía, Miguel Pérez De Laborda, amplía el foco hacia la tecnociencia fuera de colección.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431341695",
+        "isbn-9788431341398"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8269d9d37659889e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

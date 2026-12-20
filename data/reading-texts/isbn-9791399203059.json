@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el pensamiento político y el cuestionamiento de las ideas de izquierda. Su planteamiento filosófico encaja con quienes buscan examinar argumentos, frente a quienes prefieren una crónica periodística o una narración de acontecimientos históricos.",
+      "texto": "Félix Ovejero Lucas pregunta ¿Ha muerto la izquierda?: Refutaciones y conjeturas (ENSAYO) en 144 páginas. El debate se plantea como refutación y conjetura, no como crónica de partidos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 144 páginas en castellano. Su extensión permite abordar el ensayo en pocas sesiones y reservar espacio entre lecturas para examinar los argumentos o contrastarlos con otros textos políticos.",
+      "texto": "Página Indómita lo deja en tapa blanda, con 144 páginas e ISBN 9791399203059. La fecha editorial es el 25 de enero de 2027 y el texto se ofrece en castellano. No aparece en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Economía versus política: Peligros de las medidas que los economistas aconsejan a los políticos (ENSAYO) también discute política, pero desde los consejos de los economistas. Sobre el fascismo: Textos escogidos (ENSAYO), de Miguel de Unamuno, reúne textos escogidos sobre otro objeto.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412818796",
+        "isbn-9791399203028"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "48281612a5462d43",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

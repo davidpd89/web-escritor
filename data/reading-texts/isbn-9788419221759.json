@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pueden llamarme Ulises encaja con lectores de narrativa contemporánea que buscan una obra de extensión reducida. Sus 67 páginas responden menos a las preferencias de quienes desean una lectura prolongada durante numerosas sesiones.",
+      "texto": "Pueden llamarme Ulises es una obra de narrativa contemporánea de Javier Muro cuyo título adopta la forma de una presentación en primera persona. Esa elección sitúa la identidad de quien habla como referencia inicial de la lectura. La obra pertenece al ámbito de la ficción contemporánea y presenta una extensión breve.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite llevar consigo una obra de apenas 67 páginas. Su extensión facilita la lectura durante desplazamientos o en sesiones breves, con un ejemplar físico que ocupa poco espacio.",
+      "texto": "Las 67 páginas de Pueden llamarme Ulises se presentan en tapa blanda. Editorial Siníndice publica esta edición de Javier Muro en castellano, con fecha del 18 de noviembre de 2026. Su extensión corresponde a un volumen breve dentro de la narrativa contemporánea.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con ojos de niña: Una novela sobre el arte de acompañar y Pueden llamarme Ulises comparten una formulación narrativa que destaca una perspectiva personal. Javier de María Ortiz identifica expresamente una mirada infantil y el acompañamiento como asunto de su novela, mientras Javier Muro introduce su obra mediante una voz que propone ser llamada Ulises. La diferencia está en el enfoque anunciado por cada título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409945078"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a43c2c971b84d60b",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

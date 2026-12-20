@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que prefieren microrrelatos y volúmenes muy breves, de 34 páginas, con varias autorías. No encaja con quien busque una novela o una sola voz narrativa sostenida.",
+      "texto": "34 páginas comparten Camila Herrera Mendoza, Natalia Villanueva Fernández, Gean Luca Edu Romero Romero y los demás autores de Micro Relatos Peruanos. La brevedad extrema y la autoría colectiva definen la lectura, con lo peruano como marco del título. Se publicó en 2022 como libro de relatos.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "autores"
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Lulu.com en tapa blanda reduce Micro Relatos Peruanos a 34 páginas que se leen de una sentada y se guardan sin ocupar apenas sitio. Al ser tan breve, el papel no supone una carga para llevarlo encima y permite pasarlo a otro lector al terminar. No hay formato digital, por lo que no se puede abrir en el móvil ni leerlo en pantalla en un trayecto.",
+      "texto": "Micro Relatos Peruanos existe solo en tapa blanda, con apenas 34 páginas. No hay Kindle ni tapa dura para esta recopilación colectiva de 2022. El formato impreso es, por tanto, la única vía registrada.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adviento Fantástico, de Ana Saiz y David Fernández Vaamonde, comparte con Micro Relatos Peruanos la autoría compartida y la pieza breve. Escultores de hombres, de Claudio Landete, tiene un solo autor.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798298825436",
+        "isbn-9781409213062"
       ]
     }
   ],

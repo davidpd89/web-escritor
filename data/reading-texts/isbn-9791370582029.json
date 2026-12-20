@@ -4,23 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en los cómics de superhéroes que incorporan elementos de misterio y suspense. Se aleja de las preferencias de quienes buscan exclusivamente aventuras fantásticas o novelas de investigación escritas en prosa.",
+      "texto": "Reinterpretación de Batman, Green Arrow y The Question a cargo de Gabriel Hardman que recoge los números 1-4 de Arcadia. Interesa a lectores adultos de misterio y thriller que buscan una versión del trío de los años ochenta situada en un contexto social tenso.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Bajo el sello DC Black Label, esta obra de Gabriel Hardman sitúa a Batman, Green Arrow y The Question en un escenario de fractura social y crisis económica profunda. Reúne cuatro entregas de Arcadia con un enfoque de intriga y tensión política.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 152 páginas del volumen durante su conservación y las consultas posteriores. Su extensión permite disponer de una edición física relativamente manejable, aunque la cubierta rígida añade peso frente a una encuadernación flexible.",
+      "texto": "Con 152 páginas encuadernadas en tapa dura, este volumen de Gabriel Hardman bajo el sello Panini DC reúne los números 1-4 de Batman/Green Arrow/The Question: Arcadia. La ficha no contempla tapa blanda, edición digital ni audiolibro para esta referencia (ISBN 9791370582029). Está editado en castellano y su publicación editorial figura el 2026-12-17.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Archivos dc watchmen, de Alan Moore y Dave Gibbons, comparte el trasfondo de revisión adulta de personajes en un entorno social convulso, aunque aquí el protagonismo recae en el trío de Batman, Green Arrow y The Question. Se distancia por completo del tono de misterio con humor de InvestiGators 1 - Agentes con muchos dientes (Misterios y risas), de John Patrick Green.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370132880",
+        "isbn-9788410190139"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e31b48712b9a6d2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "57c4cce86ff4a1fa",
+  "origen": "gemini-web"
 }

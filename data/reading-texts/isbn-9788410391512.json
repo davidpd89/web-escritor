@@ -4,38 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El chico nuevo, de Sarina Bowen, es romance en 384 páginas, con la llegada que anuncia el título como punto de partida visible. Encaja con quien lee novelas amorosas de extensión media y sigue una relación como eje. Quien prefiera fantasía, misterio o historias sin componente romántico no encontrará aquí su terreno.",
+      "texto": "Sarina Bowen titula su novela El chico nuevo y la publica en Titania como romance contemporáneo de 384 páginas. El chico del título es el centro anunciado de la historia, frente a un romance presentado por una ciudad o una serie. La fecha 2026-06-09 sitúa esta edición en castellano entre las novedades de Titania.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "384 páginas en tapa blanda de Titania se leen en casa y se transportan sin el peso ni la rigidez de la tapa dura. Es el único formato disponible, así que no cabe seguirlo en móvil ni en lector electrónico. Para prestarlo tras terminarlo, el papel flexible resulta práctico aunque se marque con el uso.",
+      "texto": "El chico nuevo, de Sarina Bowen, se puede leer en tapa blanda o en Kindle, las dos opciones de Titania desde el 2026-06-09. La edición impresa tiene 384 páginas en castellano. El audiolibro no está entre los formatos disponibles, así que la alternativa al papel es solo Kindle.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Stay. Quieto: La nueva comedia romántica de las reinas del sports romance (WonderLove) incluye a Sarina Bowen junto a Elle Kennedy. Aquí Bowen firma en solitario y el reclamo del título es el chico nuevo.",
+      "texto": "Stay. Quieto: La nueva comedia romántica de las reinas del sports romance (WonderLove), de Elle Kennedy y Sarina Bowen, comparte autora con El chico nuevo y añade la etiqueta sports romance. Encuéntrame (Literaturas), de André Aciman, cambia de colección y de planteamiento titular, centrado en un encuentro.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410425729"
+        "isbn-9788410425729",
+        "isbn-9788420439402"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8747dde341fea54",
+  "fuente_hash": "6b636135316a532b",
   "origen": "meta-web"
 }

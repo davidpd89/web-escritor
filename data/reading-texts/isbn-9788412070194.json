@@ -4,19 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por el graffiti y por el paso de los trenes al estudio que anuncia el título. Sus 240 páginas no encajan con quien busque una novela, porque Desde los trenes al estudio. Graffiti Life: 4 se mueve en arte y diseño.",
+      "texto": "Desde los trenes al estudio anuncia en su título un recorrido vinculado al graffiti y al estudio. Doshermanos firma 240 páginas clasificadas en arte y diseño, con Ediciones Fatcap como editorial. Es el cuarto número indicado en Graffiti Life.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para sus 240 páginas, útil para hojearlo y transportarlo sin el peso de una cubierta rígida. Sin versión en pantalla entre los formatos, la lectura queda en papel.",
+      "texto": "Ediciones Fatcap lo publica en tapa blanda como único formato disponible para este Graffiti Life. El libro suma 240 páginas en castellano y su fecha editorial es 2025-03-13. No consta una versión digital entre los formatos.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desde las alturas: 3, de Monge, comparte la fórmula de título y la numeración cercana, pero cambia de autor y de punto de partida. Desde los bloques: 1, de Zoan, se diferencia porque arranca desde los bloques frente a los trenes de Doshermanos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412070125",
+        "isbn-9788412070187"
       ]
     }
   ],

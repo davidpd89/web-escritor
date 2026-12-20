@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Egipto da título a este segundo número de Civilizaciones, firmado por France Richemond y Giulia Pellegrini. Quien busque historia solo en texto o un relato contemporáneo no encaja con una novela gráfica centrada en ese escenario.",
+      "texto": "Egipto centra Civilizaciones 02: egipto, de France Richemond y Giulia Pellegrini, dentro del cómic y la novela gráfica. El título lo identifica como el n.º 02 de Civilizaciones, no como una entrega aislada sin serie.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,10 +13,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "120 páginas en tapa dura forman un tomo corto y resistente para consultar las ilustraciones sin doblarlo. Para leer fuera de casa pesa más que una edición flexible de igual extensión.",
+      "texto": "120 páginas tiene Civilizaciones 02: egipto en tapa dura de Yermo Ediciones y Publicaciones. No consta otra opción entre los formatos disponibles, por lo que esa es la edición a valorar.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La balada del norte. Tomo 4 (Sillón Orejero) también se presenta como tomo numerado, aunque Civilizaciones 02: egipto se centra en Egipto. Café Budapest (Sillón Orejero) remite a Budapest en su título, un escenario distinto del egipcio.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418909504",
+        "isbn-9788410332867"
       ]
     }
   ],

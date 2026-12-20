@@ -1,27 +1,43 @@
 {
   "id": "isbn-9791399169652",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere un método práctico de composición, como anuncia Del impulso a la decisión creativa: Método práctico de composición (FotoRuta), y está dispuesto a aplicar decisiones creativas en 208 páginas. Sirve para trabajar sobre la propia práctica visual, no solo para leer teoría del arte. No encaja con quien busca un álbum para mirar sin ejercicios ni una historia del diseño.",
+      "texto": "Fran Nieto propone un método práctico de composición en Del impulso a la decisión creativa: Método práctico de composición (FotoRuta). La colección FotoRuta sitúa el libro en el terreno fotográfico.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda facilita consultarlo mientras se trabaja, con sus 208 páginas a mano y abriéndolo por la parte que se esté aplicando. Es más práctica para abrir y cerrar a menudo, apoyar junto al material de trabajo y marcar páginas. Para uso intensivo en taller, la cubierta flexible se desgastará antes que una rígida.",
+      "texto": "208 páginas en tapa blanda recogen el método práctico de composición de Fran Nieto dentro de FotoRuta, en la edición de Jdej Editores en castellano. Al tratarse de composición fotográfica, la ausencia de Kindle deja el trabajo visual de Del impulso a la decisión creativa: Método práctico de composición (FotoRuta) en el ejemplar impreso.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guía para fotografiar la fauna ibérica: Nueva edición ampliada y actualizada (FotoRuta) comparte colección FotoRuta, pero se centra en fauna ibérica. Sin miedo al flash. La guía definitiva: Edición renovada y actualizada (FotoRuta) trata el flash, frente a la composición de Fran Nieto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412996784",
+        "isbn-9791399169638"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3432aa4c73af92b2",
+  "fuente_hash": "1887b1a29186ff67",
   "origen": "meta-web"
 }

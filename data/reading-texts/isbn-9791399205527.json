@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que empieza con los colores en El libro negro de los colores (Infantil), de Menena Cottin, en 36 páginas. Es una lectura corta para compartir en voz alta. No es para lectores adultos que busquen texto largo o novela.",
+      "texto": "El libro negro de los colores (Infantil), de Menena Cottin, es una obra breve de 36 páginas pensada para el público infantil. Su planteamiento gira en torno a los colores desde una propuesta compacta editada por Libros del Zorro Rojo.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa dura, un formato resistente para manos infantiles y para el uso repetido en casa o en clase. Sus 36 páginas de Menena Cottin se hojean sin pantalla y se prestan a mirar los colores con calma. No hay edición digital para tableta.",
+      "texto": "Libros del Zorro Rojo edita El libro negro de los colores (Infantil) únicamente en tapa dura, con 36 páginas. No contempla alternativa en Kindle ni en tapa blanda dentro de los formatos disponibles de la ficha.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "formato_edicion",
         "numero_paginas",
-        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Colores, de Ediciones Susaeta, por centrarse en la noción cromática dirigida a lectores pequeños. A diferencia de Agua (Todo lo que me rodea), de Cécile Roumiguière, el eje aquí no es un elemento natural concreto sino el propio concepto de color.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399153347",
+        "isbn-9791370342043"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7485e3feb7228ea0",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

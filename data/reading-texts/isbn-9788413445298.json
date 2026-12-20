@@ -1,27 +1,50 @@
 {
   "id": "isbn-9788413445298",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en cómo trabaja la empresa y en las ideas que han cambiado esa forma de trabajar. No encaja con quien busque ficción o un manual escolar, porque el libro de Jeremy Kourdi y Jonathan Besser reúne 50 ideas sobre el mundo empresarial.",
+      "texto": "Jeremy Kourdi y Jonathan Besser reúnen 50 ideas que cambiaron nuestra forma de trabajar, según reza el subtítulo. Quien sigue la gestión empresarial por conceptos concretos tiene aquí ese recorrido en un solo volumen de Alienta Editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las ideas que han revolucionado el mundo empresarial ocupan el centro, planteadas como cambios en la forma de trabajar. El enfoque es enumerativo: 50 ideas señaladas en el título, no una única tesis desarrollada de principio a fin.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 424 páginas se consultan con comodidad y aguantan el uso repetido como libro de referencia. En Kindle, ese mismo contenido se lleva entero en el móvil para consultar una idea concreta fuera de casa.",
+      "texto": "Jeremy Kourdi y Jonathan Besser aparecen en una edición de Alienta Editorial fechada el 2026-06-10, con 424 páginas en tapa dura. La otra opción registrada es Kindle, de modo que las 50 ideas del subtítulo se ofrecen en impreso rígido o en digital. No consta audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "AHORA, AHORRA: Defensa teórica y práctica del ahorro en diez argumentos (Acción Empresarial) comparte el terreno económico, pero se centra en el ahorro y en diez argumentos. Frente a ese foco único, el libro de Jeremy Kourdi y Jonathan Besser reparte su atención entre 50 ideas empresariales.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388130168"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eab48cf2ff59ad4f",
+  "fuente_hash": "849a7eaf19cf7cf8",
   "origen": "meta-web"
 }

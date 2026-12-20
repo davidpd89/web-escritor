@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca poemarios muy cortos y actuales para leer de una sentada. Inmediaciones del delirio de Alejandro Ordorica Saavedra suma 54 páginas en poesía, por lo que encaja con lectores que disfrutan de piezas concentradas; no es una opción para quien quiere prosa extensa o desarrollo narrativo.",
+      "texto": "Alejandro Ordorica Saavedra sitúa Inmediaciones del delirio como libro de poesía de solo 54 páginas. El delirio del título marca su territorio frente a un poemario amoroso o paisajístico.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo Tapa blanda, en la edición de Editorial Atrament. Con 54 páginas, el libro queda como un cuadernillo manejable para mesa o bolso y para leer marcando poemas. La edición en tapa blanda es la que consta en el registro de noviembre de 2026.",
+      "texto": "Editorial Atrament publica Inmediaciones del delirio solo en tapa blanda, con ISBN 9786078738793. Son 54 páginas en castellano y la fecha indicada es 2026-11-03. Tapa dura, Kindle y audiolibro quedan fuera de los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "isbn13",
+        "numero_paginas",
+        "idioma",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ciudad de amores, de Alejandro Ordorica Saavedra, comparte autor y desplaza el foco del delirio a la ciudad y los amores. Las cosas perdurables, de José Pablo López del Castillo, pone en cambio el acento en lo que perdura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786078738809",
+        "isbn-9786077909187"
       ]
     }
   ],

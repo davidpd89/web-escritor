@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791370609474",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con agentes de Policía Local que quieren aplicar la perfilación criminal en su trabajo diario, con un texto de Miguel Jaime Antolín Fernández y Emilio Sáez Alvarez. Quien busque una novela negra o un estudio teórico sin aplicación práctica encontrará otro tipo de libro.",
+      "texto": "Miguel Jaime Antolín Fernández y Emilio Sáez Alvarez plantean la perfilación criminal desde su aplicación práctica para la Policía Local. El enfoque profesional y jurídico lo sitúa ante lectores vinculados a ese trabajo policial, no ante una introducción general al delito.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en una edición de Grupo Editorial Círculo Rojo de 110 páginas. Ese formato permite llevarlo en la mochila o en el coche patrulla y consultarlo antes de una intervención.",
+      "texto": "Perfilación Criminal. Una aplicación práctica para la Policía Local tiene 110 páginas en la edición en tapa blanda de Grupo Editorial Círculo Rojo SL. Miguel Jaime Antolín Fernández y Emilio Sáez Alvarez firman ese impreso en castellano, único entre los formatos disponibles, sin versión Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "edicion",
+        "autores",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El procedimiento contencioso-administrativo en la práctica. Paso a paso: Análisis normativo y jurisprudencial sobre el procedimiento contencioso-administrativo regulado en la LJCA comparte el planteamiento aplicado a un ámbito jurídico concreto. Difiere en el objeto: procedimiento contencioso-administrativo frente a perfilación criminal para la Policía Local.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370651589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5e6e7ba6410362c",
+  "fuente_hash": "2759c376f753aa3f",
   "origen": "meta-web"
 }

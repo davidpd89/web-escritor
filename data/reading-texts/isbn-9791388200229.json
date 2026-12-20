@@ -1,47 +1,44 @@
 {
   "id": "isbn-9791388200229",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien colecciona El pop-rock de los 60' - Capítulo XIII, de Daniel Muneta, y prefiere leer arte y diseño en fascículos centrados. No encaja si busca un manual extenso que reúna toda la década en un libro, porque consta de 113 páginas y el título lo identifica como el n.º XIII.",
+      "texto": "Capítulo XIII continúa en un punto avanzado la serie de Daniel Muneta sobre el pop-rock de los 60'. Interesa a quien mantiene el orden de lectura y ya conoce las entregas anteriores. Su numeración lo aleja del arranque del recorrido.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo como Tapa blanda, con 113 páginas en la edición de El Séptimo Cielo. Ese formato facilita la lectura por partes, el préstamo y tener varios capítulos juntos en la estantería.",
+      "texto": "113 páginas componen este Capítulo XIII editado por El Séptimo Cielo. Se ofrece en tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
         "editorial",
-        "edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El pop-rock de los 60' - Capítulo I, de Daniel Muneta, comparte autoría de Daniel Muneta y colección, pero este XIII corresponde a otro tramo. Con El pop-rock de los 60' - Capítulo III, de Daniel Muneta, se parece en extensión contenida y tapa blanda, y se diferencia en el capítulo concreto que aborda.",
+      "texto": "El pop-rock de los 60' - Capítulo IX comparte serie y planteamiento por capítulos con este volumen de Daniel Muneta. Este título se sitúa después en el recorrido por el pop-rock de los 60'. La comparación se resuelve por la posición numerada de cada uno.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "formato_edicion"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388200106",
         "isbn-9791388200113",
         "isbn-9791388200120",
         "isbn-9791388200137",
-        "isbn-9791388200182"
+        "isbn-9791388200182",
+        "isbn-9791388200144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b4118b4f18c22c6",
+  "fuente_hash": "078afe0fb0e91d44",
   "origen": "meta-web"
 }

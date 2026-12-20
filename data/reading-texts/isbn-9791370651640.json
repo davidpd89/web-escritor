@@ -1,28 +1,40 @@
 {
   "id": "isbn-9791370651640",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a particulares que necesitan formalizar un préstamo y a profesionales interesados en sus consecuencias tributarias. Su contenido resulta demasiado específico para quienes buscan una introducción general a las finanzas personales.",
+      "texto": "Préstamos entre particulares, desde su configuración civil hasta sus consecuencias fiscales, definen la consulta que resuelve. Intereses, garantías y diferencias con la donación aparecen en la descripción.",
       "evidencias": [
         "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 124 páginas dedicadas a la formalización y tributación de préstamos. El formato físico permite marcar los apartados fiscales y consultarlos durante la preparación de una operación.",
+      "texto": "124 páginas en castellano integran la edición de Colex con tapa blanda. El subtítulo Paso a paso identifica el planteamiento de la guía fiscal.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ITPyAJD: de la norma a la liquidación. Paso a paso: Claves para comprender, liquidar y aplicar el impuesto en transmisiones patrimoniales, operaciones societarias y actos jurídicos documentados comparte la referencia a ITPyAJD. Aquí el centro son préstamos entre particulares e IRPF, no la liquidación general del impuesto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370651688"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8e311515ff27ea4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4fea84dd957cedef",
+  "origen": "meta-web"
 }

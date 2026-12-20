@@ -4,35 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las tradiciones vinculadas a la naturaleza y los oficios relacionados con el entorno marino. Su planteamiento ensayístico se aleja de la ficción de aventuras y de los manuales prácticos sobre actividades costeras.",
+      "texto": "Recolectoras noruegas de plumón de éider protagonizan el ensayo de James Rebanks. El lugar de las mareas mira ese mundo desde Capitán Swing Libros.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La recolección de plumón de éider por parte de mujeres noruegas constituye el asunto central del libro. James Rebanks aborda esta actividad desde la no ficción, con un tema situado entre las prácticas humanas y el conocimiento del medio natural.",
+      "texto": "El plumón de éider, las mareas y el trabajo de las recolectoras noruegas forman el eje que James Rebanks desarrolla como ensayo. El subtítulo lo presenta como el mundo de esas recolectoras, explorado en 228 páginas en castellano desde octubre de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 228 páginas en castellano. Su extensión permite llevar el ensayo durante los desplazamientos y distribuir la lectura en sesiones relativamente cortas.",
+      "texto": "Capitán Swing Libros edita en octubre de 2026 las 228 páginas de James Rebanks en tapa blanda y en castellano, con ISBN 9791399230031. El ensayo sobre las recolectoras noruegas de plumón de éider no tiene versión en Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "autores",
+        "formatos_disponibles",
+        "isbn13",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A veces nadie: Un viaje al corazón de la soledad (Ensayo y Pensamiento) comparte ensayo en primera persona sobre un modo de vida. James Rebanks se diferencia por fijarse en recolectoras noruegas de plumón de éider y en las mareas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418967931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7c891193b9f0f6fc",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

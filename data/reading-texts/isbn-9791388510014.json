@@ -1,27 +1,44 @@
 {
   "id": "isbn-9791388510014",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a profesionales y estudiantes interesados en el derecho tributario y la reforma del ICIO. Su planteamiento se concentra en los problemas de esta figura impositiva y las posibles modificaciones, en lugar de ofrecer una introducción general a la fiscalidad.",
+      "texto": "La necesaria reforma del ICIO: Cuestiones problemáticas y propuestas de mejora, obra de Aurora Ribes Ribes, concentra su análisis en los problemas y reformas del impuesto sobre construcciones, instalaciones y obras. Reúne 176 páginas editadas en castellano el 2026-09-18 por Atelier Libros.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 176 páginas en tapa blanda, constituye un volumen de extensión contenida para estudiar una cuestión tributaria específica. El ejemplar físico permite señalar los problemas analizados y consultar las propuestas de reforma junto con otros textos jurídicos.",
+      "texto": "Encuadernación flexible de 176 páginas caracteriza la tirada de Atelier Libros S.a. bajo el ISBN 9791388510014. No figuran ediciones electrónicas ni en cartoné junto a esta referencia.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "edicion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comentarios a la Ley de arrendamientos urbanos, de Cristina Argelich Comelles, comparte el anclaje inmobiliario y normativo con La necesaria reforma del ICIO: Cuestiones problemáticas y propuestas de mejora. Análisis de algunas cuestiones relevantes desde el derecho público y privado a raíz de la aprobación de la Ley 12/2023, de 24 de mayo, por el derecho a la vivienda (Monografías) aborda el marco de la vivienda en vez de centrarse en la tributación del ICIO.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411947923",
+        "isbn-9791388250910"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "69848f99e9057bb7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8d65889454134d15",
+  "origen": "gemini-web"
 }

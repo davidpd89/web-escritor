@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que siguen fantasía y terror y quieren empezar The Sandman desde su primer volumen. No encaja con quien busca narrativa solo en texto, porque esta edición de Panini DC es en tapa blanda (bunko) y cuenta la historia en viñetas.",
+      "texto": "Esta entrega inaugural de Biblioteca vertigo the sandman 01. Preludios y nocturnos encaja con seguidores del cómic de fantasía oscura y el terror en castellano. El título lo identifica como el n.º 01 de la serie publicada por Panini DC el 15 de octubre de 2026. En la ficha aparece acreditado a Neil Gaiman Sam Kieth Mike Dringenberg.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "formato_edicion",
-        "editorial"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, en formato bunko de 248 páginas editado por Panini DC. Ese tamaño concentra los episodios, facilita la lectura seguida y conserva las páginas ilustradas mejor que una edición digital para relectura.",
+      "texto": "La única opción listada es Tapa blanda, presentada como Tapa blanda (Bunko) · Panini DC con 248 páginas. Su edición en castellano corresponde al ISBN 9791370580674 y mantiene el formato bunko indicado por la editorial. No se consignan alternativas digitales ni en audiolibro en el catálogo.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Chainsaw man 21, de Tatsuki Fujimoto, Biblioteca vertigo the sandman 01. Preludios y nocturnos figura en la línea de Panini DC y en el catálogo de cómic en castellano. Respecto a La serpiente en el jardín: ED Grey y la última batalla por Inglaterra, de Mike Mignola, coincide en el cruce entre fantasía y terror, con distinta numeración y autoría.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "editorial",
+        "categorias",
+        "idioma"
+      ],
+      "enlaces": [
+        "isbn-9788467982114",
+        "isbn-9788467982909"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a247e6f8124cf86",
-  "origen": "meta-web"
+  "fuente_hash": "6d0a3e4b056f1a2e",
+  "origen": "gemini-web"
 }

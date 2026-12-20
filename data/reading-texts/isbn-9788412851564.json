@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores que buscan historias de terror narradas mediante viñetas y prefieren entregas de extensión reducida. Sus 72 páginas ofrecen una lectura más breve que la de una novela extensa, por lo que responde a gustos distintos de quienes buscan narrativa exclusivamente en prosa.",
+      "texto": "El Pacto de Goya. Tomo 2 continúa la obra de Sergio Bleda y Bel Carrillo en formato de 72 páginas, y el título lo identifica como el Tomo 2. Responde a quien sigue la secuencia editorial iniciada en esta línea de Dawn Entertainment.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 72 páginas en un volumen manejable para leer fuera de casa. El soporte impreso permite recorrer las viñetas y apreciar su distribución en cada página sin depender de una pantalla.",
+      "texto": "Dawn Entertainment edita El Pacto de Goya. Tomo 2 en tapa blanda con 72 páginas en castellano, con fecha de 2026-11-05. No figura alternativa digital ni rústica distinta en los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Eerie 09/27 (Terror) comparte el registro de antología de terror, mientras El Pacto de Goya. Tomo 2 se presenta como entrega numerada de Sergio Bleda y Bel Carrillo. Eerie 19/27 (Terror) mantiene ese formato seriado de piezas cortas sin el anclaje en la figura de Goya.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411406406",
+        "isbn-9788411406505"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1e928d2dc298934e",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

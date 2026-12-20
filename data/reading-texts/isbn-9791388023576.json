@@ -1,41 +1,42 @@
 {
   "id": "isbn-9791388023576",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la moda y el diseño y quiere conocer la historia de un referente de estilo en un volumen breve de 144 páginas. No encaja con quien busca una novela o un manual práctico, porque el libro de Chiara Pasqualetti Johnson se centra en un referente de estilo.",
+      "texto": "Chiara Pasqualetti Johnson centra este volumen de REFERENTES DE ESTILO en un referente concreto de Chanel. Se ocupa de ese caso singular, no de una historia general de la moda.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 144 páginas se conservan bien en la estantería y se hojean con comodidad como volumen de consulta sobre diseño. Es el único formato disponible, así que la decisión es llevar este ejemplar o elegir otro título de la misma colección.",
+      "texto": "Blume publica el volumen de Chiara Pasqualetti Johnson en tapa dura, con 144 páginas y fecha 2026-10-13. Esa tapa dura es la única presentación recogida en los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "autores",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hermès Birkin (REFERENTES DE ESTILO) comparte autora y colección con este volumen, y también dedica 144 páginas en tapa dura a un referente de estilo. La diferencia está en el objeto tratado: uno se centra en un bolso y este volumen en un perfume.",
+      "texto": "Hermès Birkin (REFERENTES DE ESTILO) comparte autora y colección, aunque su referente es Hermès Birkin. Moda. Toda la historia abarca la moda en conjunto, frente al foco único en Chanel de Chiara Pasqualetti Johnson.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388023569"
+        "isbn-9791388023569",
+        "isbn-9791388023910"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1bd3de350124be20",
+  "fuente_hash": "2e7febc8cae8e681",
   "origen": "meta-web"
 }

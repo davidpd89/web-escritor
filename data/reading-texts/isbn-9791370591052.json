@@ -1,28 +1,42 @@
 {
   "id": "isbn-9791370591052",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con juristas, estudiantes universitarios y profesionales de la educación interesados en las implicaciones jurídicas de la diversidad educativa. Su orientación hacia los derechos fundamentales responde a necesidades de estudio especializado, frente a las de quienes buscan actividades docentes o recursos prácticos para el aula.",
+      "texto": "Pluralismo Educativo y Derechos Fundamentales (Monografías Maior) reúne a dieciocho firmantes, encabezados por Raúl Canosa Usera y Eduardo Ferrer Mac-Gregor, para especialistas en derecho constitucional y educación. Sus 452 páginas exigen familiaridad con argumentación jurídica.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 452 páginas de contenido jurídico especializado. El formato físico permite trabajar con la monografía mediante consultas sucesivas, anotaciones y señalización de pasajes relacionados con cuestiones educativas o derechos fundamentales durante el estudio universitario.",
+      "texto": "Editorial Tirant Lo Blanch publica esta obra en Tapa blanda · Editorial Tirant Lo Blanch con 452 páginas, sin alternativas electrónicas ni de audio. Consta en castellano con fecha 2026-10-01.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La huida del trabajo: sobrecarga de trabajo, salud mental y derechos fundamentales (Monografías), conserva el eje en derechos fundamentales pero traslada el problema del ámbito laboral al escolar. Con La resurrección del laudo (Monografías Maior -Perú-) comparte colección, aunque aquella se centra en arbitraje.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370597931",
+        "isbn-9788410856141"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c30a14acdda86243",
-  "origen": "chatgpt-web"
+  "fuente_hash": "55086a845ae241b2",
+  "origen": "gemini-web"
 }

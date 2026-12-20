@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan datos y récords de fútbol en un libro ilustrado de 224 páginas. Quien prefiera una novela o una historia seguida encontrará aquí una obra de consulta, no una narración.",
+      "texto": "Miguel Trujillo Fernández firma World Football Records 2026 (No ficción ilustrados) para público juvenil. Quien busca récords de fútbol en un libro ilustrado de referencia tiene el año 2026 en el título.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Montena viene solo en tapa dura, con 224 páginas pensadas para abrir, consultar y volver a cerrar muchas veces. Esa cubierta rígida protege mejor un libro ilustrado de récords si se regala a un lector juvenil o se deja en una estantería accesible. Para quien quiera llevarlo a diario, hay que contar con el volumen físico completo, sin versión para móvil entre los formatos disponibles.",
+      "texto": "Montena lo publica en tapa dura con 224 páginas. Solo consta ese impreso ilustrado entre los formatos disponibles.",
       "evidencias": [
         "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "World Football Records 2027 (No ficción ilustrados), de Miguel Trujillo Fernández, es la entrega de 2027 frente a World Football Records 2026 (No ficción ilustrados). World Fórmula 1 Records 2026 (No ficción ilustrados), de Montse Triviño González, comparte año y colección pero cambia fútbol por Fórmula 1.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387924102",
+        "isbn-9791387724207"
       ]
     }
   ],

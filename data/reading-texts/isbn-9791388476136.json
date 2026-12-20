@@ -1,29 +1,48 @@
 {
   "id": "isbn-9791388476136",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien colecciona la serie de Flor de Espino y busca Obra musical flor de espino: Vol. XXII + el country VII, de 113 páginas, centrado en country dentro de arte y diseño. No encaja con quien espera novela o relato largo, porque el formato es breve y monográfico.",
+      "texto": "Obra musical flor de espino: Vol. XXII + el country VII pertenece a las publicaciones musicales de Flor de Espino relacionadas con el country. El título lo identifica como el n.º XXII de la obra y señala VII para el country, una doble numeración que distingue esta entrega de las demás.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda. Con 113 páginas, Obra musical flor de espino: Vol. XXII + el country VII permite lectura seguida y consulta puntual sin un volumen pesado, útil para tenerlo a mano.",
+      "texto": "Con 113 páginas, Obra musical flor de espino: Vol. XXII + el country VII tiene una edición en tapa blanda publicada por El Séptimo Cielo. El volumen está en castellano, lleva el ISBN 9791388476136 y figura con fecha de publicación 2026-10-01.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical flor de espino: Vol. XXI + el country VI comparte con Obra musical flor de espino: Vol. XXII + el country VII la autoría de Flor de Espino y la referencia al country. Los títulos diferencian sus entregas mediante XXI y country VI en el primero, y XXII y country VII en el segundo, sin establecer por ello una continuidad narrativa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388476105",
+        "isbn-9791388476082",
+        "isbn-9791388476419",
+        "isbn-9791388476129",
+        "isbn-9791388476143"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a3f1ccd154540dd",
-  "origen": "meta-web"
+  "fuente_hash": "3a8114ce55ffd44d",
+  "origen": "copilot-web"
 }

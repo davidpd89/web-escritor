@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Simone Beta presenta Yo, un manuscrito: Autobiografía de la Antología Palatina (Fuera de Colección) entre historia y ensayo. Quien espere una autobiografía personal al uso encontrará la vida de un manuscrito y de la Antología Palatina.",
+      "texto": "Simone Beta presenta Yo, un manuscrito: Autobiografía de la Antología Palatina (Fuera de Colección) como autobiografía de la Antología Palatina. Son 224 páginas en Fuera de Colección.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Yo, un manuscrito: Autobiografía de la Antología Palatina (Fuera de Colección), de Simone Beta, tiene 224 páginas entre historia y ensayo. Consta en tapa blanda de Ediciones Universidad de Navarra, S.a., útil para notas en papel; no figura Kindle para buscar o leer en pantalla.",
+      "texto": "Fuera de Colección reúne los 224 páginas en tapa blanda de Yo, un manuscrito: Autobiografía de la Antología Palatina (Fuera de Colección), de Simone Beta. Ediciones Universidad de Navarra, S.a. lo fecha el 2026-02-27, sin Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historiar en femenino: violencias, infancias y género en la Antigüedad.: Homenaje a Maria Dolors Molas i Font: 1 (Demeter) también trabaja sobre la Antigüedad. Simone Beta lo hace desde la Antología Palatina; ese otro título lo hace desde violencias, infancias y género.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387540777"
       ]
     }
   ],

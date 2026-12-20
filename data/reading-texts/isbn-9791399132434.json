@@ -1,28 +1,47 @@
 {
   "id": "isbn-9791399132434",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia religiosa y en los acontecimientos relacionados con la muerte de un inquisidor. Por su temática histórica, encaja menos con quienes buscan una novela de misterio o una lectura de ficción centrada en la resolución de un crimen.",
+      "texto": "La muerte del inquisidor, de Domingo Buesa Conde, combina novela histórica con misterio y thriller en 282 páginas. El inquisidor del título y su muerte anuncian el conflicto histórico, publicado por Editorial Doce Robles.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 282 páginas en castellano y permite combinar la lectura histórica con la consulta posterior de pasajes concretos. Su extensión facilita distribuir la lectura en varias sesiones y conservar el ejemplar para futuras consultas.",
+      "texto": "Editorial Doce Robles lo edita en tapa blanda, con ISBN 9791399132434 y fecha 2026-07-30. Domingo Buesa Conde firma las 282 páginas en castellano, sin Kindle ni audiolibro registrados.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion",
+        "autores",
         "numero_paginas",
-        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La puerta del infierno (Murcia Misteriosa), de Julio Pedauyé Ruiz, comparte con La muerte del inquisidor un título de resonancia oscura y misteriosa. La obra de Domingo Buesa Conde se clasifica además en novela histórica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409909933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "004aa6ce58a5b932",
-  "origen": "chatgpt-web"
+  "fuente_hash": "521ca3d2ff0912df",
+  "origen": "meta-web"
 }

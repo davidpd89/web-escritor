@@ -1,27 +1,43 @@
 {
   "id": "isbn-9788466242585",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el arte erótico japonés de ayer y de hoy, tratado desde el diseño y la imagen. Quien busque ficción o un libro para menores encontrará un enfoque distinto, centrado en ese arte y en sus 304 páginas.",
+      "texto": "Shunga: Imágenes de Deseo en el Arte Erótico del Japón de Ayer y de Hoy: 8 (Temas de Interés) trata el arte erótico japonés de ayer y de hoy. Elisabetta Scantamburlo lo plantea como recorrido visual e histórico dentro de arte y diseño.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, adecuada para consultar sus 304 páginas en casa y conservarlo en estantería. Al no figurar formato digital, no es la opción para leer en el móvil.",
+      "texto": "304 páginas en tapa dura reúne Libsa para Shunga: Imágenes de Deseo en el Arte Erótico del Japón de Ayer y de Hoy: 8 (Temas de Interés), de Elisabetta Scantamburlo. La edición en castellano del 2022-10-10 no tiene Kindle registrado, así que las imágenes se consultan en ese impreso.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "China: El Reino del Dragón (Arte Milenario) [Idioma Inglés], de Marco Moretti, también trata arte milenario, pero sobre China y en inglés. Shunga: Imágenes de Deseo en el Arte Erótico del Japón de Ayer y de Hoy: 8 (Temas de Interés) se centra en el Japón y en su arte erótico de ayer y de hoy.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466217989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8424ecc791fe9cdb",
+  "fuente_hash": "c59d9ef467e8ab52",
   "origen": "meta-web"
 }

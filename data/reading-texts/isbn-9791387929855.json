@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791387929855",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la traducción automática y en la honestidad textual en Modelo unificado de honestidad textual y entropia en la traducción automatica PO, de Manuel Marcos Aldon. Quien busque una introducción general o una lectura de ficción quedará fuera, porque el libro se dirige a un uso formativo y especializado.",
+      "texto": "Manuel Marcos Aldon propone un modelo unificado que une honestidad textual y entropía en la traducción automatica PO. Editorial Sindéresis lo cataloga en manuales y formación. Es lectura para quien trabaja ese problema técnico de traducción, con ese vocabulario ya en el título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Modelo unificado de honestidad textual y entropia en la traducción automatica PO, de Manuel Marcos Aldon, es la de Editorial Sindéresis en tapa blanda y en español. Su contenido se centra en la honestidad textual y la entropía en la traducción automática, un enfoque que la distingue de manuales generales de traducción.",
+      "texto": "Sinderesis consta en la edición en tapa blanda y en castellano del trabajo de Manuel Marcos Aldon. Editorial Sindéresis es la editorial indicada y la fecha es 2026-10-28. El título completo conserva la referencia a la traducción automatica PO.",
       "evidencias": [
-        "titulo",
+        "edicion",
+        "sinopsis_editorial",
         "autores",
         "editorial",
-        "formato_edicion",
-        "idioma"
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antes de la pantalla. El sustrato cultural de los marcos tecnológicos en la universidad intercultural también trata tecnología y cultura académica. Su escenario es la universidad intercultural, mientras este modelo se aplica a la traducción automática.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388670039"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ec26d2263bab347",
+  "fuente_hash": "f6e907531ac94643",
   "origen": "meta-web"
 }

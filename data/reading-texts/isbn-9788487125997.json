@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ciencia breve sobre taxonomía vinculada a la inteligencia artificial. Apología de la taxonomía en los albores de la inteligencia artificial, de Ana María Crespo de las Casas, consta de 60 páginas y figura en ciencia. No encaja si se busca manual práctico de programación o tratado extenso de sistemática.",
+      "texto": "Apología de la taxonomía en los albores de la inteligencia artificial, de Ana María Crespo de las Casas, se centra en la importancia de la taxonomía ante el desarrollo de la inteligencia artificial. El título plantea una defensa de la clasificación científica en ese contexto tecnológico. La obra pertenece a la divulgación científica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda. Con 60 páginas, resulta una edición ligera para leer en una tarde y guardar sin ocupar sitio. No hay versión en tapa dura ni Kindle registrada para este título.",
+      "texto": "Las 60 páginas de esta publicación sobre taxonomía e inteligencia artificial forman un volumen de tapa blanda. Su identificador es 9788487125997, correspondiente a la obra de Ana María Crespo de las Casas. La encuadernación es flexible y el texto está en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "isbn13",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "HIPERCOMPLEJIDAD: Inteligencia artificial, ciencia y filosofía ante los límites del conocimiento (Divulgación Científica) comparte con Apología de la taxonomía en los albores de la inteligencia artificial el interés por la relación entre inteligencia artificial y conocimiento científico. Sergio Parra incorpora expresamente la filosofía y los límites del conocimiento, mientras que Ana María Crespo de las Casas concentra su planteamiento en la defensa de la taxonomía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387941130",
+        "isbn-9788466240406"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2749d96e0a808648",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

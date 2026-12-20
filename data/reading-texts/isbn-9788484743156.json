@@ -1,29 +1,35 @@
 {
   "id": "isbn-9788484743156",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que necesitan un manual práctico sobre cunicultura, obra de Juan Antonio Jaén Téllez de 192 páginas incluida en ciencia y Manuales y formación. No encaja con quien busca novela, cómic o divulgación general sin enfoque técnico ganadero.",
+      "texto": "La cunicultura es la materia de Guia de Cunicultura, de Juan Antonio Jaén Téllez. Su clasificación como manual de formación la sitúa en el ámbito del aprendizaje sobre la cría y producción de conejos, con un enfoque temático agrícola y ganadero.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 192 páginas pensadas para consulta práctica y para anotar manejo y alimentación. Al ser edición en papel de la consejería que lo publica, aguanta uso en instalaciones y se guarda junto a otros manuales de granja.",
+      "modulo": "lecturas_afines",
+      "texto": "Bioagroquímicos para una agricultura sostenible comparte con Guia de Cunicultura su relación con la actividad agropecuaria. Sin embargo, el libro de Simón Navarro García, Ginés Navarro García y Gabriel Pérez Lucas se centra en los bioagroquímicos y la sostenibilidad agrícola, mientras que Juan Antonio Jaén Téllez dedica su guía a la cunicultura.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419934543"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "que_formato_elegir: copia 8 palabras seguidas de la sinopsis",
+    "faltan módulos: que_formato_elegir"
+  ],
   "version": 3,
-  "fuente_hash": "b58aad347361a437",
-  "origen": "meta-web"
+  "fuente_hash": "c032db7f3775f579",
+  "origen": "copilot-web"
 }

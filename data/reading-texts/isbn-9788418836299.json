@@ -1,28 +1,41 @@
 {
   "id": "isbn-9788418836299",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales sanitarios y estudiantes interesados en la asistencia respiratoria dentro de los servicios de urgencias. Su especialización en ventilación mecánica no invasiva lo diferencia de los manuales generales de primeros auxilios y de los libros divulgativos sobre salud respiratoria.",
+      "texto": "Ventilación mecánica no invasiva en el Servicio de Urgencias es el objeto exacto del manual encabezado por Javier Millán Soria. La larga lista de autores apunta a un uso profesional en urgencias.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda presenta el manual sanitario en 138 páginas. Su extensión permite incorporarlo al material de estudio sobre medicina de urgencias, realizar anotaciones durante la formación y recuperar posteriormente los apartados relacionados con la asistencia respiratoria.",
+      "texto": "Manual de ventilación mecánica no invasiva en el Servicio de Urgencias suma 138 páginas en tapa blanda, en castellano, con Profármaco-2. Javier Millán Soria encabeza una autoría colectiva amplia. Tapa blanda es el formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biorrefinerías, una ineludible opción de futuro (Ciencias Experimentales y de la Salud) trata biorrefinerías, un asunto distinto de la ventilación en urgencias. Manual de ventilación mecánica no invasiva en el Servicio de Urgencias se ciñe a una técnica y a un servicio concreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788491597322"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "12f0c9b4d3d2c363",
-  "origen": "chatgpt-web"
+  "fuente_hash": "beb6fbf9c7ecb907",
+  "origen": "meta-web"
 }

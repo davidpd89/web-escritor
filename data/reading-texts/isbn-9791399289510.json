@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca teatro contemporáneo sobre el infierno de la creación artística, con el foco en arte y diseño. No encaja con quien espera novela o relato, porque es una pieza teatral firmada por Alba Quintas Garciandia, Ana Saiz, Talita Isla, Carmen Romero Lorenzo e Inés Galiano.",
+      "texto": "Alba Quintas Garciandia, Ana Saiz, Talita Isla, Carmen Romero Lorenzo e Inés Galiano firman Arde Talía: Una pieza teatral sobre el infierno de la creación artística, dirigida a lectores interesados en dramaturgia centrada en el oficio creador. Sus 204 páginas concentran el texto en formato escénico.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Arde Talía: Una pieza teatral sobre el infierno de la creación artística solo está en Tapa blanda en la edición de Droids & Druids0, con 204 páginas en castellano. Al ser tapa blanda y estar incluida en Teatro y Arte y diseño, se lleva bien a ensayo, aula o mesa de trabajo para subrayar didascalias. La publicación de 2026-11-06 mantiene ese formato único sin Kindle ni tapa dura listados.",
+      "texto": "Tapa blanda define la edición de Arde Talía: Una pieza teatral sobre el infierno de la creación artística, con 204 páginas editadas por Droids & Druids0. El registro de 2026-11-06 en castellano no contempla tapa dura ni formato electrónico.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
         "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "categorias",
-        "fecha_publicacion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desértica (SIN COLECCION), de Alba Quintas Garciandia comparte autoría con Arde Talía: Una pieza teatral sobre el infierno de la creación artística, aunque prescinde del armazón dramático explícito del título. Lady Marian, de Alba Quintas Garciandia traslada la escritura de la autora a otro registro narrativo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419621375",
+        "isbn-9788419472298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "143494f4bd34fc0a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

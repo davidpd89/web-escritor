@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Personas interesadas en la historia local y la memoria de un territorio concreto tienen en Moratalaz, de Ricardo Márquez Ruiz, un libro de 240 páginas. No responde al perfil de quien busca fantasía o tramas alejadas del entorno real.",
+      "texto": "Ricardo Márquez Ruiz sitúa Moratalaz en el cruce entre la historia y la novela juvenil, según la etiqueta de su editorial. El título apunta a un distrito madrileño concreto como núcleo de lectura, con 240 páginas en español.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Temporae Libros publica Moratalaz en castellano y en tapa blanda, con una extensión de 240 páginas. Es un formato ligero y manejable para leer en casa o en trayectos diarios sin el volumen de una encuadernación rígida.",
+      "texto": "Temporae Libros edita este volumen de 240 páginas exclusivamente en tapa blanda, con fecha de publicación del 2026-10-09. No figuran ediciones en e-book ni audiolibro asociadas a este ISBN.",
       "evidencias": [
         "editorial",
-        "titulo",
-        "idioma",
+        "numero_paginas",
         "formatos_disponibles",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Chamartín. Albúm de fotos, de Carlos Rodriguez Zapata, coincide en el anclaje barrial madrileño, pero se apoya en el álbum fotográfico frente a la extensión de 240 páginas de Moratalaz. Barcelona/Madrid. Un diálogo crítico entre dos ciudades (Historia de tres ciudades), de Agustín Hernández Aja, Oriol Nel·lo, amplía el foco hacia la comparación urbana.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788415801825",
+        "isbn-9791370382124"
       ]
     }
   ],

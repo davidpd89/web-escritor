@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Licor De Serpiente Y Contra El Ornato se dirige a lectores adultos interesados en la poesía y en conocer la escritura de Mary Karr en castellano. Por su género, encaja menos con quienes buscan una historia desarrollada mediante la narración en prosa.",
+      "texto": "Volumen poético de Mary Karr editado por Eolas Ediciones Universitaria, con 194 páginas en castellano. Su extensión supera la de otros poemarios breves del catálogo y se apoya en un título doble.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de tipo bunko reúne 194 páginas en un formato compacto pensado para facilitar el transporte. El soporte físico permite señalar versos y recuperar fragmentos concretos durante sucesivas lecturas.",
+      "texto": "Eolas Ediciones Universitaria distribuye Licor De Serpiente Y Contra El Ornato en Tapa blanda, con la mención Tapa blanda (Bunko) · Eolas Ediciones Universitaria y 194 páginas. Solo consta este formato en la ficha.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se empareja en el catálogo con Almendro Amargo, de Ángel Guinda y con Antología Personal (Para Oreste Macrí), de Ángel Crespo. A diferencia de una selección antológica como la de Crespo, Licor De Serpiente Y Contra El Ornato mantiene un único conjunto de 194 páginas bajo Eolas Ediciones Universitaria.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399002584",
+        "isbn-9791399217889"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e4c109220c819771",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

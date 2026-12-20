@@ -1,42 +1,53 @@
 {
   "id": "isbn-9788408154334",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Grandes viajes (nuevo formato): Un recorrido por las rutas más espectaculares encaja con quien disfruta de libros de viajes y tiempo libre firmados por Andrew Bain, Sarah Baxter, Adam Skolnick, Simon Sellars. Con 312 páginas ofrece inspiración visual y práctica, no ficción ni manual jurídico.",
+      "texto": "Rutas espectaculares en plural reúnen a Andrew Bain, Sarah Baxter, Adam Skolnick y Simon Sellars. Quien quiere grandes viajes sin limitarse a un país encuentra aquí ese recorrido amplio.",
+      "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Grandes viajes se anuncia en nuevo formato como recorrido por las rutas más espectaculares. Andrew Bain, Sarah Baxter, Adam Skolnick y Simon Sellars firman esa selección para Geoplaneta. Cuatro autores y rutas en plural apartan el libro de una guía de un solo país.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Grandes viajes (nuevo formato): Un recorrido por las rutas más espectaculares está en tapa blanda de 312 páginas. Ese acabado facilita hojear rutas y llevarlo en la mochila de viaje, más manejable que una guía de tapa dura pesada.",
+      "texto": "312 páginas suma Grandes viajes en Geoplaneta, en tapa blanda con fecha 2016-10-04 y nuevo formato anunciado en el título. Andrew Bain, Sarah Baxter, Adam Skolnick y Simon Sellars constan únicamente en ese impreso, ISBN 9788408154334. Kindle y audiolibro quedan fuera de los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "autores",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Adónde y cuándo - Senderismo (Viaje y aventura), de Sarah Baxter, Paul Bloomfield, coincide en autoría con Sarah Baxter y en el enfoque de rutas. Grandes viajes (nuevo formato): Un recorrido por las rutas más espectaculares abarca rutas de todo tipo en 312 páginas, mientras que Adónde y cuándo - Senderismo (Viaje y aventura) se centra en senderismo.",
+      "texto": "Adónde y cuándo - Senderismo (Viaje y aventura), de Sarah Baxter, Paul Bloomfield, comparte autora y viaje, pero se estrecha al senderismo frente a las grandes rutas. Indonesia 4, con Adam Skolnick entre sus autores, se limita a Indonesia.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408310594"
+        "isbn-9788408310594",
+        "isbn-9788408152378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1fa6e439f0d65f78",
+  "fuente_hash": "17096946db9dfd0b",
   "origen": "meta-web"
 }

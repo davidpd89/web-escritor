@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia del Japón feudal centrada en los samuráis, en un volumen de 392 páginas de R. Ibarzabal. No encaja con quien prefiera una novela o una lectura breve de ficción, porque La era de los samuráis: Pasajes de la historia del Japón feudal se presenta como historia.",
+      "texto": "La historia de los samuráis durante el Japón feudal es el objeto de estudio de R. Ibarzabal. La era de los samuráis: Pasajes de la historia del Japón feudal responde al interés por conocer episodios de ese periodo histórico y por situar a los samuráis dentro de su contexto.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La era de los samuráis: Pasajes de la historia del Japón feudal solo está en tapa blanda, en la edición de Satori Ediciones de 392 páginas. Para un libro de historia de esa extensión, la cubierta flexible facilita abrirlo por pasajes, marcar páginas y llevarlo en una bolsa sin cargar un tomo rígido. Quien lo quiera para regalar o conservar en estantería tendrá que asumir ese acabado en tapa blanda.",
+      "texto": "La era de los samuráis: Pasajes de la historia del Japón feudal se presenta en tapa blanda, con 392 páginas en castellano. Satori Ediciones publica este volumen de R. Ibarzabal, identificado con el ISBN 9788410404403 y fechado el 2026-11-23.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La ciudad sin noche: Yoshiwara, el antiguo barrio de placer de Tokio (HISTORIA) comparte con La era de los samuráis: Pasajes de la historia del Japón feudal el interés por el pasado japonés. Joseph Ernest de Becker centra su obra en Yoshiwara, un espacio urbano concreto de Tokio, mientras R. Ibarzabal plantea un recorrido por episodios de la historia del Japón feudal relacionados con los samuráis.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410404328"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5bf963a202eaf8b7",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

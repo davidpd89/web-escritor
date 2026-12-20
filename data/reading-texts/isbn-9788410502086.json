@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La poesía de Alonso Quesada (BIBLIOTECA MELIBEA), de Andrés Sánchez Robayna, se centra en el estudio de la obra poética de un autor concreto. Sus 460 páginas y su clasificación como ensayo la sitúan entre las lecturas para adultos interesados en el análisis literario, no entre los poemarios destinados principalmente a la lectura de versos.",
+      "texto": "Andrés Sánchez Robayna dedica La poesía de Alonso Quesada (BIBLIOTECA MELIBEA) a la poesía de Alonso Quesada, en un ensayo de 460 páginas. La edición en castellano está fechada el 2 de marzo de 2026 y la editorial lo incluye en poesía.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El formato disponible para La poesía de Alonso Quesada (BIBLIOTECA MELIBEA) es la tapa blanda. Sus 460 páginas forman un volumen físico de Andrés Sánchez Robayna que permite consultar el estudio poético, marcar pasajes y volver a ellos sin utilizar dispositivos electrónicos.",
+      "texto": "Con 460 páginas, el estudio de Andrés Sánchez Robayna sobre Alonso Quesada se ofrece en tapa blanda. Los formatos disponibles recogen solo esa encuadernación, sin Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Edith Wharton y la poética del espacio: 206 (Biblioteca Javier Coy d’Estudis Nord-Americans) comparte el estudio literario, pero se centra en Edith Wharton y el espacio. La poesía de Alonso Quesada (BIBLIOTECA MELIBEA) pone a Alonso Quesada y su poesía en el centro.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411186919"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "29553bfe7b657d8a",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

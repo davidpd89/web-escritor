@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien consulta vocabulario moro-maguindanao-español y trabaja con esas lenguas. No encaja con quien busque una lectura seguida, porque Diccionario Moro-Maguindanao-Espanol de P Jacinto Juanmarti es una obra de consulta de 522 páginas.",
+      "texto": "Moro-Maguindanao-Espanol es el par de lenguas del diccionario de P Jacinto Juanmarti, clasificado en Guías y referencia. Quien necesite consultar ese vocabulario concreto tiene aquí una obra de consulta de 522 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 522 páginas, pensada para tenerla en la mesa y buscar entradas concretas. El formato blando facilita abrirla por cualquier parte, aunque un diccionario de este grosor se conserva mejor guardado en vertical y sin forzar el lomo.",
+      "texto": "522 páginas en tapa blanda forman Diccionario Moro-Maguindanao-Espanol de P Jacinto Juanmarti. Legare Street Press lo publica en castellano el 2023-07-18, sin Kindle ni audiolibro entre los formatos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diccionario De Lengua Universal: Precedido Del Resúmen De Su Gramátiea, Y Seguido De Varios Apéndices Muy Importantes... también es diccionario, pero de lengua universal y con gramática y apéndices. El Gran Diccionario Histórico, O Miscellanea Curiosa De La Historia Sagrada Y Profana ... se ocupa de historia, frente al Moro-Maguindanao-Espanol.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021231499",
+        "isbn-9781021288257"
       ]
     }
   ],

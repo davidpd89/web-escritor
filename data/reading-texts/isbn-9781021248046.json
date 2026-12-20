@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una historia de Inglaterra extensa, firmada por Oliver Goldsmith y Charles Coote. Suma 666 páginas; quien busque una lectura breve o una novela quedará fuera de este planteamiento.",
+      "texto": "Inglaterra es el objeto de estudio de Historia De Inglaterra..., de Oliver Goldsmith y Charles Coote. La obra se centra en la historia de ese territorio y presenta una autoría compartida, dentro del ámbito de los estudios históricos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece solo en tapa blanda, edición de Legare Street Press en castellano, y reúne 666 páginas de Historia De Inglaterra... de Oliver Goldsmith y Charles Coote. Es un tomo para leer apoyado sobre una mesa, consultar por secciones y dejar en un sitio fijo entre sesiones. Su grosor desaconseja transportarlo a diario y obliga a cuidar la cubierta flexible al abrirlo mucho.",
+      "texto": "Historia De Inglaterra... ocupa 666 páginas en la edición de tapa blanda de Legare Street Press. Esta publicación en castellano tiene fecha del 18 de julio de 2023 y está identificada con el ISBN 9781021248046.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
         "idioma",
-        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia Constitucional De Inglaterra: Desde La Dominacion Romana Hasta Nuestros Dias..., de Patricio de la Escosura, comparte con Historia De Inglaterra... el territorio estudiado, pero concentra su atención en la evolución constitucional. Historia De Inglaterra Comprendiendo La De Escocia E Irlanda, de J.a. Fleury, amplía expresamente el ámbito a Escocia e Irlanda, mientras que Oliver Goldsmith y Charles Coote identifican su obra con Inglaterra.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021253903",
+        "isbn-9781021174277",
+        "isbn-9781021290526"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4bc2a69a141d0e81",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,47 +1,45 @@
 {
   "id": "isbn-9788427151819",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "TIC tac taco se presenta como juego de cartas de Varios autores en Ediciones Mensajero, dentro de ocio y tiempo libre. Su ficha de 1 página y su fecha de 2026-12-01 lo alejan de un libro de lectura continuada y lo acercan a un material de juego.",
+      "texto": "Juego de cartas TIC tac taco se presenta como juego de cartas para público infantil y juvenil. Ediciones Mensajero lo incluye en tiempo libre y ocio, con Varios autores.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "categorias",
-        "numero_paginas",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "1 página en tapa blanda consta para Juego de cartas TIC tac taco en Ediciones Mensajero, en castellano y con fecha 2026-12-01. Esa es la única presentación disponible, sin tapa dura ni formato digital.",
+      "modulo": "como_se_utiliza",
+      "texto": "Cartas y el nombre TIC tac taco definen el uso anunciado por Juego de cartas TIC tac taco. Ediciones Mensajero lo registra con 1 página en tapa blanda, como pieza de juego y no como libro de lectura continuada.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "titulo",
         "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bloc de Crucigramas 12 (\"Desafío\") propone resolver crucigramas en papel. Juego de cartas TIC tac taco cambia ese soporte por cartas, y Super enigmas de fútbol: Más de 50 juegos y misterios para poner a prueba tu ingenio (Libros de deportes) se ciñe al fútbol.",
+      "texto": "Construye Tu Leon Gigante En 3D (Aprender, jugar y descubrir) propone construir un león, actividad distinta del juego de cartas. 101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores) plantea casos para descifrar, mientras TIC tac taco se anuncia como juego de cartas.",
       "evidencias": [
         "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387994204",
-        "isbn-9789493361850"
+        "isbn-9788419982919",
+        "isbn-9788428558488"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: que_formato_elegir"
+  ],
   "version": 3,
-  "fuente_hash": "81f8a1229817e90c",
+  "fuente_hash": "2afa4b2fc732c0e1",
   "origen": "meta-web"
 }

@@ -1,29 +1,47 @@
 {
   "id": "isbn-9788410179882",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rafa Millán pone el acento sufí en Cómo ser sufí y morir en el intento, con 178 páginas de tono personal para público adulto. Quien busque una novela de aventuras o un manual práctico ajeno a lo espiritual no encajará con este planteamiento.",
+      "texto": "Rafa Millán formula Cómo ser sufí y morir en el intento como un acercamiento a lo sufí con un giro irónico en la segunda parte del título. Siglantana lo incluye en religión y espiritualidad.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Siglantana ofrece Cómo ser sufí y morir en el intento en tapa blanda y Kindle, para 178 páginas de lectura por tramos. En papel se subraya y se presta el ejemplar, con un grosor manejable para llevarlo encima. En Kindle se lee en el móvil en trayectos cortos sin cargar el libro físico.",
+      "texto": "Siglantana publica Cómo ser sufí y morir en el intento, de Rafa Millán, en castellano y en tapa blanda con 178 páginas. También consta en Kindle, mientras el audiolibro no figura entre los formatos disponibles. La ficha asigna a esta salida de religión y espiritualidad el ISBN 9788410179882 y la fecha 2026-02-10.",
       "evidencias": [
         "editorial",
         "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conecta contigo para encontrarte con Él: Ora, interioriza y actúa (Materiales litúrgico-pastorales), de Juan Ignacio Villar Cabello, orienta su título a la oración y la acción pastoral. Cómo ser sufí y morir en el intento, de Rafa Millán, pone en cambio lo sufí en el centro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428574471"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1a8403b65d85c030",
+  "fuente_hash": "d2a814816f4cc60a",
   "origen": "meta-web"
 }

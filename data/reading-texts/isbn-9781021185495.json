@@ -1,32 +1,40 @@
 {
   "id": "isbn-9781021185495",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien está aprendiendo guitarra y quiere un método de Matteo Carcassi para practicar con orden. Quien busque repertorio comentado, historia del instrumento o teoría general encontrará un material más centrado en la práctica.",
+      "texto": "Guitarra y método definen Metodo Para La Guitarra... de Matteo Carcassi. Se centra en el aprendizaje de ese instrumento, frente a una escuela de música general dividida en partes. Las 126 páginas lo mantienen como método concentrado en la guitarra.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Legare Street Press, en castellano. Con 126 páginas, Metodo Para La Guitarra..., de Matteo Carcassi, cabe en la funda del instrumento y se abre con comodidad sobre el atril. Sirve para practicar en clase o en casa sin cargar con un volumen grueso, y se consulta con una mano mientras la otra está en el mástil.",
+      "texto": "126 páginas en tapa blanda forman la edición de Legare Street Press. No aparece Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La guitarra, otra voz en el aula: Un camino hacia la enseñanza musical y pedagógica sitúa la guitarra en el aula. Carcassi presenta un método para la guitarra sin ese marco escolar en el título.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399240184"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d64d4a91093007c",
+  "fuente_hash": "690ca9d7999d8a92",
   "origen": "meta-web"
 }

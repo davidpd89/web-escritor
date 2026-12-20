@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "162 páginas en viñetas y con humor definen Hoshi en un mundo de chicas 4, de Wayama Yama, cuyo título lo identifica como el 4. Encaja con quien lee cómic juvenil y sigue una serie por tomos; quien busque una novela solo en texto o empezar sin un número previo en el título tiene aquí dos motivos para pensarlo.",
+      "texto": "Hoshi en un mundo de chicas 4, de Wayama Yama, cuyo título lo identifica como el n.º 4, sitúa a Hoshi entre chicas. Devir lo publica en castellano el 2026-03-18 como cómic juvenil de humor, con 162 páginas que presuponen conocer los números anteriores de Hoshi.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "162 páginas en Tapa blanda hacen de Hoshi en un mundo de chicas 4 un volumen ligero para leer y guardar junto a otros tomos. No consta Kindle, así que el dibujo se disfruta en papel.",
+      "texto": "Devir reúne las 162 páginas de Hoshi en un mundo de chicas 4 en tapa blanda. Wayama Yama firma esta única presentación recogida entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nozaki y su revista mensual para chicas núm. 17, de Izumi Tsubaki, comparte el protagonismo masculino rodeado de chicas y la numeración de serie. Allí el eje es la revista mensual de Nozaki, mientras que aquí el título coloca a Hoshi en un mundo de chicas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387885656"
       ]
     }
   ],

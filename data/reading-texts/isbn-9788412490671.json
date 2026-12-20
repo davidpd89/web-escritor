@@ -1,27 +1,40 @@
 {
   "id": "isbn-9788412490671",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se forma para la atención domiciliaria y necesita trabajar el apoyo psicosocial, la relación y la comunicación con la persona atendida. No encaja con quien busque un relato sobre cuidados o consejos generales de convivencia, porque el libro corresponde a un certificado de profesionalidad. Sus 270 páginas dan margen para estudiar el módulo con detalle y practicar sus contenidos.",
+      "texto": "MF0250_2 identifica el módulo de atención y apoyo psicosocial domiciliario que desarrolla María Dolores Salmerón Salmerón. Sirve a quien cursa certificados de profesionalidad con ese código, señalado también como MF0250-2: 6.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, así que funciona como manual de estudio para usar en clase y en casa. Sus 270 páginas piden un uso más pausado, con sesiones de lectura y repaso, que una lectura de una sentada. La tapa blanda permite abrirlo sobre la mesa, subrayar y marcar los apartados del módulo.",
+      "texto": "270 páginas reúne Leopoldo Nemesio Pascual en tapa blanda para este MF0250_2. Es el único formato disponible, sin alternativa en tapa dura ni Kindle.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apoyo psicosocial, atención relacional y comunicativa en instituciones (MF1019_2): MF1019_2: 5 (Certificados de profesionalidad), de María Dolores Salmerón Salmerón, trata también apoyo psicosocial. Cambia el escenario: instituciones frente al domicilio del MF0250_2.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412490664"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fea70494a7b5e5e7",
+  "fuente_hash": "9efe4134bea308a7",
   "origen": "meta-web"
 }

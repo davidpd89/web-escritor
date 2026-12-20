@@ -1,27 +1,46 @@
 {
   "id": "isbn-9788466245470",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quienes conviven con adolescentes y quieren entender el acoso entre iguales y cómo actuar ante él. Con 128 páginas, ofrece una aproximación breve y directa, por lo que no encaja con quien busque un manual académico extenso.",
+      "texto": "El acoso entre adolescentes es el asunto que Borja Quicios Abergel pone en el título Bullying en la Adolescencia. Dentro de Psicología de la Conducta ocupa el n.º 3, entre el volumen dedicado a la pertenencia al grupo y el de las pantallas, según la numeración de la serie. Libsa lo clasifica editorialmente en autoayuda, un dato útil para situarlo como lectura de orientación y no como novela juvenil.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "afines_catalogo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para consultar en casa o llevar a una reunión. Sus 128 páginas permiten releer los apartados que interesen sin cargar con un volumen pesado.",
+      "texto": "128 páginas en castellano forman el volumen que Libsa publicó el 19 de junio de 2026 con el ISBN 9788466245470. Bullying en la Adolescencia: 3 (Psicología de la Conducta) consta solo en tapa blanda. Esa brevedad lo iguala en extensión a los demás títulos numerados de Psicología de la Conducta citados en el catálogo.",
       "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pertenencia al Grupo en la Adolescencia: 2 (Psicología de la Conducta) mira la vida en grupo desde la pertenencia, justo el volumen anterior de la serie. Este n.º 3 se ocupa del bullying, la cara de exclusión y acoso dentro de ese entorno adolescente.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466245500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d729e585fa07d816",
+  "fuente_hash": "4dbbc684409ba8d9",
   "origen": "meta-web"
 }

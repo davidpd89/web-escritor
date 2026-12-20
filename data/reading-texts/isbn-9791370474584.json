@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien investiga Historia y Derecho y quiere el texto del Fuero Nuevo de Vizcaya (1526) en edición manejable. No encaja con quien busca ficción contemporánea o divulgación ligera, porque es obra de Academia Vasca de Derecho centrada en fuente jurídica histórica.",
+      "texto": "Academia Vasca de Derecho edita el Fuero Nuevo de Vizcaya fechado en 1526 en el propio título. Se clasifica en Historia y Derecho, con 324 páginas en castellano. Es una referencia concreta para quien busca ese fuero vizcaíno y no una historia general del derecho.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, edición de Editorial Dykinson, S.l. con 324 páginas. Ese soporte permite consultar el fuero con marcas y notas al margen y llevarlo a archivo o biblioteca.",
+      "texto": "324 páginas en tapa blanda recogen Fuero Nuevo de Vizcaya (1526) de Academia Vasca de Derecho. Editorial Dykinson lo publica en castellano dentro de Historia y Derecho. Su ISBN es 9791370474584 y su fecha editorial, 2026-12-01.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "categorias",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bizkaia (1526-2026). Foru-Testuak Euskaraz, de Andrés M. Urrutia Badiola, comparte Bizkaia y 1526, con un arco hasta 2026 en el título. Fuero Juzgo En Latín Y Castellano: Cotejado Con Los Más Antiguos Y Preciosos Códices cambia de fuero y anuncia latín y castellano.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370476625",
+        "isbn-9781021288868",
+        "isbn-9781021291004"
       ]
     }
   ],

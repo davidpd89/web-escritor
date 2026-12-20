@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que quieren leer Don Juan, de Lord Byron, en una edición extensa de 640 páginas y asumir una lectura larga por sesiones. No es para quien busque una antología breve, poemas sueltos para picotear o una primera toma de contacto corta. También exige comodidad con un volumen grueso si se elige en papel.",
+      "texto": "Don Juan, de Lord Byron, ocupa 640 páginas de poesía en Penguin Clásicos, lejos del poemario de una sentada. Quien busca un clásico extenso en castellano, para leer por tramos, tiene aquí esa escala y ese autor como referencia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Don Juan, de Lord Byron, consta en tapa blanda y Kindle, con 640 páginas. En papel es un volumen grueso, más cómodo para leer apoyado en casa y marcar pasajes, pero pesado para llevar a diario; en Kindle esa extensión se lleva entera en el móvil o en un lector. Para trayectos y lectura a ratos encaja la pantalla, y para consulta en casa encaja el papel.",
+      "texto": "Don Juan, de Lord Byron, consta como libro de bolsillo en tapa blanda de Penguin Clásicos y también en Kindle. El impreso en castellano alcanza 640 páginas de poesía, con ISBN 9788491056225 y fecha 2024-03-21. Frente a ese volumen grueso de bolsillo, Kindle evita cargar con las 640 páginas en papel.",
       "evidencias": [
         "titulo",
         "autores",
+        "edicion",
+        "editorial",
+        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poesía completa: Este Sol De La Infancia (Contemporánea | Narrativa), de Antonio Machado, anuncia obra completa frente al único título Don Juan. Antología poética (Contemporánea | Narrativa), de Miguel Hernández, se define como antología, otra forma de reunir poemas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466360395",
+        "isbn-9788466363754"
       ]
     }
   ],

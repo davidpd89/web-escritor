@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La poesía define El lujo de los poetas pobres: 56, de Valeriu Stancu. Con 114 páginas, se ajusta a quien busca un volumen poético relativamente breve y prefiere una lectura que pueda distribuir en sesiones cortas. No responde a las expectativas de quien busque una novela con una trama continuada.",
+      "texto": "La poesía es la forma literaria de El lujo de los poetas pobres: 56, de Valeriu Stancu. El título contrapone las ideas de lujo y pobreza y sitúa a los poetas en el centro de esa relación. Se trata de una publicación poética de Averso Poesía, identificada con el número 56.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El lujo de los poetas pobres: 56 cuenta con una edición en tapa blanda de 114 páginas. El formato permite llevar el volumen en papel y volver a sus páginas durante distintas sesiones de lectura. Publicado por Averso Poesía, es una edición física de extensión contenida para quien prefiera leer poesía sin pantalla.",
+      "texto": "El lujo de los poetas pobres: 56 tiene 114 páginas y se publica en tapa blanda. La edición corresponde a Averso Poesía, está escrita en castellano y lleva el ISBN 9791399099188. Es el formato disponible para el poemario de Valeriu Stancu.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
+        "idioma",
+        "isbn13",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Grietas de cristal: 56 (Colección Perversa), de Alba Muñoz Carbonell, comparte con El lujo de los poetas pobres: 56 su clasificación como poesía y la identificación numérica 56. La diferencia visible está en los títulos: Valeriu Stancu contrapone lujo y pobreza en relación con los poetas, mientras que Alba Muñoz Carbonell recurre a la imagen de las grietas y el cristal. Grietas de cristal aparece identificada con la Colección Perversa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399099140"
       ]
     }
   ],

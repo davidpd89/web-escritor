@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños interesados en los cuentos populares, las culturas de otros lugares y las historias ilustradas con elementos fantásticos. Su estructura de relatos independientes se ajusta menos a quienes prefieren seguir a los mismos personajes durante toda una novela.",
+      "texto": "José Morán reúne relatos populares de los cinco continentes en La vuelta al mundo en 80 cuentos (Aventuras). Son cuentos tradicionales transmitidos oralmente y por escrito, en una edición ilustrada de 184 páginas.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite disfrutar de las ilustraciones de sus 184 páginas en papel y facilita la lectura compartida en familia. La edición Kindle permite llevar la colección de cuentos en un dispositivo electrónico y alternar las lecturas sin transportar el volumen físico.",
+      "texto": "Susaeta Ediciones ofrece tapa dura y Kindle para La vuelta al mundo en 80 cuentos (Aventuras). La edición impresa descrita, en tapa dura, tiene 184 páginas, está ilustrada y lleva el ISBN 9791370345778. La alternativa digital es Kindle, sin audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
+        "titulo",
+        "edicion",
         "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cinco cuentos, de Posy Simmonds, reúne cinco relatos frente a los 80 cuentos de José Morán procedentes de los cinco continentes. Cuentos de dinosaurios, mamuts y otros seres prehistóricos (Cuentos para todos), de Isabella Salmoirago, limita su mundo a seres prehistóricos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419981035",
+        "isbn-9788412901153"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "88b52c4953581a15",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

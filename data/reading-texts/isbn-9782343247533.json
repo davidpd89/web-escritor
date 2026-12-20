@@ -1,32 +1,44 @@
 {
   "id": "isbn-9782343247533",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee espiritualidad y busca una reflexión sobre la vida y el cuidado de la Tierra. Quien busque un ensayo científico o una novela encontrará aquí un texto de orientación espiritual.",
+      "texto": "Yvonne Trubert firma el Tomo 9 de Cronicas de una Invitacion a la Vida en Para Salvaguardar la Tierra. Conviene llegar con los tomos anteriores, porque el título lo identifica como el n.º 9.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Para Salvaguardar la Tierra: Cronicas de una Invitacion a la Vida Tomo 9, de Yvonne Trubert, tiene 130 páginas y se publicó en castellano con Editions L'harmattan. Ese tamaño permite leer el tomo en pocas sesiones y llevarlo con facilidad. Quien prefiera releer pasajes de espiritualidad y retomarlo en distintos momentos encontrará aquí un volumen ligero y manejable.",
+      "texto": "Editions L'harmattan publica Para Salvaguardar la Tierra: Cronicas de una Invitacion a la Vida Tomo 9 en tapa blanda y en castellano. El Tomo 9 de Yvonne Trubert suma 130 páginas, con fecha 2021-11-12. No consta Kindle ni audiolibro para este tomo de religión y espiritualidad.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "formatos_disponibles",
+        "idioma",
         "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatema: el último Papa de la Tierra, de Enrique Sanz Bascuñana, también pone la Tierra en el título con un enfoque papal. Ceremonias y Caminos de los Ibeyis, de Ernesto Valdés Jane, se centra en ceremonias concretas.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399328592",
+        "isbn-9781105021800"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0dac3670ce64b993",
+  "fuente_hash": "eff577ed34fd2d5e",
   "origen": "meta-web"
 }

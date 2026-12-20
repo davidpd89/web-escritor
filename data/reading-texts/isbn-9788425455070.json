@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788425455070",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de psicología y manuales y formación que busquen A mí también me duele: Violencia vicaria: Niñas, niños y adolescentes supervivientes de la violencia machista en la pareja (Biblioteca de Psicología) de Raúl Lizana Zamudio. No encaja con quien espere una novela o una guía general de crianza sin referencia a violencia machista.",
+      "texto": "La violencia vicaria y sus consecuencias para niñas, niños y adolescentes constituyen el objeto de A mí también me duele: Violencia vicaria: Niñas, niños y adolescentes supervivientes de la violencia machista en la pareja (Biblioteca de Psicología). Raúl Lizana Zamudio centra el título en menores supervivientes de violencia machista dentro de la pareja, desde un ámbito de estudio psicológico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 344 páginas en la edición de Herder Editorial. Ese tamaño permite anotaciones y consulta pausada de un tema exigente.",
+      "texto": "Herder Editorial publica A mí también me duele: Violencia vicaria: Niñas, niños y adolescentes supervivientes de la violencia machista en la pareja (Biblioteca de Psicología) en tapa blanda, con 344 páginas en castellano. La obra de Raúl Lizana Zamudio pertenece a Biblioteca de Psicología y tiene fecha editorial del 28 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La clínica de la urgencia en niños y adolescentes comparte con A mí también me duele: Violencia vicaria: Niñas, niños y adolescentes supervivientes de la violencia machista en la pareja (Biblioteca de Psicología) la atención psicológica a menores en situaciones problemáticas. La primera obra delimita su asunto a la urgencia clínica, mientras que Raúl Lizana Zamudio concentra el suyo en quienes sobreviven a la violencia vicaria dentro de relaciones de pareja marcadas por la violencia machista.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789878984902"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b3b0bf4b9b689af",
-  "origen": "meta-web"
+  "fuente_hash": "f2402669e376acbf",
+  "origen": "copilot-web"
 }

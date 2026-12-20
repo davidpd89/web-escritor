@@ -1,27 +1,43 @@
 {
   "id": "isbn-9791399307603",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a ingenieros interesados en ejercer funciones periciales en España y a profesionales que necesitan conocer esta actividad. Su especialización técnica y jurídica lo aleja de los libros introductorios sobre ingeniería general.",
+      "texto": "Ingenieros que ejerzan como peritos en España encuentran aquí el manual práctico de Antonio Armero Martínez. Sus 459 páginas desarrollan esa actividad pericial, no la ingeniería en general.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 459 páginas y permite utilizar el manual como material de consulta profesional. El formato impreso facilita incorporar marcadores y anotaciones durante el estudio de la actividad pericial.",
+      "texto": "Antonio Armero Martínez reúne La actividad pericial del ingeniero: Manual práctico para España en tapa blanda de Interference Press. Son 459 páginas en castellano dedicadas al trabajo pericial del ingeniero en España. Interference Press no añade Kindle ni audiolibro a ese manual de Antonio Armero Martínez. La edición lleva fecha editorial de 2026-10-16.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anónimos y lingüística forense: Manual esencial para la identificación de la autoría comparte el terreno pericial, aplicado a identificar autorías. La actividad pericial del ingeniero: Manual práctico para España traslada ese trabajo experto al ejercicio del ingeniero en España.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388084164"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd8c8ec697bbf415",
-  "origen": "chatgpt-web"
+  "fuente_hash": "16105e68b9231ec9",
+  "origen": "meta-web"
 }

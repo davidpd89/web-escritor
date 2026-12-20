@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alguien nos recordará: Sobre textos de Safo y Alceo: 24 (Pigmalión Candilejas), de Camila Bordón Arenal y Arturo Martínez Vázquez, encaja con lectores que buscan teatro. Con 70 páginas, permite una lectura en una sola sesión; quien busque una novela encontrará otro tipo de texto.",
+      "texto": "Safo y Alceo son la base textual de Alguien nos recordará, de Camila Bordón Arenal y Arturo Martínez Vázquez. Pigmalión Candilejas lo acoge como pieza teatral construida sobre textos clásicos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 70 páginas forman un ejemplar ligero para leer, anotar y llevar a un ensayo. El formato permite completar la lectura en una sola sesión.",
+      "texto": "Alguien nos recordará: Sobre textos de Safo y Alceo: 24 (Pigmalión Candilejas) suma 70 páginas en tapa blanda de Grupo Editorial Sial Pigmalión, con ISBN 9788419370044. Camila Bordón Arenal y Arturo Martínez Vázquez firman en castellano esta pieza teatral fechada en 2022. Otra encuadernación y Kindle quedan fuera, así que el n.º 24 de Pigmalión Candilejas se lee en ese volumen impreso breve.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "isbn13",
+        "autores",
+        "idioma",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "OFELIA: Lear/Cordelia o las cosas persas: 25 (Pigmalión Candilejas), de Pedro Víllora, comparte colección y numeración cercana, pero parte de Lear y Cordelia. Alguien nos recordará trabaja sobre Safo y Alceo, con Camila Bordón Arenal y Arturo Martínez Vázquez.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418333569"
       ]
     }
   ],

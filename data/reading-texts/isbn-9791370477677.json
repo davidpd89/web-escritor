@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791370477677",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en género, ejercicio, salud y calidad de vida en el envejecimiento. La guía procede de la Red de Investigación HEALTHY-AGE y está firmada por Raquel Vaquero-Cristóbal, José Arturo Abraldes Valeiras y Ana Carbonell Baeza. No encaja con quien busque una lectura divulgativa ligera o un plan de entrenamiento sin marco de investigación.",
+      "texto": "Género y envejecimiento centran esta guía de la Red de Investigación HEALTHY-AGE, firmada por Raquel Vaquero-Cristóbal, José Arturo Abraldes Valeiras y Ana Carbonell Baeza. Quien estudia ejercicio, salud y calidad de vida en personas mayores encuentra aquí ese cruce concreto, no un manual general de actividad física.",
       "evidencias": [
         "titulo",
         "autores"
@@ -12,15 +12,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para consultar sus 366 páginas durante el estudio o el trabajo. Permite subrayar, marcar capítulos y llevarlo en la mochila o el bolso. No hay edición en tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "366 páginas en tapa blanda es la presentación de la guía HEALTHY-AGE publicada por Editorial Dykinson el 24 de noviembre de 2026. El ISBN 9791370477677 corresponde a esa edición en castellano, sin alternativa en tapa dura, Kindle o audiolibro.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corazón, envejecimiento y ejercicio: 123 (Educació. Sèrie Materials) comparte el vínculo entre envejecimiento y ejercicio, pero pone el foco en el corazón. Esta guía de HEALTHY-AGE añade género y calidad de vida como ejes del análisis.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411186766"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4408bfafcf440ea0",
+  "fuente_hash": "9cc691be48e77579",
   "origen": "meta-web"
 }

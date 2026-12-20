@@ -4,23 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes interesados tanto en el ensayo como en la narrativa juvenil. Por su doble adscripción literaria, responde menos a quienes buscan exclusivamente un manual técnico o una obra especializada de consulta.",
+      "texto": "Fernando González firma Nos vemos en los campos con un registro de ensayo que también aparece vinculado a la novela juvenil en el catálogo. Publicado el 2026-10-01 por Libros Indie, reúne 250 páginas en castellano. Quien busque una obra breve o centrada en un único género encontrará aquí un cruce de etiquetas.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 250 páginas se presentan en tapa blanda, una encuadernación flexible para transportar el libro durante los desplazamientos cotidianos. Su extensión permite organizar la lectura en varias sesiones sin recurrir a un volumen especialmente grueso.",
+      "texto": "Libros Indie distribuye Nos vemos en los campos únicamente en tapa blanda, con 250 páginas en castellano. La ficha identifica esta edición con el ISBN 9791388227578 y fecha del 2026-10-01.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El símbolo y la herida, de Miguel Morate, Nos vemos en los campos comparte su adscripción a la no ficción del catálogo, mientras que aquí el registro suma la etiqueta de novela juvenil. Con Breve diario, comentado, de un imbécil, de Carlos Marchena González coincide en el sello de Libros Indie.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388227608",
+        "isbn-9791388391279"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d50902cf53a4f8d4",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

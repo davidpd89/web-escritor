@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El zorro: La era oscura encaja con lectores que disfrutan de las aventuras contadas mediante el lenguaje del cómic. Sus 96 páginas ofrecen una lectura gráfica de extensión contenida, distinta de la experiencia de una novela convencional en prosa.",
+      "texto": "El zorro: La era oscura reúne a Howard Chaykin y Jorge Fornés en Moztros Producciones, en un cómic de 96 páginas. El subtítulo La era oscura marca esta versión de El zorro frente a una entrega sin ese calificativo en el título. Quien busca a El zorro en historieta, con Chaykin y Fornés como firmas, tiene aquí esa combinación concreta.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 96 páginas del cómic en un volumen fácil de manejar. El formato físico permite apreciar la composición de las páginas y conservar el ejemplar junto a otras obras de narrativa gráfica.",
+      "texto": "96 páginas en tapa blanda componen la edición de Moztros Producciones. No consta otro formato.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Copra: Libro 2, de Michael Fiffe, se anuncia como Libro 2 de Copra y remite a una numeración previa. El zorro: La era oscura, de Howard Chaykin y Jorge Fornés, se anuncia por El zorro y por La era oscura, sin número de libro en el título. Uno pide situarse en Copra; el otro se presenta desde el personaje y ese subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387953867"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "86acee9c5e5556cb",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

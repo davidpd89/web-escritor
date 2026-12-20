@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una vida entre incisiones se dirige a lectores interesados en las trayectorias vitales y los relatos biográficos. Pertenece al ámbito de las biografías y memorias, por lo que responde a gustos distintos de quienes buscan principalmente historias de ficción.",
+      "texto": "Una vida entre incisiones, de Guillermo Marín Hargreaves, se presenta como una obra de biografías y memorias. El título relaciona el recorrido vital con las incisiones, una referencia que orienta la lectura hacia una experiencia personal vinculada al ámbito de las intervenciones.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 230 páginas para una lectura distribuida en varias sesiones. El formato permite alternar la lectura en casa con los desplazamientos habituales y conservar el ejemplar en una biblioteca personal.",
+      "texto": "Platero Editorial publica Una vida entre incisiones en una edición de 230 páginas y tapa blanda. El volumen está en castellano, lleva el ISBN 9791388290077 y tiene como fecha de publicación editorial el 2026-07-01.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abrazando cada desafío: Después de 690 noches sin dormir comparte con Una vida entre incisiones el interés por experiencias vitales expresadas desde títulos de carácter personal. María del Carmen Zamora Z. sitúa su obra alrededor de un periodo de 690 noches sin dormir, mientras que Guillermo Marín Hargreaves utiliza las incisiones como referencia central de su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789993929697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "434a17599086133d",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

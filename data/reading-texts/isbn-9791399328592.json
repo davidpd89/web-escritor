@@ -1,31 +1,44 @@
 {
   "id": "isbn-9791399328592",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anatema: el último Papa de la Tierra encaja con lectores interesados en temas de religión y espiritualidad; no resulta afín a quienes busquen manuales técnicos o guías prácticas ajenas a ese ámbito. Enrique Sanz Bascuñana reúne 236 páginas en castellano bajo Castellón Digital SL.",
+      "texto": "La figura del último Papa de la Tierra es el elemento central de Anatema: el último Papa de la Tierra, de Enrique Sanz Bascuñana. El título sitúa la obra en un escenario religioso relacionado con el papado y sugiere una situación límite para esa institución, dentro del ámbito de religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Anatema: el último Papa de la Tierra ofrece un formato convencional de 236 páginas para lectura continuada o préstamo. No figura con tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Anatema: el último Papa de la Tierra se publica en tapa blanda, con 236 páginas en castellano. La edición de Castellón Digital SL está fechada el 2026-11-27 y corresponde al ISBN 9791399328592.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "edicion",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Católicos sin Cristo Rechazar a los inmigrantes es impropio de cristianos (Diáspora) comparte con Anatema: el último Papa de la Tierra su referencia al cristianismo y a cuestiones vinculadas con la institución religiosa. Ramón Almela Pérez centra su título en la contradicción entre determinadas actitudes y los principios cristianos, mientras Enrique Sanz Bascuñana sitúa el foco en la figura de un último Papa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370386320"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b151ec3bd2e8bb14",
-  "origen": "gemini-web"
+  "fuente_hash": "2fb9581004b51bed",
+  "origen": "copilot-web"
 }

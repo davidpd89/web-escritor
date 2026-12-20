@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Poesía que buscan un volumen breve para lectura fragmentada. Mapa de daños, de Maria Martinez Azorin, tiene 76 páginas en tapa blanda y está incluido en Poesía. No encaja con quien busque novela o ensayo extenso.",
+      "texto": "Maria Martinez Azorin firma Mapa de daños como libro de poesía breve. Sus 76 páginas lo sitúan entre los poemarios cortos de La Nube de Piedra, frente a volúmenes extensos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 76 páginas de Mapa de daños se llevan en bolso y se leen en poemas sueltos; el formato facilita marcar páginas y prestar el libro. Es el formato que consta para este título.",
+      "texto": "Con 76 páginas, Mapa de daños se publica en tapa blanda por La Nube de Piedra. No consta otra encuadernación ni edición digital entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A solas, de María Jesús Martínez Ramos, comparte con Mapa de daños la autoría única y el formato de poemario. Blanco y Grana, de María Nieves Martínez Gutiérrez, también es un título individual, mientras que Mapa de daños se presenta con 76 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410907539",
+        "isbn-9791399145816"
       ]
     }
   ],

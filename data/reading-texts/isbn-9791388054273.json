@@ -4,31 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que prefieren poesía en dosis cortas, para leer un poema y dejarlo reposar. Sus 64 páginas, en la edición de Editorial Pre-Textos, se terminan en pocas sesiones y se prestan a la relectura suelta. Quien busque una novela, una historia continuada o un poemario extenso no encontrará aquí ese recorrido.",
+      "texto": "Pan recién horneado bajo el brazo (Fuera de coleccion), de Paula F. Lupiáñez, pertenece al ámbito de la poesía. Sus 64 páginas presentan una extensión breve dentro de la producción poética y el título lo vincula a la colección Fuera de coleccion de Editorial Pre-Textos.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Pre-Textos sale en tapa blanda, con 64 páginas en castellano. Ese volumen tan ligero se lee de una sentada, cabe en cualquier bolso y permite releer poemas sueltos sin buscar entre un índice extenso. Al ser el único formato, la compra se decide por si se quiere el libro en papel para subrayar y regalar.",
+      "texto": "Editorial Pre-Textos publica Pan recién horneado bajo el brazo (Fuera de coleccion) en tapa blanda y castellano. El volumen tiene 64 páginas y forma parte de la colección Fuera de coleccion, tal como indica su título editorial.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "edicion",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A todo lo que pase y se borre y se pierda: Antología poética ilustrada por Francisco Uceda (Fuera de colección) comparte con Pan recién horneado bajo el brazo (Fuera de coleccion) su vinculación con la poesía y la denominación Fuera de colección. La obra de Julia Uceda y Francisco Uceda se presenta como antología ilustrada; la de Paula F. Lupiáñez figura como un volumen poético de 64 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419132666"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7ba31ffe181f1672",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

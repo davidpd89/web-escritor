@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con familias que buscan Infantil y juvenil con temática de Religión y espiritualidad alrededor del belén, de María Martín Schcolnik. Quien no quiera un álbum de 32 páginas para primeros lectores encontrará que El belén propone otro tipo de lectura.",
+      "texto": "El belén, de María Martín Schcolnik, es una obra infantil centrada en una representación vinculada a la tradición religiosa. Su clasificación combina literatura infantil y espiritualidad, por lo que se relaciona con las primeras lecturas sobre el belén y su significado dentro de esa tradición.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en Tapa dura en castellano, con 32 páginas en la edición de Ediciones SM. La tapa dura protege el uso repetido y el regalo, y al abrirse en plano deja ver la escena del belén sin que se cierre, algo útil en lectura compartida de Infantil y juvenil.",
+      "texto": "El belén se publica en tapa dura, con 32 páginas en castellano. Ediciones SM presenta esta obra infantil de María Martín Schcolnik, fechada el 15 de octubre de 2026 e identificada con el ISBN 9788410558311.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion",
         "idioma",
-        "categorias",
-        "titulo"
+        "editorial",
+        "autores",
+        "fecha_publicacion",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - La Natividad (Mi primera Navidad), de Susaeta Ediciones, comparte con El belén, de María Martín Schcolnik, la temática religiosa vinculada al nacimiento y la Navidad. La primera identifica expresamente la Natividad y su pertenencia a Mi primera Navidad; El belén concentra su título en la representación tradicional del nacimiento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410849488"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4283621076d31703",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

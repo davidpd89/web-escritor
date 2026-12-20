@@ -4,33 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la población palestina, el refugio y la memoria colectiva. Sus 424 páginas y la autoría compartida entre diez firmantes lo alejan de quien busque una introducción breve o una novela.",
+      "texto": "La Nakba, el refugio y el derecho al retorno de la población palestina centran una obra colectiva coordinada por firmas como Mar Gijón Mendigutía y Isaías Barreñada Bajo. Resulta adecuada para lectores de relaciones internacionales e historia contemporánea; no encaja con quien busca un relato biográfico individual.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la Nakba y el derecho al retorno desde la identidad y el refugio. El enfoque se reparte entre Oriente Próximo y las diásporas, con varias voces en lugar de una sola tesis de autor único.",
+      "texto": "Cuatrocientas veinticuatro páginas estructuran este volumen de la colección Plural sobre memoria y diásporas en Oriente Próximo. El tratamiento combina dimensión histórica, análisis jurídico-político y perspectiva de ensayo.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Tirant Humanidades. Con 424 páginas, ese formato resulta más manejable para consultar por capítulos y llevarlo fuera de casa que un volumen rígido equivalente.",
+      "texto": "Tirant Humanidades publica Identidad, refugio y memoria de la población palestina en oriente próximo y en las diásporas. Nakba y derecho al retorno (Plural) en tapa blanda, el único formato disponible de la ficha. Sus 424 páginas en castellano, fechadas el 2026-10-20, corresponden a la edición identificada con el ISBN 9791370380915. No existe alternativa en tapa dura, edición electrónica ni audiolibro registrada para este título.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guerras en África y Oriente Medio: Causas y consecuencias, de Javier Jiménez Olmos comparte el escenario regional, aunque prioriza el conflicto bélico frente a la memoria del refugio y la diáspora. Lugares de represión y reclusión: Patrimonio y disputas en la representación de la memoria traumática: 568 (Investigación y Debate), de David González Vázquez dialoga en el terreno de la memoria, pero concentra su análisis en espacios patrimoniales concretos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788484655176",
+        "isbn-9788410677050"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "70dfade6af63bcab",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

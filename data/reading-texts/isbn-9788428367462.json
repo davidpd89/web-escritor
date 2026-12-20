@@ -1,41 +1,43 @@
 {
   "id": "isbn-9788428367462",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Factores humanos 3.ª edición 2026 (Aeronáutica) se dirige a quien estudia ese ámbito, con 188 páginas de Victoria Villaescusa Alejo y Joaquín Carlos Adsuar Mazón. Quien busque economía general o lectura de ocio no tiene aquí su tema.",
+      "texto": "Victoria Villaescusa Alejo y Joaquín Carlos Adsuar Mazón firman Factores humanos 3.ª edición 2026 (Aeronáutica). Sus 188 páginas forman un manual aeronáutico para formación adulta especializada.",
       "evidencias": [
+        "autores",
         "titulo",
         "numero_paginas",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "188 páginas de manual en tapa blanda se consultan bien en clase o en sesiones de estudio. Ediciones Paraninfo ofrece únicamente ese formato.",
+      "texto": "Ediciones Paraninfo publica Factores humanos 3.ª edición 2026 (Aeronáutica) solo en tapa blanda. La 3.ª edición 2026, de Victoria Villaescusa Alejo y Joaquín Carlos Adsuar Mazón, tiene 188 páginas en castellano. Los formatos disponibles no incluyen Kindle ni audiolibro para este manual de Aeronáutica.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "editorial"
+        "autores",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Impulso a la igualdad de oportunidades entre mujeres y hombres (Servicios Socioculturales y a la Comunidad), de Victoria Villaescusa Alejo y M.ª Isabel Villaescusa Alejo, comparte una firma pero trata igualdad. Factores humanos 3.ª edición 2026 (Aeronáutica) se limita a factores humanos en aeronáutica.",
+      "texto": "Sistemas de vuelo automático (Aeronáutica) comparte el paréntesis Aeronáutica y el ámbito técnico. Factores humanos 3.ª edición 2026 (Aeronáutica) trata factores humanos, mientras aquel título trata sistemas de vuelo automático.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788428374279"
+        "isbn-9788428373319"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66d8f5bdc1d888c9",
+  "fuente_hash": "90390a9dfd3191e5",
   "origen": "meta-web"
 }

@@ -1,31 +1,46 @@
 {
   "id": "isbn-9791388385063",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La mujer en el espajo de la gloria y la belleza (tapa dura), de Ayatolá Yavadi Amoli, encaja con quien busca una lectura en castellano sobre religión y espiritualidad. No encaja con quien espera novela o ensayo fuera de ese ámbito, porque su edición es de Mandala Ediciones en tapa dura.",
+      "texto": "Quienes consultan textos de pensamiento religioso hallan en La mujer en el espajo de la gloria y la belleza una obra de 280 páginas firmada por Ayatolá Yavadi Amoli. Su eje es la reflexión espiritual y doctrinal en castellano, editada por Mandala Ediciones.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
+        "numero_paginas",
         "editorial",
-        "edicion",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura. Con 280 páginas, es un volumen manejable en tapa dura para tener a mano y conservar en la estantería, de Mandala Ediciones.",
+      "texto": "Publicada en tapa dura por Mandala Ediciones, La mujer en el espajo de la gloria y la belleza alcanza las 280 páginas. Solo figura este formato en el catálogo, identificado como Tapa dura · Mandala Ediciones en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "edicion"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vinculada por su ámbito doctrinal a TD María Y jesús en las palabras del Líder Supremo, de Ayatolá Seyyed Ali Jamenei, esta obra comparte tradición y registro. En cambio, Budismo para no budistas: 52 (Espiritualidad), de Juan José Trigás Rodríguez, desplaza el marco hacia otra corriente espiritual.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388385155",
+        "isbn-9791388385292"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bfb7be777e06bb30",
-  "origen": "meta-web"
+  "fuente_hash": "baefb5812c705f44",
+  "origen": "gemini-web"
 }

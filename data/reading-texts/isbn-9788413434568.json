@@ -4,33 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para niños pequeños que disfrutan escuchando rimas, observando imágenes y anticipando transformaciones. Su estructura circular encaja menos con quienes buscan una historia extensa, con numerosos personajes y un desenlace definitivo.",
+      "texto": "Álbum de cartón para primeros lectores y prelectores, Un bicho extraño (Formato grande) (Acartonados) propone una rima encadenada sin final cerrado. Mon Daporta transforma una criatura con forma de huevo en un ratón y devuelve la escena a su punto de partida.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El juego consiste en observar cómo cambia la criatura al pasar las páginas y acompañar cada transformación con la lectura de las rimas. Al terminar, se gira el libro siguiendo las indicaciones del texto para recorrer de nuevo la historia y recuperar la figura inicial.",
+      "texto": "Girar el libro en cada doble página según las indicaciones al pie marca la dinámica de lectura compartida. El texto acompaña el juego como un cuento de nunca acabar, enlazando el final de una vuelta con el comienzo de la siguiente.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de tapa dura está realizada en cartón y contiene 14 páginas de formato grande. Su construcción favorece la manipulación infantil, mientras que el tamaño facilita mostrar las imágenes durante la lectura compartida.",
+      "texto": "Kalandraka Editora edita este título únicamente en tapa dura, como libro de cartón de 14 páginas. La fecha de publicación corresponde a 2026-11-05 dentro de la línea de acartonados en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "edicion",
         "numero_paginas",
-        "titulo",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Buenas noches, Conejito (Llena de luz tus sueños), que guía el descanso nocturno con troqueles y luz tenue, Un bicho extraño (Formato grande) (Acartonados) se apoya en el giro continuo y la rima. Con Mis melodías clásicas de Navidad. Con 7 melodías (Libros con sonido) comparte el estímulo sensorial dirigido a peques, pero prescinde de módulos musicales.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408320517",
+        "isbn-9781806072798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a22367816566fefc",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

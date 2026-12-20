@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y fantasía de Carlo Zen que llegan al título identificado como núm. 23. Quien empiece ahora puede preferir un tomo anterior antes de este de 192 páginas.",
+      "texto": "Diario de Guerra Saga of Tanya the Evil núm. 23, de Carlo Zen, pertenece a una serie de cómic que combina fantasía y aventuras. El título lo identifica como el n.º 23, por lo que corresponde a una entrega avanzada de Saga of Tanya the Evil. Su clasificación editorial también lo vincula con la narrativa juvenil.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Devir es en tapa blanda, con 192 páginas de Carlo Zen, manejable para leer el tomo identificado como núm. 23 y colocarlo con los demás en la estantería. Quien siga la serie en papel encontrará en esta presentación la opción disponible para mantener el conjunto ordenado.",
+      "texto": "Diario de Guerra Saga of Tanya the Evil núm. 23 contiene 192 páginas en tapa blanda. Devir publica este volumen de Carlo Zen en castellano, con fecha editorial de 2026-09-30. La edición está identificada con el ISBN 9791387885984.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de guerra: Saga of Tanya the evil núm. 22 comparte con Diario de Guerra Saga of Tanya the Evil núm. 23 la pertenencia a la misma serie de Carlo Zen. La diferencia está en la numeración de las entregas: el título del primero identifica el n.º 22 y el segundo, el n.º 23. Ambos mantienen la referencia a un diario de guerra dentro de Saga of Tanya the Evil.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387885724",
+        "isbn-9788419760098",
+        "isbn-9788417549176",
+        "isbn-9788418742972"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8a79e4ffa8a0d080",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

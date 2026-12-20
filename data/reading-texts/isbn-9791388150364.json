@@ -4,31 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El amigo más fiel, de Belén Pidal Martin, encaja con lectores infantiles que empiezan con libros ilustrados y relatos breves. No encaja con quien busque una novela larga, porque consta de 36 páginas y se publica en tapa dura pensada para los más pequeños.",
+      "texto": "El amigo más fiel, de Belén Pidal Martin, pertenece al ámbito infantil y juvenil y tiene una extensión de 36 páginas. El título sitúa la amistad y la fidelidad como referencias de lectura, mientras que su clasificación editorial también lo relaciona con la psicología y el tiempo libre.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El amigo más fiel, de Belén Pidal Martin, solo está disponible en tapa dura, en edición en castellano de Editorial Rimpompante. Sus 36 páginas se leen en una sentada y la cubierta rígida resiste el uso repetido y el manejo en casa o en el aula. Para quien busque un libro infantil breve y resistente, este formato cubre esa lectura sin necesidad de buscar otra edición.",
+      "texto": "Las 36 páginas de El amigo más fiel, de Belén Pidal Martin, se presentan en tapa dura, el formato recogido para este título infantil. Rimpompante,editorial publica el volumen en castellano, con el ISBN 9791388150364 para identificar esta edición concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
+        "formatos_disponibles",
+        "edicion",
         "idioma",
-        "edicion"
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Dónde está tu papá?: 0 (TRICERATOPS), de Brenda Casiano, comparte con El amigo más fiel, de Belén Pidal Martin, su orientación hacia el público infantil. El primero plantea desde el título una pregunta sobre la figura paterna, mientras que El amigo más fiel sitúa la amistad y la fidelidad en el centro de su denominación y reúne 36 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388150432"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fe089737b8096609",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

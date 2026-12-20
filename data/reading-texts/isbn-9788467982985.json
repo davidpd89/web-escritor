@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuadra con lectores juveniles de cómic de ciencia ficción que siguen a Ryo Ishiyama. El dragon y el camaleon 07: 7 continúa una serie larga y no encaja con quien busca novela histórica o cómic infantil de pocas páginas.",
+      "texto": "Ryo Ishiyama firma un tomo cuyo título lo identifica como el n.º 07 de El dragon y el camaleon. Quien sigue la serie en cómic juvenil de fantasía necesita este volumen para continuar el orden, no para empezar por él.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en tapa blanda entre los formatos disponibles. Con 170 páginas, El dragon y el camaleon 07: 7 mantiene la continuidad de la colección y se maneja con facilidad en lectura seguida.",
+      "texto": "Norma Editorial publica El dragon y el camaleon 07: 7 en tapa blanda con 170 páginas. No consta otro formato entre los disponibles para esta edición en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dan da dan 19 también es un tomo numerado avanzado, de Yukinobu Tatsu, frente al 07 de Ryo Ishiyama. Assassin's creed. Forgotten temple 02: 2 comparte la lectura seriada en cómic, aunque su título remite a Assassin's creed y no a un dragón y un camaleón.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467975116",
+        "isbn-9788467981483"
       ]
     }
   ],

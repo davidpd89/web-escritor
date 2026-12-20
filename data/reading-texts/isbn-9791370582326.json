@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en las aventuras fantásticas narradas mediante viñetas. El título lo identifica como el n.º 35, un dato relevante para quienes buscan comenzar una colección desde su primer volumen.",
+      "texto": "Bleach bestseller 35, de Tite Kubo, marca 35 en el título dentro de Bleach bestseller. Panini Comics lo incluye en cómic y novela gráfica.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de tipo bunko contiene 200 páginas. Su presentación física facilita el transporte y permite incorporar el volumen a una colección sin recurrir a una encuadernación rígida.",
+      "texto": "Panini Comics publica Bleach bestseller 35 en tapa blanda (Bunko). El tomo suma 200 páginas en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "edicion",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Undead unluck 26 también numera su entrega, con 26 frente al 35 de Bleach bestseller 35. Ambos son tomos numerados de serie, pero cambian título y autor, Yoshifumi Tozuka frente a Tite Kubo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370582357"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c9c7a90c04112e8c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca terror con misterio y acepta una novela larga, de 508 páginas, para seguir durante varias sesiones sin cerrarla en un fin de semana. La firma de Zaida C. M., la edición de Titanium Editorial y el título El ilustrador de hombres lo sitúan como propuesta adulta y oscura por género. No encaja con quien evite el terror, prefiera lecturas breves o busque un tono ligero y luminoso.",
+      "texto": "Zaida C. M. firma El ilustrador de hombres, clasificado en misterio, narrativa contemporánea y terror. Esa triple ubicación lo hace pertinente para quien lee terror con componente de misterio.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "autores",
-        "editorial",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 508 páginas, por lo que conviene para leer en casa con apoyo o en sesiones largas. Aun así, sigue siendo más flexible y ligera que una edición rígida de igual extensión.",
+      "texto": "508 páginas alcanza la edición de Titanium Editorial en tapa blanda. No consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Días oscuros: 52 (Noches Negras), de Thomas Olde Heuvelt, pertenece a Noches Negras y lleva número de colección. El ilustrador de hombres se presenta sin esa numeración y con Zaida C. M. como autora.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387690397"
       ]
     }
   ],

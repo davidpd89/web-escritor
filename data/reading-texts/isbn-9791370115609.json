@@ -1,28 +1,52 @@
 {
   "id": "isbn-9791370115609",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arrendamientos urbanos, concordancias, legislación complementaria e índice analítico forman este texto legal basico de Editorial Colex S.L. Quien busque explicación divulgativa sin articulado encontrará una herramienta de consulta jurídica.",
+      "texto": "Arrendamientos urbanos es la materia para quien necesite consultar esa ley con legislación complementaria en un mismo texto legal basico. Editorial Colex S.L. firma la compilación publicada por Colex. El índice analítico ayuda a localizar el punto buscado dentro de sus 172 páginas.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Concordancias, legislación complementaria e índice analítico acompañan a la Ley de arrendamientos urbanos. Ese aparato permite localizar normas relacionadas dentro del mismo volumen.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con concordancias, legislación complementaria e índice analítico, este texto legal basico de 172 páginas en tapa blanda de Colex está pensado para localizar artículos y llevarlo a una visita o reunión sin cargar un tomo grueso. Si la consulta de arrendamientos urbanos va a ser diaria en despacho, la cubierta flexible sufrirá más en cantos y lomo que una rígida.",
+      "texto": "172 páginas en castellano reúne Colex para esta Ley de arrendamientos urbanos. La presentación disponible es en tapa blanda, con ISBN 9791370115609. Su fecha editorial es el 1 de enero de 2026.",
+      "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estatuto del Trabajo Autónomo y Legislación complementaria: Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico) usa un aparato parecido, pero regula el trabajo autónomo. Legislación Penitenciaria y Circulares e Instrucciones: Contiene concordancias, legislación complementaria e índice analítico (texto legal basico) se aparta hacia el ámbito penitenciario.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370115685",
+        "isbn-9791370115890"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ce10267b5fe89fb",
+  "fuente_hash": "7a339ba9bbfe3da1",
   "origen": "meta-web"
 }

@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan cómic de aventuras y ciencia ficción en castellano; Quena y el Sacramús vol. 7, de Roland Goosens, mantiene la continuidad de una serie con 160 páginas. Quien no disfrute de la historieta o prefiera texto sin viñetas encontrará menos encaje.",
+      "texto": "Quena y el Sacramús vol. 7 exige tener en cuenta el orden: el título lo identifica como el vol. 7 de Roland Goosens. Son 160 páginas de cómic de aventuras y ciencia ficción para público infantil y juvenil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa dura, con 160 páginas que aguantan mejor el uso repetido y el préstamo en casa. La edición de Fuera Borda del 2023-06-29 queda sólida en estantería y para conservar la colección.",
+      "texto": "160 páginas en tapa dura encuaderna Fuera Borda para Quena y el Sacramús vol. 7, de Roland Goosens, publicado en 2023. Este vol. 7 en castellano se cita solo así, sin tapa blanda ni Kindle.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion"
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pack 2 - quena y el sacramús reúne material de Quena y el Sacramús en pack, frente a este vol. 7 suelto de Roland Goosens. Cleopatra en el espacio 1 - La profecía de las estrellas (Ficción Kids) comparte la ciencia ficción infantil, pero empieza su serie con Cleopatra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388441288",
+        "isbn-9788427222823"
       ]
     }
   ],

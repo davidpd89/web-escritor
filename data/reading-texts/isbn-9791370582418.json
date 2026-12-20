@@ -4,36 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores que disfrutan de la fantasía combinada con el humor en formato de cómic. Encaja menos con quienes buscan una narración fantástica exclusivamente seria o prefieren historias desarrolladas mediante prosa en lugar de viñetas.",
+      "texto": "Con el humor y la fantasía por bandera, I hate fairyland 07. Mientras tanto es un cómic de Panini Comics firmado por Skottie Young y Brett Bean. El título lo identifica como el n.º 07 de la serie protagonizada por Gert.",
       "evidencias": [
-        "categorias"
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La historia sigue a Gert a través de Fairyland en una sucesión de aventuras sangrientas armadas con su hacha. El volumen agrupa los números 11 a 15 de la colección original I Hate Fairyland.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 128 páginas en un volumen de extensión moderada. La cubierta rígida protege el interior durante las relecturas y favorece su conservación junto a las demás entregas de la colección.",
+      "texto": "Con encuadernación en tapa dura y 128 páginas en español, este volumen de Panini Comics se ofrece en un único formato dentro del catálogo. Identificado con el ISBN 9791370582418 y fecha 2026-12-17, no contempla edición en tapa blanda ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Babs nº 01: 1 (Humor) el componente humorístico y su presentación como parte de una colección numerada. La diferencia está en el equipo creativo y en el punto de entrada a cada serie, pues el título de Babs identifica su primera entrega y el de Skottie Young y Brett Bean una posterior.",
+      "texto": "Babs nº 01: 1 (Humor) comparte el registro humorístico en viñetas, pero con el equipo creativo de Garth Ennis, Jacen Burrows, Andy Troy y Lee Loughridge. Por su parte, MUMIN 7 - La colección completa de cómics de Lars Jansson también corresponde a una séptima entrega, aunque dentro de la tira de Tove Jansson y Lars Jansson.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788419981240",
         "isbn-9791388101274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7b9c09464b7babc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "019adafbcc9fe00d",
+  "origen": "gemini-web"
 }

@@ -1,47 +1,44 @@
 {
   "id": "isbn-9791388200212",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen El pop-rock de los 60' - Capítulo XII, de Daniel Muneta, y buscan entregas específicas de arte y diseño sobre los 60'. No encaja si quiere un compendio general del pop-rock en un solo volumen, porque el título lo identifica como el n.º XII y son 110 páginas.",
+      "texto": "Capítulo XII prolonga el recorrido de Daniel Muneta por el pop-rock de los 60' en una entrega ya avanzada. Su número indica que hay una serie previa que conviene haber seguido. Encaja con quien lee los capítulos en su orden titulado.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con 110 páginas según El Séptimo Cielo. Ese formato ligero resulta práctico para leer en ratos cortos y para agruparlo con otros capítulos de la serie de Daniel Muneta.",
+      "texto": "110 páginas tiene este Capítulo XII de El Séptimo Cielo. La opción disponible es tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
         "editorial",
-        "edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con El pop-rock de los 60' - Capítulo II, de Daniel Muneta, comparte autor, idioma es y colección de Daniel Muneta en tapa blanda. Frente a El pop-rock de los 60' - Capítulo IX, de Daniel Muneta, la similitud es el planteamiento por capítulos; cambia el número y el foco de cada entrega.",
+      "texto": "El pop-rock de los 60' - Capítulo IX antecede en tres posiciones a este volumen de Daniel Muneta. Ambos forman parte de la misma sucesión de capítulos sobre el pop-rock de los 60'. Este título queda más adelante en esa numeración.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "idioma"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388200106",
         "isbn-9791388200113",
         "isbn-9791388200120",
         "isbn-9791388200137",
-        "isbn-9791388200182"
+        "isbn-9791388200182",
+        "isbn-9791388200144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d984389075eb5376",
+  "fuente_hash": "05288c62d9cc414c",
   "origen": "meta-web"
 }

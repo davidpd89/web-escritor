@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la expresión poética en castellano y en alternar la lectura con momentos de reflexión. Su naturaleza poética responde a expectativas diferentes de las de quienes buscan una novela articulada alrededor de una trama narrativa.",
+      "texto": "Tierra desnuda pertenece a la poesía y está firmada por Ali Salem Iselmu. Su clasificación sitúa la obra entre las lecturas de creación poética, mientras que su extensión de 120 páginas permite conocer el tamaño concreto del volumen antes de elegirlo.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 120 páginas en castellano. El formato impreso permite marcar composiciones, recuperar fragmentos concretos y mantener una lectura pausada sin necesidad de dispositivos electrónicos.",
+      "texto": "Tierra desnuda, de Ali Salem Iselmu, se presenta en una edición de tapa blanda con 120 páginas. Talón de Aquiles publica el volumen en castellano, con una encuadernación impresa que reúne la obra poética bajo este título.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando habla mi corazón y Tierra desnuda comparten su ubicación entre las obras poéticas del catálogo. El título de Ricardo Arroyo Alberto remite expresamente al corazón, mientras que el de Ali Salem Iselmu utiliza la imagen de la tierra desnuda. La luz del sol en el fondo del mar ofrece otra referencia poética construida alrededor de una imagen natural.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387999254",
+        "isbn-9791387999216"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9fe5dfde6366a5f2",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y con quien busque El pequeño Robin y la Navidad (Clásicos), de Jan Fearnley, para leer en familia. Sus 32 páginas permiten una lectura breve y repetida, propia de un álbum infantil de Gribaudo Kids. No encaja con quien busque una novela larga o una lectura pensada solo para adultos.",
+      "texto": "El pequeño Robin y la Navidad (Clásicos), de Jan Fearnley, es un cuento infantil navideño de 32 páginas. Gribaudo Kids lo edita en castellano dentro de Clásicos. La brevedad marca una lectura corta para niños.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
         "editorial",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa dura, en la edición de Gribaudo Kids de El pequeño Robin y la Navidad (Clásicos), de Jan Fearnley. Ese formato protege sus 32 páginas en la lectura compartida, al pasarlas con manos pequeñas y al guardarlo para otra Navidad. También funciona mejor como regalo físico que un ejemplar blando.",
+      "texto": "32 páginas en tapa dura tiene El pequeño Robin y la Navidad (Clásicos) en Gribaudo Kids. La edición en castellano tiene fecha 2024-11-13. No hay tapa blanda ni Kindle entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
         "titulo",
-        "autores",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El regalo de Navidad (Cuentos para todos) comparte la Navidad como motivo central. Este título se adscribe a Clásicos y pone a Robin en el centro, frente al regalo del otro cuento.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399073003"
       ]
     }
   ],

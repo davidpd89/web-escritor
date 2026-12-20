@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a lectores interesados en la poesía y las formas literarias breves. Su planteamiento se diferencia del de una novela convencional para quienes prefieren seguir una trama narrativa prolongada.",
+      "texto": "José Iglesias Benitez reúne en El libro de los retablos. 2ª Edición una propuesta poética breve que también figura vinculada a relatos en la ficha editorial. Conviene a lectores habituales de poesía en castellano que busquen una entrega contenida de 170 páginas.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "sinopsis_editorial",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 170 páginas y permite alternar sesiones de lectura con consultas puntuales. El soporte impreso facilita señalar pasajes y regresar a determinados textos durante la relectura.",
+      "texto": "Tapa blanda identifica la edición de Liber Factory para El libro de los retablos. 2ª Edición, con 170 páginas publicadas el 2026-10-29. No se contemplan otras encuadernaciones ni formatos digitales en la ficha.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Donde el alma se asoma, de Isabel Toledo Gómez, Juan Martín García, mantiene una extensión lírica próxima, aunque se distingue por su estructura de retablos en segunda edición. Respecto a Anatomía de un adiós, de Ruth Iglesias Villafáñez, se aparta de un eje temático único para ofrecer estampas más fragmentarias.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388066573",
+        "isbn-9788412878820"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "98123e5a7b60764f",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

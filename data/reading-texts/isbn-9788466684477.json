@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estoy muerto y es culpa tuya (La Trama), de Iñaki C. Martínez, encaja con quien busca misterio en una novela de 384 páginas. No conviene a quien prefiera historias contemporáneas sin intriga o lecturas muy breves.",
+      "texto": "Iñaki C. Martínez plantea el misterio desde un muerto que acusa en el título Estoy muerto y es culpa tuya (La Trama). Quien busca thriller en la colección La Trama tiene aquí ese punto de partida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 384 páginas sirven para la lectura en casa y para llevar; en Kindle, el mismo texto cabe entero en el móvil. El audiolibro permite seguir la historia sin mirar la página, por ejemplo mientras se camina o se conduce.",
+      "texto": "384 páginas en tapa blanda publica Ediciones B para Estoy muerto y es culpa tuya (La Trama), de Iñaki C. Martínez. También hay Kindle y audiolibro para este thriller de La Trama. La elección abarca papel, lectura digital y escucha.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mala gente (La Trama), de Alberto Caliani, comparte colección con Estoy muerto y es culpa tuya (La Trama), de Iñaki C. Martínez. Histeria (La Trama), de José Manuel del Río, también pertenece a La Trama. La diferencia entre ellos está en la autoría y en el título que plantea cada misterio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466684569",
+        "isbn-9788466684781"
       ]
     }
   ],

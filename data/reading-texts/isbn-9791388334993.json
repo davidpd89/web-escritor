@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para jugadores de Minecraft que quieren ampliar mods, skins y mapas con una guía no oficial de 132 páginas. Minecraft 2027. Guía no oficial mods, skins, mapas y The Sift, de Chema Gómez, encaja con público juvenil de ocio y tiempo libre; no encaja con quien busque una guía oficial o un libro de narrativa.",
+      "texto": "Chema Gómez firma una guía no oficial de Minecraft 2027 sobre mods, skins, mapas y The Sift. El contenido se dirige al público juvenil interesado en esos elementos del juego.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 132 páginas pensadas para consulta rápida junto al juego. El formato ligero se abre bien sobre la mesa y permite llevarlo de una habitación a otra sin peso.",
+      "texto": "Ra-ma S.a. Editorial y Publicaciones edita la guía en tapa blanda, con 132 páginas en castellano. No aparece versión en Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "formato_edicion",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Clave para identificar anfibios funciona también como guía práctica, aunque su objeto son los anfibios y no Minecraft. Compañía botánica: La guía definitiva de la jardinería urbana traslada ese formato de consulta a las plantas y la ciudad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410192416",
+        "isbn-9788417338886"
       ]
     }
   ],

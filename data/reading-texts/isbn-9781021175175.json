@@ -1,29 +1,41 @@
 {
   "id": "isbn-9781021175175",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer sermones de Bernardo (Santo) repartidos por todo el año, de tiempo y de santos. Quien busque una biografía del autor, un estudio histórico o una devoción breve de uso diario encontrará aquí un texto más amplio y de predicación.",
+      "texto": "Sermones de todo el año, de tiempo y de santos reúne Bernardo (Santo), abad de Claraval según el título completo. Es predicación ordenada por ese calendario anual, de tiempo y de santos, no un ceremonial de misa. Las 496 páginas sostienen ese ciclo completo de sermones.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Legare Street Press. Con 496 páginas, sirve para leer por partes según el calendario y para volver a un sermón concreto cuando se necesite.",
+      "texto": "496 páginas en tapa blanda componen el volumen de Legare Street Press. Su fecha editorial es 2023-07-18.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Consuelo De Pusilánimes: Sacado De Las Sagradas Escrituras Y De Lo Que Dexaron Escrito Los Santos... se anuncia como consuelo sacado de escrituras y santos. Bernardo (Santo) ofrece sermones de todo el año.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021295392"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "20e8e5dc9ef11ef7",
+  "fuente_hash": "b00057b7c7d7a274",
   "origen": "meta-web"
 }

@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano la historia de raza y herencia contada por Barack Obama en primera persona; el libro de bolsillo de Penguin Bolsillo de 432 páginas lo sitúa en biografías y memorias y poder y política. Quien espera ficción o un manual breve de política actual no lo encontrará aquí.",
+      "texto": "Barack Obama firma Los sueños de mi padre: Una historia de raza y herencia (Best Seller | Ficción), entre biografías y memorias y poder y política. El subtítulo sitúa raza y herencia como ejes de las 432 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda de 432 páginas, un formato de bolsillo que se lleva en la mochila y se subraya sin miedo. Para regalo duradero o lectura en el móvil hay que buscar otras ediciones fuera de este catálogo.",
+      "texto": "432 páginas en libro de bolsillo de Penguin Bolsillo forman Los sueños de mi padre: Una historia de raza y herencia (Best Seller | Ficción), de Barack Obama. La edición en castellano es de 2023 y se clasifica entre biografías y memorias y poder y política. La opción recogida es la tapa blanda de bolsillo, sin Kindle ni audiolibro asociados. Quien quiera seguir esa historia de raza y herencia tendrá que hacerlo en el impreso extenso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "edicion",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Yo seré la última: Historia de mi cautiverio y mi lucha contra el Estado Islámico (Best Seller | Ficción), de Nadia Murad y Amal Clooney, también es un relato en primera persona, pero de cautiverio. Mujica. Una biografía inspiradora: Una biografía inspiradora/ An Inspiring Biography (Best Seller | No Ficción), de Allan Percy, se diferencia porque es una biografía de Mujica escrita por otra persona.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788490709962",
+        "isbn-9788466382649"
       ]
     }
   ],

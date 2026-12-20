@@ -4,31 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados a los cómics de las tortugas ninja y a las obras gráficas de autoría colectiva. Sus 128 páginas ofrecen una lectura de extensión contenida frente a los recopilatorios voluminosos, aunque el formato no responde a quien busca una novela convencional en prosa.",
+      "texto": "Battle Nexus da subtítulo a Teenage Mutant Ninja Turtles: Battle Nexus, firmado entre otros por Tom Waltz y Sophie Campbell. Moztros Producciones lo incluye en cómic y novela gráfica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en tapa blanda, con 128 páginas en castellano. Su extensión facilita el transporte del ejemplar y permite incorporar el volumen a una colección física sin ocupar demasiado espacio.",
+      "texto": "128 páginas en Tapa blanda forman Teenage Mutant Ninja Turtles: Battle Nexus en Moztros Producciones. Tom Waltz y Sophie Campbell figuran entre los autores de esta edición en castellano. No consta tapa dura para Battle Nexus.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "autores",
         "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte universo y parte del equipo creativo con Teenage Mutant Ninja Turtles: El Último Ronin (Cartoné). La diferencia editorial está en la encuadernación: Battle Nexus se presenta en tapa blanda, mientras que el otro título corresponde a una edición en cartoné.",
+      "texto": "Teenage Mutant Ninja Turtles: El Último Ronin (Cartoné), de Kevin Eastman y Peter Laird entre otros, comparte Teenage Mutant Ninja Turtles en el título. Teenage Mutant Ninja Turtles: Battle Nexus se distingue por Battle Nexus frente a El Último Ronin.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388484186",
@@ -38,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4aaa62a6bb903d58",
-  "origen": "chatgpt-web"
+  "fuente_hash": "81099eec3cfb2fc6",
+  "origen": "meta-web"
 }

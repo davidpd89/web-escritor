@@ -1,30 +1,44 @@
 {
   "id": "isbn-9791388243769",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere en castellano un cuaderno breve de 114 páginas sobre gestión de proyectos, firmado por Mila Parker y Roger Swanson. No encaja con quien busca ficción o un tratado fiscal extenso, porque Cuaderno de campo del Project Manager se encuadra en Economía y empresa y Manuales y formación.",
+      "texto": "La gestión de proyectos desde la perspectiva del Project Manager es el eje de Cuaderno de campo del Project Manager. Mila Parker y Roger Swanson firman una obra de orientación profesional vinculada a la gestión empresarial, presentada expresamente como cuaderno de campo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle. La tapa blanda de Universo de Letras con 114 páginas se lleva a obra o reunión para anotar; en Kindle ocupa poco y se consulta en el móvil.",
+      "texto": "Cuaderno de campo del Project Manager tiene una edición de 114 páginas en tapa blanda publicada por Universo de Letras. También figura en formato Kindle, de modo que puede elegirse entre la edición impresa en castellano y la alternativa digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "edicion",
+        "editorial",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Claves para Preparar Ofertas Competitivas y Rentables en Construcción y Montaje: Recomendado para iniciados, recién recibidos o para quienes deseen repasar fundamentos claves comparte con Cuaderno de campo del Project Manager su orientación hacia el trabajo profesional. El título de Gustavo Cinca delimita su contenido a las ofertas de construcción y montaje; Mila Parker y Roger Swanson se centran en la figura del Project Manager.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786310096124"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "382f873fc4cb24aa",
-  "origen": "meta-web"
+  "fuente_hash": "33e25c9353377388",
+  "origen": "copilot-web"
 }

@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro breve de autoayuda para reflexionar sobre lo que recuerda el alma, en la línea de Lo que el alma recuerda: 01 (des), de Pau. No encaja con quien busque una novela o un ensayo académico, porque su planteamiento es de desarrollo personal.",
+      "texto": "Lo que el alma recuerda: 01 (des), de Pau, anuncia alma y recuerdo desde el título y se clasifica en desarrollo personal. La editorial lo incluye además en autoayuda, un encuadre que lo separa de la narrativa y lo sitúa en la lectura de crecimiento personal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Lo que el alma recuerda: 01 (des), de Pau, tiene 102 páginas en castellano de Letrame S.l., un volumen breve que se lee en una o dos sesiones y se lleva en el bolso o la mochila. Ese formato encaja con una lectura seguida y con releer fragmentos concretos, sin el peso de una edición mayor. Al ser el único formato disponible, no hay que elegir entre tapa dura, Kindle o audiolibro.",
+      "texto": "102 páginas tiene Lo que el alma recuerda: 01 (des) en tapa blanda, en la edición de Letrame S.l. publicada el 2026-10-20. Pau aparece en castellano y solo en ese formato impreso, sin Kindle ni audiolibro entre los disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "idioma",
-        "editorial",
+        "titulo",
+        "formatos_disponibles",
         "edicion",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Almas cristalinas: 01 (Autoayuda), de María Colás, comparte el alma en el título y la marca 01, aunque la califica de cristalinas. Cuando el dolor se parece a casa: El lugar que aprendí a habitar: 01 (Autoayuda), de Alba Vega Miró, se diferencia porque su eje declarado es el dolor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370631178",
+        "isbn-9791370633134"
       ]
     }
   ],

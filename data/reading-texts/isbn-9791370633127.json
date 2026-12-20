@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para público infantil que empieza una serie, porque el título lo identifica como el n.º 01 y gira en torno a Yago y el amor. Sus 106 páginas quedan largas para quien solo lee álbumes muy breves.",
+      "texto": "Yago descubriendo el amor: 01 (Autoayuda) plantea un acercamiento a la autoayuda con el título identificado como el n.º 01. Laura Montero Ramos firma esta entrega publicada el 2026-10-26 por Letrame.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Yago descubriendo el amor: 01 (Autoayuda) consta solo en tapa blanda, sin edición digital registrada para leer en pantalla. Con 106 páginas, es un volumen infantil ligero para llevar en la mochila, leer en el colegio o en casa y guardar junto a entregas posteriores si se sigue la serie. La cubierta flexible pide algo más de cuidado que una tapa dura si va a circular entre lectores.",
+      "texto": "Letrame S.l. publica Yago descubriendo el amor: 01 (Autoayuda) en tapa blanda con 106 páginas en castellano. Su edición figura registrada bajo el ISBN 9791370633127 sin otras variantes en el catálogo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Ciar y el miedo a la oscuridad: Un cuento de Hormitrópolis, de Angel Manuel Montero Anaya, este título lleva en su propia denominación la marca «Autoayuda». Con Cuentos para dormir de Hormitrópolis: Cuatro cuentos para las buenas noches sobre el miedo a la oscuridad, la curiosidad y decir la verdad, de Angel Manuel Montero Anaya comparte el entorno del catálogo en español, aunque aquel se presenta como cuento infantil ilustrado bilingüe.",
+      "evidencias": [
+        "titulo",
+        "idioma",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409876440",
+        "isbn-9788409954940"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "300989759c3c5d34",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

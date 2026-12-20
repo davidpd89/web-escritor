@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector de poesía que sigue a Luis María Cavello de Los Cobos y Mancha y busca un libro de 294 páginas en castellano. No encaja con quien espera narrativa con trama, porque la editorial lo incluye en poesía.",
+      "texto": "294 páginas dan a Un hombre nuevo, de Luis María Cavello de Los Cobos y Mancha, una extensión poco habitual para un libro clasificado en Poesía. Quien lo elija debe contar con un volumen amplio, no con una plaquette breve de versos.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un hombre nuevo, de Luis María Cavello de Los Cobos y Mancha, solo aparece en tapa blanda en edición de TU Libreria en castellano. Son 294 páginas, una extensión media que en blanda se dobla y anota con facilidad para marcar versos. Para lectura en trayecto y consulta ocasional, resulta más ligero que la tapa dura.",
+      "texto": "TU Libreria reúne las 294 páginas de Un hombre nuevo en tapa blanda como único formato. No figura Kindle ni audiolibro, de modo que la poesía de Luis María Cavello de Los Cobos y Mancha queda en ese volumen impreso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A solas, de María Jesús Martínez Ramos, anuncia soledad en el título, frente al hombre nuevo de Luis María Cavello de Los Cobos y Mancha. Acaso el grito, de María Barceló Chico, pone el grito como imagen central de su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410907539",
+        "isbn-9791399121735"
       ]
     }
   ],

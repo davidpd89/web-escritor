@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El castigo, de Isidro Duarte Oteron, encaja con quien busca narrativa contemporánea en castellano en una lectura de extensión contenida. Quien prefiera novelas muy extensas encontrará aquí 140 páginas.",
+      "texto": "El castigo pertenece a la narrativa contemporánea de Isidro Duarte Oteron y sitúa la idea del castigo en el centro de su título. Sus 140 páginas delimitan una obra breve dentro de la narrativa para adultos, con una extensión distinta de la novela larga.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El castigo, de Isidro Duarte Oteron, tiene 140 páginas en castellano, así que se termina en pocas sesiones en cualquiera de sus formatos. En tapa blanda es un volumen ligero para leer en casa o llevar en la bolsa sin que pese. En Kindle esas 140 páginas caben en el móvil y permiten retomar la lectura en huecos cortos sin llevar el ejemplar físico.",
+      "texto": "El castigo puede elegirse en tapa blanda o Kindle. La edición impresa de Authorhouse tiene 140 páginas en castellano, mientras que Kindle ofrece la versión digital del título. La publicación está fechada el 2021-08-09 y su ISBN es 9781665534611.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El escribano de Calvario comparte con El castigo su presentación como narrativa centrada en un referente concreto del título. Pedro Staiger introduce la figura de un escribano y Calvario como lugar o denominación, mientras que Isidro Duarte Oteron utiliza el castigo como concepto principal.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780557610488"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5f6322b6b1d69c61",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

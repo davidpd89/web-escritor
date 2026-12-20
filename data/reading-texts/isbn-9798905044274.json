@@ -1,28 +1,42 @@
 {
   "id": "isbn-9798905044274",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para juristas, estudiantes o profesionales que necesiten consultar la Ley Organica de Hidrocarburos Y Su Reglamento de 2026 compilada por Allan R Brewer-Carías. Quien busque lectura recreativa o un ensayo general ajeno al marco normativo encontrará un volumen técnico de 668 páginas.",
+      "texto": "Hidrocarburos y su reglamento de 2026 forman el objeto de esta ley orgánica comentada por Allan R Brewer-Carías. Interesa a quien necesita localizar esa normativa venezolana en un solo volumen.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda ofrece un soporte práctico para revisar textos legales de 668 páginas en despacho o aula, con menor peso que una encuadernación rígida. Al no figurar edición electrónica ni audiolibro, no permite búsquedas en pantalla ni escucha en desplazamiento.",
+      "texto": "668 páginas en tapa blanda ocupa Ley Organica de Hidrocarburos Y Su Reglamento de 2026, de Allan R Brewer-Carías. Editorial Juridica Venezolana International la publicó en castellano en 2026.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ley Organica de Hidrocarburos. Reforma de 2026 comparte materia y año, pero su título anuncia la reforma. Este volumen añade expresamente su Reglamento de 2026, diferencia visible ya en la portada.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798901559444"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31f6923d6054a5ea",
-  "origen": "gemini-web"
+  "fuente_hash": "cb60b7e8def525f0",
+  "origen": "meta-web"
 }

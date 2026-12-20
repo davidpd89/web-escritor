@@ -1,40 +1,48 @@
 {
   "id": "isbn-9788408281306",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para viajeros que necesitan organizar una estancia en las islas del Caribe y desean consultar itinerarios, mapas y propuestas de actividades antes de desplazarse. Sus 720 páginas encajan menos con quienes únicamente buscan una introducción breve al destino o una selección reducida de lugares que visitar.",
+      "texto": "Alex Egerton, Ray Bartlett, Anna Kaminski, Mara Vorhees y Wendy Yanagihara encabezan un equipo amplio para Islas del Caribe. Quien compara varias islas antes de decidir destino encuentra aquí el conjunto reunido bajo Guías de País Lonely Planet.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Rutas detalladas, experiencias, mapas y consejos de expertos se aplican aquí a Islas del Caribe. El título lo identifica como el n.º 1 de Guías de País Lonely Planet.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 720 páginas de la guía en un único volumen físico y consultar los mapas sin recurrir a una pantalla. Dada su extensión, puede resultar más cómoda como herramienta de planificación en casa o en el alojamiento que como libro de consulta durante cada desplazamiento.",
+      "texto": "Geoplaneta publicó Islas del Caribe 1 el 2024-04-03 en tapa blanda, con 720 páginas en castellano. Es el único formato disponible y también un volumen especialmente grueso frente a otras guías de la serie. Quien lo elija asume ese impreso de 720 páginas como herramienta de consulta.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bali, Lombok y Nusa Tenggara 3: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Región Lonely Planet) comparte con esta guía el enfoque turístico sobre destinos insulares y la participación de Anna Kaminski. Ambas ofrecen recursos para organizar recorridos, pero se diferencian por su ámbito geográfico: las islas del Caribe frente a los destinos asiáticos del otro volumen.",
+      "texto": "Panamá 3: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) comparte estructura y parte del equipo. Islas del Caribe abarca un conjunto de islas; Panamá 3: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) abarca un país.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788408290988"
+        "isbn-9788408281313"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b4dcb9dcbf78a54",
-  "origen": "chatgpt-web"
+  "fuente_hash": "36a1b021e7ffca95",
+  "origen": "meta-web"
 }

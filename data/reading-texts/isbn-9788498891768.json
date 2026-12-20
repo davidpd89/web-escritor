@@ -4,46 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción interesados en una historia alternativa centrada en Franco y firmada por varios autores. Quien busque una novela de un solo autor o una trama ajena a ese planteamiento histórico encontrará un encaje menor.",
+      "texto": "La historia alternativa constituye el principal interés de Franco: Una historia alternativa: 135 para los aficionados a la ciencia ficción. Su carácter colectivo reúne firmas como las de Eduardo Vaquerizo Rodríguez, Javier Negrete y César Mallorquí.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de ciencia ficción construida desde el título como historia alternativa sobre Franco. La autoría colectiva, con nombres como Eduardo Vaquerizo Rodríguez y Javier Negrete, marca el carácter del volumen.",
+      "texto": "La combinación de ciencia ficción y relatos sitúa Franco: Una historia alternativa: 135 dentro de la narrativa especulativa de formato breve. El título anuncia una reinterpretación ficticia de la historia vinculada a Franco.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, formato que protege mejor sus 448 páginas ante consultas y relecturas. Para leer fuera de casa conviene tener en cuenta ese volumen, porque no consta otra edición entre los formatos disponibles.",
+      "texto": "Alamut reúne en un volumen de tapa dura y 448 páginas los relatos de Franco: Una historia alternativa: 135. La publicación colectiva en castellano incluye firmas como las de Eduardo Vaquerizo Rodríguez, Javier Negrete y César Mallorquí. Su ISBN es 9788498891768.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "categorias",
+        "idioma",
+        "autores",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Coramante: 121, de Eduardo Vaquerizo Rodríguez, porque comparte autoría con uno de los firmantes. También se acerca a Sertorio, el elegido de la diosa blanca (NARRATIVA HISTÓRICA), de Javier Negrete, aunque ese título se presenta desde la narrativa histórica y este desde la ciencia ficción.",
+      "texto": "ATLAS NEGRO: Compendio de un infierno arrasado: 1 (Saga Radiata) comparte con Franco: Una historia alternativa: 135 la autoría colectiva y la participación de Santiago Eximeno. Ambos títulos presentan planteamientos distintos: el primero alude a un escenario de devastación, mientras que el segundo anuncia una reinterpretación de la historia.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788498891614",
-        "isbn-9788410643024"
+        "isbn-9788412604238"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3f577eb229cb5d0e",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

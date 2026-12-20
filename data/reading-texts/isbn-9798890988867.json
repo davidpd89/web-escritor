@@ -4,30 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados en asuntos familiares y en ediciones con acabados decorativos. Su naturaleza narrativa responde menos a quienes buscan un manual práctico sobre crianza o relaciones familiares.",
+      "texto": "Virginia Evans firma La Corresponsal en una edición de lujo con cantos pintados. Quien busca narrativa contemporánea en castellano y valora ese acabado físico tiene aquí esa combinación concreta.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de lujo incorpora cantos pintados y encuadernación en tapa dura, dos características que definen su presentación física. El volumen contiene 352 páginas en castellano y está publicado por Vintage Espanol.",
+      "texto": "Vintage Espanol distingue esta salida como Edición de Lujo Con Cantos Pintados y, en inglés, Deluxe Edition. Virginia Evans aparece con título bilingüe, La Corresponsal / The Correspondent, y fecha del 2026-09-01.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "formato_edicion",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor el volumen de 352 páginas durante su conservación y las sucesivas lecturas. Los cantos pintados aportan un elemento decorativo que cobra especial importancia cuando se adquiere el ejemplar como regalo o para una biblioteca personal.",
+      "texto": "Tapa dura de 352 páginas en castellano es la presentación recogida para Virginia Evans en Vintage Espanol. Los cantos pintados forman parte de esa única opción, sin Kindle ni audiolibro asociados.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "autores",
+        "editorial",
         "titulo"
       ]
     }
@@ -35,5 +37,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "62b8ce7961ba6f14",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

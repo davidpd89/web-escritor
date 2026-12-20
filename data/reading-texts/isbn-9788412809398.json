@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que prefieren relatos en las 138 páginas de Colirio para cangrejos, de Adrián Pérez Avendaño, para leer por piezas y retomar el libro sin seguir una única trama larga. Quien busque una novela única y extensa, o una lectura infantil, no encontrará aquí esa estructura ni ese público. Su extensión contenida también lo hace manejable para quien lee en sesiones cortas.",
+      "texto": "Adrián Pérez Avendaño reúne en Colirio para cangrejos una obra catalogada como relatos, de 138 páginas. El título animal y la extensión contenida definen una lectura por piezas breves frente a una novela larga.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, ligera para las 138 páginas de Colirio para cangrejos y cómoda para leer un relato suelto en casa o en un desplazamiento. Se lleva con facilidad en el bolso sin ocupar mucho espacio, aunque la cubierta flexible se marca más si va junto a objetos duros. Al ser el único formato, la decisión es usarlo como ejemplar de bolsillo o conservarlo en estantería.",
+      "texto": "138 páginas en tapa blanda reúnen Colirio para cangrejos, de Adrián Pérez Avendaño, en Menoslobos desde el 2025-07-01. Los relatos en castellano quedan en ese impreso, sin Kindle ni audiolibro en los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sin noticias del mundo animal (MRS. DANVERS), de Javier Echalecu, también pone lo animal en primer plano desde el título. Colirio para cangrejos concreta ese mundo en los cangrejos y lleva la firma única de Adrián Pérez Avendaño.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412809350"
       ]
     }
   ],

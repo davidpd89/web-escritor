@@ -1,30 +1,45 @@
 {
   "id": "isbn-9791388501159",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita una guía corta sobre trastornos depresivos y de ansiedad, con 10 Preguntas Clave en Psiquiatría Clínica: Trastornos depresivos y de ansiedad, de Edilberto Peña de León. No encaja con quien quiere narrativa o divulgación extensa, porque son 16 páginas orientadas a consulta clínica.",
+      "texto": "Trastornos depresivos y de ansiedad son el asunto de Edilberto Peña de León en psiquiatría clínica. Quien busca preguntas clave sobre esos trastornos tiene el alcance acotado en el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está únicamente en Tapa blanda, como indica los formatos disponibles. Sus 16 páginas permiten lectura inmediata entre consultas. La edición en tapa blanda de Permanyer es la que se distribuye.",
+      "texto": "16 páginas en tapa blanda publica Permanyer para los trastornos depresivos y de ansiedad tratados por Edilberto Peña de León. No consta tapa dura, Kindle ni audiolibro entre los formatos disponibles. La edición en castellano, de 2026-11-05, lleva ISBN 9791388501159.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "10 Preguntas Clave en Psiquiatría Clínica: Genética en psiquiatría: depresión y ansiedad comparte serie y foco en depresión y ansiedad. Se distingue porque ese título añade la genética, mientras Edilberto Peña de León nombra directamente los trastornos depresivos y de ansiedad.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388501135",
+        "isbn-9791388501142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d715e25eb481d90b",
+  "fuente_hash": "d3f4a2f6e71192e7",
   "origen": "meta-web"
 }

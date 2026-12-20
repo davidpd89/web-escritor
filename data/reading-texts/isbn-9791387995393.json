@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791387995393",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien siga Dragones y mazmorras. Su historia de Octavio Lopez y SANJUAN por arte y diseño y ocio y aficiones ligados a un juego de rol. No encaja con quien busque una novela de fantasía o un manual para jugar sin contexto histórico.",
+      "texto": "La historia de Dragones y mazmorras es el asunto central de la obra de Octavio Lopez y SANJUAN. Su enfoque se sitúa entre el ocio y la cultura gráfica, dirigido a lectores adultos interesados en conocer la trayectoria de Dragones y mazmorras desde una perspectiva histórica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Dragones y mazmorras. Su historia suma 312 páginas y la cubierta rígida protege ilustraciones y consulta repetida. Es el formato que figura y resulta práctico para tenerlo a mano en mesa de juego o estudio.",
+      "texto": "Dragones y mazmorras. Su historia se presenta en tapa dura, con 312 páginas. Diabolo Ediciones publica esta edición en castellano, identificada con el ISBN 9791387995393, correspondiente al volumen firmado por Octavio Lopez y SANJUAN.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dungeons & Dragons - Mundos y reinos: Aventuras Desde Greyhawk Hasta Faerun Y Mas Alla (No ficción ilustrados) comparte con Dragones y mazmorras. Su historia el interés por el universo de Dungeons & Dragons. Adam Lee centra su obra en mundos y reinos como Greyhawk y Faerun, mientras Octavio Lopez y SANJUAN plantean una aproximación histórica a Dragones y mazmorras.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410396623"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b5eb11e3d4d3863",
-  "origen": "meta-web"
+  "fuente_hash": "1e6f5d6aa7f7b068",
+  "origen": "copilot-web"
 }

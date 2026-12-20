@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que siguen el terror en novela gráfica y conocen a Junji Ito. No encaja con quien busque una novela solo en texto, porque Tomie nº 01 (Novela gráfica) se presenta como cómic y novela gráfica de terror.",
+      "texto": "Junji Ito abre Tomie con el n.º 01, así que el orden de lectura empieza en este volumen. Planeta Cómic lo publica con 376 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege sus 376 páginas y el dibujo en la relectura. También lo hace más adecuado para conservarlo en la estantería y consultarlo por partes.",
+      "texto": "376 páginas en tapa dura reúnen Tomie nº 01, de Junji Ito, con ISBN 9791387779474. Planeta Cómic fecha esta edición en castellano en 2026-04-15. Kindle y audiolibro no acompañan a este inicio numerado.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "isbn13",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tomie nº 02 (Novela gráfica) continúa directamente la numeración de Tomie nº 01 con Junji Ito. Black Paradox (Novela gráfica) mantiene autor y formato declarado, pero cambia Tomie por otro título. Para seguir a Tomie toca el n.º 02; para cambiar de historia del mismo autor, Black Paradox.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387919511",
+        "isbn-9791388100161"
       ]
     }
   ],

@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio y thriller que buscan una novela de 272 páginas de Manuel Molinero Rivero. No encaja con quien prefiera ensayo histórico o lectura infantil.",
+      "texto": "Manuel Molinero Rivero titula su obra Las polillas y la luz, con 272 páginas. La imagen de las polillas frente a la luz marca el tono del título antes que un lugar o un protagonista nombrado.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "titulo",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en papel, con 272 páginas de misterio y thriller de Manuel Molinero Rivero. Es el formato para leer sin pantalla, prestarlo al terminar y guardarlo como ejemplar físico. Quien acostumbre a leer novelas en el móvil no tiene aquí esa opción.",
+      "texto": "272 páginas en tapa blanda suman Las polillas y la luz, de Manuel Molinero Rivero. Editorial Amarante fijó su publicación el 2021-09-01 para esta edición en castellano, sin otro formato al lado.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias",
-        "autores"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando el pasado te alcanza, de Manuel Salado Perez, anuncia en el título un pasado que vuelve. Las polillas y la luz, en cambio, se presenta con una imagen de insectos y luz, sin referencia temporal en la cubierta.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780244728427"
       ]
     }
   ],

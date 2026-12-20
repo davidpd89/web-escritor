@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos y crónicas inconexas encaja con lectores de narrativa contemporánea interesados en los cuentos y las crónicas. Su planteamiento se aleja de las preferencias de quienes buscan una novela extensa con una única trama.",
+      "texto": "Vladimir Merino Barrera reúne cuentos y crónicas bajo el calificativo de inconexas. Cuentos y crónicas inconexas pide leer piezas breves yuxtapuestas, no seguir una única trama novelesca.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 174 páginas y está escrita en castellano. Su extensión permite llevar el volumen durante los desplazamientos y alternar la lectura de cuentos y crónicas en distintas sesiones.",
+      "texto": "Cuentos y crónicas inconexas, de Vladimir Merino Barrera, se publica en tapa blanda con Alhulia S.l Artes Graficas y suma 174 páginas en castellano. Esa única encuadernación contiene los cuentos y las crónicas anunciados en el título, sin Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando fui chofer del Papa y otros cuentos comparte la forma breve del cuento. Cuentos y crónicas inconexas añade crónicas a los cuentos y subraya en el título que las piezas no se conectan entre sí.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781329644939",
+        "isbn-9791399267402"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "48287d0261a6c992",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mike McCormack firma Esta plaga de almas, una lectura breve de misterio y narrativa contemporánea. Quien busque una novela larga debe contar con solo 152 páginas y con ese cruce de misterio y narrativa contemporánea.",
+      "texto": "Mike McCormack concentra Esta plaga de almas en 152 páginas, entre misterio y narrativa contemporánea. La plaga de almas da una imagen de amenaza colectiva y su brevedad marca un misterio concentrado. Frente a novelas largas del género, aquí el recorrido es corto.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "152 páginas solo constan en tapa blanda, fáciles de llevar y de terminar en pocas sesiones. Sin Kindle en los formatos, la lectura queda en papel.",
+      "texto": "Esta plaga de almas, de Mike McCormack, sale con Narrativa en tapa blanda y en castellano. Tiene 152 páginas, fechadas el 13 de abril de 2026, sin Kindle ni tapa dura. El impreso breve es la única opción recogida.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alta tensión (Serie Negra), de Harlan Coben, comparte misterio y lo marca como Serie Negra, con tensión en el título. A oscuras (Andanzas), de Thomas Pynchon, plantea la oscuridad frente a la plaga de almas de Mike McCormack.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411077651",
+        "isbn-9788410989931"
       ]
     }
   ],

@@ -1,22 +1,27 @@
 {
   "id": "isbn-9788467084696",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El retorno a la cabaña se orienta a lectores adultos interesados en ficción sobre el duelo, el perdón y la relación con lo divino. Wm. Paul Young trata conflictos emocionales desde una perspectiva espiritual. Su planteamiento se distancia de las novelas centradas exclusivamente en relaciones románticas o aventuras.",
+      "texto": "El duelo y el perdón de lo imperdonable articulan la novela de Wm. Paul Young. Quien busca ficción sobre dolor y vínculo con lo divino, sin perder la esperanza, tiene aquí esos ejes declarados.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Perdonar lo imperdonable aparece como desafío central, unido al dolor y al duelo. La esperanza y el vínculo con lo divino forman el otro polo del planteamiento.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El retorno a la cabaña se publica en tapa blanda con solapas y tiene 304 páginas, una opción para quienes prefieren leer y conservar el volumen físico. Kindle permite llevar la novela en un dispositivo electrónico y continuarla sin transportar el libro. La diferencia práctica reside en la lectura sobre papel frente a la lectura digital.",
+      "texto": "Editorial Espasa lo edita en rústica con solapas y 304 páginas, y también consta en Kindle y audiolibro. La diferencia es el soporte: volumen impreso en tapa blanda frente a lectura digital o escucha.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "edicion",
         "numero_paginas",
         "formatos_disponibles"
@@ -24,13 +29,12 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La cabaña y El retorno a la cabaña comparten autor, Wm. Paul Young, y una orientación hacia las cuestiones espirituales. La cabaña plantea un posible encuentro con Dios, mientras que El retorno a la cabaña centra su conflicto declarado en el duelo y el perdón. Ambos títulos permiten comparar distintas formas narrativas de abordar la relación con lo divino.",
+      "texto": "La cabaña, también de Wm. Paul Young, parte de una carta de Dios y de acudir a su encuentro. El retorno a la cabaña desplaza el foco hacia el duelo y el perdón, manteniendo el vínculo con lo divino.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788467084832"
@@ -39,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fcfa60e6a5751d04",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4f72205c6cc3d3f7",
+  "origen": "meta-web"
 }

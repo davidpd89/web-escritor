@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía que aceptan una primera parte extensa, como indica el título La quinta estrella: Primera parte. Rocío del Barco Redondo firma un volumen de 511 páginas. Quien prefiera historias cerradas en pocas páginas puede encontrarlo largo para empezar.",
+      "texto": "Con 511 páginas y el subtítulo «Primera parte», La quinta estrella: Primera parte responde a quienes buscan una historia juvenil de fantasía en su arranque. La firma Rocío del Barco Redondo y se presenta como el inicio de esta entrega.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 511 páginas quedan en un tomo sólido para casa o para regalo. En Kindle, el mismo libro se lleva en el móvil o en un lector sin cargar con el peso del papel. La elección depende de si se lee sobre todo en casa o en trayectos.",
+      "texto": "Tapa dura y Kindle son las dos opciones registradas para La quinta estrella: Primera parte, con edición impresa de 511 páginas a cargo de Rocío del Barco Redondo. Publicada el 10 de diciembre de 2026 en castellano, la versión física mantiene la encuadernación rígida indicada en la ficha.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hobbit comparte con La quinta estrella: Primera parte el tono fantástico y el peso de una obra extensa, pero procede de otra autoría. Adria y la esfera en el espejo (La trilogía de las esferas) plantea una trilogía frente a esta primera parte.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781953540522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d1bd902a2c765ddb",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

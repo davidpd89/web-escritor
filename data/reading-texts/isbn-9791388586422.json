@@ -1,28 +1,45 @@
 {
   "id": "isbn-9791388586422",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a personas interesadas en adquirir conocimientos sobre fertilización dentro de la agricultura ecológica. Su ámbito temático es más específico que el de una introducción general a la jardinería o a las actividades agrícolas.",
+      "texto": "Abonado y fertilización en agricultura ecológica-AGAU001PO se dirige al trabajo agrícola ecológico concreto que nombra su título. Elsa Rubio Duce lo desarrolla en 106 páginas, una extensión breve para un tema acotado.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 106 páginas en tapa blanda permiten disponer de un manual de extensión reducida para el estudio presencial. La edición impresa en castellano facilita el subrayado y la incorporación de notas durante la formación.",
+      "texto": "AGAU001PO se vende en tapa blanda de Ediciones Playa Blanca, con 106 páginas en castellano. La fecha editorial es 2026-10-15 y no consta Kindle ni audiolibro. El ISBN 9791388586422 corresponde a ese impreso sobre abonado ecológico.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
         "idioma",
-        "categorias"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Medios y productos para el control de plagas-AGAU004PO también trata una tarea agrícola específica de Elsa Rubio Duce. Aquí el foco es abonado y fertilización ecológica; en Monitorización agrícola e IOT-AGAU45 pasa a la monitorización agrícola.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388586606",
+        "isbn-9791388586330"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2ba6c4a358f62c3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "37992489d92c6450",
+  "origen": "meta-web"
 }

@@ -1,30 +1,42 @@
 {
   "id": "isbn-9788428575867",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La fraternidad desde una perspectiva religiosa constituye el eje de El cántico del Hermano Sol: Un camino de fraternidad para nuestro tiempo. Con 246 páginas, se orienta a lectores adultos interesados en la espiritualidad y en la reflexión sobre la convivencia. Su enfoque no corresponde al de una novela narrativa ni al de un manual práctico sobre relaciones personales.",
+      "texto": "Pere Ribot Mestre plantea El cántico del Hermano Sol: Un camino de fraternidad para nuestro tiempo desde la fraternidad. El subtítulo lo orienta a una lectura espiritual sobre ese camino en el tiempo actual.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El cántico del Hermano Sol: Un camino de fraternidad para nuestro tiempo cuenta con 246 páginas en tapa blanda, bajo el sello de Editorial San Pablo. Esta presentación permite mantener el texto en papel para leerlo de forma continuada o regresar a determinados pasajes. Su extensión es inferior a la de un tratado religioso de varios centenares de páginas.",
+      "texto": "Pere Ribot Mestre suma 246 páginas en tapa blanda con Editorial San Pablo en El cántico del Hermano Sol: Un camino de fraternidad para nuestro tiempo. El castellano es el idioma de esta edición y no constan Kindle ni audiolibro. La fecha editorial indicada es 2026-09-01.",
       "evidencias": [
-        "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "titulo",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Francisco de Asís: el signo de un hermano: En el VIII centenario de su muerte (1226-2026) (Revista Frontera Hegian) comparte el lenguaje de la fraternidad y del hermano. El cántico del Hermano Sol: Un camino de fraternidad para nuestro tiempo lo formula como camino para nuestro tiempo, no como centenario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789203068123"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1600c6ff74e0bded",
-  "origen": "copilot-web"
+  "fuente_hash": "35970bd6be94e165",
+  "origen": "meta-web"
 }

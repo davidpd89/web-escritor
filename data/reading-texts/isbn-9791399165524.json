@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer teatro de Federico García Lorca en una edición breve de 126 páginas. Quien busque narrativa contemporánea en forma de novela debe tener en cuenta que Bodas de sangre: 1 (Los esenciales) pertenece al teatro, con lectura pensada para seguir escenas y diálogos.",
+      "texto": "Federico García Lorca aparece aquí con Bodas de sangre: 1 (Los esenciales), una sola pieza teatral en 126 páginas. El n.º 1 de Los esenciales lo sitúa al frente de esa colección de Wallace & Co. Ediciones. Quien busque varias obras reunidas debe mirar otro volumen, porque este se limita a Bodas de sangre.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, un formato ligero para sus 126 páginas y práctico para subrayar o llevar a clase o a un ensayo de lectura. No figura Kindle entre los formatos disponibles, así que esta edición de Wallace & Co. Ediciones es la opción en papel.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es Bodas de sangre (Contemporánea | Narrativa), de Federico García Lorca, porque comparte título principal y autoría. Se diferencia de Bodas de sangre y Mariana Pineda: 85 (NUEVA FONTANA), de Federico García Lorca, porque aquel volumen reúne dos títulos en el propio nombre del libro.",
+      "modulo": "que_formato_elegir",
+      "texto": "Wallace & Co. Ediciones ofrece Bodas de sangre: 1 (Los esenciales) en tapa dura y en tapa blanda. La edición en tapa blanda tiene 126 páginas en castellano.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bodas de sangre y Mariana Pineda: 85 (NUEVA FONTANA) reúne dos piezas de Federico García Lorca en un mismo volumen. Bodas de sangre: 1 (Los esenciales) presenta solo Bodas de sangre, sin Mariana Pineda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788466337878",
-        "isbn-9788416827848",
-        "isbn-9791370093549"
+        "isbn-9788416827848"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "80346a8a56a9fda5",
+  "fuente_hash": "b45c7fe158042c7a",
   "origen": "meta-web"
 }

@@ -1,33 +1,43 @@
 {
   "id": "isbn-9781021189417",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual De Redacción Y Corrección De Estilo, En El Aspecto De La Ortografía, De La Gramática Y De La Retórica..., de Felipe Antonio Macías, encaja con quienes escriben y quieren revisar ortografía, gramática y retórica. No encaja con quien busque una novela o una obra de ficción.",
+      "texto": "Ortografía, gramática y retórica ordenan el manual de redacción y corrección de estilo de Felipe Antonio Macías. Son 214 páginas dedicadas a esos tres aspectos del estilo. Quien corrige textos y duda entre norma ortográfica, gramática o retórica encuentra aquí los tres frentes reunidos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Legare Street Press, en castellano, con 214 páginas, publicada el 2023-07-18. Esa extensión media permite tenerlo junto al teclado y consultar ortografía, gramática y retórica mientras se escribe. Quien lo use como manual de redacción podrá abrirlo por el apartado que necesite, sin manejar un volumen extenso.",
+      "texto": "Manual de Felipe Antonio Macías en tapa blanda, con 214 páginas en castellano de Legare Street Press. La fecha de publicación es 2023-07-18 y el objeto es redacción y corrección de estilo. No consta otro formato disponible además de la tapa blanda.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "categorias",
-        "formatos_disponibles"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Compendio De Retórica Y Poética, Ó, Nociones Elementales De Literatura... comparte la retórica, pero añade poética y literatura. Este manual suma ortografía y gramática a la corrección de estilo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021238528"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea84efc663222780",
+  "fuente_hash": "52f1c4e3e9881996",
   "origen": "meta-web"
 }

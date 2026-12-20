@@ -1,12 +1,11 @@
 {
   "id": "isbn-9791399241815",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una lectura breve de Viajes y Ocio y tiempo libre en castellano, de 126 páginas. No encaja si busca desarrollo personal o economía, porque En la mitad del mundo de Javier Campos Duaso se incluye en tiempo libre, viajes.",
+      "texto": "Viajeros y lectores atraídos por el tiempo libre y los itinerarios encuentran en esta obra de Javier Campos Duaso una edición breve de 126 páginas. Su extensión compacta la sitúa lejos de los grandes compendios enciclopédicos de destino. Responde a quien busca una aproximación concisa al ámbito viajero en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
         "categorias",
@@ -15,17 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda · Editorial Dos Aguas, con 126 páginas, formato ligero para llevar en mochila o dejar en mesa de viaje. Al ser tapa blanda, permite abrirlo con una mano y marcar páginas sin peso extra.",
+      "texto": "Editorial Dos Aguas comercializa este título únicamente en tapa blanda, con 126 páginas publicadas el 13 de noviembre de 2026. No dispone de edición Kindle ni audiolibro en la ficha, por lo que la lectura se limita al ejemplar impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "50 viajes en bicicleta por españa, de ConAlforjas comparte el interés por el desplazamiento, pero se estructura en torno a rutas ciclistas concretas frente a la brevedad de 126 páginas de este libro. A diferencia de Bélgica y Luxemburgo 6: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet), de Mélissa Monaco, Mark Elliott, Helena Smith, concebida como guía de país con mapas y consejos, aquí no consta ese aparato cartográfico.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409893836",
+        "isbn-9788408323273"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89d1a8be09ec5687",
-  "origen": "meta-web"
+  "fuente_hash": "c1afefd8040c1a69",
+  "origen": "gemini-web"
 }

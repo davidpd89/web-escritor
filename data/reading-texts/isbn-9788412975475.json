@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Heinz Janisch firma Yo caminé en zapatos de hierba (Rosa y manzana), un libro infantil con fantasía y 32 páginas. Quien busque una novela juvenil larga o lectura adulta no encontrará aquí esa extensión.",
+      "texto": "Heinz Janisch firma Yo caminé en zapatos de hierba (Rosa y manzana), un libro infantil de 32 páginas. Los zapatos de hierba dan la imagen fantástica central, y Rosa y manzana acompaña al título. Su brevedad de 32 páginas lo sitúa en lectura infantil corta, no en novela por capítulos extensa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Heinz Janisch publica Yo caminé en zapatos de hierba (Rosa y manzana) en Lóguez Ediciones, en tapa dura y con 32 páginas. En un libro infantil tan breve, la rigidez protege el ejemplar si se lee muchas veces, se guarda en una cesta o se entrega como regalo. No consta una versión flexible más ligera ni opciones para pantalla o escucha.",
+      "texto": "Lóguez Ediciones publica Yo caminé en zapatos de hierba (Rosa y manzana) en tapa dura, con 32 páginas. Heinz Janisch aparece en un volumen rígido y muy breve, sin tapa blanda ni Kindle entre los formatos disponibles. Rosa y manzana ayuda a identificar esta presentación de Lóguez Ediciones.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "categorias",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amanda Black 1 - Una herencia peligrosa, de Juan Gómez-Jurado y Bárbara Montes, abre una serie numerada frente al volumen breve de Heinz Janisch. Yo caminé en zapatos de hierba (Rosa y manzana) nombra zapatos de hierba, mientras Amanda Black 1 - Una herencia peligrosa anuncia una herencia peligrosa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788417921378"
       ]
     }
   ],

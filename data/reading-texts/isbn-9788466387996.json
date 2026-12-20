@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en los errores judiciales, los casos criminales y las consecuencias de una condena injusta. Se aleja de los intereses de quienes buscan exclusivamente ficción de entretenimiento sin relación con cuestiones jurídicas.",
+      "texto": "Inocentes: Increíbles casos de true crime y condenas injustas (Best Seller | Ficción) trata casos criminales reales relacionados con condenas injustas. John Grisham y Jim McCloskey firman una obra de no ficción vinculada al derecho, centrada en la relación entre los hechos delictivos y los errores de la justicia.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 432 páginas en una edición de bolsillo adecuada para llevar fuera de casa. Kindle permite leer el libro en dispositivos electrónicos y ajustar el tamaño de letra sin transportar el ejemplar físico.",
+      "texto": "Inocentes: Increíbles casos de true crime y condenas injustas (Best Seller | Ficción) ofrece tapa blanda y Kindle. La edición de bolsillo de Penguin Bolsillo tiene 432 páginas en castellano y está fechada el 18 de junio de 2026. Kindle proporciona la alternativa digital del libro de John Grisham y Jim McCloskey.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
         "edicion",
-        "formatos_disponibles"
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El jurado / The Runaway Jury comparte con Inocentes: Increíbles casos de true crime y condenas injustas (Best Seller | Ficción) el interés por el funcionamiento de la justicia. John Grisham firma ambas obras, pero El jurado / The Runaway Jury sitúa el jurado en el centro de su título, mientras Inocentes reúne casos de true crime y condenas injustas con Jim McCloskey como coautor. La diferencia principal está en el tratamiento de casos reales de la segunda obra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786287897373"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5878f288b37df1e8",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

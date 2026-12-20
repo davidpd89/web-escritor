@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una obra de consulta ordenada de la A a la Z, con 576 páginas de Simon Price para entrar por una letra, un nombre o un término concreto. Curepedia: The Cure de la A a la Z, en la edición en castellano de Realidades, se usa a saltos y como referencia en estantería, no como una historia seguida. No encaja con quien quiera una novela, una biografía narrada en orden cronológico o una lectura breve para terminar en una tarde.",
+      "texto": "Simon Price ordena Curepedia: The Cure de la A a la Z en 576 páginas. La estructura alfabética que anuncia el título lo convierte en consulta sobre The Cure, no en una narración seguida.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Realidades protege un volumen grueso de 576 páginas pensado para consultar, abrir por cualquier punto y guardar en estantería. Ese peso y esa extensión encajan peor en un bolso diario que en una mesa o junto a otros libros de referencia. Para regalar a quien colecciona libros de consulta, la encuadernación rígida aguanta mejor el uso repetido.",
+      "texto": "Curepedia: The Cure de la A a la Z lleva ISBN 9791388051111 y fecha editorial 2026-10-13. Realidades lo edita en tapa dura de 576 páginas, sin Kindle ni audiolibro. Simon Price ordena ese recorrido alfabético en un único tomo impreso en castellano.",
       "evidencias": [
+        "titulo",
+        "isbn13",
+        "fecha_publicacion",
         "editorial",
         "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Universo de BTS, de Saumya Malik, también gira en torno a un grupo musical nombrado en el título. Curepedia, de Simon Price, se diferencia por su orden de la A a la Z aplicado a The Cure, en 576 páginas. Atlas de Arquitectura: Los Edificios más Increíbles que (Probalemente) no Sabías que Existían: 2 (Guías Ilustradas), de Peter Allen, comparte el aire de obra de consulta, pero cambia la música por edificios.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388177118",
+        "isbn-9788466245081"
       ]
     }
   ],

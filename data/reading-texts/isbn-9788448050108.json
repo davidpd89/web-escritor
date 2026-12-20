@@ -1,27 +1,45 @@
 {
   "id": "isbn-9788448050108",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera resolver pistas y sospechar de muchos personajes en torno a San Valentín. No encaja con quien busque una novela romántica al uso, porque aquí el lector actúa como Detective del Amor ante un secuestro.",
+      "texto": "Un secuestro, 12 pistas y 40.000 sospechosos ponen al lector como Detective del Amor en la víspera de San Valentín. Quien busca celos, envidias e infidelidades alrededor de Cupido secuestrado tiene aquí ese caso de Sion Serra Lopes.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 256 páginas se manejan bien para ir y venir entre las pistas y releer los datos del caso. Es el único formato disponible, pensado para una lectura participativa en papel.",
+      "texto": "256 páginas en rústica sin solapas componen ¿Y si desaparece Cupido?, de Sion Serra Lopes, en Libros Cúpula. Publicado en castellano el 2027-01-27, el caso con 12 pistas y 40.000 sospechosos se recoge solo en tapa blanda.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Wordle in crime: La palabra asesina del día, de Cocoludic, resuelve un asesinato con letras, mientras ¿Y si desaparece Cupido? sigue 12 pistas entre 40.000 sospechosos. Atrápame si puedes (Libro interactivo), de Varios autores, pide seguir pistas y descartar sospechosos sin Cupido ni San Valentín.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388279553",
+        "isbn-9791388220500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b02afe24a86b50a7",
+  "fuente_hash": "176e302e3c69f1ed",
   "origen": "meta-web"
 }

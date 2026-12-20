@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Louis Vuitton. El arte de viajar con estilo: 5 (Biblioteca Megan Hess) se orienta a lectores adultos interesados en el diseño, la estética y su relación con los viajes. Sus 192 páginas sitúan la obra en una extensión intermedia. No es la elección más ajustada para quien busca una biografía personal centrada en recuerdos y acontecimientos vitales.",
+      "texto": "Louis Vuitton. El arte de viajar con estilo: 5 (Biblioteca Megan Hess) reúne el nombre Louis Vuitton con el viaje y el estilo en la Biblioteca Megan Hess. Megan Hess firma un volumen situado entre arte y diseño y biografías y memorias.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 192 páginas de Louis Vuitton. El arte de viajar con estilo: 5 (Biblioteca Megan Hess) se publican en tapa dura. Esta presentación permite conservar el volumen como libro de consulta o colocarlo en una biblioteca dedicada al diseño. La edición en castellano corre a cargo de Lunwerg Editores.",
+      "texto": "Lunwerg Editores edita Louis Vuitton. El arte de viajar con estilo: 5 (Biblioteca Megan Hess) en tapa dura. Son 192 páginas y no consta otro formato.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "formato_edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Audrey íntima: La biografía autorizada (Biografía ilustrada), de Sean Hepburn Ferrer, Wendy Holden, se anuncia como biografía autorizada e ilustrada. Louis Vuitton. El arte de viajar con estilo: 5 (Biblioteca Megan Hess) se anuncia, en cambio, desde el arte de viajar con estilo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387761783"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1e8597c186bf93e9",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

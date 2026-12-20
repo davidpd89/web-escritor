@@ -1,30 +1,41 @@
 {
   "id": "isbn-9788420013503",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Compendio de fisiología de la espermatogénesis en animales domésticos: Factores intrínsecos y ambientales en una perspectiva comparativa, de José Ernesto Hernández Pichardo, encaja con quien estudia o trabaja con fisiología animal. Su enfoque comparativo entre factores intrínsecos y ambientales marca un uso de consulta y estudio. Quien busca narrativa o divulgación general encontrará aquí otro tipo de libro.",
+      "texto": "Fisiología de la espermatogénesis en animales domésticos es el tema del compendio de José Ernesto Hernández Pichardo. Aborda factores intrínsecos y ambientales en perspectiva comparativa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, la edición de Editorial Acribia. Sus 204 páginas se consultan con facilidad y se llevan a clase o al trabajo. No hay otra edición para comparar en este libro.",
+      "texto": "204 páginas en tapa blanda reúne Compendio de fisiología de la espermatogénesis en animales domésticos, de José Ernesto Hernández Pichardo. Editorial Acribia lo publica en castellano como único formato de este compendio sobre factores intrínsecos y ambientales.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Compendio de enfermeria nefrologica tomo I, de Victor Manuel Ayala Milla, comparte la forma de compendio técnico. Difiere en materia: enfermeria nefrologica frente a espermatogénesis en animales domésticos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781291062717"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b64dda33911a862f",
+  "fuente_hash": "090f4e859a07d63b",
   "origen": "meta-web"
 }

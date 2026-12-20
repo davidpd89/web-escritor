@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la literatura de viajes y en el pasado imperial de Portugal. Por su enfoque histórico y sus 688 páginas, responde a una búsqueda distinta de la de quienes necesitan una guía turística breve para organizar sus vacaciones.",
+      "texto": "Erika Fatland viaja a través del imperio perdido de Portugal en Los navegantes: Un viaje a través del imperio perdido de Portugal (Tiempo de Memoria). Son 688 páginas entre historia y viajes.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kindle resulta más manejable para transportar una obra de 688 páginas durante un desplazamiento y permite localizar referencias mediante el buscador. La tapa blanda ofrece una alternativa para leer en casa, marcar pasajes y conservar el volumen en una biblioteca de viajes e historia.",
+      "texto": "Tusquets Editores limita la elección a tapa blanda o Kindle. El impreso de Los navegantes: Un viaje a través del imperio perdido de Portugal (Tiempo de Memoria) suma 688 páginas, sin audiolibro disponible.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "República de Venecia: Un viaje insólito por los territorios que un día fueron la República de Venecia: Italia, Eslovenia, Croacia, Montenegro, Albania, Grecia y Chipre.: 1 (Países extintos), de Giovanni Vale, también recorre territorios de una potencia desaparecida. Erika Fatland sigue el imperio perdido de Portugal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418994753"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ad3bbff249972ed4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

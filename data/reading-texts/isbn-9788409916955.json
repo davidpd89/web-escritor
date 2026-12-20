@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el antimadridismo y en la reflexión escrita sobre las aficiones futbolísticas. Su planteamiento como ensayo encaja menos con quienes buscan una novela deportiva o una lectura centrada en aprender técnicas de juego.",
+      "texto": "El antimadridismo es el asunto identificado en Antimadridismo, de Carlos Agrasar Celemín. La obra se presenta como ensayo vinculado al ocio y las aficiones, con una orientación hacia la reflexión sobre el fenómeno al que hace referencia su título.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 235 páginas en un volumen físico con cubierta flexible. Este formato facilita el transporte y permite alternar la lectura en casa con sesiones fuera de ella, además de admitir anotaciones directamente sobre el papel.",
+      "texto": "Antimadridismo tiene 235 páginas encuadernadas en tapa blanda. Carlos Agrasar Celemín publica esta edición en castellano, identificada con el ISBN 9788409916955, como presentación impresa de su ensayo.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El gran teatro del fútbol: Héroes y villanos del deporte que explica nuestro mundo comparte con Antimadridismo su interés por el fútbol como fenómeno que admite una lectura ensayística. Alberto del Campo Tejedor plantea una visión del deporte mediante las figuras de héroes y villanos, mientras que Carlos Agrasar Celemín concentra su obra en el antimadridismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788413843858"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "038ba848e755f7dd",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

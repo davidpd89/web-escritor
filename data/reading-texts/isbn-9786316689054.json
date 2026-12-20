@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la ansiedad como tema, abordada por Federico Lorenz en 178 páginas con un planteamiento reflexivo. No encaja con quien busque instrucciones clínicas paso a paso ni una novela con personajes y trama continua.",
+      "texto": "Federico Lorenz titula Antídotos contra la ansiedad un volumen incluido en Historia y Ensayo. Con 178 páginas, la propuesta se lee como ensayo breve vinculado a esas dos clasificaciones.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 178 páginas se pueden subrayar y consultar en papel. En Kindle, el mismo texto queda en el móvil para leer por partes fuera de casa.",
+      "texto": "Federico Lorenz aparece en Ediciones Godot con Antídotos contra la ansiedad en Tapa blanda y Kindle. La edición impresa suma 178 páginas en castellano y la fecha registrada es 2025-10-07; Kindle es la vía digital frente a ese volumen en papel.",
       "evidencias": [
+        "autores",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De dónde venimos: Lo que nos une y lo que nos divide (Tiempo de Memoria), de Géraldine Schwarz, plantea en su título una pregunta por el origen colectivo. Antídotos contra la ansiedad, de Federico Lorenz, orienta en cambio su título hacia la ansiedad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788411077682"
       ]
     }
   ],

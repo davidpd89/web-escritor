@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No sé quién eres, de María Gómez, está pensado para lectores de misterio y thriller que busquen una novela de narrativa contemporánea en castellano. Sus 352 páginas se ajustan a quien prefiere una extensión media, mientras que no encaja con lectores que busquen no ficción o relatos cortos.",
+      "texto": "María Gómez plantea en No sé quién eres una incógnita de identidad dentro del misterio y thriller, con 352 páginas. Suma de Letras lo publica el 2026-10-29 en castellano, extensión de novela completa y no de relato breve. Quien busque esa duda sobre quién es alguien, formulada ya en el título, tiene ahí el punto de partida.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Suma de Letras está disponible en tapa blanda. Para una novela de 352 páginas, esta encuadernación mantiene un peso manejable para leer en casa o durante los desplazamientos diarios.",
+      "texto": "Suma de Letras lo edita en tapa blanda con 352 páginas. No hay otro formato entre los disponibles para No sé quién eres.",
       "evidencias": [
         "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatomía de una coartada, de Ashley Elston, anuncia una coartada como pieza central. No sé quién eres, de María Gómez, pone en cambio la duda sobre quién es alguien, sin nombrar coartada ni asesino en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387845568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1b93ef10daced2ed",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

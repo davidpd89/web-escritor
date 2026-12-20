@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para público infantil que empieza con álbumes breves de Ilaria Bresciani, dentro de Diviértete aprendiendo según el título. El oso Ale está nublado pone el foco en un personaje y en estar nublado, en solo 24 páginas. No encaja con quien busca capítulos largos ni con quien quiere un libro de preguntas y respuestas.",
+      "texto": "El oso Ale está nublado (Diviértete aprendiendo) es una lectura infantil centrada en el oso Ale, cuyo estado se describe mediante la imagen de un cielo nublado. Ilaria Bresciani firma este título de la colección Diviértete aprendiendo, publicada por Gribaudo Kids.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura de Gribaudo Kids, con 24 páginas. La cubierta rígida aguanta mejor la manipulación infantil, las relecturas y el préstamo entre hermanos que una cubierta flexible. Se lee de una sentada antes de dormir y, por brevedad, funciona como regalo pequeño más que como lectura para varios días.",
+      "texto": "Las 24 páginas de El oso Ale está nublado (Diviértete aprendiendo) se presentan en tapa dura. Gribaudo Kids publicó esta edición en castellano el 2021-06-09, con ISBN 9788417127992. La encuadernación y la extensión corresponden a un volumen infantil breve.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El príncipe y el mendigo (Clásicos) comparte con El oso Ale está nublado (Diviértete aprendiendo) su presencia entre las lecturas infantiles y juveniles del catálogo. El primero identifica a un príncipe y un mendigo como figuras de su relato, mientras que el segundo se centra en el oso Ale y pertenece a Diviértete aprendiendo.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412804607"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a30e9ea38696c073",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

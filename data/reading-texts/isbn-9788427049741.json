@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca divulgación sobre feminismo firmada por Nerea Pérez de las Heras y clasificada en ensayo. No encaja con quien busca ficción o un manual técnico, porque son 224 páginas de ensayo.",
+      "texto": "Nerea Pérez de las Heras presenta Feminismo para torpes (Divulgación) como ensayo de divulgación. El para torpes del título marca un punto de partida introductorio sobre feminismo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda como libro de bolsillo de Booket, con 224 páginas y fecha 2022-03-02. Feminismo para torpes (Divulgación) de Nerea Pérez de las Heras en esa edición en castellano aligera el peso para trayectos y deja margen para marcar y prestar sin tapa dura.",
+      "texto": "Booket presenta Feminismo para torpes (Divulgación) en libro de bolsillo en tapa blanda, con 224 páginas. Nerea Pérez de las Heras se publica en castellano en la edición de 2022-03-02. Su ISBN 9788427049741 no va acompañado de Kindle ni audiolibro entre los formatos recogidos.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "fecha_publicacion",
         "editorial",
         "titulo",
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
         "autores",
-        "idioma"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fantasma (Hispánica), también de Nerea Pérez de las Heras, se ubica en Hispánica frente a Feminismo para torpes (Divulgación) en Divulgación. Nadie nace en un cuerpo equivocado: Éxito y miseria de la identidad de género (Divulgación), de José Errasti y Marino Pérez Álvarez, comparte Divulgación, pero trata la identidad de género.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420479361",
+        "isbn-9788423436798"
       ]
     }
   ],

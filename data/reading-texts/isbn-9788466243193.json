@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en la naturaleza, con un recorrido que va de la semilla a las estrellas. El título lo identifica como el n.º 1. No encaja con quien busque una novela larga, porque consta de 63 páginas.",
+      "texto": "Desde la semilla más pequeña hasta las estrellas marca la escala de Anna Claybourne: la naturaleza explicada para lectores infantiles. El título lo identifica como el n.º 1 de Todo Cambia.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, en la edición de Libsa, con 63 páginas de Anna Claybourne para consultar una y otra vez con un lector infantil. La cubierta rígida protege el ejemplar al guardarlo, prestarlo o dejarlo a la vista, y se presenta mejor para regalar. Al no constar en Kindle, la consulta se hace solo en papel, en casa o en clase.",
+      "texto": "63 páginas en tapa dura encuaderna Libsa para Todas las Cosas Cambian, de Anna Claybourne, publicado en 2023. Es el n.º 1 de Todo Cambia en castellano y la única presentación citada para este ISBN.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "categorias"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Naturaleza Extraordinaria: Fenómenos con Base Científica: 3 (Nuestro Planeta) comparte la naturaleza con base científica, pero se centra en fenómenos extraordinarios y es el n.º 3 de su serie. Todas las Cosas Cambian ordena su recorrido desde la semilla hasta las estrellas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466242240"
       ]
     }
   ],

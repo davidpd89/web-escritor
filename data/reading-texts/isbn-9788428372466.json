@@ -1,34 +1,39 @@
 {
   "id": "isbn-9788428372466",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cursa electricidad y electrónica y necesita montaje y mantenimiento de máquinas eléctricas rotativas, con 404 páginas de José Roldán Viloria. No encaja con quien busca narrativa o divulgación general, porque UF0897 - Montaje y mantenimiento de máquinas eléctricas rotativas (Electricidad y Electrónica) es un manual de formación.",
+      "texto": "UF0897 identifica este manual de montaje y mantenimiento de máquinas eléctricas rotativas. José Roldán Viloria lo sitúa en Electricidad y Electrónica, para quien estudia ese contenido concreto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "UF0897 - Montaje y mantenimiento de máquinas eléctricas rotativas (Electricidad y Electrónica) solo figura en Tapa blanda, con 404 páginas en castellano de Ediciones Paraninfo del 2026-08-21. Ese volumen único de José Roldán Viloria reúne esquemas y procedimientos para consulta continua en taller.",
+      "texto": "Ediciones Paraninfo ofrece 404 páginas en tapa blanda. No aparece Kindle ni audiolibro entre los formatos disponibles de UF0897.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "editorial",
-        "fecha_publicacion",
-        "formato_edicion",
-        "autores"
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Instalación y puesta en marcha de aparatos de calefacción y climatización de uso doméstico (Instalación y Mantenimiento) comparte el terreno de instalación y mantenimiento. Difiere en el objeto: calefacción y climatización doméstica frente a máquinas eléctricas rotativas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788428373517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e09874ca285ce674",
+  "fuente_hash": "453a55448ada0056",
   "origen": "meta-web"
 }

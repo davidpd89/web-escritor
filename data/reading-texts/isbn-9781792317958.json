@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo literario interesados en lo posthumano y en Malas hierbas de Pedro Cabiya, en 70 páginas. No encaja con quien busca ficción de zombis sin análisis.",
+      "texto": "Dafne Duchesne-Sotomayor pregunta qué ocurre cuando el zombi habla y lo vincula a lo posthumano en Malas hierbas de Pedro Cabiya. Quien lee ensayo literario sobre una obra concreta tiene aquí ese cruce entre zombi, voz y posthumano.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Editora Educación Emergente de 70 páginas. El formato ligero de Dafne Duchesne-Sotomayor se presta a lectura anotada, a llevarlo junto a otros textos de estudio y a consultarlo por partes. No hay tapa dura ni opción digital entre los formatos indicados.",
+      "texto": "70 páginas forman ¿Qué ocurre cuando el zombi habla?: lo posthumano en Malas hierbas de Pedro Cabiya, de Dafne Duchesne-Sotomayor, en la edición en tapa blanda de Editora Educación Emergente. Salió con fecha editorial de 2024-05-31, en castellano, y los formatos disponibles se quedan en ese impreso. Para un ensayo tan breve sobre Malas hierbas de Pedro Cabiya, no se ofrece alternativa digital.",
       "evidencias": [
-        "autores",
-        "editorial",
         "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "edicion"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, anuncia ensayo y teoría desde el paréntesis del título. ¿Qué ocurre cuando el zombi habla?: lo posthumano en Malas hierbas de Pedro Cabiya se ata a una obra, Malas hierbas, y a la figura del zombi que habla.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399263213"
       ]
     }
   ],

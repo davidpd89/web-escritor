@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para lectores con curiosidad por la ciencia y los límites de la computación que prefieran la no ficción a la trama novelesca. No resulta la opción más indicada para quien busque un manual técnico exhaustivo o relatos de ficción.",
+      "texto": "Frontera de lo imposible es el marco con el que Marcelo Ungarit presenta ¿P = NP? en 148 páginas. Es divulgación científica concentrada en una pregunta formulada como igualdad. La brevedad lo separa de tratados extensos sobre el mismo interrogante.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa blanda, con 148 páginas en castellano bajo el sello Ediciones Doble a. Su extensión contenida favorece una lectura seguida en trayectos o sesiones breves sin exigir una encuadernación de biblioteca.",
+      "texto": "148 páginas en tapa blanda publica Ediciones Doble a para Marcelo Ungarit. ¿P = NP? En la frontera de lo imposible queda en papel y en castellano. No hay Kindle ni audiolibro listados para esta divulgación científica.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Astrofísica para gente con prisas (Portátiles) comparte divulgación científica accesible, sobre astrofísica. ¿P = NP? En la frontera de lo imposible se concentra en esa igualdad y su frontera.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788449345715"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cfa9dbcdf245dcc7",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

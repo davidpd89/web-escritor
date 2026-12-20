@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que quieran acercarse a João Luís Barreto Guimarães en castellano. Son 120 páginas, un formato breve que no sirve a quien busque narrativa extensa o información práctica.",
+      "texto": "João Luís Barreto Guimarães titula Movimiento: 235 (Poesía) su libro de 120 páginas en Vaso Roto Ediciones. El 235 lo coloca en la colección Poesía y el movimiento da nombre al conjunto. Es poesía en volumen breve para lectores adultos.",
       "evidencias": [
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias",
-        "idioma"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de Vaso Roto Ediciones. Con 120 páginas se lee bien en papel y se transporta sin peso, y no figuran Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Vaso Roto Ediciones lo publica en tapa blanda y en castellano, con 120 páginas, firmado por João Luís Barreto Guimarães. Movimiento: 235 (Poesía) no consta en Kindle ni en audiolibro. Queda el impreso breve de la colección Poesía.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La latitud del roce: 236 (Poesía), de Lila Zemborain, comparte colección Poesía y numeración próxima con Movimiento: 235 (Poesía). João Luís Barreto Guimarães parte del movimiento, mientras Lila Zemborain lo hace de la latitud del roce.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387604479"
       ]
     }
   ],

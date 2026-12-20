@@ -1,29 +1,49 @@
 {
   "id": "isbn-9791388454028",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeño libro de Armani encaja con lectores interesados en la historia del diseño y en la estética asociada a la moda. Su enfoque temático resulta menos adecuado para quienes buscan una obra de ficción o una introducción general a diferentes disciplinas artísticas.",
+      "texto": "Thomas Elliott concentra Pequeño libro de Armani en un solo nombre, Armani, sin abrir el foco a otros diseñadores. Sus 160 páginas y la clasificación en arte y diseño lo dejan como lectura breve y temática. La fecha registrada, 2026-09-03, lo sitúa como novedad de Blume.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Pequeño libro de Armani favorece la conservación del volumen como parte de una biblioteca de arte y diseño. Sus 160 páginas ofrecen una extensión contenida para la lectura doméstica, la consulta ocasional o el regalo.",
+      "texto": "Blume (naturart) deja Pequeño libro de Armani en tapa dura como única variante, fechada el 2026-09-03 y con ISBN 9791388454028. Son 160 páginas en castellano de Thomas Elliott, clasificadas en arte y diseño. Al no registrarse tapa blanda ni Kindle, la compra se reduce a ese tomo duro de 160 páginas. Su brevedad y la encuadernación dura definen la referencia frente a ediciones digitales de otros títulos de moda.",
       "evidencias": [
         "titulo",
+        "autores",
+        "edicion",
         "formatos_disponibles",
+        "fecha_publicacion",
+        "isbn13",
         "numero_paginas",
+        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Chanel. Elegancia, sobriedad, libertad., de Mara Cappelletti, comparte el foco en una casa de moda, pero nombra a Chanel en lugar de Armani. Moda. Conceptos, diseñadores y estilos, de Varios autores, amplía el tema a conceptos y estilos, frente al retrato concentrado en Armani.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023552",
+        "isbn-9791388023323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a0e4a83440a0eb16",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f3063546c565edc2",
+  "origen": "meta-web"
 }

@@ -4,20 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los seis finalistas: El thriller psicológico bestseller en Japón, de Akinari Asakura, encaja con lectores adultos de misterio y thriller psicológico. Quien busque romance o novela histórica encontrará otro género en sus 320 páginas.",
+      "texto": "Seis finalistas y un thriller psicológico situado en Japón forman la carta de presentación de Akinari Asakura. Quien busca suspense con un grupo cerrado de personajes encuentra esa cifra en el propio título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite llevar las 320 páginas y leer en papel sin rigidez. El Kindle reduce el bulto y deja el texto disponible en pantalla durante viajes.",
+      "texto": "Editorial Planeta ofrece 320 páginas en tapa blanda y edición Kindle. No figura audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El laberinto de los diez sospechosos (THRILLER) también construye su gancho con un número de implicados, diez sospechosos frente a seis finalistas. Los seis finalistas: El thriller psicológico bestseller en Japón añade el componente psicológico y la referencia japonesa.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387575564"
       ]
     }
   ],

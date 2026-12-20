@@ -4,27 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la actualidad de poder y política y quiere un ensayo en castellano de Gabriel Rufián Romero. No encaja con quien busca novela o un manual técnico, porque Cómo ganar a los fachas: (Leer antes de votar) está encuadrado en Ensayo y Política y actualidad.",
+      "texto": "Leer antes de votar resume el uso político de Cómo ganar a los fachas, de Gabriel Rufián Romero. Sus 224 páginas se orientan a una discusión electoral concreta, no a una historia de las ideas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda de Now Books, Cómo ganar a los fachas: (Leer antes de votar) de Gabriel Rufián Romero reúne 224 páginas en castellano publicadas el 2026-10-20 y encuadrado en poder y política y ensayo. Ese soporte facilita el subrayado y tenerlo a mano antes de votar. En Kindle se lleva entero en el móvil para consulta rápida con el mismo contenido.",
+      "texto": "Now Books lo saca en tapa blanda y en Kindle, con 224 páginas en la edición impresa. Cómo ganar a los fachas: (Leer antes de votar) no figura en audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Borrar La Historia / Erasing History: How Fascists Rewrite the Past to Control the Future, de Jason Stanley, también trata el fascismo desde el título. Gabriel Rufián Romero lo enfoca a ganar y a votar, mientras Jason Stanley pone el foco en reescribir el pasado.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "categorias",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387748913"
       ]
     }
   ],

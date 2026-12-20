@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ladrón de Seda encaja con lectores interesados en la narrativa de misterio en castellano. Sus 318 páginas ofrecen una lectura de mayor extensión que un relato breve y se alejan de las preferencias de quienes buscan exclusivamente otros géneros, como el romance o la fantasía.",
+      "texto": "Don Jorge Chaparro Bueno pone a un ladrón y la seda en el centro del título Ladrón de Seda. Sus 318 páginas dan espacio a una intriga sostenida en torno a ese personaje, para quien sigue historias de robo y ocultación.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Ladrón de Seda reúne 318 páginas en un volumen físico. La cubierta flexible permite transportarlo entre distintos lugares de lectura y conservarlo posteriormente en una biblioteca personal.",
+      "texto": "Jorge Chaparro Bueno lo edita en tapa blanda con 318 páginas. No constan Kindle ni audiolibro para Ladrón de Seda.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escarcha, de Jorge de Leonardo, comparte un título breve y evocador, pero no la referencia a un ladrón ni a la seda. Ladrón de Seda se presenta además con 318 páginas y dentro de misterio.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388290855"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0670cd958bcd567a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

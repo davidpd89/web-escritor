@@ -4,39 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil atraído por la fantasía, los relatos breves y el formato de estuche. Quienes busquen tramas extensas o temáticas ajenas al imaginario de princesas quedarán lejos de estas 12 páginas de Equipo Susaeta.",
+      "texto": "Tesoros de princesas se dirige a público infantil que manipula libros de cartón breves. Equipo Susaeta lo incluye en Mi estuche de libros, dato que lo vincula a un conjunto. Las 12 páginas y las princesas del título delimitan tema y extensión.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se presenta como un libro de cartón dentro de un estuche, pensado para alternar lectura breve y conservación ordenada. La edición en castellano de Susaeta Ediciones concentra su propuesta en 12 páginas de tono fantástico.",
+      "texto": "Mi estuche de libros indica que Tesoros de princesas se guarda y se usa como parte de un estuche. Susaeta Ediciones lo presenta en libro de cartón de 12 páginas firmado por Equipo Susaeta. Las princesas del título son el eje temático de ese volumen breve.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "edicion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Su encuadernación en tapa dura y cartón aguanta mejor el uso repetido de manos pequeñas y funciona bien como detalle de regalo. En el catálogo solo aparece en este formato impreso, sin ediciones en móvil ni en audio.",
+      "texto": "12 páginas en libro de cartón, registradas como tapa dura, forman la edición de Susaeta Ediciones. Equipo Susaeta firma Tesoros de princesas dentro de Mi estuche de libros. La fecha editorial registrada es 2026-06-10.",
       "evidencias": [
-        "edicion",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "edicion",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos para soñar, de Equipo Susaeta, se presenta como cuentos, mientras Tesoros de princesas pertenece a Mi estuche de libros. Insectos (Construye en 3D) cambia el juego hacia la construcción en 3D.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370345808",
+        "isbn-9791370344634"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "78323f424391dd1f",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

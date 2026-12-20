@@ -1,32 +1,41 @@
 {
   "id": "isbn-9788433032706",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con adultos que buscan formas prácticas de ayudar a los niños y jóvenes autistas a aprender, como anuncia el título. No encaja con quien busca ficción, porque Corinna Laurie firma un manual de 248 páginas.",
+      "texto": "Corinna Laurie propone formas prácticas de ayudar a los niños y jóvenes autistas a aprender y a tener éxito. El título precisa el terreno: estrategias sensoriales y motoras, en 248 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Desclée de Brouwer, en castellano y con 248 páginas de Corinna Laurie sobre estrategias sensoriales y motoras. En papel se pueden marcar las páginas de uso frecuente, poner notas adhesivas y consultar una estrategia concreta sin abrir una pantalla. Su grosor medio permite llevarlo entre casa y un centro de trabajo, aunque no es un folleto ligero de bolsillo.",
+      "texto": "Desclée de Brouwer lo edita en tapa blanda dentro de AMAE, con 248 páginas. No consta otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "sinopsis_editorial",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El lenguaje silencioso: La técnica de la caja de arena en la adolescencia: 0 (AMAE), de José Luis Gonzalo Marrodán e Iván Rodríguez Ibarra, comparte AMAE entre paréntesis. Corinna Laurie se centra en estrategias sensoriales y motoras, mientras aquel título se centra en la caja de arena en la adolescencia.",
+      "evidencias": [
         "autores",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433039590"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "adb4210ff689d4bc",
+  "fuente_hash": "9ac4f6b5b49f1285",
   "origen": "meta-web"
 }

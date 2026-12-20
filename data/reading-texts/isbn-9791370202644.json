@@ -4,24 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los últimos días de García Lorca (Memorias y biografías) se concentra en el tramo final de una vida, escrito por Fernando Molina González. No encaja con quien busque una panorámica breve ni una novela sobre ese periodo.",
+      "texto": "Los últimos días de García Lorca (Memorias y biografías), de Fernando Molina González, se centra en la etapa final de la vida de García Lorca. La obra combina el interés biográfico con una orientación histórica y delimita su asunto a los últimos días del protagonista. Almuzara publica este estudio en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "584 páginas solo constan en tapa blanda, un formato más ligero que la tapa dura para un volumen así. Conviene leerlo en casa o apoyado, porque su extensión se nota al llevarlo encima.",
+      "texto": "Almuzara publica Los últimos días de García Lorca (Memorias y biografías) en tapa blanda, con 584 páginas en castellano. La edición de Fernando Molina González corresponde al ISBN 9791370202644 y tiene fecha de publicación 2026-04-14. El formato disponible es tapa blanda.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Federico García Lorca (Serie Mayor), de Ian Gibson, comparte con Los últimos días de García Lorca (Memorias y biografías) el interés biográfico por García Lorca. La diferencia está en el alcance anunciado: Ian Gibson presenta una obra identificada con el nombre completo del autor, mientras que Fernando Molina González delimita expresamente su estudio a los últimos días de su vida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491998815"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1c02bf7c823f840f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

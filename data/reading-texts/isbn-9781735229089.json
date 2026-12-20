@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes interesados en conocerse mejor y en buscar su verdadero ser, como anuncia el título de Yoelvin Andres Molina. No encaja igual con quien busca una historia inventada o un manual de estudio, porque el planteamiento es personal y de crecimiento interior.",
+      "texto": "Auténtico: El Viaje Hacia Tu Verdadero Ser se dirige en el título a un tú y plantea llegar a su verdadero ser. Yoelvin Andres Molina lo publica en castellano con 245 páginas, dentro de juvenil y religión y espiritualidad según la clasificación editorial recogida. La fecha es 2025-05-27.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "idioma",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Auténtico: El Viaje Hacia Tu Verdadero Ser, de Yoelvin Andres Molina, se ofrece en tapa blanda, un formato cómodo para subrayar, doblar una esquina y volver a un pasaje concreto de sus 245 páginas. Sirve mejor para una lectura por partes, con pausas para anotar, que para consultar en el móvil entre actividades; esa opción exigiría otra edición.",
+      "texto": "Yoelvin Molina figura como editorial de la presentación en tapa blanda de 245 páginas. Auténtico: El Viaje Hacia Tu Verdadero Ser salió el 2025-05-27 en castellano. Los formatos disponibles se limitan a esa tapa blanda, sin Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Generación Sin Padre: Encuentro con el Padre, de Yoelvin A Molina, orienta la búsqueda hacia el Padre, mientras Auténtico: El Viaje Hacia Tu Verdadero Ser la formula como viaje hacia el verdadero ser. Diario de un Corazón Sano: Con amor Dios adopta en su título la forma de diario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781735229072",
+        "isbn-9798306151540"
       ]
     }
   ],

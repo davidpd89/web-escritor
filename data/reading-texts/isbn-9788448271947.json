@@ -1,43 +1,42 @@
 {
   "id": "isbn-9788448271947",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Joan Verdú. Life in Dailyland se dirige a lectores adultos interesados en publicaciones de arte y diseño. Su enfoque editorial se aleja de la narrativa de ficción y de los manuales de aprendizaje artístico, por lo que encaja menos con quienes buscan una novela o ejercicios prácticos.",
+      "texto": "Joan Verdú. Life in Dailyland pone el foco en Joan Verdú desde el Consorci de Museus de la Comunitat Valenciana. Su interés está en ese nombre propio y en el título en inglés que acompaña a la edición de Generalitat Valenciana.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Joan Verdú. Life in Dailyland se presenta en tapa blanda y reúne 192 páginas en castellano. Este formato permite consultar la publicación en papel y guardarla junto a otros libros de arte, sin el peso añadido de una encuadernación rígida.",
+      "texto": "Generalitat Valenciana edita Joan Verdú. Life in Dailyland en tapa blanda y en castellano. El volumen suma 192 páginas.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Joan Verdú. Life in Dailyland comparte con José Segrelles: El ilustrador fantástico su vinculación al arte y la autoría editorial de Consorci de Museus de la Comunitat Valenciana. Frente al enfoque explícito sobre ilustración fantástica del segundo título, el primero se identifica por el nombre de Joan Verdú y su referencia a la vida cotidiana.",
+      "texto": "José Segrelles: El ilustrador fantástico comparte Consorci de Museus de la Comunitat Valenciana, pero centra el título en José Segrelles. Joana Vasconcelos: Floración cambia de protagonista y de institución, Instituto Valenciano de Arte Moderno.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788448271978"
+        "isbn-9788448271978",
+        "isbn-9788448271954"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d054e0679ef64da",
-  "origen": "chatgpt-web"
+  "fuente_hash": "35869f57f56881c9",
+  "origen": "meta-web"
 }

@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee biografías y quiere conocer la vida de la emperatriz Teodora a través de Duarte Riveyro. Vida De La Emperatriz Teodora, con 162 páginas, no conviene a quien busque novela histórica o un estudio extenso.",
+      "texto": "Duarte Riveyro escribe Vida De La Emperatriz Teodora como vida de una emperatriz, clasificada en biografías y memorias e historia. Quien busca una biografía centrada en Teodora, y no una novela histórica, tiene aquí ese enfoque en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato cómodo para leer las 162 páginas seguidas o por episodios. La edición de Legare Street Press permite llevar el libro y consultar pasajes de la vida narrada.",
+      "texto": "Vida De La Emperatriz Teodora ocupa 162 páginas en la edición de Legare Street Press del 2023-07-18. Duarte Riveyro firma este volumen en tapa blanda, breve para una vida completa de la Emperatriz Teodora.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biografía De Don Santiago De Masarnau... comparte el enfoque biográfico en una sola persona. Aquí la biografiada es la Emperatriz Teodora, mientras ese afín nombra a Don Santiago De Masarnau.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021238757"
       ]
     }
   ],

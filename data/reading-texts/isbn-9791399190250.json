@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía y sigue la colección La otra fantasia en novela de 544 páginas de Kerstin Hall. No encaja con quien evita la fantasía o prefiere lecturas breves fuera de ese género.",
+      "texto": "Kerstin Hall firma Esquirlas (La otra fantasia), una novela extensa de 544 páginas publicada por Duermevela Ediciones. Encaja con quienes buscan fantasía de largo aliento dentro del sello La otra fantasia. Su extensión la sitúa lejos de propuestas breves del mismo catálogo.",
       "evidencias": [
-        "categorias",
         "titulo",
+        "autores",
         "numero_paginas",
-        "autores"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 544 páginas de Esquirlas (La otra fantasia) que permiten subrayar y volver atrás sin perder el hilo. Ese volumen se presta a lectura en casa y a préstamo, no a lectura en móvil.",
+      "texto": "Duermevela Ediciones distribuye Esquirlas (La otra fantasia) únicamente en Tapa blanda, con 544 páginas. La ficha registra fecha de publicación el 21 de septiembre de 2026 y el ISBN 9791399190250. No figura edición digital Kindle ni audiolibro en esta referencia.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de El niño perdido de lychford: Las brujas de Lychford 2 (FANTASIA BREVE), de Paul Cornell, aquí el desarrollo se apoya en un volumen de 544 páginas. Comparte espacio de catálogo con El baile rojo (La otra fantasía), de Nghi Vo, pero mantiene la autoría de Kerstin Hall y su propia construcción de mundo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399190281",
+        "isbn-9791399190298",
+        "isbn-9791399190267"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4b3f58462c263825",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

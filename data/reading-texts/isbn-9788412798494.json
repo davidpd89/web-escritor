@@ -1,29 +1,45 @@
 {
   "id": "isbn-9788412798494",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes del Grado en Nutrición humana y Dietética que necesitan formación jurídica y extrasanitaria. No está planteado para el lector general sin ese contexto académico.",
+      "texto": "Grado en Nutrición humana y Dietética es el destinatario explícito de Francisco José Ojuelos Gómez en Formación Jurídica y Extrasanitaria. Sus 292 páginas en Editorial Amarante cubren la parte jurídica y extrasanitaria de esa titulación, dentro de LIBROS TECNICOS Y DE CONSULTA.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Formación Jurídica y Extrasanitaria para el Grado en Nutrición humana y Dietética (LIBROS TECNICOS Y DE CONSULTA), de Francisco José Ojuelos Gómez, se ofrece en tapa blanda con 292 páginas. Es el formato disponible de Editorial Amarante para consultar durante el curso, subrayar y llevar a clase en la mochila. Sin opción Kindle, quien estudie en pantalla tendrá que trabajar con el ejemplar físico.",
+      "texto": "Editorial Amarante publica el manual de Francisco José Ojuelos Gómez en tapa blanda de 292 páginas, con fecha 2024-03-05. La referencia Tapa blanda · Editorial Amarante y la serie LIBROS TECNICOS Y DE CONSULTA identifican ese único volumen impreso.",
+      "evidencias": [
+        "editorial",
+        "autores",
+        "numero_paginas",
+        "fecha_publicacion",
+        "edicion",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Interpretación e IA en la formación jurídica (Monografías), de Romina Santillán Santa Cruz, comparte la formación jurídica. Francisco José Ojuelos Gómez la aplica al Grado en Nutrición humana y Dietética, frente a la interpretación e IA de Romina Santillán Santa Cruz.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410859968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67771abd7c73d4a1",
+  "fuente_hash": "e96e43a05983d8be",
   "origen": "meta-web"
 }

@@ -4,19 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que prefieren una extensión media de 272 páginas. Quien busque fantasía, romance juvenil o una lectura de menos de cien páginas se alejará de esta propuesta de Luis Alemany.",
+      "texto": "Luis Alemany sitúa a Angie en el título de Angie de las Torres Blancas (HARPER FICCIÓN). Son 272 páginas de narrativa contemporánea publicadas por Harpercollins, con Torres Blancas como referencia espacial del título.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
         "numero_paginas",
-        "autores"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, adecuada para leer y transportar un libro de 272 páginas sin la rigidez de una cubierta dura. No consta otra opción entre los formatos disponibles para leer en pantalla o escuchar.",
+      "texto": "Luis Alemany firma la única presentación disponible de Angie de las Torres Blancas (HARPER FICCIÓN): tapa blanda de Harpercollins. El volumen reúne 272 páginas en castellano, identificado con el ISBN 9788410645592. Su fecha editorial es 2026-03-25. No figura Kindle, así que Angie y Torres Blancas solo se ofrecen en ese impreso.",
       "evidencias": [
+        "autores",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Flores que crecen en la sombra: 1 (Ficción), de Charo Santana, lleva el número 1 en su título. Angie de las Torres Blancas (HARPER FICCIÓN), de Luis Alemany, no muestra numeración de serie y se apoya en Angie y Torres Blancas como señas propias.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370296940"
       ]
     }
   ],

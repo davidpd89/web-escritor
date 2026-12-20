@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hermanas de verano encaja con lectores jóvenes que disfrutan de las aventuras contadas mediante viñetas y de la narrativa contemporánea. Su extensión de 272 páginas permite abordar una lectura gráfica prolongada, frente a los cómics breves o las novelas escritas exclusivamente en prosa.",
+      "texto": "Niki Smith construye en Hermanas de verano una novela gráfica de 272 páginas pensada para el público juvenil. Su catálogo cruza narrativa contemporánea y cómic, por lo que encaja con quien busca historias de vínculos familiares en viñetas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Hermanas de verano reúne 272 páginas en castellano. El soporte impreso permite apreciar la composición de las viñetas sin depender de una pantalla y facilita volver a páginas anteriores durante la lectura.",
+      "texto": "Andana Gráfica publica Hermanas de verano en castellano con encuadernación en tapa blanda y 272 páginas. No constan alternativas digitales ni en cartoné dentro de los formatos disponibles para esta edición.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rotunda - Nueva edición: Nueva edición (Magnánimos), de Candela Sierra: Rotunda - Nueva edición: Nueva edición (Magnánimos), de Candela Sierra. comparte el medio gráfico en español, pero adopta otro planteamiento de edición y serie. Consumida, de Alison Bechdel: Consumida, de Alison Bechdel. se mueve también en la novela gráfica, con un recorrido distinto al del relato de hermanas de Niki Smith.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419605375",
+        "isbn-9788419940865"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "974e0b40b2e0fd9c",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

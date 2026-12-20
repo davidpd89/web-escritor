@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nadie Forjador encaja con lectores que prefieren la poesía en castellano y buscan un volumen de extensión reducida. Sus 92 páginas permiten alternar la lectura poética con otras obras, mientras que quienes buscan una historia desarrollada mediante una trama narrativa encontrarán una propuesta de otro género.",
+      "texto": "Javier Arnaiz firma Nadie Forjador, poesía publicada por Prokomun Libros. Producciones Editoriales, SL en 92 páginas. Nadie y Forjador, sin subtítulo, son las dos palabras que identifican el poemario.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "idioma",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 92 páginas resulta manejable para llevar fuera de casa y retomar la lectura en distintos momentos del día. El soporte impreso permite marcar versos, incorporar anotaciones personales y volver a pasajes concretos durante la relectura.",
+      "texto": "Prokomun Libros. Producciones Editoriales, SL lo edita en castellano, en tapa blanda y con 92 páginas, fechado el 2026-11-09. Nadie Forjador no consta en Kindle ni en audiolibro.",
       "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde aún respira tu nombre, de Javier Imaz Fandos, se titula con una frase con verbo y un tú implícito en tu nombre. Nadie Forjador, de Javier Arnaiz, se limita a dos palabras sin verbo y sin subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388234170"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cf41660ac867a58f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

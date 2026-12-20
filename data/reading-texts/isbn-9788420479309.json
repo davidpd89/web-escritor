@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela histórica de David Toscana en 240 páginas. No encaja con quien busca poesía, ensayo o un libro infantil, porque El ejército ciego (Premio Alfaguara de novela 2026) (Hispánica) se anuncia como novela.",
+      "texto": "David Toscana firma El ejército ciego (Premio Alfaguara de novela 2026) (Hispánica), en la colección Hispánica. Son 240 páginas con un ejército ciego como imagen central del título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El ejército ciego (Premio Alfaguara de novela 2026) (Hispánica), de David Toscana, se ofrece en tapa blanda en la edición de Alfaguara en castellano. Sus 240 páginas forman un volumen manejable para leer en trayectos, en la cama o fuera de casa sin el peso añadido de una cubierta rígida. Si se busca para conservarlo o regalarlo como ejemplar de estantería, la tapa blanda protege menos las esquinas y el lomo ante el uso continuado.",
+      "texto": "El ejército ciego (Premio Alfaguara de novela 2026) (Hispánica) tiene 240 páginas en tapa blanda de Alfaguara. David Toscana firma esta edición en castellano fechada el 2026-03-26. Hispánica y Premio Alfaguara de novela 2026 identifican el volumen impreso.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Ejército Ciego (Premio Alfaguara 2026) / The Blind Army, de David Toscana, repite ejército ciego y añade The Blind Army. Demasiado lejos (Hispánica), de Eduardo Sacheri, comparte Hispánica, pero cambia autor y título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798890987914",
+        "isbn-9788420439792"
       ]
     }
   ],

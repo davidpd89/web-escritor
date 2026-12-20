@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Byung-Chul Han da nombre al ensayo filosófico de Juan David Almeyda Sarmiento, breve con 124 páginas. Quien no siga filosofía contemporánea o busque una biografía narrada paso a paso no obtiene eso del título Byung-Chul Han: 11 (La Caverna).",
+      "texto": "Juan David Almeyda Sarmiento escribe Byung-Chul Han: 11 (La Caverna), clasificado como Ensayo y Filosofía. El número de La Caverna y el nombre de Byung-Chul Han marcan una aproximación breve y filosófica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "124 páginas en tapa blanda de Taugenit Editorial se llevan en un bolsillo amplio y se subrayan durante una lectura corta. Es el formato disponible para leer Byung-Chul Han: 11 (La Caverna) en papel y volver a pasajes marcados.",
+      "texto": "La Caverna acoge 124 páginas en tapa blanda de Taugenit Editorial, con fecha 2026-01-23. Juan David Almeyda Sarmiento consta solo en tapa blanda entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "titulo"
+        "fecha_publicacion",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ética en la inteligencia artificial: 10 (La Caverna) comparte colección La Caverna y brevedad ensayística. Byung-Chul Han: 11 (La Caverna) se centra en Byung-Chul Han, mientras el otro nombra la ética en la inteligencia artificial.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410086586"
       ]
     }
   ],

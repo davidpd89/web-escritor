@@ -1,28 +1,44 @@
 {
   "id": "isbn-9788478857500",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en adquirir conocimientos básicos de dermatología, especialmente en un contexto de formación sanitaria. Su orientación médica lo aleja de las lecturas recreativas y de los libros centrados exclusivamente en el cuidado estético de la piel.",
+      "texto": "Dermatología general básica, firmada por Juan Ferrando Barberá, ofrece una síntesis introductoria de 152 páginas sobre patología y práctica cutánea. Sirve a quienes necesitan bases generales de consulta sin detenerse en subespecialidades avanzadas. No sustituye a manuales exhaustivos de referencia clínica.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite manejar sus 152 páginas durante sesiones de estudio y consulta. El formato facilita su transporte junto con otros materiales de formación y permite realizar anotaciones directamente sobre el papel.",
+      "texto": "Grupo Aula Médica, S.l. edita Dermatología general básica en tapa blanda y castellano, con 152 páginas y publicación el 2026-10-30. Tapa blanda es el único formato disponible en este catálogo, sin variantes en tapa dura ni audio. La elección queda acotada a ese ejemplar físico.",
       "evidencias": [
+        "edicion",
+        "titulo",
         "formatos_disponibles",
+        "idioma",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual de terapéutica médica en dermatología: segunda edición, de Gloria Garnacho Saucedo, Manuel Gutiérrez Galán, Rafael Salido Vallejo coincide en el campo dermatológico, pero prioriza la terapéutica médica frente a una visión general básica. Activos Innovadores en Dermocosmética: Mecanismo de Acción y Evidencia Científica, de Susana García Lastra se aparta hacia la formulación y evidencia cosmética.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788478857487",
+        "isbn-9791387932817"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86c34efdea2266df",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9d45527ee406d615",
+  "origen": "gemini-web"
 }

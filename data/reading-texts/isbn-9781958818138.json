@@ -1,31 +1,44 @@
 {
   "id": "isbn-9781958818138",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de religión y espiritualidad interesados en oraciones y conversaciones con Dios, en 152 páginas de Theda Vaughan. Quien busque ficción o un enfoque ajeno a la oración encontrará otra clase de libro.",
+      "texto": "Theda Vaughan presenta Oraciones de Guerrero como conversaciones con Dios, en 152 páginas. Quien busca oración y espiritualidad cristiana nombrada desde el subtítulo encuentra ese enfoque directo.",
       "evidencias": [
-        "categorias",
+        "autores",
         "titulo",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Juan Dieciséis 33, con 152 páginas de oraciones de Theda Vaughan. Ese tamaño permite tenerlo en la mesilla, llevarlo a un grupo de oración o abrirlo por una página marcada sin manejar un volumen pesado; no hay Kindle para quien quiera consultar una oración concreta desde el móvil en cualquier momento.",
+      "texto": "Oraciones de Guerrero: Conversaciones con Dios, de Theda Vaughan, se edita en tapa blanda con Juan Dieciséis 33. Son 152 páginas en castellano, con publicación el 2025-09-09. Los formatos disponibles no incluyen Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "titulo",
-        "autores"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comienza con la oración: 250 Oraciones de esperanza y fortaleza, de Max Lucado, también reúne oraciones, pero anuncia una cifra concreta en el título. El diálogo continúa (Conversaciones con Dios 2) (Crecimiento personal), de Neale Donald Walsch, comparte la fórmula Conversaciones con Dios y añade un número de serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781400239924",
+        "isbn-9788425375262"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bd096777db0a579",
+  "fuente_hash": "a3fee6b7604bee67",
   "origen": "meta-web"
 }

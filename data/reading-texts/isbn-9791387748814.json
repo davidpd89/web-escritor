@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que siguen a Julen Azcona y buscan una novela de 352 páginas en tapa dura. No encaja con quien quiere un calendario o una recopilación de relatos breves.",
+      "texto": "Julen Azcona publica Cara de nube en Blackie Books como narrativa contemporánea. Son 352 páginas, una extensión media para una novela actual en castellano.",
       "evidencias": [
-        "categorias",
         "autores",
+        "titulo",
+        "editorial",
+        "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, Cara de nube tiene 352 páginas y aguanta mejor el uso continuado y el regalo. En Kindle se lleva entero en el móvil y permite ajustar letra y buscar pasajes sin añadir peso.",
+      "texto": "Blackie Books lo edita en tapa dura de 352 páginas y también en Kindle. Cara de nube no consta en tapa blanda ni en audiolibro.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El orden natural del mundo, de Ben Brooks, comparte con Cara de nube un título de imagen amplia y abstracta. Julen Azcona lo concreta en un rostro y una nube, mientras Ben Brooks habla del mundo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388154591"
       ]
     }
   ],

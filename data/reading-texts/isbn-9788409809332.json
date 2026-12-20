@@ -1,27 +1,46 @@
 {
   "id": "isbn-9788409809332",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere resolver diez misiones de misterio e ingenio a bordo de la Nimbo, examinando registros y descifrando mensajes, con tres pruebas por misión. No encaja con quien espera una novela tradicional, porque Nimbo. Expedientes orbitales: Diez misiones de misterio e ingenio en el espacio propone anotar deducciones y consultar ayudas y soluciones.",
+      "texto": "Diez misiones orbitales con tres pruebas cada una articulan Nimbo. Expedientes orbitales: Diez misiones de misterio e ingenio en el espacio, obra de Sergio Montealegre González. Quien busque deducción con registros, mensajes cifrados y espacio para anotar respuestas encuentra aquí una dinámica de resolución guiada con ayudas y archivo de soluciones.",
       "evidencias": [
         "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 160 páginas aguantan el uso con lápiz para anotar deducciones en cada misión. Al ser el único formato disponible, se guarda y se presta sin depender de pantalla.",
+      "texto": "Ciento sesenta páginas en tapa blanda componen la edición de Sergio Montealegre publicada el 2026-11-25 para Nimbo. Expedientes orbitales: Diez misiones de misterio e ingenio en el espacio. Es el único formato disponible en castellano, acorde con la presencia de pruebas y espacio para anotar deducciones.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "formatos_disponibles",
+        "idioma",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agatha Christie. ¿Quién lo hizo? Resuelve los casos más famosos de la Reina del Crimen (FICCIÓN), de Sarah Dvojack, coincide con Nimbo. Expedientes orbitales: Diez misiones de misterio e ingenio en el espacio en pedir al lector que resuelva enigmas paso a paso. Difiere en el escenario, ya que este título traslada los expedientes a averías a bordo de la Nimbo en lugar de casos detectivescos clásicos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791259578907"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b53856e2c92a835d",
-  "origen": "meta-web"
+  "fuente_hash": "b1a91086ce2a08f6",
+  "origen": "gemini-web"
 }

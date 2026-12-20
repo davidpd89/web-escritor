@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788430994236",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quien consulta la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas como texto legal. No responde a quien busca una historia o un ensayo, porque el volumen de Vicente Valera se presenta como texto de la norma.",
+      "texto": "Vicente Valera presenta la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas como texto legal. Responde a quien necesita consultar esa norma concreta dentro de Derecho - Práctica Jurídica.",
       "evidencias": [
         "titulo",
         "autores"
@@ -12,29 +12,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es Tapa blanda con encuadernación en espiral de Tecnos. En un libro de 264 páginas de consulta, la espiral ayuda a dejarlo plano mientras se contrasta un artículo con otro documento.",
+      "texto": "Tecnos lo edita con encuadernación en espiral y 264 páginas, aunque el formato disponible figura como tapa blanda. Esa espiral distingue físicamente esta versión Martina de un volumen cosido convencional.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "editorial",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a La Consti. Versión Martina: La Constitución Española, 1978. Texto legal (Derecho - Práctica Jurídica), también de Vicente Valera, por el formato de texto legal. Cambia la norma tratada: aquí es la Ley 39/2015 sobre procedimiento administrativo y allí la Constitución Española, 1978.",
+      "texto": "La Consti. Versión Martina: La Constitución Española, 1978. Texto legal (Derecho - Práctica Jurídica) comparte autor, Vicente Valera, y planteamiento de texto legal, pero reproduce otra norma. Anuario de Derecho Administrativo 2026 (Estudio y Comentario), de Miguel Ángel Recuerda, se orienta al estudio y comentario anual frente a la ley aquí reproducida.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788430994212"
+        "isbn-9788430994212",
+        "isbn-9788410859906"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1b3c0341f1e24fd",
+  "fuente_hash": "0a4bde899131f82d",
   "origen": "meta-web"
 }

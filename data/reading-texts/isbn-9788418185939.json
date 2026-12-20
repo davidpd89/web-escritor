@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de narrativa contemporánea interesados en las historias sobre nuevos comienzos, tema anunciado en el propio título. Por su extensión de 280 páginas, encaja con quienes prefieren novelas de longitud moderada frente a lecturas de gran volumen.",
+      "texto": "Baek Seungyeon sitúa La maravillosa tienda de Seúl: Siempre hay un lugar donde puedes escribir un nuevo comienzo en una tienda de Seúl. Quien busca narrativa contemporánea con un nuevo comienzo tiene aquí ese escenario.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 280 páginas en un volumen de lectura manejable. Kindle permite adaptar la letra y leer desde dispositivos compatibles, mientras que el audiolibro facilita seguir la obra durante paseos o desplazamientos.",
+      "texto": "Embolsillo publica La maravillosa tienda de Seúl: Siempre hay un lugar donde puedes escribir un nuevo comienzo en tapa blanda con 280 páginas, en Kindle y en audiolibro. Son tres formatos para la novela de Baek Seungyeon.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Afterwork, de Laia Castel, se acerca como narrativa contemporánea de título breve. La maravillosa tienda de Seúl: Siempre hay un lugar donde puedes escribir un nuevo comienzo se diferencia por Seúl, la tienda y la firma de Baek Seungyeon.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467081282"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9ddcd0dc5acc0253",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

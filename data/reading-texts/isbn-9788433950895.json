@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo político interesados en la relación entre izquierda y meritocracia, en 128 páginas de Jahel Queralt. Quien busque ficción o un tratado extenso de filosofía encontrará un texto breve y centrado en ese debate.",
+      "texto": "La relación entre meritocracia e izquierda política es la cuestión central de Nadie merece nada: Por qué la izquierda necesita la meritocracia, de Jahel Queralt. La obra plantea una reflexión filosófica y política sobre el mérito, vinculada al debate ideológico contemporáneo y a la posición de la izquierda ante ese concepto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda facilita subrayar y llevar encima un ensayo de 128 páginas. El Kindle conviene para leerlo en el móvil y buscar términos sin cargar el ejemplar.",
+      "texto": "Nadie merece nada: Por qué la izquierda necesita la meritocracia puede adquirirse en tapa blanda o Kindle. La edición impresa de Editorial Anagrama tiene 128 páginas en castellano y corresponde al ISBN 9788433950895; Kindle ofrece una alternativa digital para este ensayo político.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El grito de los libres: Una visión desde la derecha europea, de Elena del Pilar Ramallo Miñán, comparte con Nadie merece nada el análisis de posiciones ideológicas dentro de la política contemporánea. Elena del Pilar Ramallo Miñán presenta una perspectiva de la derecha europea, mientras que Jahel Queralt centra su reflexión en la relación entre la izquierda y la meritocracia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388328060"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8786d93da9159ace",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

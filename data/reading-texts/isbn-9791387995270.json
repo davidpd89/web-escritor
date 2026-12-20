@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan terror en formato cómic y disfrutan de una lectura breve de 120 páginas. No encaja con quien busque una novela de texto largo ni con quien prefiera historias sin elementos de terror.",
+      "texto": "Cthulhu 33 reúne a Marc Gras, Manuel Sanjulian, Juan Serrano y SANTIPEREZ en Diabolo Ediciones. El título lo identifica como el n.º 33 y suma 120 páginas de cómic y novela gráfica.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda (Bunko) de Diabolo Ediciones, en castellano, pensada para leer en papel. Con 120 páginas, resulta una lectura de cómic de terror que se termina en pocas sesiones y se transporta sin peso. Al ser una edición en papel, quien quiera leer en el móvil o escuchar el libro tendrá que optar por otro título.",
+      "texto": "Bunko precisa el tipo de tapa blanda registrado por Diabolo Ediciones para Cthulhu 33. Son 120 páginas en castellano, sin otro formato disponible. La fecha editorial es 2026-04-17 y el ISBN, 9791387995270.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
         "edicion",
         "editorial",
-        "idioma",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cthulhu 34 continúa la numeración inmediata tras Cthulhu 33, con Varios autores. Carne desgarrada, de Taro Bonten, se separa de esa serie y de la autoría múltiple de Marc Gras, Manuel Sanjulian, Juan Serrano y SANTIPEREZ.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387995454",
+        "isbn-9791387995416"
       ]
     }
   ],

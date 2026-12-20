@@ -1,27 +1,48 @@
 {
   "id": "isbn-9791387960414",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la fotografía de autor, la poesía y la representación artística del paisaje venezolano. Su construcción mediante imágenes y palabras responde a intereses distintos de los de quien busca una novela convencional o un manual de técnica fotográfica.",
+      "texto": "Elizabeth Schön recorre Venezuela en imágenes tomadas por Alfredo Cortina durante más de tres décadas. Calles desiertas, playas, montañas y construcciones abandonadas componen ese recorrido.",
       "evidencias": [
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Distancia, intimidad y transformación del paisaje articulan este ensayo visual. Las palabras de Elizabeth Schön establecen un diálogo entre fotografía y poesía, con colaboración de El Archivo.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 160 páginas de contenido fotográfico y literario. La cubierta rígida favorece su conservación como libro de consulta artística y permite volver repetidamente a las secuencias de imágenes y a los textos que las acompañan.",
+      "texto": "160 páginas en tapa dura publica La Fábrica Editorial para Elizabeth (libros de Autor). Alfredo Cortina reúne ahí imágenes de Elizabeth Schön en Venezuela tomadas durante más de tres décadas, junto a sus palabras.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Madrid.: Retrato de una ciudad. (Libros de Autor) retrata una ciudad con varios fotógrafos. Elizabeth sigue a una sola mujer, Elizabeth Schön, por distintos escenarios de Venezuela.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387960476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b349b9b7b86e865f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7694379fc2bb3fa3",
+  "origen": "meta-web"
 }

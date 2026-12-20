@@ -4,16 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuatrocientos conejos encaja con lectores interesados en los enigmas históricos, los manuscritos antiguos y la recuperación del patrimonio cultural. Se ajusta menos a quienes buscan una investigación policial convencional sin contexto histórico ni referencias mitológicas.",
+      "texto": "Partiendo de la sustracción del Códice Tonalámatl de Aubin en 1982, la obra de José Ramón Jouve Martín encaja con lectores atraídos por el expolio documental y la intriga histórica. Cruza memoria mesoamericana, archivos y persecuciones a lo largo de 288 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela combina reconstrucción histórica e intriga alrededor de la desaparición y recuperación de manuscritos. Parte de un robo ocurrido en 1982 para explorar conflictos relacionados con el coleccionismo, las falsificaciones y la procedencia de documentos sagrados.",
+      "texto": "Combina novela histórica y misterio alrededor de manuscritos perseguidos desde las hogueras de fray Diego de Landa hasta maniobras diplomáticas del siglo XX. La trama vincula el robo de José Luis Castañeda con la sombra de los Centzon Totochtin.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -21,16 +22,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer sus 288 páginas en papel y marcar pasajes relacionados con los acontecimientos históricos. La edición Kindle facilita la lectura durante desplazamientos y permite buscar referencias a personajes o manuscritos dentro del texto.",
+      "texto": "Editorial Rosamerón edita Cuatrocientos conejos en tapa blanda con 288 páginas y también ofrece versión Kindle. La edición digital acompaña a la copia impresa en español sin modificar la extensión declarada.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conecta con La biblioteca de la niebla (Novela histórica), de Kai Meyer, por el cruce entre libros y tensión histórica, aunque aquí el eje parte de un caso real de 1982 y del patrimonio mexica. En relación con La cena secreta (Biblioteca Javier Sierra), de Javier Sierra, se apoya más en la reconstrucción de códices y disputas diplomáticas que en el enigma artístico aislado.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408323419",
+        "isbn-9788408325796"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0a29981c29220a51",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

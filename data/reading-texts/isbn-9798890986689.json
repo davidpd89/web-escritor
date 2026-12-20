@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "112 páginas concentran esta ficción de Francisco Pérez De Antón relacionada con la historia. Quien busque una novela extensa o ambientada en la actualidad encontrará una propuesta distinta.",
+      "texto": "Francisco Pérez De Antón titula su libro Heridas tiene la noche / The Night Bears Wounds, con la noche y las heridas formuladas en español y en inglés. Alfaguara lo clasifica en novela histórica y la edición lo vincula a la historia. No anuncia serie ni volumen numerado, así que se presenta como una novela histórica independiente de 112 páginas.",
       "evidencias": [
-        "numero_paginas",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial",
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "112 páginas de Heridas tiene la noche / The Night Bears Wounds en tapa blanda de Alfaguara se llevan sin dificultad en un bolso o en un bolsillo amplio. Su brevedad permite terminarlo en pocas sesiones y prestarlo después. No hay versión digital disponible para leerlo en pantalla.",
+      "texto": "Alfaguara publica Heridas tiene la noche / The Night Bears Wounds en castellano y tapa blanda, con 112 páginas. Su ISBN es 9798890986689 y la fecha de publicación indicada es 2026-02-10. Kindle y audiolibro no figuran entre los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "titulo",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El eco de una noche amarga, de Eduardo Pérez Arribas, también coloca la noche en el título, como Heridas tiene la noche / The Night Bears Wounds. Línea de fuego (edición 90º aniversario Guerra Civil) (Hispánica), de Arturo Pérez-Reverte, nombra en cambio la Guerra Civil en su edición.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399289800",
+        "isbn-9791387846916"
       ]
     }
   ],

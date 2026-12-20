@@ -1,30 +1,42 @@
 {
   "id": "isbn-9791387953645",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los dragones son el motivo central de El Libro del Dragón (2ª Edición), de Ciruelo. Por su temática y su clasificación editorial, se orienta a lectores interesados en estas criaturas fantásticas y en las publicaciones vinculadas al cómic y la novela gráfica. No responde a la búsqueda de un manual técnico ni de una obra centrada en asuntos cotidianos.",
+      "texto": "Ciruelo firma El Libro del Dragón (2ª Edición), centrado en el dragón como motivo. La segunda edición es el dato que distingue este ejemplar.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Libro del Dragón (2ª Edición) cuenta con 160 páginas y una edición en tapa dura publicada por Moztros Producciones SL. Esta encuadernación permite conservarlo como volumen físico de consulta y colocarlo en una biblioteca dedicada al arte fantástico. La segunda edición mantiene el formato de libro impreso en castellano.",
+      "texto": "Moztros Producciones SL edita en castellano 160 páginas en tapa dura de El Libro del Dragón (2ª Edición). Ciruelo firma esta segunda edición identificada en el propio título. Tapa dura es el único formato disponible.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "edicion",
         "formatos_disponibles",
-        "idioma"
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arzak. El pequeño panteón moebius, de Moebius Production, se presenta con Arzak en el título, frente al dragón de Ciruelo. AMORes: Algunas cosas que aprendí y otras que me costó olvidar (Ilustración), de Alfonso Casas, anuncia ilustración y aprendizaje personal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788417858438",
+        "isbn-9788467979763"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea43338585248f11",
-  "origen": "copilot-web"
+  "fuente_hash": "7a11dd7183115616",
+  "origen": "meta-web"
 }

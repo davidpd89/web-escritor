@@ -4,31 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Edl hombre, los astros y la mar de Juan José Louro Lojo encaja con quien busca divulgación en castellano sobre ciencia relacionada con el hombre, los astros y la mar. No encaja con quien espera ficción narrativa o un manual técnico de otro campo.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Edl hombre, los astros y la mar de Juan José Louro Lojo está en tapa blanda en edición de Ediciones Cardeñoso, con 164 páginas en castellano según la ficha editorial. Es un volumen corto que pesa poco y cabe en mochila, útil para lectura seguida o consulta a ratos. Al ser solo tapa blanda, no hay opción de tapa dura para regalo de vitrina ni de audiolibro para escucha.",
+      "texto": "La relación entre el ser humano, los astros y el mar vertebra el acercamiento divulgativo de Juan José Louro Lojo. El volumen reúne 164 páginas publicadas por Ediciones Cardeñoso el 20 de noviembre de 2026.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Ediciones Cardeñoso distribuye la edición en tapa blanda de 164 páginas en castellano, identificada con el ISBN 9788481909340. Solo figura Tapa blanda entre los formatos disponibles para este título.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
         "formato_edicion",
         "idioma",
-        "sinopsis_editorial"
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Astrofísica para gente con prisas (Portátiles), centrada en una síntesis sobre el cosmos, esta obra suma el océano al estudio celeste. También se separa de Astronomía en gráficos: Una guía visual para estudiantes y aficionados, de Giles Sparrow, por no adoptar un formato visual de consulta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788449345715",
+        "isbn-9788428218016"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7653c16bfc473fb6",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

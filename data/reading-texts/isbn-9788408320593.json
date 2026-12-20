@@ -4,41 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de romance y narrativa juvenil que buscan una novela de Anna Todd de 432 páginas para leer durante varios días. Sunrise. El último amanecer, en Editorial Planeta, no es lectura infantil ni un relato breve para una tarde. Tampoco encaja con quien evita el romance como género principal.",
+      "texto": "Anna Todd firma Sunrise. El último amanecer, un romance de 432 páginas sin numeración en el título. El amanecer final anunciado marca el tono de cierre de la historia.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sunrise. El último amanecer consta en tapa blanda, Kindle y audiolibro en Editorial Planeta. En tapa blanda, sus 432 páginas se leen en papel y se pueden prestar o regalar. En Kindle se lleva en el móvil para trayectos, y en audiolibro se escucha caminando o haciendo otras tareas.",
+      "texto": "Editorial Planeta lo ofrece en tapa blanda con 432 páginas, además de Kindle y audiolibro. Es el único de estos títulos de Anna Todd del lote con audiolibro entre sus formatos.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con After. Almas perdidas (Serie After 3), de Anna Todd, por compartir autora y romance. Se diferencia porque Sunrise. El último amanecer no indica en el título un número de la Serie After.",
+      "texto": "After. Amor infinito (Serie After, 4) (Bestseller) exige seguir Serie After hasta su cuarto volumen, mientras Sunrise. El último amanecer no lleva esa numeración. After. En mil pedazos: Serie After, 2 (Bestseller) también pertenece a la secuencia seriada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408135678"
+        "isbn-9788408320111",
+        "isbn-9788408187073"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ad6b4ce57374b14",
+  "fuente_hash": "cd5b3715970975b0",
   "origen": "meta-web"
 }

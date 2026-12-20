@@ -1,27 +1,42 @@
 {
   "id": "isbn-9791388207150",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores universitarios interesados en los estudios filológicos y las publicaciones académicas. Su carácter de homenaje a un catedrático de Filología Inglesa lo aleja de las lecturas recreativas y los cursos prácticos de idiomas.",
+      "texto": "Estudios académicos en homenaje al catedrático de Filología Inglesa Santiago González Fernández-Corugedo articulan ‘Ich am eldre than ich wes' Estudios en homenaje al profesor Santiago González Fernández-Corugedo, editado por Daniel García Velasco y Paula Rodríguez Puente. Encaja con investigadores y lectores especializados en Filología Inglesa interesados en tributos colectivos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 404 páginas se presentan con encuadernación en tapa dura. Las cubiertas rígidas ofrecen protección durante las consultas frecuentes y facilitan la conservación de este volumen de estudios académicos.",
+      "texto": "Con 404 páginas encuadernadas en cartoné, el volumen de ‘Ich am eldre than ich wes' Estudios en homenaje al profesor Santiago González Fernández-Corugedo llega en tapa dura bajo el sello de la Universidad de Oviedo. El catálogo solo contempla esta edición física para el homenaje.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Historia de la construcción. Origen y consolidación de una disciplina. Homenaje al profesor Santiago Huerta (Institucional) comparte la estructura de homenaje académico a un docente, pero cambia la Filología Inglesa por la historia de la construcción. Frente a Stanley Cavell y el cine: Escepticismo y confianza en sí mismo cinemáticos: 8 (Estudios de Cine), de Catherine Wheatley, se aleja del estudio monográfico de autor para centrarse en contribuciones reunidas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788413964683",
+        "isbn-9788416562893"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "968634008b6318dc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "01dd7e8b89d362ac",
+  "origen": "gemini-web"
 }

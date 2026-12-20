@@ -1,27 +1,42 @@
 {
   "id": "isbn-9791387932824",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con fisioterapeutas que usan el diagnóstico por imagen y necesitan fundamentos, marco legal y razonamiento clínico interdisciplinar. No encaja con quien busque un atlas de imágenes sin explicación clínica ni una lectura divulgativa.",
+      "texto": "El razonamiento clínico interdisciplinar y el marco legal de la imagen aplicada a la fisioterapia articulan la obra de Eva Isabel Vanni Lorente. Con 156 páginas, orienta a estudiantes y profesionales que necesitan vincular pruebas de imagen con la práctica asistencial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para estudiar sus 156 páginas en casa o en el centro de trabajo. Esa extensión permite tratar fundamentos y marco legal con más desarrollo que los textos breves de la misma editorial.",
+      "texto": "Tapa blanda es la única opción recogida para esta entrega de Grupo Editor RCA SL. Sus 156 páginas en castellano ofrecen una extensión mayor que otros títulos de la misma editorial.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Efectividad de la Terapia de Presión Negativa Frente a la Cura Húmeda Convencional en la Cicatrización de las Úlceras de Pie Diabético, de Óscar Armengol Sanz, este volumen incorpora el marco legal y la lectura de imagen. Comparte con Intervención del Trabajador Social en Cuidados Paliativos para Personas Mayores, de Miguel Jorge Guerreiro Neves, el trabajo en equipos asistenciales, pero con foco diagnóstico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387932763",
+        "isbn-9791387932831"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd6f654ffc94d250",
-  "origen": "meta-web"
+  "fuente_hash": "b72d9b2e40aef63b",
+  "origen": "gemini-web"
 }

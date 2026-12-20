@@ -1,28 +1,51 @@
 {
   "id": "isbn-9791388476310",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a quien sigue Obra musical eme moragues: Vol. LIV + the Big bands VI de Eme Moragues y quiere la continuación sobre the Big bands VI. Al ser arte y diseño y parte numerada como Vol. LIV, no cubre narrativa ni otros géneros.",
+      "texto": "The Big bands VI identifica Obra musical eme moragues: Vol. LIV + the Big bands VI dentro de la serie de Eme Moragues. El Séptimo Cielo lo edita en castellano, en Arte y diseño y con 95 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "idioma",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro se presenta en tapa blanda, que es el formato disponible. Con 95 páginas ocupa poco y mantiene el mismo manejo que el resto de la edición de El Séptimo Cielo.",
+      "texto": "95 páginas en tapa blanda tiene Obra musical eme moragues: Vol. LIV + the Big bands VI en El Séptimo Cielo. La edición en castellano de Eme Moragues, fechada el 2026-10-01, no incluye Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical eme moragues: Vol. LIII + the Big bands V es el volumen anterior en la serie the Big bands de Eme Moragues. Este Vol. LIV + the Big bands VI avanza un número en ambas numeraciones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388476273",
+        "isbn-9791388476297",
+        "isbn-9791388476303",
+        "isbn-9791388476266",
+        "isbn-9791388476280"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad5516b5abae855b",
+  "fuente_hash": "bab06db963d06ccd",
   "origen": "meta-web"
 }

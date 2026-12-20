@@ -4,36 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos que buscan un recetario centrado en preparaciones sin gluten y relacionado con la alimentación y el bienestar. Sus más de 150 recetas lo diferencian de los libros dedicados principalmente a explicar conceptos nutricionales, y no está planteado como un recetario de cocina general sin restricciones alimentarias.",
+      "texto": "Más de 150 recetas libres de gluten orientan a quienes buscan cocinar en casa con un enfoque centrado en la nutrición y el bienestar. Dr. David Perlmutter plantea un recetario práctico derivado de su línea sobre el cerebro y la alimentación.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Reúne más de 150 recetas libres de gluten, con una orientación alimentaria vinculada a la salud. El volumen de 328 páginas permite utilizarlo como recetario de consulta para seleccionar preparaciones que sigan ese criterio, sin limitarse a una única clase de plato indicada en el título.",
+      "texto": "Recetas sin gluten articuladas como complemento culinario de Cerebro de pan. Las recetas: Más de 150 recetas libres de gluten que transformarán tu salud y cambiarán tu vida para siempre (Best Seller | No Ficción). Reúne preparaciones cotidianas en un volumen de 328 páginas pensado para consulta directa en la cocina.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Penguin Bolsillo es un libro de bolsillo en tapa blanda, con 328 páginas en castellano. Su formato físico permite señalar recetas y mantenerlas localizadas durante la preparación, mientras que la extensión reúne más de 150 propuestas sin gluten en un solo volumen.",
+      "texto": "Penguin Bolsillo distribuye este recetario en tapa blanda, en edición de bolsillo de 328 páginas en castellano. El ISBN 9788466353694 corresponde a la publicación fechada el 2020-09-10 y no contempla alternativas en tapa dura, Kindle o audiolibro.",
       "evidencias": [
         "editorial",
         "edicion",
-        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "titulo"
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alimenta tu cerebro / Brain Maker, de Dr. David Perlmutter comparte autoría y marco nutricional con este recetario, pero prioriza el desarrollo teórico frente al repertorio de platos. Con Las recetas de Blanca: Todo se cocina en el intestino (Best Seller | No Ficción), de Blanca García-Orea Haro coincide en el cruce entre cocina y salud digestiva, aunque con otro enfoque de autor.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073868433",
+        "isbn-9788466390835"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fb73d27b8e6e9e2e",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

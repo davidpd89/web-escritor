@@ -1,28 +1,29 @@
 {
   "id": "isbn-9788409895397",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de arte y diseño interesados en repertorio floral como Flores de los jardines de la Alhambra, de Marisol Lara. No encaja con quien busca novela o manual de jardinería general, porque el objeto del libro es ornamental y centrado en flores.",
+      "texto": "Las flores de los jardines de la Alhambra son el objeto de Marisol Lara en 84 páginas. Quien visita o estudia ese conjunto y quiere detenerse en su vegetación tiene aquí un volumen breve y específico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 84 páginas se hojean rápido en visita o en mesa de trabajo. Al ser el único formato de los formatos disponibles, prima la imagen a color y el manejo ligero frente a pantalla.",
+      "texto": "84 páginas en tapa blanda forman la edición de Editorial Granada, Galería Ginkgo. Flores de los jardines de la Alhambra no aparece en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "editorial",
+        "titulo",
         "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58e43cb9335e3767",
+  "fuente_hash": "b91858f291bfd1f1",
   "origen": "meta-web"
 }

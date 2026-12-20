@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Soñaré con galápagos que buscan narrativa con tono de humor, en una novela de 218 páginas de Anabel Caride. No encaja con quien busca un manual o una guía práctica, porque es una obra incluida por la editorial en narrativa contemporánea.",
+      "texto": "Anabel Caride titula su novela Soñaré con galápagos, con los galápagos como imagen central. Tiene 218 páginas y Platero CoolBooks la incluye en narrativa contemporánea y novela juvenil.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Soñaré con galápagos, de Anabel Caride, solo está en tapa blanda en la edición de Platero CoolBooks en castellano, con 218 páginas. Ese formato en tapa blanda facilita subrayar y llevar la novela, incluida por la editorial en narrativa contemporánea y novela juvenil, sin depender de batería. Al estar solo en formatos disponibles como Tapa blanda, es la opción para lectura seguida y para dejar en estantería.",
+      "texto": "Soñaré con galápagos, de Anabel Caride, lleva ISBN 9791388290749 y fecha editorial 2026-10-13. Platero CoolBooks lo publica en tapa blanda de 218 páginas, sin Kindle ni audiolibro. La novela juvenil queda en esa sola edición impresa en castellano.",
       "evidencias": [
         "titulo",
         "autores",
+        "isbn13",
+        "fecha_publicacion",
         "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mundo acabará en viernes: 48, de Manuel Moyano, comparte el tono de título llamativo y cerrado en una frase. Soñaré con galápagos, de Anabel Caride, se anuncia además como novela juvenil de 218 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "sinopsis_editorial",
-        "formatos_disponibles"
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788419964380"
       ]
     }
   ],

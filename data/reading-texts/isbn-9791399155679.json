@@ -1,30 +1,49 @@
 {
   "id": "isbn-9791399155679",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Visiones y revelaciones de Ana Catalina Emmerick recorren desde la natividad de María hasta el fallecimiento de José. Quien busque historia documentada sin componente visionario, o ficción, puede dejarlo pasar.",
+      "texto": "Visiones y revelaciones de Ana Catalina Emmerick definen al lector de este volumen religioso. El arco va de la natividad de María al fallecimiento de José, así que interesa a quien busca ese recorrido concreto. No es una vida de Ana Catalina Emmerick, sino el contenido visionario atribuido a su nombre.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "María abre el recorrido con su natividad y José lo cierra con su fallecimiento. Entre ambos extremos, el modo de contar son las visiones y revelaciones de Ana Catalina Emmerick. Ese marco distingue el libro de una narración histórica convencional sobre María y José.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ediciones Horizonte Infinito publica en tapa dura las 280 páginas que van de la natividad de María al fallecimiento de José, según las visiones y revelaciones de Ana Catalina Emmerick. Esa encuadernación resiste mejor la relectura, el préstamo y la conservación en biblioteca, y funciona como regalo. A cambio pesa más para llevarlo a diario, y no hay Kindle entre los formatos disponibles.",
+      "texto": "280 páginas en tapa dura componen la edición de Ediciones Horizonte Infinito fechada el 2026-02-05. La lista de formatos se limita a esa tapa dura para las visiones y revelaciones de Ana Catalina Emmerick. No figuran tapa blanda, Kindle ni audiolibro entre las opciones recogidas.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "titulo",
         "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Relatos de un peregrino ruso: 8 (Ichthys), de María Luisa Luna García, comparte materia religiosa narrada. Aquí el eje son visiones y revelaciones entre María y José, no un peregrino ruso.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430123179"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af3eae20246e90de",
+  "fuente_hash": "386d1911d7c954e5",
   "origen": "meta-web"
 }

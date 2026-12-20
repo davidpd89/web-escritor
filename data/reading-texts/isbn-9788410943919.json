@@ -4,34 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro encaja con lectores interesados en la historia de Madrid, la evolución urbana y el patrimonio arquitectónico. Su planteamiento histórico lo distingue de las guías turísticas destinadas a organizar visitas o preparar itinerarios por la ciudad.",
+      "texto": "Cipriano García-Hidalgo Villena reconstruye la transformación urbana de Madrid desde villa castellana hasta ciudad de palacios. Interesa a quienes siguen la evolución arquitectónica e histórica de la capital sin apartarse del rigor documental.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Cipriano García-Hidalgo Villena aborda la transformación de Madrid desde sus orígenes como villa castellana hasta su configuración como ciudad palaciega. El planteamiento vincula la evolución histórica de la capital con su desarrollo arquitectónico.",
+      "texto": "Palacios y patrimonio urbano articulan este estudio de La Esfera de los Libros, donde confluyen memoria histórica y lectura artística. El texto examina cómo el espacio madrileño adquirió dimensión cortesana y monumental.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 336 páginas y permite conservar el volumen como parte de una biblioteca de historia urbana. Kindle ofrece una alternativa para consultar el texto durante los desplazamientos y ajustar la presentación de la lectura.",
+      "texto": "Trescientas treinta y seis páginas componen la edición en tapa blanda de La Esfera de los Libros, fechada el 2026-10-21. El catálogo registra además disponibilidad en Kindle para quienes opten por formato electrónico.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias",
-        "titulo"
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Madrid brutal 2, de Alejandro García Alcántara coincide en el marco geográfico madrileño, pero se acerca a la ciudad desde otro registro de arquitectura y memoria. Con Diez ermitas de Toledo, de Inés SÁNCHEZ GARCÍA comparte el interés por el patrimonio edificado, aunque con un recorte local y tipológico distinto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788498736229",
+        "isbn-9788419887962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2f8cd0d1c43eb396",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

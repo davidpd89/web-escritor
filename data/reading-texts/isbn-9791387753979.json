@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que leen poesía en sesiones breves y disfrutan de los libros cortos que se releen. No encaja con quien busque una novela con trama y personajes sostenidos, porque Traje de Aire: 12 (Lengua de agua), de Samuel Bossini, es un libro de poesía.",
+      "texto": "Samuel Bossini publica Traje de Aire: 12 (Lengua de agua) para quien sigue poesía contemporánea en colecciones breves. El título lo identifica como el n.º 12 de Lengua de agua, en Eolas Ediciones.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato que se ajusta a sus 126 páginas y a la lectura pausada de poemas. Su brevedad lo hace fácil de llevar y de terminar en pocas sesiones, con margen para volver a los poemas.",
+      "texto": "Eolas Ediciones edita Traje de Aire: 12 (Lengua de agua), de Samuel Bossini, en castellano y en tapa blanda, con 126 páginas. La publicación editorial es el 2026-04-27 y ese es el único formato disponible, sin Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
+        "fecha_publicacion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cantos de experiencia, de William Blake, ofrece un referente poético clásico frente a la colección Lengua de agua de Samuel Bossini. La hoguera (Eria), de Manuel Fabián Trigos Baena, comparte el terreno poético contemporáneo, pero pertenece a Eria y no a Lengua de agua.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387753870",
+        "isbn-9788412085464"
       ]
     }
   ],

@@ -1,40 +1,53 @@
 {
   "id": "isbn-9788412815672",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien investiga el teatro de García Lorca en 1935-1936 y su trabajo con actrices. Encaja con lectores de arte y diseño interesados en monografías documentadas. No encaja con quien busque biografía general o texto dramático completo.",
+      "texto": "Andrew Anderson reúne en este volumen el estudio sobre García Lorca y las actrices de sus últimos proyectos teatrales de 1935-1936 junto con la entrevista anotada de Valentín de Pedro a Margarita Xirgu. Resulta adecuado para quienes siguen la historia escénica y la documentación de archivo.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Volumen publicado por Publicaciones de la Residencia de Estudiantes el 2026-06-15 en formato tapa blanda. Tiene 376 páginas y mantiene en cubierta la mención a la entrevista EL DESTINO MÁGICO DE MARGARITA XIRGU por Valentín de Pedro. Pertenece al ámbito de arte y diseño y manuales y formación.",
+      "texto": "Publicaciones de la Residencia de Estudiantes publica esta monografía en tapa blanda con 376 páginas e incluye la edición anotada de El destino mágico de Margarita Xirgu. El sello sitúa el ejemplar en castellano con fecha del 15 de junio de 2026.",
       "evidencias": [
+        "titulo",
         "editorial",
         "fecha_publicacion",
-        "formato_edicion",
         "numero_paginas",
-        "titulo",
-        "categorias"
+        "formato_edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda entre los formatos disponibles. Con 376 páginas, la tapa blanda facilita el manejo de notas y la consulta en biblioteca o archivo. No hay constancia de otras encuadernaciones para esta edición.",
+      "texto": "Tapa blanda es la única edición recogida para este título, con 376 páginas bajo el sello de Publicaciones de la Residencia de Estudiantes. No consta alternativa en formato digital ni en audio en los datos de la ficha.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Reconstruyendo la memoria: Un mural dedicado a Federico García Lorca en la Universidad de Granada: 21 (Cuadernos Técnicos de Patrimonio), de José Ignacio Barrera Maturana, coincide en la referencia a Federico García Lorca, pero este libro se centra en actrices y proyectos teatrales de 1935-1936 en lugar de un mural patrimonial. Con Arquitectura: \"Cuadernos de apuntes\": 5 (Monografías), de José Seguí Pérez, comparte el formato monográfico, aunque aquí el eje es la entrevista anotada a Margarita Xirgu.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433875884",
+        "isbn-9791388247361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c24a042dba3d91b7",
-  "origen": "meta-web"
+  "fuente_hash": "323ca5ef46531414",
+  "origen": "gemini-web"
 }

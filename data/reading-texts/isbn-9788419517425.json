@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector infantil y juvenil que practica fútbol y quiere un diario de entrenamiento de 132 páginas firmado por Si la Pelota Hablara. No encaja con quien busca novela o poesía, porque su contenido es de ocio y tiempo libre ligado al deporte.",
+      "texto": "Mi Diario de Entrenamiento de Fútbol: 2 está orientado al público infantil y juvenil interesado en el entrenamiento de fútbol. La obra de Si la Pelota Hablara adopta el formato de diario deportivo, y el título la identifica como el n.º 2, una referencia relevante para distinguirla de otros volúmenes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda en los formatos disponibles, edición de Editorialpoint22 con 132 páginas. Esa tapa blanda permite escribir, llevarlo al campo y guardarlo en la mochila, sin edición en tapa dura, Kindle o audiolibro.",
+      "texto": "Mi Diario de Entrenamiento de Fútbol: 2 tiene una edición en tapa blanda de 132 páginas. Editorialpoint22 publica este diario deportivo de Si la Pelota Hablara en castellano. La encuadernación impresa corresponde al volumen identificado con el número 2 en su título.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La ciencia del fútbol para niños: El libro de los porqués del fútbol: 145 curiosidades, preguntas y retos para niños y niñas futboleros de 8 a 12 años (La ciencia del deporte para niños) y Mi Diario de Entrenamiento de Fútbol: 2 comparten el fútbol como tema y el público infantil. Angel Manuel Montero Anaya plantea preguntas, curiosidades y retos, mientras que Si la Pelota Hablara presenta un diario centrado en el entrenamiento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409925155"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c2a6b508063fb2b4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

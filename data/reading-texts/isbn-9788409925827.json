@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca poesía breve reunida en un solo volumen de María Teresa Rodríguez Cabrera. Momentos para ti: Con 100 poesías en Gaonesa consta de 140 páginas y se inscribe en poesía; no encaja si se quiere novela o ensayo.",
+      "texto": "Cien composiciones poéticas reúne Momentos para ti: Con 100 poesías en Gaonesa, obra de María Teresa Rodríguez Cabrera. Publicado el 12 de octubre de 2026 en castellano, responde a quienes buscan un poemario breve y acotado a una cifra concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 140 páginas fáciles de llevar y subrayar. Ese formato sirve para lectura pausada y para regalo sin pretensiones de biblioteca de tapa dura.",
+      "texto": "Ciento cuarenta páginas en rústica definen el ejemplar de Momentos para ti: Con 100 poesías en Gaonesa editado por María Teresa Rodriguez Cabrera. La ficha recoge únicamente tapa blanda, con ISBN 9788409925827 y fecha del 12 de octubre de 2026.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calma desinquieta, de Carmen María Berjano Rodríguez comparte con Momentos para ti: Con 100 poesías en Gaonesa la pertenencia al catálogo de poesía, aunque aquí el título fija un conjunto de 100 piezas. A solas, de María Jesús Martínez Ramos ofrece otra aproximación individual frente a la referencia a Gaonesa.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388036637",
+        "isbn-9788410907539"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "16695c3b185da064",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

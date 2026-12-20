@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carmen Tarodo de Echenique presenta Mariposas blancas (Edición Rúbrica) como narrativa contemporánea de 318 páginas. Quien busque un manual de familia y crianza no debe tomarlo por una guía práctica.",
+      "texto": "Carmen Tarodo de Echenique firma Mariposas blancas (Edición Rúbrica), narrativa contemporánea de 318 páginas. La referencia a Edición Rúbrica distingue esta presentación de Esstudio Ediciones.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mariposas blancas (Edición Rúbrica), de Carmen Tarodo de Echenique, suma 318 páginas en tapa blanda de Esstudio Ediciones. Varios días de lectura, préstamo y transporte en bolso amplio encajan mejor sin rigidez de tapa dura. Quien lo regale entrega una novela de narrativa contemporánea de tamaño medio, no un libro breve.",
+      "texto": "Esstudio Ediciones fechó el 7 de enero de 2026 esta Edición Rúbrica en castellano: 318 páginas en tapa blanda e ISBN 9791387638481. Mariposas blancas (Edición Rúbrica) no tiene alternativa en Kindle ni en audiolibro dentro de los formatos recogidos.",
       "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El tejedor de mentiras, de Carmen Montalvo Jiménez, pone el engaño en el título. Mariposas blancas (Edición Rúbrica), de Carmen Tarodo de Echenique, se presenta con imagen animal y con marca de edición en el propio título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387638931"
       ]
     }
   ],

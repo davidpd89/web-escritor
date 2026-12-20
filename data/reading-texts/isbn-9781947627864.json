@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea interesados en una obra de Christine Eber de 208 páginas. Quien busque género fantástico, misterio o poesía encontrará una propuesta distinta.",
+      "texto": "Cuando una mujer se levanta/ When a Woman Rises corresponde a lectores adultos interesados en narrativa contemporánea. Christine Eber presenta una obra cuyo título utiliza la misma referencia a una mujer que se levanta en español e inglés. Esa acción constituye el elemento central de su presentación literaria.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuando una mujer se levanta/ When a Woman Rises, de Christine Eber, está en tapa blanda en Cinco Puntos Pr. Con 208 páginas, resulta manejable para leer fuera de casa, marcar páginas y retomarlo a ratos sin pantalla. Es la única vía disponible, así que conviene a quien acepta el papel como formato de lectura.",
+      "texto": "Cuando una mujer se levanta/ When a Woman Rises tiene 208 páginas en tapa blanda. Cinco Puntos Pr publicó esta edición de Christine Eber en castellano en abril de 2025, con ISBN 9781947627864. El título aparece formulado en español e inglés.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jóvenes y prometedoras: La autora de \"El factor Rachel\" nos trae una novela sobre ser mujer en un mundo gobernado por hombres (NARRATIVA GENERAL) comparte con Cuando una mujer se levanta/ When a Woman Rises el interés por la figura femenina en la narrativa. Caroline O'Donoghue anuncia expresamente el conflicto de ser mujer en un mundo gobernado por hombres, mientras que Christine Eber utiliza la imagen de una mujer que se levanta. La diferencia está en el conflicto explícito del primero frente a la acción anunciada por el segundo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387595494"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e23b988bb1407e4c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

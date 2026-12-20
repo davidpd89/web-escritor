@@ -1,31 +1,43 @@
 {
   "id": "isbn-9788412869125",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crónicas por Barcelona: 7, de Juan Carlos Vásquez, encaja con quien busca relatos y crónicas breves vinculadas a Barcelona. Sus 92 páginas no encajan con quien espera una novela extensa.",
+      "texto": "Barcelona da nombre a Crónicas por Barcelona: 7, de Juan Carlos Vásquez. Su adscripción a biografías y memorias y ensayo lo sitúa para quien busca crónica breve vinculada a esa ciudad.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Crónicas por Barcelona: 7, de Juan Carlos Vásquez, se ofrece en tapa blanda, muy ligera para un volumen de relatos de 92 páginas que se puede llevar en el bolsillo de una chaqueta o en un bolso pequeño. El formato facilita leerlo en ratos cortos, entre trayectos, y terminarlo sin cargar un libro grueso. Quien lo quiera guardar como recuerdo tendrá un ejemplar fino que ocupa poco en la estantería.",
+      "texto": "Crónicas por Barcelona: 7 es un tomo breve de Araña Editorial: 92 páginas. Salió el 2024-10-14 en tapa blanda y en castellano. No hay otro formato entre los disponibles para esta crónica de Juan Carlos Vásquez.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sueño con tsunamis: Crónicas desde el abismo, de Joaquín Sánchez Mariño, comparte la forma de crónicas. Crónicas por Barcelona: 7 se diferencia por anclar ese formato a Barcelona y por el número que muestra su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399176414"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57dee8329e7c047c",
+  "fuente_hash": "18a88b55d853d52b",
   "origen": "meta-web"
 }

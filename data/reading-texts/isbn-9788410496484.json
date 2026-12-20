@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica de Mia Couto que busquen un volumen de 304 páginas, de extensión media. También encaja con quien además valore la narrativa contemporánea que recoge su edición. No encaja con quien busque un cómic, una lectura infantil o una historia de género fantástico.",
+      "texto": "Mia Couto sitúa El río de la ceguera (Literaturas) entre la narrativa contemporánea y la novela histórica. Quien sigue Literaturas en Alfaguara reconoce esa línea, aquí con un río y la ceguera como imágenes del título. Es una novela para lectores adultos de ficción literaria, no una obra juvenil.",
       "evidencias": [
-        "categorias",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El río de la ceguera (Literaturas) se lee en papel y se transporta con un tomo flexible de 304 páginas. En Kindle se lee en pantalla, se lleva en el móvil y no ocupa sitio en la estantería. El papel conviene para anotar y guardar; la pantalla, para leer fuera de casa.",
+      "texto": "Alfaguara da a elegir entre tapa blanda de 304 páginas y Kindle, en castellano. El río de la ceguera (Literaturas) tiene fecha editorial 2026-09-17 en esta edición. El ISBN 9788410496484 identifica el ejemplar impreso de referencia.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La octava vida (para Brilka) (Literaturas), de Nino Haratischwili, comparte colección con El río de la ceguera (Literaturas). La diferencia visible está en la autoría y en el río del título de Mia Couto frente a Brilka en el otro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788420433240"
       ]
     }
   ],

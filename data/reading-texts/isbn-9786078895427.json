@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de divulgación científica interesados en la antimateria y sus aplicaciones, tema del título, en 234 páginas. Quien busque ficción o un manual de laboratorio encontrará un enfoque divulgativo.",
+      "texto": "Gerardo Herrera Corral dedica la divulgación a la antimateria, entre sus misterios y sus aplicaciones. Quien quiere un tema científico delimitado, y no un panorama general, tiene aquí 234 páginas de Realidades. La publicación editorial es del 2025-10-20.",
       "evidencias": [
+        "autores",
         "titulo",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Antimateria: Los misterios que encierra y la promesa de sus aplicaciones, de Gerardo Herrera Corral, está solo en tapa blanda. La edición de Realidades tiene 234 páginas en castellano, un formato que facilita subrayar conceptos y consultar capítulos en papel. No hay edición digital para buscar términos en pantalla.",
+      "texto": "Realidades publicó el 2025-10-20 Antimateria: Los misterios que encierra y la promesa de sus aplicaciones en tapa blanda. Gerardo Herrera Corral suma 234 páginas en castellano. El formato disponible es ese ejemplar impreso de 234 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "fecha_publicacion",
+        "titulo",
         "formatos_disponibles",
+        "autores",
         "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La ley del balón: El fútbol explicado a través de la ciencia: 26, de Alberto del Campo Tejedor, también explica un objeto mediante la ciencia, pero ese objeto es el fútbol. Cerebro en equipo: Neurociencia para el desempeño y la motivación en Música (y otras Artes), de Giulia Valle, se desplaza a la neurociencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399083019",
+        "isbn-9788410043671"
       ]
     }
   ],

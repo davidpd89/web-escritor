@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica interesados en una obra de Cati Baur de 128 páginas. No es la opción para quien busque solo texto narrativo o una lectura muy extensa.",
+      "texto": "Marcie: Punto de inflexión, de Cati Baur, es un cómic de 128 páginas publicado por Garbuix Books. El subtítulo Punto de inflexión marca el eje del volumen, sin numeración de serie en el título.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, formato adecuado para hojear sus 128 páginas y volver a las viñetas. Al ser un único formato, la elección se reduce a leerlo en papel y guardarlo en la estantería o llevarlo en un bolso.",
+      "texto": "Garbuix Books reúne las 128 páginas de Marcie: Punto de inflexión en tapa blanda. Cati Baur firma esta única presentación recogida entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "InvestiGators 1 - Agentes con muchos dientes (Misterios y risas), de John Patrick Green, comparte el terreno del cómic con misterio y humor. Su título lo identifica como el n.º 1 de una serie de agentes, mientras que Marcie: Punto de inflexión se presenta sin número y con Marcie como nombre central.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410190139",
+        "isbn-9798890988461"
       ]
     }
   ],

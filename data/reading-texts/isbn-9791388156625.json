@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca el testimonio de Bernardo Ortín Pérez sobre los márgenes de la marginación. Es un libro de 244 páginas que la editorial incluye en biografías y memorias. No encaja con quien busca ficción o un ensayo general sin base biográfica.",
+      "texto": "Mi historia: Los márgenes de la marginación se presenta como una narración personal relacionada con la experiencia de la exclusión social. Bernardo Ortín Pérez sitúa su obra en el terreno de las biografías y memorias, con un título que vincula el relato de una vida a la marginación.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda. Con 244 páginas, la edición en tapa blanda de Jot Down Books facilita la lectura seguida y el subrayado. Al no constar Kindle, la consulta depende del ejemplar físico.",
+      "texto": "Jot Down Books publica Mi historia: Los márgenes de la marginación en tapa blanda, con 244 páginas en castellano. Esta edición de Bernardo Ortín Pérez, fechada el 20 de octubre de 2026, lleva el ISBN 9791388156625.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "idioma",
+        "autores",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Andrea. Memorias con nombre de mujer, de Maria Rosa Pérez Pérez, comparte con Mi historia: Los márgenes de la marginación la presentación de una experiencia personal desde el ámbito memorialístico. La primera identifica a Andrea como figura central, mientras que Bernardo Ortín Pérez anuncia en su título una historia propia articulada alrededor de la marginación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388580529"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9c1eab0911e27653",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

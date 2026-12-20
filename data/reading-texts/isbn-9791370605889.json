@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción que buscan una novela corta y cerrada de Roma Galée, no una serie larga. Sus 168 páginas permiten leerla en pocas sesiones y probar a una autora nueva sin comprometerse con un volumen extenso. No encaja con quien prefiera realismo, ensayo o una trama desarrollada durante cientos de páginas.",
+      "texto": "Quienes leen ciencia ficción en castellano encuentran en El cómplice de korimaya una obra breve de 168 páginas escrita por Roma Galée. Editada por Grupo Editorial Círculo Rojo, su planteamiento parte de la ficción especulativa sin que figure una franja de edad concreta.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Grupo Editorial Círculo Rojo SL, con 168 páginas en castellano. Por extensión es fácil de llevar en una bolsa y de leer en transporte o fuera de casa. Al no constar formato digital, la lectura depende del ejemplar en papel.",
+      "texto": "Registrada únicamente en tapa blanda, El cómplice de korimaya reúne 168 páginas bajo Grupo Editorial Círculo Rojo SL. La ficha recoge la edición Tapa blanda · Grupo Editorial Círculo Rojo SL en castellano como opción disponible.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "edicion",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a GÉNESIS. Rama Roja., de Antoni Riba Garriga, El cómplice de korimaya se sitúa en el mismo marco especulativo del catálogo con una extensión contenida. Respecto a El final, de Antonio Fidel Cruz Dueñas, cambia la firma de Roma Galée y el foco narrativo propio de cada título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370675851",
+        "isbn-9791370083427"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "50da4afcc2c19682",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan terror y misterio en las 186 páginas de Sukkubus, una extensión contenida para una lectura seguida o en pocas sesiones. Quien evite el terror, prefiera una novela muy extensa o busque lectura infantil encontrará aquí otro género y otro público. También puede encajar con quien quiera un volumen breve dentro del terror antes de pasar a obras más largas.",
+      "texto": "Sukkubus, de L. Villena, se cataloga entre terror y misterio y thriller, con 186 páginas. Esa doble adscripción y su extensión marcan una novela corta de género frente a títulos más largos de Apache Libros.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Sukkubus se maneja bien con sus 186 páginas para lectura seguida en casa y queda como ejemplar físico para prestar o guardar. En Kindle se lleva en el móvil, sin grosor en el bolso, y permite retomarlo en trayectos o esperas. Si se prefiere leer de noche sin pantalla, el papel resulta más sencillo de dejar y recuperar al día siguiente.",
+      "texto": "Sukkubus, de L. Villena, sale en Apache Libros en tapa blanda de 186 páginas y también en Kindle. Las dos opciones en castellano llevan fecha 2025-07-01; el audiolibro no figura entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tumbas de sangre / Blood-Soaked Graves, de Xavier M. Sotelo, comparte el imaginario oscuro que sugiere su título bilingüe. Sukkubus se diferencia por concentrar ese tono en una sola palabra y por la autoría de L. Villena.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073862493"
       ]
     }
   ],

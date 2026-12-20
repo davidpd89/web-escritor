@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Babbitt (Contemporánea | Narrativa), de Sinclair Lewis, encaja con quien busca clásicos de narrativa contemporánea con componente de humor satírico. No encaja con quien quiere thriller actual o fantasía.",
+      "texto": "Babbitt lleva la firma de Sinclair Lewis dentro de Contemporánea | Narrativa. Penguin Bolsillo lo incluye en clásicos, historia y narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Babbitt (Contemporánea | Narrativa), de Sinclair Lewis, está en Tapa blanda como libro de bolsillo de Penguin Bolsillo y tiene 464 páginas. En ese formato es transportable y aguanta el uso continuado. La extensión de 464 páginas implica varias sesiones de lectura y espacio para marcapáginas.",
+      "texto": "464 páginas en libro de bolsillo y en castellano definen Babbitt (Contemporánea | Narrativa), publicado por Penguin Bolsillo el 2022-07-21. Sinclair Lewis firma esta presentación en tapa blanda.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "formatos_disponibles",
+        "edicion",
+        "sinopsis_editorial",
+        "titulo",
         "editorial",
-        "formato_edicion",
-        "edicion"
+        "fecha_publicacion",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arrowsmith (Contemporánea | Narrativa), de Sinclair Lewis, comparte autor y colección con Babbitt. Los huevos fatales (Contemporánea | Narrativa), de Mijaíl Bulgákov, conserva la colección con otra autoría.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466361682",
+        "isbn-9788466378185"
       ]
     }
   ],

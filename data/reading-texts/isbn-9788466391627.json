@@ -4,27 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos breves de autor de cine y quiere narrativa contemporánea concentrada en 208 páginas. No encaja con quien espera novela larga o trama continuada, porque El último sueño (Best Seller | Ficción) se encuadra en relatos.",
+      "texto": "El último sueño (Best Seller | Ficción) pertenece a la narrativa breve de Pedro Almodóvar. La obra figura entre los relatos y la narrativa contemporánea, y cuenta con una edición de bolsillo de 208 páginas publicada por Penguin Bolsillo.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. En tapa blanda, las 208 páginas de El último sueño (Best Seller | Ficción) se llevan fácil y se prestan; en Kindle, de Penguin Bolsillo, ocupa poco en el móvil y permite búsquedas.",
+      "texto": "El último sueño (Best Seller | Ficción) puede adquirirse en tapa blanda o Kindle. La edición de bolsillo de Penguin Bolsillo tiene 208 páginas en castellano y está identificada con el ISBN 9788466391627.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hombre que solo escribía en los aviones y El último sueño (Best Seller | Ficción) comparten la autoría de Pedro Almodóvar y su vinculación con la narrativa contemporánea. El primero desarrolla una novela sobre la relación entre lectura y escritura, mientras que El último sueño pertenece al ámbito de los relatos y cuenta con una edición de bolsillo de 208 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "edicion",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387740566"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eeab9eee0d17ac77",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

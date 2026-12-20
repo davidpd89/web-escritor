@@ -1,28 +1,42 @@
 {
   "id": "isbn-9791388485961",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales y estudiantes que necesitan un protocolo concreto sobre la cirugía cardíaca riojana. No encaja con quien busque divulgación general sobre el corazón, porque Protocolo de intervención en la cirugía cardíaca riojana: estudio de las complicaciones y mortalidad intra y postoperatoria, de Alberto Ortega Cruz, tiene 80 páginas.",
+      "texto": "Orienta el estudio de complicaciones y mortalidad intra y postoperatoria en cirugía cardíaca riojana, con enfoque técnico firmado por Alberto Ortega Cruz. Sirve a profesionales o estudiantes que buscan un protocolo breve centrado en esa práctica clínica concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la opción recogida para Protocolo de intervención en la cirugía cardíaca riojana: estudio de las complicaciones y mortalidad intra y postoperatoria. Sus 80 páginas la hacen práctica para consultar en el puesto de trabajo y para llevar en una carpeta de estudio.",
+      "texto": "Palmito Books publica este título en una única edición en castellano de 80 páginas con encuadernación en rústica. El sello figura en la cubierta como Palmito Books, S.l. y la fecha de publicación registrada es 2026-10-21.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Control de infecciones, limpieza y esterilización: procedimientos esenciales para TCAE, de Sonia Ortega Sanfeliu, comparte el marco sanitario general pero se centra en un protocolo quirúrgico específico. Con Enfermería en salud mental: intervención en depresión, ansiedad y riesgo suicida, de María de los Ángeles Martínez Graus, la diferencia radica en el salto de la atención psiquiátrica al quirófano cardíaco.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388402111",
+        "isbn-9791388402173"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d1b53e8dca4c4ab",
-  "origen": "meta-web"
+  "fuente_hash": "83f3e3a25b9b0e25",
+  "origen": "gemini-web"
 }

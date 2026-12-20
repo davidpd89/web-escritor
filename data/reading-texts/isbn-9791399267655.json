@@ -1,31 +1,44 @@
 {
   "id": "isbn-9791399267655",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Índice Autonómico de Competitividad Fiscal (IACF) 2026, de Cristina Enache, encaja con lectores de economía y empresa que necesitan datos autonómicos de 2026. Con 100 páginas y carácter técnico, quien busque narrativa o divulgación general no lo encontrará aquí.",
+      "texto": "La competitividad fiscal autonómica es el objeto de Índice Autonómico de Competitividad Fiscal (IACF) 2026, de Cristina Enache. Su enfoque corresponde al análisis económico de la fiscalidad territorial, con un periodo de referencia identificado expresamente como 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 100 páginas editadas por Fundación para el Avance de la Libertad. Ese informe breve de economía y empresa se consulta mejor en mesa, con anotaciones al margen y comparativa autonómica a la vista. Al ser tapa blanda y ligero, se archiva junto a otros informes de 2026.",
+      "texto": "Las 100 páginas de Índice Autonómico de Competitividad Fiscal (IACF) 2026 se presentan en tapa blanda. La edición en castellano está publicada por Fundación para el Avance de la Libertad y lleva fecha del 26 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "#Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, comparte con Índice Autonómico de Competitividad Fiscal (IACF) 2026 el interés por la fiscalidad española y la referencia temporal de 2026. El índice de Cristina Enache delimita su objeto a la competitividad fiscal autonómica, mientras que el otro título presenta el sistema fiscal español como materia general.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "titulo"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0fb8e97fb4531ab3",
-  "origen": "meta-web"
+  "fuente_hash": "6eed7f727930890b",
+  "origen": "copilot-web"
 }

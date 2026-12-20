@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil interesado en historias de fantasía y terror vinculadas a Halloween. Quien prefiera tramas largas o realistas sin monstruos quedará fuera de su enfoque.",
+      "texto": "Halloween marca este especial de Julia y Los Mortimort - Especial Halloween, de Raquel Díaz Reguera. Son 192 páginas de fantasía infantil en Montena, fuera de la numeración principal que sugiere el título.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Permite elegir entre tapa dura y Kindle para Julia y Los Mortimort - Especial Halloween. Sus 192 páginas en tapa dura de Montena convienen para conservar en casa, mientras que el formato digital facilita llevarlo en dispositivos compatibles.",
+      "texto": "Montena ofrece tapa dura y Kindle para Julia y Los Mortimort - Especial Halloween. El impreso suma 192 páginas en castellano.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Julia y Los Mortimort 8 - La profecía del Dragón azul comparte serie y autora, Raquel Díaz Reguera, con este especial. Aquel se ordena por la profecía del Dragón azul; este se ordena por Halloween. La diferencia práctica es seguir la numeración o acudir al volumen temático.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388322914",
+        "isbn-9791388222115"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d1d7bfc386e155c4",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

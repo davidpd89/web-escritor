@@ -1,28 +1,41 @@
 {
   "id": "isbn-9791387913595",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guillermo Ormazabal Sánchez presenta una introducción al derecho procesal en su 10.ª ed. dentro de Manuales Universitarios. Quien ya domine la materia o busque lectura general puede quedarse corto de novedad o sobrado de tecnicismo.",
+      "texto": "Guillermo Ormazabal Sánchez firma una introducción al Derecho procesal en su 10.ª ed. dentro de Manuales Universitarios. Con 276 páginas, su lugar es el estudio universitario de esa materia procesal concreta.",
       "evidencias": [
         "autores",
-        "titulo"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Introducción al Derecho procesal 10.ª ed. (Manuales Universitarios) suma 276 páginas en tapa blanda de Marcial Pons Ediciones Jurídicas y Sociales. Cabe en mochila de estudio, se subraya por temas y se repasa en clase o antes de un examen; no hay formato en pantalla para consultar definiciones en el móvil.",
+      "texto": "Marcial Pons Ediciones Jurídicas y Sociales lo ofrece en tapa blanda, con 276 páginas. No hay Kindle ni audiolibro entre los formatos de Introducción al Derecho procesal 10.ª ed. (Manuales Universitarios).",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lecciones de Derecho administrativo 13.ª ed. (Manuales Universitarios) comparte colección universitaria, pero cambia el objeto al Derecho administrativo. Introducción al Derecho procesal 10.ª ed. (Manuales Universitarios) se centra en lo procesal y lleva la firma de Guillermo Ormazabal Sánchez.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387913601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "356250fb63264f80",
+  "fuente_hash": "67fbd8e4b8523d2d",
   "origen": "meta-web"
 }

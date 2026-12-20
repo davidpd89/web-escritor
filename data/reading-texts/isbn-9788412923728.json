@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a lectores adultos que prefieren relatos con fantasía y un tono mordaz, como anuncia el subtítulo. Quien busque una novela larga y continua, en lugar de piezas breves, puede orientarse a otro título.",
+      "texto": "Relatos mordaces para lectores malvados anuncia el subtítulo de El diablo que murmura en mi oído, de Lorenzo Arganzuela. Quien busca piezas breves con un diablo que murmura, en lugar de una novela seguida, encuentra aquí esa estructura en 204 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo hay tapa blanda, con 204 páginas, en la edición de Editorial Anáfora. Para leer relatos sueltos en papel, en casa o en desplazamientos cortos, es un formato ligero que se puede retomar sin cargar un volumen rígido. No consta Kindle, así que no se puede llevar en el móvil ni ajustar la lectura en un lector electrónico.",
+      "texto": "204 páginas en tapa blanda forman la edición de Editorial Anáfora de El diablo que murmura en mi oído: Relatos mordaces para lectores malvados, de Lorenzo Arganzuela. Salió el 18 de noviembre de 2024 en castellano. Los formatos disponibles recogen solo esa tapa blanda, así que la elección se reduce a ese volumen impreso de relatos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Relatos de un laberinto, de Jerónimo Cambero, comparte con El diablo que murmura en mi oído la forma de relatos breves. La diferencia visible está en el título: uno pone el acento en un laberinto y el otro en un diablo que murmura y en lectores malvados.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388411489"
       ]
     }
   ],

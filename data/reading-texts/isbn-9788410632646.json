@@ -1,32 +1,60 @@
 {
   "id": "isbn-9788410632646",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca La Biblia Latinoamérica Español & English - Letra grande: [edición cartoné] de Bernardo Hurault con texto en español e inglés y letra grande. Encaja con lectores de religión y espiritualidad que quieren una edición extensa de 2592 páginas en tapa dura; no encaja con quien busca una lectura breve o fuera del ámbito bíblico.",
+      "texto": "La Biblia Latinoamérica Español & English - Letra grande: [edición cartoné] permite leer los textos bíblicos en español e inglés dentro de un mismo volumen. Esta edición de Bernardo Hurault presenta ambas lenguas enfrentadas en cada página, una disposición pensada para consultar directamente los pasajes correspondientes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La particularidad textual de La Biblia Latinoamérica Español & English - Letra grande: [edición cartoné] es la combinación de La Biblia Latinoamérica y la Christian Community Bible. El texto español conserva las notas de La Biblia Latinoamérica, mientras que el inglés procede de la Christian Community Bible.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El contenido de La Biblia Latinoamérica Español & English - Letra grande: [edición cartoné] es el texto bíblico presentado en paralelo en dos idiomas. La disposición permite contrastar la redacción española de La Biblia Latinoamérica con la inglesa de la Christian Community Bible, manteniendo las notas vinculadas al texto español.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa dura. Con 2592 páginas, la tapa dura en edición cartoné de Editorial Verbo Divino sostiene mejor el peso y el uso continuado en casa; al ser letra grande, la lectura prolongada resulta más cómoda en este soporte.",
+      "texto": "El cartoné es la encuadernación elegida para La Biblia Latinoamérica Español & English - Letra grande: [edición cartoné]. Editorial Verbo Divino publica esta versión en tapa dura, con 2592 páginas y fecha del 22 de enero de 2027; el título identifica además la presentación tipográfica de letra grande.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial",
-        "titulo"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Pentateuco: Introducción a los cinco primeros libros de la Biblia (Estudios Bíblicos) comparte con La Biblia Latinoamérica Español & English - Letra grande: [edición cartoné] el interés por los textos bíblicos. Joseph Blenkinsopp ofrece un estudio centrado en el Pentateuco, mientras que la edición de Bernardo Hurault presenta el texto de la Biblia para su lectura directa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410632752"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bfc03d621c32c575",
-  "origen": "meta-web"
+  "fuente_hash": "88e8bedd685d7c47",
+  "origen": "copilot-web"
 }

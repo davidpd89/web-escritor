@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El pensamiento crítico y las cuestiones políticas son el centro de ¡Libérate del rebaño!: Libro de pensamiento crítico para todas las edades, de Marc Gascón. Sus 56 páginas y su planteamiento para todas las edades permiten acercarse a estas cuestiones sin afrontar un tratado extenso. No responde a quien busca una novela con personajes y una trama de ficción.",
+      "texto": "Marc Gascón presenta ¡Libérate del rebaño!: Libro de pensamiento crítico para todas las edades. El pensamiento crítico y la imagen del rebaño marcan su propuesta para lectores jóvenes y de otras edades.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 56 páginas de ¡Libérate del rebaño!: Libro de pensamiento crítico para todas las edades están disponibles en tapa dura y Kindle. La tapa dura permite conservar el volumen físico y consultarlo en papel; Kindle ofrece la misma extensión en formato digital, sin necesidad de transportar el libro.",
+      "texto": "56 páginas tiene el volumen de Zahorí Books en tapa dura. También consta en Kindle, de modo que se elige entre ese impreso breve y la versión Kindle.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Psicopolítica (2ª Edición): Neoliberalismo Y Nuevas Tecnicas De Poder (fuera de colección), de Byung-Chul Han, comparte el interés por el poder y el pensamiento. Su título nombra el neoliberalismo, mientras Marc Gascón nombra liberarse del rebaño y el pensamiento crítico para todas las edades.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425447617"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b468d636ac5045a7",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

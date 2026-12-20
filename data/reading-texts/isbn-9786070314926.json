@@ -1,29 +1,46 @@
 {
   "id": "isbn-9786070314926",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la relación entre los sistemas capitalistas y las políticas de bienestar en América Latina. Su temática económica y social encaja menos con quienes buscan consejos prácticos sobre finanzas personales o gestión empresarial.",
+      "texto": "Regímenes de bienestar y capitalismos en América Latina. Tomo I, de Carlos Barba Solano, se centra en las relaciones entre sistemas de bienestar y modelos capitalistas latinoamericanos. El título lo identifica como el tomo I, por lo que permite reconocer el inicio de una obra organizada en volúmenes. Interesa a lectores que estudian economía política y políticas de bienestar en América Latina.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 288 páginas en castellano. Su extensión permite abordar la temática económica en un volumen manejable, adecuado para alternar la lectura con anotaciones y consultas posteriores.",
+      "texto": "Regímenes de bienestar y capitalismos en América Latina. Tomo I tiene 288 páginas en tapa blanda. Siglo XXI Ediciones publica esta edición en castellano, fechada el 2026-09-01. El volumen de Carlos Barba Solano lleva el ISBN 9786070314926.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
         "idioma",
-        "categorias"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Regímenes de bienestar y capitalismos en América Latina. Tomo II, de Carlos Barba Solano, comparte con Regímenes de bienestar y capitalismos en América Latina. Tomo I el estudio de los sistemas de bienestar y capitalismo latinoamericanos. La diferencia está en su posición dentro de la obra: el título del primero identifica el tomo II y el segundo corresponde al tomo I. Este último contiene 288 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786070314988"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c287d164d22c5f1d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "53576d1fee7f75da",
+  "origen": "copilot-web"
 }

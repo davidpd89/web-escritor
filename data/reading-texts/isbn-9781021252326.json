@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Cristiada... encaja con lectores adultos que buscan poesía de temática religiosa y prefieren una obra extensa. Sus 450 páginas y su vinculación con la espiritualidad la alejan de las lecturas breves y de quienes buscan narrativa contemporánea sin contenido religioso.",
+      "texto": "La Cristiada..., de Hojeda, pertenece a la poesía vinculada con la religión y la espiritualidad. Esta combinación sitúa la obra en el ámbito de la creación poética religiosa, con una extensión que permite distinguirla de una composición breve.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Cristiada... reúne 450 páginas en una edición de tapa blanda publicada por Legare Street Press. Este formato permite leer y consultar el texto en papel, aunque su extensión supone manejar un volumen considerable. Está editado en castellano.",
+      "texto": "Las 450 páginas de La Cristiada... corresponden a una edición en tapa blanda de Legare Street Press. El volumen está publicado en castellano, lleva el ISBN 9781021252326 y tiene fecha editorial del 18 de julio de 2023.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Christiada, de Diego De Hojeda, es la comparación más directa con La Cristiada..., de Hojeda, por la semejanza de sus títulos y la coincidencia del apellido atribuido a sus autores. Ambas se relacionan con la poesía religiosa, aunque La Cristiada... se presenta en una edición de 450 páginas publicada por Legare Street Press.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9781021283986"
       ]
     }
   ],

@@ -1,31 +1,44 @@
 {
   "id": "isbn-9788418994647",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados en Odesa, ciudad que aparece en el título, en una obra de 180 páginas. Quien busque una guía práctica de viaje con itinerarios encontrará un enfoque narrativo.",
+      "texto": "Odesa aparece en el título de Aleksandra Majdzińska junto a Shalom Bonjour, dentro de la colección Narrativa. Quien se acerca por ese lugar y por una narración breve tiene aquí 180 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Armaenia Editorial fechó el 2025-10-16 esta salida de Aleksandra Majdzińska en tapa blanda. Shalom Bonjour Odesa: 52 (Narrativa) reúne 180 páginas en castellano, con el 52 y Narrativa visibles en el propio título. Quien decide por extensión y encuadernación tiene esos tres datos cerrados: 180 páginas, tapa blanda y Armaenia Editorial.",
+      "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "formatos_disponibles",
         "titulo",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Shalom Bonjour Odesa: 52 (Narrativa), de Aleksandra Majdzińska, se ofrece solo en tapa blanda en la edición de Armaenia Editorial. Sus 180 páginas en castellano forman un volumen ligero para leer fuera de casa o llevar de viaje. Quien prefiera la pantalla no tiene una alternativa entre los formatos disponibles.",
+      "modulo": "lecturas_afines",
+      "texto": "Cartas de Suecia y Finlandia (VIA POSTAL), de Begoña Martín Lara, comparte el desplazamiento geográfico en el título, aunque nombra Suecia y Finlandia frente a Odesa. Crónicas bizantinas, de José María Gil Cruces, se orienta por su título a otro ámbito histórico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412809381",
+        "isbn-9791388134340"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "13f78d8575c2095e",
+  "fuente_hash": "d0fb9ccb50bf1329",
   "origen": "meta-web"
 }

@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de narrativa contemporánea que prefieren textos breves en castellano de Eduardo Cestelos Gonzalez. Prosa en modo menor tiene 96 páginas, por lo que no encaja con quien busca una novela extensa o un libro de género fantástico.",
+      "texto": "Eduardo Cestelos Gonzalez concentra en Prosa en modo menor 96 páginas publicadas por Bubok Publishing el 2026-11-01. Conveniente para quien busque narrativa contemporánea breve en castellano sin desarrollos kilométricos.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 96 páginas de Bubok Publishing se llevan fácil y sirven para anotaciones. En Kindle, ese mismo texto de 96 páginas queda completo en el móvil para lecturas intermitentes.",
+      "texto": "Bubok Publishing ofrece Prosa en modo menor en Tapa blanda con 96 páginas y también en Kindle. La edición en papel mantiene la paginación declarada, mientras que el formato Kindle prescinde de la encuadernación.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Amy Foster: 22 (Serie menor), de Joseph Conrad, comparte una extensión contenida y el peso del tono narrativo. A diferencia de El paisaje es un grito: 107, de Eduardo Martín Ruiz Sosa, se queda en 96 páginas bajo el sello de Bubok Publishing.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "numero_paginas",
         "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410171756",
+        "isbn-9788418504907"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3488fcb1ab39862b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

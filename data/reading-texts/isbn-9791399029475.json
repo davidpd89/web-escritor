@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Maresía Canta encaja con lectores que buscan poesía en un volumen breve, apto para alternar con otras lecturas. Sus 56 páginas ofrecen una extensión reducida frente a recopilaciones poéticas más amplias y responden a intereses distintos de quienes buscan una historia desarrollada en prosa.",
+      "texto": "Brevedad lírica de 56 páginas define Maresía Canta, poemario en español de Carmen Saiz Alcántara catalogado en Poesía. Encaja con lectores de versos breves que buscan un conjunto recogido de una sola autora en lugar de antologías extensas. Su extensión contenida facilita una lectura seguida de principio a fin.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 56 páginas, una extensión que facilita llevar el libro durante los desplazamientos. El soporte impreso permite marcar versos, anotar impresiones junto al texto y recuperar pasajes concretos durante sucesivas lecturas.",
+      "texto": "Conais Gestión, S.a.l. comercializa este poemario únicamente en tapa blanda, con una extensión de 56 páginas. Su edición figura como Tapa blanda · Conais Gestión, S.a.l. en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se aproxima al registro poético de En sí ni un solo momento: 31 (Premio Nacional de Poesía José Hierro), de Carmen Crespo, mientras Maresía Canta mantiene una extensión contenida en verso. Con 120 poemas para Pablo de Rokha, de Varios autores, el contraste está en el carácter antológico y coral frente a la voz individual de Carmen Saiz Alcántara.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416731114",
+        "isbn-9781312778887"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "df713a2b6fb8e082",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

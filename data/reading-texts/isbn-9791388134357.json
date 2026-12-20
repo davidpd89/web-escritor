@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Narrativa contemporánea que buscan una historia corta con El médico de juguetes de José Vicente Alonso; menos con quien espere fantasía o aventura extensa. La edición de Distrito 93 lo presenta en 150 páginas en castellano.",
+      "texto": "Un médico de juguetes da título a la narrativa contemporánea de José Vicente Alonso publicada por Distrito 93. Sus 150 páginas en castellano y esa figura del título separan el libro de una novela centrada en un médico rural o en un hospital.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
+        "autores",
         "editorial",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, El médico de juguetes ofrece 150 páginas que caben en cualquier mochila y permiten una lectura seguida. La edición de Distrito 93 del 2026-11-01 resulta práctica para llevar y releer sin otro formato disponible.",
+      "texto": "Distrito 93 presenta El médico de juguetes en 150 páginas con encuadernación blanda. Al constar solo ese formato, la narrativa de José Vicente Alonso no tiene alternativa registrada en pantalla ni en audio.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "titulo",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El médico rural comparte la figura del médico, pero lo califica como rural frente a los juguetes de El médico de juguetes. El hilo rojo de la felicidad desplaza el título hacia un hilo y la felicidad, lejos del médico de José Vicente Alonso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419619921",
+        "isbn-9791399337662"
       ]
     }
   ],

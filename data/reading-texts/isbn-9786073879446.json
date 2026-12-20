@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Ignacio Solares y busca Madero, el otro / Madero, the Other dentro de novela histórica. No encaja con quien espere fantasía actual o manual, porque la editorial lo sitúa en narrativa contemporánea y novela histórica.",
+      "texto": "Madero, el otro / Madero, the Other acerca a Ignacio Solares a la novela histórica en 216 páginas. El nombre de Madero marca el centro histórico frente a una ficción sin personaje real en el título.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 216 páginas de Madero, el otro / Madero, the Other resultan cómodas para llevar y leer seguido. Es el formato disponible de Penguin Random House Grupo Editorial para esta edición.",
+      "texto": "Penguin Random House Grupo Editorial presenta Madero, el otro / Madero, the Other solo en tapa blanda. Son 216 páginas en castellano.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Delirium tremens vuelve a Ignacio Solares, pero su título no anuncia un personaje histórico. El paciente inglés / The English Patient, de Michael Ondaatje, desplaza el foco hacia ese paciente nombrado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073865814",
+        "isbn-9786073880053"
       ]
     }
   ],

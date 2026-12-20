@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Narrativa contemporánea que buscan un texto breve de 96 páginas sobre el deseo. No encaja con quien busque una novela larga con trama extensa o literatura infantil, porque su foco es el exceso que nunca se sacia.",
+      "texto": "El deseo insaciable vertebra ¿Se dice así? (Andanzas), una obra breve de 96 páginas firmada por Leila Sucari. Su planteamiento directo resulta cercano para quien busca prosa contemporánea concentrada en torno a la falta y el exceso. Tusquets Editores la publica en castellano el 2026-11-11.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle; la primera mantiene el objeto de 96 páginas de Tusquets Editores para la estantería, la segunda permite llevarlo entero en el móvil y subrayar frases cortas. Para una lectura de una sentada, ambas opciones sirven sin diferencia de contenido.",
+      "texto": "Kindle y tapa blanda figuran entre los formatos disponibles de ¿Se dice así? (Andanzas), con edición impresa de 96 páginas a cargo de Tusquets Editores. La ficha recoge la edición Tapa blanda · Tusquets Editores en castellano, fechada el 2026-11-11.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mal de la risa (Andanzas) coincide con ¿Se dice así? (Andanzas) en el espacio editorial de Tusquets Editores, pero se apoya en una voz centrada en la risa y el malestar. Con Celestino antes del alba (Andanzas) contrasta por su extensión y ambición de ciclo, ya que aquel abre la Pentagonía de Reinaldo Arenas.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411078535",
+        "isbn-9788411077972"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d75e97ef1a1543d2",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

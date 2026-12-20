@@ -1,27 +1,41 @@
 {
   "id": "isbn-9788409959495",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a entrenadores personales y emprendedores interesados en la electroestimulación de cuerpo completo. Su orientación didáctica y profesional lo diferencia de las lecturas destinadas al entretenimiento o al ejercicio físico recreativo.",
+      "texto": "Entrenadores personales y emprendedores son los destinatarios nombrados en Electroestimulación de cuerpo completo: Manual didáctico para entrenadores personales y emprendedores, de Rafa Gil. Es un manual didáctico sobre electroestimulación de cuerpo completo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para estudiar sus 327 páginas, la tapa blanda permite subrayar conceptos y añadir anotaciones durante la formación. Kindle facilita la consulta del manual desde dispositivos móviles en distintos entornos de trabajo.",
+      "texto": "Rafagil.es publica 327 páginas en tapa blanda y también Kindle. Electroestimulación de cuerpo completo: Manual didáctico para entrenadores personales y emprendedores consta en ambas opciones.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatomía funcional basada en la biomecánica para amantes del movimiento trata anatomía y biomecánica, mientras Electroestimulación de cuerpo completo: Manual didáctico para entrenadores personales y emprendedores se centra en la electroestimulación. Mejora del rendimiento deportivo III. Agua, electrolitos, oligoelementos (Monografías de medicina deportiva) aborda agua y electrolitos, otro ángulo del rendimiento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433009364",
+        "isbn-9788418655616"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "75aa92f83c1cc4c7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c3a3549175e58dec",
+  "origen": "meta-web"
 }

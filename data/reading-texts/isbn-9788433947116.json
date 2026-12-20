@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía contemporánea y quiere un libro breve, de 120 páginas, de Alberto Santamaría. No encaja con quien busca una historia continuada o un ensayo sobre otro tema.",
+      "texto": "Ciento veinte páginas de poesía contemporánea convienen a quienes siguen la obra de Alberto Santamaría o buscan lírica contenida. El libro se sostiene en la brevedad y en una dicción depurada.",
       "evidencias": [
+        "titulo",
         "autores",
         "numero_paginas",
         "categorias"
@@ -13,15 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee como objeto físico breve y fácil de transportar, con 120 páginas. En Kindle se lleva en el móvil o en el lector electrónico sin ocupar espacio en la estantería.",
+      "texto": "La Bella Varsovia publica De las cosas pálidas en tapa blanda de 120 páginas y en edición Kindle. La tirada impresa corresponde a la fecha de 2025-09-17 en castellano, mientras que Kindle ofrece su versión electrónica.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "titulo",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una distorsión narrativa, de Alberto Santamaría prolonga la voz del mismo autor, pero se desplaza hacia otro registro dentro de su trayectoria. En comparación con Amarilis, de Natalia Litvinova, este poemario ofrece un contrapunto de autoría y tono dentro de la poesía actual.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387745479",
+        "isbn-9788433946782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7b4cf5268548bd2c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

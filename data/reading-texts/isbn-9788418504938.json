@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dormir fuera de casa: 110, de Paula Hoyos, pertenece a la narrativa contemporánea y tiene 130 páginas. Por su extensión, se ajusta a quien busca una obra de ficción relativamente corta y no quiere comprometerse con una novela de gran volumen. Su clasificación literaria lo aleja de los manuales prácticos y de las lecturas centradas expresamente en la fantasía o el thriller.",
+      "texto": "Dormir fuera de casa: 110, de Paula Hoyos, pertenece a la narrativa contemporánea. El título introduce la experiencia de dormir fuera del hogar como referencia central y lo identifica con el número 110, mientras que su extensión de 130 páginas lo sitúa entre las obras narrativas breves.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,14 +14,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dormir fuera de casa: 110 se presenta en tapa blanda, con una extensión de 130 páginas. La edición de Candaya ofrece una opción física de tamaño textual reducido frente a novelas más extensas, que puede transportarse y conservarse en papel. Es el formato de referencia para leer esta obra de Paula Hoyos.",
+      "texto": "Candaya presenta Dormir fuera de casa: 110 en una edición de tapa blanda y 130 páginas. El volumen está publicado en castellano, lleva el ISBN 9788418504938 y tiene fecha editorial del 2026-07-01.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caer bajo tierra: 106 comparte con Dormir fuera de casa: 110 su pertenencia a una secuencia de títulos numerados y el uso de una acción vinculada al espacio como elemento central del título. Mariana Orantes plantea la imagen de caer bajo tierra, mientras que Paula Hoyos utiliza la experiencia de dormir fuera de casa; sus títulos llevan los números 106 y 110, respectivamente.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418504877"
       ]
     }
   ],

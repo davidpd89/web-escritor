@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para lectores interesados en los problemas del boxeo que firma Hugo Daniel Fernández López en 88 páginas. No encaja con quienes buscan ficción extensa o un tratado voluminoso.",
+      "texto": "Hugo Daniel Fernández López examina El libro negro del boxeo: los 10 problemas de la dulce ciencia en 88 páginas. Los 10 problemas del boxeo estructuran el ensayo, no una crónica de combates.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 88 páginas forman un volumen ligero para consulta rápida o regalo sencillo. En Kindle se lleva entero en el móvil y facilita leer en desplazamientos sin sumar peso.",
+      "texto": "88 páginas en tapa blanda o Kindle contienen El libro negro del boxeo: los 10 problemas de la dulce ciencia, de Hugo Daniel Fernández López. Agencia del Isbn publica el impreso en castellano el 2026-11-09. No aparece tapa dura ni audiolibro para estos 10 problemas.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Del boxeo (Contemporánea | Narrativa), de Joyce Carol Oates, comparte el boxeo como asunto central. Hugo Daniel Fernández López lo ordena en 10 problemas; Joyce Carol Oates aparece en Contemporánea | Narrativa.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466330237"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "397691726a5523b8",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

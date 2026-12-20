@@ -4,29 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que leen aventuras en viñetas y siguen a gatos perdidos. Mason Dickerson firma 196 páginas gráficas, extensión para varias sesiones o para leer acompañado. Quien busque solo texto o una historia sin animales encontrará aquí otro planteamiento.",
+      "texto": "Mason Dickerson continúa Problemas gatunos con este volumen 2, subtitulado ¡Perdidos!. El humor y la aventura con gatos orientan la lectura infantil que ya conoce la primera entrega.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible y resulta ligera para manos infantiles y para la mochila. Sus 196 páginas piden guardarlo sin doblar la cubierta ni apretarlo entre cuadernos. Apoyarlo en mesa ayuda a seguir las viñetas con comodidad.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Problemas gatunos 2: ¡Perdidos!, de Mason Dickerson, ocupa 196 páginas en la edición en castellano de Brufalo en la Cupula. El formato disponible es tapa blanda únicamente, sin tapa dura ni versión digital o en audio para este segundo volumen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con Problemas gatunos por compartir gatos, autor y serie. Problemas gatunos 2: ¡Perdidos! se diferencia porque el título lo identifica como el n.º 2 y anuncia que están perdidos.",
+      "texto": "Problemas gatunos, de Mason Dickerson, es la entrega anterior a Problemas gatunos 2: ¡Perdidos!. Leerla antes sitúa a los gatos protagonistas; este volumen añade la situación de estar perdidos que anuncia su subtítulo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788410264649"
@@ -35,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b69f363b1a9fb58c",
+  "fuente_hash": "a9804de26c01a7b6",
   "origen": "meta-web"
 }

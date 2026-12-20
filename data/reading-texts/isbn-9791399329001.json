@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo interesados en arte y diseño y en política y actualidad. Cuando el cine filmó el futuro: Las películas que anunciaron la era Trump, de Luis Antonio López Belda, propone 175 páginas centradas en cine y lectura en castellano.",
+      "texto": "El cruce entre cine y política define Cuando el cine filmó el futuro: Las películas que anunciaron la era Trump, obra de Luis Antonio López Belda. Resulta más afín a quien busca lectura analítica sobre películas que a quien espera una historia del cine sin clave política.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 175 páginas que se prestan a la consulta y a las notas al margen. La edición de Esplendor en la Quiebra en tapa blanda permite llevarlo a clase o a proyección sin depender de batería.",
+      "texto": "Esplendor en la Quiebra reúne este ensayo en una edición en tapa blanda de 175 páginas en castellano. El catálogo recoge únicamente este formato, publicado el 30 de noviembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Moda y política: Las apariencias del poder: 1078 (Mayor), de Ana Velasco Molpeceres, coincide en examinar la dimensión política de lenguajes culturales, aunque centra el foco en el cine en lugar de la indumentaria. Respecto a P FKN R: Bad Bunny y la música como un acto de resistencia, de Vanessa Díaz, Petra R. Rivera-Rideau, se aleja del análisis musical para centrarse en la pantalla.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410674998",
+        "isbn-9788448045890"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "513cb2d2cbb7f449",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

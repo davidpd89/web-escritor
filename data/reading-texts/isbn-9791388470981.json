@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías y memorias que siguen relatos en primera persona. No encaja con quien busca manual o ficción de género, porque Vivir en la grieta, de Alicia Mist, se incluye en Biografías y memorias y tiene 376 páginas.",
+      "texto": "Quienes buscan relatos biográficos y memorialísticos en castellano encuentran en Vivir en la grieta una obra firmada por Alicia Mist. El catálogo de Editorial Autografía la sitúa en Biografías y memorias, con fecha editorial del 2026-11-03.",
       "evidencias": [
         "titulo",
+        "idioma",
         "autores",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, edición de Editorial Autografía, con 376 páginas para lectura continuada. Ese volumen en papel sostiene bien la lectura larga y el préstamo.",
+      "texto": "Tapa blanda es la encuadernación registrada para Vivir en la grieta, con un total de 376 páginas. La edición corresponde a Editorial Autografía y figura bajo el ISBN 9791388470981.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando solo queda aire: Aprender a morir es aprender a vivir (Crecimiento personal), de Paul Kalanithi, se aproxima a Vivir en la grieta por su registro reflexivo en torno a la experiencia vital, aunque parte de la confrontación explícita con la muerte. Otra referencia cercana es El día que volví a abrir los ojos: La historia de superación de una joven que decide vivir sin límites, de Carla Maronda, enfocada en un testimonio de superación personal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425375286",
+        "isbn-9791387534233"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "917eed46cc6cabef",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

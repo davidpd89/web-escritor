@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Problemas gatunos, de Mason Dickerson, encaja con lectores infantiles y juveniles que buscan aventuras con fantasía en formato de 180 páginas. El registro visual facilita la entrada a quienes se cansan de bloques largos de texto. No convendrá a quien busque un drama adulto o una historia sin componente fantástico.",
+      "texto": "Mason Dickerson abre con Problemas gatunos una serie infantil de cómic con fantasía y aventuras protagonizada por gatos. Quien empieza aquí llega antes de Problemas gatunos 2: ¡Perdidos!, el volumen siguiente que ya anuncia a los protagonistas perdidos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Únicamente se ofrece en tapa blanda de Brufalo en la Cupula, un formato ligero para las 180 páginas de viñetas y fácil de manipular por manos jóvenes. Sin versión digital ni audiolibro, queda fuera de la lectura en el móvil o por audio. Como regalo, cumple mejor para uso cotidiano que para estantería de colección.",
+      "texto": "Brufalo en la Cupula reúne Problemas gatunos en 180 páginas en castellano, con fecha de publicación 2026-04-27. La edición es en tapa blanda y no consta en tapa dura, Kindle o audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Haru - Libro 1: Primavera, de Joe Latham, también abre una serie infantil numerada, pero cambia gatos por la estación que nombra su título. Problemas gatunos se distingue por centrar el conflicto en esos problemas gatunos de Mason Dickerson.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410264793"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8a6fe7cc1d17ced1",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

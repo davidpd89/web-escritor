@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde al interés de lectores de poesía en castellano que prefieren una obra breve en volumen único frente a la narrativa extensa. Editado por Candaya con 270 páginas, se dirige a quienes buscan el sello de Ana Gorría en formato físico.",
+      "texto": "Ana Gorría firma Esperanza de vida: 35, clasificado en poesía por Candaya. El título combina esperanza de vida con el número 35 y ocupa 270 páginas. Es una propuesta poética extensa, fechada el 10 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esperanza de vida: 35 se edita exclusivamente en tapa blanda dentro de los formatos disponibles. Sus 270 páginas mantienen un volumen contenido para lectura pausada en casa o para regalar en edición impresa de Candaya.",
+      "texto": "Candaya presenta Esperanza de vida: 35 en tapa blanda y en castellano. El volumen suma 270 páginas, una extensión considerable para un libro de poesía de Ana Gorría. Su publicación editorial es el 10 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
         "formatos_disponibles",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la noche, de Ugo Foscolo, también se ofrece como título poético breve y centrado en una imagen temporal. Esperanza de vida: 35, de Ana Gorría, se distingue por sus 270 páginas y por el número que acompaña al título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791370332082"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5edf2e7313aaed7d",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

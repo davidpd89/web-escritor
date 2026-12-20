@@ -1,33 +1,46 @@
 {
   "id": "isbn-9789999351614",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para profesionales o estudiantes que necesitan un texto específico sobre inmunoterapia sublingual en niños con asma. Inmunoterapia Sublingual con Extractos Alérgicos de Ácaros Valergen en Niños con Asma Bronquial, de Jaciel Estévez González, tiene 91 páginas en tapa blanda. No encaja con quien busca guía general de asma o lectura para familias sin formación sanitaria.",
+      "texto": "Inmunoterapia Sublingual con Extractos Alérgicos de Ácaros Valergen en Niños con Asma Bronquial delimita tratamiento, extractos Valergen y niños con asma. Jaciel Estévez González lo expone en 91 páginas de ciencia.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa blanda dentro de los formatos disponibles, en la edición de Eliva Press en castellano. Con 91 páginas resulta un volumen ligero para llevar a consulta o guardar en bata y revisar entre pacientes. Al no existir versión Kindle, no permite lectura a una mano en el móvil ni búsqueda de texto rápida.",
+      "texto": "Eliva Press edita Inmunoterapia Sublingual con Extractos Alérgicos de Ácaros Valergen en Niños con Asma Bronquial, de Jaciel Estévez González, en tapa blanda con 91 páginas en castellano. La publicación editorial es 2026-08-14 y la editorial lo incluye en ciencia. No hay Kindle ni tapa dura entre los formatos disponibles para este estudio sobre Valergen y asma infantil.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "edicion",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calidad de Superficie Ocular en Pacientes con Artritis Idiopática Juvenil: Sin Diagnóstico de Ojo Seco, de Oscar Gibrán López Sánchez, comparte el formato de estudio clínico con pacientes definidos. El libro de Jaciel Estévez González se diferencia por centrarse en inmunoterapia sublingual con Valergen y asma bronquial infantil.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789999348874"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9bd4a4acf877907",
+  "fuente_hash": "78a19b79f1e950cc",
   "origen": "meta-web"
 }

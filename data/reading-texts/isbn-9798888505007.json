@@ -1,30 +1,39 @@
 {
   "id": "isbn-9798888505007",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca religión y espiritualidad centrada en la brujería moderna y sigue a Cyndi Brannen en 256 páginas. No encaja con quien quiere recetas de cocina o manuales de otro ámbito, porque el libro se incluye en religión y espiritualidad.",
+      "texto": "Hékate da nombre a una iniciación a su brujería moderna escrita por Cyndi Brannen. El planteamiento es de iniciación y se concentra en esa figura, no en una panorámica general de la brujería.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle. La tapa blanda de Inner Traditions Bear And Company, con 256 páginas, es para subrayar; el Kindle permite llevarlo entero en el móvil y consultar ritos fuera de casa.",
+      "texto": "256 páginas forman la edición en tapa blanda de Inner Traditions Bear And Company. Kindle aparece como segunda vía para Las llaves de Hékate: Iniciación a su brujería moderna.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia de la Brujería: Magia, Alquimia y Adivinación: 30 amplía el foco a magia, alquimia y adivinación. Las llaves de Hékate: Iniciación a su brujería moderna estrecha ese campo a Hékate y a una iniciación en su brujería moderna.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466245371"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "463b62692c654c74",
+  "fuente_hash": "04087e4b07c40b60",
   "origen": "meta-web"
 }

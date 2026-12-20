@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mónica Rojas publica narrativa contemporánea con presencia de relatos y fantasía en 240 páginas. Quien busque una novela de género cerrado o una saga extensa encontrará aquí una propuesta más breve y mixta.",
+      "texto": "Mónica Rojas elige un árbol muerto como imagen titular en A la sombra de un árbol muerto. Quien busca narrativa contemporánea, relatos o fantasía, según la clasificación editorial, tiene aquí esas tres referencias.",
       "evidencias": [
+        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "240 páginas únicamente en tapa blanda hacen que la lectura dependa del ejemplar físico. Ese tamaño resulta manejable para llevarlo en bolso o mochila sin el peso de una novela larga.",
+      "texto": "Adn Editorial Grupo Anaya saca A la sombra de un árbol muerto, de Mónica Rojas, en tapa blanda y en castellano, con 240 páginas. La publicación editorial es del 21 de mayo de 2026 y la clasificación editorial menciona narrativa contemporánea, relatos y fantasía. Esa tapa blanda de Adn Editorial Grupo Anaya es el único formato, sin tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónica de la luz y de la sombra: 51, de Antón García, comparte la sombra como palabra titular. A la sombra de un árbol muerto concreta esa sombra en un árbol muerto y lo firma Mónica Rojas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412889949"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "525d040da51b7b29",
+  "fuente_hash": "2294dc1531cc7e33",
   "origen": "meta-web"
 }

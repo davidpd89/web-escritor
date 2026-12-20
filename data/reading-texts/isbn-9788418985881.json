@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Siete palabras sabias de Enrique Salas Rincón encaja con quien busca Desarrollo personal en formato corto de 60 páginas y lectura en una sentada. No encaja con quien quiere un manual extenso o una novela con trama.",
+      "texto": "Siete palabras sabias, de Enrique Salas Rincón, condensa su propuesta en esas siete palabras del título. Sus 60 páginas en El Club de la Niebla lo dejan como lectura de autoayuda muy breve. Quien quiere ese formato corto, organizado en torno al siete, tiene aquí la referencia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Siete palabras sabias está en Tapa blanda en El Club de la Niebla y tiene 60 páginas. Esa edición cabe en cualquier bolso, se subraya fácil y funciona como lectura breve para regalar.",
+      "texto": "El Club de la Niebla edita a Enrique Salas Rincón en tapa blanda, con 60 páginas. Siete palabras sabias no figura en Kindle ni en audiolibro. La opción recogida es ese impreso breve.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "autores",
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Autoayuda medieval: Cómo reconciliarte con los siete pecados capitales también parte del siete, pero lo liga a los pecados capitales. Siete palabras sabias lo liga, en cambio, a palabras.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387740726"
       ]
     }
   ],

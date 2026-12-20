@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Buscar a Bluey en las páginas encaja con peques curiosos que ya señalan, nombran y aguantan mirar una escena con detalle. Quien prefiera escuchar un cuento sin participar tendrá que mirar y encontrar en cada una de las 32 páginas.",
+      "texto": "Buscar a Bluey es la propuesta que anuncia ¿Dónde está Bluey? dentro de Pequeños curiosos. El libro juguete tiene 32 páginas.",
       "evidencias": [
         "titulo",
         "numero_paginas"
@@ -12,24 +12,25 @@
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Recorrer las 32 páginas buscando a Bluey convierte cada apertura en un reto de observación de Pequeños curiosos. Se puede jugar en pareja, turnándose para señalar dónde está y comprobando después si era ese personaje.",
+      "texto": "Buscar y encontrar a Bluey marca el uso de ¿Dónde está Bluey?, según su subtítulo dentro de Pequeños curiosos. La actividad se reparte en 32 páginas de libro juguete, con Bluey como único objetivo nombrado en el título.",
       "evidencias": [
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "32 páginas en tapa dura de Beascoa resisten búsquedas repetidas sobre la mesa o el suelo. Es el único formato disponible, con tamaño de álbum para mirar escenas con detalle sin doblar las hojas.",
+      "texto": "Beascoa publica ¿Dónde está Bluey? en tapa dura con 32 páginas y sin otra opción entre los formatos disponibles. Es, por tanto, un libro juguete impreso de Pequeños curiosos, sin versión Kindle registrada.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bluey. Libro juguete - ¿Dónde están Bluey y Bingo? (edición en español): Busca y encuentra (Pequeños curiosos) añade a Bingo a la búsqueda. Aquí el objetivo nombrado en el título es solo Bluey.",
+      "texto": "Bluey. Libro juguete - ¿Dónde están Bluey y Bingo?: Busca y encuentra (Pequeños curiosos) repite el busca y encuentra, pero añade a Bingo a la búsqueda. Bluey. Libro juguete - Bluey y sus amigos. Pequeña biblioteca (Pequeñas manitas) cambia el juego por la pequeña biblioteca.",
       "evidencias": [
         "afines_catalogo",
         "titulo"
@@ -37,14 +38,14 @@
       "enlaces": [
         "isbn-9788448870973",
         "isbn-9788448870355",
+        "isbn-9788448870812",
         "isbn-9788448872823",
-        "isbn-9788448867775",
-        "isbn-9788448870812"
+        "isbn-9788448867775"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b231887579bdc652",
+  "fuente_hash": "05f0c2532ff04426",
   "origen": "meta-web"
 }

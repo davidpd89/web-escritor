@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kate Khavari combina novela histórica y misterio y thriller en Flores y funerales: 2 (Crimen y misterio). El título lo identifica como el n.º 2, así que quien busque empezar una serie desde el principio o leer algo infantil debe tenerlo en cuenta.",
+      "texto": "Kate Khavari firma Flores y funerales: 2 (Crimen y misterio), donde el título lo identifica como el n.º 2. Quien siga el orden de lectura encontrará aquí el crimen anunciado junto a flores y funerales, dos motivos que marcan el tono desde la portada.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kate Khavari publica Flores y funerales: 2 (Crimen y misterio) en Editorial Alma, en tapa blanda y con 416 páginas. Al ser un volumen grueso, la encuadernación flexible ayuda a abrirlo y sostenerlo, pero sigue siendo un libro para llevar en bolsa y no en un bolsillo. No aparece una copia en Kindle para aligerar el peso ni un audiolibro para seguir el caso en movimiento.",
+      "texto": "416 páginas en tapa blanda publica Editorial Alma para Flores y funerales: 2 (Crimen y misterio), de Kate Khavari. Es el volumen más extenso entre una lectura breve y una novela larga, y no tiene alternativa en tapa dura o Kindle entre los formatos disponibles. El 2 del título ayuda a no confundirlo con otra entrega de Kate Khavari.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Operación Gladio (Los casos de Juan Urbano 2) (Hispánica), de Benjamín Prado, también muestra un 2 en su título. Flores y funerales: 2 (Crimen y misterio) se anuncia como Crimen y misterio, mientras Benjamín Prado nombra los casos de Juan Urbano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788420407265"
       ]
     }
   ],

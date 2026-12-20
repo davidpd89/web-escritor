@@ -1,26 +1,47 @@
 {
   "id": "isbn-9791388282850",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien gestiona equipos y quiere separar lo que puede automatizar de lo que exige criterio humano. El título de Francesc Xavier Galván París plantea esa tensión entre máquina y persona. Quien busque un manual fiscal o una guía técnica de herramientas se quedará fuera.",
+      "texto": "Francesc Xavier Galván París plantea en LAIdership: Gestiona como una máquina, lidera como un humano un cruce entre gestión técnica y liderazgo humano en Economía y empresa. Con 130 páginas, la obra se centra en el enfoque de dirección que resume su propio subtítulo. El planteamiento se apoya en la tensión entre automatización operativa y conducción de personas.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato cómodo para subrayar y llevar a reuniones. Sus 130 páginas permiten una lectura seguida sin un volumen pesado. Sirve tanto para consultarlo por capítulos como para leerlo de principio a fin.",
+      "texto": "Aliar 2015 Ediciones publica LAIdership: Gestiona como una máquina, lidera como un humano en castellano con 130 páginas. En el catálogo figura únicamente en Tapa blanda, bajo la edición Tapa blanda · Aliar 2015 Ediciones, S.l. No hay alternativa digital ni en audio listada para esta ficha.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "idioma",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Yo, humano: IA, la automatización y la búsqueda para recuperar lo que nos hace únicos (Management), de Tomas Chamorro-Premuzic, LAIdership: Gestiona como una máquina, lidera como un humano comparte el foco en la relación entre inteligencia artificial y factor humano. También dialoga con Lidera: Comparte tu visión. Inspira a otros. Logra lo imposible. (Do Books), de Les McKeown, centrada en la dirección de equipos, aunque esta edición de Francesc Xavier Galván París se delimita a 130 páginas de Aliar 2015 Ediciones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786316845054",
+        "isbn-9788410358379"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ff7438fdb456625",
-  "origen": "meta-web"
+  "fuente_hash": "ca98de2497ea1fa9",
+  "origen": "gemini-web"
 }

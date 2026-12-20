@@ -4,31 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tres procesos de demolición, de Daniel Cid, se sitúa en narrativa contemporánea y suma 151 páginas. Encaja con quien busca en castellano una lectura breve publicada por La Flauta del Artificiero el 2026-11-27. Quien espera una saga larga o un ensayo no lo encontrará aquí.",
+      "texto": "Daniel Cid firma Tres procesos de demolición como una obra breve de 151 páginas dentro de la narrativa contemporánea en castellano. Resulta adecuada para lectores adultos que prefieren piezas concisas y editadas por La Flauta del Artificiero.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 151 páginas de la edición de La Flauta del Artificiero se sostienen como libro corto de fondo de armario. En Kindle, el mismo texto en castellano viaja entero en el móvil para ratos sueltos.",
+      "texto": "Kindle y tapa blanda conviven en la oferta de Tres procesos de demolición, con 151 páginas registradas para la edición impresa de La Flauta del Artificiero. La edición física figura como Tapa blanda · La Flauta del Artificiero, publicada el 27 de noviembre de 2026. Quien busque lectura digital cuenta con Kindle, mientras que la versión en papel concentra el dato de paginación.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
         "editorial",
-        "idioma"
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "«El nervio principal (Narrativas hispánicas)» se acerca a Tres procesos de demolición por su inscripción en la narrativa en español, aunque el catálogo no expone el arco argumental de ninguno de los dos. Frente a «Disuria», de extensión y planteamiento no detallados aquí, el título de Daniel Cid fija un recorrido de 151 páginas. Quien espere comprobar tono o estructura deberá contrastar ambos textos más allá de su presencia conjunta en el catálogo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399183474",
+        "isbn-9788433950932"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "71a7d412377a4b0b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

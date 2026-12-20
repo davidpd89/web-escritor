@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere recorrer la arquitectura desde sus orígenes hasta hoy sin limitarse a un periodo o un estilo. No encaja con quien busca un manual de construcción o una guía de un solo edificio, porque el planteamiento es histórico y panorámico.",
+      "texto": "Denna Jones recorre la historia y el arte y diseño de la disciplina en Arquitectura. Toda la historia. El volumen llega en castellano a través de Blume (naturart) y suma 576 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "idioma",
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para consultar sus 576 páginas en casa o en la biblioteca. Su extensión lo hace más cómodo como libro de consulta que como lectura ligera de bolsillo.",
+      "texto": "Blume ofrece Arquitectura. Toda la historia en tapa blanda con un total de 576 páginas. Es la única opción recogida en el catálogo, asociada al ISBN 9791388023903 y publicada el 2026-10-13.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Baukunst (1795): Goethe y la arquitectura (Monografías), de Juan Calduch Cervera, Alberto Rubio Garrido: Baukunst (1795): Goethe y la arquitectura (Monografías), de Juan Calduch Cervera, Alberto Rubio Garrido., centrado en un episodio y autor concretos, Arquitectura. Toda la historia abarca un panorama general de 576 páginas. Con Moda. Toda la historia, de Marnie Fogg, Valerie Steele: Moda. coincide en el planteamiento panorámico del título, aunque aquí el objeto de estudio es la arquitectura.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388023910",
+        "isbn-9788497179492"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e625085945cb9ad4",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

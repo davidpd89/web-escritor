@@ -4,34 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores jóvenes que buscan aventuras postapocalípticas con dragones y protagonistas adolescentes que desafían las normas de su refugio. No encaja con quien prefiera fantasía medieval clásica ni historias sin escenario de supervivencia urbana.",
+      "texto": "Noah vive tres años después de que los dragones diezmaran Nueva York, con su padre y otros supervivientes. Su encuentro con Asha, una joven dragona, pone en duda la regla de matar o morir. El rumor de humanos que conviven con dragones empuja su decisión.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Nueva York: Ciudad de dragones (LITTLE REX), de Mari Mancusi, combina fantasía, aventuras y ficción juvenil en una Nueva York arrasada tres años atrás. El conflicto enfrenta la supervivencia bajo tierra y la regla de matar o morir frente al vínculo que Noah establece con Asha, una joven dragona, mientras se extiende el rumor de humanos que conviven con esas criaturas.",
+      "texto": "Durante la hibernación de las bestias, los niños buscan provisiones y libros en hogares abandonados y en la biblioteca. El rumor de humanos que conviven con dragones empuja a Noah y Asha a probar si la paz es posible.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Puck, con 320 páginas, resulta manejable para leer en papel o prestar dentro de casa. En Kindle ocupa menos espacio en la mochila y permite retomar la lectura en el móvil o en el lector electrónico en cualquier trayecto.",
+      "texto": "320 páginas en tapa blanda de Puck conviven con la edición Kindle de Nueva York: Ciudad de dragones (LITTLE REX). Mari Mancusi sitúa en ambas la alianza de Noah y Asha tras el apocalipsis draconiano.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Solsticio, de Cristina Alfonso, HOKANE, se presenta ligado a un concurso Manga 2025. Aquí, en cambio, los dragones han devastado Nueva York y Noah debe convencer a su padre de tender un puente con Asha.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467985771"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "540045fac8904f49",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

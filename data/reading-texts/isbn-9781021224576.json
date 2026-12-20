@@ -1,33 +1,40 @@
 {
   "id": "isbn-9781021224576",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La historia sagrada constituye el contenido anunciado de Compendio De La Historia Sagrada..., de Ignacio Calonge Y Pérez. Con 190 páginas, encaja con lectores adultos interesados en contenidos históricos de carácter religioso, pero menos con quienes buscan una obra de historia general desvinculada de la religión.",
+      "texto": "Historia sagrada en forma de compendio firma Ignacio Calonge Y Pérez en Compendio De La Historia Sagrada... Es una síntesis con ese título, diferenciada de un ceremonial de misa y de un catecismo de doctrina. Las 190 páginas fijan un compendio de extensión media.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Compendio De La Historia Sagrada... tiene 190 páginas y está publicado en tapa blanda. Esta edición en castellano de Legare Street Press ofrece una extensión menor que la de otros tratados religiosos extensos, lo que facilita su transporte y su consulta en papel.",
+      "texto": "190 páginas en tapa blanda componen la edición de Legare Street Press. No hay otro formato disponible.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "categorias"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Catecismo Histórico O Compendio De La Historia Sagrada Y De La Doctrina Cristiana ...... une historia sagrada y doctrina cristiana en clave de catecismo. Calonge Y Pérez titula su obra solo como compendio de historia sagrada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021294067"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d873f23bac457f34",
-  "origen": "copilot-web"
+  "fuente_hash": "07ddfc074978f732",
+  "origen": "meta-web"
 }

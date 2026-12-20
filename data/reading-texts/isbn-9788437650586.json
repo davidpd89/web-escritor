@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la estética cinematográfica y las relaciones entre cultura, política y sociedad. Su enfoque teórico y crítico se aleja de quienes buscan una lectura centrada exclusivamente en los aspectos formales del arte.",
+      "texto": "Estudiantes de teoría fílmica y sociología cultural hallan en De la estética como política: Para una rehabilitación del sentido en el cine (Signo e imagen) un examen crítico del elitismo moderno. Noël Burch analiza realizadores como Howard Hawks o King Vidor junto con la música culta y las artes visuales.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Noël Burch analiza las jerarquías culturales que vinculan la complejidad artística con el prestigio social. Cuestiona la independencia del arte respecto a sus implicaciones políticas y éticas, con especial atención al cine, la masculinidad y la consideración de la cultura popular.",
+      "texto": "La relación entre cinefilia, masculinidad y segregación social articula la argumentación de Noël Burch. El ensayo cuestiona la autonomía del arte frente a la cultura popular y propone vincular criterios estéticos, éticos y políticos.",
       "evidencias": [
         "autores",
         "sinopsis_editorial"
@@ -20,16 +21,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 312 páginas y permite subrayar argumentos o señalar pasajes para consultas posteriores. Kindle ofrece herramientas de búsqueda y anotación digital para trabajar con el contenido teórico.",
+      "texto": "Ediciones Cátedra edita 312 páginas en tapa blanda y cuenta con versión Kindle. La edición impresa de 2026-11-05 responde a la colección Signo e imagen, mientras que el archivo digital facilita la lectura en e-reader.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cine y jazz (Signo e imagen), centrado en el diálogo musical y fílmico, este volumen pone el foco en la jerarquía de clases y la crítica cinematográfica. Comparte con Política y estética de los cuerpos.Distribución de lo sensible en la literatura y las artes visuales la tensión política de las formas, aunque acota el análisis al cine.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9781732347472",
+        "isbn-9788437633404"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "99d45304b6e221c7",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

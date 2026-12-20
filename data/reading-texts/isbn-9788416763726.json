@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere acercarse a Jane Austen en cómic, de la mano de Manuela Santoni y en 112 páginas. La edición de La Otra H de 2022 sirve como primera aproximación visual, sin leer una biografía larga. No encaja con quien busca un estudio extenso solo en texto.",
+      "texto": "Jane Austen es el centro de Jane Austen: 0, novela gráfica biográfica de Manuela Santoni publicada por La Otra H el 2022-03-29. Se clasifica como biografías y memorias y como cómic y novela gráfica. Con 112 páginas, ofrece un acercamiento dibujado y breve a Jane Austen.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "categorias",
         "editorial",
         "fecha_publicacion",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, un formato ligero para sus 112 páginas en la edición de La Otra H. Se lleva bien para leerlo de una sentada, prestarlo o regalarlo. Quien prefiera pantalla tendrá que usar el papel.",
+      "texto": "112 páginas en tapa blanda forman la edición de La Otra H de Jane Austen: 0, en castellano. La fecha recogida es 2022-03-29 y la autora es Manuela Santoni. No figura Kindle ni tapa dura para esta novela gráfica biográfica.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "idioma",
+        "fecha_publicacion",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las hermanas bronté: 0, de Manuela Santoni, comparte autora y biografía dibujada de escritoras. Angela Davis: 0, de Mel Zohar, cambia de escritora a una figura política y de otra autora.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788416763641",
+        "isbn-9788416763665"
       ]
     }
   ],

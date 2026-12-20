@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El maestro de esgrima: Comedia en un acto y en prosa, de Juan De La Puerta Vizcaino, encaja con lectores que quieren una comedia corta para leer de una vez o probar en escena. Sus 24 páginas permiten una lectura rápida. No encaja con quien busca una obra larga o una novela.",
+      "texto": "La comedia en un solo acto es la estructura de El maestro de esgrima: Comedia en un acto y en prosa, de Juan De La Puerta Vizcaino. Su planteamiento teatral combina un personaje identificado por su oficio con una forma dramática breve y escrita en prosa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, así que no hay que decidir entre ediciones. Sus 24 páginas forman un texto muy ligero, cómodo para llevar a un ensayo. La tapa blanda resulta suficiente para una pieza en un acto.",
+      "texto": "El maestro de esgrima: Comedia en un acto y en prosa ocupa 24 páginas en la edición de tapa blanda de Legare Street Press. El volumen está publicado en castellano, lleva el ISBN 9781021175625 y tiene fecha editorial del 18 de julio de 2023.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comedia En Prosa, La Posadera Y El Enemigo De Las Mugeres: En Tres Actos..., de Carlo Goldoni y Nadalpau, comparte con El maestro de esgrima: Comedia en un acto y en prosa el género cómico y la escritura en prosa, pero desarrolla tres actos en lugar de uno. La joya perdida: Diálogo dramático en prosa, original, de Josep Casulleras I Tenes, también utiliza la prosa teatral, aunque se identifica como diálogo dramático y no como comedia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021290540",
+        "isbn-9781021184597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "032f87bc592554a1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

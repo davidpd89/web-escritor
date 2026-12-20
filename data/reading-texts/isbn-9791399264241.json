@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro centrado en Mbappé y firmado por Ulises Sánchez-Flor, en una extensión breve de 176 páginas. No encaja con quien prefiera una obra general sobre muchos futbolistas o una lectura de ficción.",
+      "texto": "Mbappé es la figura central de esta obra de Ulises Sánchez-Flor, dedicada a sus batallas dentro del ámbito futbolístico. El título sitúa el contenido en la trayectoria personal y deportiva del protagonista, por lo que responde al interés por conocer su historia más allá de los resultados deportivos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato manejable para sus 176 páginas y para llevarlo fuera de casa. Es la opción indicada si se quiere leer en papel sin el peso de una edición más rígida.",
+      "texto": "Mbappé: Todas sus batallas (DEPORTES - FUTBOL) se presenta en tapa blanda, con 176 páginas en castellano. AL Poste publica este volumen de Ulises Sánchez-Flor, identificado con el ISBN 9791399264241 y fechado el 2026-11-23.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Supercracks del fútbol. Kylian Mbappé comparte con Mbappé: Todas sus batallas (DEPORTES - FUTBOL) el protagonismo del mismo futbolista. Matt y Tom Oldfield presentan su figura dentro de Supercracks del fútbol, mientras Ulises Sánchez-Flor utiliza las batallas de Mbappé como eje de su obra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408317609"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cea6b5f1942834db",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

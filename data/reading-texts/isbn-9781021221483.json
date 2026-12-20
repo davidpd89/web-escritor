@@ -1,27 +1,50 @@
 {
   "id": "isbn-9781021221483",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca variedades de la vid común que vegetan en Andalucía, con índice etimológico y listas de plantas. No encaja con quien busca consejos actuales de cultivo para su viña.",
+      "texto": "Andalucía y sus variedades de la vid común son el objeto de Simón de Rojas Clemente Y Rubio. El índice etimológico y las tres listas de plantas anuncian una lectura botánica especializada en 360 páginas.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Ensayo Sobre Las Variedades De La Vid Común Que Vegetan En Andalucía incluye un índice etimológico. Tres listas de plantas caracterizan varias especies nuevas, según el título completo de Simón de Rojas Clemente Y Rubio.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Legare Street Press, en tapa blanda, tiene 360 páginas. El papel facilita ir del índice etimológico a las tres listas de plantas y comparar variedades de la vid sin perder el sitio. No consta otro formato para llevarlo en el móvil.",
+      "texto": "360 páginas en tapa blanda componen el ensayo de Simón de Rojas Clemente Y Rubio en Legare Street Press. La edición en castellano sobre la vid en Andalucía salió el 2023-07-18.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "autores",
         "editorial",
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ensayo De Una Flora Fanerogámica Gallega Ampliada Con Indicaciones Acerca De Los Usos Médicos De Las Especies Que Se Describen... trata una flora gallega y sus usos médicos. Este ensayo se limita a las variedades de la vid común en Andalucía.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021221469"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10ca5b74298f755d",
+  "fuente_hash": "0ffdf5e3fe4bf5d3",
   "origen": "meta-web"
 }

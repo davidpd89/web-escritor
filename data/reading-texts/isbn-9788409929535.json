@@ -1,26 +1,46 @@
 {
   "id": "isbn-9788409929535",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a personas interesadas en captar clientes y abordar el marketing sin contar con un departamento especializado. Su enfoque empresarial encaja menos con quienes buscan formación sobre fiscalidad, contabilidad u otras áreas ajenas a la captación comercial.",
+      "texto": "Ningún cliente te cae del cielo: Más marketing sin departamento orienta su lectura hacia el marketing y la gestión sin estructura departamental. Gabriel J. Bairo publica este título en castellano dentro de economía y empresa con 224 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "idioma",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición de 224 páginas que puede utilizarse como ejemplar de consulta en el entorno de trabajo. Kindle permite llevar el contenido en dispositivos compatibles y consultarlo durante desplazamientos sin transportar el volumen físico.",
+      "texto": "Kindle acompaña a la edición impresa de Ningún cliente te cae del cielo: Más marketing sin departamento, disponible también en tapa blanda. Zumo Estudio edita el volumen en castellano con 224 páginas.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "formato_edicion",
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "88 prácticas reales y efectivas para ser una empresa cliente céntrica, de Matías Cristi Cisternas comparte el enfoque operativo sobre clientes, pero lo estructura en prácticas numeradas. A fuego lento: La confianza no se comunica, se cocina, de Rodrigo Martinez Revilla pone el acento en la confianza relacional, a diferencia del planteamiento de Gabriel J. Bairo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789566230243",
+        "isbn-9788409954315"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f93670a3f3160487",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1f1cbd69c15fb1fc",
+  "origen": "gemini-web"
 }

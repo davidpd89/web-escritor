@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan misterio en castellano y disfrutan siguiendo una intriga hasta resolverla. No encaja con quien prefiere relatos sin tensión ni con quien busca una lectura infantil o juvenil, porque la obra se presenta dentro del misterio para un lector general.",
+      "texto": "Nuria Viedma Hervás sitúa Bajo el agua en misterio y thriller, con el agua como imagen central del título. Son 304 páginas en castellano publicadas por Platero Editorial. La fecha editorial es 2026-05-12.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "idioma",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción recogida es la tapa blanda de Platero Editorial, publicada el 2026-05-12. Con 304 páginas en castellano, es una edición de extensión media que permite avanzar por capítulos sin cargar con un volumen pesado y que se consulta con facilidad para releer pasajes de la intriga. Quien busque Kindle o audiolibro deberá esperar a otra edición, porque en este catálogo Bajo el agua solo aparece en tapa blanda.",
+      "texto": "Platero Editorial edita Bajo el agua en tapa blanda. Son 304 páginas en castellano, sin otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "idioma",
-        "titulo"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El acantilado de cristal, de Alberto Muriel Pina, también construye su título con un elemento del paisaje. Bajo el agua, de Nuria Viedma Hervás, apunta al agua frente al acantilado de cristal de aquel otro libro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388290718"
       ]
     }
   ],

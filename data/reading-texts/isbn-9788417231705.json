@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a quien busca sentencias de la Grecia antigua reunidas por José Luis Trullo Herrera y Anastasia Vakouftsi en Una lengua parca: (Sentencias en la Grecia antigua). Pertenece a Filosofía y propone lectura fragmentaria, no relato continuo, por lo que no encaja si se espera novela o manual extenso.",
+      "texto": "José Luis Trullo Herrera y Anastasia Vakouftsi reúnen sentencias en la Grecia antigua en Una lengua parca, con Libros del Innombrable. Son 154 páginas de filosofía a partir de sentencias griegas. El subtítulo Sentencias en la Grecia antigua delimita época y forma breve.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda con 154 páginas, un volumen ligero para consulta, anotación y transporte. Al ser el único formato disponible en esta edición, no hay alternativa en digital ni en audio para este título concreto.",
+      "texto": "José Luis Trullo Herrera y Anastasia Vakouftsi publican Una lengua parca: (Sentencias en la Grecia antigua) en Libros del Innombrable solo en tapa blanda. Son 154 páginas en castellano, con fecha 2026-10-15, de sentencias de la Grecia antigua. Kindle no figura entre los formatos de Libros del Innombrable para este título.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sentencias para la vida (Los secretos de Diotima), de Erasmo de Rotterdam, comparte la forma de sentencias. Una lengua parca se limita a sentencias en la Grecia antigua, como marca su subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387789480"
       ]
     }
   ],

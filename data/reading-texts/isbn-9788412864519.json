@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee filosofía sobre técnica, magia y reconstrucción de la realidad, de Federico Campagna. No es ficción fantástica, pese a la palabra magia del título, y suma 332 páginas.",
+      "texto": "Técnica y Magia: La reconstrucción de la realidad: 9 (STALKERS) plantea su asunto desde la oposición entre técnica y magia. Federico Campagna lo desarrolla en 332 páginas de filosofía y ensayo. El número 9 y la serie STALKERS lo sitúan dentro de una colección numerada.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, edición de Enclave de Libros Ediciones, dentro de STALKERS. Con 332 páginas de Federico Campagna sobre técnica, magia y reconstrucción de la realidad, la cubierta flexible ayuda a sostenerlo, anotarlo y abrirlo por partes durante una lectura larga. No consta Kindle ni audiolibro, así que es lectura en papel.",
+      "texto": "STALKERS acoge esta entrega 9 de Federico Campagna en Enclave de Libros Ediciones. Son 332 páginas en tapa blanda, con ISBN 9788412864519 y fecha 2024-09-23. Kindle y audiolibro no constan.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mundo máquina: Tecnologia y pensamiento visual: 10 (Stalkers), de Josep Maria Català Domènech, sigue en Stalkers con el número siguiente al 9. Tecnosofia: Tecnología y humanismo para una ciencia nueva: 43 (Tangentes) aborda tecnología desde otra colección, Tangentes.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412864595",
+        "isbn-9788412864540"
       ]
     }
   ],

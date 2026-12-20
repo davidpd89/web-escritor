@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alexandra Roma abre con este título la Bilogía Algo como nosotros, una propuesta de romance de 504 páginas. Quien prefiera historias cerradas en un solo volumen debe contar con esa continuidad en dos partes.",
+      "texto": "Alexandra Roma inicia Bilogía Algo como nosotros con Tantas veces como respiro: Bilogía Algo como nosotros 1. Son 504 páginas de romance pensadas como primera parte de una bilogía.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "504 páginas pesan menos en Kindle, donde la bilogía se lleva en el móvil sin cargar el tomo. En tapa blanda, en cambio, se marca y se presta como un libro físico de Editorial Planeta.",
+      "texto": "Editorial Planeta edita esas 504 páginas en tapa blanda. También consta en Kindle, sin audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde fuimos nosotros (Bilogía Destino Eterno I) también abre una bilogía, pero la suya es Destino Eterno y no Algo como nosotros. Todo lo que nunca fuimos: 1, de Alice Kellen, marca su inicio con un 1 sin nombrar bilogía en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409932856",
+        "isbn-9788408321187"
       ]
     }
   ],

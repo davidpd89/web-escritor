@@ -1,10 +1,10 @@
 {
   "id": "isbn-9789564078021",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes e investigadores de derecho que empiezan un trabajo y necesitan orientar la investigación jurídica. Quien busque un curso sobre una rama concreta del derecho encontrará aquí un texto de método, no de materia.",
+      "texto": "La investigacion Juridica, de Ricardo Rivero Ortega, se centra en la investigación dentro del ámbito del derecho. Su clasificación como manual de formación la vincula con el estudio académico y profesional de la materia jurídica. El objeto principal es la investigación jurídica como disciplina de trabajo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,35 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para llevar a la biblioteca y consultar mientras se prepara un trabajo. Sus 108 páginas permiten leerlo entero antes de empezar a investigar y volver a cada parte cuando haga falta.",
+      "texto": "Ediciones Olejnik publica La investigacion Juridica en tapa blanda, con presentación Bunko y 108 páginas. La edición en castellano de Ricardo Rivero Ortega lleva el ISBN 9789564078021. El volumen corresponde a la publicación del 11 de junio de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Argumentacion Juridica, de Carlos Parma, comparte con La investigacion Juridica, de Ricardo Rivero Ortega, el interés por métodos de trabajo propios del derecho. La diferencia está en la actividad estudiada: Carlos Parma se centra en la argumentación jurídica, mientras que Ricardo Rivero Ortega aborda la investigación jurídica. Son dos ámbitos relacionados con la elaboración y el análisis de razonamientos jurídicos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789564078014"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "799a5ed105a869cd",
-  "origen": "meta-web"
+  "fuente_hash": "b1c77515911ed780",
+  "origen": "copilot-web"
 }

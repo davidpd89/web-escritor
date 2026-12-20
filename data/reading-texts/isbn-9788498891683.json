@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Drácula en el título marca el centro de La era de Drácula: 127, de Kim Newman, para un lector adulto atraído por esa figura y por una época recreada a su alrededor. Quien prefiera historias sin personajes sobrenaturales o busque realismo cotidiano encontrará aquí el planteamiento contrario.",
+      "texto": "Kim Newman nombra una era y a Drácula en La era de Drácula: 127, editado por Alamut en castellano. El volumen suma 336 páginas en tapa dura. El 127 forma parte del título y distingue esta entrega dentro de su presentación editorial.",
       "evidencias": [
+        "autores",
         "titulo",
-        "autores"
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "336 páginas en tapa dura de Alamut aguantan mejor la relectura y la conservación en estantería que una edición flexible. Es el formato disponible para quien quiere La era de Drácula: 127 como ejemplar duradero o de regalo.",
+      "texto": "Alamut fechó el 2026-01-22 La era de Drácula: 127, ISBN 9788498891683, en castellano. La tirada en tapa dura alcanza 336 páginas. Ni Kindle ni audiolibro constan para Kim Newman en este volumen.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "titulo"
+        "fecha_publicacion",
+        "titulo",
+        "isbn13",
+        "idioma",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casa Negra (El Talismán 2) (Éxitos), de Stephen King y Peter Straub, comparte vecindad de terror. La era de Drácula: 127, de Kim Newman, nombra una era y a Drácula, mientras Stephen King y Peter Straub nombran una casa negra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788401040290"
       ]
     }
   ],

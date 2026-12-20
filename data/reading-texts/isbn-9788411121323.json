@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Star Wars. Estrellas Perdidas nº 02/03 (manga): 2 (Star Wars: Manga), de Claudia Gray, Yusaku Komiyama, en cómic y novela gráfica de ciencia ficción. Su formato en tapa blanda y 208 páginas atrae a quien sigue la saga en manga; no encaja con quien quiere novela sin imágenes ni con quien evita el formato por entregas.",
+      "texto": "Star Wars. Estrellas Perdidas nº 02/03 (manga): 2 (Star Wars: Manga) es el título que lo identifica como el n.º 2, con Claudia Gray y Yusaku Komiyama. Quien sigue Estrellas Perdidas en manga debe leerlo en ese punto de la serie.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Star Wars. Estrellas Perdidas nº 02/03 (manga): 2 (Star Wars: Manga) solo consta en tapa blanda, con 208 páginas editadas por Planeta Cómic. Ese volumen resulta cómodo para lectura visual y colección en estantería, sin alternativa digital listada.",
+      "texto": "Claudia Gray y Yusaku Komiyama firman las 208 páginas en tapa blanda de este manga de Star Wars en Planeta Cómic. La edición en castellano es de 2022-03-23 y es el segundo tomo de Estrellas Perdidas. El formato impreso es la única presentación recogida para seguir la serie.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Star Wars. Estrellas Perdidas nº 03/03 (manga): 3 (Star Wars: Manga) continúa la misma serie con Claudia Gray y Yusaku Komiyama. Star Wars. Rebels nº 01 (manga): 1 (Star Wars: Manga) comparte universo y colección, pero cambia el título central a Rebels.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411121330",
+        "isbn-9788411121941"
       ]
     }
   ],

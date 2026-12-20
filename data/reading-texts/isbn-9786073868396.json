@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las biografías y memorias que abordan experiencias personales desde el ámbito familiar. La referencia a la guerrilla en el título introduce una dimensión política que lo distingue de las lecturas centradas exclusivamente en la intimidad doméstica.",
+      "texto": "Saia Vergara Jaime presenta La hija del guerrillero y la loca / The Guerrilla Fighter's Daughter and the Madwoman dentro de biografías y memorias. La hija de un guerrillero y la loca del título marcan una memoria familiar atravesada por la violencia política.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 248 páginas y permite distribuir la lectura en varias sesiones. El soporte físico facilita señalar pasajes, incorporar anotaciones personales y recuperar fragmentos durante una relectura.",
+      "texto": "Penguin Random House Grupo Editorial edita La hija del guerrillero y la loca / The Guerrilla Fighter's Daughter and the Madwoman en tapa blanda. Son 248 páginas en castellano, sin otro formato registrado.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De todas las flores / Of All the Flowers, de Natalia Lafourcade, comparte el título bilingüe con barra. La hija del guerrillero y la loca / The Guerrilla Fighter's Daughter and the Madwoman se separa por el guerrillero y la loca que nombra Saia Vergara Jaime.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073857741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a2bf8594c5d482ca",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

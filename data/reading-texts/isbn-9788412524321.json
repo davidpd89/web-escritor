@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca en ANIMAL: Barcelona a sangre y pólvora: 1 (LC Ediciones - Lectura Masiva), de Carlos Polo Prieto, una novela de 268 páginas ambientada en Barcelona con trasfondo histórico y político. No es para quien quiere un ensayo técnico, porque la edición la presenta como narrativa contemporánea y novela histórica.",
+      "texto": "Barcelona da título y escenario a ANIMAL: Barcelona a sangre y pólvora: 1 (LC Ediciones - Lectura Masiva), de Carlos Polo Prieto. El título lo identifica como el n.º 1 dentro de LC Ediciones - Lectura Masiva.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo en Tapa blanda en los formatos disponibles. Con 268 páginas, la tapa blanda de Editorial Amarante permite lectura seguida sin peso extra y conserva la maquetación de la colección LC Ediciones - Lectura Masiva.",
+      "texto": "268 páginas en tapa blanda forman el volumen de Editorial Amarante para ANIMAL: Barcelona a sangre y pólvora: 1 (LC Ediciones - Lectura Masiva). El ISBN 9788412524321 identifica esa edición en castellano de Carlos Polo Prieto, publicada el 2022-04-01.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "titulo"
+        "titulo",
+        "isbn13",
+        "idioma",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "M. 1 - El hijo del siglo (Literaturas), de Antonio Scurati, también abre una serie numerada, pero sin Barcelona en el título. Demasiado lejos (Hispánica), de Eduardo Sacheri, comparte colección Hispánica con otros títulos afines y no la de LC Ediciones - Lectura Masiva.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420439792",
+        "isbn-9788420437941"
       ]
     }
   ],

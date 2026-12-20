@@ -1,27 +1,42 @@
 {
   "id": "isbn-9788418299551",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la obra de Carlos Franco y en el arte, a través del texto de Liliana Ang. No encaja con quien busque una novela o un manual práctico, porque el libro se sitúa en arte y diseño.",
+      "texto": "Liliana Ang firma Carlos Franco: Por el lomo de un paisaje con patas, volumen de arte y diseño de 124 páginas. Madrid Destino Cultura Turismo y Negocio lo publica centrado en Carlos Franco.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato ligero para sus 124 páginas y para consultarlo con calma o llevarlo a una exposición. Su extensión breve lo hace cómodo para una primera aproximación al artista sin un volumen de gran formato.",
+      "texto": "El volumen sobre Carlos Franco suma 124 páginas con encuadernación en tapa blanda. Kindle y audiolibro quedan fuera de los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juana González. Indómita pintural, de Fernanco Castro Flórez, también pone nombre propio de artista en el título. Carlos Franco: Por el lomo de un paisaje con patas añade el subtítulo del paisaje con patas y lo firma Liliana Ang.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418299575"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa56e00fcff2e530",
+  "fuente_hash": "6e9190bfae325357",
   "origen": "meta-web"
 }

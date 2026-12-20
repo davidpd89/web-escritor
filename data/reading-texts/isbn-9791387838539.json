@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hermandad: 142 (Narrativa), de Antonio Marqués Moreno, se sitúa entre el misterio y la narrativa juvenil. Sus 160 páginas encajan con quien busca una novela de intriga de extensión contenida, pero no con lectores que prefieren grandes sagas de fantasía o relatos realistas alejados del suspense.",
+      "texto": "Antonio Marqués Moreno publica misterio en 160 páginas, como Hermandad: 142 (Narrativa). Quien busca una novela de misterio breve, frente a thrillers extensos, puede situarla por esa extensión.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hermandad: 142 (Narrativa) presenta 160 páginas en tapa blanda, en una edición de Editorial Loto Azul. Su extensión permite llevar el libro en desplazamientos y distribuir la lectura en sesiones relativamente cortas, sin cargar con un volumen de varios cientos de páginas.",
+      "texto": "Editorial Loto Azul edita 160 páginas en tapa blanda, sin otros formatos consignados. Hermandad: 142 (Narrativa) queda solo en esa edición impresa.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La cruz de san Isidoro, de Luis Ángel de Pablo, y La mirada indiscreta, de Ángel Burgas, aparecen como afines de misterio. Hermandad: 142 (Narrativa) se distingue por el título colectivo y por la firma de Antonio Marqués Moreno.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387868130",
+        "isbn-9788410860094"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a288341de78e1b30",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El abismo del placer se dirige a lectores interesados en la narrativa romántica y las relaciones sentimentales. Por su adscripción al romance, responde menos a quienes buscan una lectura centrada en la investigación criminal o la aventura.",
+      "texto": "Placer y abismo dan título a la novela de Jonathan Turrientes Roldán en Avant Editorial. Quien lee romance en formato de novela extensa tiene aquí 368 páginas con ese eje en el título.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 368 páginas en castellano. Su extensión permite distribuir la lectura en varias sesiones y el formato flexible facilita llevar el ejemplar fuera de casa.",
+      "texto": "El abismo del placer, de Jonathan Turrientes Roldán, llega a 368 páginas en tapa blanda de Avant Editorial. Es una novela extensa en castellano, fechada el 2026-10-31, y se compra en ese impreso: no hay tapa dura, Kindle ni audiolibro entre las opciones.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Boda para ocho, de Manuel Rodríguez Barba, anuncia una boda con ocho implicados en el título. El abismo del placer, de Jonathan Turrientes Roldán, anuncia en cambio el placer llevado al abismo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388206986"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "243fb816bc8f9582",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

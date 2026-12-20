@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El alma de las especias está dirigido a adultos interesados en los ingredientes culinarios, su procedencia y sus usos tradicionales. Su contenido abarca cuarenta plantas y especias desde perspectivas gastronómicas, históricas y culturales, por lo que responde a intereses distintos de quienes buscan exclusivamente un recetario.",
+      "texto": "Cuarenta plantas y especias escoge Jessica Ramos en El alma de las especias. Relata orígenes, leyendas y usos para cocinar y cuidarnos.",
       "evidencias": [
-        "titulo",
-        "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda con solapas contiene 448 páginas y permite conservar el libro como volumen de consulta sobre plantas y especias. En Kindle resulta posible consultar sus contenidos desde el móvil mientras se cocina o se compran ingredientes, sin necesidad de transportar la edición impresa.",
+      "texto": "448 páginas en tapa blanda con solapas forman El alma de las especias en Aguilar. Jessica Ramos también figura en Kindle entre los formatos disponibles en castellano.",
       "evidencias": [
-        "edicion",
         "numero_paginas",
+        "edicion",
+        "titulo",
+        "editorial",
+        "autores",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "HIERBAS. Atlas gastronómico de las plantas silvestres del Mediterráneo: Cómo reconocerlas, recolectarlas y cocinarlas se centra en plantas silvestres del Mediterráneo, frente a las cuarenta plantas y especias de Jessica Ramos. Uno anuncia atlas y el otro orígenes y leyendas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399220315"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f1e69cbee01391ba",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,31 +1,43 @@
 {
   "id": "isbn-9781021292407",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con sacerdotes y lectores adultos interesados en conservar el fruto de los Ejercicios De San Ignacio, según anuncia el título. No encaja con quien busca una introducción general a la espiritualidad.",
+      "texto": "Un sacerdote que acaba de hacer los ejercicios de San Ignacio es el destinatario nombrado por Antoni Maria Claret. El objetivo declarado es conservar el fuego encendido en su corazón, en solo 68 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 68 páginas en Tapa blanda, estos avisos a un sacerdote forman un volumen corto para llevar en una carpeta o dejar junto a los materiales de los ejercicios. Se relee entero en poco tiempo y también sirve para repasar un aviso concreto antes de empezar el día. Su brevedad es parte de su uso: acompañar, no sustituir a un tratado extenso.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Conservar el fuego que el divino espíritu haya encendido en su corazón articula estos avisos. El enfoque es posterior a los ejercicios de San Ignacio, no una exposición general sobre llegar al cielo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara bien con Ejercicios Espirituales De San Ignacio..., del mismo autor, Antoni Maria Claret. Este se diferencia porque se dirige a un sacerdote que acaba de hacer los ejercicios.",
+      "modulo": "que_formato_elegir",
+      "texto": "Avisos a un sacerdote tras los ejercicios de San Ignacio ocupan 68 páginas en tapa blanda. Legare Street Press publicó esta edición en castellano el 2023-07-18, con Antoni Maria Claret como autor. No consta Kindle entre los formatos disponibles.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ejercicios Espirituales De San Ignacio... trata los ejercicios mismos, mientras estos avisos se dirigen a después de hacerlos. Ambos son de Antoni Maria Claret, pero el momento del sacerdote lector cambia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9781021172075"
@@ -34,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07c50f77ec0e65fe",
+  "fuente_hash": "fa6d538bd4d4fb35",
   "origen": "meta-web"
 }

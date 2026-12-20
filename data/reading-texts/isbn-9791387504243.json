@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de oro, de Séneca, encaja con lectores adultos que buscan un texto breve de Séneca para leer por partes y volver a pasajes concretos sin afrontar un volumen extenso. Sus 102 páginas lo sitúan lejos de una novela larga o de un tratado amplio. No encaja con quien espere ficción, trama continuada o una lectura de muchas sesiones.",
+      "texto": "Séneca es el autor de El libro de oro, clasificado en filosofía y publicado por Cypress en castellano. Sus 102 páginas lo sitúan como lectura breve frente a ediciones más extensas del mismo autor. Quien quiera acercarse a Séneca sin afrontar un volumen largo tiene aquí esa medida concreta.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "editorial",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro de oro, de Séneca, solo consta en tapa blanda, y sus 102 páginas lo hacen fácil de llevar en bolso o mochila para lecturas cortas. La cubierta flexible ayuda a abrirlo y releer fragmentos sin rigidez, aunque para conservarlo mucho tiempo exige más cuidado que una tapa dura. Su poco grosor también facilita guardarlo junto a otros libros breves de consulta frecuente.",
+      "texto": "Cypress fecha El libro de oro el 15 de marzo de 2026 y lo presenta en tapa blanda, con 102 páginas en castellano. Es el único formato recogido: no aparecen Kindle ni audiolibro. La elección, por tanto, no es entre soportes, sino si esa edición breve de Séneca encaja por extensión.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "autores",
+        "fecha_publicacion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ideario: Guía elemental para vivir estoicamente, de Séneca, comparte autoría y anuncia de forma explícita vivir estoicamente. De la brevedad de la vida: 233 (Los pequeños libros de la sabiduria), de Séneca, centra el título en la brevedad de la vida.",
+      "texto": "Sobre la ira (Ars Brevis) también lleva la firma de Séneca, pero su título delimita el asunto a la ira y añade Ars Brevis. El libro de oro, de Cypress y 102 páginas, no delimita un tema en el nombre. Compararlos sirve para elegir entre un enfoque temático explícito y una presentación general.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791399285062",
-        "isbn-9788408325659"
+        "isbn-9788410989818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e4bde01827c8b08",
+  "fuente_hash": "5a8d88b33a90e620",
   "origen": "meta-web"
 }

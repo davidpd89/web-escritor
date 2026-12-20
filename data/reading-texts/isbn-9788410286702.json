@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una novela en castellano de Reyes Aguilar. Quien prefiera un género muy marcado, como el terror o la novela histórica, no lo encontrará aquí.",
+      "texto": "Gorriona (Otras narrativas), de Reyes Aguilar, pertenece al ámbito de la narrativa contemporánea. El título se integra en Otras narrativas, una identificación editorial que sitúa la obra dentro de la ficción literaria. Su clasificación corresponde a narrativa contemporánea en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Gorriona, de Reyes Aguilar, se presta a leerla en casa o en trayectos sin preocuparse por una cubierta rígida. Sus 202 páginas, publicadas por Ediciones Alfar en castellano, se leen en sesiones seguidas sin que el volumen resulte incómodo de sostener. Como solo está disponible en ese formato, la decisión pasa por el uso del ejemplar físico, no por comparar con otras ediciones.",
+      "texto": "Gorriona (Otras narrativas) se presenta en tapa blanda y tiene 202 páginas. Ediciones Alfar publica esta edición en castellano de Reyes Aguilar, identificada mediante el ISBN 9788410286702. El volumen lleva la denominación Otras narrativas en su título.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El exclaustrado (Narrativas hispánicas), de Álvaro Pombo, comparte con Gorriona (Otras narrativas) su presentación dentro de una línea editorial de narrativa literaria. El primero aparece identificado como Narrativas hispánicas, mientras que la obra de Reyes Aguilar lleva la denominación Otras narrativas. Ambos títulos pertenecen al ámbito narrativo, aunque sus identificaciones editoriales son diferentes.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788433924247"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0cdb66eeecae898f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en reflexionar sobre el amor y los vínculos afectivos desde la psicología y el desarrollo personal. Su planteamiento de autoayuda se aparta de las expectativas de quienes buscan una historia romántica de ficción o una lectura exclusivamente recreativa.",
+      "texto": "Mario Guerra plantea en Esto no es amor / This Is Not Love un texto bilingüe en el título que cruza Desarrollo personal y Psicología. Penguin Random House Grupo Editorial lo publicó en castellano el 2026-10-20 para lectores interesados en esos marcos temáticos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 328 páginas en castellano y permite trabajar sobre el texto mediante subrayados, anotaciones y marcadores. Su extensión admite una lectura repartida entre distintas sesiones, con la posibilidad de recuperar posteriormente los pasajes relacionados con las cuestiones afectivas que interesen al lector.",
+      "texto": "Penguin Random House Grupo Editorial publica Esto no es amor / This Is Not Love en una única edición de Tapa blanda con 328 páginas. El registro en castellano aparece fechado el 2026-10-20 y no figura en Kindle ni en audiolibro. El ejemplar queda identificado con el ISBN 9786073874441.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "titulo"
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Amar sin perdernos / Loving Without Losing Ourselves, de Nilda Chiaraviglio, este libro se acerca a los vínculos afectivos desde un enfoque psicológico, aunque conserva el título dual con inglés. Frente a Educación emocional en 20 lecciones / Emotional Education in 20 Lessons, de Efraín Bartolomé, no se apoya en una estructura declarada de lecciones.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073870375",
+        "isbn-9786073872584"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "99de8a5905e083a5",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

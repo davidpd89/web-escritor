@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que prefieren fantasía en un libro breve de 92 páginas. No encaja con quien busque una novela larga o una lectura para adultos.",
+      "texto": "Ese extraño angelito corresponde a lectores infantiles interesados en historias de fantasía y aventuras. Jimmy Huston presenta una obra cuyo título identifica a un angelito caracterizado como extraño. La combinación de ese personaje anunciado y su clasificación fantástica sitúa la lectura en el ámbito de la ficción infantil.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ese extraño angelito, de Jimmy Huston, se ofrece en tapa blanda con Cosworth Publishing. Con 92 páginas, es ligero para la mochila y fácil de llevar para leer fuera de casa. La cubierta flexible ocupa poco, aunque protege menos si lo usan varios niños.",
+      "texto": "Ese extraño angelito tiene 92 páginas en tapa blanda. Cosworth Publishing publicó esta edición de Jimmy Huston en castellano en febrero de 2025, con ISBN 9781965153383. El volumen presenta la historia infantil en esa encuadernación.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Maga Blue 1. Descubre la Magia comparte con Ese extraño angelito la presencia de elementos mágicos o fantásticos en una lectura infantil. Mireia Aleu presenta una figura identificada como maga y una referencia expresa a la magia, mientras que Jimmy Huston utiliza la figura de un angelito extraño. La diferencia está en el tipo de personaje anunciado por cada título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388217234"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "275025eb65560c3a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

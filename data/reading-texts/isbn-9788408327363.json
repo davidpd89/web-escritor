@@ -4,40 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Qué vino con este pato? Edición especial con cantos tintados se dirige a lectores interesados en la relación entre gastronomía, vino y fundamentos del maridaje. Su enfoque teórico y científico lo diferencia de los recetarios centrados en preparar platos cotidianos.",
+      "texto": "Ferran Centelles, sumiller entre 2000 y 2011, aborda el maridaje en ¿Qué vino con este pato? Quien elige vino para un plato concreto encuentra aquí ciencia y teorías aplicadas a esa decisión.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de ¿Qué vino con este pato? Edición especial con cantos tintados incorpora cantos tintados y una encuadernación de tapa dura con sobrecubierta. Publicada por Planeta Gastro, contiene 320 páginas en castellano y combina una presentación especial con el estudio del maridaje desarrollado por Ferran Centelles.",
+      "texto": "Cantos tintados y tapa dura con sobrecubierta definen la edición especial de Planeta Gastro. Son 320 páginas de Ferran Centelles sobre maridaje, presentadas como objeto distinto de la tapa blanda corriente.",
       "evidencias": [
         "titulo",
         "edicion",
         "editorial",
         "numero_paginas",
-        "idioma",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible de ¿Qué vino con este pato? Edición especial con cantos tintados, con 320 páginas y sobrecubierta. Los cantos tintados añaden un rasgo visual a esta edición física, que puede conservarse como libro de consulta sobre teorías del maridaje o entregarse como regalo.",
+      "texto": "Planeta Gastro da a elegir entre tapa dura, tapa blanda y Kindle para ¿Qué vino con este pato? La tapa dura descrita suma sobrecubierta y cantos tintados en 320 páginas de Ferran Centelles.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "edicion",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comprender el vino. Edición especial con cantos tintados, de Pedro Ballesteros Torres, se centra en conocer los principales vinos españoles. ¿Qué vino con este pato? se diferencia al aplicar el vino al maridaje con comida.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408327356"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "44c6859babeb9988",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d68ed3cba9ace0e8",
+  "origen": "meta-web"
 }

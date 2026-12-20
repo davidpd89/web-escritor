@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en los relatos de aventuras y los mundos mágicos. Sus 128 páginas permiten plantear una lectura autónoma repartida en varias sesiones, frente a los cuentos muy breves o las historias infantiles de carácter realista.",
+      "texto": "Un mar de colores sitúa esta entrega de Ana Punset dentro de Universo Unicornia, con el título identificado como el n.º 16. Sus 128 páginas y la purpurina en la cubierta la orientan a lectores infantiles de fantasía y aventuras.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda combina una extensión de 128 páginas con una cubierta decorada con purpurina. El acabado exterior añade un componente ornamental al ejemplar físico, mientras que su extensión facilita el manejo durante la lectura infantil y el transporte habitual.",
+      "texto": "Montena publica Unicornia 16 - Un mar de colores: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) en tapa blanda. Son 128 páginas en castellano, con esa cubierta con purpurina como rasgo de la edición.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Unicornia 15 - Una cabaña misteriosa: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia), también de Ana Punset, aquí el escenario anunciado es un mar de colores y no una cabaña. Unicornia 17 - Un concierto de estrellas: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) continúa la numeración con otro motivo en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387724290",
+        "isbn-9791387972967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dbc9f569bda8e7f8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

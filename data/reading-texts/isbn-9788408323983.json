@@ -1,30 +1,46 @@
 {
   "id": "isbn-9788408323983",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara un viaje corto y quiere una guía manejable de Menorca de cerca 4 (Guías De cerca Lonely Planet) de Jordi Monner, con 160 páginas. No encaja con quien busca novela, memorias o ensayo, porque es una guía incluida en viajes.",
+      "texto": "Menorca es el destino que cubre Menorca de cerca 4 (Guías De cerca Lonely Planet), de Jordi Monner. La obra pertenece a la colección Guías De cerca Lonely Planet y se orienta a quienes buscan una guía turística centrada específicamente en esta isla.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 160 páginas que caben en mochila y se consultan sobre la marcha. La edición de Geoplaneta en tapa blanda resiste el uso en ruta mejor que un formato grande.",
+      "texto": "Menorca de cerca 4 (Guías De cerca Lonely Planet) se presenta en tapa blanda, con 160 páginas en castellano. Geoplaneta publica esta edición de Jordi Monner, identificada con el ISBN 9788408323983 y fechada el 23 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atenas De cerca 6: Todo lo imprescindible para una escapada: rutas a pie, mapas y los mejores lugares (Guías De cerca Lonely Planet), de Alexis Averbuck, pertenece a la misma colección que Menorca de cerca 4 (Guías De cerca Lonely Planet). Ambas se centran en un destino concreto, pero la primera trata Atenas y anuncia rutas a pie y mapas, mientras que Jordi Monner dedica su guía a Menorca.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408301691"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "432b7f80bd591e88",
-  "origen": "meta-web"
+  "fuente_hash": "04c37cd1915488f2",
+  "origen": "copilot-web"
 }

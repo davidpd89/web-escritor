@@ -4,32 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público de Infantil y juvenil que busca un libro de cartón de 20 páginas de Mathis para manipulación diaria. No encaja con quien espera capítulos largos, porque la edición es tapa dura y de extensión corta.",
+      "texto": "Mathis firma Maravillosa caca dentro de Álbumes ilustrados, clasificado como infantil por Editorial Luis Vives. Libro de cartón y 20 páginas definen una lectura muy breve en castellano. Esa extensión lo separa de álbumes infantiles más largos.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "autores",
-        "formato_edicion",
-        "edicion"
+        "titulo",
+        "categorias",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa como libro de cartón para mirar, nombrar y pasar páginas gruesas con autonomía. Sus 20 páginas de Editorial Luis Vives (edelvives) están pensadas para la manipulación repetida propia del álbum ilustrado.",
+      "texto": "Cartón en las páginas y formato de álbum ilustrado marcan el uso de Maravillosa caca, de Mathis. Editorial Luis Vives lo registra con 20 páginas en castellano. Las ilustraciones propias de Álbumes ilustrados acompañan ese recorrido breve.",
       "evidencias": [
-        "formato_edicion",
-        "numero_paginas",
+        "edicion",
+        "titulo",
+        "autores",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo solo figura en Tapa dura como libro de cartón. Ese formato de Editorial Luis Vives aporta resistencia al uso diario y conserva mejor las ilustraciones que una edición más blanda.",
+      "texto": "Maravillosa caca (Álbumes ilustrados), de Mathis, se registra en tapa dura de Editorial Luis Vives y descrito como libro de cartón de 20 páginas. Kindle y audiolibro no figuran entre los formatos disponibles. La publicación editorial indicada es 2026-10-15.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Busca busca en el bosque (Álbumes ilustrados) comparte colección ilustrada, con búsqueda en el bosque de Caroline Dall'Ava. El koala que pudo (Álbumes ilustrados) pone a un koala como centro, frente a la caca de Mathis.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788414065990",
+        "isbn-9788414066836"
       ]
     }
   ],

@@ -1,41 +1,43 @@
 {
   "id": "isbn-9788412115994",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de arte y diseño interesados en la obra de Xavier Mollà i Revert y en un título en torno a encontrar un trébol. Sus 304 páginas piden hojear con calma y volver a imágenes o pasajes concretos. No encaja con quien busque ficción, un catálogo muy breve o una lectura ligera de transporte.",
+      "texto": "Xavier Mollà i Revert firma La sort de trobar un trèvol dentro del arte y diseño. Sus 304 páginas piden un lector interesado en seguir una obra extensa de este autor, no una consulta breve.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
+        "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es en tapa blanda, más ligera para hojear 304 páginas que una cubierta rígida. Permite llevarlo a una presentación o consultarlo fuera de casa con menos peso. Si se va a abrir a menudo, conviene apoyarlo en mesa para cuidar el lomo.",
+      "texto": "Ed. Xavier Mollà i Revert publica este título en tapa blanda. Son 304 páginas en castellano, con fecha de publicación del 2023-06-16.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con 720 retrats, de Xavier Mollà i Revert, por compartir autor. También está Al bell mig de l'avenc, del mismo autor, mientras que este título gira en torno a encontrar un trébol.",
+      "texto": "Al bell mig de l'avenc comparte autor con La sort de trobar un trèvol, también Xavier Mollà i Revert. Frente a ese título afín, este volumen se distingue por su extensión de 304 páginas.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412678802",
         "isbn-9788412678888"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96fc5849bfeb84bf",
+  "fuente_hash": "62f1cf80cf3f5bfb",
   "origen": "meta-web"
 }

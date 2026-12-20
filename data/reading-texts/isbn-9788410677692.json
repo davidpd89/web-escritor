@@ -4,27 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en La radiactividad en medicina (QUE SABEMOS DE?), de Fernando Herranz, Juan Pellico, una explicación breve de ciencia sobre uso médico de la radiactividad. No encaja con quien espera manual clínico extenso o ficción, porque la editorial la incluye en ciencia y son 136 páginas.",
+      "texto": "Divulgación científica sobre aplicaciones médicas de la radiactividad vertebra el texto de Fernando Herranz y Juan Pellico. Sus 136 páginas, publicadas por Los Libros de la Catarata el 14 de diciembre de 2026, atienden a lectores interesados en ciencia aplicada sin requerir un tratado clínico.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La radiactividad en medicina (QUE SABEMOS DE?) está disponible en tapa blanda y en Kindle. La tapa blanda, con 136 páginas de Los Libros de la Catarata, sirve para subrayar; en Kindle se lleva entero en el móvil y permite buscar términos.",
+      "texto": "Tapa blanda y Kindle conviven en La radiactividad en medicina (QUE SABEMOS DE?). La edición impresa de Los Libros de la Catarata cuenta con 136 páginas en castellano, mientras que Kindle ofrece la vía digital.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "idioma"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "376097db47b84b3e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

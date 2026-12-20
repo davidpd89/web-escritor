@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan de historias cortas con animales y amigos, firmadas por Kevin Manly. Con 34 páginas, se lee en una sesión y no encaja con quien busque una novela infantil larga o un libro de texto.",
+      "texto": "Kevin Manly pone a Lilly Bug y Amigos ante ¡El Gran Revuelo Del Baile Campestre! en un cómic infantil. Fantasía y aventuras enmarcan 34 páginas en castellano. El baile campestre es el acontecimiento nombrado en el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
+        "sinopsis_editorial",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 34 páginas se manejan bien en manos pequeñas y se prestan a la lectura compartida. En Kindle, Lilly Bug y Amigos: ¡El Gran Revuelo Del Baile Campestre! se lleva en el móvil o la tableta para leerlo fuera de casa.",
+      "texto": "Kevin Manly ofrece Lilly Bug y Amigos: ¡El Gran Revuelo Del Baile Campestre! en tapa blanda y en Kindle. La edición impresa tiene 34 páginas en castellano. Entre tapa blanda y Kindle cambia el soporte de esas 34 páginas.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lilly Bug y Amigos: Los Juegos Ala Dorada mantiene a Lilly Bug y Amigos, pero cambia el baile campestre por los Juegos Ala Dorada. Lilly Bug y Amigos: Las Catarinas Rojas Se Vuelven Verdes pone el cambio en las catarinas rojas que se vuelven verdes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798994889619",
+        "isbn-9798993258591"
       ]
     }
   ],

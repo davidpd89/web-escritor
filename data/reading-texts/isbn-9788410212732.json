@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía actual de Helena Bravo Martin y prefiere libros cortos que se leen en pocas sesiones. No encaja con quien espera una novela extensa o un relato largo, porque El exilio de la luciérnaga consta de 122 páginas y la editorial lo incluye en poesía.",
+      "texto": "Helena Bravo Martin titula su poemario El exilio de la luciérnaga, con 122 páginas de poesía. La imagen de la luciérnaga y el exilio ordena la expectativa de lectura desde la cubierta.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El exilio de la luciérnaga ofrece 122 páginas ligeras para subrayar y llevar encima. Es el único formato listado, útil para lectura, regalo y relectura sin peso.",
+      "texto": "122 páginas en tapa blanda forman la edición de El exilio de la luciérnaga publicada por La Consentida Editorial. Helena Bravo Martin aparece como autora de esta versión en castellano, fechada el 2026-09-07. No consta Kindle ni audiolibro junto a ese formato impreso.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al silencio de la noche: Y otros poemas, de Emiliano Martín, nombra expresamente los poemas en el subtítulo, algo que El exilio de la luciérnaga deja en una sola imagen. Apapachar, de Andrea Bravo Camacho, condensa su propuesta en una palabra frente al exilio de Helena Bravo Martin.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781300719113",
+        "isbn-9791388036484"
       ]
     }
   ],

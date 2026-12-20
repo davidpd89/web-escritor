@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Asier Olaizola Bermejo publica (In) esperado como novela de narrativa contemporánea, con 324 páginas. Quien busque un thriller declarado como tal por la editorial debe atender a esa clasificación.",
+      "texto": "(In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, se presenta como novela de narrativa contemporánea dentro de Colección Titania NOVELA. Sus 324 páginas y la grafía (In) esperado sitúan el interés en esa tensión entre lo esperado y lo inesperado que anuncia el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Asier Olaizola Bermejo publica (In) esperado en 324 páginas, solo en tapa blanda de Aliar 2015 Ediciones. Es una novela de extensión media en papel, cómoda para leer en casa, llevarla de viaje sin el peso de un volumen muy grueso y prestarla después.",
+      "texto": "324 páginas en tapa blanda componen (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, publicado por Aliar 2015 Ediciones el 28 de enero de 2026. Esta novela en castellano se registra únicamente en esa edición impresa.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El eco de una noche amarga, de Eduardo Pérez Arribas, anuncia una noche amarga ya en su título. (In) esperado (Colección Titania NOVELA) juega en cambio con lo esperado y lo inesperado en su propia grafía.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399289800"
       ]
     }
   ],

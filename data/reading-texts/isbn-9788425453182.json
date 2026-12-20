@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en Platón y en un ensayo filosófico de Giovanni Reale. Quien busque narrativa, una introducción muy breve o un texto infantil encontrará aquí 376 páginas de otro tipo de lectura.",
+      "texto": "Giovanni Reale examina a Platón desde la búsqueda de la sabiduría secreta. Es una lectura filosófica de 376 páginas para quien quiere profundizar en Platón más allá de una introducción breve.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, así que la elección es leerlo en papel. Sus 376 páginas hacen que esa edición sea la opción para subrayar, consultar y llevar en una bolsa sin cargar una tapa dura.",
+      "texto": "Giovanni Reale ocupa 376 páginas en tapa blanda y en castellano en Herder Editorial. Platón: En búsqueda de la sabiduría secreta (fuera de colección) consta solo en ese formato, sin Kindle ni audiolibro. Es un volumen extenso sobre Platón, marcado como fuera de colección.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antígona: Una interpretación dionisíaca (fuera de colección) comparte el retorno a una figura clásica desde la interpretación. Ricardo Espinoza Lolas se ocupa de Antígona, mientras Giovanni Reale se ocupa de Platón y la sabiduría secreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788425453915"
       ]
     }
   ],

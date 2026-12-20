@@ -4,34 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en preparar platos coreanos y conocer su dimensión cultural y personal. Responde menos a las necesidades de quienes buscan un recetario centrado en otras tradiciones gastronómicas.",
+      "texto": "Corea y los recuerdos ligados a su comida centran Las recetas coreanas de Tebi Kim: Recuerdos con sabor a Corea, de Tebi Kim. Quien busca un recetario coreano con ese componente de memoria encuentra aquí el eje del libro.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "El libro reúne recetas coreanas vinculadas a los recuerdos de Tebi Kim. Sus 136 páginas permiten acercarse a esta tradición culinaria mediante la preparación de platos y su relación con la memoria personal.",
+      "texto": "Recuerdos con sabor a Corea es el subtítulo que acompaña a las recetas coreanas de Tebi Kim. Las 136 páginas reúnen cocina y memoria en un mismo volumen de La Esfera de los Libros.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 136 páginas del recetario en un volumen de encuadernación flexible. El formato físico permite consultar las preparaciones durante la actividad en la cocina sin depender de una pantalla.",
+      "texto": "Las recetas coreanas de Tebi Kim: Recuerdos con sabor a Corea llega el 2026-09-23 en tapa blanda de La Esfera de los Libros. Son 136 páginas en castellano, con Tebi Kim como autora, y esa encuadernación es la única entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cocina con Coqui: Recetas con sabor a Asia comparte el foco asiático, pero su título abarca Asia y no solo Corea. Frente a ese alcance más amplio, Tebi Kim limita el recetario a Corea y añade los recuerdos del subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410396807"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7b4d2418df792333",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

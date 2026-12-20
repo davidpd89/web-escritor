@@ -4,32 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que sienten curiosidad por las obras de arte y con familias interesadas en compartir lecturas sobre pintura. Su enfoque artístico resulta menos adecuado para quienes buscan una narración de aventuras.",
+      "texto": "Henri Matisse y La tristeza del rey sitúan la lectura en el arte para público infantil. Elizabeth Amzallag-Augé firma este título de la colección El arte en juego, pensado para acercarse a un artista concreto.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La lectura puede acompañarse de una conversación sobre la obra artística que protagoniza el título. Una actividad complementaria consiste en pedir al niño que describa los elementos visuales que reconoce y las emociones que le sugieren.",
+      "texto": "El arte en juego marca el planteamiento: Henri Matisse: La tristeza del rey se lee como una entrada breve a esa obra. Sus 32 páginas permiten recorrerlo de una sentada y volver a las imágenes de Henri Matisse.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura ofrece una cubierta rígida para el uso infantil y las consultas repetidas. Con 32 páginas, puede incorporarse a sesiones breves de lectura en familia o de acercamiento al arte.",
+      "texto": "Cinco Tintas lo publica en tapa dura, sin otra opción entre los formatos disponibles. Son 32 páginas en castellano en esa única encuadernación de Henri Matisse: La tristeza del rey (El arte en juego).",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vasily Kandinsky: Cielo azul (El arte en juego) comparte colección y cambia el artista y la obra de referencia, de Henri Matisse a Vasily Kandinsky. Antoni Gaudí - ¡Mira qué artista! también parte de un creador concreto, aunque su título no lo integra en El arte en juego.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419043986",
+        "isbn-9788411583152"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d206f6c89d28624a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

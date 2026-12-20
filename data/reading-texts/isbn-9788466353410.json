@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ferrocarril subterráneo (Best Seller | Ficción), de Colson Whitehead, encaja con quien busca Novela histórica en formato bolsillo. No encaja con quien quiere un manual o una lectura infantil, por tema y extensión.",
+      "texto": "Colson Whitehead firma El ferrocarril subterráneo, clasificado como novela histórica y publicado por Penguin Bolsillo en Best Seller | Ficción. Sus 320 páginas lo sitúan como una novela de extensión media dentro de esa colección.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, El ferrocarril subterráneo (Best Seller | Ficción) es libro de bolsillo de Penguin Bolsillo con 320 páginas, fácil de llevar en mochila y de subrayar. En Kindle, el mismo texto en castellano de la edición de 2022-07-21 se lee entero en el móvil y ocupa menos sitio en desplazamientos.",
+      "texto": "Kindle acompaña a la tapa blanda en El ferrocarril subterráneo (Best Seller | Ficción), de Colson Whitehead. Penguin Bolsillo publicó el impreso el 2022-07-21 como libro de bolsillo de 320 páginas en castellano.",
       "evidencias": [
+        "formatos_disponibles",
         "titulo",
+        "autores",
         "editorial",
+        "fecha_publicacion",
         "edicion",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los chicos de la Nickel (Best Seller | Ficción), de Colson Whitehead, comparte autor y colección con El ferrocarril subterráneo. Cabeza de Vaca (Best Seller | Ficción), de Antonio Pérez Henares, mantiene la colección y cambia de autoría.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466371667",
+        "isbn-9788413142685"
       ]
     }
   ],

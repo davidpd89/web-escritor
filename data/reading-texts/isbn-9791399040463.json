@@ -4,32 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan testimonios directos sobre Gaza y que siguen temas de poder y política. No encaja con quien espera biografía personal al uso o un manual de historia general; el título lo presenta como testimonios de un genocidio en la colección encuentros.",
+      "texto": "Testimonios sobre Gaza reunidos por Gonzalo Delgado y Jose Elías Rodríguez definen a su lector. El libro negro de Gaza se presenta desde voces testimoniales, no desde un parte militar ni una cronología neutra. El número 9 de encuentros ayuda a ubicarlo dentro de esa colección.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la situación en Gaza a partir de testimonios, como señala su título El libro negro de Gaza: Testimonios de un genocidio: 9 (encuentros). Lo hace desde el ensayo y la actualidad política, con autoría de Gonzalo Delgado y Jose Elías Rodríguez, y con edición en castellano de Ediciones del Oriente y del Mediterráneo.",
+      "texto": "Gaza y genocidio se abordan mediante testimonios, como declara el subtítulo de Gonzalo Delgado y Jose Elías Rodríguez. El libro negro de Gaza ocupa el número 9 de encuentros. Esa forma testimonial marca el enfoque frente a un ensayo de tesis o una historia general.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se edita en tapa blanda con 328 páginas, en castellano, de Ediciones del Oriente y del Mediterráneo. La rústica permite avanzar y retroceder entre testimonios de El libro negro de Gaza: Testimonios de un genocidio: 9 (encuentros) sin cargar peso. Para quien necesita marcar páginas y llevarlo encima, resulta más práctico que una hipotética tapa dura.",
+      "texto": "328 páginas en tapa blanda componen la edición fechada el 2026-02-04 dentro de encuentros. Corresponden a los testimonios sobre Gaza reunidos por Gonzalo Delgado y Jose Elías Rodríguez. La lista de formatos se limita a esa tapa blanda, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
         "titulo",
-        "editorial",
-        "idioma"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gaza después de Auschwitz: La rebelión de la conciencia: Memoria y resistencia en tiempos de genocidio: 02 (Causa Abierta), de Jaume Asens, comparte Gaza y genocidio. Este volumen se presenta como testimonios, mientras aquel nombra memoria y resistencia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388442018"
       ]
     }
   ],

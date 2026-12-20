@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791387510657",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de Psicología centrados en familia reconstituida, amor, vínculos y lealtades, con el enfoque de Elena Galatsopoulou Amyrali. No es para quien busque novela o divulgación ajena al ámbito familiar y terapéutico.",
+      "texto": "Las relaciones afectivas dentro de las familias reconstituidas son el centro de Los ecos de la familia reconstituida. Amor, vínculos y lealtades. Elena Galatsopoulou Amyrali aborda una cuestión propia de la psicología familiar: cómo se relacionan el amor, los vínculos y las lealtades cuando se configura una nueva estructura familiar.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,35 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Los ecos de la familia reconstituida. Amor, vínculos y lealtades tiene 180 páginas que se leen en sesiones cortas y permiten subrayar conceptos. Solo disponible en Tapa blanda, pensado para consulta en casa y uso profesional.",
+      "texto": "Los ecos de la familia reconstituida. Amor, vínculos y lealtades se publica en tapa blanda, con 180 páginas en castellano. La edición de Psicología, firmada por Elena Galatsopoulou Amyrali, lleva el ISBN 9791387510657 y tiene fecha de publicación del 19 de octubre de 2026.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diseñar la convivencia en familia: Herramientas de psicología conductual para hogares que cuidan de la infancia, la adolescencia o la vejez: 2 (Sistemas domésticos), de Toño Ramos, comparte con Los ecos de la familia reconstituida. Amor, vínculos y lealtades el interés por las relaciones familiares. El primero plantea herramientas conductuales para organizar la convivencia en hogares con necesidades de cuidado; Elena Galatsopoulou Amyrali centra su obra en el amor, los vínculos y las lealtades de las familias reconstituidas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399249682",
+        "isbn-9791388546006"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5e74c1c5c860b922",
-  "origen": "meta-web"
+  "fuente_hash": "245cc1952adcfecb",
+  "origen": "copilot-web"
 }

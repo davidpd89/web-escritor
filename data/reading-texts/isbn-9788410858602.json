@@ -1,32 +1,36 @@
 {
   "id": "isbn-9788410858602",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o prepara Derecho Administrativo I con el manual de Luis Cosculluela Montaner y necesita un texto de referencia en castellano. No encaja con quien busca una lectura divulgativa o una novela sobre derecho, porque su planteamiento es de manual.",
+      "texto": "Luis Cosculluela Montaner firma Manual de Derecho Administrativo I (Manuales), primer volumen frente a Manual de Derecho Administrativo II (Manuales) del mismo autor. Sus 380 páginas en Aranzadi lo plantean como inicio del estudio del Derecho Administrativo dentro de Manuales.",
       "evidencias": [
-        "titulo",
         "autores",
-        "idioma",
-        "categorias"
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para subrayar y llevar a clase durante el curso. Sus 380 páginas permiten consultarlo por temas sin depender de un dispositivo.",
+      "texto": "380 páginas en tapa blanda forman Manual de Derecho Administrativo I (Manuales), de Luis Cosculluela Montaner, en Aranzadi. Los formatos disponibles se limitan a ese impreso en castellano, sin Kindle ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Manual de Derecho Administrativo II (Manuales), del mismo autor, este volumen se centra en la primera parte de la materia. El segundo continúa el estudio, mientras que este sirve como punto de partida dentro del mismo manual.",
+      "texto": "Manual de Derecho Administrativo II (Manuales), también de Luis Cosculluela Montaner, es su continuación numerada. Manual de Derecho Administrativo I (Manuales) ocupa el lugar I, así que el orden entre ambos viene marcado por el propio título.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410858626"
@@ -35,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37a86085e7e66f2e",
+  "fuente_hash": "71680a374da3334e",
   "origen": "meta-web"
 }

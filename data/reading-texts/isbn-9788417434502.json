@@ -1,41 +1,56 @@
 {
   "id": "isbn-9788417434502",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores atraídos por arte y diseño y por la memoria colectiva; no es la mejor elección para quien busque entretenimiento ligero o manuales introductorios. Reúne trabajos de Orlando Britto Jinorio, José Luis Pérez Pont, Irene Ballester, Juan-Ramón Barbancho Rodríguez y Art al Quadrat en 176 páginas.",
+      "texto": "Memorias colectivas y represiones cotidianas articulan Art al Quadrat. Memorias colectivas/Represiones cotidianas, volumen firmado por Orlando Britto Jinorio, José Luis Pérez Pont, Irene Ballester, Juan-Ramón Barbancho Rodríguez y Art al Quadrat. Resulta adecuado para lectores interesados en el cruce entre práctica artística y memoria histórica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Centro Atlántico de Arte Moderno - Caam edita este volumen de 176 páginas en castellano bajo el eje de las memorias colectivas y las represiones cotidianas. El enfoque reúne las aportaciones de Orlando Britto Jinorio, José Luis Pérez Pont, Irene Ballester, Juan-Ramón Barbancho Rodríguez y Art al Quadrat.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Su único formato es la tapa dura, pensada para resistir consultas repetidas y lucir en estantería o como regalo. Con 176 páginas en castellano, mantiene un tamaño contenido para hojear con calma.",
+      "texto": "Tapa dura de 176 páginas en castellano define la única edición registrada para Art al Quadrat. Memorias colectivas/Represiones cotidianas. Centro Atlántico de Arte Moderno - Caam no contempla alternativas en rústica ni digitales en los datos de la ficha.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se aproxima a JO soc memoria de les rapades por la presencia de Art al Quadrat y el vínculo con la memoria, pero cambia el conjunto de firmas y el desarrollo del título. También se distingue de Arte, memoria y trauma. Aletheia, dar forma al dolor, vol. 1: Sobre procesos, arte y memoria: 367 por su alcance coral más amplio.",
+      "texto": "Respecto a Zak Ové. Virulent Strain/Cepa virulenta, de Orlando Britto Jinorio, Paul Goodwin, Dr. Gus Casely-Hayford, coincide la presencia de Orlando Britto Jinorio, pero aquí el subtítulo remite a memorias colectivas y represiones cotidianas. Con JO soc memoria de les rapades, de Amador Griñó Andrés, Susana Blas, Art al Quadrat comparte el colectivo Art al Quadrat, aunque cambia el marco del título.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788477950790",
-        "isbn-9788424513726"
+        "isbn-9788417434465",
+        "isbn-9788477950790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "297a2d2218cda85b",
+  "fuente_hash": "63e066f4f5d21988",
   "origen": "gemini-web"
 }

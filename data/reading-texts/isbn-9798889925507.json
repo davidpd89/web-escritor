@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Caminos, de Juan Negrón Ocasio, encaja con lectores de poesía que disfrutan de la lectura pausada y de los textos breves. Quien busque una novela con trama continua encontrará aquí otra forma de lectura, repartida en 250 páginas.",
+      "texto": "Caminos, de Juan Negrón Ocasio, se presenta como poesía con una extensión poco habitual en el género: 250 páginas. Ese volumen lo aleja del poemario breve y lo acerca a una recopilación amplia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato adecuado para sus 250 páginas y para releer poemas sueltos. Se puede abrir por cualquier página y retomar la lectura sin perder el hilo.",
+      "texto": "250 páginas en tapa blanda forman Caminos, de Juan Negrón Ocasio, publicado el 30 de junio de 2023. Juan Negrón Ocasio figura también como editorial de esta edición en castellano, única presentación citada.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Campos de Castilla (Letras Hispánicas), de Antonio Machado, sitúa su poesía en Castilla, mientras Caminos no fija un territorio en el título. Adulta funcional, de Gloria Fortún, comparte la poesía contemporánea, pero su título apunta a la vida adulta y no a los caminos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412862287",
+        "isbn-9788437608662"
       ]
     }
   ],

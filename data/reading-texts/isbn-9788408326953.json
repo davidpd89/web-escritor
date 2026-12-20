@@ -4,37 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance que siguen historias de segundas oportunidades, con personajes que cargan con errores y heridas del pasado. No encaja con quien busque una trama sin peso romántico, porque la relación entre Tristan Clayton y Chiara Monroe centra la lectura.",
+      "texto": "Construida alrededor de Tristan Clayton y Chiara Monroe, esta novela de Lina Galán gira sobre la tensión entre venganza y vínculo amoroso. Sus 432 páginas sostienen un drama romántico de cuentas pendientes y regresos que chocan con la búsqueda de un nuevo comienzo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Doble juego, de Lina Galán, es una novela romántica construida sobre la tensión entre ajustar cuentas y enamorarse. La trama sigue a Tristan Clayton en su intento de dejar atrás un pasado que le pesa, y a Chiara Monroe con cicatrices propias que condicionan su presente.",
+      "texto": "Novela romántica centrada en heridas pasadas que reaparecen cuando los protagonistas intentan apartarse de su historia previa. El conflicto combina ajuste de cuentas emocional y atracción mutua a lo largo de 432 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición en rústica sin solapas de Booket reúne las 432 páginas en un volumen manejable para leer en casa o fuera. En Kindle, el texto completo se lleva en el móvil sin cargar con el libro. El audiolibro permite seguir la historia mientras se hace otra actividad, sin tener que pasar páginas.",
+      "texto": "Rústica sin solapas · Booket reúne 432 páginas en castellano y convive con ediciones en Kindle y audiolibro. Quien busque lectura en pantalla o escucha seguida tiene alternativas frente a la encuadernación impresa de bolsillo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el peso del romance contemporáneo con La noche que encendimos Nueva York, de Cristina Prada, pero Doble juego articula la trama desde el choque entre venganza y regreso al pasado. Respecto a Campus Drivers 2. Novio perfecto, de C. S. Quill, deja atrás el marco universitario de serie para centrarse en un ajuste de cuentas personal.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408326144",
+        "isbn-9788408326823"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "72d2b0bbb07687e7",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

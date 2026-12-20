@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para lectura compartida en voz alta con público infantil que disfrute de historias breves y humorísticas sobre identidad. Quien busque una novela larga, un desarrollo argumental complejo o una obra dirigida a adultos encontrará una propuesta muy distinta. Sus 40 páginas y el trabajo de Sergio Ruzzier en Liana Editorial marcan un tono directo y accesible.",
+      "texto": "Sergio Ruzzier plantea en No, dijo Custard la ardilla una lectura breve de 40 páginas pensada para leer en voz alta y centrada en rechazar expectativas ajenas. Las ilustraciones a pluma, tinta y acuarela sostienen el humor y el lenguaje corporal de los personajes.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
+        "categorias",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción registrada es tapa dura, con 40 páginas publicadas por Liana Editorial. Ese acabado resiste mejor el paso de manos pequeñas, la lectura repetida en casa y el regalo. No figura edición en tapa blanda ni versiones digitales o de audio.",
+      "texto": "Tapa dura define la única opción recogida para No, dijo Custard la ardilla, publicada por Liana Editorial el 2026-11-11. Reúne 40 páginas en castellano con trabajo ilustrado de Sergio Ruzzier.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coco y Lilu: ¿Un abrazo?, de Ed Vere comparte con No, dijo Custard la ardilla el formato de álbum ilustrado breve sobre diferencias y trato cotidiano. Boni vs. Mono 9. Boni Bonanza, de Jamie Smart se aparta por su etiqueta explícita desde 7 años y su dinámica de novena entrega.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399090222",
+        "isbn-9788408331131"
       ]
     }
   ],

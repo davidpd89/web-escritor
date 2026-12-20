@@ -1,38 +1,42 @@
 {
   "id": "isbn-9788410544963",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales de Manuales y formación que necesitan repasar microbiología e inmunología desde el caso concreto, del microorganismo a la respuesta inmunitaria. No encaja con quien busca divulgación general o narrativa sobre enfermedades.",
+      "texto": "Quienes estudian microbiología clínica e inmunología pueden identificar este volumen como la Parte II por su título. Su planteamiento mediante casos clínicos interesa a lectores que buscan relacionar la actividad de los microorganismos con la reacción del sistema inmunitario.",
       "evidencias": [
-        "categorias",
-        "titulo"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda y, con 61 páginas, funciona como cuaderno que se abre junto a los apuntes y se lleva en la mochila al laboratorio. Al no existir versión Kindle ni audiolibro, no hay lectura en el móvil ni escucha.",
+      "texto": "Paula Moreno Reverte figura entre los autores de este volumen colectivo de 61 páginas publicado en tapa blanda. Monsalvez2007 S.l. lo publicó en castellano el 17 de septiembre de 2026.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Casos Clínicos de Microbiología e Inmunología, del microorganismo a la respuesta inmunitaria, Parte I, de Andrey Jafeth Álvarez Castillo y otros, es la primera parte del mismo proyecto y comparte estructura de casos; esta Parte II continúa el recorrido. Bioestadística aplicada al laboratorio clínico, de Lourdes González Muñoz y otros, pertenece al mismo equipo autoral pero cambia el foco a herramientas estadísticas, no a casos.",
+      "texto": "Casos Clínicos de Microbiología e Inmunología, del microorganismo a la respuesta inmunitaria, Parte I comparte la organización temática alrededor de situaciones clínicas y se identifica como la primera parte en su título. Efecto de los nuevos fármacos inmunomoduladores en la infección estudia la respuesta inmunitaria desde un ámbito más delimitado: la intervención farmacológica.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410544949",
-        "isbn-9788410544765"
+        "isbn-9788410544765",
+        "isbn-9788410544895"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5cb642b220006e07",
-  "origen": "meta-web"
+  "fuente_hash": "fc7f7db9b99aa407",
+  "origen": "chatgpt-web"
 }

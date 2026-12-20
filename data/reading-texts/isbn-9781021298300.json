@@ -1,28 +1,43 @@
 {
   "id": "isbn-9781021298300",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan ejercicios espirituales de retiro en la tradición de María de Jesús (de Agreda. No encaja con quien busque una novela o un manual de historia, porque el libro se presenta como ejercicios para el retiro.",
+      "texto": "Retiro y ejercicios espirituales definen Exercicios Espirituales De Retiro..., de Sor) María de Jesús (de Agreda. Quien busca esa práctica en un volumen extenso cuenta con 416 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Legare Street Press. Sus 416 páginas acompañan un retiro prolongado, con espacio para leer cada ejercicio con calma y volver a él.",
+      "texto": "416 páginas en tapa blanda trae Exercicios Espirituales De Retiro..., de Sor) María de Jesús (de Agreda, en Legare Street Press. Fecha del 2023-07-18, texto en castellano y ningún otro formato disponible para estos ejercicios de retiro.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cerca de Ejercicios Espirituales De San Ignacio..., la coincidencia está en los ejercicios espirituales y la diferencia en el añadido de retiro frente al nombre de San Ignacio. Cada título marca así una orientación distinta dentro de la misma práctica.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021172075"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef3ff380b729c9af",
+  "fuente_hash": "e51e54d3fce1478b",
   "origen": "meta-web"
 }

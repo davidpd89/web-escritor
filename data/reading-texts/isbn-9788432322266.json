@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo interesados en cómo se construye un outsider, en un texto de 120 páginas de Howard Becker. No encaja con quien busque una novela o una lectura de actualidad sin planteamiento ensayístico.",
+      "texto": "Howard Becker plantea en Como se construye un outsider una pregunta de ensayo: cómo alguien llega a ocupar ese lugar de outsider. Siglo XXI de España Editores lo publica en castellano con fecha de 2027-01-20. Sus 120 páginas lo dejan como una intervención breve y centrada, no como un tratado extenso.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite subrayar y llevar encima un ensayo breve de 120 páginas. El Kindle conviene si se prefiere leer Como se construye un outsider en pantalla y sin cargar el ejemplar.",
+      "texto": "Siglo XXI de España Editores ofrece Como se construye un outsider en tapa blanda y en Kindle. El impreso consta de 120 páginas, mientras que el Kindle es la alternativa digital de la misma obra.",
       "evidencias": [
         "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tiempo de monstruos: Trump y la crisis de la hegemonía estadounidense: 1 (Singular) comparte el terreno del ensayo político, pero centra su título en Trump. Como se construye un outsider, en cambio, pone el foco en la figura del outsider.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432322150"
       ]
     }
   ],

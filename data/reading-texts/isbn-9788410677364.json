@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788410677364",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el comportamiento electoral y la hostilidad dentro de la política española. Su materia se orienta hacia la comprensión de las relaciones políticas, no hacia la ficción ambientada en campañas electorales.",
+      "texto": "Mariano Torcal examina en Votando con odio: Elecciones y hostilidad en España: 1106 (Mayor) la relación entre procesos electorales y polarización en España. Con 288 páginas, se inscribe en Política y actualidad y el título lo identifica como el n.º 1106 de la colección Mayor. Sirve a quien sigue el comportamiento electoral y la tensión política española.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer sus 288 páginas en papel y conservar anotaciones sobre los asuntos políticos tratados. Es un formato que admite tanto la lectura continuada como la consulta posterior de fragmentos concretos.",
+      "texto": "Los Libros de la Catarata publica Votando con odio: Elecciones y hostilidad en España: 1106 (Mayor) en castellano con 288 páginas. Solo figura en Tapa blanda, bajo la edición Tapa blanda · Los Libros de la Catarata. No hay edición Kindle ni audiolibro registrada en este catálogo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
+        "idioma",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Contra la ruptura: Por qué el centro debe volver a liderar España: 178 (Nuevo Ensayo), de Miguel Ángel Quintanilla Navarro, Votando con odio: Elecciones y hostilidad en España: 1106 (Mayor) comparte el marco español, pero se centra en la hostilidad electoral más que en una propuesta de centro. Frente a Contra la España vacía (Hispánica), de Sergio del Molino, cambia el foco territorial hacia la dinámica de las urnas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420460512",
+        "isbn-9788413392615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7f71343da3f7dce",
-  "origen": "chatgpt-web"
+  "fuente_hash": "79c3da4d4ba51e1f",
+  "origen": "gemini-web"
 }

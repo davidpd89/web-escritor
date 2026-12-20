@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos de poesía que prefieren un volumen de 118 páginas de Ania Otaola Allende. Quien busque una historia narrada en capítulos encontrará un libro de poemas, no una novela.",
+      "texto": "Perder la tierra, de Ania Otaola Allende, reúne poesía en 118 páginas de La Consentida Editorial. Frente a un poemario más corto, aquí la tierra del título sostiene un volumen algo más extenso en castellano.",
       "evidencias": [
+        "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Perder la tierra, de Ania Otaola Allende, se edita en tapa blanda de La Consentida Editorial, con 118 páginas. Es un libro de poesía breve y ligero, pensado para leer en papel, volver a poemas concretos y transportar sin dificultad. No consta en formato digital, así que no se puede llevar en el móvil como ebook desde esta edición.",
+      "texto": "Perder la tierra, de Ania Otaola Allende, consta únicamente en tapa blanda de La Consentida Editorial. Son 118 páginas de poesía en castellano, con ISBN 9788410212046 y fecha 2024-03-25. No hay Kindle ni audiolibro para alternar con ese poemario impreso.",
       "evidencias": [
         "titulo",
         "autores",
+        "formatos_disponibles",
         "editorial",
-        "edicion",
         "numero_paginas",
         "categorias",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Batir las alas, de Carolina Calleja Martínez, comparte editorial en el catálogo cercano y cambia la tierra por las alas en el título. Caminar sobre la tierra y otros intentos, de Blanca Ojeda, también nombra la tierra, pero con el verbo caminar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410212039",
+        "isbn-9791399092509"
       ]
     }
   ],

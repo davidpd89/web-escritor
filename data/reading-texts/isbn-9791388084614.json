@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791388084614",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La LEC práctica en fichas: Cuarta Edición: 104, de Federic Adan Domènech, se dirige a quien trabaja con derecho y busca fichas prácticas. Quien busque divulgación general o ficción jurídica encontrará un texto profesional.",
+      "texto": "Federic Adan Domènech presenta La LEC práctica en fichas: Cuarta Edición: 104 en 280 páginas. Las fichas y la cuarta edición indican un uso práctico y actualizado dentro de su serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Federic Adan Domènech organiza La LEC práctica en fichas: Cuarta Edición: 104 en 280 páginas de J.m. Bosch Editor. La tapa blanda se consulta sobre la mesa, con las fichas a la vista y marcadores entre secciones; no consta Kindle para buscar en el móvil.",
+      "texto": "La LEC práctica en fichas: Cuarta Edición: 104, de Federic Adan Domènech, sale con J.m. Bosch Editor en tapa blanda. Son 280 páginas en castellano, fechadas el 14 de abril de 2026, sin Kindle. Las fichas de esta cuarta edición solo figuran en ese impreso.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "formatos_disponibles"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho de contratos: Aproximación teórico-práctica al sistema español vigente (Manual Universitario), de Xabier Basozabal Arrue y Beatriz Gregoraci, comparte enfoque práctico y se centra en contratos. Anónimos y lingüística forense: Manual esencial para la identificación de la autoría, de Mireia Hernández Esteban, cambia hacia la autoría.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388084164",
+        "isbn-9788410856530"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f7c09331a3ed4f4b",
+  "fuente_hash": "98f0ddfef33104b4",
   "origen": "meta-web"
 }

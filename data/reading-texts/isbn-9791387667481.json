@@ -4,19 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Siete países, un secreto y una misión articulan el libro de Juan José Revenga en 304 páginas. Encaja con quien sigue enigmas y conspiraciones; no con quien busca ensayo político sin trama de misterio.",
+      "texto": "Siete países, un secreto y una misión que reescribe la historia resumen la promesa de Juan José Revenga. Operación expolio: Siete países, un secreto y la misión que reescribe la historia (ENIGMAS Y CONSPIRACIONES) apunta a lectores de misterio y aventuras.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "304 páginas se leen en tapa blanda para llevar en bolsa o en Kindle para viajar ligero. La tapa blanda deja el ejemplar físico para subrayar; Kindle concentra la lectura en pantalla.",
+      "texto": "Luciérnaga CAS publica 304 páginas en tapa blanda. Kindle es la otra opción disponible, sin tapa dura ni audiolibro en la lista.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Demonios bajo la cama (SUSPENSE / THRILLER) comparte el terreno del suspense que sugiere su colección. Operación expolio se distingue por la escala que anuncia su subtítulo: siete países y una misión ligada a la historia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410645615"
       ]
     }
   ],

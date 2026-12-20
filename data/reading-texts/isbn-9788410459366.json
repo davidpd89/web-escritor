@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788410459366",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la obra de John Williams y en la música vinculada a los libros de arte y diseño. Resulta menos adecuada para quienes buscan una guía práctica de composición o un repertorio con partituras.",
+      "texto": "John Williams es el asunto de John Williams (Música), de Conrado Xalabarder, dentro de la colección Música. Quien busca un libro centrado en esa figura, en castellano, tiene aquí 272 páginas sin subtítulo adicional.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible en tapa blanda reúne 272 páginas en un formato ligero, cómodo para llevar y consultar en casa. Su encuadernación flexible facilita abrirlo sobre una mesa sin el peso de una cubierta rígida.",
+      "texto": "John Williams (Música) sale en Redbook únicamente en tapa blanda y en castellano. El volumen de Conrado Xalabarder suma 272 páginas, dentro de arte y diseño. No aparece en Kindle, tapa dura ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
+        "idioma",
+        "autores",
         "numero_paginas",
-        "edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El poder del Metal. Una historia muy Heavy (Música), de Miguel de Lys, comparte colección Música, pero abarca un género entero en lugar de una persona. Historia del Jazz - 30 Aniversario Edición Rústica (Música), de Frank Tirro, también recorre un género, el Jazz, frente al foco individual en John Williams.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410459410",
+        "isbn-9788410459298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e21e1069fdf2d780",
-  "origen": "gemini-web"
+  "fuente_hash": "72bb456efdf8f1d1",
+  "origen": "meta-web"
 }

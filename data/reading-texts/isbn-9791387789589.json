@@ -4,25 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en cómo la ciencia da sentido al mundo, con tiempo para un ensayo de 256 páginas. No encaja con quien busque un manual práctico o una lectura infantil, porque la editorial la incluye en ciencia, filosofía y ensayo.",
+      "texto": "Peter Dear pregunta cómo la ciencia da sentido al mundo en La inteligibilidad de la naturaleza: Cómo la ciencia da sentido al mundo (Ciencia y Realidad). Guillermo Escolar Editor lo sitúa entre ciencia, filosofía y ensayo, en 256 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Guillermo Escolar Editor conviene a quien lea La inteligibilidad de la naturaleza: Cómo la ciencia da sentido al mundo (Ciencia y Realidad), de Peter Dear, con lápiz y notas, porque sus 256 páginas invitan a volver atrás y releer pasajes. En Kindle, ese mismo texto en castellano se lleva entero en el móvil para leer en desplazamientos y retomar la lectura donde quedó. Quien estudie el ensayo sacará más partido al papel; quien lea en trayectos cortos tendrá más cómodo el formato digital.",
+      "texto": "256 páginas en tapa blanda cuentan con alternativa en Kindle. Guillermo Escolar Editor no ofrece audiolibro para este título de Ciencia y Realidad.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El corazón de la ciencia: Una filosofía de la investigación científica (Ciencia y realidad), de Jacob Stegenga, comparte colección y pregunta por la ciencia. Peter Dear se centra en la inteligibilidad de la naturaleza; Jacob Stegenga, en la investigación científica.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387789725"
       ]
     }
   ],

@@ -1,28 +1,51 @@
 {
   "id": "isbn-9791388476303",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue la colección Obra musical eme moragues: Vol. LIII + the Big bands V de Eme Moragues y quiere el volumen dedicado a the Big bands V. No es una novela ni un manual general, pertenece a arte y diseño y el título lo identifica como el n.º LIII.",
+      "texto": "Eme Moragues sitúa Obra musical eme moragues: Vol. LIII + the Big bands V dentro de su serie de Big bands. El Séptimo Cielo lo clasifica en Arte y diseño y lo publica en castellano con 101 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial",
+        "categorias",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda dentro de los formatos disponibles. Con 101 páginas resulta ligero para llevar y consultar, y la edición de El Séptimo Cielo lo mantiene en formato manejable.",
+      "texto": "101 páginas en tapa blanda ocupan Obra musical eme moragues: Vol. LIII + the Big bands V en El Séptimo Cielo. Eme Moragues consta solo en ese impreso en castellano, fechado el 2026-10-01 y sin versión digital.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical eme moragues: Vol. LII + the Big bands IV precede en numeración a este Vol. LIII + the Big bands V, ambos de Eme Moragues. Obra musical eme moragues: Vol. LIV + the Big bands VI continúa esa secuencia de Big bands.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388476273",
+        "isbn-9791388476297",
+        "isbn-9791388476310",
+        "isbn-9791388476266",
+        "isbn-9791388476280"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3343bdd8ef30ca0",
+  "fuente_hash": "3b8ab6a59e132fce",
   "origen": "meta-web"
 }

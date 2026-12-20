@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Seis personajes en busca de autor: Comedia a escenificar, de Luigi Pirandello y Felix Azzati, encaja con lectores que quieren leer teatro para representarlo o estudiar cómo funciona una obra en escena. Sus 164 páginas permiten abordarla en pocas sesiones. No encaja con quien busca una novela con narración continuada.",
+      "texto": "Comedia a escenificar es la indicación de Seis personajes en busca de autor: Comedia a escenificar, de Luigi Pirandello y Felix Azzati. Sus 164 páginas se leen como texto teatral, con seis personajes anunciados.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, así que la decisión es sencilla. Sus 164 páginas dan un volumen ligero, cómodo para subrayar y llevar a ensayos o a clase. La tapa blanda se maneja bien como texto de trabajo.",
+      "texto": "Seis personajes en busca de autor: Comedia a escenificar, de Luigi Pirandello y Felix Azzati, suma 164 páginas en tapa blanda. Es la edición en castellano de Legare Street Press del 2023-07-18, sin Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El maestro de esgrima: Comedia en un acto y en prosa, de Juan De La Puerta Vizcaino, también se anuncia como comedia. Luigi Pirandello y Felix Azzati presentan en cambio seis personajes en busca de autor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021175625"
       ]
     }
   ],

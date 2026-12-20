@@ -1,39 +1,43 @@
 {
   "id": "isbn-9788426742827",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a responsables de producto, gestores de proyectos, ingenieros y directivos que participan en iniciativas de inteligencia artificial. Su orientación hacia la coordinación profesional y los objetivos empresariales lo distingue de una introducción divulgativa para lectores interesados únicamente en conocer esta tecnología.",
+      "texto": "Gestores de proyectos, responsables de producto e ingenieros que llevan iniciativas de IA encuentran aquí cómo pasar de pilotos y prototipos a producción. Adrián González Sánchez y Malini Jain Runtasewee tratan planificación, equipos técnicos y no técnicos, riesgos y alineación con objetivos de negocio.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 300 páginas y permite utilizar el libro como material de consulta durante reuniones o sesiones de planificación. El soporte impreso facilita marcar los procedimientos y ejemplos relacionados con cada fase de un proyecto.",
+      "texto": "Marcombo fecha el 2026-11-05 esta guía de Adrián González Sánchez y Malini Jain Runtasewee, en castellano y tapa blanda. Sus 300 páginas quedan como única presentación, porque Kindle y audiolibro no figuran entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gestión de proyectos de inteligencia artificial comparte autoría con Inteligencia artificial generativa en Microsoft Azure a través de Adrián González Sánchez. Mientras este último título se centra en una tecnología y una plataforma concretas, el primero aborda la planificación empresarial de proyectos que incorporan inteligencia artificial tradicional o generativa.",
+      "texto": "Dirección de proyectos: Integrando modelos ágiles e inteligencia artificial (Libros profesionales de empresa) comparte el cruce entre gestión e IA, pero pone el acento en modelos ágiles. Gestión de proyectos de inteligencia artificial se centra en experimentación, cambios de requisitos y despliegue en producción, también con IA generativa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788426742841"
+        "isbn-9788411922364"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a2f7cfc624f76fa",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f5db6d9bb3580257",
+  "origen": "meta-web"
 }

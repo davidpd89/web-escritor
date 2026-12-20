@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con alumnado de Grade 3 que usa Eureka Math en castellano y necesita el libro de los Modules 6 & 7. Sus 226 páginas se trabajan en la parte final del curso. Quien busque un libro de lectura libre encontrará otro tipo de obra.",
+      "texto": "Grade 3 y los Modules 6 & 7 sitúan este cuaderno de Great Minds en la parte final de ese curso de Eureka Math. La versión en castellano sirve para seguir esa secuencia concreta, identificada en el título como Book #4.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para sus 226 páginas y para el trabajo escolar. La edición de Great Minds en castellano está pensada para el uso en clase. Al ser el único formato, la elección es esa edición en papel.",
+      "texto": "226 páginas en tapa blanda forman el Book #4 de Great Minds, publicado el 15 de marzo de 2021. Los Modules 6 & 7 van juntos en ese volumen, sin edición alternativa entre los formatos recogidos. El ISBN 9781683862116 identifica esta versión en castellano de Grade 3.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Spanish - Eureka Math - Grade 3 Student Edition Book #3 (Modules 4 & 5) precede a este Book #4 dentro de Grade 3. Ambos pertenecen a la misma serie en castellano, pero aquel cubre los Modules 4 & 5 y este pasa a los Modules 6 & 7.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781683862109"
       ]
     }
   ],

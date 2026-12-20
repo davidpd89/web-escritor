@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que siguen temas de derecho, economía y ensayo y quieren un texto breve de Ahoztar Zelaieta Zamakona, de 160 páginas. El título sitúa el asunto en Zaldibar y lo presenta como zona cero, un enfoque concreto y no una visión general. No encaja con quien busque ficción, evasión o una lectura infantil.",
+      "texto": "Zaldibar. Zona cero (ORREAGA) nombra Zaldibar como zona cero en la colección ORREAGA. Ahoztar Zelaieta Zamakona lo desarrolla en 160 páginas.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Txalaparta lo publica en tapa blanda, con 160 páginas fáciles de subrayar, doblar por las esquinas y llevar a una reunión o en transporte. Es un formato de trabajo más que de coleccionismo. Solo consta esta edición en papel, sin lectura en pantalla.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se sitúa junto a Diagnóstico Tolosaldea: La privatización de la sanidad en el oasis vasco (ORREAGA) y La Ertzaintza que viene: Tecnología de hipervigilancia y capitalismo de consultoría (ORREAGA), del mismo autor. Cada uno se centra en el asunto que anuncia su título, distinto del de este volumen.",
+      "modulo": "que_formato_elegir",
+      "texto": "160 páginas en tapa blanda forman Zaldibar. Zona cero (ORREAGA) en Txalaparta. Es en castellano y no hay otro formato disponible.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Ertzaintza que viene: Tecnología de hipervigilancia y capitalismo de consultoría (ORREAGA) comparte ORREAGA y autoría de Ahoztar Zelaieta Zamakona, pero se centra en la Ertzaintza y la hipervigilancia. Zaldibar. Zona cero (ORREAGA) pone el foco en Zaldibar.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419319586",
         "isbn-9788419319906"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9ad0b2977e8312f",
+  "fuente_hash": "16fbc20a7586350f",
   "origen": "meta-web"
 }

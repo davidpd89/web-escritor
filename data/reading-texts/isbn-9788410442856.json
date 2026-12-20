@@ -1,30 +1,44 @@
 {
   "id": "isbn-9788410442856",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a adultos que disfrutan resolviendo enigmas mediante deducciones y reglas lógicas. Sus 99 casos, distribuidos en 3 niveles de dificultad, encajan con quienes buscan retos independientes; no responde al formato de una novela policíaca convencional.",
+      "texto": "99 casos de lógica y misterio, con tableros inspirados en la mecánica del buscaminas, forman Minemurder. 99 casos de lógica y misterio. Quien resuelve debe localizar al asesino según quién compartía habitación con la víctima.",
       "evidencias": [
-        "edad_recomendada",
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda con solapas contiene 224 páginas y permite consultar directamente los tableros ilustrados a color. Al tratarse de ejercicios de observación y lógica, el papel facilita revisar las posiciones de cada escenario mientras se intenta resolver el caso.",
+      "texto": "Minemurder. 99 casos de lógica y misterio, de E.R. Bucket, tiene 224 páginas en tapa blanda con solapas de Roca Editorial. Incluye 99 tableros ilustrados a todo color, con 3 niveles de dificultad. Está en castellano, con fecha editorial 2026-11-26, y los formatos disponibles recogen solo esa tapa blanda.",
       "evidencias": [
-        "edicion",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "edicion",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crucicrímenes: Observa la escena del crimen. Completa el crucigrama. Resuelve el caso (Libro interactivo) resuelve mediante crucigramas, frente a los tableros de Minemurder. 99 casos de lógica y misterio. Cluedo. El libro oficial: Pon a prueba tus dotes de detective con más de 80 apasionantes desafíos (Libro interactivo) anuncia más de 80 desafíos, cifra distinta de los 99 casos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388220586",
+        "isbn-9791388220395"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "337623a5f6b3751c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d6b6dbce796d7d18",
+  "origen": "meta-web"
 }

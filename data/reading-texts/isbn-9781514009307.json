@@ -1,27 +1,48 @@
 {
   "id": "isbn-9781514009307",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un estudio bíblico de 6 semanas con acceso a video, firmado por Kristel Acevedo. No encaja con quien prefiera una lectura religiosa sin trabajo por semanas ni referencias a las Escrituras.",
+      "texto": "El encuentro con Dios en los pasajes de desolación de las Escrituras constituye el centro del estudio bíblico de Kristel Acevedo. Su estructura de 6 semanas, acompañada de acceso a vídeo, responde a quienes buscan trabajar esa cuestión religiosa mediante un programa de lectura organizado.",
       "evidencias": [
         "titulo",
-        "autores",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Un camino en el desierto: Encontrándonos con Dios en los lugares desolados de las Escrituras--Un estudio bíblico de 6 semanas con acceso a video (IVP Bible Study Experience) examina los lugares de desolación presentes en las Escrituras como espacios de encuentro con Dios. El enfoque es bíblico y está distribuido en un programa de 6 semanas que incorpora contenido audiovisual.",
+      "evidencias": [
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se puede escribir y consultar durante las sesiones de estudio de sus 168 páginas. En Kindle se lleva en el móvil o el lector, útil si el estudio se hace fuera de casa.",
+      "texto": "Un camino en el desierto: Encontrándonos con Dios en los lugares desolados de las Escrituras--Un estudio bíblico de 6 semanas con acceso a video (IVP Bible Study Experience) ofrece tapa blanda y Kindle. La edición impresa de Tyndale House Publishers contiene 168 páginas; Kindle permite acceder al texto en formato digital. El estudio incluye acceso a vídeo.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual de espiritualidad emocionalmente sana, Edición ampliada, Guía de estudio con acceso a videos: El discipulado que cambia profundamente tu relación con Dios (Emotionally Healthy Spirituality) comparte con Un camino en el desierto: Encontrándonos con Dios en los lugares desolados de las Escrituras--Un estudio bíblico de 6 semanas con acceso a video (IVP Bible Study Experience) el formato de estudio religioso con apoyo audiovisual. Peter Scazzero se centra en el discipulado y la relación con Dios, mientras Kristel Acevedo aborda los pasajes bíblicos de desolación mediante un programa de 6 semanas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780310184164"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "25c587475f5c7ddc",
-  "origen": "meta-web"
+  "fuente_hash": "5b511a03126ccb5d",
+  "origen": "copilot-web"
 }

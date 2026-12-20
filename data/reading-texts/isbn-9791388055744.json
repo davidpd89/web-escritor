@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de fantasía y aventuras que prefieren las historias contadas mediante viñetas. El título lo identifica como el n.º 8, una numeración avanzada que encaja menos con quienes buscan iniciarse en la colección.",
+      "texto": "El título lo identifica como el n.º 8 de la obra de Kousuke Hamada, orientado a lectores que ya siguen RE cervin, vol. 8. Sirve como enlace directo hacia el noveno volumen dentro del catálogo de Milky Way Ediciones.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Milky Way Ediciones reúne 192 páginas en castellano y permite leer este cómic de fantasía y aventuras respetando la distribución impresa de las viñetas. Su extensión permite repartir la lectura entre varias sesiones sin recurrir a un dispositivo electrónico. El título lo identifica como el n.º 8, un dato que conviene comprobar antes de adquirirlo para completar una colección o regalarlo a quien ya posee entregas anteriores.",
+      "texto": "Milky Way Ediciones publica RE cervin, vol. 8 en tapa blanda con 192 páginas en castellano. Su fecha de publicación figura como 2026-07-29 y constituye el único formato disponible en la ficha.",
       "evidencias": [
         "titulo",
         "editorial",
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "RE cervin, vol. 9 continúa la misma numeración y autoría de Kousuke Hamada que RE cervin, vol. 8. Albus cambia el mundo vol. 1, por su parte, ofrece un punto de partida distinto con Akihisa Maki y Miki Yatsubo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388495151"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4fe7b67e83b9e501",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

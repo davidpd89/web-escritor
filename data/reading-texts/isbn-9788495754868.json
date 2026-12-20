@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren una guía extensa de vinos en castellano de Colectivo Club de Gourmets para consultar fichas y comprar con criterio. No encaja si busca narrativa o introducción breve, porque son 1280 páginas incluidas por Grupo Gourmets en guías y referencia y en cocina.",
+      "texto": "Los 1280 páginas de Guía vinos gourmets 2027, firmadas por Colectivo Club de Gourmets, están pensadas para quien consulta repertorios vinícolas extensos. Su publicación el 2026-11-11 por Grupo Gourmets sitúa el volumen dentro de un seguimiento anual de bodegas y referencias en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "editorial"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 1280 páginas de Guía vinos gourmets 2027 permiten abrirlo en mesa, marcar páginas y llevarlo a tienda o bodega. Al estar solo en ese formato, la consulta es en papel y resulta manejable para uso frecuente.",
+      "texto": "Grupo Gourmets publica este título únicamente en tapa blanda, con 1280 páginas en castellano. Al no figurar tapa dura, Kindle ni audiolibro entre sus opciones, la decisión se limita a aceptar el volumen impreso completo.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guía vinos gourmets 2027 comparte el enfoque de catálogo vinícola con Los supervinos 2019: La guía de vinos del supermercado, de Joan C. Martin, aunque se centra en el repertorio de Grupo Gourmets en lugar de acotar botellas de supermercado. Frente a Bocabulario (Ensayo), de Pau Arenós, cambia el tono de repertorio técnico de 2026-11-11 por una aproximación ensayística al vocabulario.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "editorial",
+        "fecha_publicacion"
+      ],
+      "enlaces": [
+        "isbn-9788417302214",
+        "isbn-9788408317128"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0644420b03ab6bf2",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

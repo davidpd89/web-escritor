@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que buscan narrativa contemporánea en castellano con una extensión de 270 páginas. Por su género, responde a un interés por la lectura literaria antes que por los manuales de enseñanza o aprendizaje de idiomas.",
+      "texto": "Keisrah Noyyist titula en inglés, Engliz teacher, una obra de narrativa contemporánea editada en castellano por Uno Editorial. Tiene 270 páginas y fecha editorial de 2026-11-24. Esa combinación de título inglés y texto en castellano es su rasgo más visible antes de abrirlo.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
         "idioma",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite distribuir la lectura de sus 270 páginas entre varias sesiones. Es una edición física que puede alternarse entre la lectura doméstica y los desplazamientos habituales, sin recurrir a dispositivos electrónicos.",
+      "texto": "Uno Editorial lo ofrece únicamente en papel blando, con 270 páginas en castellano. El ISBN 9791388578090 corresponde a esa presentación fechada el 2026-11-24. Engliz teacher no suma Kindle, audiolibro ni tapa dura.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carlota Fainberg, de Antonio Muñoz Molina, titula con un nombre propio completo. Engliz teacher, de Keisrah Noyyist, titula en cambio con una expresión en inglés referida a un teacher.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788420441610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2b88800f10a41080",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

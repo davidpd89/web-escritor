@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores habituados al cómic y la novela gráfica que prefieran una obra breve de Lucía Trueba Peñuelas. No es la opción más directa para quien busque prosa tradicional o un ensayo extenso.",
+      "texto": "Lucía Trueba Peñuelas presenta a una protagonista ligada a magia perdida, emociones y demonios que se vuelven reales. Quien busca una historia cerrada y explicada encuentra un arranque en la oscuridad, con la pregunta de si el mundo está dispuesto a morir por la magia.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Weep Weep Willow Tree arranca con un poder dormido que se difumina con el tiempo y despierta. El viaje y el nombre de ella estructuran un relato de lo imposible hecho real, sin un escenario cotidiano que lo ancle.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para Weep Weep Willow Tree solo figura la tapa blanda de Exlibric, de 206 páginas en castellano. Al no existir versión digital ni audiolibro, la lectura depende del ejemplar físico, pensado para hojear viñetas y pasar páginas con agilidad. Es una opción práctica para uso personal o para regalar sin asumir el volumen de una edición ilustrada de gran formato.",
+      "texto": "206 páginas en tapa blanda presentan la magia dormida y los demonios de Weep Weep Willow Tree. Exlibric edita en castellano la obra de Lucía Trueba Peñuelas como único formato, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo",
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dragon Quest Emblem of Roto II nº 01: 1 (Manga Shonen) sigue a Aros tras una pérdida, siete años después de Emblem of Roto. Aquí no hay saga previa citada: una magia dormida y los demonios ponen en marcha la historia de ella.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388103230"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f3253ba53f081f8",
-  "origen": "gemini-web"
+  "fuente_hash": "e2d080df7d9e6394",
+  "origen": "meta-web"
 }

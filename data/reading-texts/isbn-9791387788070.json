@@ -4,19 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que aceptan una novela de 416 páginas centrada en un niño y en el silencio que anuncia el título. No encaja con quien busca un libro infantil breve ni con quien prefiere relatos cortos para leer en ratos sueltos.",
+      "texto": "Thrity Umrigar firma El niño que vino del silencio (HISTORIAS INOLVIDABLES), narrativa contemporánea de 416 páginas. El niño y el silencio del título sitúan el centro familiar de la historia.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, un formato que protege mejor las 416 páginas si el libro se presta, se regala o se relee. Para leer fuera de casa conviene tener en cuenta ese volumen, porque no consta otra opción en papel ni en pantalla.",
+      "texto": "Newton Compton Editores publica El niño que vino del silencio (HISTORIAS INOLVIDABLES) en tapa dura. La edición en castellano alcanza 416 páginas y es el único formato disponible.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El corazón indómito de las mujeres (HISTORIAS INOLVIDABLES), de Joshilyn Jackson, comparte colección con el libro de Thrity Umrigar, pero cambia al niño por las mujeres del título. Anna Karénina (VINTAGE), de Lev Tolstói, se aparta por pertenecer a VINTAGE.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387788209",
+        "isbn-9791388015878"
       ]
     }
   ],

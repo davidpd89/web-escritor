@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "encaja con lectores adultos de novela gráfica con fondo histórico, en la obra de Claudio Stassi titulada República (novela gráfica). sus 160 páginas lo hacen abordable como lectura gráfica concentrada, sin la extensión de una novela histórica en texto. no encaja con quien busca solo prosa, una lectura infantil o un relato sin componente histórico.",
+      "texto": "Claudio Stassi firma una novela gráfica de 160 páginas vinculada a la historia. Quien lee historia en viñetas, y no en prosa novelada, tiene en República (novela gráfica) ese formato narrativo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,11 +14,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "solo consta en tapa blanda, en la edición de Austral Editorial, con 160 páginas. resulta más ligera para transportar y leer fuera de casa que una edición de cubierta rígida. si se quiere conservar durante años, conviene tratarla con más cuidado, porque no consta una opción en tapa dura entre los formatos disponibles.",
+      "texto": "Austral Editorial lo ofrece únicamente en tapa blanda, con 160 páginas. No figuran Kindle ni audiolibro entre los formatos de esta edición.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "República: 1 (Novela gráfica), también de Claudio Stassi, es la referencia más cercana por título y autor. La bibliotecaria de Auschwitz (novela gráfica) comparte el lenguaje gráfico histórico, con Antonio Iturbe, Salva Rubio y Loreto Aroca como autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411613194",
+        "isbn-9788408298717"
       ]
     }
   ],

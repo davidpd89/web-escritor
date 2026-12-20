@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Volar sin Alas: Una mujer. Dos países. Una vida de lucha y renacimiento., de Inmaculada Campos, encaja con lectores de biografías y memorias interesados en historias de lucha personal entre dos países. No encaja con quien busca ficción o ensayo académico.",
+      "texto": "La lucha y el renacimiento de una mujer entre dos países constituyen el eje de Volar sin Alas: Una mujer. Dos países. Una vida de lucha y renacimiento., de Inmaculada Campos. La obra se orienta a lectores adultos interesados en relatos biográficos sobre experiencias vitales marcadas por el cambio y la superación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, edición de Editorial Metamorfosis en castellano, con 300 páginas. Esa extensión permite desarrollar un arco vital con capítulos pausados. La tapa blanda lo hace cómodo para lectura prolongada en casa.",
+      "texto": "Volar sin Alas: Una mujer. Dos países. Una vida de lucha y renacimiento. se presenta en tapa blanda, con 300 páginas en castellano. Editorial Metamorfosis publica esta edición de Inmaculada Campos, identificada con el ISBN 9791387611828.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una mujer nunca deja de luchar: Mi lucha por la libertad, la democracia y los derechos humanos en Irán: 01 (Causa Abierta), de Narges Mohammadi, comparte con Volar sin Alas: Una mujer. Dos países. Una vida de lucha y renacimiento. el relato de una trayectoria femenina marcada por la lucha. Narges Mohammadi sitúa su experiencia en Irán y la defensa de los derechos humanos; Inmaculada Campos presenta una vida vinculada a dos países y al renacimiento personal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388442001"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e2f60dbfe4e078ea",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

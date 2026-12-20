@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan poesía breve en castellano y disfrutan de títulos de 96 páginas para leer en ratos cortos. No encaja con quien busque narrativa o manual, porque Canciones de una perdida, de Ada Christen, pertenece a Poesía y se edita en tapa blanda.",
+      "texto": "Canciones de una perdida, de Ada Christen, es poesía en 96 páginas publicadas por Ápeiron Ediciones. El título une canciones y una perdida, sin anunciar un lugar, una época ni una colección en la cubierta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Canciones de una perdida presenta 96 páginas ligeras, cómodas para llevar y anotar a lápiz. Es el único formato disponible, Tapa blanda, publicado por Ápeiron Ediciones el 2026-09-05, lo que favorece la lectura pausada de poemas.",
+      "texto": "Ada Christen publica Canciones de una perdida con Ápeiron Ediciones el 2026-09-05, en tapa blanda, en castellano y con 96 páginas de poesía. Ese volumen impreso de 96 páginas es el único formato disponible, sin Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "autores",
         "editorial",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Canciones de inocencia y de experiencia (Letras Universales) comparte las canciones en el título, de William Blake. Versos desde Theresienstadt sitúa los versos en Theresienstadt, un lugar concreto que el título de Ada Christen no menciona.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788437650487",
+        "isbn-9791399308310"
       ]
     }
   ],

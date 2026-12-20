@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue The Rising of The Shield Hero 28 de Aiya Kyu y lee cómic y novela gráfica de Fantasía en castellano. El título lo identifica como el n.º 28, por lo que no encaja con quien busque un punto de entrada a la saga.",
+      "texto": "The Rising of The Shield Hero 28 continúa una trayectoria larga de fantasía en viñetas; el título lo identifica como el n.º 28. Aiya Kyu desarrolla este tomo para quienes ya siguen la progresión de la serie sin necesitar presentaciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda, con 200 páginas editadas por Editorial Ivrea. Ese formato de The Rising of The Shield Hero 28 se archiva bien junto a los volúmenes previos.",
+      "texto": "Edición en tapa blanda de 200 páginas en castellano, publicada por Editorial Ivrea para The Rising of The Shield Hero 28. Su disponibilidad se limita a ese formato impreso en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Isekai Samurai 05 se mueve en la misma órbita de fantasía de catálogo que The Rising of The Shield Hero 28, aunque cambia el eje hacia la figura del samurái. Frente a Bug ego vol. 04, conserva el peso de la continuidad serializada de largo recorrido.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388487484",
+        "isbn-9791388450839"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f78ec2451f9e9910",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

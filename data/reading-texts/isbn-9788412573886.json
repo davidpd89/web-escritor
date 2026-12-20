@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de relatos y narrativa contemporánea que buscan historias breves como Todo rojo por dentro (Sin coleccion) de Eva Gallud. Quien prefiera una novela larga con una sola trama encontrará otra lectura más adecuada.",
+      "texto": "Eva Gallud publica Todo rojo por dentro (Sin coleccion) como libro de relatos. Quien busca piezas breves de narrativa contemporánea encuentra aquí esa estructura fragmentada en lugar de una novela continua.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,12 +14,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato cómodo para sus 228 páginas y para leer un relato en cada sesión. La edición de Editorial Dieciséis en castellano se presta a la lectura en casa o fuera.",
+      "texto": "Todo rojo por dentro (Sin coleccion), de Eva Gallud, reúne sus relatos en 228 páginas en tapa blanda de Editorial Dieciséis. La edición en castellano del 2023-10-01 es la única disponible, sin versión digital que comparar.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "idioma"
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inventario de siembra, de Thaïs Gamaza, comparte el terreno de la prosa breve contemporánea. Todo rojo por dentro se distingue de Lo imaginado, de Juncal Baeza, por presentarse expresamente como relatos de Eva Gallud.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412837988",
+        "isbn-9788412837957"
       ]
     }
   ],

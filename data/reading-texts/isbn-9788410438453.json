@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lector infantil que disfrute de historias de animales y de Cuzco, como Rosa: y el secreto de la flor de Panti (VOCES DE AMERICA) de Lola Walder. Con 24 páginas en tapa dura, es lectura compartida breve; quien busque novela extensa para adultos no es su destinatario.",
+      "texto": "Rosa vive en Cuzco, ayuda a sus padres con las alpacas tras la escuela y encuentra una cría abandonada sin pelo en el camino. Lola Walder lo cuenta para público infantil en 24 páginas, con el padre temiendo que el frío impida sobrevivir a la pequeña alpaca.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "formato_edicion",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa dura, con 24 páginas editadas por Cuento de Luz. Ese cartoné resiste el uso repetido y el paso de manos entre niños; no hay edición en tapa blanda, Kindle o audiolibro entre los formatos listados.",
+      "texto": "Cuento de Luz encuaderna en tapa dura esta historia de Rosa y las alpacas de Cuzco, dentro de VOCES DE AMERICA y en castellano. Lola Walder queda en 24 páginas fechadas el 2026-11-05, con ISBN 9788410438453, sin tapa blanda ni Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El gigante de la nieve (ILUSTRADOS), de Pep Molist, sitúa su leyenda en un pueblo remoto de los Pirineos con una pareja de campesinos. Rosa: y el secreto de la flor de Panti (VOCES DE AMERICA) traslada la historia infantil a Cuzco, los Andes y una granja de alpacas.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410016668"
       ]
     }
   ],

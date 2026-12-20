@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Susie Morgenstern dirige También las princesas van al cole (Huesitos) al público infantil, en especial para lectura compartida o primeros tramos autónomos. Quienes prefieran ensayos extensos o tramas complejas para adultos no hallarán aquí su registro.",
+      "texto": "La relación entre las princesas y la vida escolar es el asunto que plantea También las princesas van al cole (Huesitos), de Susie Morgenstern. Es una obra infantil de 72 páginas que vincula el imaginario de las princesas con una experiencia cotidiana de la infancia: asistir al colegio.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Blackie Books reúne 72 páginas pensadas para resistir el manoseo diario y encajar como regalo infantil. Su extensión breve permite leerla de una sentada antes de dormir.",
+      "texto": "También las princesas van al cole (Huesitos) tiene 72 páginas encuadernadas en tapa dura. Blackie Books publica esta edición de Susie Morgenstern en castellano, identificada con el ISBN 9791388154409.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El gran Iván y la lista perdida: ¡Un detective de primera! (Huesitos) comparte con También las princesas van al cole (Huesitos) su pertenencia a Huesitos y su orientación infantil. La obra de Marjorie Weinman Sharmat presenta un misterio relacionado con una lista perdida, mientras que la de Susie Morgenstern vincula a las princesas con el colegio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388154423"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e26293297c67ce4a",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

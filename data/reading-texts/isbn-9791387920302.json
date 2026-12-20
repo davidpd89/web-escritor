@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles que disfrutan del manga donde coinciden la ciencia ficción y el humor. El título lo identifica como el n.º 10 de una colección de 26 volúmenes, por lo que encaja menos con quienes buscan una lectura autoconclusiva.",
+      "texto": "Hideaki Sorachi coloca este Gintama nº 10/26 (Manga Shonen) entre Gintama nº 09/26: 9 (Manga Shonen) y Gintama nº 11/26. Planeta Cómic lo fechó el 2026-07-15, antes de la entrega que devuelve el caos a Edo.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "afines_catalogo",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 560 páginas y permite conservar el tomo junto al resto de la colección. La edición Kindle facilita la lectura durante los desplazamientos sin cargar con un volumen físico de esa extensión.",
+      "texto": "560 páginas en tapa blanda forman la edición de Planeta Cómic, también en Kindle. No hay audiolibro ni tapa dura entre los formatos disponibles.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "edicion",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gintama nº 11/26 lleva el caos de nuevo a Edo en clave de comedia irreverente. Este nº 10/26 (Manga Shonen) comparte autor, Hideaki Sorachi, y lugar en la misma secuencia numerada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388100383"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e32a71d16c85c03b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

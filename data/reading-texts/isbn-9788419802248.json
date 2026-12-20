@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en testimonios personales sobre la recuperación emocional y las consecuencias de experiencias traumáticas. Su enfoque autobiográfico se aleja de los manuales de psicología centrados exclusivamente en ejercicios y técnicas de aplicación general.",
+      "texto": "Tamara Gorro revisa en diario personal episodios desde los cinco años y la adolescencia, con ayuda de una psicóloga y una psiquiatra. Quien busca un relato real de terapia y pasado familiar tiene esa revisión en primera persona.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 304 páginas en un volumen que facilita la lectura por etapas. El soporte físico permite señalar pasajes relacionados con las experiencias personales y retomarlos durante la lectura.",
+      "texto": "304 páginas en tapa blanda contienen Cuando el corazón llora, el diario personal de Tamara Gorro publicado por Harper Bolsillo el 2027-01-08. El formato disponible es tapa blanda para este relato en castellano entre biografías y memorias y desarrollo personal. Dentro quedan la niña de cinco años, la adolescente y la terapia con una psicóloga y una psiquiatra que revisa la autora.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "titulo",
+        "sinopsis_editorial",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atrévete a vivir: Un viaje espiritual para renacer sin miedo (Primera persona) plantea sanar heridas del pasado desde la consciencia. Cuando el corazón llora se concreta en el diario de Tamara Gorro y su terapia con psicóloga y psiquiatra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788403527140"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e9de50bda630766e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

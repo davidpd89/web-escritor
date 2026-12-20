@@ -4,31 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía contemporánea y sigue la serie VALPUESTA de nuevas voces, con 78 páginas firmadas por Diego Braña. Quien busque novela extensa o ensayo no encontrará ese registro, porque el libro se mueve en verso breve",
+      "texto": "Diego Braña firma un poemario en español que el título identifica como el n.º 2 de VALPUESTA. Nuevas voces. Llegado a imprenta el 2026-10-19 bajo el sello castellano y leonés, resulta afín a lectores atentos a las promociones líricas recientes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo figura solo en Tapa blanda, con 78 páginas en castellano y fecha de publicación 2026-10-19 a cargo del sello de la Fundación Instituto Castellano. Con esa extensión contenida, cabe en bolsillo y admite subrayado a lápiz para taller. Al ser Las oscuras golondrinas nunca volvieron: 2 (VALPUESTA. Nuevas voces), de Diego Braña, de Poesía, el papel favorece la relectura en voz alta sin depender de batería",
+      "texto": "Setenta y ocho páginas componen esta entrega registrada en Tapa blanda dentro del catálogo. Su ficha no contempla cubierta rígida ni edición electrónica para la obra de Diego Braña.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "editorial",
-        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Como si nunca nada: Antología (2026-1998) (POESIA), de Ada Salas, esta entrega reúne una extensión menor de 78 páginas frente al recorrido antológico de casi tres décadas. Con A todo lo que pase y se borre y se pierda: Antología poética ilustrada por Francisco Uceda (Fuera de colección), de Julia Uceda, Francisco Uceda comparte el terreno lírico en castellano sin presentar una antología ilustrada.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788419132666",
+        "isbn-9788412885422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "970d0123847eaa57",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Romancero gitano: 1 (Universales) ocupa 62 páginas y encaja con quien quiere leer una obra poética concreta de Federico García Lorca sin un volumen extenso. Quien busca su poesía reunida necesitará un libro más amplio.",
+      "texto": "Romancero gitano: 1 (Universales) permite acercarse a la poesía de Federico García Lorca mediante un volumen de 62 páginas. El título lo identifica como el n.º 1 de Universales, por lo que responde al interés por leer este poemario dentro de una colección editorial concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "62 páginas en tapa blanda caben bien para llevar encima y leer en ratos cortos. Este catálogo no ofrece Kindle ni audiolibro para esta edición de Ed. Perelló.",
+      "texto": "Ed. Perelló publica Romancero gitano: 1 (Universales) en tapa blanda, con 62 páginas en castellano. Los formatos disponibles también incluyen tapa dura y audiolibro, de manera que la obra de Federico García Lorca puede leerse en una edición impresa o escucharse.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los árboles se han ido (ed. especial con ilustración) (ILUSTRADOS) reúne textos de Federico García Lorca en una antología mínima ilustrada. Romancero gitano: 1 (Universales) se diferencia porque presenta una obra identificada por su título, no una selección de varios textos.",
+      "texto": "Romancero gitano (Contemporánea) presenta la misma obra de Federico García Lorca dentro de otra colección, mientras Romancero gitano: 1 (Universales) pertenece a Universales. Poema del Cante Jondo; Romancero gitano (Centenario Generación del 27) amplía la selección al reunir dos poemarios del autor en un mismo título.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388306570"
+        "isbn-9788467036152",
+        "isbn-9788446035350",
+        "isbn-9788437601144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "75ae147b6ae277c2",
-  "origen": "meta-web"
+  "fuente_hash": "237fae0c4d411619",
+  "origen": "copilot-web"
 }

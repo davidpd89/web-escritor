@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La reflexión sobre la Historia entre 2001 y 2026 define el enfoque anunciado de Lecturas y escrituras:: Pensando la Historia (2001-2026). Jorid Canal firma una obra de 514 páginas vinculada a la historia y el ensayo; su orientación resulta más cercana al estudio historiográfico que a una novela histórica.",
+      "texto": "Lecturas y escrituras:: Pensando la Historia (2001-2026) sitúa su reflexión entre 2001 y 2026, con Jorid Canal como autor. Las 514 páginas marcan un recorrido amplio sobre lecturas, escrituras e Historia.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 514 páginas, Lecturas y escrituras:: Pensando la Historia (2001-2026) se presenta en tapa blanda, adecuada para disponer de un ejemplar físico durante la lectura y la consulta. Sílex Ediciones publica el volumen en castellano; su extensión puede influir en la comodidad de transporte frente a obras más cortas.",
+      "texto": "Sílex Ediciones publica en castellano el ISBN 9791388205477, fechado el 24 de junio de 2026 y encuadernado en rústica. Son 514 páginas de Lecturas y escrituras:: Pensando la Historia (2001-2026). No consta una segunda vía en tapa dura, Kindle o audiolibro para este volumen de Jorid Canal.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bella ciao: Historia de un himno popular: 32 (Tascabili) se concentra en un himno popular, frente a lecturas y escrituras sobre la Historia. Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor) sigue la alquimia como ciencia secreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388032585",
+        "isbn-9788410435292"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a8a0f678c4163cb6",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

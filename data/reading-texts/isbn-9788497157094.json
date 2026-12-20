@@ -1,30 +1,42 @@
 {
   "id": "isbn-9788497157094",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en religión y espiritualidad, de Guillaume de Saint-Thierry. El título lo identifica como el n.º 3, así que quien busque un volumen suelto debe tenerlo en cuenta.",
+      "texto": "Guillaume de Saint-Thierry aborda el sacramento del altar dentro de Biblioteca Medieval, en el número que marca el título. Es lectura de religión y espiritualidad ligada a la Edad Media, con 160 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, manejable para las 160 páginas de Guillaume de Saint-Thierry y práctica para subrayar un texto de religión y espiritualidad. La cubierta flexible aligera el volumen que el título identifica como el n.º 3, pero se dobla si se transporta sin protección. En casa, permite marcar pasajes y volver a ellos sin cargar un tomo rígido.",
+      "texto": "Editorial Ciudad Nueva ofrece tapa blanda y 160 páginas para El sacramento del altar: 3 (Biblioteca Medieval). No aparece otro formato entre los disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cuerpo y la sangre del Señor: 2 (Biblioteca medieval) comparte colección y temática sacramental con el texto de Guillaume de Saint-Thierry. Aquel lleva el 2 en el título y este el 3, con autoría distinta en cada caso.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "titulo"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788497156783"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb2a0ee08ef8e1ff",
+  "fuente_hash": "ed306e3bccd3a0cf",
   "origen": "meta-web"
 }

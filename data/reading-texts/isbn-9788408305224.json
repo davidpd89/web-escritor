@@ -4,21 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Noor Murad reúne en Lugma (Cocina Temática) un libro de cocina de 288 páginas pensado para quien cocina en casa. Quien busque ficción o un recetario infantil encontrará un planteamiento temático y adulto diferente.",
+      "texto": "Noor Murad firma Lugma (Cocina Temática), libro de cocina de 288 páginas en Planeta Gastro. La colección Cocina Temática indica un recetario centrado en un tema, no un manual general.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "288 páginas en tapa dura de Planeta Gastro aguantan mejor el uso repetido sobre la encimera y el regalo. No hay Kindle ni tapa blanda entre los formatos disponibles, así que la consulta es en papel.",
+      "texto": "Fechada el 2026-01-08, la salida en castellano de Planeta Gastro encuaderna en tapa dura las 288 páginas de Lugma (Cocina Temática), con ISBN 9788408305224. Clasificado en Cocina y en Ocio y tiempo libre, el libro de Noor Murad no consta en tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
-        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "titulo",
+        "isbn13",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fuego madre (Cocina Temática), de Javier Brichetto, comparte colección con Lugma (Cocina Temática). Noor Murad titula con Lugma, mientras Javier Brichetto pone el fuego en el centro del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408320685"
       ]
     }
   ],

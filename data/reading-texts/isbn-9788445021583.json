@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción que ya conocen la trilogía, porque el título lo identifica como el n.º 2. Sus 576 páginas de Hugh Howey no encajan con quien busque empezar por una historia independiente y breve.",
+      "texto": "Shift es el segundo volumen de Hugh Howey en Silo nº 02/03: Shift (Ed. Tie-in): 2 (Ciencia Ficción), pensado para quien ya viene de Wool. La marca Ed. Tie-in y el 02/03 avisan de que no es un inicio independiente. Su fecha, 2026-07-01, también lo separa de la entrega anterior en el catálogo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "afines_catalogo",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Silo nº 02/03: Shift (Ed. Tie-in): 2 (Ciencia Ficción) se ofrece en tapa blanda como libro de bolsillo de Booket, con 576 páginas. El formato ayuda a manejar un volumen largo, aunque sigue siendo un libro para mochila amplia o lectura en casa. Quien siga la serie en papel mantendrá continuidad física con la entrega anterior.",
+      "texto": "576 páginas en libro de bolsillo de Booket forman esta edición en tapa blanda. Es el formato único para Silo nº 02/03: Shift (Ed. Tie-in): 2 (Ciencia Ficción).",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "numero_paginas",
         "edicion",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Silo nº 01/03: Wool: La primera entrega de la trilogía que ha inspirado la serie de TV.: 1 (Ciencia Ficción), de Hugh Howey, precede a Shift. Leer Wool antes sitúa el orden de la trilogía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788445021286"
       ]
     }
   ],

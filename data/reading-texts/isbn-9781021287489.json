@@ -4,19 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pieles Rojas Del Missouri, de Catlin George, Whymper Edward *, encaja con lectores adultos interesados en la historia y en los viajes por el Missouri. No encaja con quien busque ficción de aventuras, porque su materia es histórica y de viaje.",
+      "texto": "Catlin George y Whymper Edward * firman Pieles Rojas Del Missouri, un volumen de 166 páginas sobre ese territorio y sus pieles rojas. Quien busca historia y viajes centrados en el Missouri tiene aquí ese foco, no una vuelta al mundo. La extensión es breve para un relato de ese ámbito.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y en Kindle, de modo que sus 166 páginas se pueden leer en papel o llevar enteras en el móvil. La tapa blanda sirve para la lectura en casa, y el Kindle para viajar con el texto sin peso.",
+      "texto": "166 páginas tiene la versión en tapa blanda de Legare Street Press, y también consta en Kindle. La elección es entre el tomo impreso de esa extensión y la edición Kindle.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Viaje Alrededor Del Mundo, 2: Desde 1740 Al 1744, de George Anson, recorre el mundo entre 1740 y 1744. Pieles Rojas Del Missouri, de Catlin George y Whymper Edward *, concentra la mirada en el Missouri y sus pieles rojas. La escala geográfica separa ambos viajes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021254313"
       ]
     }
   ],

@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el ensayo que busquen una entrega vinculada a Swanmere Lore - Señales y Presagios - Volumen 4, firmada por Elara Swanmere. Quien prefiera narrativa de ficción extensa, manuales prácticos o divulgación histórica ajena a este enfoque puede sentirse fuera de lugar.",
+      "texto": "Elara Swanmere continúa Swanmere Lore con Señales y Presagios, identificado expresamente como Volumen 4. Quien ya siga la serie tiene aquí la cuarta pieza; quien empiece por este tomo de 232 páginas entrará con tres volúmenes anteriores en la numeración.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, este volumen de 232 páginas publicado por Uobey resulta manejable para la lectura cotidiana en casa o en desplazamientos. La edición en castellano facilita la consulta lineal sin depender de pantallas ni baterías.",
+      "texto": "Uobey fechó el 1 de diciembre de 2026 este Volumen 4 en castellano, encuadernado en tapa blanda y con 232 páginas. Swanmere Lore - Señales y Presagios - Volumen 4 se ofrece únicamente como tomo impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manifiesto de Felizsofía y Ciclo Vital: volumen 3 también pertenece a una serie numerada por volúmenes. Swanmere Lore - Señales y Presagios - Volumen 4 se distingue por centrarse en señales y presagios dentro de Swanmere Lore.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388385407"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "72e6fed9264b38ca",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

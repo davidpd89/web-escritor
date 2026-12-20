@@ -1,28 +1,48 @@
 {
   "id": "isbn-9788409963928",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la semiología y en un ensayo extenso de Dr. Salvatore Giardullo. Sus 415 páginas piden lectura pausada y no encajan con quien busca una introducción breve o una novela.",
+      "texto": "La Semiología está centrada en la disciplina que da título al libro, dentro del ámbito de los manuales y la formación. Dr. Salvatore Giardullo firma esta publicación especializada de Salvatore Giardullo Ediciones, con una extensión de 415 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, un formato manejable para subrayar y consultar por partes. Con 415 páginas, resulta más práctico para leer en casa o en un escritorio que para llevarlo a diario en un bolso pequeño.",
+      "texto": "Las 415 páginas de La Semiología se presentan en tapa blanda. Salvatore Giardullo Ediciones publica esta obra de Dr. Salvatore Giardullo en castellano, con ISBN 9788409963928 y fecha del 11 de diciembre de 2026.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Semiología comparte su orientación formativa con Diseño Universal para la Motricidad (DUM): Una mirada ética para diseñar experiencias motrices inclusivas: 2 (Actium: Movimiento y Desarrollo). Dr. Salvatore Giardullo dedica su obra a la semiología, mientras que el título de Coral Elizondo Carmona, Olga Rodriguez Ferrán e Ingrid Lafuente i Fons delimita su contenido al diseño de experiencias motrices inclusivas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388376139"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "edd505f112ba8cb4",
-  "origen": "meta-web"
+  "fuente_hash": "82db0987ee845571",
+  "origen": "copilot-web"
 }

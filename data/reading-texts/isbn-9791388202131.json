@@ -4,21 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una obra breve de Coque Ramos en castellano, de 168 páginas. No encaja igual con quien necesite datos previos sobre argumento o personajes, porque el título No mirar hacia otro lado es la referencia temática principal.",
+      "texto": "No mirar hacia otro lado, de Coque Ramos, está clasificado en Misterio y thriller, aunque la editorial también lo sitúa en narrativa contemporánea. Con 168 páginas, plantea una lectura de misterio breve frente a novelas del género de mayor extensión. Editorial Cuadranta lo publica en castellano con fecha editorial de 2026-03-05.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
         "titulo",
-        "idioma"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda en la edición de Editorial Cuadranta. Sus 168 páginas hacen que el papel sea cómodo para leer en trayectos cortos y para prestarlo sin el peso de una edición mayor.",
+      "texto": "No mirar hacia otro lado, de Coque Ramos, se publica en Editorial Cuadranta en tapa blanda y en castellano. El volumen suma 168 páginas, extensión corta para una obra clasificada en Misterio y thriller. Su fecha editorial es 2026-03-05, referencia para identificar esta edición.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "categorias",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desaparecida: secuestro en Sao Paulo, de Cristian Madero, nombra un secuestro y Sao Paulo ya en el título. No mirar hacia otro lado no anuncia lugar ni delito en su título, y esa es una diferencia visible al comparar portadas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781471651151"
       ]
     }
   ],

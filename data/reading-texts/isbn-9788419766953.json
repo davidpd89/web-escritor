@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan misterio y thriller en una novela de José María Tamparillas. No encaja con quien busque una historia infantil o juvenil, porque la editorial lo sitúa en narrativa contemporánea.",
+      "texto": "Juan Sin Miedo, de José María Tamparillas, se sitúa en misterio y thriller y ocupa 258 páginas. Pregunta Ediciones lo publica en castellano, con el nombre Juan destacado en el título. Quien busque una novela de ese registro, sin referencia a una serie en el título, tiene aquí esa combinación concreta.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Juan Sin Miedo, de José María Tamparillas, solo está disponible en tapa blanda, en castellano y con 258 páginas. Esa extensión de novela media se lee bien en varias sesiones sin que el volumen resulte pesado. La edición de Pregunta Ediciones, publicada el 21 de abril de 2026, se presta a llevarla en la mochila y a prestarla.",
+      "texto": "258 páginas en tapa blanda forman Juan Sin Miedo en Pregunta Ediciones. La edición está en castellano y los formatos disponibles no añaden tapa dura. Tampoco figuran Kindle ni audiolibro junto a ese volumen impreso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "idioma",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "fecha_publicacion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bilbao. Fiebre y veneno (Novela), de Santiago Valcárcel Alonso, permite comparar otra novela con ciudad y conflicto en el título. Juan Sin Miedo, de José María Tamparillas, pone el acento nominal en su protagonista.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387673406"
       ]
     }
   ],

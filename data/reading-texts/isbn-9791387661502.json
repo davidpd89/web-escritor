@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan misterio en castellano y prefieren una novela de 434 páginas para leer con calma. No encaja con quien busque un relato breve o una lectura infantil, porque la editorial lo incluye en misterio.",
+      "texto": "Muerte en la quinta octava, de JUAN Castel Monsalve, pone una muerte y la quinta octava en el título. Círculo Lector lo clasifica en misterio y thriller, con 434 páginas en castellano y fecha del 23 de abril de 2026. Quien busca misterio extenso, no una novela breve, tiene en esa extensión un criterio claro.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "editorial",
         "categorias",
-        "idioma"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Círculo Lector es la única opción de formato para Muerte en la quinta octava, de JUAN Castel Monsalve. Sus 434 páginas piden sesiones largas y un sitio cómodo para leer, más que lecturas sueltas en trayectos cortos. Al ser una novela en castellano publicada el 23 de abril de 2026, la tapa blanda resulta práctica para marcar páginas y volver atrás durante la investigación del misterio.",
+      "texto": "Círculo Lector edita Muerte en la quinta octava en tapa blanda de 434 páginas, en castellano. La fecha editorial es el 23 de abril de 2026. No hay Kindle ni audiolibro entre los formatos disponibles para este misterio de JUAN Castel Monsalve.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Muerte antes de vísperas: 117, de Richard Coles, comparte con Muerte en la quinta octava el arranque por una muerte. Aquí firma JUAN Castel Monsalve, son 434 páginas y la referencia es la quinta octava. Allí el título apunta a las vísperas y lleva el número 117.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387592646"
       ]
     }
   ],

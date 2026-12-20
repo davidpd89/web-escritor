@@ -4,34 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores de novelas de misterio que disfrutan siguiendo series narrativas. El título lo identifica como el n.º 2, por lo que su posición dentro de la serie importa a quienes prefieren comenzar las historias por su primera entrega.",
+      "texto": "Loba Negra (Antonia Scott 2) (edición especial serie Amazon Prime) (Best Seller | Ficción) pertenece a la serie Antonia Scott; el título la identifica como el n.º 2. Esta referencia permite situarla dentro de la continuidad narrativa de Juan Gómez-Jurado, en una obra clasificada como misterio.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial está vinculada a la serie Amazon Prime, tal como indica su denominación comercial. Penguin Bolsillo la publica en castellano, con 552 páginas y encuadernación en tapa blanda.",
+      "texto": "La referencia a la serie Amazon Prime distingue esta versión de Loba Negra (Antonia Scott 2) (edición especial serie Amazon Prime) (Best Seller | Ficción). Penguin Bolsillo la publica en castellano con fecha 2026-10-01, bajo la denominación de edición especial.",
       "evidencias": [
         "titulo",
         "editorial",
-        "numero_paginas",
         "idioma",
-        "formato_edicion"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 552 páginas se presentan en tapa blanda, una encuadernación que evita el peso adicional de las cubiertas rígidas. La extensión del volumen permite plantear la lectura en varias sesiones sin recurrir a dispositivos electrónicos.",
+      "texto": "El volumen de Loba Negra (Antonia Scott 2) (edición especial serie Amazon Prime) (Best Seller | Ficción) reúne 552 páginas en tapa blanda. El ISBN 9791388147326 identifica esta presentación física de Penguin Bolsillo, que figura con esa encuadernación entre sus formatos de compra.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formato_edicion",
+        "formatos_disponibles",
+        "isbn13",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Espía de Dios (edición limitada · Black Friday) (Campaña | Black Friday) comparte con Loba Negra (Antonia Scott 2) (edición especial serie Amazon Prime) (Best Seller | Ficción) el misterio y la autoría de Juan Gómez-Jurado. Loba Negra se identifica con Antonia Scott y una edición vinculada a Amazon Prime, mientras Espía de Dios incorpora también aventuras y una campaña Black Friday.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388147241"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7abf296318f30729",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

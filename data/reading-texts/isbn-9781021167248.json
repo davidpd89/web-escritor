@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee a Marcus Tullius Cicero y quiere sus obras completas en castellano en 402 páginas. No encaja con quien busque una introducción breve a la filosofía, porque Obras Completas De Marco Tulio Cicerón ... reúne el conjunto de su obra.",
+      "texto": "Marcus Tullius Cicero reúne aquí sus obras completas de Marco Tulio Cicerón en 402 páginas. Quien busca pensamientos sueltos encontrará otro formato en títulos de pensamientos filosóficos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de Legare Street Press, con 402 páginas. Ese formato permite leer por obras y consultar pasajes, aunque su extensión pide una lectura por partes.",
+      "texto": "Obras completas de Marco Tulio Cicerón ocupan 402 páginas en tapa blanda de Legare Street Press. Marcus Tullius Cicero figura como autor de la edición en castellano del 2023-07-18. Solo consta ese formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En Mis Ratos De Soledad: Pensamientos Filosóficos se presenta como pensamientos en ratos de soledad. Obras Completas De Marco Tulio Cicerón ... se presenta como conjunto completo de un autor concreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021222824"
       ]
     }
   ],

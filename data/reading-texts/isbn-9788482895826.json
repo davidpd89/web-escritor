@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El gran libro de nuestro huerto (DIVULGATIVA), de Blanca Millán, encaja con familias que quieren iniciar un huerto y aprender con 48 páginas ilustradas. No encaja con quien busca novela histórica o manual técnico extenso para adultos.",
+      "texto": "Blanca Millán firma El gran libro de nuestro huerto (DIVULGATIVA), un título infantil y juvenil centrado en el huerto y clasificado también en Ocio y aficiones. La palabra DIVULGATIVA del título lo separa de un cuento: plantea el huerto como tema de conocimiento en 48 páginas. Esa extensión breve permite leerlo de una sentada o por partes sin enfrentarse a un manual extenso.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,12 +14,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, de Edicións Do Cumio, sus 48 páginas resisten el uso con manos pequeñas y quedan bien para regalo. Al ser el único formato disponible, no hay alternativa en Kindle para llevarlo en el móvil.",
+      "texto": "48 páginas en tapa dura forman la edición de Edicións Do Cumio publicada el 16 de agosto de 2022. El ejemplar está en castellano y corresponde a El gran libro de nuestro huerto (DIVULGATIVA), de Blanca Millán. Quien lo compre en papel recibe esa encuadernación rígida y esa paginación concreta.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El extraordinario libro de los piratas, también de Blanca Millán, este título cambia piratas por un huerto. Academia mascota comparte autora, pero su título apunta a animales y no al cultivo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788482897912",
+        "isbn-9788410845848"
       ]
     }
   ],

@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía breve en castellano, de 86 páginas, en tapa blanda. Después de atardecer: 1 (Poesía), de Ángel Cornago Sánchez, se incluye en poesía. No encaja con quien quiere novela histórica o narrativa larga, porque es un poemario corto.",
+      "texto": "Ángel Cornago Sánchez firma Después de atardecer: 1 (Poesía), un libro de poesía de 86 páginas. El título lo identifica como el n.º 1 y marca el atardecer como referencia temporal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 86 páginas. Ese formato de Editorial Verbum, S.l. hace cómodo llevar el poemario y leerlo en ratos cortos. Al no haber tapa dura listada, no ofrece la protección extra para colección, y no constan Kindle ni audiolibro.",
+      "texto": "Después de atardecer: 1 (Poesía), de Ángel Cornago Sánchez, aparece con Editorial Verbum en tapa blanda y sin tapa dura, Kindle ni audiolibro. Tiene 86 páginas en castellano y publicación en 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la noche, de Ugo Foscolo, comparte con Después de atardecer: 1 (Poesía) la referencia a un momento del final del día. La diferencia visible está en la autoría y en que este título se presenta como el n.º 1 de Poesía.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370332082"
       ]
     }
   ],

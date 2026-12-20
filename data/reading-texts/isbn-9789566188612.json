@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Albert Einstein firma Mis últimos años, incluido en biografías y memorias, con 200 páginas. Quien busque divulgación científica con fórmulas o una biografía escrita por otra persona encontrará otro planteamiento.",
+      "texto": "Mis últimos años presenta una obra de Albert Einstein vinculada a la reflexión filosófica y política. El título sitúa el foco en una etapa final de su vida, mientras que su clasificación temática incluye ensayo, filosofía y política y actualidad. Su planteamiento corresponde a lectores adultos interesados en estas dimensiones del pensamiento de Albert Einstein.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "200 páginas en tapa blanda de Alquimia Ediciones se prestan a lectura seguida y transporte ligero. Para regalo o conservación larga, la cubierta flexible es menos protectora que la dura.",
+      "texto": "Mis últimos años tiene 200 páginas y se publica en tapa blanda. Alquimia Ediciones edita en castellano esta obra de Albert Einstein, fechada en enero de 2026. El volumen está vinculado editorialmente al ensayo, la filosofía y la reflexión política.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El momento gramsciano: Filosofía, hegemonía y marxismo: 121 (Cuestiones de Antagonismo) comparte con Mis últimos años el interés por cuestiones filosóficas y políticas. Peter D. Thomas delimita su estudio a la hegemonía y el marxismo, mientras que Albert Einstein presenta una obra identificada con sus últimos años. La diferencia está entre un ensayo centrado en conceptos políticos concretos y una obra vinculada a la trayectoria personal de su autor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788446057659"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f09efaa5a6479c32",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

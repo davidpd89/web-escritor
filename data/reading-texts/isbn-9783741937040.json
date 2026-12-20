@@ -1,43 +1,43 @@
 {
   "id": "isbn-9783741937040",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la pintura americana y en la historia del arte. No es una guía práctica para pintar, sino un volumen de Daniel Kiecol centrado en ese ámbito pictórico.",
+      "texto": "American painting (PINTURA) concentra en 480 páginas la pintura americana según Daniel Kiecol. Lo busca quien quiere ese ámbito geográfico concreto dentro de PINTURA, con vinculación editorial a historia y arte y diseño.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "American painting (PINTURA), de Daniel Kiecol, se ofrece solo en tapa dura. Con 480 páginas en Konemann, es un volumen para hojear sobre una mesa, guardar en la estantería o regalar, y resulta menos práctico para transportarlo cada día en una mochila.",
+      "texto": "Daniel Kiecol aparece en Konemann en tapa dura para American painting (PINTURA), sin alternativa digital citada. La edición suma 480 páginas en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor, Daniel Kiecol, y colección PINTURA con Russian painting (PINTURA). La diferencia está en el ámbito que anuncia cada título: American painting (PINTURA) frente a la pintura rusa del otro volumen.",
+      "texto": "Russian painting (PINTURA), de Daniel Kiecol, mantiene autor y serie PINTURA con un título distinto al de American painting (PINTURA). Spanish painting 1 (PINTURA), de Emma Hansen, conserva la serie y cambia la firma.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9783741937408"
+        "isbn-9783741937408",
+        "isbn-9783741937439"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab26727ebae447cb",
+  "fuente_hash": "85e85803c4b3fe43",
   "origen": "meta-web"
 }

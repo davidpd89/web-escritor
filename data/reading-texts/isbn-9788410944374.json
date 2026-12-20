@@ -1,27 +1,55 @@
 {
   "id": "isbn-9788410944374",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la inteligencia artificial desde una perspectiva empresarial y humana. Queda fuera de las expectativas de quienes buscan aprender programación, desarrollar algoritmos o utilizar herramientas de inteligencia artificial mediante ejercicios prácticos.",
+      "texto": "El juego de tronos de la IA se centra en las rivalidades entre los dirigentes de OpenAI, Microsoft, NVIDIA, Anthropic y Grok. Gustavo Entrala examina cómo Elon Musk, Sam Altman, Satya Nadella, Jensen Huang y Dario Amodei intervienen en la disputa por el control de la inteligencia artificial. Su enfoque interesa a lectores adultos que buscan comprender las relaciones de poder entre estas empresas y sus responsables.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La competencia por dominar la inteligencia artificial se presenta como una confrontación de intereses empresariales y ambiciones personales. Gustavo Entrala contrapone la influencia de los chips de NVIDIA, la infraestructura de Microsoft y las estrategias de OpenAI, Anthropic y Grok. El análisis incorpora las decisiones, los conflictos y las incertidumbres de quienes dirigen estas organizaciones.",
+      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 256 páginas y permite consultar o anotar los pasajes dedicados a cada empresario sobre papel. La versión Kindle facilita la búsqueda de nombres y conceptos, además de permitir la lectura desde dispositivos compatibles.",
+      "texto": "El juego de tronos de la IA puede adquirirse en tapa blanda o Kindle. La edición impresa de La Esfera de los Libros tiene 256 páginas en castellano y corresponde al ISBN 9788410944374. Kindle ofrece la alternativa digital al volumen publicado el 11 de noviembre de 2026.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "idioma",
+        "isbn13",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La era de la extracción: Cómo las plataformas tecnológicas conquistaron la economía y amenazan nuestro futuro, de Tim Wu, comparte con El juego de tronos de la IA el interés por la concentración de poder tecnológico. Tim Wu examina cómo las plataformas acumulan riqueza y capacidad económica; Gustavo Entrala se concentra en las rivalidades personales y empresariales de Elon Musk, Sam Altman y otros responsables de la inteligencia artificial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413619460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1a740cba5a6335dc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "54c370048ba4f2ef",
+  "origen": "copilot-web"
 }

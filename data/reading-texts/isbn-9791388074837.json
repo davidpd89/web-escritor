@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómics de aventuras interesados en la obra de Roy Crane y en el periodo 1952-1953 que identifica el título. Resulta menos adecuado para quienes prefieren novelas de aventuras narradas exclusivamente mediante texto.",
+      "texto": "Buz Sawyer 1952-1953, de Roy Crane, se incluye en cómic y novela gráfica y también en aventuras. Las fechas 1952-1953 delimitan el periodo reunido en 168 páginas por Sin Fronteras, dato central para quien sigue la serie por años.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 168 páginas de narrativa gráfica durante las sucesivas consultas y relecturas. Su encuadernación también responde a las necesidades de quienes buscan conservar el volumen en una colección personal de cómics.",
+      "texto": "Sin Fronteras lo publica en tapa dura, con ISBN 9791388074837 y fecha 2026-07-30. Roy Crane firma las 168 páginas en castellano de Buz Sawyer 1952-1953, sin Kindle ni audiolibro en la relación de formatos.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "categorias"
+        "isbn13",
+        "fecha_publicacion",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casaca Roja nº 01: 1 (Ciencia ficción), de Geoff Johns, Bryan Hitch, Andrew Currie y Brad Anderson, comparte con Buz Sawyer 1952-1953 el formato gráfico seriado. Buz Sawyer 1952-1953 se ordena por años, 1952-1953, y firma Roy Crane.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388100123"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f681af9e0fa3f0c8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

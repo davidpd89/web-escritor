@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gracie Page sitúa el romance juvenil en un verano, con 352 páginas para lectoras y lectores jóvenes. Quien busque romance adulto o fantasía con mundos inventados encontrará aquí una historia de otro registro.",
+      "texto": "Un verano que no se olvida es el punto de partida de la historia de Gracie Page en Un verano que no olvidaré. Son 352 páginas centradas en ese verano concreto que anuncia el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 352 páginas se llevan bien en mochila o bolso para leer fuera de casa. Para prestarlo entre amigas resulta práctico, aunque la cubierta flexible se marca antes que una rígida.",
+      "texto": "Harpercollins publica Un verano que no olvidaré en tapa blanda, con 352 páginas. Ese es el único formato disponible, sin Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El último beso del verano (Ficción juvenil), de Jessica Felleman, comparte verano y ficción juvenil con Un verano que no olvidaré. Gracie Page pone el acento en un verano que no se olvida, mientras aquel título lo pone en un último beso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427254978"
       ]
     }
   ],

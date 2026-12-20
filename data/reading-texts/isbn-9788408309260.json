@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de historia dispuestos a abordar 896 páginas sobre la Gran Armada. Quien busque una síntesis breve encontrará aquí un estudio extenso de Geoffrey Parker y Colin Martin.",
+      "texto": "Geoffrey Parker y Colin Martin revisan La Gran Armada en una historia de 896 páginas. El subtítulo la presenta como una nueva historia de esa flota, con un alcance que exige lectura sostenida.",
       "evidencias": [
+        "autores",
         "titulo",
         "numero_paginas",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda es un libro de bolsillo de Booket, voluminoso por sus 896 páginas y mejor para leer La Gran Armada: Una nueva historia de la mayor flota jamás vista desde la creación del mundo apoyado en casa. En Kindle se lleva en el móvil o en un lector sin cargar el peso físico, útil para consultar en viajes o retomar la lectura fuera.",
+      "texto": "La Gran Armada, de Geoffrey Parker y Colin Martin, suma 896 páginas en el libro de bolsillo de Booket, en tapa blanda. Frente a ese volumen, el Kindle disponible evita cargar con las 896 páginas en papel de esta historia en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "edicion",
+        "formatos_disponibles",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Objetivo: Democracia: Crónica del proceso político que transformó España (Historia), de Juan Fernández-Miranda, comparte el enfoque histórico sobre España. La Gran Armada se concentra en una flota concreta, mientras que aquel título abarca un proceso político completo.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467079029"
       ]
     }
   ],

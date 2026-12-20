@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Narcopedia (Spanish Edition), de Alejandro Almazán, encaja con lectores adultos de ensayo sobre poder y política que buscan no ficción documentada. No encaja con quien busque novela o memorias personales, aunque la editorial lo lista también en biografías y memorias.",
+      "texto": "Alejandro Almazán firma en solitario Narcopedia, ubicado por Penguin Random House Grupo Editorial entre biografías y memorias, ensayo y poder y política. Sus 600 páginas lo plantean como lectura extensa de política y actualidad, no como un ensayo breve.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 600 páginas piden lectura en mesa y facilitan el subrayado y la consulta. En Kindle ocupa poco en el móvil y permite búsquedas rápidas dentro de un texto extenso.",
+      "texto": "600 páginas en castellano componen Narcopedia, de Alejandro Almazán, publicado por Penguin Random House Grupo Editorial el 16 de febrero de 2027. El impreso es en tapa blanda. También se ofrece en Kindle, sin audiolibro entre los formatos disponibles.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "idioma",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Aduana: La historia real del policía que vendió el Estado al narcotráfico (No Ficción), de Brais Cedeira, comparte foco en narcotráfico y poder, pero Narcopedia se presenta como obra de referencia y no como caso policial concreto. Frente a 99 fraudes: Así nos engañan, de Rubén Sánchez, se diferencia al centrarse en crimen organizado y política en lugar de engaños al consumidor.",
+      "texto": "La cara oculta de Sheinbaum / The Hidden Face of the President, de Elena Chávez, centra su título en una figura concreta, Sheinbaum. Narcopedia, de Alejandro Almazán, plantea en cambio su asunto desde el término que da título al libro.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788409929818",
-        "isbn-9788408319054"
+        "isbn-9786073880244"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "70f4e10f178b7dd1",
+  "fuente_hash": "15998d7c20dcef41",
   "origen": "meta-web"
 }

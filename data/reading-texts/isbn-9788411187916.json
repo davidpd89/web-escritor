@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historia y ensayo se cruzan en Pasajes 73, firmado por Cristina Vidal Lorenzo y M. Cruz Romeo Mateo para lectores adultos atraídos por el trabajo académico y documental. No resulta adecuado para quien busque entretenimiento rápido o ficción sin aparato crítico.",
+      "texto": "Cristina Vidal Lorenzo y M. Cruz Romeo Mateo firman Pasajes 73, clasificado en ensayo e historia. Sus 194 páginas y la edición universitaria sitúan la lectura en un marco académico.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda llega este volumen de 194 páginas de Publicacions de la Universitat de València. Es un tamaño cómodo para estantería universitaria y lectura pausada, sin versiones digitales ni de audio.",
+      "texto": "Pasajes 73 consta en tapa blanda de Publicacions de la Universitat de València, con ISBN 9788411187916 y fecha 2026-07-29. Cristina Vidal Lorenzo y M. Cruz Romeo Mateo firman las 194 páginas en castellano, sin Kindle ni audiolibro registrados.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La aventura del trabajo: 22 (Prismas), de Fernando Díez Rodríguez, comparte con Pasajes 73 la numeración visible en el título. Pasajes 73 firman Cristina Vidal Lorenzo y M. Cruz Romeo Mateo, con clasificación en ensayo e historia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411188135"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "31f4b0f2e11ea483",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

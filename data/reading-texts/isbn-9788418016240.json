@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A quienes siguen la fotografía, el arte y diseño y las biografías les interesará César Lucas: Un todoterreno de la fotografía, de Julio Ferrer y María Nadal. No encaja con quien busca ficción inventada ni literatura infantil.",
+      "texto": "César Lucas y la fotografía protagonizan el libro de Julio Ferrer y María Nadal, clasificado en biografías y memorias y arte y diseño. El subtítulo Un todoterreno de la fotografía define su retrato.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los 200 páginas de Editorial Modus Operandi se editan solo en tapa blanda, un formato manejable tanto para lectura pausada en casa como para llevar de viaje o regalar sin excesivo volumen. No dispone de tapa dura, Kindle ni audiolibro.",
+      "texto": "Editorial Modus Operandi publica César Lucas: Un todoterreno de la fotografía, de Julio Ferrer y María Nadal, en tapa blanda con 200 páginas en castellano. Solo aparece ese formato entre los disponibles para este libro de biografías y memorias y arte y diseño.",
       "evidencias": [
-        "numero_paginas",
         "editorial",
-        "formatos_disponibles"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo cambiar tu vida con Sorolla (Ensayo), de César Suárez, también gira en torno a una figura artística, Sorolla, pero se anuncia como ensayo. José María Gil: 10 (Islas de Memoria), de Benito Cabrera Hernández, cambia de protagonista a José María Gil.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410251021",
+        "isbn-9788426418005"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "749a830c46ce0c74",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

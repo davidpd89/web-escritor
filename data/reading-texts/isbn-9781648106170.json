@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Misterio y thriller en castellano con extensión media, Sleeper Code: Una Novela (Kevin McGuire) de Kevin McGuire tiene 346 páginas. No encaja con quien evita el thriller o prefiere relato gráfico, porque es novela.",
+      "texto": "Misterio, aventuras y arte y diseño sitúan Sleeper Code: Una Novela (Kevin McGuire) según su clasificación editorial. Kevin McGuire firma una novela en castellano publicada por Perfect Publishing el 2026-08-27. Sus 346 páginas la colocan en una extensión de novela larga frente a un relato breve.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sleeper Code: Una Novela (Kevin McGuire) de Kevin McGuire está en Tapa blanda y en Kindle. La tapa blanda tiene 346 páginas y deja subrayar y prestar; es la edición de Perfect Publishing en castellano de 2026-08-27. En Kindle se lleva completo en el móvil y permite cambiar tamaño de letra y buscar texto.",
+      "texto": "346 páginas tiene el impreso de Perfect Publishing en tapa blanda. También consta Kindle entre los formatos de Sleeper Code: Una Novela (Kevin McGuire).",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de Madama Butterfly: 69 (Cum Sideris Narrativa) comparte la idea de secreto que sugiere Sleeper Code, con Madama Butterfly en su título. Lady Marian desplaza el foco hacia el personaje nombrado en portada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "formato_edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388285257",
+        "isbn-9788419621375"
       ]
     }
   ],

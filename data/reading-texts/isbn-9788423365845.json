@@ -4,19 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "encaja con lectores adultos interesados en Juan José Ballesta, el cine y la fama. no encaja con quien busca ficción o un texto sin componente biográfico.",
+      "texto": "Juan José Ballesta repasa en La vida mejor: El Bola, la fama, el cine y todo lo demás (Imago Mundi) su relación con El Bola, la fama y el cine. Es memoria personal, no historia general del cine.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "en tapa blanda son 176 páginas para leer en papel y prestar o regalar. en Kindle se lleva en el móvil o en un lector sin ocupar espacio en la bolsa.",
+      "texto": "La vida mejor: El Bola, la fama, el cine y todo lo demás (Imago Mundi) consta en tapa blanda y en Kindle. Ediciones Destino fija el impreso en 176 páginas, publicado el 2024-10-16. La elección queda entre ese papel y la lectura en Kindle.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desde que era un crío, de Locus, también mira hacia la infancia desde el título. La vida mejor: El Bola, la fama, el cine y todo lo demás (Imago Mundi) se distingue por atar ese pasado a El Bola y a la fama.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399084894"
       ]
     }
   ],

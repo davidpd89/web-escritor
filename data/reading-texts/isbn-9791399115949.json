@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados a la fauna salvaje interesados en reconocer los rastros del zorro y conocer las leyendas relacionadas con este animal. Su atención a una especie concreta responde a intereses diferentes de los de quien busca una guía general de mamíferos o un libro sobre animales domésticos.",
+      "texto": "Rastros y leyendas del zorro son el doble eje de Al encuentro del zorro, dentro de Colección Naturaleza Salvaje. José Ramón de Camps Galobart dedica 216 páginas a ese animal esquivo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 216 páginas en un volumen que puede transportarse durante las salidas a la naturaleza. El soporte físico permite señalar los pasajes dedicados a los rastros del animal y recuperarlos en consultas posteriores.",
+      "texto": "Editorial Carbrame lo edita en tapa blanda con 216 páginas en castellano. Al encuentro del zorro no figura en tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las aves de nuestros jardines, ciudades y pueblos (NATURALEZA), de Antoine Isambert y Sandra Lefrançois, también observa animales cercanos, pero son aves de jardines y pueblos. Al encuentro del zorro se centra en un solo animal, el zorro, y en sus rastros y leyendas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387881269"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "defecdbd2915aa8c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

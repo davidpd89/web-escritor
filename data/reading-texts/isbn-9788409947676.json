@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vida Libre: Una carta viva del alma se orienta hacia lectores interesados en el desarrollo personal y la espiritualidad. Sus 80 páginas encajan con quienes buscan una lectura breve de reflexión personal, frente a quienes necesitan un manual técnico o académico.",
+      "texto": "Santiago Muñiz presenta Vida Libre como Una carta viva del alma. Sus 80 páginas y su inclusión en autoayuda y biografías y memorias marcan una lectura breve de tono personal.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 80 páginas en un volumen de extensión reducida que puede leerse en pocas sesiones. El soporte físico permite subrayar pasajes, incorporar reflexiones personales y volver sobre fragmentos concretos.",
+      "texto": "80 páginas componen Vida Libre: Una carta viva del alma en tapa blanda. Vida Libre es también el nombre editorial y no consta Kindle ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Encontrar un hogar: Reflexiones sobre el amor, la nostalgia, la muerte y Dios enumera esos temas en su subtítulo. Vida Libre: Una carta viva del alma, de Santiago Muñiz, se define en cambio como una carta y no como reflexiones sobre Dios.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413445090"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dcedb0d9727e5db4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

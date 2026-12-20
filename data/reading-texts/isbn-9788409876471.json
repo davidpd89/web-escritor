@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ingrediente secreto encaja con lectores de Infantil y juvenil que buscan un álbum corto para leer acompañado. Con 32 páginas en tapa dura, de Saioa López Rico y Agustina Mattar, pide lectura pausada y no encaja si se busca capítulo largo o trama autónoma.",
+      "texto": "El ingrediente secreto es un álbum de 32 páginas escrito por Saioa López Rico y Agustina Mattar, pensado para lectura breve en voz alta con público infantil. Su tono ligero y extensión reducida encajan con primeros lectores en castellano. Lo edita Saioa López Rico el 2026-12-19.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "autores",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El ingrediente secreto solo está en Tapa dura, con 32 páginas y edición de Saioa López Rico publicada el 2026-12-19. La tapa dura aguanta la lectura repetida y el préstamo en casa, mantiene plano el álbum para ver la ilustración y funciona bien como regalo para Infantil y juvenil.",
+      "texto": "El catálogo registra únicamente la edición en Tapa dura para El ingrediente secreto, con 32 páginas y texto en castellano. Esta encuadernación de Saioa López Rico concentra todo el recorrido del libro en un formato físico único, sin variantes digitales ni de audio listadas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de 444 chistes de fútbol para marcar gol: Libro de chistes para niños y niñas (No ficción ilustrados), de Pau Clua, Àlex López: 444 chistes de fútbol para marcar gol: Libro de chistes para niños y niñas (No ficción ilustrados), de Pau Clua, Àlex López., aquí no hay recopilación de chistes deportivos ni 444 entradas. Con Academia Unicornio. El templo secreto: Narrativa 1, de Academia Unicornio: Academia Unicornio. se separa por no plantearse como entrega inicial de una serie narrativa escolar.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419085665",
+        "isbn-9788408314707"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7876bc002f4c1089",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

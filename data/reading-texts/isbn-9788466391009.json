@@ -1,30 +1,48 @@
 {
   "id": "isbn-9788466391009",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a personas adultas interesadas en resolver dudas sobre el TDAH, tanto por motivos personales como para comprender mejor a alguien de su entorno. Su enfoque en la edad adulta lo diferencia de las lecturas centradas en el desarrollo infantil y las dificultades escolares.",
+      "texto": "TDAH en el adulto: La respuesta a todas tus preguntas (Best Seller | No Ficción), de Dra. Juncal Sevilla, limita el tema a la etapa adulta y lo organiza como respuestas a preguntas. Sus 176 páginas en Penguin Bolsillo lo hacen una guía breve de psicología sobre ese diagnóstico en adultos.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Penguin Bolsillo presenta TDAH en el adulto: La respuesta a todas tus preguntas (Best Seller | No Ficción), de Dra. Juncal Sevilla, como libro de bolsillo en tapa blanda. Son 176 páginas en castellano, con fecha de publicación 2026-06-25, dentro de psicología. No constan Kindle, audiolibro ni tapa dura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda concentra en 176 páginas una propuesta de divulgación psicológica centrada en el TDAH adulto. Su extensión permite organizar la lectura en sesiones breves y el papel facilita señalar dudas o anotar cuestiones que el lector quiera abordar posteriormente en una consulta profesional.",
+      "modulo": "lecturas_afines",
+      "texto": "TDAH: de la lucha a la estrategia: Guía imprescindible para comprender tu mente y gestionar tu vida (Divulgación) comparte autora, Dra. Juncal Sevilla, y tema. TDAH en el adulto: La respuesta a todas tus preguntas (Best Seller | No Ficción) se distingue por limitarse al adulto.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788403526822"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d95589029aaa8504",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3e9185da21fa9bb7",
+  "origen": "meta-web"
 }

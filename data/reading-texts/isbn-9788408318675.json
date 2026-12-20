@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una novela histórica con aventuras y un espía como figura central, según el título El espía (Novela), de Jorge Díaz. Con 432 páginas, pide más tiempo que una lectura breve y no encaja igual con quien evite los marcos históricos.",
+      "texto": "El espía (Novela), de Jorge Díaz, se clasifica en novela histórica y misterio y thriller, con aventuras e historia en la clasificación editorial. El protagonista anunciado es un espía, sin nombre propio en el título. Booket lo publica en castellano con 432 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, como libro de bolsillo, sus 432 páginas se llevan en papel sin el peso de una edición mayor. Kindle aligera esa extensión en viajes y el audiolibro permite avanzar escuchando cuando no se puede leer.",
+      "texto": "432 páginas en libro de bolsillo de Booket forman una vía para El espía (Novela), de Jorge Díaz, clasificado en novela histórica y misterio y thriller. Constan además tapa dura, tapa blanda, Kindle y audiolibro, con edición en castellano fechada el 8 de abril de 2026. Hay, por tanto, encuadernación rígida y flexible junto a lectura en Kindle y escucha en audiolibro.",
       "evidencias": [
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "titulo",
+        "autores",
+        "categorias",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más cercana es La reina de Tánger (Autores Españoles e Iberoamericanos), también de Jorge Díaz, presentada con la idea de aprender a mentir para sobrevivir. Tengo en mí todos los sueños del mundo (Best Seller | Ficción), del mismo autor, comparte autoría, mientras que El espía (Novela) pone el acento en el espionaje dentro de un marco histórico.",
+      "texto": "La reina de Tánger (Autores Españoles e Iberoamericanos), de Jorge Díaz, comparte autor y sitúa Tánger en el título. El espía (Novela) pone el foco en un espía y se clasifica en novela histórica.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408332220",
-        "isbn-9788466338790"
+        "isbn-9788408332220"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4614b50d8885b8d",
+  "fuente_hash": "70a507febf7cea7b",
   "origen": "meta-web"
 }

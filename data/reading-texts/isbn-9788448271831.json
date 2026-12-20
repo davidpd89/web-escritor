@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a quienes buscan una aproximación histórica breve y de consulta rápida; no se ajusta a quien espere ficción ni un tratado extenso. Editado por Generalitat Valenciana en castellano, tiene 52 páginas.",
+      "texto": "Francesc Torres Faus y Francisca Ortega Dicha proponen un recorrido documental y visual en torno a Jaime I. Quien busca historia centrada en Jaime I, con apoyo visual anunciado en el título, tiene aquí 52 páginas de la Generalitat Valenciana.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el único formato disponible para Jaime I, un viaje documental y visual, y sus 52 páginas hacen que sea fácil de hojear, revisar o llevar en carpeta. Encaja bien para consulta puntual o regalo breve de Generalitat Valenciana. No dispone de edición en Kindle ni de audiolibro para quienes leen en pantalla o escuchan.",
+      "texto": "Francesc Torres Faus y Francisca Ortega Dicha firman un recorrido documental y visual de solo 52 páginas en tapa blanda. La Generalitat Valenciana lo edita en castellano centrado en Jaime I, sin Kindle ni audiolibro que sustituyan ese planteamiento visual impreso.",
       "evidencias": [
+        "autores",
         "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colección Documental de la Cuadrilla Alavesa de Añana. I. Municipio de Kuartango (1332-1522): 159 (Fuentes Documentales Medievales del País Vasco) comparte el peso de lo documental. Jaime I, un viaje documental y visual se concentra en Jaime I y añade el componente visual en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399218329"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0cce45969a55cf7e",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

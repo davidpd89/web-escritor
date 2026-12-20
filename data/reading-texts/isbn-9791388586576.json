@@ -1,28 +1,45 @@
 {
   "id": "isbn-9791388586576",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien necesita un manual sobre Gestión de compras y aprovisionamiento-ADGD117PO para cubrir procesos de compra y stock. No encaja con quien busca novela o relato, porque es un manual de 274 páginas pensado para formación y consulta.",
+      "texto": "La formación en gestión de compras y aprovisionamiento empresarial constituye el objetivo de este manual. El código ADGD117PO identifica la especialidad formativa dedicada a estas funciones de abastecimiento.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en Tapa blanda dentro de la edición de Ediciones Playa Blanca en castellano. Con 274 páginas, ofrece extensión suficiente para desarrollar procesos de compra y a la vez sigue siendo manejable como libro de estudio.",
+      "texto": "Gestión de compras y aprovisionamiento-ADGD117PO cuenta con un formato impreso en tapa blanda de 274 páginas. El volumen corresponde al material formativo en castellano identificado con el ISBN 9791388586576. Ediciones Playa Blanca publicó esta versión el 15 de octubre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gestión de la morosidad-ADGN057PO (v2) y Detección, prevención y gestión del fraude-ADGN132PO comparten la especialización en funciones de gestión empresarial. Sus materias respectivas son la morosidad y el control del fraude, mientras que Gestión de compras y aprovisionamiento-ADGD117PO se ocupa de las operaciones de adquisición y abastecimiento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388586521",
+        "isbn-9791388586859"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "901924c3169d0f6d",
-  "origen": "meta-web"
+  "fuente_hash": "789c39968e806a27",
+  "origen": "chatgpt-web"
 }

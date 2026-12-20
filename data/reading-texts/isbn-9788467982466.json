@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788467982466",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien colecciona libros de arte y diseño vinculados a videojuegos y quiere el volumen Elden Ring. El libro de arte oficial. Volumen 3, de Vario Artistas. No encaja con quien busca una novela jugable o una guía de juego con instrucciones.",
+      "texto": "Elden Ring. El libro de arte oficial. Volumen 3 se identifica como libro de arte oficial y como Volumen 3. Quien sigue Elden Ring y busca material visual de esa obra tiene el volumen señalado en el título, firmado por Vario Artistas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece solo en Tapa dura, con 320 páginas en tapa dura de Norma Editorial. El gran formato en tapa dura mantiene abiertas las ilustraciones a doble página y resiste el uso como libro de consulta visual.",
+      "texto": "Norma Editorial publica las 320 páginas en tapa dura. Es el único formato disponible, sin tapa blanda, Kindle ni audiolibro para este Volumen 3.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Arte De Cuphead, de Eli Cymet, Tyler Moldenhauer, comparte la condición de libro de arte vinculado a un videojuego nombrado en el título. Elden Ring. El libro de arte oficial. Volumen 3 se diferencia por llevar Volumen 3 y la autoría de Vario Artistas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467943207"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3508f2e819e3201a",
+  "fuente_hash": "ec879ae8cc7c585e",
   "origen": "meta-web"
 }

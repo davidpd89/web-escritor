@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea y romance que prefieren una novela corta, de 152 páginas, de Claudia Muñiz. Quien busque fantasía, misterio o una historia larga de varios cientos de páginas no encontrará ese tipo de lectura aquí.",
+      "texto": "Rom com, de Claudia Muñiz, anuncia desde el título un registro de comedia romántica. Caballo de Troya lo incluye en narrativa contemporánea y romance. Sus 152 páginas lo dejan en el tramo breve frente a novelas románticas más extensas.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "editorial",
         "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda resulta práctica para una novela de 152 páginas que se puede llevar encima. El Kindle conviene a quien lea en pantalla y quiera tener Rom com junto a otros títulos sin ocupar espacio.",
+      "texto": "152 páginas tiene el impreso en tapa blanda de Caballo de Troya, con ISBN 9788417417727. Rom com también consta en Kindle, fechado editorialmente el 2024-09-19. El audiolibro no figura.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dugongo, de Ale Oseguera, ofrece otro título breve y singular frente a Rom com. Galápagos, de Fátima Vélez, desplaza el contraste hacia un nombre de lugar, mientras Claudia Muñiz usa una etiqueta de género como título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417417925",
+        "isbn-9788417417741"
       ]
     }
   ],

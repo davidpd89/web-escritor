@@ -1,27 +1,44 @@
 {
   "id": "isbn-9786630435115",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para quien estudia o ejerce en derecho y necesita El rol de los fiscales de derechos humanos en el Estado de derecho: Análisis del principio de legalidad, imputación necesaria y plazo razonable en los procesos penales del Perú. No encaja con quien busca novela o divulgación generalista, pues el título ya acota principios y procesos penales peruanos.",
+      "texto": "El estudio de los fiscales de derechos humanos en el Perú se centra en tres cuestiones procesales: legalidad, imputación necesaria y plazo razonable. Carlos Alberto Palomino Quispe examina estos principios dentro del Estado de derecho, con un enfoque jurídico centrado en los procesos penales peruanos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con 64 páginas en edición de Editorial Academica Espanola. Con esa extensión breve, el formato en papel facilita subrayar y llevarlo a clase o a vista sin añadir peso.",
+      "texto": "Editorial Academica Espanola publica este estudio jurídico en tapa blanda, con 64 páginas y texto en castellano. La edición lleva el ISBN 9786630435115 y corresponde a la obra de Carlos Alberto Palomino Quispe sobre los procesos penales del Perú.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La presunción de inocencia como garantía constitucional ecuatoriana: Afectación de la presunción de inocencia en el delito de contrabando: análisis de la sentencia N.14-19-CN/20 CCE comparte el interés por las garantías jurídicas en materia penal. Mientras ese título se centra en la presunción de inocencia y el contrabando en Ecuador, el trabajo de Carlos Alberto Palomino Quispe examina la actuación fiscal, la legalidad y los plazos procesales en Perú.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786630515848"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "efc5c1cfb855bc62",
-  "origen": "meta-web"
+  "fuente_hash": "e1964e7173acf17e",
+  "origen": "copilot-web"
 }

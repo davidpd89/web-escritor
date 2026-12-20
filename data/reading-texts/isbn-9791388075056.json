@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia y la política que quieran seguir la trayectoria de una palabra con Federico Marcon. Quien busque un relato biográfico o una crónica de un episodio concreto puede encontrar el enfoque demasiado conceptual.",
+      "texto": "Federico Marcon sigue la historia de la palabra fascismo en Fascismo: Historia de una palabra (Divulgacion histórica). Editorial Pinolia lo presenta como divulgación histórica, no como crónica de un solo país.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en la edición de Editorial Pinolia, sin otras opciones entre los formatos disponibles. Sus 496 páginas hacen que sea un ejemplar grueso, más pensado para leer en casa y marcar pasajes que para llevarlo a todas partes. Quien lo use como libro de consulta puede ir por capítulos y volver a los apartados que le interesen.",
+      "texto": "496 páginas en tapa blanda forman la única edición disponible de Editorial Pinolia. Fascismo: Historia de una palabra (Divulgacion histórica) no aparece en Kindle ni en audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "edicion",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fascismo y populismo (Serie ENDEBATE): Mussolini Hoy, de Antonio Scurati, conecta fascismo y populismo con Mussolini en el subtítulo. Federico Marcon, en cambio, organiza su libro como historia de una palabra.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410214026"
       ]
     }
   ],

@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que buscan terror y misterio en castellano y aceptan una novela de 266 páginas en tapa blanda. Si escuchas el llanto de las Dalias Negras..., de Ana María Rodríguez Jiménez, no encaja con quien evita atmósferas de tensión y con quien quiere un relato breve.",
+      "texto": "Ana María Rodríguez Jiménez sitúa esta historia bajo el motivo de las Dalias Negras, orientándola a quienes buscan intriga sombría y tensión de suspense. El título remite a una atmósfera de misterio sin detallar personajes ni subtramas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda. Con 266 páginas, la edición resulta ligera para leer en trayectos y fácil de prestar.",
+      "texto": "Doscientas sesenta y seis páginas componen la edición autopublicada en tapa blanda, sin otras presentaciones listadas. Registrada el 2026-11-09 en castellano, ofrece el texto completo en un solo volumen de bolsillo.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El guardián de Chamberí: Relatos de terror y misterio comparte el cruce entre terror y misterio, pero reúne relatos de varios autores en lugar de una firma única. Frente a Días oscuros: 52 (Noches Negras), este título no figura adscrito a la serie Noches Negras.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387690397",
+        "isbn-9791387643645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1ec35533803f60ec",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -1,40 +1,51 @@
 {
   "id": "isbn-9788491657675",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en las lecturas bíblicas dentro de la Eucaristía y en el año litúrgico. Sus 456 páginas lo orientan a la consulta y al estudio, por lo que no encaja con quien busque una lectura breve de devoción general.",
+      "texto": "Rodolfo Puigdollers Noblom se dirige aquí a adultos que trabajan con las lecturas bíblicas de la Eucaristía. El volumen es el 167 de Dossiers CPL, dato útil para situarlo en esa serie.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Palabra de Dios y año litúrgico relaciona el ciclo litúrgico con las lecturas proclamadas en la Eucaristía. Centre de Pastoral Litúrgica lo presenta dentro de religión y espiritualidad.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato práctico para consultar en casa, en la parroquia o en un grupo de estudio. Con 456 páginas, conviene tenerlo a mano como libro de referencia y marcar las partes que se usan cada semana.",
+      "texto": "456 páginas sitúan Palabra de Dios y año litúrgico entre los volúmenes extensos de Dossiers CPL, donde ocupa el número 167. Centre de Pastoral Litúrgica lo ofrece en tapa blanda, en castellano, con fecha editorial 2026-06-19. Rodolfo Puigdollers Noblom firma ese recorrido por las lecturas bíblicas en la Eucaristía.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y ámbito con La Palabra de Dios se ha hecho carne: 67 (CPL Libri), de Rodolfo Puigdollers Noblom, centrado también en la Palabra de Dios. Se diferencia de La obra del espiritu en Jesus y en la iglesia Lucas evangel (Cpl libri), de Rodolfo Puigdollers Noblom, que se centra en Lucas. Aquí el eje es el recorrido de las lecturas a lo largo del año litúrgico.",
+      "texto": "El secreto de los ritos: 166 (Dossiers CPL), de Ione Buyst, comparte serie y número contiguo, pero pone el acento en los ritos. Palabra de Dios y año litúrgico se concentra en las lecturas bíblicas dentro del año litúrgico.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788491656494",
-        "isbn-9788491657354"
+        "isbn-9788491657330"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f06da152bceea83",
+  "fuente_hash": "1866cf3cdb50cc2d",
   "origen": "meta-web"
 }

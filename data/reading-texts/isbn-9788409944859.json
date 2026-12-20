@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una historia de 318 páginas donde se cruzan Romance y Misterio y thriller firmada por Anna M. Darren. No encaja con quien no quiera un relato con crimen en el centro, ya que el título remite a un asesino.",
+      "texto": "Anna M. Darren combina misterio y romance en El Asesino del Hilo Rojo, según la clasificación editorial. El título pone en primer plano a un asesino y a un hilo rojo, dos elementos que marcan la expectativa de lectura. La novela en castellano suma 318 páginas y se publica el 2026-11-13.",
       "evidencias": [
-        "titulo",
         "autores",
+        "sinopsis_editorial",
+        "titulo",
         "numero_paginas",
-        "categorias",
-        "idioma"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 318 páginas se prestan a la lectura continuada y al préstamo; en Kindle, el mismo texto se lleva entero en el móvil y permite búsquedas. Los dos formatos disponibles son Tapa blanda y Kindle, sin audiolibro ni tapa dura para este título.",
+      "texto": "318 páginas tiene El Asesino del Hilo Rojo en tapa blanda. También consta en Kindle, sin audiolibro entre los formatos disponibles.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuenta atrás para salvarte: Un misterio romántico con páginas selladas (Ficción crossover) comparte la combinación de misterio y romance. El Asesino del Hilo Rojo se diferencia por centrar el título en un asesino, frente a la cuenta atrás y las páginas selladas de Cuenta atrás para salvarte: Un misterio romántico con páginas selladas (Ficción crossover).",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427255876"
       ]
     }
   ],

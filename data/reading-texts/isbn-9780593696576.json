@@ -4,19 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan un libro corto, de 32 páginas, de Shelly Anand. Su extensión permite una lectura completa en una sesión breve. No encaja con quien busque una novela larga o un texto para adultos.",
+      "texto": "Shelly Anand pone a Laxmi en el centro de un álbum infantil de 32 páginas publicado por Kokila en castellano. Esa extensión corta y el nombre propio del título lo orientan a una lectura compartida breve, dentro de infantil y juvenil, sin la duración de un cuento largo por capítulos.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
         "numero_paginas",
-        "autores"
+        "editorial",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura y en Kindle. La tapa dura de Kokila resiste mejor la manipulación repetida y el regalo. El Kindle permite llevarlo en el móvil o en un lector para leer fuera de casa.",
+      "texto": "Tapa dura de 32 páginas o Kindle: Kokila mantiene ambas vías para El mooch de Laxmi, fechadas el 2024-02-20. El impreso conserva el formato de álbum para mirar página a página, mientras que Kindle traslada esas mismas 32 páginas a pantalla, con código 9780593696576 para identificar la edición.",
       "evidencias": [
         "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aggie y el fantasma: Un álbum ilustrado sobre la convivencia y aprender a compartir (Àlbums Locomotora), de Matthew Forsythe, comparte el terreno del álbum ilustrado con El mooch de Laxmi. El de Shelly Anand se distingue por centrar el título en Laxmi y por sus 32 páginas en Kokila.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
         "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387883249"
       ]
     }
   ],

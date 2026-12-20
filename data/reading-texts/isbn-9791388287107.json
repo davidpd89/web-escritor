@@ -4,44 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una historia sobre el duelo, los libros y las segundas oportunidades. Tilly Nightingale recibe doce libros elegidos por Joe para los meses posteriores a su muerte. No encaja con quien prefiera evitar una trama construida alrededor de la pérdida de un marido.",
+      "texto": "Quien busque una historia de duelo y reconstrucción personal sigue a Tilly Nightingale tras la muerte de su marido en Este libro me hizo pensar en ti (VR). Libby Page articula el relato en doce lecturas mensuales que impulsan a la protagonista a salir de casa.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura construida mes a mes a partir de doce libros que empujan a Tilly Nightingale a salir de casa. El recorrido pasa por París, Nueva York, la Toscana y las playas de Bali, con Alfie como compañero. La pregunta de fondo es si seguir adelante exige dejar atrás a quien se ha perdido.",
+      "texto": "La novela cruza romance y narrativa contemporánea mediante un encargo de Joe a través de una librería, con Alfie como apoyo inesperado. Vera editó este título de 440 páginas el 23 de noviembre de 2026 con escalas en París, Nueva York, la Toscana y Bali.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 440 páginas se prestan a marcar cada uno de los doce meses de lectura de Tilly Nightingale y a regalar el ejemplar de Vera a otra persona. En Kindle se lleva sin cargar con el volumen en papel, algo práctico si se lee en trayectos o fuera de casa. La elección depende de si se prefiere anotar y conservar el libro físico o tenerlo siempre a mano en pantalla.",
+      "texto": "Este libro me hizo pensar en ti (VR) figura en Tapa blanda con 440 páginas y también dispone de edición Kindle en el catálogo. La ficha de Vera no incluye audiolibro entre las opciones listadas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Donde aún late el verano: Cuando el amor deja de esconderse: 2 (Un amor de verano), de Tatiana C.R., por el peso de una relación amorosa en el título. Se diferencia de Jane Eyre (edición especial con sobrecubierta troquelada) (La biblioteca de los libros prohibidos) (Ficción crossover), de Charlotte Brontë, porque Este libro me hizo pensar en ti (VR) parte de una viuda actual y de doce lecturas mensuales.",
+      "texto": "A diferencia de Bajo la misma estrella (Best Seller | Ficción), centrado en un romance juvenil, Este libro me hizo pensar en ti (VR) aborda la viudedad y un itinerario de un año. Con Buscando a Alaska (Best Seller | Ficción) comparte el peso de la memoria, pero cambia el instituto por el duelo adulto y los viajes.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788409928682",
-        "isbn-9788427259782"
+        "isbn-9788466335362",
+        "isbn-9788466335355"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f41644824aebe6c4",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

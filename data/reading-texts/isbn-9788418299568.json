@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788418299568",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Instante es semilla viva, de María García Marqués encaja con lectores adultos interesados en el arte y el diseño. Con 124 páginas, no encaja con quien busque una novela ni un manual extenso.",
+      "texto": "María García Marqués firma El Instante es semilla viva dentro del arte y diseño. Quien sigue publicaciones artísticas de Madrid Destino Cultura Turismo y Negocio encontrará aquí una obra breve centrada en ese instante del título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato manejable para hojear sus 124 páginas en casa o en el estudio. Esa extensión lo hace cómodo para una lectura seguida y para volver a páginas concretas.",
+      "texto": "124 páginas componen el volumen en tapa blanda publicado por Madrid Destino Cultura Turismo y Negocio. No consta otra encuadernación entre los formatos disponibles para esta obra de María García Marqués.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cruz Novillo comparte el terreno del arte y diseño con El Instante es semilla viva. La diferencia visible está en el foco nominal: Cruz Novillo pone un nombre propio en el título, mientras María García Marqués titula desde la imagen del instante como semilla viva.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788418299582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "beaeabce0770c761",
+  "fuente_hash": "e4fa4c9dc3097674",
   "origen": "meta-web"
 }

@@ -4,19 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Fantasía extensa y quiere empezar una serie; el título lo identifica como el n.º 1. No encaja con quien prefiere novelas cortas y autoconclusivas sin continuidad entre entregas.",
+      "texto": "Claudia la Foret plantea en El fenix que volo a la montaña rota 1 el ocaso de la magia una fantasía de 596 páginas. El título lo identifica como el n.º 1 y une un fénix, una montaña rota y el ocaso de la magia.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 596 páginas que piden marcapáginas y tiempo de lectura largo. Ese formato facilita llevarlo en mochila y anotar genealogías o mapas sin depender de batería.",
+      "texto": "Claudia la Foret publica con El Transbordador un volumen en tapa blanda de 596 páginas, sin tapa dura, Kindle ni audiolibro entre los formatos disponibles. Es una edición extensa en castellano, con el número 1 indicado en el título y publicación en 2026.",
       "evidencias": [
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Animal Jack 2 la montaña mágica también sitúa una montaña en el título, aunque calificada de mágica y con el número 2. Aquí la montaña está rota y el título añade el ocaso de la magia, con el número 1.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387744410"
       ]
     }
   ],

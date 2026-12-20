@@ -1,31 +1,42 @@
 {
   "id": "isbn-9788408269472",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara estancia en París y quiere una guía manejable de 224 páginas en castellano de Catherine Le Nevez, Jean-Bernard Carillet, Fabienne Fong Yan. No encaja con quien busca narrativa de ficción o un ensayo sobre viajes, porque el contenido es una guía práctica de Geoplaneta.",
+      "texto": "París concentra esta guía De cerca de Lonely Planet, firmada por Catherine Le Nevez, Jean-Bernard Carillet y Fabienne Fong Yan. El 7 del título marca su lugar dentro de Guías De cerca Lonely Planet.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 224 páginas que se hojean rápido en ruta y resisten el uso en calle y metro. Para esta edición de Geoplaneta, ese formato permite marcar páginas y llevarla en el bolso sin depender de batería.",
+      "texto": "Catherine Le Nevez, Jean-Bernard Carillet y Fabienne Fong Yan reúnen París de cerca 7 en 224 páginas de Guías De cerca Lonely Planet. Geoplaneta lo edita en castellano en tapa blanda, con fecha de 2023-05-24, sin otra presentación recogida para esta guía parisina.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "titulo",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "París de cerca 8: Todo lo imprescindible para una escapada: rutas a pie, mapas y los mejores lugares (Guías De cerca Lonely Planet) continúa la misma línea De cerca con numeración posterior. París de cerca 7 comparte a Jean-Bernard Carillet y Fabienne Fong Yan entre sus firmas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408316336"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "70518a9c5bf37fe1",
+  "fuente_hash": "e2da89248f96fb52",
   "origen": "meta-web"
 }

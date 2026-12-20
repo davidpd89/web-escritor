@@ -4,24 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica interesados en el periodo iniciado en 1922 y observado desde un hotel. No encaja con quien busque acción en escenarios cambiantes, porque el conde Aleksandr Ilich Rostov permanece confinado en el hotel Metropol.",
+      "texto": "Quienes siguen tramas de confinamiento prolongado y crónica de época encuentran en el conde Aleksandr Ilich Rostov a un aristócrata recluido en el hotel Metropol. La condena conmutada en 1922 convierte el edificio en escenario de más de tres décadas de vida cotidiana. Amor Towles sostiene el relato en conversaciones, afectos y secretos de huéspedes más que en acción bélica.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone seguir durante más de tres décadas a un aristócrata condenado por los bolcheviques y recluido por arresto domiciliario. La vida del hotel Metropol y los lazos con sus personajes contrastan con los cambios turbulentos del exterior.",
+      "texto": "Un caballero en Moscú combina ficción de personaje con la cronología posterior a 1922 en el entorno del Kremlin y el Bolshói. El contraste entre el lujo del Metropol y el comité revolucionario vertebra esta novela histórica de 512 páginas. Amor Towles mantiene la acción dentro del hotel durante más de tres décadas.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 512 páginas se presentan como edición de regalo y aguantan mejor la conservación en casa. En Kindle, Un caballero en Moscú se lleva en el móvil sin cargar el volumen.",
+      "texto": "Tapa dura, Kindle y Audiolibro componen las opciones de esta edición de Salamandra fechada el 2026-11-12 con 512 páginas. El volumen en tapa dura responde a la presentación de regalo indicada en el catálogo. Audiolibro y Kindle ofrecen alternativas para quienes priorizan la escucha o la lectura electrónica.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
         "sinopsis_editorial"
@@ -29,19 +35,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La autopista Lincoln (Best Seller | Ficción), de Amor Towles, porque comparten autor. Se diferencia por el escenario del hotel Metropol y el periodo iniciado en 1922, frente a otro título sin esa referencia en su nombre.",
+      "texto": "Frente a M. 1 - El hijo del siglo (Best Seller | Ficción), de Antonio Scurati, Un caballero en Moscú concentra el conflicto en un solo espacio cerrado en vez de desplegar una crónica política coral. Con La autopista Lincoln (Best Seller | Ficción), de Amor Towles, comparte la escritura del autor, aunque cambia el hotel moscovita por un recorrido en movimiento.",
       "evidencias": [
+        "titulo",
         "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466381970"
+        "isbn-9788466381970",
+        "isbn-9788466355780"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8dcd044552272636",
-  "origen": "meta-web"
+  "fuente_hash": "c613de41236e2418",
+  "origen": "gemini-web"
 }

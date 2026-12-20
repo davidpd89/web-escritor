@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores jóvenes que disfrutan del manga de fantasía y aventuras. El título lo identifica como el n.º 04, por lo que encaja menos con quienes buscan iniciarse en una colección desde su primer volumen o prefieren las novelas en prosa.",
+      "texto": "Ultra God Mission nº 04 es la entrega de Dragon Ball Heroes firmada por Yoshitaka Nagayama. Se clasifica como Manga Shonen, con fantasía y aventuras.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite incorporar las 176 páginas del manga a una colección física y consultar las ilustraciones sobre papel. La edición Kindle facilita llevar el volumen en un dispositivo electrónico sin ocupar espacio en la estantería.",
+      "texto": "176 páginas en tapa blanda componen la edición de Planeta Cómic de Dragon Ball Heroes Ultra God Mission nº 04: 4 (Manga Shonen). También hay Kindle para esta entrega de Yoshitaka Nagayama, con ISBN 9791387919801 en el impreso registrado. No consta audiolibro y la publicación editorial es el 20 de mayo de 2026.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dragon Ball Super nº 01: 1 (Manga Shonen), de Akira Toriyama, abre otra línea con el nº 01. Dragon Ball Heroes Ultra God Mission nº 04 lo firma Yoshitaka Nagayama y avanza hasta la cuarta entrega.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491460008"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8b121d980d43b59f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

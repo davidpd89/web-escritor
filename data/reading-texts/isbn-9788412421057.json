@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca biografías y memorias relacionadas con el arte, escritas por Sonia Sendra Crespo. No encaja con quien espera ficción, porque el título lo presenta como ensayo y biografías y ocupa 314 páginas.",
+      "texto": "Cassen bromeando con mi padre (Ensayo y biografias), de Sonia Sendra Crespo, se sitúa en el ámbito biográfico y artístico. Su título vincula a Cassen con una relación familiar y la obra figura entre las publicaciones de biografías, memorias e historia de Editorial Amarante.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Amarante, de 2021-11-01, es en tapa blanda y tiene 314 páginas en castellano. Para un libro de biografías y memorias de Sonia Sendra Crespo, ese formato facilita llevarlo fuera de casa, leer en trayectos y guardarlo en un bolso o una mochila sin cargar con unas cubiertas rígidas. Si el destino principal es regalarlo o conservarlo mucho tiempo en una estantería, habrá que asumir que la tapa blanda se marca antes en esquinas y lomo con el uso repetido.",
+      "texto": "Editorial Amarante publicó Cassen bromeando con mi padre (Ensayo y biografias) en tapa blanda. El volumen de Sonia Sendra Crespo tiene 314 páginas, está escrito en castellano y corresponde a la edición publicada en noviembre de 2021.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "fecha_publicacion",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "categorias",
-        "autores"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El silencio de una artista, la pianista Sara Guzman (Ensayo y biografias) comparte con Cassen bromeando con mi padre (Ensayo y biografias) el interés por figuras vinculadas al arte. El primero identifica a una pianista como protagonista, mientras que el libro de Sonia Sendra Crespo relaciona a Cassen con la figura paterna mencionada en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412408072"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7ae9c8423ddc97a9",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

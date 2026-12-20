@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La obra de Sergio Gil Torrijos encaja con lectores de aventuras históricas interesados en recuperar personajes de la tradición literaria. Sus 224 páginas ofrecen una extensión relativamente contenida para quienes buscan una novela histórica sin abordar una narración de gran longitud.",
+      "texto": "Sergio Gil Torrijos presenta Hidalgo; la última aventura de don quijote (Novela Histórica) como una última aventura de don quijote. Quien busca novela histórica con ese personaje como eje tiene aquí esa propuesta delimitada.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 224 páginas en un volumen de extensión moderada. Este formato facilita llevar la novela durante los desplazamientos cotidianos y alternar la lectura en casa con sesiones fuera de ella.",
+      "texto": "Sergio Gil Torrijos es el autor de Hidalgo; la última aventura de don quijote (Novela Histórica), identificado con el ISBN 9791370204297. Almuzara lo publica el 2026-09-01 en castellano, con 224 páginas. El único formato listado es tapa blanda, sin Kindle, tapa dura ni audiolibro.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "isbn13",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desterrados de castilla: Aventura, traición y venganza en las Indias comparte el componente de aventura histórica, con traición y venganza en las Indias. Hidalgo; la última aventura de don quijote (Novela Histórica) se diferencia por centrarse en don quijote.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410907478"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7767f856167e10cc",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

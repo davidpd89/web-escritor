@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los ojos brillantes del bosque combina fantasía con elementos de terror y romance, por lo que se orienta a lectores adultos interesados en el cruce de esos géneros. Erin A. Craig firma una obra de 416 páginas que también aparece vinculada a la aventura. Quien busque una historia exclusivamente romántica, sin componentes fantásticos ni inquietantes, encontrará un planteamiento distinto.",
+      "texto": "Erin A. Craig sitúa Los ojos brillantes del bosque entre aventuras y fantasía, con un bosque que mira desde el título. Sus 416 páginas dan espacio a un mundo fantástico desarrollado, no a un cuento breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 416 páginas, Los ojos brillantes del bosque permite elegir entre tapa blanda y Kindle. La edición física de Umbriel sirve para leer en papel y conservar el volumen en la biblioteca; Kindle permite llevar la misma obra en un lector electrónico o dispositivo compatible. La elección depende de si se prefiere manejar un libro físico o leer en pantalla.",
+      "texto": "Umbriel fecha la novela de Erin A. Craig el 19 de mayo de 2026, con ISBN 9791387749033. El ejemplar en castellano suma 416 páginas en tapa blanda. Kindle consta como alternativa registrada a ese volumen físico.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La maldición del dragón, de Elise Kova, pone un dragón y una maldición en el centro del reclamo. La novela de Erin A. Craig desplaza ese foco hacia un bosque, sin dragón nombrado en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387749095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d79c5bc0bbdac73a",
-  "origen": "copilot-web"
+  "fuente_hash": "fc47d9705a0a5b24",
+  "origen": "meta-web"
 }

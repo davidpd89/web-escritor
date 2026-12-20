@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de crecimiento personal que quieran un libro breve, de 192 páginas, organizado en torno a cuatro juegos. Maribel Martinez de Murguia lo plantea desde la autoayuda. No encaja con quien busque una novela o un tratado extenso sobre psicología.",
+      "texto": "Maribel Martinez de Murguia organiza Los cuatro juegos (Crecimiento personal) en torno a cuatro juegos, según el título. Es un libro de desarrollo personal de 192 páginas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores",
-        "sinopsis_editorial"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en la edición de Urano. Sus 192 páginas lo hacen ligero para llevar y releer por partes. En papel resulta práctico para marcar páginas y retomar ejercicios o ideas.",
+      "texto": "Urano edita Los cuatro juegos (Crecimiento personal) en tapa blanda, sin otra opción entre los formatos disponibles. El volumen suma 192 páginas.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "edicion",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El poder de tu alter ego: Crea una identidad secreta para desarrollar todo tu potencial (Crecimiento personal), de Todd Herman, comparte la colección Crecimiento personal. Los cuatro juegos (Crecimiento personal), de Maribel Martinez de Murguia, se estructura en cambio alrededor de cuatro juegos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387662356"
       ]
     }
   ],

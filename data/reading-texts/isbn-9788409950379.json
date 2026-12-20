@@ -1,30 +1,50 @@
 {
   "id": "isbn-9788409950379",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de religión y espiritualidad que usen cuadernos de trabajo personal en castellano. Mi vida mi viaje mi historia: Cuaderno Espiritual, de Elena Sánchez Vallés, con 129 páginas en tapa blanda, no encaja con quien busque novela o estudio histórico.",
+      "texto": "Elena Sánchez Vallés convierte Mi vida mi viaje mi historia en un Cuaderno Espiritual de 129 páginas. Autoayuda, familia y crianza aparecen en su presentación editorial, junto a Religión y espiritualidad en la clasificación. Es una propuesta breve en castellano, firmada y editada por la propia Elena Sánchez Vallés.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "categorias",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con 129 páginas. Ese soporte permite escribir, subrayar y llevar el cuaderno como objeto de uso diario, función que no ofrece una edición digital.",
+      "texto": "129 páginas en papel blando componen el Cuaderno Espiritual de Elena Sánchez Vallés. Su ISBN es 9788409950379, en castellano y con fecha de 2026-11-24. Kindle y audiolibro no figuran entre las alternativas de Mi vida mi viaje mi historia.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "isbn13",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Taco Calendario del Corazón de Jesús - Clásico - 2027, de Varios autores, es un calendario fechado en 2027. Elena Sánchez Vallés propone en cambio un cuaderno espiritual ligado a su vida, su viaje y su historia.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788427150553",
+        "isbn-9788427150607",
+        "isbn-9788427150621"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "33f8589cad0ff6a2",
+  "fuente_hash": "837c26944c977f3e",
   "origen": "meta-web"
 }

@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de terror y de misterio y thriller que buscan 352 páginas de Gabino Iglesias. Quien evite el terror o prefiera una lectura breve y ligera puede elegir otro libro.",
+      "texto": "Gabino Iglesias titula su novela El diablo te lleva a casa, clasificada en terror y misterio y thriller. Quien busca terror con figura diabólica en el título tiene aquí 352 páginas en La biblioteca de Carfax.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
         "numero_paginas",
-        "autores"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, publicado por La biblioteca de Carfax, con 352 páginas de terror de Gabino Iglesias. Es un grosor habitual de novela para leer en casa, llevar de viaje y luego guardar en la estantería o prestar; al no figurar Kindle, quien prefiera leer en pantalla de noche o llevar varios libros en un dispositivo deberá optar por el ejemplar físico.",
+      "texto": "Gabino Iglesias publica El diablo te lleva a casa: 40 en tapa blanda de La biblioteca de Carfax. El libro tiene 352 páginas en castellano y fecha de publicación 2025-09-08. No se ofrece en Kindle ni audiolibro dentro de los formatos disponibles.",
       "evidencias": [
+        "autores",
+        "titulo",
         "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "categorias",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Días oscuros: 52 (Noches Negras), de Thomas Olde Heuvelt, comparte atmósfera oscura en el título, pero pertenece a Noches Negras. El guardián de Chamberí: Relatos de terror y misterio reúne relatos y sitúa Chamberí en el título frente a la casa de Gabino Iglesias.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387690397",
+        "isbn-9791387643645"
       ]
     }
   ],

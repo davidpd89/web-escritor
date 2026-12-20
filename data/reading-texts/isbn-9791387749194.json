@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía en una novela de 416 páginas de Sarah Beth Durst, con un invernadero encantado como imagen central del título. No encaja con quien prefiera realismo sin elementos fantásticos o una extensión corta.",
+      "texto": "Sarah Beth Durst sitúa El invernadero encantado en fantasía con romance, en Umbriel. Las 416 páginas giran en torno a ese invernadero del título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, una edición en papel de 416 páginas para leer en casa o llevar en la mochila. Al no constar Kindle, no sirve igual a quien concentre su lectura en el móvil.",
+      "texto": "Umbriel edita El invernadero encantado en tapa blanda, con 416 páginas. La edición de Sarah Beth Durst no consta en Kindle.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De traiciones y té, de Rebecca Thorne, comparte fantasía y romance con El invernadero encantado, de Sarah Beth Durst. Rebecca Thorne anuncia traiciones y té; Sarah Beth Durst, un invernadero encantado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387749170"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61299afdaf33329d",
+  "fuente_hash": "46b11c8cd64ba2e0",
   "origen": "meta-web"
 }

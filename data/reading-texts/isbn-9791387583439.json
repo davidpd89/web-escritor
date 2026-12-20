@@ -1,28 +1,49 @@
 {
   "id": "isbn-9791387583439",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 1396 páginas y un corpus documental de Santiago Domínguez Sánchez fechado entre 1362 y 1366, este volumen corresponde a fuentes eclesiásticas sobre Hispania más que a ficción dirigida a adolescentes. El registro documental de Monumenta Hispaniae Pontificia difiere de la prosa narrativa habitual en el público juvenil. Quien busque tramas breves o de tono escolar encontrará un material de consulta extenso.",
+      "texto": "Santiago Domínguez Sánchez edita súplicas dirigidas a Urbano V referentes a Hispania entre 1362 y 1366. Quien trabaja fuentes pontificias medievales tiene aquí ese corpus concreto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Súplicas dirigidas a Urbano V entre 1362 y 1366, referentes a Hispania, forman el corpus editado por Santiago Domínguez Sánchez. Monumenta Hispaniae Pontificia lo acoge y el título lo identifica como el n.º 16 de esa colección.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, una encuadernación acorde con las 1396 páginas de Publicaciones Universidad de León para soportar consultas repetidas. No ofrece edición digital ni audiolibro en el catálogo, por lo que no sirve para leer en el móvil ni para escuchar. Como regalo, pesa más como pieza de archivo que como lectura de sobremesa.",
+      "texto": "Santiago Domínguez Sánchez edita las súplicas a Urbano V en tapa dura con Publicaciones Universidad de León. El volumen alcanza 1396 páginas en castellano dentro de Monumenta Hispaniae Pontificia, como n.º 16 de la colección. Esa edición impresa es la recogida para el corpus de 1362–1366.",
       "evidencias": [
+        "autores",
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vida cotidiana y sociedad durante el reinado de Alfonso X el Sabio: 418 (Historia) estudia sociedad bajo Alfonso X el Sabio, mientras Súplicas dirigidas a Urbano V (1362–1366) referentes a Hispania: 16 (Monumenta Hispaniae Pontificia) edita súplicas pontificias. Ambos miran Hispania desde fuentes y temas distintos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788447227020"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "880a7df9210042a3",
-  "origen": "gemini-web"
+  "fuente_hash": "e8318ed3c2c1ed37",
+  "origen": "meta-web"
 }

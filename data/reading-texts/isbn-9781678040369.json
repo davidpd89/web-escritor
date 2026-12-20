@@ -4,44 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Espera se sitúa en la narrativa romántica juvenil y está firmada por Angel Asael Rivera Mora. Su título señala la espera como elemento central, dentro de una obra de 192 páginas. La clasificación juvenil y romántica identifica el público y el tipo de narrativa al que pertenece.",
+      "texto": "La Espera, de Angel Asael Rivera Mora, se clasifica en romance, juvenil y narrativa juvenil, tres etiquetas que acotan su lector. Con 192 páginas, queda por debajo de una novela juvenil extensa y por encima de un relato breve. La edición de Lulu Press es de 2020-04-08, dato que ayuda a situarla entre títulos juveniles recientes del catálogo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Espera tiene una edición en tapa blanda de 192 páginas. Lulu Press publica esta obra de Angel Asael Rivera Mora en castellano, con fecha editorial de 2020-04-08. La encuadernación impresa corresponde al formato recogido para este título.",
+      "texto": "Lulu Press publica La Espera, de Angel Asael Rivera Mora, en tapa blanda como único formato disponible. El volumen suma 192 páginas, ISBN 9781678040369 y fecha 2020-04-08. Kindle y audiolibro quedan fuera de los formatos registrados para esta novela juvenil.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
         "editorial",
+        "titulo",
         "autores",
-        "idioma",
+        "formatos_disponibles",
+        "numero_paginas",
+        "isbn13",
         "fecha_publicacion",
-        "formatos_disponibles"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Quédate conmigo, por favor, de Alo Jezabel, permite establecer una comparación con La Espera desde los motivos expresados en sus títulos. El primero formula una petición de permanencia, mientras que La Espera identifica una situación de espera. La obra de Angel Asael Rivera Mora pertenece a la narrativa romántica juvenil, por lo que la comparación se centra en esos motivos relacionados con los vínculos personales.",
+      "texto": "Cartas a Bruno, de Victoria Reggiani, anuncia una forma epistolar dirigida a Bruno en el título. Mi reflejo en tu mirada / My Reflection in Your Eyes (ETERNIDAD), de Carolina Concha, lleva doble título y la marca ETERNIDAD, frente a la brevedad de La Espera.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781312591486"
+        "isbn-9781387450176",
+        "isbn-9786073867054"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "82dfa32de9914a46",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

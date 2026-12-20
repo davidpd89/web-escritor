@@ -4,39 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de narrativa gráfica interesados en el misterio y el suspense dentro del universo editorial de Panini DC. Encaja menos con quienes buscan exclusivamente novelas policíacas en prosa o lecturas centradas en el humor.",
+      "texto": "Santuario es el escenario central de Dc must-have. Heroes en crisis, una historia del Universo DC que combina superhéroes con misterio. La existencia de un hospital clandestino construido por Superman, Batman y Wonder Woman sitúa la lectura en una vertiente más oscura de estos personajes.",
       "evidencias": [
-        "categorias",
-        "editorial",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 240 páginas de narrativa gráfica y resulta adecuada para conservar el volumen en una colección. La cubierta rígida aporta protección durante las consultas y relecturas, además de ofrecer una presentación consistente para regalar.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Un hospital secreto llamado Santuario constituye el punto de partida de Dc must-have. Heroes en crisis. Superman, Batman y Wonder Woman están vinculados a su construcción, mientras la historia desarrolla una crisis relacionada con los aspectos más sombríos del Universo DC. El volumen recopila Heroes in Crisis 1-9.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Dc must-have. Heroes en crisis se publica en tapa dura, con 240 páginas en castellano. Panini DC reúne en esta edición los trabajos de Clay Mann, Lee Weeks, Mitch Gerads, Tom King y Travis Moore, correspondientes a Heroes in Crisis 1-9.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "autores",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Dc must-have. heroes en crisis comparte autoría con Amor Eterno nº 03: 3 (Thriller) a través de Tom King. Ambos permiten acercarse a su trabajo en el cómic desde perspectivas distintas: el misterio en una publicación de Panini DC y el amor eterno como eje temático de la obra realizada junto a Elsa Charretier.",
+      "texto": "Dc black label strange adventures comparte con Dc must-have. Heroes en crisis la participación de Tom King y Mitch Gerads dentro del cómic de DC. La diferencia documentada está en el punto de partida: Dc must-have. Heroes en crisis desarrolla una crisis relacionada con Santuario, el hospital secreto creado por Superman, Batman y Wonder Woman; Dc black label strange adventures constituye otra obra del mismo equipo creativo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "editorial",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388103483"
+        "isbn-9791370134679"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e955d7761c77b5b8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5746965dedba3e89",
+  "origen": "copilot-web"
 }

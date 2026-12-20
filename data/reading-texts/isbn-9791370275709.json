@@ -1,38 +1,45 @@
 {
   "id": "isbn-9791370275709",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El destinatario principal es el profesorado encargado de impartir formación en servicios de restaurante. Su planteamiento como guía docente con solucionarios responde a la preparación y corrección de actividades formativas, más que al interés del lector general por la gastronomía.",
+      "texto": "HOTR0608 corresponde a Servicios de restaurante. HOTR0608 - Guía para el docente y solucionarios, de Miguel Ángel Sánchez Maza. Su destinatario es el docente que imparte ese servicio de restaurante y necesita los solucionarios asociados.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 238 páginas se presentan en una edición en tapa blanda destinada a la consulta física del material. Este formato permite señalar las soluciones con marcadores y mantener el volumen sobre la mesa mientras se preparan o corrigen actividades de formación.",
+      "texto": "HOTR0608, la guía para el docente y solucionarios de Servicios de restaurante de Miguel Ángel Sánchez Maza, solo se ofrece en tapa blanda. IC Editorial la publicó el 2026-12-04 en castellano, con 238 páginas y el ISBN 9791370275709. Esa combinación de código, autor y extensión identifica la presentación frente a la guía auxiliar HOT_C_002_3B del mismo autor.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "titulo"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "numero_paginas",
+        "isbn13",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Servicios auxiliares en restaurante y bar. HOT_C_002_3B - Guía para el docente y solucionarios comparte con este libro la autoría y el propósito formativo. Ambos pertenecen al ámbito de la hostelería, aunque el primero aborda las funciones auxiliares de restaurante y bar y el presente volumen se ocupa del servicio de restaurante.",
+      "texto": "Frente a Servicios auxiliares en restaurante y bar. HOT_C_002_3B - Guía para el docente y solucionarios, este volumen se centra en servicios de restaurante y deja fuera el bar del título auxiliar. Sanidad vegetal y control fitosanitario. AGA_C_008_4B - Guía para el docente y solucionarios conserva el formato de guía docente, con un contenido vegetal ajeno a la hostelería.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370275457"
+        "isbn-9791370275457",
+        "isbn-9791370274580"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8141e12cb7c40ea9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bf200aa7aeb87739",
+  "origen": "meta-web"
 }

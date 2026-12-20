@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan ficción histórica y disponen de tiempo para una novela de 286 páginas. Su planteamiento narrativo responde a intereses distintos de los de quien busca un ensayo histórico, un manual académico o una recopilación documental.",
+      "texto": "Cuando se congele el infierno, de Chus González, pertenece a la novela histórica y también aparece vinculada a la narrativa contemporánea. El título utiliza una expresión de carácter extremo como elemento identificativo de la historia. Editorial Letra Minúscula publica esta obra en castellano.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 286 páginas en castellano y permite avanzar por la novela en sesiones repartidas a lo largo de varios días. La edición Kindle facilita continuar la lectura durante los desplazamientos, ajustar el tamaño de letra y consultar el texto desde dispositivos compatibles sin transportar el ejemplar físico.",
+      "texto": "Cuando se congele el infierno cuenta con una edición de 286 páginas en tapa blanda y también se ofrece en Kindle. Editorial Letra Minúscula publica la versión impresa en castellano. Las dos opciones corresponden a una presentación encuadernada y otra digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A orillas del destino: Cuando no se olvida el camino (Vidas pasadas), de Isabel Casco, comparte con Cuando se congele el infierno el uso de una expresión temporal o condicionada como punto de partida del título. La diferencia está en el asunto anunciado: A orillas del destino remite al recuerdo del camino y a las vidas pasadas, mientras que Cuando se congele el infierno utiliza una condición extrema y se clasifica como novela histórica.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409930098"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "92854ea76f267d69",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

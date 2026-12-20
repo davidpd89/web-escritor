@@ -1,28 +1,44 @@
 {
   "id": "isbn-9791399157437",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Teoría de números encaja con lectores interesados en el estudio de las matemáticas y, concretamente, de los números. Sus 686 páginas plantean una lectura de considerable extensión, alejada de lo que busca quien prefiere una introducción breve o una obra de entretenimiento.",
+      "texto": "Carlos Gómez Bermúdez firma Teoría de números, incluida por la editorial en derecho, ensayo y ciencia. Sus 686 páginas indican un tratamiento extenso de esa teoría, no una introducción breve.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Andavira Editora permite consultar el contenido en papel y marcar los pasajes de interés. Con 686 páginas, su volumen favorece un uso de escritorio frente a una lectura durante desplazamientos.",
+      "texto": "Teoría de números, de Carlos Gómez Bermúdez, llega en tapa blanda de Andavira Editora con 686 páginas en castellano. Los formatos disponibles se reducen a ese impreso extenso, sin Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De La Teoria Democratica Al Pragmatismo Electoral, de Carlos Manuel Rosales, comparte la palabra teoría pero se mueve entre democracia y pragmatismo electoral. Teoría de números, de Carlos Gómez Bermúdez, se refiere a números, un objeto distinto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789564076270"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e08b3effd728c13d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e42d867d76e57ae3",
+  "origen": "meta-web"
 }

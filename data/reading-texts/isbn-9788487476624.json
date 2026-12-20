@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788487476624",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yang Jwing-Ming aborda el entrenamiento en La Raíz del Chi Kung Chino: Los secretos del entrenamiento Chi Kung (SIN COLECCION). Sirve a quien practica Chi Kung; no a quien busque novela o deporte de equipo.",
+      "texto": "Yang Jwing-Ming firma un manual sobre los secretos del entrenamiento Chi Kung chino. Quien busca la raíz de esa práctica, y no una rutina general de ejercicio, encuentra aquí ese enfoque concreto en La Raíz del Chi Kung Chino.",
       "evidencias": [
         "titulo",
         "autores"
@@ -12,15 +12,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Trescientas doce páginas en tapa blanda se consultan antes o después de practicar. Es el único formato disponible, sin Kindle para llevar en el móvil.",
+      "texto": "Mirach, S.l. publica La Raíz del Chi Kung Chino: Los secretos del entrenamiento Chi Kung (SIN COLECCION), de Yang Jwing-Ming, en tapa blanda y en castellano. Son 312 páginas, con fecha de publicación 2026-01-15, y no consta Kindle ni audiolibro entre sus formatos.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "idioma",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guía completa para el entrenamiento con Landmine: Aumenta tu fuerza, desarrolla tu masa muscular y mejora tu capacidad funcional comparte la idea de entrenamiento, pero se centra en fuerza y masa muscular. Frente a ese trabajo con Landmine, Yang Jwing-Ming se ocupa del Chi Kung chino.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418655593"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8c632ddf7e51354",
+  "fuente_hash": "de158d7a142b955c",
   "origen": "meta-web"
 }

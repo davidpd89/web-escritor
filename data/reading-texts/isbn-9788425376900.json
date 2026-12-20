@@ -1,37 +1,31 @@
 {
   "id": "isbn-9788425376900",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El asesinato del muñeco de nieve está dirigido a lectores que disfrutan de los juegos de lógica, los acertijos y las investigaciones criminales. Exige observar nombres, comparar información y descartar posibilidades para resolver el caso; no sigue la estructura de una novela policíaca convencional.",
+      "texto": "Don Teodulfo Nevado aparece muerto en el hotel Muñeco de Nieve y la inspectora Garrido investiga con nueve carpetas de Bienvenida. Quien quiere resolver dónde murió, quién lo mató y con qué arma tiene aquí ese enigma por eliminación de nombres.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 224 páginas de este libro de Grijalbo en un volumen pensado para trabajar los enigmas sobre el papel. Permite consultar las nueve carpetas, comparar nombres y volver sobre las deducciones hasta responder las tres preguntas del caso.",
+      "texto": "Grijalbo reúne en 224 páginas el caso del hotel Muñeco de Nieve, con nueve carpetas para resolverlo. El asesinato del muñeco de nieve (Ocio, entretenimiento y viajes) se ofrece en tapa blanda, sin Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Dónde está el asesino?: Rastrea pistas, descarta ciudades y caza al culpable, también de Joseángel Murcia, comparte el formato de investigación participativa y la resolución de un crimen mediante pistas. La diferencia está en el tipo de deducción: El asesinato del muñeco de nieve utiliza nombres y patrones vinculados a las estancias de un hotel, mientras que el otro libro se centra en reconstruir viajes y localizar ciudades.",
+      "texto": "¿Dónde está el asesino?: Rastrea pistas, descarta ciudades y caza al culpable (Ocio, entretenimiento y viajes) saca el juego a viajes por ciudades. El asesinato del muñeco de nieve (Ocio, entretenimiento y viajes) lo encierra en un hotel aislado por una nevada.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -41,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c56eff6587cee12c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b2b82bb856928d62",
+  "origen": "meta-web"
 }

@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el cruce entre autismo, dibujo y comunicación, así como en testimonios vinculados a las artes visuales; no es lo que busca quien prefiere ficción narrativa extensa. Escrito por Daniel Comín Pérez y publicado por Ediciones Ibhuku, abarca 186 páginas. La propia editorial lo vincula también con el público juvenil.",
+      "texto": "Autismo, dibujar para comunicar resume el asunto de El patrón perfecto.: Autismo, dibujar para comunicar. Daniel Comín Pérez lo desarrolla en 186 páginas entre biografías y memorias y arte y diseño.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El patrón perfecto.: Autismo, dibujar para comunicar. reúne sus 186 páginas en una edición física de Ediciones Ibhuku pensada para hojear y conservar. Es el único formato disponible en el catálogo, sin edición Kindle ni audiolibro. Resulta adecuado para consulta directa o regalo en papel.",
+      "texto": "Ediciones Ibhuku publica las 186 páginas en tapa blanda y en castellano. No hay Kindle ni audiolibro entre los formatos disponibles de El patrón perfecto.: Autismo, dibujar para comunicar.",
       "evidencias": [
-        "titulo",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desde que era un crío, de Locus, anuncia una mirada desde la infancia en su título. El patrón perfecto.: Autismo, dibujar para comunicar se diferencia por unir autismo y dibujo como vía de comunicación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399084894"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4083fc621ed4f668",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

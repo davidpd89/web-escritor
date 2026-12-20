@@ -4,33 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes de literatura, lectores de teatro e interesados en la interpretación de la obra dramática de Federico García Lorca. Su orientación filológica lo aleja de quienes buscan leer directamente una pieza teatral.",
+      "texto": "Damián María Montes Nieto estudia la oscuridad mística en el teatro de Federico García Lorca. Quien trabaja historia literaria y filología encuentra un ensayo de 508 páginas sobre ese teatro.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Damián María Montes Nieto estudia la dimensión mística de la producción dramática de Federico García Lorca. El análisis se enmarca en la historia literaria y la filología, con la oscuridad mística como eje temático.",
+      "texto": "Damián María Montes Nieto lee el teatro de Federico García Lorca desde la oscuridad mística. Historia literaria y filología enmarca un análisis de 508 páginas publicado por Editorial Universidad de Granada. El enfoque es académico y se ciñe a la obra teatral lorquiana.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 508 páginas en tapa blanda, constituye un volumen de extensión considerable para el estudio literario. El soporte físico permite señalar pasajes, incorporar notas y recuperar fragmentos durante posteriores consultas.",
+      "texto": "508 páginas en tapa blanda forman el estudio de Damián María Montes Nieto sobre Federico García Lorca. Editorial Universidad de Granada lo publicó en castellano el 2025-09-08. Es un volumen extenso en esa única encuadernación.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "autores",
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "077b96d744eab685",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

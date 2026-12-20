@@ -4,24 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica que aceptan una extensión de 334 páginas. No encaja con quien busca un relato breve o un texto religioso de consulta, porque Justino Zapatero Gómez lo presenta como novela.",
+      "texto": "Justino Zapatero Gómez plantea Santo, santo, santo como novela histórica de 334 páginas en castellano. Sial Ediciones lo publica el 2026-10-01, por lo que encaja con quien busca un desarrollo extenso dentro de esa etiqueta.",
       "evidencias": [
+        "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la opción disponible y resulta práctica para una novela de 334 páginas que se lee en varias sesiones. Su peso contenido facilita llevarla fuera de casa frente a un volumen rígido.",
+      "texto": "Santo, santo, santo, de Justino Zapatero Gómez, llega de la mano de Sial Ediciones en tapa blanda, con 334 páginas y fecha de publicación del 2026-10-01. Quien busque esta novela histórica en el catálogo solo cuenta con ese soporte impreso, identificado con el ISBN 9791388333538. Tampoco aparecen ediciones en tapa dura, digital o audiolibro en la ficha.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Madrid (edición actualizada): Relato de una gran ciudad a través de los siglos (Histórica), de Antonio Gómez Rufo se acerca a Santo, santo, santo por su anclaje histórico, pero adopta el formato de recorrido urbano por siglos. ANIMAL: Barcelona a sangre y pólvora: 1 (LC Ediciones - Lectura Masiva), de Carlos Polo Prieto aparece en cambio marcado como primera entrega de una serie.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466685252",
+        "isbn-9788412524321"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f49e07071e802157",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

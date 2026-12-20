@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan un relato en primera persona sobre el cuidado y la vida cotidiana, contado desde la experiencia de Carol Ëgea. No encaja con quien busque un manual con pautas generales, porque el libro se presenta como biografía.",
+      "texto": "Carol Ëgea plantea un relato vital de 326 páginas donde la experiencia personal convive con reflexiones de crecimiento interior. El título lo identifica como el n.º 01, lo que orienta a quien busca iniciar una serie autobiográfica desde su arranque.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, adecuado para una lectura seguida de sus 326 páginas en casa o en desplazamientos. El formato en papel facilita volver a pasajes concretos y marcarlos.",
+      "texto": "Letrame S.l. distribuye esta primera entrega en Tapa blanda, en castellano y con 326 páginas fechadas el 2026-11-03. No figura edición en tapa dura ni versión digital asociada al ISBN 9791370632878.",
       "evidencias": [
+        "edicion",
         "formatos_disponibles",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se aproxima a Mimaya: Biografía del alma por el componente testimonial y de introspección, pero se distingue de Camino a la felicidad: Segunda parte al situarse como entrega inicial de 326 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788409932726",
+        "isbn-9788409941506"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "77f9fdcb842e6dc5",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

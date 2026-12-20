@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "7777: 60, de P.L. Salvador, es ciencia ficción en 320 páginas para lectores adultos que buscan especulación fuera del realismo contemporáneo. Quien prefiera historias pegadas al presente o una novela muy breve encontrará otra cosa; su extensión pide varias sesiones.",
+      "texto": "7777: 60, de P.L. Salvador, se dirige por su planteamiento a lectores adultos de ciencia ficción que aceptan un título hecho solo de cifras. Pez de Plata lo publica en castellano con 320 páginas, una extensión de novela frente al relato breve.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "editorial",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "320 páginas en tapa blanda de Pez de Plata dan un volumen de mochila, apto para leer por capítulos y prestar. No hay Kindle entre los formatos disponibles, así que quien coleccione ciencia ficción en pantalla tendrá que hacer sitio en papel para 7777: 60.",
+      "texto": "320 páginas en tapa blanda componen el volumen de Pez de Plata con 7777: 60. P.L. Salvador consta en castellano con fecha 2026-02-23 en esa única presentación, sin versión recogida en Kindle ni audiolibro.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
+        "edicion",
         "editorial",
-        "categorias",
-        "titulo"
+        "titulo",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Binti: Fuego sagrado, de Nnedi Okorafor, comparte el territorio de la ciencia ficción como lectura afín. 7777: 60, de P.L. Salvador, se diferencia porque su título es solo una cifra frente al nombre Binti y al fuego sagrado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412571738"
       ]
     }
   ],

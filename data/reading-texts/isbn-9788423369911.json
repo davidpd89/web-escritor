@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novela de misterio dentro de la narrativa contemporánea. Sus 448 páginas pueden resultar menos adecuadas para quienes prefieren relatos breves o buscan una historia centrada exclusivamente en el romance.",
+      "texto": "El aire quema (Áncora & Delfín), de Mónica González Inés, se orienta a lectores adultos de misterio con elementos de narrativa contemporánea. El título utiliza la imagen del aire que quema como referencia central, aunque no identifica por sí misma el conflicto. Ediciones Destino publica la novela dentro de Áncora & Delfín.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 448 páginas y permite alternar la lectura con anotaciones sobre el papel. Kindle facilita llevar la novela en el móvil o en un lector electrónico sin cargar con el volumen físico. El audiolibro permite continuar la historia durante desplazamientos o tareas cotidianas.",
+      "texto": "El aire quema (Áncora & Delfín) puede elegirse en tapa blanda, Kindle o audiolibro. La edición impresa de Ediciones Destino tiene 448 páginas y está publicada en castellano. Kindle ofrece la alternativa digital de lectura y el audiolibro permite escuchar la novela de Mónica González Inés.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pozo (Áncora & Delfín), de Berna González Harbour, comparte con El aire quema (Áncora & Delfín) su pertenencia a Áncora & Delfín y su vinculación con el misterio. La diferencia está en la imagen anunciada: Berna González Harbour sitúa un pozo en el título, mientras que Mónica González Inés utiliza la expresión «el aire quema». Ambas obras presentan referencias distintas dentro de una misma colección.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423359585"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "49c514fde602c1f5",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

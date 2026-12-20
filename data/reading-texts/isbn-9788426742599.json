@@ -1,31 +1,32 @@
 {
   "id": "isbn-9788426742599",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien colecciona artbooks y sigue el trabajo de Heikala, con edición en castellano de Marcombo centrada en arte y diseño. No encaja con quien espera novela con trama o guía técnica, porque el contenido es visual.",
+      "texto": "Regnes de la imaginació nombra el contenido de L'art de Heikala: regnes de la imaginació (ARTBOOKS), de Heikala, en 168 páginas. Marcombo lo incluye en arte y diseño y tiempo libre. Su uso es mirar la obra reunida en ARTBOOKS; quien busque aprender una técnica paso a paso no encuentra esa promesa en el título.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa dura entre los formatos disponibles, con 168 páginas que en este soporte lucen mejor el color y aguantan la consulta repetida. Esa edición en tapa dura de Marcombo funciona como libro de mesa y de referencia visual.",
+      "texto": "Marcombo deja L'art de Heikala: regnes de la imaginació (ARTBOOKS) en tapa dura con 168 páginas. La publicación editorial es 2026-09-24, anterior a la de otros títulos del lote. No figuran Kindle, tapa blanda ni audiolibro, así que la compra pasa por ese único volumen impreso.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El arte de Heikala: reinos de la imaginación (ARTBOOKS), de Heikala, es la misma obra con título en castellano, por lo que coincide autoría, enfoque y repertorio visual. Frente a Acuarela Silvestre: Motivos naturales paso a paso, de Jenny Boidol, comparte el interés por arte y tiempo libre, pero este último es manual paso a paso y L'art de Heikala es recopilación de obra de una sola artista.",
+      "texto": "El arte de Heikala: reinos de la imaginación (ARTBOOKS) es el título paralelo en castellano del mismo Heikala. Aprende a dibujar fantasía (ARTBOOKS), en cambio, plantea aprender a dibujar fantasía.",
       "evidencias": [
         "titulo",
         "autores",
@@ -33,12 +34,12 @@
       ],
       "enlaces": [
         "isbn-9788426742582",
-        "isbn-9788425236679"
+        "isbn-9788426739780"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2bbf7b4e5b233ae3",
+  "fuente_hash": "289bbab4a0c8cba5",
   "origen": "meta-web"
 }

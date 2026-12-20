@@ -1,27 +1,46 @@
 {
   "id": "isbn-9798189879623",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en cuestiones de poder y política, especialmente a quienes buscan obras centradas en Zapatero. Encaja menos con quienes prefieren lecturas de entretenimiento ajenas a los asuntos políticos.",
+      "texto": "La Leyenda del Caballo Turco VIII: Proyecto Zapatero, de Francisco Gijón, pertenece al ámbito de la política y el poder. El título lo identifica como el n.º VIII de La Leyenda del Caballo Turco y vincula esta entrega con Proyecto Zapatero. Su posición resulta relevante para quienes siguen la serie y buscan esta parte concreta.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite distribuir sus 280 páginas en varias sesiones de lectura. El formato físico facilita el subrayado y la consulta posterior de pasajes relacionados con cuestiones políticas.",
+      "texto": "Las 280 páginas de La Leyenda del Caballo Turco VIII: Proyecto Zapatero se presentan en tapa blanda. Independently Published publica esta edición de Francisco Gijón en castellano, identificada con el ISBN 9798189879623. El volumen corresponde a la entrega señalada mediante el número romano VIII.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Leyenda del Caballo Turco VII: Zapatero, de Francisco Gijón, comparte con La Leyenda del Caballo Turco VIII: Proyecto Zapatero la serie, la autoría y la referencia política a Zapatero. La diferencia está en la identificación de las entregas: el título señala la primera como n.º VII y la segunda como n.º VIII. Además, Proyecto Zapatero distingue el asunto anunciado en esta última.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9798181847385"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ba4ab8b525c3914",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e7278619008d5a1a",
+  "origen": "copilot-web"
 }

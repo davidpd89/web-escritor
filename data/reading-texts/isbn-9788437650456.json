@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la historia de las mujeres españolas durante los siglos XVI-XVII. Su estructura de ensayos biográficos responde a una búsqueda de conocimiento histórico, más que al interés por una novela de ambientación colonial.",
+      "texto": "Siglos XVI-XVII y españolas del Nuevo Mundo delimitan los ensayos biográficos de Eloísa Gómez-Lucena. Quien estudia ese periodo y esas vidas, en Historia. Serie mayor, encuentra aquí ese recorte temporal.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y anotar sobre papel los ensayos reunidos en sus 468 páginas. La edición Kindle facilita transportar el volumen completo sin cargar con el ejemplar físico y ajustar el tamaño de letra durante la lectura.",
+      "texto": "468 páginas reúne Ediciones Cátedra en tapa blanda para Españolas del Nuevo Mundo. También consta en Kindle, alternativa digital a ese volumen extenso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo la sombra del Vesubio: Vida de Plinio: 120 (Biblioteca de Ensayo / Serie mayor), de Daisy Dunn, comparte vida biografiada y Serie mayor. Cambia el sujeto y la época: Plinio y el Vesubio frente a españolas de los siglos XVI-XVII.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418708459"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "371cc51fd67ad4f8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,36 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en biografías, cocina y humor, con Carmen Posadas y Gervasio Posadas como autores. No encaja con quien busque una novela de misterio o un recetario técnico sin relato personal.",
+      "texto": "Carmen Posadas y Gervasio Posadas firman Hoy caviar, mañana sardinas, entre cocina y memorias. El contraste entre caviar y sardinas anuncia el eje gastronómico y familiar del título.",
       "evidencias": [
-        "categorias",
-        "autores"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 336 páginas de Carmen Posadas y Gervasio Posadas aguantan mejor la relectura, el préstamo y el regalo. En Kindle se lleva en el móvil para leer por capítulos fuera de casa sin cargar el volumen. Para conservarlo en estantería encaja el papel; para leerlo en trayectos, la pantalla.",
+      "texto": "Editorial Espasa lo publica en tapa dura, con 336 páginas, y también en Kindle. La elección es entre el volumen impreso de Hoy caviar, mañana sardinas y su versión digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La hija de Cayetana (Novela), de Carmen Posadas, por compartir una de las autorías. Se diferencia porque aquel título se marca como novela y este se clasifica en biografías, cocina y humor.",
+      "texto": "Pequeñas infamias, de Carmen Posadas, comparte autora con Hoy caviar, mañana sardinas. Aquí firma también Gervasio Posadas, y el título se desplaza hacia el caviar y las sardinas en vez de las infamias.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467051896"
+        "isbn-9788467067286"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b20c7b6bafe0160",
+  "fuente_hash": "81f1d1efbd0d4477",
   "origen": "meta-web"
 }

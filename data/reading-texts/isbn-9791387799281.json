@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la narrativa autobiográfica, los conflictos de identidad y el cuestionamiento de las creencias religiosas. Su tratamiento de la sexualidad y la pérdida de la fe responde a intereses distintos de los de quien busca una novela centrada en la aventura.",
+      "texto": "Karin Boye centra Crisis en la pérdida de la fe y el despertar sexual, según anuncia su propio subtítulo. Es una novela autobiográfica de 208 páginas para quien busque ese conflicto personal, no una trama de aventuras.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 208 páginas en castellano. Su extensión permite distribuir la lectura en varias sesiones y utilizar marcadores para recuperar los pasajes relacionados con los conflictos religiosos y personales de la novela.",
+      "texto": "Crisis, de Karin Boye, aparece en tapa blanda de El Desvelo con 208 páginas y dentro de El Legado del Barón. Su fecha editorial es 2026-05-19 y el idioma registrado es es, sin otra opción en los formatos disponibles. No hay Kindle ni audiolibro para esta novela autobiográfica de 208 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor: 320 (Contemporánea | Narrativa), de Toni Morrison, se presenta desde el amor en su título, frente a la pérdida de la fe que anuncia Crisis. El sueño de Úrsula, de María Negroni, gira nominalmente en torno a Úrsula, mientras Karin Boye pone el foco en su despertar sexual y religioso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788439746669",
+        "isbn-9788497935333"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "95fde4bd53d9b54d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

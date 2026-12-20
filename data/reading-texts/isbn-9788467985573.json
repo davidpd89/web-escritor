@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles interesados en la fantasía contada mediante narrativa gráfica. Encaja menos con quienes buscan una novela exclusivamente en prosa o prefieren historias alejadas de los elementos fantásticos.",
+      "texto": "The raven boys 02. Los saqueadores de sueños: 2 es una entrega de fantasía juvenil en formato gráfico, cuyo título la identifica como el n.º 2. Maggie Stiefvater, Stephanie Williams y Sas Milledge firman esta obra, dirigida a lectores que siguen The raven boys y buscan continuar su historia mediante narrativa gráfica.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 280 páginas de narrativa gráfica en castellano. La encuadernación flexible resulta práctica para quienes alternan la lectura en casa con los desplazamientos.",
+      "texto": "The raven boys 02. Los saqueadores de sueños: 2 tiene 280 páginas en tapa blanda, dentro de la edición en castellano de Norma Editorial. El volumen corresponde a una obra de fantasía juvenil presentada como cómic y novela gráfica, con el número 2 incorporado al título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "edicion",
+        "editorial",
         "idioma",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blue exorcist 06 (Nuevo pvp): 6, de Kazue Kato, comparte con The raven boys 02. Los saqueadores de sueños: 2 la fantasía gráfica organizada en entregas. Blue exorcist 06 (Nuevo pvp): 6 plantea una infiltración entre los custodios del ojo del Rey de la Inmundicia, mientras que la obra de Maggie Stiefvater, Stephanie Williams y Sas Milledge se identifica por Los saqueadores de sueños y ocupa el n.º 2 de The raven boys.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467984743"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "433f4f081fd52c55",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

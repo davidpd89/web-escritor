@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de misterio y thriller que aceptan una novela de 344 páginas de Neomar Bethencort González. Quien prefiera poesía o ensayo breve encontrará aquí un género distinto.",
+      "texto": "Rey-Na Destronada, de Neomar Bethencort González, está clasificado en Misterio y thriller. Editorial La Calle lo fecha el 2025-03-05 y suma 344 páginas, extensión de novela larga dentro de esa clasificación. El título nombra a Rey-Na como figura destronada.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial La Calle solo consta en tapa blanda, con 344 páginas de misterio y thriller de Neomar Bethencort González para leer en papel de principio a fin. Sirve para llevarlo en la mochila, prestarlo después o regalarlo, sin opción de Kindle para leerlo en el móvil.",
+      "texto": "Editorial La Calle registra tapa blanda de 344 páginas, ISBN 9788419519320 y fecha 2025-03-05. Rey-Na Destronada no lista Kindle ni audiolibro entre sus formatos. La única opción es ese impreso de 344 páginas.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias",
+        "isbn13",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Muerte en el club de lectura (THRILLER), de Ana González Duque, comparte el thriller señalado en su título. Rey-Na Destronada es de Neomar Bethencort González; el título afín sitúa la muerte en un club de lectura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388015014"
       ]
     }
   ],

@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kopk poj: el aliento de la montaña / Kopk poj: The Breath of the Mountain se sitúa en la narrativa contemporánea relacionada con el ámbito familiar. Sus 176 páginas lo acercan a quienes prefieren una lectura de ficción relativamente breve, no a quienes buscan una guía práctica sobre crianza.",
+      "texto": "Mito Reyes entrega en 176 páginas una obra de familia y crianza y narrativa contemporánea editada por Penguin Random House Grupo Editorial. Encaja con lectores de ficción actual en castellano desde el 2026-12-08.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
+        "categorias",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kopk poj: el aliento de la montaña / Kopk poj: The Breath of the Mountain ofrece tapa blanda y Kindle para leer sus 176 páginas. La edición impresa permite conservar el volumen en papel, mientras que Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro físico.",
+      "texto": "Tapa blanda identifica la edición impresa en castellano de 176 páginas registrada como Tapa blanda · Penguin Random House Grupo Editorial bajo el ISBN 9786073876742. Su publicación editorial figura el 2026-12-08, y Kindle aparece como alternativa digital sin edición en audiolibro en el catálogo.",
       "evidencias": [
+        "formato_edicion",
+        "idioma",
+        "numero_paginas",
+        "edicion",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El verano en que desaparecieron los ciervos, de Fran López Galán comparte con Kopk poj: el aliento de la montaña / Kopk poj: The Breath of the Mountain el peso de los entornos naturales en la memoria. En contraste con Celestino antes del alba (Andanzas), de Reinaldo Arenas, no se vincula a la Pentagonía de ese autor.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788411078535",
+        "isbn-9788425376184"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7ea0d2de48973a21",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

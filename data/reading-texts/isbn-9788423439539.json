@@ -1,27 +1,51 @@
 {
   "id": "isbn-9788423439539",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en invertir y en el paso de hacerlo por afición a gestionar más de 300 millones de euros. Quien busque una novela o una lectura ajena a la economía encontrará aquí un planteamiento distinto, centrado en esa trayectoria.",
+      "texto": "Alejandro Estebaranz cuenta su paso de invertir por afición a gestionar más de 300 millones de euros. Quien quiere seguir esa trayectoria personal en inversión encuentra el relato en primera persona que anuncia el subtítulo.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El salto de 0 a 300 estructura el contenido, desde la afición inicial hasta la gestión de más de 300 millones de euros. La colección Empresa y Talento sitúa ese recorrido dentro de la literatura de empresa.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, en una edición de bolsillo de 256 páginas. Ese formato facilita llevarlo y consultarlo fuera de casa sin cargar un volumen grande.",
+      "texto": "256 páginas en libro de bolsillo componen El arte de invertir de Alejandro Estebaranz. Booket lo publicó en tapa blanda y en castellano el 2025-10-22, dentro de Empresa y Talento. El recorrido de 0 a 300 se lee en esa presentación.",
       "evidencias": [
-        "formatos_disponibles",
+        "numero_paginas",
         "edicion",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a El patrón Bitcoin: La alternativa descentralizada a los bancos centrales (Empresa y Talento), centrado en Bitcoin, este libro sigue la trayectoria inversora de Alejandro Estebaranz. Comparten colección, pero uno defiende una alternativa monetaria y el otro narra una gestión que supera los 300 millones de euros.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788423439706"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b15a1aa6dc9b9d78",
+  "fuente_hash": "b3e054803a672ceb",
   "origen": "meta-web"
 }

@@ -1,29 +1,41 @@
 {
   "id": "isbn-9791388573231",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia en castellano el módulo (MF0238_3) Gestión de recursos humanos de Izaskum Sagastume para certificados profesionales. No encaja con quien busca una obra de narrativa o de empresa generalista sin enfoque formativo, porque la editorial lo incluye en economía y manuales y formación.",
+      "texto": "(MF0238_3) Gestión de recursos humanos se presenta como manual de formación sobre recursos humanos. Izaskum Sagastume lo desarrolla en 294 páginas para quien estudia o trabaja esa materia.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 294 páginas se dejan subrayar y transportar a clase con facilidad. Es la única presentación recogida entre los formatos disponibles y está pensada para estudio continuo del módulo.",
+      "texto": "Ra-ma S.a. Editorial y Publicaciones edita las 294 páginas en tapa blanda y en castellano. No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital se centra en talento y transformación digital. (MF0238_3) Gestión de recursos humanos abarca en cambio la gestión de recursos humanos como materia del manual.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "817d8df81cbba723",
+  "fuente_hash": "e44e59e3add11999",
   "origen": "meta-web"
 }

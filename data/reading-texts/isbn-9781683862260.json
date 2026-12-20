@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con alumnado de Grade 7 que usa Eureka Math en castellano y necesita el libro de los Modules 1 & 2. Sus 290 páginas se trabajan durante el curso, en clase o en casa. Quien busque un libro de lectura o un cuento encontrará otro tipo de obra.",
+      "texto": "Grade 7 Student Edition Book #1 corresponde a Modules 1 & 2 de Great Minds. Spanish - Eureka Math - Grade 7 Student Edition Book #1 (Modules 1 & 2) está en castellano y se ordena por ese inicio de curso.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para sus 290 páginas y para el trabajo diario. La edición de Great Minds en castellano está pensada para el uso escolar. Al ser el único formato, la elección es esa edición en papel.",
+      "texto": "290 páginas reúne el Book #1 de Grade 7 en tapa blanda. Great Minds no ofrece otra variante para Modules 1 & 2.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Spanish - Eureka Math - Grade 3 Student Edition Book #1 (Modules 1 & 2) comparte Book #1 y módulos, pero corresponde a Grade 3. Spanish - Eureka Math - Grade 2 Student Edition Book #3 (Modules 5 & 6) cambia además el tramo trabajado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781683862055",
+        "isbn-9781683862086"
       ]
     }
   ],

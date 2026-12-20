@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388586507",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a profesionales de la restauración y personas que se forman en atención al público. Su temática se concentra en la confianza y la seguridad durante el trato con la clientela, por lo que responde a necesidades diferentes de las de quienes buscan formación culinaria.",
+      "texto": "Quienes trabajan o se forman en la recepción de clientes de establecimientos de restauración constituyen el público de este material. El contenido identificado con el código HOTA14 se centra en la confianza y la seguridad durante la atención al público.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,29 +12,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 104 páginas y permite manejar el manual durante sesiones de formación profesional. Su extensión facilita alternar la lectura con la toma de apuntes y recuperar contenidos concretos en consultas posteriores.",
+      "texto": "El material formativo HOTA14 se presenta en un volumen de 104 páginas en tapa blanda. Publicado por Ediciones Playa Blanca en castellano el 15 de octubre de 2026, reúne en esa extensión el contenido dedicado a la confianza y la seguridad en la recepción de clientes de establecimientos de restauración.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Análisis de la rentabilidad en los establecimientos hoteleros-ADGD08 comparte autoría con este manual de José Antonio Vela Martín y aborda otro aspecto del sector hostelero. La diferencia reside en el objetivo formativo: el análisis económico de los hoteles frente a la seguridad y la confianza en el servicio al cliente de restauración.",
+      "texto": "Introducción a la gestión económica-financiera del restaurante-HOTR0001 comparte con este manual su aplicación profesional al funcionamiento de los restaurantes. El material de José Antonio Vela Martín estudia la relación del establecimiento con sus clientes, mientras que el título afín se ocupa de la administración económica del negocio.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388586446",
-        "isbn-9788411354684"
+        "isbn-9791388586583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "080c6fac40353018",
+  "fuente_hash": "ad9d0ae60101c0d0",
   "origen": "chatgpt-web"
 }

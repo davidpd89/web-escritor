@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca biografías y memorias sobre un accidente íntimo contado en primera persona, desde la operación a la recuperación. No encaja con quien evita lecturas breves centradas en dudas médicas sin tabús y en el cuerpo.",
+      "texto": "Dan Bau relata en primera persona una operación, recuperación y dudas médicas en Fractura de pene: Memorias de un accidente íntimo: La operación, la recuperación y las dudas sin tabús. Es un testimonio breve, de 99 páginas, editado por Daniel Arguimbau.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "autores"
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 99 páginas se leen de una sentada y se pueden prestar sin dispositivo. En Kindle ocupa poco y permite llevarlo entero en el móvil para consultas discretas. La edición es en tapa blanda de Daniel Arguimbau.",
+      "texto": "A diferencia de las ediciones limitadas a un solo soporte, Fractura de pene: Memorias de un accidente íntimo: La operación, la recuperación y las dudas sin tabús. reúne sus 99 páginas en tapa blanda y Kindle. Daniel Arguimbau sitúa esta edición en castellano el 2026-12-07, con ISBN 9788409964659.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En Un Miedo Constante: Viviendo con una Madre Moribunda, de Daniel Laubhan, el vínculo con el testimonio vital directo es similar al de esta obra. Con Andrea. Memorias con nombre de mujer, de Maria Rosa Pérez Pérez, se acerca por el peso autobiográfico y se separa en el episodio central.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780359273539",
+        "isbn-9791388580529"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "879034346cb2c1ed",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

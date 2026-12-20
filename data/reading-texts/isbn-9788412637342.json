@@ -1,28 +1,47 @@
 {
   "id": "isbn-9788412637342",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en arte y en los pintores del bosque de Pablo Picasso que anuncia el título. No encaja igual con quien busque una guía práctica de viaje sin ese foco artístico.",
+      "texto": "Fakaha, de Blas Fernández Tomé, se centra en los pintores del bosque de Pablo Picasso a lo largo de 244 páginas. Quien busque arte ligado a Picasso y a esos pintores tiene aquí el eje declarado en el título. Editorial Amarante lo publicó en 2022.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, con 244 páginas de Fakaha: Los pintores del bosque de Pablo Picasso en un ejemplar físico para leer y consultar por partes. Ese formato facilita llevarlo, anotarlo y volver a los pasajes sobre arte sin depender de una pantalla, aunque no consta una opción digital entre las disponibles.",
+      "texto": "244 páginas en tapa blanda componen Fakaha en castellano, en Editorial Amarante. Es el único formato registrado, sin Kindle ni tapa dura. Corresponde a la edición de 2022 del libro de Blas Fernández Tomé.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Capitales de cine (Fuera de coleccion) se acerca a Fakaha por el interés cultural y visual, aunque su tema es el cine. Uzbekistán, de Eduardo Barrachina Juan, desplaza el foco hacia un país concreto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409762361",
+        "isbn-9791388477379"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a8e25657de8b814",
+  "fuente_hash": "b6a4676762413223",
   "origen": "meta-web"
 }

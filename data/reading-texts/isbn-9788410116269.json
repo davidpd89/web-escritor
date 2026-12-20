@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público juvenil que busca fantasía y romance en una novela extensa de C.N. Crawford y Alex Rivers. Sus 480 páginas dan recorrido a ese cruce de géneros y piden constancia lectora. No encaja con quien prefiera lectura breve, realismo sin elementos fantásticos o una historia sin componente romántico.",
+      "texto": "C.N. Crawford y Alex Rivers firman una novela de fantasía y romance juvenil de 480 páginas. El velo de los sueños pide lectorado habituado a novelas largas de ese cruce entre fantasía y romance.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, la edición de TBR reúne 480 páginas en castellano y aguanta mejor la relectura, el préstamo y el regalo. Es la opción para conservar en estantería una novela juvenil gruesa. En Kindle se lleva entera en el móvil o en lector electrónico sin cargar ese volumen.",
+      "texto": "TBR pone El velo de los sueños en tapa dura y también en Kindle, en castellano desde el 2026-11-05. La edición impresa de C.N. Crawford y Alex Rivers llega a 480 páginas; el audiolibro no está entre los formatos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alas de ónix (Empíreo 3) Edición coleccionista enriquecida y limitada, de Rebecca Yarros, comparte territorio de fantasía romántica y edición especial. El velo de los sueños se presenta en tapa dura de TBR y también en Kindle, sin indicación de número de serie en su título.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408310129"
       ]
     }
   ],

@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en un diario y en la narrativa contemporánea, como indica Diario de la frontera (NARRATIVA) de Juan Gracia Armendáriz. Son 284 páginas para una lectura continuada, no para consultar por capítulos sueltos. No es para quien busque una novela de misterio o una guía práctica.",
+      "texto": "Juan Gracia Armendáriz firma Diario de la frontera (NARRATIVA), con la frontera como espacio del diario. Quien lee memorias en forma de diario encuentra esa estructura ya en el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Demipage. Con 284 páginas, es un volumen cómodo para subrayar y retomar en casa. Quien lea habitualmente en pantalla no tiene aquí alternativa en Kindle.",
+      "texto": "284 páginas en tapa blanda publica Demipage de Diario de la frontera (NARRATIVA), de Juan Gracia Armendáriz. También hay Kindle para ese mismo diario, publicado en castellano el 9 de marzo de 2026. La decisión es entre el impreso de 284 páginas y su versión Kindle.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario alfabético (Narrativa) comparte la forma de diario, aunque ordena su título por el alfabeto. Cuaderno de Madrid: [diario de una poeta]: 14 (PIEZAS DE NARRATIVA) también es diario, pero vinculado a Madrid y a una poeta.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399164350",
+        "isbn-9788426424709"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "63a78e332a1110ea",
+  "fuente_hash": "32dd8358886a703f",
   "origen": "meta-web"
 }

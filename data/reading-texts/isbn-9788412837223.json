@@ -1,44 +1,45 @@
 {
   "id": "isbn-9788412837223",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en religión y espiritualidad y en una guía para practicantes de magia. No encaja con quien busca ficción, porque Damien Wayne Echols firma 312 páginas sobre ángeles y arcángeles.",
+      "texto": "Damien Wayne Echols subtitula ÁNGELES Y ARCÁNGELES como Una guía para practicantes de magia, así que el destinatario queda nombrado en portada. Es el número 4 de Fnord, publicado por Orciny Press el 2024-08-07. Sus 312 páginas desarrollan esa guía sobre ángeles y arcángeles dentro de la colección.",
       "evidencias": [
-        "categorias",
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda de Orciny Press, en castellano y con 312 páginas de Damien Wayne Echols en una guía para practicantes de magia. El papel facilita consultar la guía por partes, marcar secciones y tenerla abierta junto al espacio de práctica sin depender de batería. Por extensión es un tomo de bolso o mochila, más pensado para consulta repetida que para llevar en un bolsillo.",
+      "texto": "Orciny Press lo edita en tapa blanda y en castellano, con fecha 2024-08-07. Esa presentación reúne las 312 páginas del número 4 de Fnord, ÁNGELES Y ARCÁNGELES. Kindle y audiolibro no figuran entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "sinopsis_editorial",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
         "numero_paginas",
-        "autores",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con RITUAL: Un grimorio imprescindible: 5 (Fnord), también de Damien Wayne Echols, por compartir autoría y serie que indica el título. Se diferencia en el tema nombrado: ángeles y arcángeles frente a ritual.",
+      "texto": "RITUAL: Un grimorio imprescindible: 5 (Fnord) continúa la numeración de Fnord tras este 4 dedicado a ángeles y arcángeles. ALTA MAGIA: Las prácticas espirituales que me salvaron la vida en el corredor de la muerte: 3 (Fnord) se presenta desde la experiencia en el corredor de la muerte.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788412837230"
+        "isbn-9788412837230",
+        "isbn-9788412604283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ec1a6f156fdbea6",
+  "fuente_hash": "8668aaa42668b9fe",
   "origen": "meta-web"
 }

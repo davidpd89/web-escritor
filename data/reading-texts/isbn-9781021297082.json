@@ -4,25 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de teatro que buscan un drama en tres actos y en verso de Miguel de Los Santos Barrios. Con 76 páginas, no encaja con quien busque una novela con trama narrativa extensa.",
+      "texto": "Tres actos y verso definen La Cadena Del Esclavo: Drama En Tres Actos Y En Verso..., de Miguel de Los Santos Barrios. Quien busca drama teatral en verso, y no comedia en prosa, tiene aquí esa forma explícita.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, en la edición de Legare Street Press en castellano publicada el 2023-07-18. Con 76 páginas, el drama en tres actos y en verso de Miguel de Los Santos Barrios se lee en una sola sesión y permite releer un acto suelto sin buscar entre capítulos. El ejemplar físico ayuda a seguir los actos en orden y a marcar los versos que se quieren volver a leer.",
+      "texto": "76 páginas reúne Legare Street Press para este drama en tres actos y en verso. Figura únicamente en tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
         "numero_paginas",
-        "autores",
+        "editorial",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La malquerida: Drama en tres actos y en prosa comparte los tres actos, pero cambia el verso por la prosa. La Cadena Del Esclavo: Drama En Tres Actos Y En Verso... mantiene el verso como rasgo formal.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021172839"
       ]
     }
   ],

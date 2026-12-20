@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rumores de la calle, de Blas Gonzalez de la Fuente, encaja con quien busca poemas en castellano en volumen breve. Quien busca novela con trama o ensayo con tesis no encuentra ese tipo de lectura aquí.",
+      "texto": "Rumores de la calle reúne poesía en 98 páginas, con la calle como escenario anunciado en el título. Quien busca un poemario breve en castellano, publicado por Nueva Estrella, tiene aquí esa extensión concreta. La fecha de publicación indicada es 2026-09-18.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rumores de la calle, de Blas Gonzalez de la Fuente, está en este catálogo solo en Tapa blanda, edición de Nueva Estrella con 98 páginas en castellano. Ese volumen breve pesa poco, se guarda sin ocupar y se abre bien para lectura en voz alta o anotación a lápiz. No hay tapa dura ni Kindle entre los formatos disponibles, así que la decisión es llevarlo en papel o no.",
+      "texto": "Nueva Estrella edita Rumores de la calle en tapa blanda. Sus 98 páginas quedan como único formato disponible, sin Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arena en septiembre, de Antonio Luis Estrada Limorte, pone un mes concreto en primer plano. Rumores de la calle desplaza el acento hacia un espacio urbano y hacia lo que allí se escucha, en un poemario de 98 páginas. Frente al calendario de Arena en septiembre, aquí manda el lugar.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399064162"
       ]
     }
   ],

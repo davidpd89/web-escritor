@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Recuerdos, de Manuel Iborra, dentro de biografías y memorias y con relación con arte y diseño. Son 300 páginas en castellano, una extensión media para leer por capítulos o sesiones. Quien busque ficción, diálogo novelesco o una trama inventada encontrará aquí un libro de memoria personal.",
+      "texto": "Memoria personal y vínculo con el arte y el diseño articulan Recuerdos, de Manuel Iborra. Ediciones Ocho y Medio SL lo sitúa en el cruce entre biografías y memorias y creación artística.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ediciones Ocho y Medio es en tapa blanda y suma 300 páginas. Ese formato permite llevarlo en bolso o mochila, doblar la cubierta al leer y marcar páginas con separadores. Para regalarlo o guardarlo en estantería, el ejemplar físico deja visible el lomo junto a otros libros de memorias.",
+      "texto": "Ediciones Ocho y Medio edita Recuerdos, de Manuel Iborra, únicamente en tapa blanda, con 300 páginas en castellano y ISBN 9791399200744. La ficha registra esta edición bajo el epígrafe Tapa blanda · Ediciones Ocho y Medio SL, sin alternativa digital ni en tapa dura. Su fecha de publicación editorial figura como 2026-10-31.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "formatos_disponibles",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cine es mejor que la vida: Seguido de 70 años de ser yo, de Emilio García Riera, recorre una trayectoria extensa vinculada al cine, mientras Recuerdos reúne la memoria de Manuel Iborra en 300 páginas. Correspondencia, de Arnold Schönberg, adopta la forma epistolar en lugar de la evocación directa de la obra de Manuel Iborra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399308907",
+        "isbn-9791388127113"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c4c07691ee82fa0d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

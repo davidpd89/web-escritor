@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que combinan Misterio y thriller con Humor en 104 páginas. El escenario que anuncia el título es el Museo del Louvre. Quien prefiera relatos sin humor o libros mucho más largos se alejará de esta propuesta de Colas Gutman.",
+      "texto": "Perro Apestoso visita el Museo del Louvre en esta entrega infantil de Colas Gutman. Son 104 páginas con humor y misterio en un museo concreto, el Louvre.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura. Para un libro infantil de 104 páginas, ese formato aguanta mejor el uso repetido y el préstamo entre lectores. También se presta a regalo sin necesidad de pantalla.",
+      "texto": "Blackie Books publica Perro Apestoso en el Museo del Louvre en tapa dura, con 104 páginas. No figura tapa blanda ni Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Perro Apestoso en la prehistoria, de Colas Gutman, mantiene al mismo protagonista pero lo lleva a la prehistoria. Perro Apestoso en el Museo del Louvre cambia ese escenario por el Museo del Louvre.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388154492"
       ]
     }
   ],

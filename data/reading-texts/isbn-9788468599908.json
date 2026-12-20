@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca desarrollo personal en castellano firmado por María Sánchez Aragón. Pasaporte ZenSual tiene 36 páginas, por lo que encaja en lecturas breves de autoayuda; no encaja con quien espera una novela o un libro de cocina.",
+      "texto": "Los lectores que buscan un acercamiento breve al desarrollo personal hallan en Pasaporte ZenSual una propuesta concisa de María Sánchez Aragón. Su extensión reducida lo orienta a quienes prefieren lecturas puntuales antes que tratados extensos.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
+        "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda. Con 36 páginas de Bubok Publishing, es un cuadernillo ligero para llevar en bolso y consultar fuera de pantalla.",
+      "texto": "Bubok Publishing edita Pasaporte ZenSual en tapa blanda con 36 páginas en castellano. No hay alternativa digital ni en tapa dura en el catálogo, de modo que todo el recorrido se concentra en ese pliego breve fechado el 2026-11-01.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de El arte de entenderse, Pasaporte ZenSual se queda en 36 páginas y en una aproximación más esquemática al crecimiento interior. También contrasta con Mimaya: Biografía del alma, que despliega un relato biográfico en lugar de una pieza breve de desarrollo personal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788468597720",
+        "isbn-9788409932726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eb0b6fe0921a9946",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

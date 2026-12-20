@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que ya conocen la primera entrega y quieren seguir con la fantasía romántica de TJ Klune. Quien no haya leído el primer volumen puede perderse parte del hilo, y quien no disfrute de la fantasía tampoco encajará.",
+      "texto": "El título lo identifica como el n.º 2 en En algún lugar del mar más azul: 2 (Novela), de TJ Klune. Booket lo incluye en fantasía, romance, narrativa contemporánea y novela juvenil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 544 páginas en libro de bolsillo de Booket se llevan bien fuera de casa. En Kindle se lee entero en el móvil, y en audiolibro se escucha sin tener el libro delante.",
+      "texto": "544 páginas tiene la edición en libro de bolsillo de Booket de En algún lugar del mar más azul: 2 (Novela). Constan además tapa dura, tapa blanda, Kindle y audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El título lo identifica como el n.º 2, mientras La casa en el mar más azul: 1 (Novela), de TJ Klune, abre la serie. Ambos comparten autor y mar, pero el primero presenta la casa y el segundo continúa en algún lugar del mar más azul.",
+      "texto": "La casa en el mar más azul: 1 (Novela), de TJ Klune, es el título identificado con el n.º 1 frente al n.º 2 de En algún lugar del mar más azul: 2 (Novela). Ambos comparten autor y la referencia al mar más azul.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408298120",
-        "isbn-9788408320159"
+        "isbn-9788408320159",
+        "isbn-9788408298120"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9296c6335f880122",
+  "fuente_hash": "5b24857d1aa7a9a1",
   "origen": "meta-web"
 }

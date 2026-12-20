@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a lectores adultos interesados en la historia de América y en las interpretaciones históricas de alcance continental. Sus 848 páginas corresponden a una obra extensa, menos ajustada a quien busca una introducción breve o una narración de ficción.",
+      "texto": "Greg Grandin firma America, América, una historia de América de 848 páginas editada por Debate. Quien busque un recorrido amplio por América, con historia como eje, tiene aquí esa extensión y ese planteamiento.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "America, América: A New History of the New World (Historia) está disponible en tapa blanda, con 848 páginas en castellano. Es un volumen extenso para consultar o leer por etapas; la edición física reúne todo el contenido en un solo libro.",
+      "texto": "Debate reúne las 848 páginas de America, América: A New History of the New World (Historia), de Greg Grandin, en tapa blanda y en castellano. Con fecha editorial 2027-03-11, este volumen extenso no incluye Kindle ni audiolibro entre sus formatos.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los mitos del Nuevo Mundo: Simbolismo y mitología de los pueblos indígenas de América (El velo de Isis), de Daniel G. Brinton, comparte el Nuevo Mundo como territorio. America, América: A New History of the New World (Historia) se diferencia por plantear una historia nueva de ese mundo, no un estudio de simbolismo y mitología.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413055626"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a6b8103f6f3e6e7d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

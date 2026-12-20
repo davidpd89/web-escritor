@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en la ciencia ficción con una extensión media; no encaja con quien busque otros géneros ni un volumen largo. La edición de Grupo Editorial Círculo Rojo reúne 152 páginas en castellano.",
+      "texto": "Antonio Fidel Cruz Dueñas firma El final, clasificado en ciencia ficción por Grupo Editorial Círculo Rojo. Quien busca una novela de ese género en 152 páginas tiene aquí una extensión contenida, sin serie indicada en el título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "editorial",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el único formato disponible para El final, de Antonio Fidel Cruz Dueñas, con 152 páginas manejables para leer en casa o en trayectos cortos. Resulta práctica para anotar o prestar sin el peso de un volumen mayor. Si buscas lectura en el móvil, en Kindle o en audiolibro, esta edición de Grupo Editorial Círculo Rojo no ofrece esas alternativas.",
+      "texto": "Antonio Fidel Cruz Dueñas aparece en Grupo Editorial Círculo Rojo SL con un único tomo en tapa blanda de 152 páginas. Esa extensión breve para una obra clasificada en ciencia ficción queda fijada en papel y en castellano, porque no constan Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
+        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Paria, de Fernando Manuel Muñoz Barrera, se sitúa junto a El final como título breve de ficción especulativa en el catálogo. Ambos se presentan con un título corto y un solo autor, aunque El final queda clasificado expresamente en ciencia ficción.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370673642"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4de395c4bb72d692",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

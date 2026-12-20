@@ -1,33 +1,54 @@
 {
   "id": "isbn-9788402431332",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cariño, ¿y este recibo? se dirige a adultos que comparten gastos con su pareja o necesitan organizar decisiones económicas dentro de una relación. Angie Gil Ribera trata cuestiones como las cuentas bancarias, las diferencias salariales, el ahorro y las deudas mediante herramientas prácticas. No está orientado al análisis de mercados financieros ni a la contabilidad empresarial.",
+      "texto": "Las cuentas conjuntas, las deudas y el reparto de gastos en pareja definen el alcance de Cariño, ¿y este recibo?, dirigido a adultos. Angie Gil Ribera plantea ejercicios y hábitos financieros para quienes conviven y buscan acuerdos prácticos sobre presupuestos y compras.",
       "evidencias": [
         "titulo",
         "autores",
         "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Criterios como dividir gastos al 50%, asumir vacaciones o sostener ahorros estructuran este libro de Angie Gil Ribera. Su enfoque combina comunicación y herramientas prácticas para resolver desacuerdos cotidianos sobre dinero en el hogar.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cariño, ¿y este recibo? está disponible en tapa blanda y Kindle, con una extensión de 192 páginas en la edición impresa. El ejemplar de Bruguera incorpora solapas y permite tener el libro a mano al realizar sus ejercicios. Kindle facilita consultar las propuestas de organización financiera desde el móvil o un lector electrónico.",
+      "texto": "Bruguera edita Cariño, ¿y este recibo? en tapa blanda con solapas de 192 páginas y también en Kindle. La edición física reúne sus 192 páginas en un volumen de extensión contenida, mientras que el formato Kindle prescinde de la encuadernación de Bruguera.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
         "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con respecto a Deja de regalar tu dinero, orientada a contratos, trámites y ahorro de miles de euros, Cariño, ¿y este recibo? traslada la gestión económica al presupuesto doméstico y la pareja. A diferencia de El hábito del dinero: Un camino sin preocupaciones hacia la independencia financiera, prioriza la negociación cotidiana entre convivientes.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387513504",
+        "isbn-9791388139567"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b549d0c15d18e415",
-  "origen": "chatgpt-web"
+  "fuente_hash": "eac22f2c71c9bfba",
+  "origen": "gemini-web"
 }

@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en los vikingos y la batalla por el imperio del mar del Norte, en 360 páginas de Tore Skeie. No encaja con quien busque ficción de aventuras o una síntesis muy breve.",
+      "texto": "La era del lobo: Los vikingos y la batalla por el imperio del mar del Norte: 117, de Tore Skeie, se centra en los vikingos y su lucha por el dominio del mar del Norte. Su tema interesa a lectores de historia que buscan conocer los conflictos políticos y militares vinculados a la formación de un imperio en esa región.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La era del lobo: Los vikingos y la batalla por el imperio del mar del Norte: 117 solo consta en tapa dura, con 360 páginas de Tore Skeie para leer en mesa, consultar y conservar en una estantería de historia. La encuadernación rígida aguanta mejor aperturas repetidas cuando se vuelve a nombres, batallas o pasajes ya leídos. No hay Kindle citado, así que en desplazamientos toca asumir el peso y el volumen del ejemplar completo.",
+      "texto": "La era del lobo: Los vikingos y la batalla por el imperio del mar del Norte: 117 cuenta con 360 páginas en tapa dura. Atico de los Libros publica esta edición en castellano, identificada con el ISBN 9791387592769.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "autores",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El imperio del león: Auge y caída de los Plantagenet, los grandes reyes guerreros medievales: 122, de Dan Jones, comparte con La era del lobo: Los vikingos y la batalla por el imperio del mar del Norte: 117 el interés por el poder y los conflictos medievales. El primero se centra en los Plantagenet y sus reyes guerreros, mientras que el segundo aborda la disputa vikinga por el dominio del mar del Norte.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388324208"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8be5c4d5e3245e1",
-  "origen": "meta-web"
+  "fuente_hash": "b528ee944abd0e5b",
+  "origen": "copilot-web"
 }

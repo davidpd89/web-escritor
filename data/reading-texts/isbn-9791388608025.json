@@ -1,33 +1,34 @@
 {
   "id": "isbn-9791388608025",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Casos prácticos resueltos mediante GRAFCET: Lógica y Seguridad en la Automatización Industrial, de María Desamparados Hernáiz Pérez, encaja con quien trabaja o estudia automatización industrial y necesita casos resueltos. Quien busque ficción o divulgación general no encontrará aquí ese planteamiento.",
+      "texto": "GRAFCET, lógica y seguridad en automatización industrial marcan los casos prácticos de María Desamparados Hernáiz Pérez. Quien resuelve casos de automatización encuentra ese método nombrado.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para consultar sus 120 páginas junto a la máquina o en el aula. Esa edición en tapa blanda facilita tenerlo a mano durante la práctica.",
+      "texto": "Lógica y Seguridad en la Automatización Industrial completa el título de Casos prácticos resueltos mediante GRAFCET. Palmito Books, S.l. publica a María Desamparados Hernáiz Pérez en tapa blanda, con 120 páginas en castellano. El ISBN es 9791388608025 y la fecha editorial, 2026-10-27.",
       "evidencias": [
+        "titulo",
+        "edicion",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Manual práctico de programación Ladder. Subtítulo: Control combinacional, secuencial y analógico con problemas resueltos., de María Desamparados Hernáiz Pérez, este libro comparte autora y enfoque práctico con problemas resueltos. Se diferencia en que aborda GRAFCET, lógica y seguridad en la automatización industrial.",
+      "texto": "Manual práctico de programación Ladder. Subtítulo: Control combinacional, secuencial y analógico con problemas resueltos. también resuelve problemas, pero en Ladder. Casos prácticos resueltos mediante GRAFCET trabaja lógica y seguridad con GRAFCET.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388535406"
@@ -36,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a002da6da6a7402",
+  "fuente_hash": "8be6e4421ca07d50",
   "origen": "meta-web"
 }

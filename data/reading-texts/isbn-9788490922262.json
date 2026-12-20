@@ -4,25 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Master of fraud encaja con lectores que buscan narrativa contemporánea en castellano de extensión reducida. Sus 108 páginas se ajustan menos a quienes prefieren dedicar varias semanas a una misma obra de gran extensión.",
+      "texto": "Master of fraud lleva la firma de Adolfo Manrique López y entra en narrativa contemporánea, pese a su título en inglés, porque la edición es en castellano. Trasantier lo publica el 2026-11-16 en 108 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "idioma",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 108 páginas, una extensión manejable para llevar el libro durante los desplazamientos. El volumen ocupa poco espacio y permite organizar la lectura en pocas sesiones.",
+      "texto": "Trasantier presenta Master of fraud, de Adolfo Manrique López, en tapa blanda y en castellano. Son 108 páginas, con fecha editorial 2026-11-16 y sin otra presentación recogida.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cada mes de mayo: 222 (Narrativa), de Carmen López, comparte espacio narrativo con Master of fraud. La diferencia inmediata está en la firma y la extensión conocida: Adolfo Manrique López publica Master of fraud en 108 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388263729"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "38a879dba5bf63a6",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

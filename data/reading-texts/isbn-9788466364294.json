@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Réquiem por una mujer (Contemporánea | Narrativa), de William Faulkner, encaja con quien lee narrativa contemporánea en castellano y busca una novela de 256 páginas. Quien prefiera relatos cortos o lectura ligera encontrará aquí una novela de extensión media.",
+      "texto": "Réquiem por una mujer (Contemporánea | Narrativa) pone a una mujer en el centro del título de William Faulkner. Penguin Bolsillo lo clasifica en narrativa contemporánea y lo presenta en 256 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en edición de libro de bolsillo, un formato ligero para llevar sus 256 páginas en el bolso. Sirve para leerlo en trayectos y para regalarlo sin buscar otra edición.",
+      "texto": "256 páginas componen Réquiem por una mujer (Contemporánea | Narrativa) en Penguin Bolsillo, con fecha 2023-02-23. Figura como libro de bolsillo en tapa blanda y en castellano, sin Kindle ni audiolibro citados.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "edicion",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los ojos de Mona: Una novela en 52 obras maestras (Best Seller | Ficción), de Thomas Schlesser, anuncia 52 obras maestras en su subtítulo. Historia de un piano: 31887 (Novela), de Ramon Gener, centra su título en un piano frente a la mujer de Faulkner.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466378604",
+        "isbn-9788423367078"
       ]
     }
   ],

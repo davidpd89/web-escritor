@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores desde los 6 años interesados en los cómics de ciencia ficción y los escenarios protagonizados por robots. Sus 64 páginas permiten iniciarse en la lectura autónoma mediante narrativa gráfica, frente a las novelas infantiles compuestas principalmente por texto.",
+      "texto": "MAMUT 6+ marca la edad en Astro-ratón y Bombillita 08: El planeta robot (MAMUT 6+), de Fermín Solís. El título lo identifica como el n.º 08 y sitúa la aventura en un planeta robot.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 64 páginas de narrativa gráfica en castellano. Su extensión reducida facilita que los niños manejen el ejemplar durante la lectura autónoma y lo transporten en la mochila para leer fuera de casa.",
+      "texto": "Bang Ediciones publica el n.º 08 de Astro-ratón y Bombillita en tapa blanda, dentro de MAMUT 6+. Son 64 páginas, con ISBN 9788413714905 y fecha editorial del 25 de enero de 2027. No hay versión en Kindle ni en audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mínor el Brutolote nº 01. La maldición de Bahlfagor: 1 (Cómic infantil juvenil) también numera su entrega, pero empieza en el nº 01. Doraemon 05/15 (Manga Kodomo) cambia a Astro-ratón y Bombillita por Doraemon.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387919498",
+        "isbn-9788411409377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e6ced8a467a8d6fd",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

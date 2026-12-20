@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan de la fantasía con romance y de las historias largas. Sus 408 páginas, en la edición de Crossbooks, piden varias sesiones y dan espacio a la trama amorosa dentro del mundo fantástico. Quien busque fantasía sin romance, o una novela breve para adultos, no encontrará aquí su lectura.",
+      "texto": "Bajo las ruinas (Ficción), de Sasha Sloan, combina fantasía y romance dentro de la narrativa juvenil. Esa combinación sitúa la obra entre las historias que incorporan una dimensión sentimental a una propuesta fantástica, con una extensión de 408 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Bajo las ruinas (Ficción) cuenta con una edición en tapa blanda de Crossbooks, de 408 páginas en castellano, y también figura en formato Kindle. La primera corresponde al volumen impreso con esa extensión; Kindle es la alternativa digital de la misma obra de Sasha Sloan.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y en Kindle, con 408 páginas. La tapa blanda sirve para la lectura en casa y el regalo; el Kindle aligera un volumen extenso y permite llevarlo entero en el móvil.",
+      "modulo": "lecturas_afines",
+      "texto": "Rose in chains. Edición rústica: Trilogía Evermore 1 (Ficción) y Bajo las ruinas (Ficción) coinciden en la combinación de fantasía y romance. El libro de Julie Soto se identifica como el primero de la Trilogía Evermore y anuncia una edición rústica; el de Sasha Sloan se presenta bajo el título Bajo las ruinas y cuenta con opciones de tapa blanda y Kindle.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408319313"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "46450ea284912dbe",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

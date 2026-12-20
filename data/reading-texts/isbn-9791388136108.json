@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Emma Steinkellner sitúa la historia en una fiesta de fin de curso, en 176 páginas gráficas. Quien busque solo texto corrido o un tema ajeno al colegio encontrará aquí viñetas y ambiente escolar.",
+      "texto": "Emma Steinkellner sitúa su novela gráfica en una fiesta de fin de curso, para lectorado infantil. Son 176 páginas en castellano, con ese cierre de curso como escena que nombra el título. La edición es de Maeva Ediciones.",
       "evidencias": [
         "autores",
         "titulo",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fiesta de fin de curso (Novela gráfica) reparte su historia en 176 páginas de viñetas: en tapa blanda se ven a página completa, se hojean hacia atrás y se comparte el ejemplar con otra persona. En Kindle, Emma Steinkellner viaja sin ocupar sitio en la mochila, aunque en una pantalla pequeña puede tocar ampliar viñetas para leer los bocadillos.",
+      "texto": "Maeva Ediciones ofrece Fiesta de fin de curso (Novela gráfica) en tapa blanda y en Kindle. El impreso suma 176 páginas en castellano. No consta tapa dura ni audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Empezar de cero: Nuevo colegio. Nuevos amigos. Nuevos retos (Novela gráfica), de Gale Galligan, anuncia un nuevo colegio. Fiesta de fin de curso (Novela gráfica) se concentra en la fiesta que cierra el curso.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "autores"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388136429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d485ecc186598b80",
+  "fuente_hash": "3b01a790f13fe2c4",
   "origen": "meta-web"
 }

@@ -4,27 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca relatos de ciencia ficción en castellano de la mano de Daniel Sánchez. Los aleximos, con 150 páginas, entra en lecturas cortas de género; no encaja con quien espera una novela larga o ensayo académico.",
+      "texto": "Daniel Sánchez reúne en Los aleximos 150 páginas editadas por Bubok Publishing el 2026-11-01. Conecta con quienes lean relatos breves de ciencia ficción en castellano con un enfoque cercano al ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Con 150 páginas de Bubok Publishing, resulta manejable para subrayar y guardar en estantería.",
+      "texto": "Tapa blanda · Bubok Publishing es la única opción de Los aleximos, de Daniel Sánchez, con 150 páginas en castellano (ISBN 9788468599281). Publicada el 2026-11-01, esta edición no dispone de alternativa en Kindle ni en audiolibro dentro del catálogo. Si buscas lectura en papel de extensión contenida bajo un sello de autopublicación, es la edición correspondiente.",
       "evidencias": [
-        "formatos_disponibles",
+        "formato_edicion",
+        "editorial",
+        "edicion",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Clima futuro: Antología de ficción climática (Pluma futura), de Víctor Valenzuela, Dioni Arroyo Merino, Francisco Guerrero, Cristina Martínez, María Belén Montoro, Bruno Puelles, María Concepción Regueiro Digón, Miguel Santander, comparte el terreno de la ficción especulativa breve. Se distancia de Cuentos de Ciencia Ficción: 2, de Howard Phillips Lovecraft, por tratarse de una obra firmada por Daniel Sánchez de 150 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788412382877",
+        "isbn-9788412917857"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "711f1d5ab2b69b63",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

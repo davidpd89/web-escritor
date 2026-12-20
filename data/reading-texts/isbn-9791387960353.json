@@ -1,29 +1,49 @@
 {
   "id": "isbn-9791387960353",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la fotografía española y en la vida cotidiana de la posguerra. Quien busque una novela con personajes y diálogo encontrará un recorrido por imágenes de trabajadores, niños, comerciantes y fiestas populares.",
+      "texto": "Fotografía española de posguerra y desarrollismo, con Eugeni Forcano (1926-2018) como cronista visual, es el eje del volumen. Premio Nacional de Fotografía en 2012 figura entre sus reconocimientos citados.",
       "evidencias": [
         "sinopsis_editorial",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Calles, fiestas y oficios de la Cataluña de posguerra aparecen en blanco y negro, sobre todo en los años sesenta y setenta. Su mirada mezcla registro documental, ironía y búsqueda formal.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, en la edición de La Fábrica Editorial de 248 páginas. Al ser un recorrido por fotografías de Eugeni Forcano, la cubierta rígida ayuda a abrirlo en mesa y pasar de escenas urbanas a fiestas populares sin doblar el lomo. No hay opción de pantalla para ampliar las imágenes en blanco y negro.",
+      "texto": "Eugeni Forcano ocupa 248 páginas en tapa dura de La Fábrica Editorial, con su fotografía de la España de posguerra y el desarrollismo. Forcano.: A pie de calle. (Libros de autor) consta solo en ese volumen impreso. Kindle y audiolibro quedan fuera del listado.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
         "autores",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Madrid.: Retrato de una ciudad. (Libros de Autor) reúne a fotógrafos en torno a una ciudad e incorpora un capítulo del 2020 a nuestros días. Forcano.: A pie de calle. (Libros de autor) se concentra en un solo autor y en la Cataluña de posguerra y desarrollismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387960476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c62de44a8a82832a",
+  "fuente_hash": "93a0c35846144f6f",
   "origen": "meta-web"
 }

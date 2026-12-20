@@ -1,29 +1,46 @@
 {
   "id": "isbn-9789564077079",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El constitucionalismo ocupa las 614 páginas de Domingo Garcia Belaunde en Tiempos De Constitucionalismo. Quien prefiera un texto corto o ajeno al derecho constitucional encontrará la extensión como barrera.",
+      "texto": "Domingo Garcia Belaunde aborda los tiempos del constitucionalismo en una obra de derecho de 614 páginas. El planteamiento es extenso y centrado en el constitucionalismo, no en una rama procesal concreta. Ediciones Olejnik lo publica en castellano en 2026-01-01.",
       "evidencias": [
+        "autores",
         "titulo",
+        "categorias",
         "numero_paginas",
-        "autores"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tiempos De Constitucionalismo llega en tapa blanda de Ediciones Olejnik y alcanza 614 páginas. Ese volumen se maneja mejor en estudio fijo, con espacio para marcar pasajes, que en bolso diario; no hay versión en pantalla entre los formatos disponibles para aligerar la consulta.",
+      "texto": "Con 614 páginas, Tiempos De Constitucionalismo es un tomo grueso en tapa blanda de Ediciones Olejnik. Está en castellano y lleva fecha de 2026-01-01. No aparece en Kindle ni en audiolibro.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De La Teoria Democratica Al Pragmatismo Electoral comparte la preocupación por la organización política. Tiempos De Constitucionalismo se diferencia porque su eje nombrado es el constitucionalismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789564076270"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0526f5b3be64eb40",
+  "fuente_hash": "727e1869970d7bd0",
   "origen": "meta-web"
 }

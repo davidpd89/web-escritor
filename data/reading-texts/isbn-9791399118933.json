@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "588 páginas de Gerardo Centeno piden un lector con tiempo para sostener una historia larga sin prisa por terminarla. Quien prefiera lecturas breves, de pocas sesiones, puede encontrar esa extensión excesiva para su momento.",
+      "texto": "Gerardo Centeno firma Que no caiga ni muerto, novela histórica y de aventuras de 588 páginas. Quien busca una narración larga en ese cruce de novela histórica y aventuras tiene aquí la propuesta de Editorial Maluma.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Gerardo Centeno llega a 588 páginas en Editorial Maluma, disponibles en tapa blanda y en Kindle, y esa extensión marca la elección. El papel deja ver el avance en el lomo y permite subrayar, pero resulta voluminoso para llevarlo a diario; Kindle transporta todo el texto en el móvil y facilita retomar la lectura en trayectos cortos.",
+      "texto": "Que no caiga ni muerto, de Gerardo Centeno, suma 588 páginas en tapa blanda de Editorial Maluma y también está en Kindle. Entre los formatos disponibles no figura audiolibro, así que la alternativa al volumen impreso de 588 páginas es la versión Kindle.",
       "evidencias": [
+        "titulo",
         "autores",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hasta que acabe la guerra sitúa su conflicto en una guerra por terminar, a juzgar por su título. Que no caiga ni muerto, de Gerardo Centeno, se diferencia por formularse como una orden de no caer ni muerto y por sus 588 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410439115"
       ]
     }
   ],

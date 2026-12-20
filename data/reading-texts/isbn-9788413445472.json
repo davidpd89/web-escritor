@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores adultos que buscan un compendio sobre el cuidado de los pies firmado por Victor Alfaro Santafé. Quien prefiera ficción, novelas o guías de otros ámbitos corporales encontrará aquí un enfoque ajeno a sus prioridades. Tiene 256 páginas y pertenece a Alienta Editorial.",
+      "texto": "El cuidado de los pies es el eje de Todo comienza por un paso: Un compendio de lo que necesitas saber para que tus pies sean tu mejor aliado, de Victor Alfaro Santafé. Su planteamiento práctico se centra en comprender su importancia para el bienestar corporal. Es una lectura de salud y autocuidado enfocada en una parte concreta del cuerpo.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 256 páginas en tapa blanda, el ejemplar resulta manejable para consulta de escritorio o para regalar en formato físico. La edición Kindle permite llevar el texto en el móvil o lector electrónico sin sumar peso en el equipaje.",
+      "texto": "Todo comienza por un paso tiene una edición de Alienta Editorial de 256 páginas en tapa blanda y también figura en formato Kindle. La extensión corresponde a la edición impresa, mientras que Kindle ofrece la alternativa digital del mismo título.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Activa tus mitocondrias: El secreto para una vida más longeva, de Antonio Valenzuela, comparte con Todo comienza por un paso el interés por la salud corporal. La diferencia está en el enfoque anunciado: Victor Alfaro Santafé se concentra en los pies, mientras que Antonio Valenzuela sitúa las mitocondrias y la longevidad en el centro de su libro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413442747"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eb26a99692d169d2",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

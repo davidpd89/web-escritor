@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores de ciencia ficción interesados en Ray Bradbury y en una edición de bolsillo de 192 páginas. No encaja igual con quien busque una obra extensa o un género distinto.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción física es la tapa blanda de Penguin Clásicos, presentada como libro de bolsillo para Fahrenheit 451: ediciones icónicas, de Ray Bradbury. Con 192 páginas, encaja en un bolso o una mochila y se sostiene bien para leer en trayectos, en una pausa o antes de dormir. Quien prefiera leer en pantalla o escuchar debe tener en cuenta que el formato disponible aquí es ese ejemplar impreso en castellano.",
+      "texto": "Ray Bradbury firma Fahrenheit 451 en esta edición de Penguin Clásicos dentro de ediciones icónicas. Quien busca ese título concreto de ciencia ficción en una edición breve puede identificarlo por esa colección.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Penguin Clásicos edita Fahrenheit 451 en libro de bolsillo, con 192 páginas. No figura Kindle ni audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un mundo feliz: Ediciones icónicas comparte la línea de ediciones icónicas, pero es de Aldous Huxley. Otras crónicas marcianas mantiene a Ray Bradbury como autor, aunque cambia el título y el mundo anunciado por Fahrenheit 451.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399205572",
+        "isbn-9788491057260"
       ]
     }
   ],

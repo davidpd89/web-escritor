@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Chico católico (La Cruz del Sur) reúne 72 páginas de poesía de Justo Navarro para quien lee por piezas sueltas y vuelve a un poema en otro momento. El título une la palabra católico con La Cruz del Sur, una pista del imaginario que encontrará quien lo abra. Quien espere personajes, diálogos y una trama continuada debe buscar narrativa, porque aquí manda el verso breve.",
+      "texto": "Justo Navarro firma Chico católico (La Cruz del Sur) en Poesía, con La Cruz del Sur como marco de colección. Sus 72 páginas y su publicación el 18 de febrero de 2026 lo sitúan como poemario breve y reciente de Editorial Pre-Textos.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Pre-Textos lo edita en tapa blanda, con 72 páginas que se abren por cualquier punto sin perder el hilo de una historia. Ese tamaño ligero acompaña la lectura en voz alta, el subrayado de un verso y el regalo de un poemario breve de Justo Navarro. En la mesilla o en un bolsillo amplio, queda a mano para una relectura corta.",
+      "texto": "Editorial Pre-Textos registra Chico católico (La Cruz del Sur) solo en Tapa blanda. El ejemplar suma 72 páginas en castellano y lleva ISBN 9791388054020.",
       "evidencias": [
-        "autores",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acaso el grito, de María Barceló Chico, comparte con Chico católico (La Cruz del Sur) la palabra Chico, aunque en un caso es apellido y en el otro parte del título. A la deriva (Eria), de Bartolomé Ferrando, se distingue por nombrar Eria entre paréntesis.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387753757",
+        "isbn-9791399121735"
       ]
     }
   ],

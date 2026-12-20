@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con madres y padres que quieren entender cómo las pantallas afectan a sus hijos y a ellos mismos, desde la mirada de Rafa Guerrero. Quien busque una novela o un libro solo sobre psicología general encontrará aquí un enfoque centrado en la crianza.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Adictos a las pantallas (Padres e hijos), de Rafa Guerrero, está disponible en tapa blanda de Libros Cúpula y en Kindle. La edición en papel tiene 208 páginas. La versión Kindle recoge el mismo texto sin el ejemplar físico, para llevarlo en el móvil y consultarlo fuera de casa.",
+      "texto": "Padres e hijos es la colección de Adictos a las pantallas, de Rafa Guerrero. Libros Cúpula lo incluye en autoayuda, familia y crianza, juvenil y psicología.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "208 páginas tiene Adictos a las pantallas (Padres e hijos) en tapa blanda. También consta en Kindle.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cerebro infantil y adolescente, de Rafa Guerrero, comparte autor y foco en infancia y adolescencia. Adictos a las pantallas se acota a las pantallas y se publica en Padres e hijos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786076392973",
+        "isbn-9788426743169"
       ]
     }
   ],

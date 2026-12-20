@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de autoayuda y desarrollo personal que siguen a Michelle Maria Silva Barahona. No encaja con quien busque manual técnico o novela, porque Lo que herede del fuego: Lo que herede del fuego es de Desarrollo personal y tiene 338 páginas.",
+      "texto": "Lo que herede del fuego: Lo que herede del fuego, de Michelle Maria Silva Barahona, ofrece 338 páginas de extensión dentro del ámbito de desarrollo personal. La edición figura publicada en castellano el 2026-11-17 sin numeración de saga.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle. En tapa blanda, sus 338 páginas sirven para subrayar; en Kindle se lleva entero en el móvil para leer por partes.",
+      "texto": "Tapa blanda y Kindle conforman la oferta de formatos de Lo que herede del fuego: Lo que herede del fuego, autopublicada por Michelle Maria Silva Barahona. El ejemplar impreso suma 338 páginas bajo el ISBN 9788409944897.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Almas cristalinas: 01 (Autoayuda), de María Colás, que se presenta como primera entrega numerada, Lo que herede del fuego: Lo que herede del fuego no indica tomo inicial. Con Apuesto por mi y quemo los barcos: Deja de sobrevivir. Desmonta tu personaje, de María García Benítez, comparte el registro de autoayuda con otra firma y título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370631178",
+        "isbn-9791388148729"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "87088f25435ea4d0",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

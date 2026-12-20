@@ -1,27 +1,45 @@
 {
   "id": "isbn-9788409884186",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a escritores y personas interesadas en desarrollar historias con significado mediante el trabajo creativo. Su enfoque formativo encaja menos con quienes buscan una novela de entretenimiento o una colección de relatos para leer por placer.",
+      "texto": "La creación de historias profundas y con significado es el objetivo formativo de El Idioma De Las Mentiras, de Alejandro Ropero Molina. Su enfoque sobre el arte de construir relatos lo sitúa entre las lecturas para escritores interesados en desarrollar el contenido y el sentido de sus historias.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar las 428 páginas sobre papel, tomar notas en los márgenes y mantener el volumen cerca durante la escritura. Kindle facilita las consultas desde dispositivos compatibles y permite incorporar anotaciones digitales sin modificar el ejemplar físico.",
+      "texto": "El Idioma De Las Mentiras se ofrece en tapa blanda y Kindle, con una edición impresa de 428 páginas en castellano. Alejandro Ropero Molina figura como autor y editor del volumen, identificado con el ISBN 9788409884186.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tenemos toda la eternidad: La poética de las comparsas de Antonio Martínez Ares (1984 - 2026): 7 (Signo y Territorio), de Elena Merino Rivera, comparte con El Idioma De Las Mentiras el interés por la construcción de significado mediante recursos artísticos. La diferencia está en el enfoque: Elena Merino Rivera estudia la poética de unas comparsas concretas, mientras Alejandro Ropero Molina se centra en el aprendizaje de la creación de historias.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419919175"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c399dfdc052251ad",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e9ebdc9bda4abe73",
+  "origen": "copilot-web"
 }

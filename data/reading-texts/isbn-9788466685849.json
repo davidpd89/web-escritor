@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance con aventuras y fantasía en la línea de Ojalá leas esto desde el infierno (Ediciones B) de Mackenzie Reed. No encaja con quien quiere ensayo, cocina o relato realista, porque Ediciones B lo incluye en Fantasía, Romance y Aventuras.",
+      "texto": "Mackenzie Reed mezcla romance, aventuras y misterio en Ojalá leas esto desde el infierno (Ediciones B), clasificado también en fantasía y romantasy. Ediciones B lo publica en castellano el 2026-10-22, con 352 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "sinopsis_editorial",
+        "titulo",
         "categorias",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 352 páginas de Ojalá leas esto desde el infierno (Ediciones B) de Mackenzie Reed, edición de Ediciones B del 2026-10-22, dan cuerpo para lectura seguida y quedan bien como regalo. En Kindle se lleva entero en el móvil, permite avanzar sin lámpara por la noche y llevar las 352 páginas en el bolsillo.",
+      "texto": "352 páginas en tapa blanda componen la edición de Ediciones B. Ojalá leas esto desde el infierno (Ediciones B) también está en Kindle, sin audiolibro.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "autores",
+        "formatos_disponibles",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dire Bound. Alma de lobo (Los Lobos de la Ruina 1) (Ediciones B), de Sable Sorensen, se identifica como primer volumen de Los Lobos de la Ruina. Ojalá leas esto desde el infierno (Ediciones B), de Mackenzie Reed, no lleva numeración de serie en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466685191"
       ]
     }
   ],

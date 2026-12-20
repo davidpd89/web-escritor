@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan narrativa contemporánea en castellano, como la que propone Stephanie Booth en Los recuerdos de Libby (NARRATIVA GENERAL). Quien prefiera novela histórica o memorias encontrará otra propuesta en el catálogo.",
+      "texto": "Los recuerdos de Libby (NARRATIVA GENERAL), de Stephanie Booth, pertenece a la narrativa contemporánea y sitúa los recuerdos de Libby como referencia central de su título. Su planteamiento resulta pertinente para lectores interesados en ficción que toma la memoria personal como punto de partida.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 384 páginas piden una lectura con tiempo y un sitio cómodo para seguir el relato. En Kindle, el texto de Stephanie Booth se lleva entero en el móvil y permite retomar la lectura en cualquier momento.",
+      "texto": "Los recuerdos de Libby (NARRATIVA GENERAL) se ofrece en tapa blanda y Kindle. La edición impresa de Stefano Books tiene 384 páginas en castellano y está identificada con el ISBN 9791387595562; ambos formatos permiten elegir entre el volumen físico y la versión digital de la obra de Stephanie Booth.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
         "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bloom: volver a florecer (NARRATIVA GENERAL), de Robbie Couch, comparte con Los recuerdos de Libby (NARRATIVA GENERAL) su pertenencia a la narrativa contemporánea y una referencia titular a procesos personales. Mientras Robbie Couch utiliza la imagen de volver a florecer, Stephanie Booth coloca los recuerdos de Libby en el centro de su propuesta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387595579"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "28f8fd878c127892",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

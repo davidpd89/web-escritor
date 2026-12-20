@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corresponde a lectores de narrativa contemporánea en castellano que buscan la novela Estoy vacía, de Martha Black. No encaja con quien espera ensayo, guía práctica o relato infantil.",
+      "texto": "Los lectores de narrativa breve que buscan una obra contenida de Martha Black tienen en Estoy vacía un volumen de 206 páginas publicado por Distrito 93. El título y la adscripción editorial sitúan la propuesta dentro de la ficción actual en castellano sin aportar más detalles argumentales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda según los formatos disponibles, con 206 páginas en la edición de Distrito 93. El libro Estoy vacía, de Martha Black, queda así en un tomo ligero que permite lectura seguida sin dispositivos.",
+      "texto": "Distrito 93 edita Estoy vacía en tapa blanda con 206 páginas en castellano, con fecha de publicación del 2026-11-01. No figuran alternativas digitales ni de audio en la ficha de esta edición.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
         "titulo",
+        "formato_edicion",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Casilla vacía, que comparte el adjetivo del título pero responde a la firma de Santiago Mazarrasa, Estoy vacía pertenece a Martha Black y se edita en Distrito 93. Con Biforcazioni-Bifurcaciones. Ediz. bilingue (Liberamens) se distancia por presentarse en castellano en lugar de una propuesta bilingüe.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "formato_edicion"
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788875461225",
+        "isbn-9791370092368"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0be987e5b682238c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

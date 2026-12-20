@@ -1,27 +1,40 @@
 {
   "id": "isbn-9791370650568",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Por qué me puede sancionar Hacienda? Paso a paso: Guía para conocer las infracciones tributarias, sus consecuencias y las vías de defensa de Departamento de Documentación Iberley encaja con quien necesita entender por qué Hacienda sanciona y qué vías de defensa existen. No encaja con quien busca narrativa o una visión general, porque es una guía paso a paso de 164 páginas.",
+      "texto": "Infracciones tributarias, sus consecuencias y las vías de defensa responden a por qué puede sancionar Hacienda. Es para quien quiere conocer el riesgo antes o después de la sanción.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 164 páginas, un formato pensado para consulta rápida en despacho o en casa. Esa extensión permite llevarlo como manual de referencia sin el peso de un tratado.",
+      "texto": "164 páginas en tapa blanda explican infracciones tributarias, consecuencias y vías de defensa ante Hacienda. Colex lo publica en castellano el 2026-09-29. Departamento de Documentación Iberley firma la guía.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donar bienes y dinero: implicaciones fiscales para ambas partes. Paso a paso: Claves tributarias para donantes y donatarios: Tratamiento de las donaciones en el ISD y otros tributos calcula el coste de donar. Este se ocupa de infracciones, consecuencias y defensa frente a Hacienda.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370651848"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4af9020b2c0b2fd4",
+  "fuente_hash": "9ef71d0b81e118d0",
   "origen": "meta-web"
 }

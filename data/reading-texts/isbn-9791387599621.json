@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Flores de plástico: XXIX Premio de Poesía Ciudad de Salamanca: 115 (Los Versos de Cordelia), de José María Higuera, encaja con lectores que disfrutan de la poesía en libros breves. No encaja con quien busque una novela o un relato, porque es un libro de poemas de 88 páginas.",
+      "texto": "José María Higuera publica Flores de plástico, XXIX Premio de Poesía Ciudad de Salamanca, en Los Versos de Cordelia. Sus 88 páginas lo dejan como poemario breve dentro de esa colección.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Flores de plástico: XXIX Premio de Poesía Ciudad de Salamanca: 115 (Los Versos de Cordelia) se lee en sesiones cortas y se lleva en el bolso con sus 88 páginas. Al ser el único formato disponible, la elección es directa: tapa blanda para la lectura pausada de poemas.",
+      "texto": "Reino de Cordelia edita Flores de plástico en tapa blanda, con 88 páginas. No figura en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cinco islas: 113 (Los Versos de Cordelia), de Maru Bernal, comparte colección Los Versos de Cordelia con Flores de plástico. José María Higuera nombra flores de plástico y el XXIX Premio de Poesía Ciudad de Salamanca en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387599591"
       ]
     }
   ],

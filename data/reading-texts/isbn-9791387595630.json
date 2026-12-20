@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una historia multigeneracional en tiempos de guerra, como anuncia En tiempos de guerra: Una historia multigeneracional éxito de ventas a nivel mundial (HISTÓRICA). No encaja con quien quiere una lectura corta, porque suma 480 páginas.",
+      "texto": "Historia multigeneracional en tiempos de guerra: Patrick Ryan sitúa así En tiempos de guerra en HISTÓRICA y en novela histórica. Quien siga sagas familiares a lo largo de generaciones tiene ese planteamiento anunciado desde el subtítulo. Stefano Books lo publica en castellano.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tiempos de guerra: Una historia multigeneracional éxito de ventas a nivel mundial (HISTÓRICA), de Patrick Ryan, se ofrece en tapa blanda y en Kindle. La tapa blanda, con 480 páginas, es para leer en casa y dejar el libro marcado entre sesiones largas. El Kindle evita ese peso en la mochila y permite avanzar en el móvil cuando solo hay un rato.",
+      "texto": "Stefano Books publica 480 páginas en tapa blanda y una edición Kindle. El impreso es un volumen extenso de esa paginación.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hasta que acabe la guerra, de Bruno Puelles, coincide en situar la guerra como horizonte del relato. La casa Barbary (HISTÓRICA), de Isabelle Schuler, comparte la marca HISTÓRICA, pero centra el título en una casa frente a una historia multigeneracional.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387595555",
+        "isbn-9788410439115"
       ]
     }
   ],

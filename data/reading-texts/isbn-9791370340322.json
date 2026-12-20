@@ -4,33 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños interesados en los vehículos y en la exploración de libros con solapas. Sus 8 páginas responden a una experiencia de lectura breve, distinta de la que busca quien prefiere cuentos con una trama extensa.",
+      "texto": "Vehículos, sin personaje nombrado, centra Vehículos (Solapas sorpresa) para público infantil. Susaeta Ediciones lo incluye en infantil, en castellano, desde el 13 de febrero de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La actividad consiste en recorrer las páginas y levantar las solapas relacionadas con los vehículos. Durante la lectura compartida, el adulto puede pedir al niño que anticipe qué encontrará debajo de cada solapa antes de abrirla.",
+      "texto": "Antes de levantar cada solapa de Vehículos (Solapas sorpresa) se puede pedir una predicción sobre el vehículo escondido y comprobarla justo después. Son solo 8 páginas, por lo que el juego de anticipar y destapar se completa en una sesión corta. Repetirlo cambia el acierto: la segunda vez ya se recuerda qué había bajo cada solapa.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 8 páginas y permite combinar la lectura con la manipulación de las solapas. La cubierta rígida aporta estabilidad al ejemplar cuando el niño lo sostiene abierto o lo apoya sobre una mesa.",
+      "texto": "Vehículos (Solapas sorpresa) consta con el código 9791370340322 en Tapa dura, en la edición Tapa dura · Susaeta Ediciones. Reúne 8 páginas en castellano y su fecha editorial es el 13 de febrero de 2026. No figura otra presentación, así que no hay elección entre encuadernaciones para este título.",
       "evidencias": [
         "titulo",
+        "isbn13",
+        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bienvenido a la granja se acerca por ser otro título infantil breve de Susaeta Ediciones, pero su escenario es una granja frente a los vehículos de este libro. Bienvenido al zoo cambia el foco hacia un zoo y no anuncia solapas sorpresa en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370341749",
+        "isbn-9791370341725"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a0cc2887dd9f9113",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

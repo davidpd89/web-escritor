@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que prefieren un libro breve, de 88 páginas, de Inés Bortagaray. Quien busque una novela extensa o de género fantástico encontrará aquí una extensión y un enfoque distintos.",
+      "texto": "Inés Bortagaray condensa Prontos, listos, ya en 88 páginas de narrativa actual. Las afueras lo publicó el 30 de junio de 2025 en castellano, una extensión breve frente a la novela larga.",
       "evidencias": [
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda resulta ligera para un volumen de 88 páginas y facilita llevarlo en un bolsillo amplio. En Kindle se lee en el móvil sin ocupar espacio físico, algo práctico para trayectos cortos.",
+      "texto": "Tapa blanda con 88 páginas y Kindle son los formatos disponibles. Las afueras firma la edición en tapa blanda.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo que nadie hizo, de Matías Aldaz, comparte brevedad de título enunciativo con Prontos, listos, ya. Disuria, de Daniel Toca, se reduce a una sola palabra, frente a las tres expresiones del libro de Inés Bortagaray.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399131116",
+        "isbn-9791399183474"
       ]
     }
   ],

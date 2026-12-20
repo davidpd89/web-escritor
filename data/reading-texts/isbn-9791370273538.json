@@ -1,34 +1,31 @@
 {
   "id": "isbn-9791370273538",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita AGA_A_0479_02. Almacenamiento y manipulación de los productos químicos fitosanitarios. AGA_C_008_4B, de Luna Cerón Torres. No encaja con quien busca jardinería doméstica, porque es un manual de 98 páginas de IC Editorial.",
+      "texto": "Luna Cerón Torres desarrolla AGA_A_0479_02. Almacenamiento y manipulación de los productos químicos fitosanitarios. AGA_C_008_4B. El contenido delimitado es almacenar y manipular productos químicos fitosanitarios dentro de AGA_C_008_4B.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 98 páginas de AGA_A_0479_02. Almacenamiento y manipulación de los productos químicos fitosanitarios. AGA_C_008_4B se pueden manejar con guantes en almacén. En Kindle, la edición de IC Editorial permite buscar rápido un producto o una norma de seguridad.",
+      "texto": "IC Editorial ofrece 98 páginas en tapa blanda y en Kindle. Ambos formatos corresponden a AGA_A_0479_02. Almacenamiento y manipulación de los productos químicos fitosanitarios. AGA_C_008_4B.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con AGA_A_0479_06. Reconocimiento de los riesgos derivados de la utilización de productos químicos fitosanitarios en función de su composición y mecanismos de acción. AGA_C_008_4B, de Luna Cerón Torres, que firma ambos y mantiene el código AGA_C_008_4B. Este título se centra en almacenamiento y manipulación, mientras el otro se centra en reconocimiento de riesgos por composición.",
+      "texto": "AGA_A_0479_06. Reconocimiento de los riesgos derivados de la utilización de productos químicos fitosanitarios en función de su composición y mecanismos de acción. AGA_C_008_4B comparte productos y código AGA_C_008_4B. La diferencia es reconocer riesgos frente a almacenar y manipular.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791370273187"
@@ -37,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "19821a0cc7022ff4",
+  "fuente_hash": "9e91919d590cdd66",
   "origen": "meta-web"
 }

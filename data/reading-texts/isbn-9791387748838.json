@@ -4,30 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Madre Noche se dirige a lectores de narrativa contemporánea interesados también en la ficción de misterio. Con 256 páginas, encaja con quienes buscan una novela de extensión media, frente a quienes prefieren relatos independientes o lecturas de no ficción.",
+      "texto": "Kurt Vonnegut firma Madre Noche, una obra de narrativa contemporánea en edición de Blackie Books. Su lectura se plantea como novela, no como ensayo ni biografía.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de 256 páginas ofrece una cubierta rígida para conservar el ejemplar en una biblioteca personal o entregarlo como regalo. Kindle permite leer la obra en dispositivos electrónicos sin transportar el volumen físico.",
+      "texto": "Blackie Books ofrece Madre Noche en tapa dura de 256 páginas y en Kindle. La alternativa es entre ese impreso y la versión digital.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Madre Noche y Cuna de Gato / Cat's Cradle comparten la autoría de Kurt Vonnegut. Madre Noche se presenta como una obra de narrativa contemporánea de 256 páginas en castellano, mientras que Cuna de Gato / Cat's Cradle se identifica mediante un título en español e inglés.",
+      "texto": "Cuna de Gato / Cat's Cradle, también de Kurt Vonnegut, permite comparar dos novelas del mismo autor. Madre Noche se presenta en tapa dura de Blackie Books, mientras Cuna de Gato / Cat's Cradle añade el título en inglés.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8af67d9a4ac125b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5d15ddd36a5443d3",
+  "origen": "meta-web"
 }

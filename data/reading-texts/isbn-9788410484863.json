@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan un recorrido íntimo en primera persona sobre reencuentro personal, firmado por Cristina Gómez Fernández. No encaja con quien espera reportaje, investigación o ficción, porque 75 amaneceres y un despertar: Un viaje íntimo hacia ti para volver a encontrate se incluye en Desarrollo personal y suma 180 páginas.",
+      "texto": "Introspección pautada en 75 amaneceres y un despertar: Un viaje íntimo hacia ti para volver a encontrate, obra de Cristina Gómez Fernández. Encaja con quien busca un recorrido de autoconocimiento en castellano, publicado por Cristina Gómez el 2026-11-20 con 180 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 180 páginas de Cristina Gómez resultan manejables para leer a ratos y anotar, y funcionan bien como regalo personal. Al ser la única presentación disponible, no hay alternativa en tapa dura, Kindle o audio para este título.",
+      "texto": "Tapa blanda es el único formato disponible de Cristina Gómez para 75 amaneceres y un despertar: Un viaje íntimo hacia ti para volver a encontrate. Sus 180 páginas en español no vienen acompañadas de edición en tapa dura, Kindle o audiolibro.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Para ti, mamá (sí, para ti): Un espacio para volver a encontrarte, de Manuela Marín García, Juan Camilo Higuita Restrepo, comparte el propósito de reencuentro personal, pero acota el enfoque a la maternidad. En íntima comunión: El despertar de tu esencia sexual. (Espiritualidad), de David Deida, aborda el despertar desde la dimensión sexual y espiritual en lugar de centrarse en 75 amaneceres y un despertar: Un viaje íntimo hacia ti para volver a encontrate.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411081993",
+        "isbn-9788409938278"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "caaf32839f1b0103",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

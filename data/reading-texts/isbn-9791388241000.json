@@ -1,41 +1,59 @@
 {
   "id": "isbn-9791388241000",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en libros de viajes y en textos presentados como notas de un turista. Por su planteamiento y clasificación editorial, se distingue de una guía centrada en mapas, itinerarios concretos o información práctica sobre un destino determinado.",
+      "texto": "Travesía: Notas de un Turista, de Ayara Harahel, se sitúa en la escritura de viajes desde la perspectiva de quien visita lugares. El subtítulo Notas de un Turista identifica un planteamiento basado en anotaciones de viaje, dentro del ámbito del turismo y el tiempo libre.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Travesía: Notas de un Turista está publicada por Universo de Letras en castellano y en tapa blanda. Consta de 178 páginas y lleva fecha editorial de 2026-10-06, datos que permiten identificarla frente a otras presentaciones del título.",
+      "texto": "Travesía: Notas de un Turista se presenta en una edición de Universo de Letras publicada el 2026-10-06. El volumen de Ayara Harahel está escrito en castellano, tiene 178 páginas y lleva el ISBN 9791388241000. La presentación editorial corresponde a un libro en tapa blanda.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "edicion",
-        "idioma",
+        "fecha_publicacion",
         "numero_paginas",
-        "fecha_publicacion"
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible de Travesía: Notas de un Turista, con 178 páginas en castellano. Su extensión permite llevar el volumen impreso durante desplazamientos y conservarlo como lectura física de temática viajera.",
+      "texto": "La encuadernación de Travesía: Notas de un Turista es en tapa blanda, con 178 páginas dedicadas a la obra de Ayara Harahel. Universo de Letras presenta el texto en castellano y lo sitúa en el ámbito de los viajes y el tiempo libre. El formato corresponde a un volumen impreso identificado por el subtítulo Notas de un Turista.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Yo domé a América: De Alaska a la Patagonia en una scooter 125cc, de Galdino Antonio Rodríguez Cortés «El Patagonio», comparte con Travesía: Notas de un Turista la perspectiva del desplazamiento como materia de escritura. El primero delimita un itinerario entre Alaska y la Patagonia y especifica el vehículo utilizado; Ayara Harahel presenta su obra como notas de un turista, sin identificar una ruta concreta en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388243998"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c458b77399c0da9a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "90868268e3702059",
+  "origen": "copilot-web"
 }

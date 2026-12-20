@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de la narrativa contemporánea y que buscan una lectura larga. No encaja con quien prefiera libros breves ni con quien busque un ensayo, porque Los nueve libros es una obra de Flavia Company i Navau de 608 páginas.",
+      "texto": "Los nueve libros, de Flavia Company i Navau, pertenece a la narrativa contemporánea y presenta desde su título una referencia a nueve libros. Su extensión de 608 páginas lo sitúa entre las obras narrativas largas, un dato relevante para lectores adultos interesados en propuestas literarias de amplio desarrollo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato que hace más llevaderas sus 608 páginas que una edición más pesada. Esa edición de Navona Editorial se presta a la lectura continuada en casa y a marcar las partes que se quieran releer.",
+      "texto": "Navona Editorial publica Los nueve libros en tapa blanda, con 608 páginas en castellano. El volumen está identificado con el ISBN 9788410180635 y tiene fecha de publicación editorial del 2026-06-30.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La llave: Mi vuelta al mundo en solitario comparte con Los nueve libros la autoría de Flavia Company i Navau y el interés por una propuesta narrativa construida alrededor de un concepto central. La llave anuncia expresamente una vuelta al mundo en solitario, mientras que Los nueve libros utiliza una referencia a nueve libros como elemento identificador de su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410180949"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "59d2849224fc0a3a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,29 +1,56 @@
 {
   "id": "isbn-9789403788920",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca religión y espiritualidad en torno a 33 procesos del quebrantamiento y a cómo superarlos, según anuncia el título. Lo firman José Ariel Beltrán Lugo y Gabriela Torres, en 199 páginas. No encaja con quien busca ficción, poesía o una lectura sin ese enfoque espiritual.",
+      "texto": "Treinta y tres procesos del quebrantamiento estructuran Danzando en el Desierto: 33 procesos del quebrantamiento y cómo superarlos, firmado por José Ariel Beltrán Lugo y Gabriela Torres. Responde a quienes buscan un recorrido espiritual centrado en la superación de esas etapas.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Editorial Israel edita este título en castellano con fecha del 2025-03-22 y una extensión de 199 páginas. El enfoque se mantiene dentro de la temática de religión y espiritualidad sin desvíos hacia otros campos.",
+      "evidencias": [
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, manejable para sus 199 páginas y para subrayar o anotar en papel. No aparece opción en pantalla ni en audio, así que la lectura queda ligada al ejemplar físico. Para trabajar por procesos, el papel facilita volver a apartados concretos.",
+      "texto": "Tapa blanda · Editorial Israel es la única presentación registrada para Danzando en el Desierto: 33 procesos del quebrantamiento y cómo superarlos, de José Ariel Beltrán Lugo y Gabriela Torres. Reúne 199 páginas en castellano, con fecha de publicación del 2025-03-22 y ISBN 9789403788920, sin alternativa digital ni en tapa dura en este catálogo.",
       "evidencias": [
+        "edicion",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caer y levantarse. 12 razones para seguir, de Pater Pablo, comparte el planteamiento sobre adversidad y continuidad espiritual. A diferencia de ese volumen, Claves de Mormon, de James Warr, se orienta hacia una denominación concreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788413685762",
+        "isbn-9780557349838"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b5e6ed9941134cf",
-  "origen": "meta-web"
+  "fuente_hash": "13db7f2a8f9262a6",
+  "origen": "gemini-web"
 }

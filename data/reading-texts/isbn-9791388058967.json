@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "166 páginas de narrativa contemporánea sitúan Promptu, de Javier C. Labat, entre las lecturas breves para público adulto. Quien busque una novela extensa o un género marcado como el misterio no encontrará aquí esa propuesta.",
+      "texto": "Promptu, de Javier C. Labat, es una obra de narrativa contemporánea de 166 páginas, sin mención de serie en el título. Aliar 2015 Ediciones la publica en castellano el 2026-03-18, en un volumen único que no exige leer entregas anteriores.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Promptu se ofrece en Tapa blanda, formato manejable para sus 166 páginas y para llevarlo fuera de casa. Al no figurar Kindle entre los formatos disponibles, la lectura queda ligada al ejemplar impreso.",
+      "texto": "Aliar 2015 Ediciones presenta las 166 páginas de Promptu en tapa blanda. Javier C. Labat firma esta única presentación recogida entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tres cartas con sobre azul, de Olga Vázquez, comparte el terreno de la narrativa contemporánea con Promptu. El título de Olga Vázquez nombra tres cartas con sobre azul, mientras que el de Javier C. Labat se reduce a la palabra Promptu.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388058738"
       ]
     }
   ],

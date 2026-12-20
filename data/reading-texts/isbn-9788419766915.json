@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788419766915",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en los viajes dentro de la narrativa contemporánea, en un volumen breve de Valentín Dieste. Con 164 páginas, no es una guía práctica de destinos ni una novela extensa para quien busque una trama larga.",
+      "texto": "Valentín Dieste titula su libro Un viaje como otro cualquiera, dentro de viajes. Son 164 páginas publicadas por Pregunta Ediciones.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, así que la elección es esa edición de Pregunta Ediciones. Sus 164 páginas hacen un libro manejable para llevar en un desplazamiento y leer en ratos cortos.",
+      "texto": "Pregunta Ediciones edita Un viaje como otro cualquiera en tapa blanda, con 164 páginas. No consta Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Trás-os-Montes: Un viaje portugués (Hispánica), de Julio Llamazares, también anuncia un viaje en el título y lo califica de portugués. Un viaje como otro cualquiera, de Valentín Dieste, lo presenta en cambio como uno más.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420419794"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bcdbea3a40971bde",
+  "fuente_hash": "a91fdad35de686ca",
   "origen": "meta-web"
 }

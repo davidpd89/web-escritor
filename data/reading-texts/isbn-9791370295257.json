@@ -4,20 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jaime Costa Arribas reúne poemas en 184 páginas, para quien lee poesía a ratos y vuelve sobre textos concretos. Quien necesite una trama continuada o evite el verso encontrará aquí poco asidero.",
+      "texto": "Poemas del silencio: 01 (Poesía) reúne poemas bajo la palabra silencio, de Jaime Costa Arribas, en el n.º 01. Letrame suma 184 páginas de poesía, con relatos también citados. La fecha recogida es 23 de marzo de 2026.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
+        "categorias",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "184 páginas en tapa blanda hacen un poemario ligero para llevar y abrir por cualquier punto. Es el único formato disponible, así que no hay lectura en Kindle para quien prefiera pantalla.",
+      "texto": "184 páginas en tapa blanda y castellano componen Poemas del silencio: 01 (Poesía), de Jaime Costa Arribas, en Letrame. La salida está fechada el 23 de marzo de 2026. Kindle, audiolibro y tapa dura no figuran.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al silencio de la noche: Y otros poemas comparte silencio y poemas con Poemas del silencio: 01 (Poesía). Emiliano Martín añade la noche en el título; Jaime Costa Arribas mantiene el silencio como eje.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781300719113"
       ]
     }
   ],

@@ -4,24 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Metamorfosis encaja con lectores que prefieren el ensayo como forma de aproximación a las ideas. Por su género, responde menos a los intereses de quienes buscan una historia de ficción o una lectura centrada en la acción narrativa.",
+      "texto": "Metamorfosis, firmado por Roque Gámbaro Royo, encaja con lectores interesados en el ensayo breve de 204 páginas centrado en procesos de cambio. La editorial Castellón Digital publica el texto en castellano desde el 2026-11-11.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 204 páginas resulta manejable para alternar la lectura con la toma de notas. El soporte físico permite señalar fragmentos y volver a ellos durante una segunda lectura del ensayo.",
+      "texto": "Castellón Digital edita Metamorfosis en tapa blanda con 204 páginas y sin alternativa digital en los datos de catálogo. Es la única encuadernación registrada para la obra de Roque Gámbaro Royo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuestiones liberales: Historia de una metamorfosis comparte el motivo de la transformación, aunque Metamorfosis se presenta como ensayo de 204 páginas de Roque Gámbaro Royo. Con Compendio De Mitologia Y De Las Metamorfosis De Ovidio: Con Un Extracto De La Historia Romana... coincide en el término mitológico, pero no en su planteamiento editorial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021245953",
+        "isbn-9791399308365"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0cb534eb3a975e05",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

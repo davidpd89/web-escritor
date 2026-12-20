@@ -1,32 +1,48 @@
 {
   "id": "isbn-9791387936570",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de economía y empresa interesados en liderazgo y estrategia centrada en retos. No encaja con quien espera una historia de empresas sin marco conceptual o un manual de objetivos.",
+      "texto": "Richard Rumelt habla a líderes que confunden estrategia con expectativas y políticas incoherentes. Su método pide localizar el reto abordable y concentrar recursos con acciones que se refuercen entre sí.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "titulo"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El punto clave es la parte del reto que se puede abordar y que ofrece mayor posibilidad de avanzar. Los ejemplos van de Elon Musk y SpaceX al ejército estadounidense.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 432 páginas de Tenos se prestan a subrayar y volver a los casos de SpaceX con Elon Musk y del ejército estadounidense. En Kindle permite buscar punto clave, llevar las 432 páginas en el móvil y consultar el enfoque de Richard Rumelt sobre retos y objetivos en reuniones. Los dos formatos recogen el mismo contenido de Negocios con ejemplos de empresas y organismos públicos.",
+      "texto": "Tenos publica 432 páginas en tapa blanda y también ofrece Kindle. Richard Rumelt es autor de Buena estrategia, mala estrategia.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion",
-        "titulo",
+        "formatos_disponibles",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Good to Great - Edición 25 aniversario: Por qué algunas empresas dan el salto y otras no pregunta por qué unas empresas dan el salto. El punto clave: Cómo liderar con visión estratégica (Negocios) busca el punto abordable de cada reto para concentrar recursos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410121652"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1bc65144490ebb7f",
+  "fuente_hash": "85cace7d5d952c57",
   "origen": "meta-web"
 }

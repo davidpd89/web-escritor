@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es un libro infantil titulado Zorro busca amigo, de Enrico Lorenzi, con un zorro y la búsqueda de un amigo como punto de partida. Sus 48 páginas lo alejan de lectores que busquen una historia larga o un texto para adultos.",
+      "texto": "Zorro busca amigo, de Enrico Lorenzi, pone en el título la búsqueda de amistad de su protagonista, un zorro. Con 48 páginas, Pijama Books lo incluye entre sus títulos infantiles y lo publica en castellano el 2026-03-18, en un volumen breve sin numeración de serie.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Zorro busca amigo, de Enrico Lorenzi, está disponible solo en tapa dura en la edición en castellano de Pijama Books. Sus 48 páginas en ese formato aguantan mejor el manejo repetido propio de un libro infantil, la lectura compartida y el paso de mano en mano. Para regalar o conservar en la estantería infantil, la tapa dura aporta más protección que una cubierta flexible; no hay opción en Kindle ni en audiolibro.",
+      "texto": "Pijama Books presenta Zorro busca amigo en tapa dura, con 48 páginas. Enrico Lorenzi firma esta única presentación recogida entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Busca busca en el bosque (Álbumes ilustrados), de Caroline Dall'Ava, comparte la idea de buscar que anuncia Zorro busca amigo. La diferencia está en el objeto: un amigo para el zorro de Enrico Lorenzi frente a la búsqueda en el bosque del título de Caroline Dall'Ava.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788414065990"
       ]
     }
   ],

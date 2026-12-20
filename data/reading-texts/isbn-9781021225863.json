@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Religión y espiritualidad y de Guías y referencia interesados en Padres y Doctores de la Iglesia. No encaja con quien busca una lectura breve de ficción actual o una guía de uso cotidiano.",
+      "texto": "Padres y Doctores de la Iglesia desde el tiempo de los Apostoles interesan a quien consulta esa tradición en un solo tomo. Pierre Joseph Tricalet (Abad) e Imprenta Real (Madrid) figuran como autores.",
       "evidencias": [
-        "categorias",
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata la Biblioteca Portatil De Los Padres, Y Doctores De La Iglesia Desde El Tiempo De Los Apostoles, con foco en Padres y Doctores. Lo firma Pierre Joseph Tricalet (Abad) junto a Imprenta Real (Madrid) y se presenta en 524 páginas dentro de Religión y espiritualidad.",
+      "texto": "Padres y Doctores de la Iglesia desde el tiempo de los Apostoles forman una biblioteca portátil de Pierre Joseph Tricalet (Abad) e Imprenta Real (Madrid). El planteamiento reúne autoridades eclesiásticas en un solo repertorio. Se clasifica en Religión y espiritualidad y Guías y referencia.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda entre los formatos disponibles. Con 524 páginas, la tapa blanda aporta cuerpo para consulta y lectura en mesa, sin necesidad de pantalla.",
+      "texto": "524 páginas en tapa blanda componen la edición de Legare Street Press, ISBN 9781021225863, del 2023-07-18. Es el único formato disponible en castellano para Biblioteca Portatil De Los Padres, Y Doctores De La Iglesia. No hay Kindle ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Martirologio Romano Vers. Hisp. A A.d. Alvarez Pato... se presenta como martirologio, mientras este tomo reúne Padres y Doctores de la Iglesia. Ambos sirven de referencia católica antigua con repertorios distintos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021231123"
       ]
     }
   ],

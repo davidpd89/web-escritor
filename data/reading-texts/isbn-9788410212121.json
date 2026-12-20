@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere un poemario breve de Lucía Melz para leer en poco tiempo. Quien busque narrativa extensa o un libro de poemas voluminoso encontrará solo 58 páginas en Nunca.",
+      "texto": "Lucía Melz reúne Nunca en 58 páginas de poesía, publicado el 2024-09-30 por La Consentida Editorial. El título de una sola palabra y esa extensión breve lo diferencian de un poemario extenso: aquí la decisión pasa por querer una lectura poética corta y concentrada en Nunca.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nunca, de Lucía Melz, está en tapa blanda con 58 páginas, así que se lee como un poemario breve y se lleva sin apenas peso. El formato rústico encaja para regalar poesía en papel o para una lectura de una tarde, sin compromiso de un volumen largo. Si se busca pantalla, esta edición de La Consentida Editorial no la incluye entre sus formatos.",
+      "texto": "58 páginas en tapa blanda componen Nunca, de Lucía Melz, en La Consentida Editorial. Entre los formatos disponibles figura solo esa tapa blanda, sin Kindle ni audiolibro para este poemario.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aquello de lo que nunca pudimos hablar, de José Luis Alcaraz Díaz, comparte la palabra nunca con el título de Lucía Melz. Amorfosis, de Lucía Ramírez Reina, se aleja con un título inventado de una sola palabra distinta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388599415",
+        "isbn-9781329858305"
       ]
     }
   ],

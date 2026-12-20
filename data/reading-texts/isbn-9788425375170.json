@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo interesados en cómo la pandemia cambió formas de pensar, crear y comunicarse, tal como plantea Sergio Roitberg en Somos otros. No encaja con quien busca un manual práctico o ficción sobre ese periodo.",
+      "texto": "Las transformaciones personales y sociales posteriores a la pandemia centran Somos otros: De la incertidumbre a la conexión: cómo la pandemia transformó nuestra manera de pensar, crear y comunicarnos (Crecimiento personal). Sergio Roitberg plantea una lectura sobre los cambios en el pensamiento, la creatividad y la comunicación asociados a esa experiencia colectiva.",
+      "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La incertidumbre y la conexión son los dos conceptos que articulan el planteamiento de Sergio Roitberg. El libro examina la pandemia como punto de inflexión en tres ámbitos concretos: la manera de pensar, los procesos creativos y las formas de comunicarse. Su encuadre editorial combina el ensayo con el crecimiento personal.",
       "evidencias": [
         "titulo",
         "autores",
@@ -12,26 +20,32 @@
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Trata la transformación de la incertidumbre a la conexión durante la pandemia. Lo hace desde el subtítulo De la incertidumbre a la conexión: cómo la pandemia transformó nuestra manera de pensar, crear y comunicarnos, con enfoque ensayístico en 208 páginas.",
+      "modulo": "que_formato_elegir",
+      "texto": "Grijalbo comercializa Somos otros: De la incertidumbre a la conexión: cómo la pandemia transformó nuestra manera de pensar, crear y comunicarnos (Crecimiento personal) en tapa blanda. El volumen tiene 208 páginas, está editado en castellano y lleva el ISBN 9788425375170.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "isbn13"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en una edición de Grijalbo de 208 páginas que resulta manejable para leer y prestar. Al ser un único formato físico, no hay versión digital o audio alternativa en los formatos disponibles.",
+      "modulo": "lecturas_afines",
+      "texto": "Pensar la pandemia. Más allá de la sanidad y la economía (SIN COLECCION) coincide con Somos otros: De la incertidumbre a la conexión: cómo la pandemia transformó nuestra manera de pensar, crear y comunicarnos (Crecimiento personal) en examinar consecuencias de la pandemia más allá de la enfermedad. Alberto del Campo Tejedor plantea una perspectiva que trasciende la sanidad y la economía, mientras Sergio Roitberg concreta su análisis en el pensamiento, la creación y la comunicación.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413774138"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "22a85a632a5c9d3a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

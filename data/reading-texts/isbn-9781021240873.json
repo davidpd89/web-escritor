@@ -1,28 +1,44 @@
 {
   "id": "isbn-9781021240873",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Disertacion Física Sobre La Materia Y Formacion De Las Auroras Boreales, de Antonio León Y de Gama, encaja con quien siente curiosidad por cómo se explicaban las auroras boreales en la ciencia antigua. Sus 44 páginas se leen en una sola sesión y dejan una exposición concentrada del tema. No encaja con quien busque un tratado amplio o datos actuales sobre el fenómeno.",
+      "texto": "Antonio León Y de Gama dedica su disertación física a la materia y formación de las auroras boreales, un único fenómeno examinado de forma monográfica. En 44 páginas, la edición en castellano de Legare Street Press concentra ese examen sin convertirlo en un tratado general de física. Encaja por eso con quien busca precisamente auroras boreales y acepta una extensión breve.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato suficiente para un texto de 44 páginas que se lee de una vez. Resulta cómodo para guardarlo junto a otros opúsculos históricos y releerlo cuando se quiera. Quien lo compre por curiosidad histórica no necesitará más que esta edición breve.",
+      "texto": "44 páginas en tapa blanda forman la Disertacion Física Sobre La Materia Y Formacion De Las Auroras Boreales de Antonio León Y de Gama. Legare Street Press la publica en castellano el 2023-07-18 y no ofrece otro formato, así que la elección se reduce a ese cuaderno breve en impreso.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Farmacopea, de Antonio Campana, comparte el carácter de obra científica antigua en castellano. La disertación de Antonio León Y de Gama se centra en la materia y formación de las auroras boreales, no en farmacia.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021293268"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e77c9de422c20dee",
+  "fuente_hash": "5c3a7356d749d0fb",
   "origen": "meta-web"
 }

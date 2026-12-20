@@ -1,28 +1,40 @@
 {
   "id": "isbn-9791388349799",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gestión de Procesos de Negocio (BPM). De la estrategia a la automatización inteligente con inteligencia artificial es para quien quiere un manual en castellano de BPM de Martha Leticia Rujano Silva. No encaja con quien busque narrativa o poesía, porque trata estrategia y automatización.",
+      "texto": "Martha Leticia Rujano Silva recorre la gestión de procesos de negocio desde la estrategia hasta la automatización inteligente con inteligencia artificial. Son 210 páginas sobre BPM.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en tapa blanda con 210 páginas. Ese formato permite tener Gestión de Procesos de Negocio (BPM). De la estrategia a la automatización inteligente con inteligencia artificial a mano para consultar esquemas y notas al margen.",
+      "texto": "Liberlibro.com A.c. edita las 210 páginas en tapa blanda. No hay Kindle ni audiolibro para Gestión de Procesos de Negocio (BPM). De la estrategia a la automatización inteligente con inteligencia artificial.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inteligencia Artificial aplicada al comercio también aplica inteligencia artificial, pero al comercio. Este libro la aplica a la automatización de procesos de negocio, desde la estrategia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410360808"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7dc4c3a9e724f63c",
+  "fuente_hash": "2a96d9846380f4cf",
   "origen": "meta-web"
 }

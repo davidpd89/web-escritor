@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ficción histórica interesados en historias de carácter trágico. Su planteamiento se aleja de las preferencias de quienes buscan principalmente comedia o lecturas de entretenimiento desenfadado.",
+      "texto": "Lar: Una tragedia (Hispánica) anuncia una tragedia con Lar al frente, en una novela histórica de Bibiana Candia. Quien busque novela histórica en castellano con ese tono trágico declarado tiene 328 páginas. La colección Hispánica acompaña al título en Alfaguara.",
       "evidencias": [
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "idioma",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Alfaguara contiene 328 páginas. Este formato permite leer en papel, utilizar marcadores físicos y conservar el ejemplar en una biblioteca personal sin el peso adicional de una encuadernación rígida.",
+      "texto": "328 páginas en tapa blanda componen Lar: Una tragedia (Hispánica) en Alfaguara, en castellano. La fecha editorial recogida es 2026-10-08 y no figura Kindle ni audiolibro entre los formatos disponibles. Quien lo lea lo hará en ese impreso de Bibiana Candia.",
       "evidencias": [
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuarteto de la memoria (Hispánica), de José Carlos Llop, anuncia un cuarteto ligado a la memoria dentro de Hispánica. Lar: Una tragedia (Hispánica), de Bibiana Candia, anuncia en cambio una tragedia ligada al nombre Lar. Comparten colección, pero una se ordena en torno a recordar y la otra en torno a un desenlace trágico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788420479125"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1d7a0649f1fc9dbf",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

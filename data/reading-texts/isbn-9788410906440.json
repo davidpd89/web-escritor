@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por los robots y la luna y busca una lectura de ciencia en castellano de Rafael Clemente. Sus 228 páginas no encajan con quien prefiera ficción o un texto muy breve.",
+      "texto": "Rafael Clemente titula su libro Robots hacia la luna y lo desarrolla en 228 páginas. Editorial Letra Minúscula lo publica como divulgación científica en castellano. Robots y luna son los dos ejes nombrados en el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "idioma",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 228 páginas se leen como un libro impreso manejable para casa. En Kindle, el mismo contenido se lleva en el móvil o en un lector electrónico sin ocupar espacio.",
+      "texto": "228 páginas en tapa blanda forman Robots hacia la luna de Rafael Clemente. Editorial Letra Minúscula ofrece también la versión en Kindle. No consta audiolibro ni tapa dura para esta edición.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Eclipses: El sol y sus eclipses en la ciencia, la historia y las artes (Varios), de Rafael Bachiller, comparte la atención astronómica con el sol como centro. Ciencia 5.0: Ciencia exponencial en la era de la IA (Ciencia Hoy), de Jorge Bravo Abad, desplaza el foco hacia la IA frente a los robots hacia la luna.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788436851502",
+        "isbn-9788408320548"
       ]
     }
   ],

@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee relatos y quiere las historias de Manuel Corchado Y Juarbe agrupadas bajo el título de ultra-tumba. Quien busque una novela larga, un ensayo sobre la muerte o relatos de terror actual encontrará una colección breve de otra época.",
+      "texto": "Ultra-tumba es la palabra que define Historias De Ultra-tumba..., de Manuel Corchado Y Juarbe. Quien busca relatos breves con ese asunto encuentra aquí una colección de 120 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Legare Street Press se publica en tapa blanda y en castellano, sin más formatos. Historias De Ultra-tumba..., de Manuel Corchado Y Juarbe, tiene 120 páginas, de modo que un relato cabe en un rato corto y el conjunto se termina en pocas sesiones. Es un volumen ligero para llevar en el bolso y leer entre trayectos.",
+      "texto": "120 páginas en tapa blanda forman Historias De Ultra-tumba..., de Manuel Corchado Y Juarbe. Legare Street Press publicó esta edición en castellano el 2023-07-18. Es una presentación breve y única para estos relatos.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos Para El Viaje..., de Federico Degetau Y González, comparte la forma breve del cuento. Manuel Corchado Y Juarbe orienta sus historias hacia la ultra-tumba, frente al viaje que anuncia el otro título.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021296597"
       ]
     }
   ],

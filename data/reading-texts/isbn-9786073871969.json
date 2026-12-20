@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la ciencia ficción y en la narrativa de Hiromi Kawakami. Su adscripción a la ficción especulativa responde a intereses diferentes de los de quienes buscan exclusivamente historias realistas o libros de divulgación científica.",
+      "texto": "Bajo El Ojo del Gran Pájaro / Under the Eye of the Big Bird, de Hiromi Kawakami, se incluye en ciencia ficción. Quien busca ese género con esta autora y un título bilingüe tiene aquí 280 páginas de Alfaguara.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Alfaguara publica esta obra en tapa blanda, con 280 páginas en castellano. El formato permite conservar un ejemplar físico de extensión intermedia, señalar fragmentos durante la lectura y prestarlo una vez terminado.",
+      "texto": "Bajo El Ojo del Gran Pájaro / Under the Eye of the Big Bird, de Hiromi Kawakami, consta en tapa blanda de Alfaguara. Son 280 páginas en castellano, con fecha 2026-09-01, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De pronto oigo la voz del agua (Best Seller | Ficción) comparte autora, Hiromi Kawakami, con Bajo El Ojo del Gran Pájaro / Under the Eye of the Big Bird. La diferencia visible está en la clasificación de este libro como ciencia ficción y en su edición de Alfaguara.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466367479"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "32e75038cabf78b0",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

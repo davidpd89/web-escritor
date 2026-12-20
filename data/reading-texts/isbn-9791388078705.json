@@ -1,30 +1,41 @@
 {
   "id": "isbn-9791388078705",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La pensión de viudedad y otras prestaciones: Económicas, laborales, civiles y supuestos especiales está dirigido a lectores que necesitan estudiar la protección económica vinculada a la pensión de viudedad. Su contenido se centra en cuestiones laborales, civiles y de Seguridad Social, por lo que se orienta a la consulta jurídica especializada y no a la lectura recreativa.",
+      "texto": "Ana Isabel Berrocal Lanzarot examina la viudedad pensionada dentro del sistema español. Su compatibilidad con prestaciones civiles, laborales y de Seguridad Social, incluidos supuestos especiales, ordena el estudio.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 1500 páginas en un volumen físico de consulta. Es el formato disponible en esta edición de La LEY y permite acceder al estudio completo en papel, aunque su extensión hace que sea un ejemplar voluminoso para transportar habitualmente.",
+      "texto": "La LEY publica La pensión de viudedad y otras prestaciones: Económicas, laborales, civiles y supuestos especiales con 1500 páginas. El formato disponible es tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Análisis del sistema actual de seguridad social 2 tomos. abarca el sistema en dos tomos, según su propio título. Este volumen estrecha el foco a viudedad y compatibilidad con otras prestaciones económicas, laborales y civiles.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388511011"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f776ff67f7a88af",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6e8192fda18d2e3f",
+  "origen": "meta-web"
 }

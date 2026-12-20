@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca viajes narrados en primera persona por Nacho Angulo Rivas; Argentina Insomne. Parte 1. tiene 150 páginas en tapa blanda. No encaja si se espera novela histórica breve o teatro.",
+      "texto": "Nacho Angulo Rivas titula Argentina Insomne. Parte 1. a su libro sobre Argentina. Viajes es la materia declarada, junto a biografías y memorias entre sus etiquetas. Al ser Parte 1., conviene tomarlo como inicio de un recorrido más amplio.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Argentina Insomne. Parte 1. se lee en 150 páginas con la edición de Independently Published, práctica para llevar de viaje. Al figurar solo tapa blanda entre los formatos disponibles, no hay versión Kindle para este título.",
+      "texto": "Independently Published presenta Argentina Insomne. Parte 1. en tapa blanda. Son 150 páginas en castellano.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "editorial",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un Gallego en Argentina: Libro Uno: Buenos Aires y la Patagonia concreta Buenos Aires y la Patagonia en su título. Argentina Insomne. Parte 1. nombra Argentina sin bajar a esas dos zonas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409931736"
       ]
     }
   ],

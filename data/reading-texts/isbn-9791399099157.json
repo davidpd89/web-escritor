@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía interesados en un libro de 146 páginas de Alejandro Céspedes. Quien espera un manual de relojería debe fijarse en la clasificación, porque Taller de relojería: 54 es poesía.",
+      "texto": "Taller de relojería: 54 es un libro de poesía de Alejandro Céspedes cuyo título toma como referencia el oficio de la relojería. Esa imagen vincula la obra con un ámbito de precisión y medición del tiempo, dentro de una propuesta literaria para lectores adultos interesados en la expresión poética.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa blanda de Averso Poesía para las 146 páginas de Alejandro Céspedes. Es un formato ligero para llevar poemas, marcar páginas y volver a textos sueltos sin cargar un tomo grande. Quien prefiera leer poesía en el móvil no tiene opción Kindle en los formatos disponibles.",
+      "texto": "Taller de relojería: 54 tiene 146 páginas en tapa blanda. Averso Poesía publica esta edición en castellano de Alejandro Céspedes, fechada en diciembre de 2025. El título incorpora el número 54, que permite identificar el volumen concreto dentro del catálogo.",
       "evidencias": [
+        "titulo",
         "autores",
         "editorial",
         "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Eco de lunas ausentes: 59 comparte con Taller de relojería: 54 el uso de imágenes relacionadas con el tiempo dentro de títulos poéticos. José Siles recurre a las lunas y su ausencia, mientras que Alejandro Céspedes utiliza la relojería como referencia. La diferencia está entre una imagen vinculada a los ciclos lunares y otra asociada a los mecanismos de medición temporal.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388327391"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f9212d4bebdc79ed",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

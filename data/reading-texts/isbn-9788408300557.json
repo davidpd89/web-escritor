@@ -4,38 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para seguidores del romance juvenil que deseen cerrar el recorrido con 400 páginas en tapa dura. Quien busque una puerta de entrada aislada o un tono no romántico no obtendrá lo que necesita. La edición de Editorial Planeta está en español.",
+      "texto": "Save Us se identifica en el título como Maxton Hall 3, de Mona Kasten. Quien ha leído los volúmenes anteriores encuentra aquí el tercer número señalado expresamente en la cubierta.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "idioma"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Se identifica como Maxton Hall 3 (Edición especial): Save Us, de Mona Kasten, en tapa dura de Editorial Planeta. El título lo identifica como el n.º 3 y abarca 400 páginas fechadas el 2025-03-26. Conserva la presentación especial uniforme de la serie.",
+      "texto": "2025-03-26 es la fecha de esta Edición especial de Editorial Planeta. El subtítulo Save Us y el n.º 3 identifican este volumen de Maxton Hall frente a los demás números de la serie.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
-        "editorial",
         "fecha_publicacion",
-        "numero_paginas"
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa dura con 400 páginas, pensada para conservar el cierre de la serie en formato físico. Su encuadernación encaja bien como regalo para quien ya tiene los volúmenes anteriores. Tampoco dispone de edición Kindle ni audiolibro en los datos registrados.",
+      "texto": "Tapa dura es el único formato registrado para las 400 páginas de Save Us. Quien busque Kindle, audiolibro o tapa blanda no los tiene en esta edición de Editorial Planeta.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Maxton Hall 2 (Edición especial): Save You, de Mona Kasten, es el paso previo a Save Us en la numeración. El arte de ser nosotros (edición especial), de Inma Rubiales, comparte carácter especial, pero cambia de autora y de serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408300540",
+        "isbn-9788408311140"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "124f6e4aa062d3a4",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

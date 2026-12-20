@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en un volumen breve de Gloria Fortún, de 136 páginas. Quien espere una novela con trama seguida encontrará otro tipo de lectura, porque Adulta funcional se presenta dentro de la poesía.",
+      "texto": "Gloria Fortún titula Adulta funcional un libro situado entre narrativa contemporánea y poesía. Quien lee poesía actual con ese cruce narrativo encuentra aquí una obra breve y centrada en la adultez nombrada en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 136 páginas en un ejemplar físico manejable para leer y regalar. En Kindle, Adulta funcional se lleva en el móvil o en un lector y permite volver a los poemas sin cargar el libro.",
+      "texto": "Adulta funcional, de Gloria Fortún, se publicó el 2025-02-10 con Editorial Dos Bigotes. La tapa blanda en castellano tiene 136 páginas y convive con una edición en Kindle. El ISBN 9788412862287 identifica el impreso de poesía.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "isbn13",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Campos de Castilla (Letras Hispánicas), de Antonio Machado, contrasta con Adulta funcional por época y marco: Castilla frente a la adultez del título de Gloria Fortún. Ambos se leen como poesía, pero el referente nombrado cambia por completo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788437608662"
       ]
     }
   ],

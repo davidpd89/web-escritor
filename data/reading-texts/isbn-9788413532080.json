@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere reunir en un solo volumen la obra de Juan Manuel Trujillo, con 539 páginas de ensayo. Fundamento de entusiasmo: Obra reunida de Juan Manuel Trujillo encaja con lectores de ensayo que siguen autores canarios y ediciones de Cabildo de Gran Canaria; no encaja con quien busque novela breve o lectura juvenil.",
+      "texto": "Obra reunida anuncia Fundamento de entusiasmo: Obra reunida de Juan Manuel Trujillo, publicado por Cabildo de Gran Canaria. Reúne en un solo volumen la obra de Juan Manuel Trujillo bajo el título Fundamento de entusiasmo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda, con 539 páginas, edición en castellano de Cabildo de Gran Canaria. El lomo ancho pide lectura en mesa y marcador, más que bolsillo, y aguanta el subrayado continuado.",
+      "texto": "Fundamento de entusiasmo: Obra reunida de Juan Manuel Trujillo se edita en Cabildo de Gran Canaria en tapa blanda. Son 539 páginas en castellano para reunir la obra de Juan Manuel Trujillo en un solo volumen de ensayo. No figura Kindle entre los formatos disponibles, así que la obra reunida queda en ese impreso extenso.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antonio Machado y Baeza a través de la crítica (Fuera de Colección) pone en su título a Antonio Machado y a Baeza. Fundamento de entusiasmo: Obra reunida de Juan Manuel Trujillo reúne en cambio la obra de Juan Manuel Trujillo en un solo volumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788433816382"
       ]
     }
   ],

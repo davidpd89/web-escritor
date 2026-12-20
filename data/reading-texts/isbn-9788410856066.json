@@ -1,29 +1,41 @@
 {
   "id": "isbn-9788410856066",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Transmisión de empresa y sucesión en actividades empresariales ocupan 700 páginas de Joaquin Garcia Murcia. Quien busque derecho laboral general encontrará un gran tratado centrado en ese traspaso.",
+      "texto": "Joaquin Garcia Murcia aborda la transmisión de empresa y la sucesión en actividades empresariales en 700 páginas. El sello Gran tratado indica el alcance del estudio para quien trabaja esa sucesión empresarial.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "700 páginas en tapa dura aguantan consultas repetidas en el despacho. Aranzadi recoge Transmisión de empresa y sucesión en el desarrollo de actividades empresariales (Gran tratado) en ese formato.",
+      "texto": "700 páginas en tapa dura forman este Gran tratado de Aranzadi. Es la única presentación disponible de Transmisión de empresa y sucesión en el desarrollo de actividades empresariales (Gran tratado).",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
         "titulo"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho de la publicidad ilícita (Gran tratado), de Anxo Tato Plaza, comparte la colección Gran tratado. Cambia el objeto: publicidad ilícita frente a transmisión de empresa y sucesión empresarial de Joaquin Garcia Murcia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410854796"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8e70afb6ed8fac3",
+  "fuente_hash": "e5f1864c222e7304",
   "origen": "meta-web"
 }

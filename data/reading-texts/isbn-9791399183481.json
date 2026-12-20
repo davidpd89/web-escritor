@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que quieren un volumen breve, de 112 páginas, para leer por partes y volver a textos concretos. Antígona González, de Sara Uribe, pone una figura con nombre propio en el centro desde el título, algo a tener en cuenta frente a poemarios sin personaje titular. No encaja con quien busque novela con trama continuada o una obra de teatro para representar.",
+      "texto": "Sara Uribe reúne en Antígona González una obra breve de 112 páginas catalogada en Poesía y señalada por la editorial dentro de la narrativa contemporánea. Resulta adecuada para lectores interesados en textos híbridos o líricos de extensión contenida, con un acercamiento distinto al de una novela convencional. No se ofrece en la ficha un argumento lineal ni un reparto de escenas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda conviene para leer en papel, marcar poemas y prestar el libro; el Kindle conviene para llevar sus 112 páginas en el móvil. Si se relee a saltos, el papel facilita volver a páginas concretas. Si se lee en trayectos, el digital evita cargar otro volumen.",
+      "texto": "Entre Tapa blanda y Kindle, la edición de Las afueras de Antígona González mantiene las 112 páginas publicadas el 2026-11-02 en castellano. La rústica fija la materialidad impresa de la editorial, mientras que el formato Kindle ofrece la versión electrónica del mismo título de Sara Uribe.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Adulta funcional, de Gloria Fortún, Antígona González comparte el registro literario no convencional de la sección, aunque sin el anclaje explícito en la cotidianidad adulta que sugiere el título de Fortún. Frente a Antología Mundial de poesía y narrativa: 2026, de Leo Zelada, se diferencia por ser una obra de una sola autora y no una compilación coral.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412862287",
+        "isbn-9791399134087"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cb47d20d79a13732",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,19 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca romance con componente de novela histórica y una extensión media de 338 páginas. Encaja menos con quien quiere solo misterio y thriller o prefiere una historia contemporánea sin marco histórico.",
+      "texto": "Amelia Mayo presenta Crónicas de un impostor: Peyton (Romántica) con Peyton y un impostor como ejes del título. La extensión de 338 páginas da espacio a esa crónica dentro de Romántica.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato cómodo para seguir sus 338 páginas en trayectos o en casa. Si se piensa como regalo, conviene valorar que la cubierta flexible protege menos el lomo que una encuadernación rígida.",
+      "texto": "Ediciones Versátil edita Crónicas de un impostor: Peyton (Romántica) solo en tapa blanda y en castellano. Son 338 páginas en ese formato, dentro de Romántica, sin tapa dura, Kindle ni audiolibro registrados. La fecha de publicación indicada es el 23 de marzo de 2026.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susurros en Painswick Court (Clean Romance) comparte el componente romántico anunciado en su colección. Crónicas de un impostor: Peyton (Romántica), de Amelia Mayo, pone el acento en el impostor y en Peyton.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410481466"
       ]
     }
   ],

@@ -4,26 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para lectores adultos interesados en lecturas de autoayuda y reflexión personal firmadas por Jorge Pérez Jr.; queda lejos de quienes busquen novela, ensayo histórico o documentación técnica. Su extensión moderada encaja con quien prefiere un volumen autocontenido.",
+      "texto": "El método Cállate la Boca se presenta como método en el título y se clasifica en desarrollo personal. Jorge Pérez Jr. lo firma en 212 páginas, con Vibremos Positivo como editorial. Su fecha de publicación es el 12 de diciembre de 2026.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la única opción disponible para El método Cállate la Boca, pensada para una lectura sencilla en casa o en trayectos cortos. Sus 212 páginas mantienen un grosor cómodo para subrayar o regalar sin recurrir a formatos electrónicos.",
+      "texto": "Vibremos Positivo edita El método Cállate la Boca, de Jorge Pérez Jr., en tapa blanda. La edición tiene 212 páginas en castellano y fecha del 12 de diciembre de 2026. No aparecen Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f4dd2abdcec2c1ba",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

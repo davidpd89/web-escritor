@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan narrativa contemporánea en castellano de extensión contenida. Sus 196 páginas se ajustan menos a las preferencias de quienes desean una novela de gran extensión o una lectura de carácter informativo.",
+      "texto": "La huella y el linaje se cruzan en el título de Cristina Romero, La Huella Del Linaje. Sus 196 páginas en castellano, fechadas editorialmente el 2026-11-22, apuntan a lo que deja una estirpe o una herencia familiar. Es una extensión breve para seguir ese hilo sin una saga de varios volúmenes.",
       "evidencias": [
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 196 páginas de esta edición en tapa blanda permiten llevar el libro durante desplazamientos cotidianos. El formato impreso también resulta funcional para quienes acostumbran a señalar fragmentos durante la lectura.",
+      "texto": "196 páginas en tapa blanda edita Edelma Cristina Romero Aguirre para La Huella Del Linaje, de Cristina Romero. Está en castellano y su fecha editorial es 2026-11-22. Kindle y audiolibro no aparecen entre sus formatos.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La búsqueda, de Cristian Lojo Romero, comparte el apellido Romero en la autoría y un título centrado en buscar. La Huella Del Linaje, de Cristina Romero, pone el foco en el linaje.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388445293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6eb0dad9a75621eb",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

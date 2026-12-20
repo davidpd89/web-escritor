@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de poesía que prefieren un libro breve, de 54 páginas. No encaja con quien busque narrativa o un poemario extenso, porque Luz de posición: Poesía desunida: 4 (Poesía XXI) se presenta como poesía y con esa extensión reducida.",
+      "texto": "Luis Cayo Pérez Bueno reúne Luz de posición: Poesía desunida: 4 (Poesía XXI) en 54 páginas publicadas por Ediciones Cinca. El título lo identifica como el n.º 4 de Poesía XXI, dato clave si se sigue la colección en orden. Su brevedad lo separa de un poemario extenso y lo acerca a una lectura completa en poco tiempo.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Luz de posición: Poesía desunida: 4 (Poesía XXI), de Luis Cayo Pérez Bueno, consta en tapa blanda en la edición de Ediciones Cinca, en castellano. Sus 54 páginas dan un cuaderno breve y ligero, cómodo para llevar encima, abrir por cualquier poema y releer en ratos cortos. Para regalo funciona como detalle pequeño; quien busque tapa dura para conservarlo en estantería no la encuentra entre los formatos disponibles.",
+      "texto": "Ediciones Cinca publica a Luis Cayo Pérez Bueno en tapa blanda, con Luz de posición: Poesía desunida: 4 (Poesía XXI). Son 54 páginas en castellano, con publicación editorial el 16 de marzo de 2026. No figura Kindle, audiolibro ni tapa dura para este n.º 4 de Poesía XXI.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "autores",
         "formatos_disponibles",
-        "editorial",
+        "titulo",
+        "numero_paginas",
         "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cero móvil de su boca: 243 (Poesía), de Gisela Heffes, comparte la poesía numerada, aunque su título lo identifica con el 243. La belleza del haiku: 36, de José María García López, se diferencia porque nombra el haiku.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387604561",
+        "isbn-9791387753801"
       ]
     }
   ],

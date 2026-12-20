@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren resolver un misterio en formato cómic con Sherlock Holmes. Quien prefiera novelas sin viñetas puede no conectar con su lectura. Sus 96 páginas permiten una lectura seguida en un rato.",
+      "texto": "Lidia Fernández Abril firma Sherlock Holmes Comic: 2 (Cómic Clásico), cuyo título lo identifica como el n.º 2. Sherlock Holmes protagoniza este Cómic Clásico infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege bien las páginas y aguanta la relectura. Sus 96 páginas lo hacen manejable para llevarlo en la mochila. La edición es de Libsa.",
+      "texto": "96 páginas forman Sherlock Holmes Comic: 2 (Cómic Clásico) en tapa dura. Libsa es la editorial de esa presentación única citada. Lidia Fernández Abril firma el tomo de 96 páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Eva y Oso Holmes: El caso de la flor desaparecida (Los misterios de Eva y Oso Holmes) también usa el apellido Holmes en un caso. Lidia Fernández Abril presenta a Sherlock Holmes, mientras Kristyna Litten presenta a Eva y Oso Holmes en Eva y Oso Holmes: El caso de la flor desaparecida (Los misterios de Eva y Oso Holmes).",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414065471"
       ]
     }
   ],

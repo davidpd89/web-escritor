@@ -1,32 +1,39 @@
 {
   "id": "isbn-9791388476198",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para lectores de Obra musical eme moragues: Vol. XLII - el jazz - IX de Eme Moragues que buscan la entrega sobre el jazz. Quien espere narrativa o historia general no encontrará aquí trama, sino un volumen de arte y diseño centrado en música.",
+      "texto": "El jazz - IX marca el contenido de Obra musical eme moragues: Vol. XLII - el jazz - IX, de Eme Moragues. El Séptimo Cielo lo incluye en Arte y diseño, en castellano y con 68 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "categorias",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, el formato disponible para este título. Sus 68 páginas lo hacen breve y fácil de guardar junto al resto de volúmenes de El Séptimo Cielo.",
+      "texto": "68 páginas en tapa blanda forman Obra musical eme moragues: Vol. XLII - el jazz - IX en El Séptimo Cielo. La edición en castellano de Eme Moragues lleva fecha 2026-10-01 y no añade Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Forma parte del mismo proyecto que Obra musical eme moragues: Vol VIII + Franz Schubert y Obra musical eme moragues: Vol. II + Franz Joseph haydn. Aquí el tema es el jazz - IX, frente al enfoque en compositores clásicos de esos otros volúmenes, aunque todos pertenecen a la misma serie de Eme Moragues.",
+      "texto": "Obra musical eme moragues: Vol VIII + Franz Schubert cambia el jazz por Franz Schubert dentro de la misma Obra musical de Eme Moragues. Este Vol. XLII - el jazz - IX mantiene el foco en el jazz.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388200526",
@@ -39,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f83ebd5620f2e625",
+  "fuente_hash": "f5ff88f0ceb26f8c",
   "origen": "meta-web"
 }

@@ -4,30 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Jane Austen que desean recuperar fragmentos de sus novelas y con aficionados al romance de época. Su estructura de citas seleccionadas responde a una lectura ocasional, distinta de la experiencia de quien busca leer las novelas completas o estudiar la biografía de la escritora.",
+      "texto": "Una antología de citas de novelas como Orgullo y prejuicio, Emma o Persuasión encaja con lectores interesados en la estética Regency y los fragmentos breves. Max Morris reúne extractos pensados para consulta rápida o regalo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El volumen selecciona frases vinculadas al universo de Jane Austen y añade en el interior una hoja de pegatinas personalizadas. Su enfoque privilegia el motivo temático y el detalle decorativo sobre el comentario crítico extenso.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Reúne fragmentos literarios procedentes de novelas como Emma, Orgullo y prejuicio, Persuasión y Mansfield Park. El enfoque conecta la escritura de Jane Austen con las relaciones sentimentales, las convenciones sociales y el ambiente de época asociado a sus obras.",
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa dura y Kindle conviven en el catálogo para Jane Austen Citas, con edición impresa de Editorial Reverté del 2026-10-07. El formato físico incorpora el extra de pegatinas en el interior, algo que la ficha no vincula al archivo digital.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece un volumen breve pensado para el regalo y la consulta ocasional, con el atractivo añadido de las pegatinas de la edición física. Kindle permite acceder a las citas desde un dispositivo electrónico y recuperar fragmentos sin transportar el ejemplar impreso.",
+      "modulo": "lecturas_afines",
+      "texto": "Con Dilo como Jane Austen: 348 (Las Tres Edades) coincide en orbitar alrededor de la autora, pero Jane Austen Citas funciona como compilación de citas con extra visual. En contraste con Atlas de Lovecraft, de carácter enciclopédico y cartográfico, se limita a fragmentos breves.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388032752",
+        "isbn-9788445022863"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f2455642f5a42803",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

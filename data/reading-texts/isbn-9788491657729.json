@@ -1,27 +1,54 @@
 {
   "id": "isbn-9788491657729",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la espiritualidad del tiempo en la liturgia de las horas. Quien busque narrativa o una guía práctica general encontrará un texto temático de 140 páginas.",
+      "texto": "Quien rece o estudie la liturgia de las horas encontrará en Olivier-Marie Sarr una espiritualidad del tiempo litúrgico. Una catedral de alabanza es el número 73 de Biblioteca litúrgica. Tiene 140 páginas publicadas por Centre de Pastoral Litúrgica.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Alabanza, tiempo y horas del día ordenan la reflexión de Olivier-Marie Sarr. Centre de Pastoral Litúrgica lo sitúa en religión y espiritualidad, dentro de Biblioteca litúrgica. La imagen de catedral da título a esa espiritualidad temporal.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Una catedral de alabanza queda como ejemplar de 140 páginas para consulta repetida sobre la liturgia de las horas y para regalar con mejor presencia física. La cubierta rígida protege el volumen si se abre a menudo por apartados. Es el único formato disponible, sin tapa blanda ni edición digital.",
+      "texto": "140 páginas en tapa dura componen Una catedral de alabanza en Centre de Pastoral Litúrgica. El ISBN 9788491657729 corresponde al número 73 de Biblioteca litúrgica. Salió en castellano con fecha 2026-09-08.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "María en el misterio de Cristo celebrado por la Iglesia: 72 (Biblioteca litúrgica), de Corrado Maggioni, precede en numeración dentro de Biblioteca litúrgica. Olivier-Marie Sarr se centra en la espiritualidad del tiempo en la liturgia de las horas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788491657323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "315df20d40f2baa3",
+  "fuente_hash": "fa016d1c6783b029",
   "origen": "meta-web"
 }

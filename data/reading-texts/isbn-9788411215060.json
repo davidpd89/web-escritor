@@ -4,29 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en física cuántica que busquen divulgación científica en castellano firmada por Frank Verstraete y Céline Broeckaert. No responde a quienes prefieran ficción, manuales técnicos de laboratorio o introducciones breves, ya que reúne 368 páginas publicadas por Editorial Kairós.",
+      "texto": "Comprender por qué la materia es sólida o por qué una medición puede afectar a las propiedades de un objeto es el punto de partida de Por qué nadie entiende la física cuántica: Y todo el mundo podría comprenderla (Nueva ciencia). Frank Verstraete y Céline Broeckaert explican estos problemas mediante la historia de la teoría cuántica y sus protagonistas, con un enfoque divulgativo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El nacimiento de las ideas fundamentales de la física cuántica organiza el recorrido de Frank Verstraete y Céline Broeckaert. El libro aborda la relación entre medición y propiedades de la materia, recupera las aportaciones de mujeres científicas y conecta los descubrimientos cuánticos con las tecnologías actuales.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura disponible en tapa blanda, con 368 páginas editadas por Editorial Kairós en castellano. Resulta práctico para anotar ideas sobre la marcha y leer en sesiones largas, mientras que no ofrece edición en tapa dura, Kindle ni audiolibro.",
+      "texto": "Editorial Kairós publica Por qué nadie entiende la física cuántica en tapa blanda, con 368 páginas en castellano. La edición pertenece a Nueva ciencia y está fechada el 27 de enero de 2027; reúne en ese volumen la explicación histórica y conceptual de Frank Verstraete y Céline Broeckaert.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "idioma",
+        "fecha_publicacion",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Incertidumbre: Einstein, Heisenberg, Bohr y la lucha por la esencia de la ciencia comparte con Por qué nadie entiende la física cuántica el interés por el nacimiento de las ideas científicas modernas. David Lindley centra su obra en la evolución de un descubrimiento y sus protagonistas; Frank Verstraete y Céline Broeckaert amplían el recorrido a los fundamentos de la física cuántica, las aportaciones de mujeres científicas y sus aplicaciones tecnológicas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788434441262"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b0d3edc3bbd04ff",
-  "origen": "gemini-web"
+  "fuente_hash": "9d47b4c0a2f14664",
+  "origen": "copilot-web"
 }

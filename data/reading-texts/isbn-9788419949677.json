@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de cómic y novela gráfica que buscan fantasía y aventuras en formato largo. Issunboshi (Comics americanos), de Ryan Lang, con 200 páginas, no encaja con quien busque ensayo o novela solo textual sin componente gráfico.",
+      "texto": "Issunboshi (Comics americanos), de Ryan Lang, pertenece al cómic de fantasía y aventuras. Su clasificación combina la narración gráfica con elementos fantásticos, dentro de una edición de 200 páginas publicada por Tengu Ediciones.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura. Con 200 páginas, Issunboshi (Comics americanos) aguanta mejor la relectura y el préstamo en tapa dura que en rústica, sin edición en tapa blanda, Kindle o audiolibro entre los formatos disponibles.",
+      "texto": "Issunboshi (Comics americanos) se publica en tapa dura, con 200 páginas en castellano. Tengu Ediciones firma esta presentación del cómic de Ryan Lang, identificada con el ISBN 9788419949677 y fechada el 19 de octubre de 2026.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Albus cambia el mundo vol.1, de Akihisa Maki y Miki Yatsubo, permite comparar Issunboshi (Comics americanos) con otra obra de narración gráfica. La diferencia identificable está en su presentación: Albus cambia el mundo vol.1 aparece como volumen numerado, mientras que Issunboshi se presenta como un cómic de fantasía y aventuras de Ryan Lang.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388055478"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6685103d040bbb0c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

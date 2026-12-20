@@ -4,40 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mermaid prince 01 se orienta a lectores de cómic que buscan fantasía con elementos románticos. Su clasificación combina romance y romantasy, mientras que el título introduce una referencia a una figura fantástica marina. No corresponde a quien prefiere narrativa realista sin componentes sobrenaturales ni a quien busca exclusivamente una novela en prosa.",
+      "texto": "Tanaka Ogerutsu inicia Mermaid prince 01 como cómic de fantasía, romantasy y romance, publicado por Panini Comics en diciembre de 2026. El 01 lo coloca como primer tomo de la serie, con mermaid y prince como términos centrales del título en inglés. El texto está en castellano, pese a ese título en inglés.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Mermaid prince 01 está disponible en tapa blanda, en una edición bunko de 210 páginas. Es un volumen físico en castellano publicado por Panini Comics. La encuadernación flexible permite transportarlo y leerlo sin el peso añadido de unas cubiertas rígidas, mientras que su extensión facilita calcular el tiempo dedicado a cada volumen.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "idioma"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Castillos en el mar, volumen 2, de Wendy Martin, es una referencia afín por la presencia del mar en el título. Mermaid prince 01, de Tanaka Ogerutsu, incorpora además una figura fantástica y se clasifica dentro del romance y la fantasía. La diferencia identificable está en la numeración de los títulos: uno se presenta como volumen 2 y el otro se identifica como 01.",
+      "modulo": "que_formato_elegir",
+      "texto": "Mermaid prince 01, de Tanaka Ogerutsu, solo consta en tapa blanda (Bunko) de Panini Comics. Son 210 páginas en castellano, con fecha 2026-12-03. El ISBN 9791370584061 identifica ese primer tomo en su única presentación.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Kamisama kiss 09 ya va por el tomo 09, mientras Mermaid prince 01 empieza en el 01. Death or marriage vol 02 plantea death o marriage en el título, frente a mermaid prince como figura central de Tanaka Ogerutsu.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388034633"
+        "isbn-9791370581411",
+        "isbn-9791387593346"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4213e7e78e21f49a",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

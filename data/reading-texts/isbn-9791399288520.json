@@ -4,31 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yo también, César de Paula San Vicente Pellicer encaja con quien quiere leer una vida contada en primera persona en tapa blanda y en castellano. No encaja con quien busca novela o ensayo, porque pertenece a biografías y memorias y tiene 160 páginas centradas en una trayectoria personal.",
+      "texto": "Paula San Vicente Pellicer firma Yo también, César dentro del catálogo de S Cuadernos de Safo como un título de memoria y vida. Encaja con lectores atraídos por relatos biográficos breves de publicación reciente.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Yo también, César de Paula San Vicente Pellicer está en Tapa blanda en edición de S Cuadernos de Safo, con 160 páginas. La encuadernación blanda permite llevarlo en bolso, subrayar y prestar. Con 160 páginas, se lee en tiradas cortas y no necesita lector electrónico.",
+      "texto": "Tapa blanda de 160 páginas es la única edición registrada para Yo también, César bajo el sello S Cuadernos de Safo. Su fecha de publicación editorial figura el 2026-11-30 en castellano.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas Para Mateo: Edición 2024, de César Daniel Mendoza Del Pino, coincide en el registro vital y epistolar, pero se separa de la propuesta de Paula San Vicente Pellicer por su formato de cartas. Cuadernos de Música - Elza Soares, de Elza Soares, mantiene una cercanía con la memoria personal aunque anclada en la trayectoria musical.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781304680990",
+        "isbn-9789560968586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e0968fe88f13f698",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

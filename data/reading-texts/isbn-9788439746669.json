@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El sueño de Úrsula, de María Negroni, se sitúa en la narrativa contemporánea para lectores adultos. Con 272 páginas, ofrece una extensión intermedia frente a las novelas de mayor volumen. Su clasificación editorial también incorpora el ensayo y la novela histórica, por lo que encaja menos con quien busca una obra identificada exclusivamente como thriller o fantasía.",
+      "texto": "El sueño de Úrsula, de María Negroni, se sitúa en narrativa contemporánea y la editorial también lo vincula a ensayo y novela histórica. Sus 272 páginas y el nombre de Úrsula en el título concretan la propuesta. Es una opción para quien busque narrativa de María Negroni con ese cruce de registros.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El sueño de Úrsula se presenta en tapa blanda, con 272 páginas y edición en castellano de Random House. Es una opción física para leer, conservar o prestar el volumen, sin depender de un dispositivo electrónico. Su extensión permite valorar el tamaño de la lectura antes de escogerlo.",
+      "texto": "Random House edita El sueño de Úrsula, de María Negroni, en tapa blanda de 272 páginas y en Kindle. La edición en castellano es del 2026-05-14 y no suma audiolibro. Para esta novela de 272 páginas, la elección queda entre tapa blanda impresa y versión digital.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aunque caminen por el valle de la muerte, de Álvaro Colomer, anuncia un valle de la muerte en su título. María Negroni anuncia el sueño de Úrsula, una imagen íntima frente a ese paisaje de Álvaro Colomer.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "edicion",
-        "idioma",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788439732150"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "13034e55ffa5d011",
-  "origen": "copilot-web"
+  "fuente_hash": "837ee9ae4cf413f4",
+  "origen": "meta-web"
 }

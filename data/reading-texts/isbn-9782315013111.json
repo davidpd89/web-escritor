@@ -1,35 +1,33 @@
 {
   "id": "isbn-9782315013111",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Putin, ¿maestro del juego?, de Jacques Baud, encaja con quien busca un libro de historia y poder y política sobre liderazgo y estrategia. Quien prefiera una novela o una lectura alejada de la política internacional encontrará aquí otro tipo de libro.",
+      "texto": "Putin centra la pregunta que plantea Jacques Baud en el título, dentro de poder y política. Quien busca un análisis político sobre Putin tiene aquí ese enfoque concreto, firmado por Jacques Baud.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Putin, ¿maestro del juego?, de Jacques Baud, ofrece sus 304 páginas en un ejemplar manejable para una lectura con calma. En Kindle, ese mismo texto se lleva entero en el móvil y permite retomar la lectura en trayectos.",
+      "texto": "304 páginas componen el volumen de Max Milo Editions en tapa blanda. También consta en Kindle, así que la elección es entre ese impreso y la versión Kindle de Putin, ¿maestro del juego?",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Operación Z, de Jacques Baud, comparte autor y el terreno de la política internacional, con otro tema y otra extensión. Guerras secretas en Ucrania, de Jacques Baud, mantiene la misma autoría y el interés por el conflicto, con otro enfoque y otro recorrido.",
+      "texto": "Operación Z comparte autor, Jacques Baud, y mantiene el foco en conflictos recientes que también aparece en Guerras secretas en Ucrania. Putin, ¿maestro del juego? se diferencia por poner el interrogante sobre Putin, mientras esos títulos nombran una operación y Ucrania.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9782315026388",
@@ -39,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0709d0a820a6bdba",
+  "fuente_hash": "5f88956339b2d158",
   "origen": "meta-web"
 }

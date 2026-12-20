@@ -1,27 +1,50 @@
 {
   "id": "isbn-9788436282733",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes de ciencias sociales que necesitan practicar procedimientos estadísticos mediante ejercicios con solución. Su orientación práctica responde a necesidades de estudio y aplicación de conocimientos, más que a una búsqueda de divulgación científica general.",
+      "texto": "José María Arribas Macho y Luis Alfonso Camarero Rioja encabezan un equipo de cinco autores para la estadística aplicada a las ciencias sociales. Los ejercicios resueltos marcan un uso de estudio y práctica.",
+      "evidencias": [
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Ejercicios resueltos es el contenido que distingue este volumen de estadística aplicada a las ciencias sociales. COLECCIÓN TEMÁTICA es la colección de Uned que lo acoge, con cinco autores encabezados por José María Arribas Macho. Sus 276 páginas se orientan a practicar con soluciones.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 276 páginas en tapa blanda permiten consultar los ejercicios mientras se realizan los cálculos en un cuaderno independiente. El soporte impreso también facilita marcar las resoluciones que requieren un repaso posterior.",
+      "texto": "276 páginas en tapa blanda publica Uned para la estadística aplicada a las ciencias sociales. En ellas se reúnen los ejercicios resueltos de José María Arribas Macho y sus coautores. No consta Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estadística aplicada con inteligencia artificial (CIENCIAS SOCIALES Y JURÍDICAS) también aplica la estadística, pero incorporando inteligencia artificial. Este volumen se centra en las ciencias sociales y en ejercicios resueltos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788436283242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2e3e8ca78941cfd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "097c78bf5660802f",
+  "origen": "meta-web"
 }

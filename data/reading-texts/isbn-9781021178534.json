@@ -4,33 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el estudio lingüístico y en los textos históricos sobre el guaraní. Su contenido reúne materias de consulta y enseñanza religiosa, alejadas de las propuestas centradas en el entretenimiento narrativo.",
+      "texto": "Quienes buscan documentación lingüística sobre el guaraní encuentran en Arte, Bocabulario, Tesoro Y Catecismo De La Lengua Guarani, Publicado Nuevamente Sin Alteracion Alguna: Arte De La Lengua Guarani una obra de consulta histórica. Antonio Ruiz De Montoya reúne gramática, repertorio léxico y catecismo en un mismo marco. Sirve para localizar términos y estructuras de referencia más que para una lectura lineal.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra de Antonio Ruiz De Montoya reúne el estudio de la lengua guaraní con materiales de vocabulario y catecismo. El título identifica esta entrega con el apartado dedicado al arte de dicha lengua y anuncia una nueva publicación sin modificaciones.",
+      "texto": "Gramática, vocabulario, tesoro léxico y catecismo componen el armazón de esta obra de Antonio Ruiz De Montoya. La reedición declara reproducir el texto sin alteración, preservando su función documental. Su enfoque combina descripción idiomática y transmisión doctrinal.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda presenta 238 páginas de contenido lingüístico. El formato impreso permite consultar pasajes concretos, señalar términos y realizar anotaciones durante el estudio de la lengua.",
+      "texto": "Legare Street Press edita este repertorio en tapa blanda con 238 páginas y fecha de publicación 2023-07-18. Tapa blanda figura como el único formato disponible en la ficha. Quien necesite revisar entradas del guaraní trabajará sobre ese impreso en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "formato_edicion",
         "numero_paginas",
-        "titulo"
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diccionario De Lengua Universal: Precedido Del Resúmen De Su Gramátiea, Y Seguido De Varios Apéndices Muy Importantes...», de Bonifacio Sotos Ochando: Diccionario De Lengua Universal: Precedido Del Resúmen De Su Gramátiea, Y Seguido De Varios Apéndices Muy Importantes... comparte la vocación lexicográfica y gramatical, aunque se proyecta hacia una lengua artificial universal. Diccionario Moro-Maguindanao-Espanol», de P Jacinto Juanmarti: Diccionario Moro-Maguindanao-Espanol se orienta al cruce bilingüe con otra lengua específica, lejos del corpus guaraní de Antonio Ruiz De Montoya.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021231499",
+        "isbn-9781021229496"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "553e7bec5b8124de",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

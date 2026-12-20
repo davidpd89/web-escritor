@@ -4,23 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ángeles asesinos: 16, de Michael Shaara, entra en novela histórica. Quien lee ficción de época tiene aquí su terreno; quien busca cómic europeo o novela gráfica encontrará formatos distintos en títulos cercanos.",
+      "texto": "Michael Shaara firma Ángeles asesinos: 16, novela histórica publicada por Alamut. El título lo identifica como el n.º 16, un dato relevante si se busca esa entrega concreta y no otra de la numeración. La edición en castellano suma 336 páginas y está fechada el 2026-01-15.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Michael Shaara se edita en Alamut en tapa dura, con 336 páginas en castellano dentro de novela histórica. La cubierta rígida protege mejor un ejemplar pensado para conservar en estantería, prestar o regalar, y aguanta relecturas sin doblarse como una tapa flexible. A cambio, resulta menos cómodo para llevar a diario, y los formatos disponibles no ofrecen tapa blanda ni Kindle como alternativa ligera.",
+      "texto": "Alamut presenta Ángeles asesinos: 16, de Michael Shaara, en tapa dura con ISBN 9788498891652. Son 336 páginas en castellano, fechadas el 2026-01-15, para esta novela histórica numerada como 16 en el título. Tapa blanda, Kindle y audiolibro no aparecen entre los formatos recogidos.",
       "evidencias": [
+        "titulo",
         "autores",
         "editorial",
-        "formatos_disponibles",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial",
-        "categorias"
+        "idioma",
+        "isbn13",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El paciente inglés / The English Patient, de Michael Ondaatje, comparte terreno de novela histórica con otro autor y otro título bilingüe. Los asesinos del emperador. Edición especial con cantos decorados, de Santiago Posteguillo, anuncia cantos decorados y un emperador.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073880053",
+        "isbn-9788408326779"
       ]
     }
   ],

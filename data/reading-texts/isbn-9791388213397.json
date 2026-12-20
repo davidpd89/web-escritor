@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue Ensayo y Política y actualidad y quiere un volumen largo de Pedro Pozas Terrados. Voces incomodas: Palabras contra el silencio no encaja con quien busca ficción breve o manual práctico, porque son 600 páginas en tapa blanda centradas en palabras contra el silencio.",
+      "texto": "Pedro Pozas Terrados reúne en Voces incomodas: Palabras contra el silencio un ensayo de 600 páginas vinculado a política y actualidad. La extensión marca una lectura larga para quien busca posicionamiento ensayístico, no una intervención breve.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda están las 600 páginas de Voces incomodas: Palabras contra el silencio publicadas por Asociación Cultural y Científica Iberoamericana. Ese formato facilita la lectura seguida, el subrayado y la conservación en estantería, sin alternativa Kindle o audiolibro entre los formatos disponibles.",
+      "texto": "Asociación Cultural y Científica Iberoamericana publica Voces incomodas: Palabras contra el silencio en tapa blanda. Son 600 páginas en castellano, sin Kindle ni audiolibro recogidos.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La posverdad contra la democracia (Ágora) concreta su tema en posverdad y democracia, mientras que Voces incomodas: Palabras contra el silencio se anuncia como palabras contra el silencio. El Precio de Comer: la libertad envasada: 2 centra su crítica en comer y la libertad envasada, un asunto más delimitado que el de Pedro Pozas Terrados.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399143348",
+        "isbn-9791370387440"
       ]
     }
   ],

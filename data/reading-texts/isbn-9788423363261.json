@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio y thriller que siguen a Lorenzo Silva en una novela de 464 páginas. Quien busque una lectura breve o sin componente de misterio encontrará aquí otra propuesta.",
+      "texto": "Púa (Áncora & Delfín), de Lorenzo Silva, pertenece a la narrativa de misterio y thriller para adultos. La obra figura dentro de Áncora & Delfín y se relaciona en el catálogo con otros títulos de intriga del autor, como La marca del meridiano. Su clasificación sitúa el interés principal en la ficción de misterio.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura de Ediciones Destino, sus 464 páginas de misterio y thriller de Lorenzo Silva se conservan mejor para relectura, préstamo o regalo. En Kindle, esa misma novela se lleva en el móvil y evita cargar un volumen grueso si la lectura se hace en trayectos o fuera de casa.",
+      "texto": "Púa (Áncora & Delfín) cuenta con tapa dura y Kindle. Ediciones Destino publica la edición impresa en castellano, con 464 páginas e ISBN 9788423363261. La tapa dura corresponde al volumen fechado el 10 de mayo de 2023, mientras que Kindle ofrece la opción digital.",
       "evidencias": [
-        "autores",
+        "titulo",
         "editorial",
         "edicion",
         "numero_paginas",
-        "categorias",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con nadie: Vida y destino del general Campins (Áncora & Delfín) comparte con Púa (Áncora & Delfín) la autoría de Lorenzo Silva y la referencia Áncora & Delfín. La diferencia está en el asunto identificado: Con nadie se presenta como una novela histórica sobre el general Campins, mientras que Púa pertenece al misterio y thriller. La comparación distingue una narración vinculada a una figura histórica de otra clasificada como ficción de intriga.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423369577"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "37fab523abc5d1c6",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

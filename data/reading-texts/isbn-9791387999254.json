@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía y prefiere un volumen breve, Cuando habla mi corazón, de Ricardo Arroyo Alberto, de 80 páginas para sesiones cortas. El título anuncia una voz centrada en el corazón, así que conviene a quien busca ese tono personal en verso. No encaja con quien espera ficción con personajes, ni con quien busca un tratado o consejos sobre sentimientos.",
+      "texto": "Cuando habla mi corazón reúne poesía de Ricardo Arroyo Alberto en 80 páginas. Su extensión breve lo sitúa como un poemario completo de lectura seguida, publicado por Talón de Aquiles.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda convierte Cuando habla mi corazón en un libro de 80 páginas cómodo de transportar, regalar y abrir por un poema concreto. No consta Kindle ni audiolibro, así que no resuelve la lectura en pantalla ni la escucha durante un paseo. Para quien anota versos o marca favoritos en papel, ese único formato físico cubre el uso más habitual de un poemario corto.",
+      "texto": "80 páginas en tapa blanda forman la salida de Talón de Aquiles fechada el 18 de agosto de 2025. El ISBN 9791387999254 corresponde a esa presentación en castellano. Kindle y audiolibro no aparecen entre sus formatos.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor*tiguando lo que siento, de Josuchrist, comparte con Cuando habla mi corazón el centro en lo que se siente que anuncian ambos títulos. Frente a ese título, el de Ricardo Arroyo Alberto nombra el corazón como voz que habla.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387999261"
       ]
     }
   ],

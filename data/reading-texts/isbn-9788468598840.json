@@ -1,32 +1,35 @@
 {
   "id": "isbn-9788468598840",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita una recopilación en castellano sobre ciencia e innovación desde varias disciplinas, como propone Ciencia e Innovación Multidisciplinarias de Román Jiménez Vera y otros. No encaja con quien busca una novela o un texto centrado en un solo tema con desarrollo narrativo.",
+      "texto": "Ciencia e Innovación Multidisciplinarias reúne a Román Jiménez Vera, Arturo Magaña Contreras, Eloisa Mendoza Vázquez y José Adolfo Pérez De la Rosa. Quien busca ciencia e innovación desde varios campos tiene un volumen de 278 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Circula en Tapa blanda, con 278 páginas en la edición de Bubok Publishing. Ese soporte permite anotar y consultar capítulos sueltos, y el tamaño medio lo hace manejable para uso en clase o en biblioteca.",
+      "texto": "Ciencia e Innovación Multidisciplinarias, de Román Jiménez Vera, Arturo Magaña Contreras, Eloisa Mendoza Vázquez y José Adolfo Pérez De la Rosa, se publica en tapa blanda con Bubok Publishing. Tiene 278 páginas, fecha 2026-10-01 y no figura en Kindle ni en tapa dura.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Investigación Universitaria Multidisciplinaria, del mismo equipo de Román Jiménez Vera, Eloisa Mendoza Vázquez y otros, mantiene autoría compartida y enfoque multidisciplinar. Uno pone el acento en ciencia e innovación y el otro en investigación universitaria, por lo que varían en el ángulo, no en el tipo de lector académico.",
+      "texto": "Investigación Universitaria Multidisciplinaria comparte los cuatro autores y el enfoque multidisciplinario. Ciencia e Innovación Multidisciplinarias cambia el eje hacia ciencia e innovación, frente a la investigación universitaria de aquel título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788468591599"
@@ -35,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28c57c4d2bf74e0d",
+  "fuente_hash": "74583795b160f2ec",
   "origen": "meta-web"
 }

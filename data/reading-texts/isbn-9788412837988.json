@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de relatos y narrativa contemporánea que prefieren textos breves frente a una novela larga. Inventario de siembra, de Thaïs Gamaza, tiene 162 páginas, por lo que no encaja con quien busca una historia extensa y continuada.",
+      "texto": "Thaïs Gamaza publica 162 páginas clasificadas en relatos bajo el título Inventario de siembra. Inventario y siembra unen una lista con un trabajo de campo. Esa unión de palabras da el tono concreto del conjunto.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Inventario de siembra, de Thaïs Gamaza, consta solo en tapa blanda en la edición de Editorial Dieciséis. Sus 162 páginas forman un volumen fino para llevar en el bolso y leer relatos sueltos sin cargar una edición gruesa. Al no constar Kindle, quien prefiera leer en el móvil tendrá que optar por este ejemplar en papel.",
+      "texto": "162 páginas en tapa blanda reúnen los relatos de Inventario de siembra, de Thaïs Gamaza, en Editorial Dieciséis. La salida en castellano está fechada el 2025-09-01 y lleva el ISBN 9788412837988. No figuran Kindle, audiolibro ni tapa dura para este conjunto de relatos.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias",
         "titulo",
         "autores",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo imaginado, de Juncal Baeza, comparte con Inventario de siembra un título corto construido con una imagen abstracta. Thaïs Gamaza nombra una siembra que se inventaría, mientras Juncal Baeza nombra lo imaginado. Ambos títulos evitan nombrar a un protagonista.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412837957"
       ]
     }
   ],

@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de poesía interesados en la expresión del dolor y la escritura como forma de ordenar las emociones. Su planteamiento se distancia de los manuales de desarrollo personal y de las historias construidas alrededor de una trama narrativa.",
+      "texto": "Metástasis parte de alguien que escribe desde la herida pero necesita ordenarlo para sobrevivir, según su subtítulo. Kiriam M. Goya convierte esa herida en un poemario de 92 páginas de Talón de Aquiles. Ordenar lo escrito para sobrevivir es el gesto que define el libro.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 92 páginas en tapa blanda, constituye un volumen de poesía de extensión reducida. El formato permite alternar la lectura continuada con la relectura de pasajes concretos y conservar anotaciones personales en el ejemplar.",
+      "texto": "Talón de Aquiles edita Metástasis en tapa blanda, con 92 páginas en castellano. Kiriam M. Goya firma esta edición de poesía fechada el 1 de junio de 2026. Ningún formato digital acompaña a esa tapa blanda.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo referente al alma, de Carla Laredo, comparte un título volcado hacia lo interior. Metástasis, de Kiriam M. Goya, nombra en cambio la herida y la necesidad de ordenarla para sobrevivir. Ese subtítulo corporal y de supervivencia separa ambos poemarios.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388122132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2c4f464b894674d2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

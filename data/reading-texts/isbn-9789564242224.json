@@ -1,30 +1,45 @@
 {
   "id": "isbn-9789564242224",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia manuales y formación y quiere pasar del rol técnico al liderazgo en salud, en 264 páginas de Alejandro Torres Valenzuela. No encaja con quien busca ficción o divulgación general sin enfoque profesional, porque De aprender medicina a ser médico: Del rol técnico al liderazgo en salud se define como texto de formación.",
+      "texto": "El paso de la formación médica al ejercicio profesional y al liderazgo sanitario es el eje de De aprender medicina a ser médico: Del rol técnico al liderazgo en salud, de Alejandro Torres Valenzuela. Su planteamiento corresponde a lectores interesados en la transición entre adquirir conocimientos médicos y asumir responsabilidades de dirección en el ámbito de la salud.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 264 páginas de De aprender medicina a ser médico: Del rol técnico al liderazgo en salud sirven para subrayar y llevar a clase o a guardia. En Kindle, esa misma edición de Caduceus permite buscar términos y continuar la lectura en el móvil sin cargar el libro.",
+      "texto": "De aprender medicina a ser médico: Del rol técnico al liderazgo en salud ofrece dos formatos: tapa blanda y Kindle. La edición impresa de Caduceus contiene 264 páginas en castellano, mientras que Kindle proporciona la alternativa digital para el texto de Alejandro Torres Valenzuela.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial"
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Actuación del técnico superior sanitario en radiodiagnóstico en lugares de alta complejidad, de Gema Sánchez Jiménez, comparte con De aprender medicina a ser médico: Del rol técnico al liderazgo en salud su atención al ejercicio profesional sanitario. El primero delimita su campo al radiodiagnóstico en entornos complejos; Alejandro Torres Valenzuela plantea una transición más amplia desde la formación médica hacia el liderazgo en salud.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788468599007"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f44aec05f15a4275",
-  "origen": "meta-web"
+  "fuente_hash": "1cc4852f171b3f02",
+  "origen": "copilot-web"
 }

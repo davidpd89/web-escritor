@@ -1,30 +1,31 @@
 {
   "id": "isbn-9791370700140",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a las necesidades de estudio de quienes preparan el acceso por turno libre a puestos de administrativos de la Comunidad de Madrid. Su ámbito profesional y territorial lo distingue de los temarios destinados a otros cuerpos o administraciones públicas.",
+      "texto": "Administrativos de la Comunidad de Madrid, turno libre, es la oposición de este Temario 1 de Adams. Quien empieza por el primer temario de esa convocatoria maneja aquí un volumen de 608 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 608 páginas en tapa blanda constituyen un volumen de estudio para trabajar sobre papel. El formato permite subrayar contenidos, añadir notas y señalar apartados para organizar los repasos durante la preparación.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Temario 3 Auxiliares Administrativos de la Comunidad de Madrid. Turno libre comparte autoría, administración convocante y modalidad de acceso, pero se dirige a puestos de auxiliares administrativos. Temario Común Grupo profesional E1. Personal laboral fijo del Estado también pertenece a la formación para el empleo público, aunque su ámbito es estatal.",
+      "modulo": "que_formato_elegir",
+      "texto": "608 páginas reúne el Temario 1 de Adams en tapa blanda. Va en castellano para Administrativos de la Comunidad de Madrid, turno libre, como único formato recogido.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Temario 3 Auxiliares Administrativos de la Comunidad de Madrid. Turno libre comparte comunidad y turno, pero es para Auxiliares y lleva el número 3. Temario Común Grupo profesional E1. Personal laboral fijo del Estado se desplaza al ámbito estatal.",
+      "evidencias": [
+        "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bdf886431fd75c5f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d25550a8bbca51bf",
+  "origen": "meta-web"
 }

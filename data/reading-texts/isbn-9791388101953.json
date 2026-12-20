@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien lee Romance y Cómic y novela gráfica y sigue la línea Manga Josei de Kotteri. No encaja con quien evita series abiertas, porque Veil nº 07: 7 (Manga Josei) indica entrega numerada.",
+      "texto": "Manga Josei marca el tipo de lectura de Veil nº 07: 7 (Manga Josei), de Kotteri. El título lo identifica como el n.º 07, así que la continuidad de Veil pesa más que empezar una serie nueva.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 128 páginas en la edición de Planeta Cómic. Ese recuento corto lo hace ligero para llevar y leer entre trayectos.",
+      "texto": "Planeta Cómic publica Veil nº 07: 7 (Manga Josei) en tapa blanda, sin otro formato citado. Son 128 páginas para esta entrega de Kotteri.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Princess Jellyfish nº 01/09: 1 (Manga Josei) comparte la etiqueta Manga Josei, pero abre una serie de Akiko Higashimura. Veil nº 07: 7 (Manga Josei) llega ya al n.º 07 de Kotteri, con una trayectoria previa dentro de Veil.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411408578"
       ]
     }
   ],

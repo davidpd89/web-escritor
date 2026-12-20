@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en los inventos, la arqueología y las curiosidades científicas contadas con humor. La combinación de viñetas y explicaciones permite alternar temas, aunque se aleja de lo que busca quien prefiere una aventura de ficción con una trama continua.",
+      "texto": "Fósiles que opinan, el moho del laboratorio de Fleming y el perro que acabó en las pinturas de Lascaux narran los descubrimientos en primera persona. Mike Barfield mezcla cómic y páginas de datos sobre ciencia, historia, arqueología y naturaleza.",
       "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una edición de 128 páginas para consultar en casa, volver sobre los descubrimientos y conservar el libro. Kindle permite acceder a los contenidos desde dispositivos electrónicos sin transportar el ejemplar físico, aunque el tamaño de la pantalla condiciona la lectura de las viñetas.",
+      "texto": "Hachette publica este volumen de BOKATA BOOKS - No Ficción en tapa dura, con 128 páginas, y también en Kindle. El impreso reúne en ese paginado el cómic y las páginas de datos anunciadas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sapiens. Una historia gráfica 1 - El nacimiento de la humanidad comparte el relato gráfico de la historia, centrado en el nacimiento de la humanidad. La lupa sobre... los fósiles, el fuego y otros flipantes descubrimientos (BOKATA BOOKS - No Ficción) dispersa la atención entre inventos accidentales, Vesubio, oxígeno y Qin Shi Huang.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418006814"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f923af842555b0d8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

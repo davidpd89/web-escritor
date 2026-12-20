@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mechanical Marie Núm. 04: 4, de Aki Akimoto, encaja con lectores de romance y humor en cómic y novela gráfica que siguen la serie. Quien busque una novela romántica sin viñetas o una historia cerrada encontrará otro tipo de lectura.",
+      "texto": "Mechanical Marie Núm. 04: 4 pertenece a la serie Mechanical Marie y el título lo identifica como el n.º 4. La obra de Aki Akimoto se sitúa entre el cómic juvenil, el romance y el humor, por lo que su numeración resulta relevante para quien quiera seguir los volúmenes de la misma serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa blanda, con 160 páginas, cómodo para lectura rápida y para completar la estantería. Es la edición de Devir en castellano del 2026-10-21.",
+      "texto": "Devir presenta Mechanical Marie Núm. 04: 4 en un tomo de 160 páginas con encuadernación en tapa blanda. La publicación en castellano está fechada el 21 de octubre de 2026 y lleva el ISBN 9791370520090.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "edicion",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mechanical Marie núm. 03: 3 es la comparación más directa para Mechanical Marie Núm. 04: 4, ya que ambos pertenecen a la serie de Aki Akimoto. El título del primero lo identifica como el n.º 3 y el del segundo como el n.º 4; comparten el marco de la misma colección, pero ocupan posiciones distintas en su numeración.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387885892"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4f896f86ce63f207",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi padre es un Millennial (Infantil), de Jorge Morcillo Jareño, suma 202 páginas de narrativa juvenil. Quien busque un álbum infantil breve o una novela adulta encontrará otra extensión y otro público.",
+      "texto": "Jorge Morcillo Jareño convierte al padre millennial en centro de Mi padre es un Millennial (Infantil). Con 202 páginas y clasificación juvenil, la relación padre e hijo sostiene la lectura.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "202 páginas en tapa dura aguantan mejor préstamos y relecturas que una cubierta flexible. Erizo Blanco ofrece solo ese formato.",
+      "texto": "202 páginas en tapa dura forman Mi padre es un Millennial (Infantil), de Jorge Morcillo Jareño, en Erizo Blanco. La edición en castellano tiene fecha editorial del 2 de febrero de 2026 y se clasifica en Juvenil y Narrativa juvenil. Tapa blanda, Kindle y audiolibro quedan fuera de los formatos disponibles.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de mi madre (Best Seller | Ficción) también pone a un progenitor en el título, la madre y su secreto. Mi padre es un Millennial (Infantil) se centra en el padre y en su condición millennial, no en un secreto materno.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410381407"
       ]
     }
   ],

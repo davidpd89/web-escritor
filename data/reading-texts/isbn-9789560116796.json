@@ -4,21 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee ensayo y filosofía en formato breve, con En búsqueda de la verdad como eje y 80 páginas de José Pedro Soza Donoso. No encaja con quien busca poesía extensa, aunque la edición se incluye en poesía.",
+      "texto": "José Pedro Soza Donoso plantea En búsqueda de la verdad en 80 páginas clasificadas en Ensayo y Filosofía. RIL Editores lo publica en castellano el 2025-01-05, con la verdad como objeto nombrado en el título. Su ISBN es 9789560116796.",
       "evidencias": [
-        "categorias",
+        "autores",
         "titulo",
         "numero_paginas",
-        "autores",
-        "sinopsis_editorial"
+        "categorias",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en Tapa blanda y Kindle: el papel sirve para anotar un texto de 80 páginas y Kindle lo lleva entero en el móvil. Para una lectura corta en trayectos, el digital resulta más ligero.",
+      "texto": "Kindle acompaña a la tapa blanda en En búsqueda de la verdad, un libro de 80 páginas de RIL Editores. José Pedro Soza Donoso firma la edición en castellano fechada el 2025-01-05, con ISBN 9789560116796. Tapa dura y audiolibro no figuran entre los formatos disponibles.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De la Verdad A La Posverdad Del Neoliberalismo A La Posmodernidad de Francisco Vélez Cruz comparte la palabra Verdad, pero la lleva a posverdad, neoliberalismo y posmodernidad. Cultura o barbarie de J.l. Rodriguez Garcia y Luis Beltran cambia la búsqueda de la verdad por esa disyuntiva.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788484654544",
+        "isbn-9781684706082"
       ]
     }
   ],

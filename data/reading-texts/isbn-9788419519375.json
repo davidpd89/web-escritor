@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que se acercan a Las sombras no tienen género, de Arantza Ibarra Basañez. Quien busque ensayo, poesía o una novela muy extensa encontrará un volumen de 174 páginas.",
+      "texto": "Arantza Ibarra Basañez titula su narrativa contemporánea Las sombras no tienen género. Esa negación sobre las sombras y el género marca el eje temático visible antes de abrir el libro.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las sombras no tienen género, de Arantza Ibarra Basañez, se ofrece en tapa blanda y en Kindle, con 174 páginas en la edición de Editorial La Calle. La tapa blanda es ligera para llevarla, marcar el avance y prestarla tras una lectura breve. El Kindle permite seguirla en el móvil o el lector electrónico si se alterna con otros libros o se lee en trayectos.",
+      "texto": "Las sombras no tienen género, de Arantza Ibarra Basañez, tiene tapa blanda de 174 páginas y versión Kindle. Editorial La Calle lo publicó en castellano el 2025-09-25, de modo que la alternativa digital acompaña a un volumen impreso breve de narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De las sombras me encargo yo: 3007 (Territorios), de Anna Mallamo, comparte las sombras en el título, pero las pone en primera persona. Animales salvajes, de Ana H. Camacho, cambia ese motivo por animales calificados como salvajes.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419519337",
+        "isbn-9791387967314"
       ]
     }
   ],

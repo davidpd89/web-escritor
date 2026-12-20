@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a lectores de Biografías y memorias y de Viajes que sigan a Antonio Moreno y el formato cuaderno asturiano de la Biblioteca de la Memoria. No encaja con quien busque novela histórica o guía turística convencional sin componente memorialístico.",
+      "texto": "El carácter de cuaderno personal vinculado al territorio asturiano define Ruta del alba: (Cuaderno asturiano): 160 (Biblioteca de la Memoria, Serie Menor). Antonio Moreno presenta una obra situada entre la escritura de viajes y la memoria, dirigida a lectores adultos interesados en relatos que relacionan experiencias personales y lugares concretos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Ruta del alba: (Cuaderno asturiano): 160 (Biblioteca de la Memoria, Serie Menor) tiene 228 páginas cómodas para lectura en ruta y anotación. Al estar solo en Tapa blanda, funciona como cuaderno de viaje para llevar en mochila.",
+      "texto": "Ruta del alba se publica en tapa blanda, con 228 páginas en castellano. Editorial Renacimiento edita este volumen de Antonio Moreno, identificado con el ISBN 9791388381362; el título lo señala como el n.º 160 de Biblioteca de la Memoria, Serie Menor.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida entremedias: Un diario balcánico, de Marc Casals, comparte con Ruta del alba: (Cuaderno asturiano): 160 (Biblioteca de la Memoria, Serie Menor) la relación entre escritura personal y territorio. La primera se identifica como un diario balcánico, mientras que Antonio Moreno presenta su obra como un cuaderno asturiano integrado en Biblioteca de la Memoria, Serie Menor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399128451"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "abf84ef7a76f7d9d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

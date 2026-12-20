@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eduardo Merinero publica poesía en 106 páginas, formato breve para lectores adultos que leen por pausas. Quien busque narrativa larga o ensayo argumental tendrá aquí otro tipo de lectura.",
+      "texto": "Eduardo Merinero presenta Silencio a dos voces: Versión original como libro de poesía. Sus 106 páginas lo hacen una lectura poética breve centrada, ya desde el título, en el silencio compartido.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Eduardo Merinero publica Silencio a dos voces: Versión original con Caligrama en tapa blanda y Kindle, con 106 páginas de poesía en castellano. El papel facilita hojear el poemario, marcar textos y volver a ellos; Kindle lo deja en el móvil para lecturas breves fuera de casa. No consta tapa dura para quien busque un ejemplar más resistente para regalar.",
+      "texto": "106 páginas tiene el ejemplar en rústica de Caligrama, mientras Kindle ofrece la misma Versión original de Eduardo Merinero en pantalla. La referencia impresa es 9791388114052 y su fecha editorial, 2026-02-04.",
       "evidencias": [
-        "autores",
-        "titulo",
+        "numero_paginas",
+        "formato_edicion",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al silencio de la noche: Y otros poemas, de Emiliano Martín, comparte silencio y poemas, pero lo vincula a la noche. Canto de silencio (Poesía), de Paz Martín-Pozuelo, convierte ese silencio en canto, frente a las dos voces de Eduardo Merinero.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781300719113",
+        "isbn-9791387838461"
       ]
     }
   ],

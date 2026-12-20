@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan un libro breve de 40 páginas, Un otoño de perros (Rosa y manzana). No encaja con quien espera una novela juvenil larga sin protagonismo animal en el título.",
+      "texto": "Un otoño de perros (Rosa y manzana), de Andreas Steinhöfel, es un título infantil de 40 páginas. La colección Rosa y manzana y esa extensión lo colocan entre los álbumes breves de Lóguez Ediciones.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege Un otoño de perros (Rosa y manzana) frente a aperturas repetidas, algo práctico en un libro infantil de 40 páginas que se lee muchas veces. Ese refuerzo también lo hace más adecuado para regalar y conservar en una estantería infantil que una edición blanda. Al no constar otro formato, la compra es para quien quiere el álbum físico y acepta un ejemplar algo más rígido para transportar.",
+      "texto": "40 páginas en tapa dura componen la salida de Lóguez Ediciones del 19 de agosto de 2025. El ISBN 9788412975437 identifica esa presentación infantil en castellano. No se registra Kindle ni audiolibro para Rosa y manzana en este título.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "isbn13",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El ángel del abuelo (Rosa y manzana), de Jutta Bauer, comparte colección con Un otoño de perros (Rosa y manzana). La diferencia está en el foco del título: un abuelo frente a unos perros en otoño, y en la autoría de Andreas Steinhöfel.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788489804494"
       ]
     }
   ],

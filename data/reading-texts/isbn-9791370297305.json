@@ -1,27 +1,40 @@
 {
   "id": "isbn-9791370297305",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de derecho y profesionales interesados en la regulación jurídica de los contratos de consumo. Su atención a las condiciones generales de contratación responde a una necesidad de estudio especializado, más que a la búsqueda de consejos cotidianos para consumidores.",
+      "texto": "Derecho contractual del consumo se anuncia como Tomo I y empieza por una introducción a las condiciones generales de contratación. Juan Felipe Criado-Castilla firma un texto de derecho centrado en el consumo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 338 páginas y permite alternar el estudio continuado con las consultas puntuales. La encuadernación facilita su transporte entre el domicilio, la biblioteca y el lugar de trabajo.",
+      "texto": "338 páginas ocupa el Tomo I en tapa blanda de Letrame Grupo Editorial. Kindle es la otra opción disponible para Derecho contractual del consumo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "titulo",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho de la contratación empresarial, de los títulos-valor y de la insolvencia (Apuntes) se orienta a contratación empresarial, títulos-valor e insolvencia. Derecho contractual del consumo, en cambio, delimita su asunto en el consumo y en las condiciones generales de contratación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788431340940"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3382923c3bcbfdb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0d9617a359489760",
+  "origen": "meta-web"
 }

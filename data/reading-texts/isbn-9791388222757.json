@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de edad escolar que disfrutan del humor cotidiano, las historias de amistad y las situaciones embarazosas. Su conflicto gira alrededor de la convivencia en un campamento, por lo que se aleja de las aventuras centradas en grandes peligros o amenazas sobrenaturales.",
+      "texto": "El título lo identifica como el n.º 1 de la serie de Maddie Frost, centrada en el diario de Ada tras quedarse sin su amiga Riley en un campamento de verano. La editorial vincula la obra a humor, cómic y novela gráfica e infantil y juvenil.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación resistente para las 240 páginas del libro y su consulta repetida. La edición Kindle permite llevar la historia completa en un dispositivo electrónico sin añadir peso a la mochila.",
+      "texto": "Montena edita este volumen de 240 páginas en castellano con tapa dura y también figura en Kindle. La encuadernación rígida acompaña la edición física, mientras que Kindle ofrece versión electrónica.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Besties 3: Batalla de bromas (Novela gráfica), de Kayla Miller, Jeffrey Canino, Sarah K. Turner, comparte el registro de novela gráfica sobre amistades y bromas, aunque aquí el detonante es un campamento sin Riley. Por su parte, Malvhadas 2. Muerte por sapo (Mi primer cómic), de Huw Aaron, desplaza el conflicto hacia un entorno de fantasía con hadas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388136474",
+        "isbn-9788448874971"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bc7fe531aeac94b2",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

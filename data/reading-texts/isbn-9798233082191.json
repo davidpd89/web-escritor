@@ -1,29 +1,43 @@
 {
   "id": "isbn-9798233082191",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Viajes y en un recorrido entre Colonia y Barcelona, como señala el título de Santiago Canales. No encaja con quien busque una guía práctica de una sola ciudad ni con público infantil, por su planteamiento de trayecto europeo en 282 páginas.",
+      "texto": "Santiago Canales traza un hilo de Colonia a Barcelona en Europa y yo. Viajes y tiempo libre enmarcan ese recorrido entre dos ciudades nombradas en el subtítulo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, así que la elección es esa edición de Santiago Canales. Sus 282 páginas se leen en papel y se transportan como un volumen único, sin opción de Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Europa y yo: Un hilo de Colonia a Barcelona, editado por Santiago Canales, figura solo en tapa blanda. No hay Kindle entre los formatos disponibles para la referencia fechada el 2026-04-09. El volumen en castellano suma 282 páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Del nacimiento al mar: Diario de un caminante por el Guadalquivir (Otras narrativas), de Fernando Morales Astola, sigue un río en forma de diario frente al hilo de Colonia a Barcelona. Barcelona, un libro abierto: 853 (Ensayo), de Santiago Tejedor, se concentra en Barcelona y se presenta como ensayo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387623593",
+        "isbn-9788410286658"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00b56e6f1a1616cd",
+  "fuente_hash": "6c9dc0eaa0db6d14",
   "origen": "meta-web"
 }

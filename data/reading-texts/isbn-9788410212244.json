@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cómo suspender literatura es para lectores adultos que buscan humor relacionado con la literatura en la obra de Celia Corral Cañas, de 210 páginas. No encaja con quien espera un manual de estudio, un temario o una guía para aprobar.",
+      "texto": "Suspender literatura es la broma que plantea Cómo suspender literatura, de Celia Corral Cañas, clasificado en humor. Quien busca narrativa contemporánea con ese punto de partida escolar tiene 210 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta la edición de La Consentida Editorial en tapa blanda, con 210 páginas. La cubierta flexible y el grosor medio lo hacen práctico para llevarlo en trayectos y leerlo por partes.",
+      "texto": "Cómo suspender literatura ocupa 210 páginas en tapa blanda en La Consentida Editorial, con fecha 2024-12-10. Celia Corral Cañas se lee en esa edición impresa en castellano; Kindle y audiolibro no aparecen entre los formatos disponibles.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Barbarismos: 200 (Voces / Literatura), de Andrés Neuman, pone el foco en los barbarismos y en la literatura. 50 sombras de Luisi (Biblioteca Ángel Sanchidrián), de Ángel Sanchidrián, juega con Luisi en el título, mientras Celia Corral Cañas juega con suspender literatura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788483932001",
+        "isbn-9788445019191"
       ]
     }
   ],

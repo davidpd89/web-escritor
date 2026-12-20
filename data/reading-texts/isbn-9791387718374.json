@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores curiosos por la no ficción sobre caramelos, helados y golosinas, como plantea Todo lo que debes saber sobre caramelos, helados y golosinas (No ficción) de Mark Traa. No encaja si busca novela, porque la editorial lo incluye en infantil y consta de 76 páginas.",
+      "texto": "Mark Traa explica caramelos, helados y golosinas en un título de no ficción para público infantil. Quien busca divulgación científica sobre dulces encuentra aquí ese tema concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 76 páginas de Todo lo que debes saber sobre caramelos, helados y golosinas (No ficción) resisten mejor el uso repetido y la consulta. Al ser el único entre los formatos disponibles, es el que ofrece la edición de Takatuka en esta ficha.",
+      "texto": "76 páginas en tapa dura componen Todo lo que debes saber sobre caramelos, helados y golosinas (No ficción), de Mark Traa. Takatuka lo publica en castellano como título infantil y juvenil de divulgación científica. Su extensión breve en tapa dura define la presentación disponible sobre caramelos, helados y golosinas.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Toda la carne en el asador: Lo que debes saber si te gusta la carne también usa la fórmula de lo que debes saber, pero aplicada a la carne. Todo lo que debes saber sobre caramelos, helados y golosinas (No ficción) se limita a caramelos, helados y golosinas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387718268"
       ]
     }
   ],

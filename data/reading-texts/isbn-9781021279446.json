@@ -1,27 +1,40 @@
 {
   "id": "isbn-9781021279446",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan comentarios sobre la Sagrada Escritura en forma de extracto. No encaja con quien quiere el texto bíblico sin comentarios o una lectura devocional breve.",
+      "texto": "Un extracto de comentarios sobre la Sagrada Escritura define la propuesta de Cornelius À Lapide ((S I )) en este Volume 2. Interesa a quien busca lectura religiosa adulta en forma de selección, no el comentario íntegro.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El extracto de comentarios sobre la Sagrada Escritura ocupa 510 páginas en Tapa blanda, un volumen claro de consulta. Su uso natural es tenerlo abierto en la mesa, buscar un comentario y marcarlo para volver después. Para lectura continuada resulta pesado, así que conviene pensarlo como libro de estudio en casa.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La Sagrada Escritura es la materia comentada, a través de un extracto de los comentarios de Cornelius À Lapide ((S I )). El enfoque es selectivo: reúne tesoros de esa obra en un Volume 2 de 510 páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tesoros De Cornelio Á Lápide: Extracto De Los Comentarios De Este Célebre Autor Sobre La Sagrada Escritura. D-imp, Volume 2... se vende en tapa blanda, con 510 páginas. Es la edición de Legare Street Press del 2023-07-18, en castellano, y el único formato disponible para este Volume 2.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Commentaria In Quatuor Prophetas Maiores, Pages 1-924, del mismo autor citado en el catálogo. Este se diferencia porque se presenta como extracto de comentarios sobre la Sagrada Escritura.",
+      "texto": "Commentaria In Quatuor Prophetas Maiores, Pages 1-924 se concentra en los cuatro profetas mayores. Tesoros De Cornelio Á Lápide: Extracto De Los Comentarios De Este Célebre Autor Sobre La Sagrada Escritura. D-imp, Volume 2... amplía el campo a la Sagrada Escritura mediante un extracto.",
       "evidencias": [
         "titulo",
         "afines_catalogo"
@@ -33,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1329598cd8639ca0",
+  "fuente_hash": "68ba1c7b8b9b545c",
   "origen": "meta-web"
 }

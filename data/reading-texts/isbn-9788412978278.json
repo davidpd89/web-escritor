@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que se acerquen a un clásico de romance de Johann Wolfgang Goethe en una edición de 144 páginas. No encaja con quien busque romance contemporáneo ligero, porque Las penas del joven Werther (Clasicos) se presenta como clásico.",
+      "texto": "Johann Wolfgang Goethe es el autor de Las penas del joven Werther (Clasicos), clasificado en Romance, Juvenil y Clásicos. Gribaudo Kids lo presenta en castellano con 144 páginas, una extensión breve para acercarse a Werther dentro de esa línea.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "editorial",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las penas del joven Werther (Clasicos), de Johann Wolfgang Goethe, consta solo en tapa blanda en Gribaudo Kids, sin Kindle entre los formatos disponibles. Sus 144 páginas forman un ejemplar ligero para llevar a clase, anotar pasajes y prestarlo a otro lector sin depender de una cuenta digital. Quien prefiera leer clásicos en el móvil tendrá que hacer una excepción en papel con esta edición concreta.",
+      "texto": "Gribaudo Kids registra Las penas del joven Werther (Clasicos) solo en Tapa blanda. Son 144 páginas en castellano de Johann Wolfgang Goethe, con fecha 2025-10-08 y sin otro formato registrado.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Noches blancas (Clásicos), de Fiódor Dostoievski, comparte la marca de clásicos en el título. Las penas del joven Werther (Clasicos) se distingue porque nombra a Werther y sus penas como centro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412804638"
       ]
     }
   ],

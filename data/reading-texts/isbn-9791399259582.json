@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue el ensayo en castellano de Juan Gabriel Bauzá Manrique y quiere una lectura breve de 224 páginas. No encaja con quien busca ficción o un manual práctico, porque la editorial lo incluye en ensayo.",
+      "texto": "Antes de que mires el mundo: Lo que quiero que sepas se formula como algo que Juan Gabriel Bauzá Manrique quiere transmitir antes de mirar el mundo. Es un ensayo para quien busca esa advertencia previa en primera persona del título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, edición de Edicions Balèria con 224 páginas. Ese formato facilita subrayar y guardar en estantería.",
+      "texto": "224 páginas en tapa blanda de Edicions Balèria tiene Antes de que mires el mundo: Lo que quiero que sepas, de Juan Gabriel Bauzá Manrique. Es un ensayo en un único formato impreso, sin Kindle ni audiolibro registrados. La fecha de publicación consta como 2026-10-16.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dos soledades: Un diálogo sobre la novela en América Latina (Hispánica) es un diálogo sobre la novela en América Latina. Antes de que mires el mundo: Lo que quiero que sepas, en cambio, se presenta como lo que su autor quiere que se sepa.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420454160"
       ]
     }
   ],

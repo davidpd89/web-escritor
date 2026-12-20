@@ -4,10 +4,12 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de cómic y aventuras que quieren una lectura larga en viñetas: Las narraciones de Arthur Gordon Pym, de ELCHINODEPELOCRESPO y Matías Muzzillo, llega a 272 páginas. La clasificación editorial lo sitúa en cómic y novela gráfica y novela juvenil, así que pide tiempo y atención visual sostenida. No encaja con quien busca un álbum breve para terminar en una sentada ni con quien prefiere novela solo en texto.",
+      "texto": "272 páginas de cómic dan forma a Las narraciones de Arthur Gordon Pym, de ELCHINODEPELOCRESPO y Matías Muzzillo. Desfiladero Ediciones lo publicó el 2025-05-08 y la editorial lo incluye en cómic y novela gráfica y novela juvenil. Arthur Gordon Pym centra un relato de aventuras extenso, no un álbum infantil breve.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "categorias",
         "sinopsis_editorial"
@@ -15,10 +17,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, lo que aligera un cómic de 272 páginas frente a una cubierta rígida. Es un formato práctico para leerlo en casa o llevarlo, aunque pide más cuidado en las esquinas.",
+      "texto": "Desfiladero Ediciones reúne las 272 páginas de Las narraciones de Arthur Gordon Pym en tapa blanda, en castellano, desde el 2025-05-08. ELCHINODEPELOCRESPO y Matías Muzzillo no constan en Kindle ni en tapa dura entre los formatos disponibles. El cómic se lee, en esta edición, en ese único volumen impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Albus cambia el mundo vol.1, de Akihisa Maki y Miki Yatsubo, comparte el formato de cómic seriado por volúmenes. Las narraciones de Arthur Gordon Pym se presenta como título único de 272 páginas, sin número de volumen.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388055478"
       ]
     }
   ],

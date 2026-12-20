@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sobre el final de algunas cosas encaja con lectores de narrativa contemporánea que prefieren el formato del relato. Se dirige a quienes disfrutan de la ficción breve frente a quienes buscan desarrollar una lectura alrededor de una única trama extensa.",
+      "texto": "Sobre el final de algunas cosas, de Miguel Sanfeliu Brell, se sitúa en narrativa contemporánea y en relatos. El final de algunas cosas es el motivo que el título pone en primer plano, sin anunciar un único protagonista. Talentura lo publica en 202 páginas, extensión intermedia para piezas breves.",
       "evidencias": [
         "titulo",
+        "autores",
+        "sinopsis_editorial",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Talentura reúne 202 páginas en castellano. Su extensión y encuadernación permiten llevar el volumen durante desplazamientos y alternar la lectura de relatos con otras obras.",
+      "texto": "202 páginas en tapa blanda reúnen Sobre el final de algunas cosas, de Miguel Sanfeliu Brell. Talentura lo edita en castellano el 2026-11-09. No figura tapa dura, Kindle ni audiolibro junto a ese impreso.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los expatriados: 112, de Miguel Serrano Larraz, comparte la narrativa contemporánea en formato breve anunciado por su numeración. Miguel Sanfeliu Brell titula desde el final de algunas cosas; Miguel Serrano Larraz titula desde los expatriados.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418504952"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "00583754c5bdbd49",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

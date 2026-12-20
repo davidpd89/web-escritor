@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Plumas en el cajón: poesía olvidada, de Inmaculada Ruiz Montero, encaja con quien busca poesía en formato corto de 28 páginas para leer en una tarde; no encaja con quien quiere novela con trama seguida. Su edición en tapa blanda de Álter Ego Ediciones y su inclusión en poesía marcan el tono y el uso.",
+      "texto": "28 páginas bastan para Plumas en el cajón: poesía olvidada, de Inmaculada Ruiz Montero, publicado por Álter Ego Ediciones. Es poesía en formato muy breve, con el cajón y lo olvidado como imágenes del título. Quien busque un poemario extenso encontrará aquí una plaquette corta en castellano.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion",
+        "editorial",
         "categorias",
-        "editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Plumas en el cajón: poesía olvidada presenta 28 páginas que se leen de una sentada y se guardan sin ocupar sitio. Al ser el único formato listado, es la opción para lectura en papel y anotación.",
+      "texto": "Tapa blanda y 28 páginas componen Plumas en el cajón: poesía olvidada, de Inmaculada Ruiz Montero. Álter Ego Ediciones lo publica en castellano. No hay tapa dura, Kindle ni audiolibro entre los formatos recogidos para este poemario breve.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sin cajón donde guardar. Poemas comparte el cajón como imagen con Plumas en el cajón: poesía olvidada. A la deriva (Eria), de Bartolomé Ferrando, cambia esa imagen doméstica por la deriva.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388290565",
+        "isbn-9791387753757"
       ]
     }
   ],

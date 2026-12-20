@@ -4,27 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela de intriga que siguen las investigaciones del comisario Dupin. No encaja con quien busque un relato corto, porque es una novela de 392 páginas. El título lo identifica como el n.º 14.",
+      "texto": "Jean-Luc Bannalec sitúa una venganza bretona con el Comisario Dupin, y el título lo identifica como el n.º 14. Son 392 páginas de novela de intriga para seguir la serie o entrar por este caso.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Grijalbo reúne las 392 páginas de Una venganza bretona (Comisario Dupin 14) (Novela de intriga), de Jean-Luc Bannalec, en un solo volumen para leer en casa o llevar de viaje. En Kindle, esas mismas 392 páginas se llevan enteras en el móvil o el lector, sin cargar con el volumen. Quien prefiera pasar páginas en papel tiene en la tapa blanda la opción de esta edición; quien lee fuera de casa o por tramos cortos puede avanzar en la misma novela en Kindle.",
+      "texto": "392 páginas en tapa blanda tiene Una venganza bretona (Comisario Dupin 14) (Novela de intriga), de Jean-Luc Bannalec, en Grijalbo. Kindle es la otra opción registrada para este caso del Comisario Dupin, sin audiolibro ni tapa dura.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El verano de los juguetes muertos (Inspector Salgado 1) (Novela de intriga) abre serie con el Inspector Salgado. Una venganza bretona (Comisario Dupin 14) (Novela de intriga) llega con el Comisario Dupin ya avanzado en su serie.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425373442"
       ]
     }
   ],

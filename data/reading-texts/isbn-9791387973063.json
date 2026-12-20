@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Infantil y juvenil que siguen la fantasía y las aventuras del universo Unicornia de Ana Punset. No encaja tanto con quien busca una historia independiente de terror, aunque la ficha editorial lo mencione junto a otros géneros.",
+      "texto": "Rescatadoras de Unicornios 10 - Viaje al País de los Gigantes lleva a Ana Punset al País de los Gigantes, como n.º 10 según el título. Montena lo clasifica en fantasía, aventuras e infantil.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En la lista solo figura Tapa dura, edición de Montena con 144 páginas y purpurina en la cubierta. Ese cartoné protege mejor el uso diario infantil, luce como regalo y conserva la colección Rescatadoras de Unicornios 10 - Viaje al País de los Gigantes sin deformarse en la mochila.",
+      "texto": "Montena edita Rescatadoras de Unicornios 10 - Viaje al País de los Gigantes en tapa dura con 144 páginas. Ana Punset consta en castellano y los formatos disponibles no recoge Kindle.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
+        "autores",
         "editorial",
-        "edicion",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rescatadoras de Unicornios 11 - Viaje al País de los Gnomos: ¡Un libro mágico, del universio Unicornia, con purpurina en la cubierta! mantiene el viaje y la purpurina cambiando Gigantes por Gnomos. Ana Punset también consta en Rescatadoras de Unicornios 1 - Viaje al país de las sirenas: ¡Un libro mágico, del universio Unicornia, con purpurina en la cubierta!, con sirenas como destino.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419501295",
+        "isbn-9791387972998"
       ]
     }
   ],

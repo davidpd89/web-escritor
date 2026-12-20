@@ -1,28 +1,40 @@
 {
   "id": "isbn-9791388080104",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el acoso escolar desde la psicología, la familia y la crianza. No encaja con quien busque una novela sobre el colegio, porque el subtítulo Radiografía del acoso escolar anuncia un análisis del tema.",
+      "texto": "José Antonio Luengo subtitula El algoritmo del miedo como Radiografía del acoso escolar. Quien busque un análisis del acoso escolar tiene aquí 360 páginas centradas en ese problema.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 360 páginas se prestan a subrayar y a consultar por partes en casa o en el trabajo. En Kindle permite llevar el libro de José Antonio Luengo en el móvil y buscar pasajes sin cargar el ejemplar físico.",
+      "texto": "360 páginas en tapa blanda de Plataforma Editorial conviven con una versión Kindle. El impreso fija la extensión en 360 páginas; el Kindle ofrece el mismo título en digital.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adictos a las pantallas (Padres e hijos), de Rafa Guerrero, también se ocupa de un riesgo que afecta a menores, pero centrado en las pantallas. El algoritmo del miedo, de José Antonio Luengo, se centra en el acoso escolar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9788448049089"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7957e9484e02f48c",
+  "fuente_hash": "2baefd1163cce390",
   "origen": "meta-web"
 }

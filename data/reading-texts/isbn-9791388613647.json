@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores que se preguntan por el sentido del acompañamiento filosófico. Su carácter ensayístico resulta más afín a quienes desean reflexionar sobre el papel de una filósofa que a quienes prefieren una narración de ficción.",
+      "texto": "Acompañarse de una filósofa es la situación que interroga María del Carmen Bengoechea Bernal. Quien lee ensayo filosófico en forma de pregunta personal tiene ese arranque ya en la portada.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es un formato manejable para transportar este ensayo de 155 páginas y leerlo fuera de casa. Su cubierta flexible favorece la portabilidad frente a la rigidez habitual de una encuadernación en tapa dura.",
+      "texto": "¿Por qué me acompaño de una filósofa?, de María del Carmen Bengoechea Bernal, suma 155 páginas en tapa blanda. Quien siga esa pregunta en castellano tiene el volumen impreso fechado el 2026-10-31 como única vía, sin Kindle ni tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Soy filósofa: Creo criaturas filosóficas y genero experiencias filosóficas habla desde quien ejerce de filósofa. ¿Por qué me acompaño de una filósofa? habla desde quien se acompaña de ella.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388613135"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fcdac8322ea132df",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Corea desde su historia, su cultura y su sociedad, como anuncia el título de Jinok Choi. Quien busque una guía de viaje o una novela ambientada allí encontrará otro tipo de libro, centrado en explicar el país.",
+      "texto": "Un paso más hacia Corea. Historia, cultura y sociedad se ocupa de Corea desde tres perspectivas expresamente identificadas: su historia, su cultura y su organización social. Jinok Choi reúne estos ámbitos en una obra de 230 páginas, destinada por su temática a lectores adultos interesados en conocer el país más allá de un único periodo histórico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de RIL Editores de Un paso más hacia Corea. Historia, cultura y sociedad consta en tapa blanda, con 230 páginas de Jinok Choi en un volumen que se puede subrayar, prestar y llevar en una bolsa sin cargar una tapa rígida. Para quien quiera volver a apartados sobre historia, cultura y sociedad, el papel permite marcar páginas y consultarlas de un vistazo en casa.",
+      "texto": "Un paso más hacia Corea. Historia, cultura y sociedad se presenta en tapa blanda, con 230 páginas. RIL Editores publicó el volumen de Jinok Choi en castellano en 2024, identificado mediante el ISBN 9789560115836.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "PROCESO Y LEGADO DE LA DESCOLONIZACIÓN ESPAÑOLA EN ÁFRICA. TOMO II: Sociedad, cultura e identidades (Alborán) comparte con Un paso más hacia Corea. Historia, cultura y sociedad el estudio conjunto de historia, cultura y sociedad. Gonzalo Álvarez Chillida delimita su obra al legado de la descolonización española en África, mientras que Jinok Choi centra la atención en Corea desde una perspectiva temática más amplia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387639754"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4f8c4bcfecd94c47",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,31 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer Yo, Mesalina de Antonio Onetti como pieza teatral, en 130 páginas de Uvedebe. No encaja con quien busque una biografía histórica extensa o un libro de arte y diseño de gran formato.",
+      "texto": "Texto dramático de Antonio Onetti editado por Uvedebe en 130 páginas, con fecha de publicación 2026-10-20. Yo, Mesalina centra su propuesta en una figura histórica nombrada en primera persona.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "editorial"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda de Uvedebe, con 130 páginas. Yo, Mesalina de Antonio Onetti en tapa blanda de 130 páginas cabe en bolsa de ensayo, deja margen para anotar acotaciones y se guarda junto a otros títulos de teatro sin ocupar mucho.",
+      "texto": "La ficha de Yo, Mesalina registra Tapa blanda · Uvedebe como único formato disponible, con 130 páginas. No aparecen ediciones digitales ni en tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
         "titulo",
-        "autores",
+        "editorial",
         "edicion",
-        "categorias"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aparece vinculada en el catálogo a El tábano, de Juan Manuel Brun y a El mosso, de Luis Miguel González Cruz. Frente a compilaciones corales como Dramaturgia contemporánea para títeres y teatro de objetos 4: 287, de Carolina África, Daniel Scarpitto, Andrea Albernaz Bianchi, Ezequiel Kaufmann Payero, Agustina Ferrer, Guille Menés, Antonio Oliveira, Yo, Mesalina concentra sus 130 páginas en un solo título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410060777",
+        "isbn-9791387644918",
+        "isbn-9791388581014"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "707c193ee80e1e6f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -1,32 +1,34 @@
 {
   "id": "isbn-9781021293282",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Commentaria In Quatuor Prophetas Maiores, Pages 1-924, de Cornelius À Lapide ((S I )), encaja con quien estudia comentarios bíblicos sobre los cuatro profetas mayores. Sus 968 páginas lo sitúan como obra de consulta y estudio prolongado. No encaja con quien busque una lectura devocional breve o una introducción general.",
+      "texto": "Cornelius À Lapide ((S I )) comenta a los cuatro profetas mayores en Commentaria In Quatuor Prophetas Maiores, Pages 1-924. Es una lectura adulta de estudio religioso, extensa y centrada en la exégesis bíblica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, el único formato disponible para este volumen. Con 968 páginas, resulta más cómodo para consultar en mesa que para llevarlo a todas partes. La tapa blanda facilita tenerlo a mano durante el estudio.",
+      "texto": "Commentaria In Quatuor Prophetas Maiores, Pages 1-924, de Cornelius À Lapide ((S I )), llega en tapa blanda con 968 páginas. Legare Street Press lo publicó el 2023-07-18 en castellano y es el único formato disponible para este comentario a los cuatro profetas mayores.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tesoros De Cornelio Á Lápide: Extracto De Los Comentarios De Este Célebre Autor Sobre La Sagrada Escritura. D-imp, Volume 2... comparte autor y materia, pues recoge extractos de los comentarios de Cornelius À Lapide ((S I )) sobre la Sagrada Escritura. Este Commentaria In Quatuor Prophetas Maiores, Pages 1-924 se concentra en los cuatro profetas mayores y, con 968 páginas, ofrece un recorrido más amplio que un extracto.",
+      "texto": "Tesoros De Cornelio Á Lápide: Extracto De Los Comentarios De Este Célebre Autor Sobre La Sagrada Escritura. D-imp, Volume 2... resume comentarios del mismo autor sobre la Sagrada Escritura. Este título, en cambio, se limita a los cuatro profetas mayores y abarca Pages 1-924.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8345e751b82be3fc",
+  "fuente_hash": "a376225f187f60ad",
   "origen": "meta-web"
 }

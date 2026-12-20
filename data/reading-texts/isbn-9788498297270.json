@@ -1,31 +1,44 @@
 {
   "id": "isbn-9788498297270",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La relación entre la ciencia de la escalada y su aplicación práctica centra Ciencia de la escalada y otras mentiras: De la teoría a la realidad, de Gonzalo Riobó Brosse. Sus 240 páginas se orientan a lectores interesados en reflexionar sobre este deporte desde la teoría y la experiencia práctica. No es una lectura centrada en deportes de equipo ni una narración de ficción.",
+      "texto": "Gonzalo Riobó Brosse contrapone teoría y realidad en Ciencia de la escalada y otras mentiras: De la teoría a la realidad. Quien escala y quiere revisar la ciencia de la escalada tiene aquí 240 páginas de Ediciones Desnivel.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ediciones Desnivel publica Ciencia de la escalada y otras mentiras: De la teoría a la realidad en tapa blanda, con 240 páginas. El formato permite llevar el volumen a sesiones de lectura y consultar físicamente sus contenidos sobre escalada. Su extensión lo sitúa por debajo de los grandes manuales de varios centenares de páginas.",
+      "texto": "240 páginas en tapa blanda forman Ciencia de la escalada y otras mentiras: De la teoría a la realidad, de Gonzalo Riobó Brosse, en Ediciones Desnivel. La publicación editorial es el 9 de febrero de 2026 y la edición es en castellano. No figura Kindle ni audiolibro como formato disponible.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alpinismo de secano: La esencia de la escalada natural comparte el terreno de la escalada, pero se presenta desde la escalada natural. Ciencia de la escalada y otras mentiras: De la teoría a la realidad se diferencia por contrastar la teoría con la realidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788498297461"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c8159cb97d89801",
-  "origen": "copilot-web"
+  "fuente_hash": "6b9a146324d524cd",
+  "origen": "meta-web"
 }

@@ -4,56 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Libro sonoro (Hervé Tullet) pertenece a la literatura infantil y se presenta como un libro de cartón. Hervé Tullet firma esta obra de 36 páginas, publicada por Editorial Kókinos, cuyo título sitúa el sonido como elemento central de la propuesta.",
+      "texto": "Hervé Tullet creó los sonidos con su propia voz y los dibujó a mano entre colores, formas y trazos. Niños que pulsan botones para escuchar encuentran aquí esa propuesta sonora.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "edicion",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El sonido es el punto de partida de Libro sonoro (Hervé Tullet), que se presenta en un volumen de cartón de 36 páginas. Su formato permite recorrer las páginas como un libro infantil físico, mientras que el título identifica el componente sonoro alrededor del que gira la obra.",
+      "texto": "Pulsa los botones y escucha es la primera instrucción de Libro sonoro (Hervé Tullet). Después toca imitar esos sonidos dibujados por Hervé Tullet.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El cartón es el material de la edición de Libro sonoro (Hervé Tullet) publicada por Editorial Kókinos. El volumen tiene 36 páginas, está identificado como tapa dura y corresponde al ISBN 9791387686529.",
+      "texto": "36 páginas en libro de cartón de Editorial Kókinos forman esta edición. Tapa dura es el único formato disponible.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "isbn13"
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Magimagen, de Lucie Albon, y Libro sonoro (Hervé Tullet), de Hervé Tullet, son títulos del catálogo infantil que anuncian propuestas distintas desde sus nombres. El primero remite a la imagen y el segundo al sonido; además, Libro sonoro (Hervé Tullet) se presenta en una edición de cartón de 36 páginas.",
+      "texto": "Los sonidos del lobo (Eva Rasano), de Eva Rasano, concentra su título en los sonidos del lobo. Hervé Tullet, en cambio, graba su propia voz y convierte cada sonido en dibujo para imitarlo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387686260"
+        "isbn-9791387686277"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "994c8520aea1e27f",
-  "origen": "copilot-web"
+  "fuente_hash": "9e81314ca98cd86d",
+  "origen": "meta-web"
 }

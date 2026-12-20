@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere ensayo breve en aforismos que se lee en ratos cortos, con 152 páginas de Iván de la Nuez. No encaja con quien busca novela histórica o relato largo, porque Quimbumbia: Aforismos en modo ráfaga (Ensayo y Pensamiento) propone fragmentos y no una trama.",
+      "texto": "Aforismos en modo ráfaga define Quimbumbia: Aforismos en modo ráfaga (Ensayo y Pensamiento), de Iván de la Nuez. Quien prefiere piezas breves de ensayo frente a un tratado continuo tiene aquí esa forma en 152 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda. Con 152 páginas, la tapa blanda lo hace ligero para llevar y subrayar. Al ser una obra de aforismos, ese formato permite abrirlo en cualquier página sin el peso de una edición rígida.",
+      "texto": "Debate encuaderna en tapa blanda las 152 páginas de Quimbumbia: Aforismos en modo ráfaga (Ensayo y Pensamiento). Iván de la Nuez se lee aquí en castellano, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "titulo",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ignorancia y felicidad: Sobre el deseo de no saber (Ensayo y Pensamiento), de Mark Lilla, comparte la colección Ensayo y Pensamiento. Quimbumbia: Aforismos en modo ráfaga (Ensayo y Pensamiento) se diferencia por anunciarse como aforismos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387600716"
       ]
     }
   ],

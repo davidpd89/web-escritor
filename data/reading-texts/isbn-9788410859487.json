@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410859487",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuestiones actuales del Derecho espacial (Monografías), de Javier Plaza Penadés y Roser Almenar Rodríguez, encaja con lector de Derecho que sigue la evolución del régimen espacial. No encaja con quien busca una guía introductoria o una obra de ficción sobre el espacio.",
+      "texto": "Las cuestiones jurídicas relacionadas con el espacio constituyen la materia de Cuestiones actuales del Derecho espacial (Monografías). Javier Plaza Penadés y Roser Almenar Rodríguez presentan un estudio especializado en derecho espacial, integrado en una colección de monografías jurídicas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,20 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuestiones actuales del Derecho espacial (Monografías), de Javier Plaza Penadés y Roser Almenar Rodríguez, está en Tapa blanda de Aranzadi. Sus 500 páginas en castellano dan margen para lectura seguida, subrayado y notas sobre Derecho espacial. La edición de 2026-09-28 funciona como monografía de mesa para consulta.",
+      "texto": "Cuestiones actuales del Derecho espacial (Monografías) tiene 500 páginas y se presenta en tapa blanda. Aranzadi publica esta edición en castellano, con el ISBN 9788410859487 y fecha editorial del 28 de septiembre de 2026.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nuevos desafíos para las universidades españolas y portuguesas: Propiedad intelectual y acceso a la información digital (Biblioteca Iberoamericana de Derecho) comparte con Cuestiones actuales del Derecho espacial (Monografías) el estudio jurídico de ámbitos especializados. La primera obra aborda la propiedad intelectual y la información digital en universidades españolas y portuguesas; Javier Plaza Penadés y Roser Almenar Rodríguez centran su monografía en el derecho espacial.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788429021288"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd4058af9acd4430",
-  "origen": "meta-web"
+  "fuente_hash": "2dea170bbb6260b5",
+  "origen": "copilot-web"
 }

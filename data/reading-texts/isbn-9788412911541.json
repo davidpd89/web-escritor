@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El país invisible encaja con adolescentes interesados en la narrativa contemporánea y acostumbrados a novelas de cierta extensión. Sus 392 páginas lo alejan de las lecturas breves destinadas al público infantil.",
+      "texto": "Vladimir Cruz escribe El país invisible para público juvenil, dentro de la narrativa juvenil, con una extensión de 392 páginas. El país del título, calificado de invisible, marca el eje que debe interesar a quien elija esta novela juvenil frente a una historia breve. Editorial Traveler lo publica en castellano.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite manejar una novela de 392 páginas con una encuadernación flexible. Facilita repartir la lectura en varias sesiones y transportar el ejemplar sin el peso adicional de unas cubiertas rígidas.",
+      "texto": "Editorial Traveler edita El país invisible en tapa blanda, con 392 páginas en castellano. Ese impreso es el único formato disponible.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La chica invisible, de Blue Jeans, comparte con El país invisible la palabra invisible, pero la aplica a una chica. Vladimir Cruz la traslada a un país y firma 392 páginas de narrativa juvenil, una escala distinta para ese mismo motivo de invisibilidad. La comparación sirve si el interés está en cómo cambia el foco, de persona a territorio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408184782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d3a02c39ade6c964",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

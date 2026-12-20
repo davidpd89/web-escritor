@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic interesados en los misterios criminales de ambientación histórica. Su planteamiento se aleja de lo que buscan quienes prefieren una novela exclusivamente escrita o una historia centrada en acontecimientos históricos reales.",
+      "texto": "El título lo identifica como el n.º 04 de Asesinatos en el Harem Imperial, una serie de Tabasa Iori ambientada en intrigas palaciegas. Conviene a quienes ya siguen el arco argumental de la colección desde entregas anteriores.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Asesinatos en el Harem Imperial 04 se comercializa en tapa blanda, con 200 páginas de narrativa gráfica en castellano. La cubierta flexible facilita el transporte del ejemplar durante los desplazamientos. El formato físico permite apreciar la composición de las viñetas sin ampliar imágenes en una pantalla y conservar el volumen como parte de una colección numerada.",
+      "texto": "De 200 páginas en tapa blanda, el tomo de Editorial Ivrea para Asesinatos en el Harem Imperial 04 no convive con otras encuadernaciones ni ediciones electrónicas en el catálogo. Su ficha identifica la tirada en castellano con el ISBN 9791388487347 y fecha del 2026-11-19. Quien busque el volumen en formato físico solo tiene esta referencia.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
-        "categorias"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los diarios de la boticaria núm. 14 coincide en el escenario cortesano y en la resolución de casos dentro de recintos cerrados, con una numeración más larga. Los misterios de la residencia kaika vol. 4 comparte el componente de enigma doméstico, aunque se sitúa fuera del entorno palaciego de Asesinatos en el Harem Imperial 04.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387885625",
+        "isbn-9791388495106"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5ef1a69e5e1e246a",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

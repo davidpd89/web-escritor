@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren acercarse a los libros mediante 53 maneras planteadas en clave de ensayo. Quien busque una novela o una historia única encontrará una estructura por propuestas en 192 páginas.",
+      "texto": "El placer de leer cada día: 53 maneras de acercarte a los libros, de Hwang Bo-reum, propone 53 formas de relacionarse con la lectura. Su enfoque interesa a quienes buscan reflexionar sobre sus hábitos lectores y explorar distintas maneras de acercarse a los libros. La obra combina el ensayo con una perspectiva vinculada a la psicología.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, El placer de leer cada día se conserva como ejemplar de 192 páginas para volver a sus 53 maneras y marcar las que se quieran probar. En Kindle se lleva en el móvil y permite leer una propuesta en ratos cortos sin cargar el libro. En Audiolibro se escucha mientras se camina o se hace otra tarea, sin leer en pantalla.",
+      "texto": "El placer de leer cada día: 53 maneras de acercarte a los libros se ofrece en tapa dura, Kindle y audiolibro. La edición impresa de Tendencias tiene 192 páginas y está encuadernada en tapa dura. Kindle aporta la versión digital y el audiolibro la opción de escuchar la obra de Hwang Bo-reum.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ecología de las palabras: El placer de la conversación (Caja Verde), de Anna Lisa Tota, comparte con El placer de leer cada día: 53 maneras de acercarte a los libros el interés por la relación personal con las palabras. La diferencia está en la actividad central: Anna Lisa Tota se ocupa de la conversación, mientras que Hwang Bo-reum presenta 53 maneras de acercarse a la lectura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425453793"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "335f8ef550bd3093",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

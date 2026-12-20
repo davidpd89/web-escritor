@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores infantiles interesados en fábulas, leyendas y mitos, aquí con Orfeo y el poder de la música como tema. Con 12 páginas, encaja en una lectura corta o compartida. Quien busque una historia larga de fantasía encontrará un formato mucho más breve.",
+      "texto": "Orfeo y el poder de la música es el mito que Ricardo Gómez Gil lleva a un público infantil. Forma parte de Fábulas, leyendas y mitos, con una extensión breve pensada para una lectura corta.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y grapado, según consta en la ficha de Editorial Luis Vives. Sus 12 páginas hacen que pese poco y se lea de una sentada. No figura opción en Kindle entre los formatos disponibles.",
+      "texto": "Ricardo Gómez Gil firma esta entrega grapada de 12 páginas de Editorial Luis Vives en castellano. Fábulas, leyendas y mitos: Orfeo y el poder de la música consta solo en tapa blanda entre los formatos disponibles. El dato decisivo es su brevedad: un mito infantil en un cuadernillo, no un volumen extenso.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "edicion",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "titulo",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fábulas, leyendas y mitos: Ariadna y el hilo del laberinto, también de Ricardo Gómez Gil, mantiene la misma serie de mitos breves. Cambia el personaje central y el motivo: Ariadna y el laberinto frente a Orfeo y la música.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788414073612",
+        "isbn-9788414073629",
+        "isbn-9788414073605"
       ]
     }
   ],

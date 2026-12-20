@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788484409113",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elige amar. Elige comunidad - Adviento y navidad 2026-2027 se orienta a lectores interesados en vivir estas celebraciones desde la espiritualidad cristiana y la dimensión comunitaria de la fe. Responde a una búsqueda religiosa, diferente de la de quienes prefieren relatos navideños de ficción o libros sobre tradiciones festivas.",
+      "texto": "Elige amar. Elige comunidad - Adviento y navidad 2026-2027 está vinculado al periodo litúrgico de Adviento y Navidad. Sacerdotes del Prado relaciona en el título el amor y la comunidad con estas celebraciones religiosas. Su temática corresponde a lectores interesados en la espiritualidad cristiana durante ese ciclo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 259 páginas en tapa blanda permiten distribuir la lectura durante el periodo de Adviento y Navidad. El soporte impreso facilita marcar pasajes y volver a ellos en momentos de reflexión personal o comunitaria.",
+      "texto": "Las 259 páginas de Elige amar. Elige comunidad - Adviento y navidad 2026-2027 se presentan en tapa blanda. Caritas publica esta edición en castellano, con fecha editorial de 2026-10-01. El volumen de Sacerdotes del Prado está identificado con el ISBN 9788484409113.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jesús, el mesías anunciado: Adviento, Navidad y tiempo ordinario (29 noviembre 2026 a 7 febrero 2027) (Eucaristía) comparte con Elige amar. Elige comunidad - Adviento y navidad 2026-2027 la atención al Adviento y la Navidad. El primero incorpora también el tiempo ordinario y delimita fechas concretas, mientras que la obra de Sacerdotes del Prado destaca el amor y la comunidad como referencias centrales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410632981"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f42e2626f510d48",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0351d02209cdf30f",
+  "origen": "copilot-web"
 }

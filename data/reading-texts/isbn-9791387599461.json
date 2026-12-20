@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mar en ruinas: 226 reúne a David Torres y Federico del Barrio en 352 páginas clasificadas como fantasía y aventuras, una extensión para quien acepta instalarse varias sesiones en un mundo imaginado. Quien busque una lectura de una tarde, un relato realista o un libro infantil breve encontrará aquí un tomo más largo y de otro género.",
+      "texto": "David Torres y Federico del Barrio firman El mar en ruinas, identificado en el título como 226. Es una lectura juvenil extensa, de 352 páginas, publicada en castellano. El mar del título y su estado en ruinas fijan la imagen central de la obra.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 352 páginas, la tapa dura protege mejor El mar en ruinas: 226 si va a pasar de mano en mano, a guardarse en una estantería o a regalarse. Esa misma rigidez lo hace menos cómodo para leer tumbado o llevarlo a diario en la mochila, así que encaja más con lectura en casa y relectura pausada.",
+      "texto": "352 páginas en tapa dura forman la edición en castellano de El mar en ruinas. Es el único formato disponible, sin tapa blanda ni Kindle. La publicación editorial es el 20 de mayo de 2026.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corazón de tinta (Mundo de tinta 1) (Best Seller | Ficción), de Cornelia Funke, se identifica como Mundo de tinta 1. El mar en ruinas lleva 226 en el título y lo firman David Torres y Federico del Barrio.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466390613"
       ]
     }
   ],

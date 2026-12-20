@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en filosofía y en la ética profesional en la era digital que anuncia el título. No encaja con quien busca ficción o consejos rápidos, porque Emilio Martinez Navarro desarrolla el tema en 188 páginas.",
+      "texto": "Emilio Martinez Navarro plantea Etica profesional en la era digital para quien busca ética aplicada al trabajo en un entorno digital. Editorial Comares lo incluye en filosofía y ensayo, según la ficha editorial. Sus 188 páginas delimitan un volumen breve sobre ese cruce concreto.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Etica profesional en la era digital está en tapa blanda de Editorial Comares, con 188 páginas de Emilio Martinez Navarro. Ese formato permite subrayar, llevarlo a clase o al trabajo y leer por sesiones sin cargar un tomo rígido. Para consulta frecuente conviene usar marcapáginas y cuidar la cubierta, porque el uso repetido se nota antes en tapa blanda.",
+      "texto": "Editorial Comares publica Etica profesional en la era digital, de Emilio Martinez Navarro, con 188 páginas en tapa blanda. La edición en castellano, fechada el 2026-10-01, no añade Kindle ni audiolibro. El ISBN 9791370331696 identifica ese ejemplar impreso.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ética profesional de traductores e intérpretes (Ética de las profesiones), de Augusto Hortal Alonso, acota la ética profesional a traductores e intérpretes. Etica profesional en la era digital, de Emilio Martinez Navarro, la traslada a la era digital.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788433021274"
       ]
     }
   ],

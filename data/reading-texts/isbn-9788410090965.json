@@ -4,18 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que siguen aventuras breves de una tribu, como indica Isla Kailandia: 6 (La tribu de Kai). No encaja con quien busque una novela larga, porque tiene 64 páginas y el título lo identifica como el n.º 6.",
+      "texto": "Kai da nombre a Isla Kailandia: 6 (La tribu de Kai), un título infantil de aventuras firmado por Raquel Díaz Reguera y Lucía Serrano. El título lo identifica como el n.º 6, dato clave antes de empezar por esta entrega.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 64 páginas quedan protegidas para lecturas repetidas y para guardarlo junto a otros volúmenes. En Kindle ocupa poco y sirve para leerlo en pantalla durante un desplazamiento.",
+      "texto": "64 páginas componen Isla Kailandia: 6 (La tribu de Kai) en tapa dura de Editorial Flamboyant. También consta en Kindle, así que la elección queda entre ese volumen impreso breve y la versión Kindle.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Julia y Los Mortimort - Especial Halloween comparte a Raquel Díaz Reguera, pero su título apunta a Halloween frente a la tribu de Kai. Tu cuerpo es tuyo (libro de cartón) comparte a Lucía Serrano y se presenta como libro de cartón, formato distinto al de esta entrega numerada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388132193",
+        "isbn-9791388222351"
       ]
     }
   ],

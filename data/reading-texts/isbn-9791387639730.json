@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la temática queer desde una perspectiva política y social. Su naturaleza ensayística lo distingue de las novelas centradas en personajes y relaciones personales, así como de las obras de entretenimiento narrativo.",
+      "texto": "Propaganda queer (Biblioteca Ciudadana), de Javier Sáez del Álamo, se centra en cuestiones políticas y sociales relacionadas con lo queer y la propaganda. El título reúne ambos conceptos dentro de una propuesta ensayística. Su pertenencia a Biblioteca Ciudadana sitúa la obra en una colección vinculada a asuntos de interés público.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 208 páginas en castellano. Su extensión permite abordar la lectura en varias sesiones y disponer de un ejemplar físico en el que subrayar argumentos o incorporar anotaciones personales.",
+      "texto": "Propaganda queer (Biblioteca Ciudadana) tiene 208 páginas en tapa blanda. Bellaterra Edicions publica esta edición de Javier Sáez del Álamo en castellano, con fecha editorial de mayo de 2026. El ISBN 9791387639730 identifica el volumen impreso de Biblioteca Ciudadana.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "idioma",
-        "categorias"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ALIMENTAR A LA BESTIA: Presión estética y orden patriarcal (Biblioteca Ciudadana), de Elena Crespi, comparte con Propaganda queer (Biblioteca Ciudadana) el interés por las relaciones entre identidad, sociedad y poder. Elena Crespi centra su ensayo en la presión estética y el orden patriarcal, mientras que Javier Sáez del Álamo sitúa la propaganda queer en primer plano. Ambas obras pertenecen a Biblioteca Ciudadana.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387639655"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "830e4b5ced951b17",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta afín a quienes siguen la narrativa contemporánea de José Vicente Vinuesa; el título lo identifica como el n.º 1. Quienes prefieran no ficción, manuales o lecturas unitarias sin continuidad numérica pueden dudar antes de empezar.",
+      "texto": "LeBlanc recibe una vez al mes la visita silenciosa de las trillizas y teme al olvido como a un asesino. José Vicente Vinuesa construye la inquietud desde esa escena repetida, no desde una acción externa constante.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las trillizas miran a LeBlanc en silencio, con gesto de estupor, y él nunca se niega a recibirlas. Esa visita mensual y el miedo al olvido marcan el tipo de lectura, más de atmósfera y memoria que de peripecia.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Verbum para La ciudad de las moscas: 1 (Narrativa) llega en tapa blanda, con 288 páginas en castellano. Es un tamaño intermedio que encaja bien en desplazamientos diarios y resiste el trajín de una novela sin resultar aparatoso. Si se prefiere escuchar en trayectos o leer en pantalla, este catálogo no ofrece otros formatos.",
+      "texto": "LeBlanc y las trillizas protagonizan 288 páginas en tapa blanda publicadas por Editorial Verbum. José Vicente Vinuesa firma La ciudad de las moscas: 1 (Narrativa) en castellano, sin Kindle ni audiolibro disponibles.",
       "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "idioma",
+        "autores",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dos desechos de mujer: 47 (Narrativa) parte de una mujer que friega platos en Milán, una escena doméstica concreta. Aquí la escena repetida es la visita de las trillizas a LeBlanc y su temor al olvido.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410435438"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8bea8987f6ca7d11",
-  "origen": "gemini-web"
+  "fuente_hash": "2d5fc4ccd6e8418f",
+  "origen": "meta-web"
 }

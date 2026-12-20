@@ -4,41 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "María del Carmen Ramírez Torres centra Calisto y Jean en dos nombres propios, dentro de fantasía. Son 230 páginas de narrativa en castellano protagonizada, según el título, por Calisto y Jean.",
+      "texto": "Calisto y Jean pone dos nombres propios al frente de una narración de misterio. María del Carmen Ramírez Torres la desarrolla en 230 páginas.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "María del Carmen Ramírez Torres publicó Calisto y Jean en Lulu Press, Inc. el 6 de enero de 2011. Se cita en tapa blanda, con 230 páginas en castellano dentro de fantasía, y sin Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "230 páginas en tapa blanda es la forma de Calisto y Jean en Lulu Press, Inc. La edición es en castellano y no tiene otro formato disponible.",
       "evidencias": [
-        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "editorial",
-        "sinopsis_editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Caballero Tempestad y la Joya Géminis, de Zack Quintero, también anuncia un personaje y un elemento fantástico en el título. Calisto y Jean se diferencia por nombrar a dos protagonistas sin objeto mágico en portada.",
+      "texto": "Esqueletos Confidentes y otros relatos de misterio comparte el misterio, pero anuncia relatos en plural. Calisto y Jean se presenta con dos nombres en el título y 230 páginas, sin anunciar una colección de relatos.",
       "evidencias": [
         "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9781304790347"
+        "isbn-9781409232575"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd95e788d4f54db8",
+  "fuente_hash": "2cd6d6e615f8232a",
   "origen": "meta-web"
 }

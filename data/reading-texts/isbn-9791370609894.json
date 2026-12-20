@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio y thriller que siguen tramas de abogados y mafia. El título lo identifica como el n.º III, así que conviene haber leído las entregas anteriores para seguir la continuidad.",
+      "texto": "El abogado y la mafia III plantea desde su título un conflicto relacionado con el ejercicio de la abogacía y el crimen organizado. La obra de Juan Manuel Sánchez pertenece al ámbito del misterio y el thriller, y el título la identifica como el n.º III de una serie.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, un formato cómodo para un libro de 482 páginas de lectura continuada. La edición de Grupo Editorial Círculo Rojo permite llevarlo en la mochila y retomarlo en distintos momentos.",
+      "texto": "El abogado y la mafia III alcanza las 482 páginas en su edición de tapa blanda. Grupo Editorial Círculo Rojo figura como responsable de esta publicación de Juan Manuel Sánchez, fechada el 21 de octubre de 2026 y escrita en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "titulo"
+        "autores",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El último viajero: Una conspiración que desafía el tiempo y la fe comparte con El abogado y la mafia III el interés por conflictos vinculados a conspiraciones y actividades ocultas. El libro de J. J. Lenguasco anuncia una trama relacionada con el tiempo y la fe; el de Juan Manuel Sánchez sitúa el conflicto entre la abogacía y la mafia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410218949"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f47b413027d4fbb0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

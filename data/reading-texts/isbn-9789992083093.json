@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Norah Hoult es la autora de una narrativa contemporánea de 336 páginas para lectores adultos de ficción. Quien busque género marcado, como misterio o fantasía, encontrará una novela sin esa etiqueta.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "No había ventanas, de Norah Hoult, suma 336 páginas y se puede comprar en tapa dura o Kindle. La edición de Trotalibros en papel encaja para conservar en estantería o regalar; el Kindle reduce el peso en viajes y permite seguir la novela en el móvil sin llevar el volumen.",
+      "texto": "Norah Hoult titula No había ventanas una novela de narrativa contemporánea de 336 páginas. Quien busca narrativa contemporánea en una edición de Trotalibros encuentra aquí ese título y esa extensión.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Trotalibros publica No había ventanas en tapa dura y en Kindle. La edición impresa en castellano tiene 336 páginas; el Kindle es la opción digital.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aquí cazaron indios comparte terreno de narrativa contemporánea con No había ventanas. No había ventanas se diferencia por la negación de su título, centrada en las ventanas, frente a la escena de caza que anuncia Aquí cazaron indios.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399108842"
       ]
     }
   ],

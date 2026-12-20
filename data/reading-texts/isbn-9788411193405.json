@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren dejar de centrar su vida en lo que piensan los demás. No encaja con quien busque una novela o un manual clínico, porque aborda autoconocimiento desde el desarrollo personal y la psicología.",
+      "texto": "La preocupación por lo que piensan los demás es el punto de partida de ¿Te pasa algo conmigo?, de Meg Josephson. El libro trata el autoconocimiento desde una cuestión concreta: dejar de organizar la propia vida alrededor de las opiniones ajenas y empezar a tomar decisiones personales con mayor autonomía.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 352 páginas se leen y subrayan con comodidad en casa o en el transporte. En Kindle se lleva entero en el móvil para retomar los capítulos en ratos cortos.",
+      "texto": "¿Te pasa algo conmigo? tiene una edición en tapa blanda de 352 páginas, publicada por Diana, y también figura en formato Kindle. La edición impresa está en castellano y corresponde al libro de Meg Josephson sobre la influencia de las opiniones ajenas en la vida personal.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo que piensen los demás está de más: Una guía para vivir bajo tus propios términos (Autoconocimiento) aborda, como ¿Te pasa algo conmigo?, la influencia de las opiniones ajenas. Michael Gervais plantea vivir bajo las propias reglas, mientras que Meg Josephson sitúa el foco en dejar de centrarse en lo que otros piensan y empezar a vivir para uno mismo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411192804"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1735945c72a7cac5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

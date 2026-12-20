@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mark Webber recorre visualmente a Pulp en 304 páginas para quien siga a ese grupo. Quien no tenga interés en Pulp o busque una novela encontrará una historia visual de no ficción.",
+      "texto": "La historia visual de Pulp es el asunto de Yo estoy con Pulp, ¿y tú?: Una historia visual de Pulp, de Mark Webber. Su planteamiento vincula la trayectoria de Pulp con una presentación visual, dentro de una publicación que reúne el interés biográfico y el artístico.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "304 páginas en tapa blanda de Fuera de Colección permiten hojear la parte visual con comodidad y volver a una imagen concreta. Es el único formato disponible, así que la experiencia queda en papel y se disfruta mejor en casa que en un trayecto. Quien lo quiera para regalar tendrá un objeto físico que entregar.",
+      "texto": "Yo estoy con Pulp, ¿y tú?: Una historia visual de Pulp se presenta en tapa blanda, con 304 páginas en castellano. La edición pertenece a Fuera de Colección y está firmada por Mark Webber. Su publicación editorial corresponde al 18 de junio de 2026.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Yo estoy con Pulp, ¿y tú?: Una historia visual de Pulp puede relacionarse con Efecto Cher: Un relato mitómano de la diosa del pop: 3 (Perseidas), de Daniel María, por su atención a figuras de la música. Mark Webber presenta una historia visual de Pulp, mientras que Daniel María plantea un relato centrado en Cher y la construcción de su figura dentro del pop.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399004670"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "df0866c4191ec07f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

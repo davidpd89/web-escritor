@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores que empiezan a leer solos y disfrutan de aventuras con fantasía en un jardín, como propone El jardín mágico de las Pequeflores - Un problema gigante (Primeras lecturas) de Begoña Oro. No encaja con quien busca una novela larga sin apoyo visual ni estructura de primeras lecturas.",
+      "texto": "Primeras lecturas identifica el público de El jardín mágico de las Pequeflores - Un problema gigante (Primeras lecturas), de Begoña Oro. La obra combina fantasía y aventuras infantiles en el entorno del jardín mágico de las Pequeflores, con una extensión de 64 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El jardín mágico de las Pequeflores - Un problema gigante (Primeras lecturas) de Begoña Oro figura en Tapa blanda y en Kindle, con 64 páginas. La Tapa blanda de Beascoa pesa poco en la mochila y se abre bien para lectores que empiezan. El Kindle permite llevar esas 64 páginas en el móvil y ajustar letra para lectura en trayectos.",
+      "texto": "El jardín mágico de las Pequeflores - Un problema gigante (Primeras lecturas) se ofrece en tapa blanda y Kindle. La edición impresa de Beascoa tiene 64 páginas en castellano; Kindle constituye la opción digital de esta aventura infantil de Begoña Oro.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El jardín mágico de las Pequeflores - ¡Flores en apuros! (Primeras lecturas), de Begoña Oro, comparte con El jardín mágico de las Pequeflores - Un problema gigante (Primeras lecturas) el escenario de las Pequeflores y la orientación a primeras lecturas. Los títulos identifican conflictos diferentes: uno presenta flores en dificultades y el otro anuncia un problema gigante dentro del jardín mágico.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788448873813",
+        "isbn-9788448873851"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6fbcb06e751ff3ab",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

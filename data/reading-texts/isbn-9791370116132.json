@@ -1,27 +1,42 @@
 {
   "id": "isbn-9791370116132",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para quien afronta o estudia una inspección tributaria desde un ángulo práctico. Quien busque planificación fiscal previa encontrará otro momento del proceso, el de la comprobación inspectora.",
+      "texto": "Análisis práctico del procedimiento de inspección tributaria resume el contenido que firma Departamento de Documentación Iberley. No trata la recaudación ni la gestión tributaria en general.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece únicamente en tapa blanda, con 132 páginas de análisis práctico del procedimiento de inspección tributaria. Es un formato de trabajo: cabe junto a los requerimientos, admite notas sobre plazos y actuaciones, y se abre rápido durante una revisión. Quien lo quiera para estudiar en pantalla tendrá que adaptarse al ejemplar en papel de Colex.",
+      "texto": "132 páginas en castellano, fechadas el 1 de enero de 2025, contienen el análisis práctico del procedimiento de inspección tributaria. Departamento de Documentación Iberley y Colex lo ofrecen únicamente en tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "sinopsis_editorial",
         "titulo",
-        "editorial"
+        "autores",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El procedimiento de recaudación tributaria. Paso a paso: Aspectos clave del proceso de recaudación fiscal: fases, normativa, embargos y afectados pasa de la inspección a la recaudación, con embargos y afectados. El procedimiento contencioso-administrativo en la práctica. Paso a paso: Análisis normativo y jurisprudencial sobre el procedimiento contencioso-administrativo regulado en la LJCA se traslada al procedimiento regulado en la LJCA.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370116217",
+        "isbn-9791370651589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "32863a81cfa3190d",
+  "fuente_hash": "f77accc7c8dac81f",
   "origen": "meta-web"
 }

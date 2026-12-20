@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788412369762",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen temas de Economía y empresa y Política y actualidad y conocen el trabajo de Kellys Unión Málaga. Las Kellys: Nuestra lucha como camarearas de pisos narra organización laboral en hostelería desde dentro, no es novela; quien busque ficción o manual técnico no encaja.",
+      "texto": "La lucha laboral de las camareras de pisos es el asunto de Las Kellys: Nuestra lucha como camarearas de pisos. Kellys Unión Málaga firma una publicación centrada en una reivindicación colectiva del sector, situada entre las cuestiones económicas y la actualidad política. Su planteamiento parte de la perspectiva del propio colectivo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 104 páginas de extensión corta. Ese formato ligero permite llevarlo en el bolso, subrayar y prestar. Al ser tapa blanda, no es tapa dura ni Kindle ni audiolibro.",
+      "texto": "Las Kellys: Nuestra lucha como camarearas de pisos se publica en tapa blanda, con 104 páginas. Subtextos presenta el libro de Kellys Unión Málaga en castellano, con el ISBN 9788412369762 y fecha editorial del 28 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El papel de la violencia en la historia: Texto esencial de Engels sobre violencia, Bismarck y lucha de clases en la Alemania del siglo XIX (No ficción) comparte con Las Kellys: Nuestra lucha como camarearas de pisos el interés por los conflictos sociales y las relaciones entre grupos. Friedrich Engels aborda la violencia y la lucha de clases en un contexto histórico alemán, mientras que Kellys Unión Málaga presenta una reivindicación laboral de camareras de pisos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388115479"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af80254b2d6524b2",
-  "origen": "meta-web"
+  "fuente_hash": "837537fa06b5a568",
+  "origen": "copilot-web"
 }

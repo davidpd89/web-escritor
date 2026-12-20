@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de las memorias y biografías y quiere asomarse a la vida de un médico de pueblo. No encaja con quien busque ficción, porque El médico del pueblo, de Bernabé Galán Sánchez, se incluye en memorias y biografías.",
+      "texto": "El médico del pueblo (Memorias y biografías), de Bernabé Galán Sánchez, pertenece a las memorias y biografías y toma como referencia la figura de un médico vinculado a una comunidad rural. El título sitúa el ejercicio de la medicina en el ámbito del pueblo, dentro de una obra presentada como relato biográfico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es la tapa blanda de Almuzara, en castellano. Con 240 páginas, tiene extensión suficiente para desarrollar unas memorias sin hacerse pesada en la mano, y el papel resulta cómodo tanto para leer un rato cada día como para regalar.",
+      "texto": "Almuzara publica El médico del pueblo (Memorias y biografías) en tapa blanda, con 240 páginas en castellano. Esta edición de Bernabé Galán Sánchez está identificada mediante el ISBN 9791370203962 y tiene fecha de publicación del 2026-07-07.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "edicion",
-        "idioma",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Don Javier de Borbón-Parma, el príncipe místico del carlismo (Memorias y biografías), de Ricardo Mateos Sainz de Medrano, comparte con El médico del pueblo (Memorias y biografías) su orientación biográfica. La diferencia está en la figura retratada: Ricardo Mateos Sainz de Medrano se centra en un príncipe relacionado con el carlismo, mientras que Bernabé Galán Sánchez presenta a un médico vinculado a la vida de un pueblo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370204891"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ef7b5a115a694ea5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

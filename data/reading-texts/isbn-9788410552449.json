@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que buscan Dulces sueños, de Carmen Saldaña, publicado por Ediciones SM. Con 40 páginas en tapa dura y encuadre en infantil, no encaja con quien quiera novela juvenil extensa o ensayo.",
+      "texto": "Carmen Saldaña firma Dulces sueños, un título infantil en castellano publicado por Ediciones SM. Con 40 páginas, su extensión es la de un álbum breve para una lectura completa en una sentada, no la de un cuento largo por capítulos. El propio título centra la propuesta en el momento de dormir.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
+        "idioma",
         "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 40 páginas de Ediciones SM. El cartón resiste la lectura repetida antes de dormir y aguanta mejor como regalo.",
+      "texto": "40 páginas en tapa dura forman la única edición de Ediciones SM recogida para Dulces sueños. No consta otra encuadernación ni versión en Kindle o audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Laila y Blanca. Artistas de los sueños comparte con Dulces sueños el territorio del sueño en el título, aunque nombra a Laila y Blanca como protagonistas. Rosa, sueños risueños y el gato Rosalino: 4 cuentos para dormir: el dinosaurio Hilario · el troll Pol · la dragona Ramona · el unicornio Arconio: 3 (Recopilatorios de Rosa y el gato Rosalino) se diferencia porque reúne 4 cuentos para dormir.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399038132",
+        "isbn-9791399320046"
       ]
     }
   ],

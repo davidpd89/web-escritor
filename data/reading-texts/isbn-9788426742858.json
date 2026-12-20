@@ -1,28 +1,51 @@
 {
   "id": "isbn-9788426742858",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la ilustración digital, el diseño de personajes y la representación visual de las emociones. Encaja menos con quienes buscan una novela fantástica o un manual de dibujo organizado mediante ejercicios técnicos.",
+      "texto": "Ocho guardianes originales articulan el recorrido por la obra de Ross Tran, conocido como RossDraws. Quien siga la ilustración digital y el concept art encontrará aquí personajes y mundos de fantasía reunidos en ARTBOOKS.",
       "evidencias": [
         "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Ocho guardianes representan emociones, experiencias vitales y momentos de transformación personal en la obra de Ross Tran. Bocetos y contenido exclusivo muestran cómo nacen sus personajes y atmósferas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una cubierta rígida para conservar y consultar un volumen dedicado principalmente a la ilustración. La edición en tapa blanda tiene 360 páginas y proporciona mayor flexibilidad al hojear las imágenes y los bocetos.",
+      "texto": "Marcombo ofrece tapa dura y tapa blanda para las 360 páginas citadas de Symphony. El arte de RossDraws (ARTBOOKS). Más de trescientas páginas de ilustraciones, bocetos y contenido exclusivo de Ross Tran forman el artbook. No hay Kindle ni audiolibro: solo cambia la encuadernación.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Star Wars. Los diseños: Planos y dibujos técnicos originales de la saga Skywalker muestra diseños de una saga cinematográfica. Symphony. El arte de RossDraws (ARTBOOKS) reúne en cambio personajes y mundos originales de Ross Tran.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9780241838075"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e043b161f813188",
-  "origen": "chatgpt-web"
+  "fuente_hash": "215fb550b8697d09",
+  "origen": "meta-web"
 }

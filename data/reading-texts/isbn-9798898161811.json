@@ -1,27 +1,40 @@
 {
   "id": "isbn-9798898161811",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a profesionales interesados en la gestión del cambio, el gobierno de datos y las responsabilidades asociadas a su liderazgo. Su enfoque empresarial encaja menos con quienes buscan una introducción general a la informática o una lectura ajena a la gestión de organizaciones.",
+      "texto": "Aakriti Agrawal y Arvind Agrawal orientan el gobierno de datos y la gestión del cambio hacia responsables que dirigen equipos con el marco ANCHOR. El enfoque parte de la deriva operativa en organizaciones que ya trabajan con datos y necesitan un criterio de dirección.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 215 páginas que permiten trabajar con anotaciones durante el estudio profesional. Kindle facilita la consulta desde dispositivos compatibles y el acceso al contenido durante desplazamientos o jornadas de trabajo fuera de la oficina.",
+      "texto": "Technics Publications, LLC publica Gestión del cambio y Gobierno de Datos: De la deriva a la dirección - Por qué todo líder de datos necesita un ANCHOR en tapa blanda y Kindle. La edición impresa reúne 215 páginas en castellano, mientras que Kindle ofrece la versión digital sin encuadernación física.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Coaching Ejecutivo Aumentado: Del criterio humano a la ejecución: liderazgo, conversaciones e inteligencia artificial para decisiones de alto impacto (IKONO Alta Dirección), este título se centra en la gobernanza de datos más que en la conversación directiva. Con Dirección estratégica. 24 casos prácticos reales de actualidad (Biblioteca de Gestión) comparte el foco de gestión empresarial, aunque allí pesa el estudio de casos concretos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433031921",
+        "isbn-9798901961940"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "65e065bf50a7705c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "baa16886d73307ca",
+  "origen": "gemini-web"
 }

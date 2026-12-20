@@ -4,34 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que prefieren alternar relatos de distintas firmas y sienten interés por la fantasía. Quienes buscan una novela extensa con una única voz narrativa encontrarán aquí una propuesta de naturaleza colectiva.",
+      "texto": "Doce firmas, entre ellas Luna Miguel Santos y Pilar Pedraza Martínez, componen Cuadernos de medusa, vol II. Quien busca una lectura coral, con voces distintas en un mismo volumen, tiene aquí esa estructura.",
       "evidencias": [
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura fragmentada en relatos de autoría colectiva, con presencia de la fantasía y las aventuras. La participación de distintas firmas permite acercarse al volumen desde el interés por la diversidad de voces literarias.",
+      "texto": "Amor de Madre Editoras lo presenta vinculado a aventuras, ensayo y fantasía en su clasificación editorial. Esa mezcla marca una propuesta que no se ordena como una novela única de un solo autor.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda facilita transportar esta recopilación de 226 páginas. El formato físico permite marcar los relatos de interés y regresar a ellos sin necesidad de seguir una lectura continuada.",
+      "texto": "Amor de Madre Editoras reunió en 226 páginas a África Álvarez Beltrán, Luna Miguel Santos, Pilar Pedraza Martínez y el resto de firmas de Cuadernos de medusa, vol II. Su edición en castellano, fechada en 2018-11-01, es en tapa blanda. No se ofrece en Kindle ni en audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "autores",
+        "titulo",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cudernos de medusa volumen III continúa la serie con otras firmas, como Alana Portero y Marta Sanz. Cuadernos de medusa, vol II reúne en cambio a África Álvarez Beltrán, Luna Miguel Santos y Pilar Pedraza Martínez, entre otras.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788494704352"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1d99000c00caecb2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,23 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de poesía que buscan un volumen de extensión reducida para alternar con otras lecturas. Sus 112 páginas responden a una preferencia literaria diferente de la de quienes buscan una novela extensa o una sucesión de acontecimientos narrativos.",
+      "texto": "Andrómaca nombra en solitario el poemario de Javier Sánchez Sánchez publicado por Círculo Lector. Sus 112 páginas de poesía giran en torno a esa figura del título. La edición en castellano lleva fecha de 1 de junio de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 112 páginas en un volumen físico de extensión reducida. Su encuadernación permite señalar pasajes, incorporar anotaciones personales y transportar el libro sin el volumen adicional de unas cubiertas rígidas.",
+      "texto": "Círculo Lector imprime Andrómaca en tapa blanda, con 112 páginas en castellano. Javier Sánchez Sánchez firma esta edición de poesía fechada el 1 de junio de 2026. Ningún otro formato acompaña a esa presentación.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas de un Loco Enamorado, de Juan Carlos Sanchez Mondragón, comparte el registro poético amoroso sugerido por su título. Andrómaca concentra el foco en un solo nombre, frente a las cartas de ese otro libro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781304171597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eeebc1f8a9e2dfcd",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

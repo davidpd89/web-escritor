@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano Ni caso: Historias de vecindario para no tomarse la vida tan en serio de Nacho Coller. La editorial lo incluye en autoayuda y psicología, con 280 páginas de historias cotidianas. No encaja con quien busque manual clínico o novela histórica.",
+      "texto": "Historias de vecindario articulan Ni caso: Historias de vecindario para no tomarse la vida tan en serio, obra de Nacho Coller de 280 páginas. Plataforma Editorial la publica en castellano el 2026-10-21 entre desarrollo personal, psicología, autoayuda y ensayo.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aparece en Tapa blanda y Kindle. La tapa blanda de Plataforma Editorial, con 280 páginas, funciona para lectura en papel y préstamo. En Kindle se lleva entero en el móvil y permite retomar las historias entre trayectos.",
+      "texto": "Entre tapa blanda y Kindle se reparten las opciones de Ni caso: Historias de vecindario para no tomarse la vida tan en serio en Plataforma Editorial. La edición impresa cuenta con 280 páginas y el ISBN 9791388080906, sin constar audiolibro ni tapa dura.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de El tiempo de renacer: Hay vida tras la depresión | PLATAFORMA, de Aurora Bellés: El tiempo de renacer: Hay vida tras la depresión | PLATAFORMA, de Aurora Bellés., centrada en el tránsito tras la depresión, Ni caso: Historias de vecindario para no tomarse la vida tan en serio se acerca en tono cotidiano a Bondad, compasión y amabilidad para vivir con alegría, de Victor Küppers: Bondad, compasión y amabilidad para vivir con alegría, de Victor Küppers.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388080487",
+        "isbn-9791388080562"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "24bf8411a6d7488d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

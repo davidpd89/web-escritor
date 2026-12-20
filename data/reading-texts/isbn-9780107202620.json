@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nunca estuvimos alli, de Quintial Gema, encaja con lectores adultos de misterio y thriller que aceptan comprometerse con 448 páginas. Es una elección para quien quiere una novela larga de varias noches, no un enigma breve para cerrar en una sesión. No encaja con quien busque relatos, lectura ligera de trayecto o fantasía como eje.",
+      "texto": "Quintial Gema firma Nunca estuvimos alli, una obra de 448 páginas incluida en misterio y narrativa contemporánea según su sinopsis editorial. Ese título en primera persona del plural marca su planteamiento anunciado.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa blanda, lo que aligera un volumen de 448 páginas frente a una edición rígida. Aun así, por extensión se lee mejor en casa o llevándola en mochila, con marcador para retomar capítulos. Quien lea en transporte a diario notará el grosor y echará en falta una opción digital.",
+      "texto": "Nunca estuvimos alli, de Quintial Gema, se publica en Ediciones Maeva en tapa blanda. El volumen alcanza 448 páginas, la extensión mayor entre los títulos citados de Quintial Gema en este lote. Su fecha de publicación es 2026-08-26.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto del rey cuervo, de Griffiths Elly, anuncia un secreto ligado al rey cuervo. Nunca estuvimos alli, de Quintial Gema, anuncia una ausencia formulada como nunca estuvimos alli.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780107202644"
       ]
     }
   ],

@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan un álbum ilustrado breve, de 24 páginas. Dinoescondite (Albúm ilustrado), de Susaeta Ediciones, no encaja con quien busca una novela larga o un texto sin ilustraciones como eje.",
+      "texto": "Dinoescondite (Albúm ilustrado) une dinosaurios y escondite en un álbum infantil de Susaeta Ediciones. Albúm ilustrado señala su presentación como álbum frente a un libro de cartón. Se publica el 14 de abril de 2026 en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, así que la elección es esa edición en castellano de Susaeta Ediciones. Sus 24 páginas hacen que se maneje como un álbum ligero para leer en casa o llevar en la mochila.",
+      "texto": "24 páginas en tapa blanda forman Dinoescondite (Albúm ilustrado), con ISBN 9791370342142. Susaeta Ediciones lo edita en castellano. No constan tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "isbn13",
         "editorial",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La granja de Pepito (Albúm ilustrado) comparte Albúm ilustrado y cambia el escondite de dinosaurios por la granja de Pepito. Humpty Dumpty y otras rimas (Albúm ilustrado) se centra en rimas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370342159",
+        "isbn-9791370342166"
       ]
     }
   ],

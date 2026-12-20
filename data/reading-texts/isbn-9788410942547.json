@@ -4,15 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la figura de Cayetana de Alba y en los libros de carácter biográfico. Su planteamiento como homenaje personal resulta más próximo a las semblanzas de personas reales que a la ficción histórica o al estudio general de la aristocracia.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "La figura de Cayetana de Alba constituye el centro del libro. Cayetano Martínez De Irujo adopta un planteamiento de homenaje biográfico que concede protagonismo a la persona retratada y a su recuerdo.",
+      "texto": "La figura de Cayetana de Alba centra La última duquesa: Un homenaje a Cayetana de Alba. Una mujer irrepetible (BIOGRAFIAS Y MEMORIAS). Cayetano Martínez De Irujo presenta una obra biográfica de carácter conmemorativo, vinculada a la trayectoria personal de la protagonista.",
       "evidencias": [
         "titulo",
         "autores",
@@ -20,17 +12,40 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 376 páginas y cuenta con una cubierta rígida que protege el volumen durante su conservación. Es un formato adecuado tanto para una lectura continuada en casa como para regalar o incorporar a una biblioteca personal de biografías.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La identidad nobiliaria y la singularidad individual de Cayetana de Alba son los aspectos que destaca el planteamiento de La última duquesa. La denominación Una mujer irrepetible introduce una valoración personal de su figura, mientras la referencia a su condición de duquesa delimita el contexto biográfico.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Las 376 páginas de La última duquesa: Un homenaje a Cayetana de Alba. Una mujer irrepetible (BIOGRAFIAS Y MEMORIAS) se publican en tapa dura. La Esfera de los Libros presenta esta edición en castellano, fechada el 25 de marzo de 2026, con el ISBN 9788410942547.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carlos III: Su verdadera historia (BIOGRAFIAS Y MEMORIAS) comparte con La última duquesa: Un homenaje a Cayetana de Alba. Una mujer irrepetible (BIOGRAFIAS Y MEMORIAS) el interés biográfico por figuras vinculadas a la monarquía y la nobleza. Robert Hardman presenta la historia personal de Carlos III, mientras Cayetano Martínez De Irujo construye su obra alrededor de un homenaje a Cayetana de Alba.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410942073"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "74c9d12d9760cf23",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

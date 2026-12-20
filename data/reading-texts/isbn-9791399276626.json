@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan un libro breve de Pol Guasch, de 88 páginas, para leerlo entero y volver después a poemas concretos. La parte del fuego: 18 pide lectura atenta y pausada, no seguimiento de una trama. No encaja con quien espera narrativa larga, ensayo argumentativo o explicaciones sobre cada texto.",
+      "texto": "Con 88 páginas de extensión breve, este poemario de Pol Guasch se dirige a quienes siguen la poesía editada por Ultramarinos Editorial. Salió en castellano el 2026-10-14 bajo la numeración 18 del título.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace que sus 88 páginas se lleven con facilidad y que La parte del fuego: 18 pueda abrirse en ratos cortos. La cubierta flexible ayuda a marcar páginas y a releer sin forzar el lomo. Como contrapartida, es un ejemplar más expuesto a marcas si se transporta suelto en el bolso.",
+      "texto": "Ultramarinos Editorial publica La parte del fuego: 18 en tapa blanda y castellano con 88 páginas, sin edición en tapa dura, Kindle ni audiolibro. Quien busque el texto en lectura electrónica o en formato sonoro no cuenta con esas opciones en la ficha asociada al ISBN 9791399276626. La publicación fechada el 2026-10-14 concentra así toda su oferta física en un único pliego de cubierta flexible.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Crush: 28, de Richard Siken, comparte el registro poético y la numeración en el título, pero procede de otra firma y trayectoria. Con respecto a El olvido del fuego: 33, de Javier Moro, el cruce se limita a la coincidencia léxica del fuego en el enunciado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412945157",
+        "isbn-9791399056747"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cbf715581dac3c12",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

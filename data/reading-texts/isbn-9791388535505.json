@@ -1,26 +1,41 @@
 {
   "id": "isbn-9791388535505",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja en economía y quiere entender el comercio internacional de bienes culturales en España. No encaja con quien busca una guía de inversión ni un relato divulgativo sobre arte sin análisis económico.",
+      "texto": "Andrea Pérez Alonso analiza el comercio internacional de bienes culturales tomando España como ámbito. Análisis del comercio internacional de bienes culturales en España se clasifica en Economía y empresa y tiene 128 páginas, extensión de estudio monográfico breve. Su cruce concreto es bienes culturales, comercio internacional y España.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato manejable para estudiar y anotar. Con 128 páginas, permite una lectura concentrada en pocos días y una consulta posterior sin cargar con un volumen pesado.",
+      "texto": "128 páginas en tapa blanda forman la edición de Palmito Books de Análisis del comercio internacional de bienes culturales en España. No hay versión en Kindle o audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desajustes en el mercado de la vivienda en España: Causas económicas y consecuencias sociales (Monografías) comparte análisis económico centrado en España. Se diferencia porque estudia vivienda, mientras Análisis del comercio internacional de bienes culturales en España estudia bienes culturales y comercio internacional.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419751140"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "36459e1b644289cc",
+  "fuente_hash": "1822313bcf7a8f6d",
   "origen": "meta-web"
 }

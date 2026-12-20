@@ -1,34 +1,55 @@
 {
   "id": "isbn-9798905936715",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el dinero, los mercados y el Estado y en una introducción a la economía austriaca. No encaja con quien busque una novela ni un manual de fiscalidad española, porque Economía Austriaca: Una Introducción para el Lector Amante de la Libertad presenta ocho conceptos para cambiar la forma de ver esos temas.",
+      "texto": "John M. Cobin plantea Economía Austriaca: Una Introducción para el Lector Amante de la Libertad: Ocho Conceptos Que Cambian Tu Forma de Ver el Dinero, los Mercados y el Estado a quienes buscan una aproximación a la escuela austriaca centrada en el dinero, los mercados y el Estado. El subtítulo anticipa una lectura orientada a conceptos económicos básicos en castellano, sin exigir un recorrido previo por tratados técnicos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Ocho conceptos articulan este volumen sobre el dinero, los mercados y el papel del Estado desde la perspectiva de la economía austriaca. El enfoque se apoya en el marco conceptual de Alertness Books para revisar cómo operan los intercambios y las instituciones.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Economía Austriaca: Una Introducción para el Lector Amante de la Libertad solo se ofrece en tapa blanda, en una edición de Alertness Books en castellano con 452 páginas. Esa extensión conviene a quien quiera leer los ocho conceptos con calma, releer los pasajes sobre el dinero, los mercados y el Estado y tener el libro a mano para consultarlo. Quien lea en trayectos cortos puede dividirlo en bloques por concepto, porque el ejemplar pesa más que una lectura breve.",
+      "texto": "Con 452 páginas en tapa blanda, la edición de Alertness Books es la única disponible para Economía Austriaca: Una Introducción para el Lector Amante de la Libertad: Ocho Conceptos Que Cambian Tu Forma de Ver el Dinero, los Mercados y el Estado en español. No hay alternativa en tapa dura, Kindle ni audiolibro dentro del catálogo actual. El ISBN 9798905936715 corresponde a esta publicación fechada el 2026-06-29, un volumen extenso que exige sesión de lectura en papel.",
       "evidencias": [
         "titulo",
-        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "formatos_disponibles",
-        "categorias",
-        "sinopsis_editorial"
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Elección Pública: Un Manual para los Políticamente Sobrios, de John Cobin: Elección Pública: Un Manual para los Políticamente Sobrios, de John Cobin, este título se centra en ocho conceptos de teoría monetaria y de mercado más que en un manual de elección pública. Con Bitcoin: una nueva forma de propiedad privada (Ventana Abierta), de Clara García Prieto: Bitcoin: una nueva forma de propiedad privada (Ventana Abierta), de Clara García Prieto comparte el interés por la propiedad y el dinero, aunque aquí el eje es la introducción general a la escuela austriaca.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9798905937378",
+        "isbn-9788430994205"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "18f458e84203bed4",
-  "origen": "meta-web"
+  "fuente_hash": "5e4b5ce71fb966b5",
+  "origen": "gemini-web"
 }

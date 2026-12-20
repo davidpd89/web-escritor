@@ -4,24 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos de terror que aceptan una novela de 252 páginas. Quien prefiera evitar el miedo o busque narrativa sin ese componente puede dejarlo de lado.",
+      "texto": "Lazos, de Daniela P. Maldonado, pertenece al terror y presenta una vinculación editorial adicional con la narrativa contemporánea. Su título introduce los vínculos como referencia temática, mientras que la clasificación de terror la sitúa entre las lecturas para adultos interesados en ese género.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Pato Ediciones, sin Kindle ni audiolibro para alternar lectura y escucha. Sus 252 páginas dan un ejemplar manejable para sesiones de noche o en transporte, sin la rigidez de la tapa dura. Para quien lo quiera conservar tras leerlo, la cubierta flexible exige más cuidado al guardarlo en una bolsa.",
+      "texto": "Lazos tiene 252 páginas encuadernadas en tapa blanda. Pato Ediciones publicó esta edición en castellano el 2025-03-13, con Daniela P. Maldonado como autora. El volumen está clasificado dentro del terror y la narrativa contemporánea.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Días oscuros: 52 (Noches Negras), de Thomas Olde Heuvelt, comparte con Lazos su orientación hacia el terror. La obra de Thomas Olde Heuvelt pertenece a Noches Negras y anuncia una temática oscura, mientras que Daniela P. Maldonado utiliza los vínculos como referencia central del título y combina terror con narrativa contemporánea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387690397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5b684f683ed7355e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,34 +1,37 @@
 {
   "id": "isbn-9791399180145",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "124 páginas de Roberto Benigni sobre Pere encajan con quien lee religión y espiritualidad en formato breve. Quien busque ficción o un estudio largo de arte encontrará un planteamiento más concentrado.",
+      "texto": "Roberto Benigni firma Pere: Un home en el vent, de 124 páginas, publicado el 12 de junio de 2026. La editorial lo sitúa en religión y espiritualidad y en arte y diseño. La imagen del hombre en el viento y esa doble clasificación definen su encaje concreto.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pere: Un home en el vent, de Roberto Benigni, ocupa 124 páginas en tapa blanda, único formato disponible. Su extensión corta encaja con una lectura seguida en casa o con llevarlo a una visita para comentarlo después. Quien prefiera leer en pantalla tendrá que optar por el papel en esta edición.",
+      "texto": "Fora de Col·lecció publica 124 páginas únicamente en tapa blanda, en castellano. Roberto Benigni no tiene Kindle ni audiolibro para Pere: Un home en el vent. El ejemplar impreso fechado el 12 de junio de 2026 es la única presentación.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores",
+        "titulo",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pedro: Un hombre en el viento, de Roberto Benigni, es el título afín más cercano por autor y por la semejanza del título. Pere: Un home en el vent se diferencia en la forma Pere y en el subtítulo Un home en el vent.",
+      "texto": "Pedro: Un hombre en el viento, también de Roberto Benigni, es la comparación directa por título y autor. Pere: Un home en el vent mantiene la forma Pere y home frente a Pedro y hombre.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791399180138"
@@ -37,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47ac608882424103",
+  "fuente_hash": "cd9ae2a18894f1ba",
   "origen": "meta-web"
 }

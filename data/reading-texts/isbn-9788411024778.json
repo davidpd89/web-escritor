@@ -1,28 +1,42 @@
 {
   "id": "isbn-9788411024778",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fundamentos del turismo se ajusta a estudiantes y lectores interesados en conocer las bases del sector turístico desde una perspectiva económica y formativa. No responde a la misma necesidad que una guía destinada a organizar vacaciones o seleccionar destinos.",
+      "texto": "Ramón Martín Fernández presenta los fundamentos del turismo en un manual de 298 páginas. Su planteamiento formativo sirve a quien estudia esa disciplina y busca una base general antes de especializarse en destinos o eventos.",
       "evidencias": [
+        "autores",
         "titulo",
-        "editorial",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 298 páginas de este manual durante las consultas repetidas. Es un formato físico que permite alternar la lectura continuada con la revisión de pasajes concretos durante el estudio.",
+      "texto": "298 páginas en tapa dura forman Fundamentos del turismo, de Ramón Martín Fernández. Fundación Universitaria Iberoamericana consta como editorial de esta edición en castellano. No aparece Kindle ni audiolibro entre los formatos disponibles para el manual.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Turismo y Eventos Deportivos: Gestión, Impacto y Sostenibilidad en los Destinos, de Arturo Díaz Suárez y David Díaz Sánchez, acota el turismo a eventos deportivos y destinos. Fundamentos del turismo mantiene un alcance general de la disciplina.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388210709"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "257336a013ef7818",
-  "origen": "chatgpt-web"
+  "fuente_hash": "29f0c5b5c944b8ea",
+  "origen": "meta-web"
 }

@@ -4,36 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Natalia López Moratalla y María Font Arellano y busca una lectura de ciencia que une evolución y belleza desde el Big Bang al Homo sapiens. No encaja con quien espera un manual técnico breve, porque son 424 páginas de desarrollo. Requiere curiosidad por divulgación sostenida.",
+      "texto": "El recorrido evolutivo desde el Big Bang hasta Homo sapiens atrae a lectores interesados en cruzar cosmología y biología. Natalia López Moratalla y María Font Arellano despliegan 424 páginas bajo el sello Ediciones Rialp.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata la evolución en busca de la belleza, con un recorrido que va del Big Bang al Homo sapiens, según enuncia el propio título Bello: Del Big Bang al Homo sapiens: la evolución en busca de la belleza (Fuera de Colección). La editorial lo sitúa en ciencia y el registro es de divulgación científica.",
+      "texto": "La noción de belleza actúa como hilo conductor entre el origen del universo y la historia humana en este ensayo de Divulgación científica. Ediciones Rialp S.a. sitúa el volumen Fuera de Colección con fecha de publicación 2026-03-02.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "edicion",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda entre los formatos disponibles, y sus 424 páginas de Bello: Del Big Bang al Homo sapiens: la evolución en busca de la belleza (Fuera de Colección) piden lectura pausada con marcas. El formato en tapa blanda facilita subrayar y volver a pasajes largos sin depender del móvil.",
+      "texto": "Un volumen en rústica de 424 páginas define la presentación de Bello: Del Big Bang al Homo sapiens: la evolución en busca de la belleza (Fuera de Colección). La ficha identifica esta edición en español con ISBN 9788432172731 y sello Ediciones Rialp.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "formato_edicion"
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con La red moral: El cerebro ante los diez mandamientos. Una antropología del cuerpo (Fuera de Colección), de María Font Arellano, Natalia López Moratalla, coincide en autoría y colección, pero orienta el foco hacia la antropología moral. En cambio, Diario de laboratorio: La química que ilumina lo asombroso de una vida corriente (Contextos), de Deborah García Bello, reduce la escala a episodios cotidianos de química.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432174988",
+        "isbn-9788449345418"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d442c2d924bd9130",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

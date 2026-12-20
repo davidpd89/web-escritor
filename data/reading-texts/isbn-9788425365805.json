@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La academia (Novela de intriga), de David G. Puertas, combina misterio con elementos de romance y narrativa juvenil. Sus 304 páginas se orientan a lectores interesados en historias de intriga con componentes sentimentales. Por su clasificación editorial, se aleja de quien busca fantasía épica o una obra de investigación documental.",
+      "texto": "La academia (Novela de intriga), de David G. Puertas, pertenece a la narrativa juvenil de misterio. El título sitúa una academia como referencia central y presenta expresamente la intriga como rasgo de la obra, dentro de una clasificación que también incluye el thriller.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 304 páginas de La academia (Novela de intriga) están disponibles en tapa blanda y Kindle. La edición de Grijalbo permite leer y conservar la novela en papel; Kindle facilita llevarla completa en un dispositivo electrónico y continuar la lectura desde el móvil. El contenido pertenece a la obra de David G. Puertas en castellano.",
+      "texto": "La academia (Novela de intriga) tiene una edición de 304 páginas en tapa blanda de Grijalbo, publicada en castellano el 26 de octubre de 2023. También figura en Kindle, que ofrece lectura electrónica frente al ejemplar impreso identificado con el ISBN 9788425365805.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La chica invisible, de Blue Jeans, comparte con La academia (Novela de intriga) su pertenencia al ámbito del misterio juvenil, aunque el primero destaca una figura femenina invisible y David G. Puertas sitúa una institución educativa como referencia central. El puzle de cristal: 2, también de Blue Jeans, introduce un puzle como elemento de intriga y se identifica con el número 2, mientras que La academia presenta directamente su condición de novela de intriga.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores",
-        "idioma"
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408205692",
+        "isbn-9788408184782"
       ]
     }
   ],

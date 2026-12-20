@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788411005098",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en Noruega, los destinos septentrionales y la literatura de viajes. Su planteamiento ensayístico se distancia de las preferencias de quienes buscan exclusivamente una historia de ficción ambientada en tierras nórdicas.",
+      "texto": "Xavier Moret recorre Noruega en Noruega, bajo la aurora boreal (ODISEAS), publicado por Ediciones Península. La aurora boreal marca el ángulo del viaje para lectores adultos, en 376 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 376 páginas en un volumen físico adecuado para alternar sesiones de lectura. El papel permite marcar pasajes y añadir anotaciones sobre los lugares que despierten interés.",
+      "texto": "Xavier Moret firma Noruega, bajo la aurora boreal (ODISEAS) en Ediciones Península, ISBN 9788411005098. La opción impresa suma 376 páginas en castellano y tapa blanda, con fecha 2026-05-13. Kindle y audiolibro completan el registro, tres vías en total.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "titulo",
+        "editorial",
+        "isbn13",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La montaña blanca: Viajes reales e imaginarios por el Himalaya (ODISEAS), de Robert Twigger, comparte la colección ODISEAS y un territorio extremo, el Himalaya. Noruega, bajo la aurora boreal (ODISEAS) se diferencia por situarse en Noruega y bajo la aurora boreal.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411005029"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef856706e180491c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "be3cfda782366307",
+  "origen": "meta-web"
 }

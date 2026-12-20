@@ -1,28 +1,40 @@
 {
   "id": "isbn-9791370650988",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a profesionales del derecho y estudiantes adultos interesados en la ejecución de resoluciones judiciales en materia contencioso-administrativa. Su especialización procedimental responde a necesidades de consulta jurídica concretas, más que a las de quienes buscan una introducción general al derecho.",
+      "texto": "Ejecutar una sentencia contencioso-administrativa es el problema que resuelve, siguiendo el procedimiento contenido en la LJCA. Sirve a quien ya tiene sentencia y necesita llevarla a efecto.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 152 páginas dedicadas al procedimiento de ejecución judicial en el ámbito contencioso-administrativo. El soporte impreso permite mantener la guía abierta durante el trabajo jurídico, señalar apartados y añadir anotaciones de consulta profesional.",
+      "texto": "152 páginas en tapa blanda se dedican a ejecutar sentencias según el procedimiento de la LJCA. Colex lo edita en castellano con fecha 2026-10-21. Firma Departamento de Documentación Iberley.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El procedimiento contencioso-administrativo en la práctica. Paso a paso: Análisis normativo y jurisprudencial sobre el procedimiento contencioso-administrativo regulado en la LJCA cubre el proceso completo. Este recorta una fase concreta: la ejecución de la sentencia en la LJCA.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370651589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3845b88d5e2baecf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "63d288abbfed32b8",
+  "origen": "meta-web"
 }

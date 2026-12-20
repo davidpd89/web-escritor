@@ -1,33 +1,46 @@
 {
   "id": "isbn-9789564076973",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El derecho procesal civil es el ámbito de estudio de Derecho Procesal Civil, de Ugo Rocco. Sus 267 páginas en castellano responden a una lectura especializada sobre esta materia jurídica, más cercana a la formación y la consulta profesional que al entretenimiento narrativo. No encaja con quien busca una novela de juicios o una introducción general a todas las ramas del derecho.",
+      "texto": "Derecho Procesal Civil, de Ugo Rocco, se centra en el proceso civil dentro de las clasificaciones de manuales y formación y derecho. Su título delimita una rama concreta, distinta de una obra general sobre todas las materias jurídicas. Las 267 páginas indican un desarrollo especializado de ese procedimiento.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Derecho Procesal Civil se presenta en tapa blanda, concretamente en una edición bunko de Ediciones Olejnik. Sus 267 páginas permiten trabajar con un volumen físico para la lectura y la consulta de contenidos jurídicos. Es la opción de compra recogida para este título, publicado en castellano.",
+      "texto": "267 páginas en tapa blanda (bunko) forman la edición de Ediciones Olejnik de Derecho Procesal Civil, de Ugo Rocco. El volumen está en castellano y su fecha editorial es 2026-02-17. Entre los formatos disponibles figura únicamente la tapa blanda.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "autores",
         "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Curso de derecho procesal civil: Tomo IV de los actos procesales y sus efectos comparte materia, pero es un tomo IV centrado en actos procesales frente al volumen de Ugo Rocco. Curso De Derecho Procesal, de Eduardo J. Couture, anuncia un curso general de derecho procesal, sin limitarse en el título a lo civil.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789564077925",
+        "isbn-9789561434387"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "940b18216272845e",
-  "origen": "copilot-web"
+  "fuente_hash": "fd3113336aa80cc5",
+  "origen": "meta-web"
 }

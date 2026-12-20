@@ -1,27 +1,43 @@
 {
   "id": "isbn-9781617254307",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a estudiantes y lectores que necesitan adquirir o repasar conocimientos básicos de álgebra. Por su temática específica, encaja menos con quienes buscan una lectura divulgativa sobre distintas ramas de las matemáticas.",
+      "texto": "Ernesto Sixto Calero Llavona firma Álgebra Elemental como manual de formación, no como lectura de divulgación suelta. Sus 332 páginas dan espacio a un desarrollo elemental amplio, útil para quien estudia álgebra desde la base en castellano.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 332 páginas en tapa blanda permiten utilizar el manual como material de estudio habitual. El ejemplar físico facilita alternar la consulta del contenido con anotaciones y operaciones matemáticas en papel.",
+      "texto": "Editorial Panamericana publica Álgebra Elemental con 332 páginas. El formato consignado es tapa blanda.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Álgebra Lineal y Sistemas Dinámicos: para Administración y Dirección de Empresas orienta el álgebra lineal a Administración y Dirección de Empresas. Álgebra Elemental, de Ernesto Sixto Calero Llavona, se queda en el nivel elemental que anuncia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410409750"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ba26df9a3949e34",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a081e2b55f5aa817",
+  "origen": "meta-web"
 }

@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien lee con Soledad Romero Mariño y quiere 80 enseñanzas de la naturaleza en formato ilustrado. El oráculo mágico del bosque: 80 enseñanzas de la naturaleza está editado en tapa dura y pensado para infantil y juvenil. No encaja con quien busca ensayo adulto de filosofía.",
+      "texto": "Ochenta enseñanzas de la naturaleza estructuran El oráculo mágico del bosque: 80 enseñanzas de la naturaleza, escrito por Soledad Romero Mariño. Resulta adecuado para el tramo infantil y juvenil que busca lecturas breves ligadas al entorno natural.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa dura entre los formatos disponibles. Sus 168 páginas de Zahorí Books resisten mejor el uso compartido y el regalo. Al no haber tapa blanda ni digital listada, no existe versión ligera para llevar en el móvil.",
+      "texto": "El oráculo mágico del bosque: 80 enseñanzas de la naturaleza se edita únicamente en Tapa dura, con 168 páginas en castellano a cargo de Zahorí Books. La ficha consigna Tapa dura · Zahorí Books, el ISBN 9791388269141 y la publicación editorial del 2026-10-14. Tampoco aparecen variantes en tapa blanda, Kindle o audiolibro en los datos del catálogo.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "editorial",
+        "edicion",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adivinanzas hasta en la sopa: 61 acertijos del huerto para aprender jugando con plantas, frutas, verduras y naturaleza, de María Haydé Zamora García, trabaja la naturaleza mediante acertijos, mientras que Soledad Romero Mariño plantea 80 enseñanzas. Eclipses: Cuando la luz desaparece (Mentes curiosas, curiosas mentes), de Noemí Fabra, se centra en un fenómeno astronómico concreto en lugar del bosque.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387709693",
+        "isbn-9781971710501"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b182d7aa6ec3f4b3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

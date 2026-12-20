@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amor y disciplina pueden ser amigas de Rocío Delis encaja con lectores interesados en familia y crianza que buscan un texto de 251 páginas sobre ese tema. No encaja con quien busca ficción narrativa, pues la editorial lo incluye en autoayuda y familia y crianza.",
+      "texto": "Rocío Delis centra Amor y disciplina pueden ser amigas en la relación entre afecto y límites dentro de familia y crianza. Está pensado para adultos que buscan orientaciones prácticas sobre convivencia familiar.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 251 páginas, es un volumen manejable para consulta en casa y para subrayar. La edición de Universo 33 solo figura como tapa blanda.",
+      "texto": "Amor y disciplina pueden ser amigas consta como Tapa blanda · Universo 33, con 251 páginas en castellano y publicación el 2026-09-30. En este catálogo no se registran ediciones en tapa dura ni en formato digital, quedando Tapa blanda como única opción. Su ISBN 9791399224856 permite cotejar exactamente la edición impresa.",
       "evidencias": [
-        "formato_edicion",
-        "numero_paginas",
+        "titulo",
         "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Criar con TDAH sin romper el vínculo, de Saioa Lanzagorta Leo, comparte con Amor y disciplina pueden ser amigas la preocupación por sostener el lazo en la crianza, pero acota el problema a un diagnóstico concreto. Ser mamá y otras formas de perderse, de Paola Dimcheva, se acerca desde la experiencia materna, con un planteamiento menos centrado en la norma.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409910854",
+        "isbn-9788409896073"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b0b9ec87be3b5493",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

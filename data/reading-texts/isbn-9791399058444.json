@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Banquete de migajas: 8 (Máquina Negra) se dirige a lectores interesados en la narrativa de misterio. Sus 272 páginas ofrecen una extensión intermedia para quienes prefieren este género frente a las historias centradas en el romance.",
+      "texto": "Banquete de migajas: 8 (Máquina Negra), de Rubén Páez Pérez, entra por el número 8 de Máquina Negra dentro de misterio y thriller. Colectivo la Máquina lo publicó el 17 de diciembre de 2026 con 272 páginas. Conviene situarlo tras las entregas anteriores de esa colección numerada.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite transportar sus 272 páginas sin el peso adicional de una cubierta rígida. Es un formato físico manejable para alternar la lectura en casa con los desplazamientos.",
+      "texto": "Colectivo la Máquina publica Banquete de migajas: 8 (Máquina Negra) solo en tapa blanda, con 272 páginas en castellano. La publicación editorial es del 17 de diciembre de 2026. Rubén Páez Pérez no tiene aquí alternativa en Kindle ni en audiolibro.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alta tensión (Serie Negra) nombra Serie Negra, mientras Banquete de migajas: 8 (Máquina Negra) nombra Máquina Negra y el número 8. Comparten la palabra Negra en la colección, con títulos y numeración distintos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410989931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e21d84e36cebda33",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

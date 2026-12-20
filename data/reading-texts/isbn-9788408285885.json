@@ -1,38 +1,53 @@
 {
   "id": "isbn-9788408285885",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a viajeros que desean organizar una estancia en Japón mediante itinerarios, mapas y consejos prácticos. Su finalidad es distinta de la de un relato de viajes personal o una obra dedicada exclusivamente a la historia del país.",
+      "texto": "Japón 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) está pensada para quien prepara un desplazamiento a Japón con itinerarios cerrados y cartografía. El equipo que firma incluye a Simon Richmond, Ray Bartlett y Andrew Bender en una obra de 768 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "768 páginas articulan rutas detalladas, mapas y consejos prácticos sobre el destino en esta entrega de Geoplaneta. El planteamiento prioriza la planificación de viajes y el ocio con fecha de publicación del 2024-06-26.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "categorias",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La versión en tapa blanda reúne 768 páginas con itinerarios, mapas y consejos. Por su extensión, puede utilizarse como referencia durante la preparación del viaje, aunque llevar el volumen completo supone transportar una guía física considerable durante las visitas.",
+      "texto": "Geoplaneta publica esta edición en castellano únicamente en tapa blanda, identificada como Tapa blanda · Geoplaneta. Reúne 768 páginas bajo el ISBN 9788408285885, sin variante digital ni audiolibro.",
       "evidencias": [
+        "editorial",
+        "idioma",
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección y planteamiento práctico con Australia 5: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet). Ambas guías organizan la información mediante recorridos, experiencias y mapas, pero están dedicadas a destinos diferentes.",
+      "texto": "Con Lo mejor de Japón 5: Experiencias y lugares auténticos (Guías Lo mejor de País Lonely Planet), de Benedict Walker, Ray Bartlett y Andrew Bender comparte destino y sello de referencia. A diferencia de esa selección más acotada, este volumen de 768 páginas despliega el catálogo completo de rutas y mapas del país.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788408218746"
+        "isbn-9788408214496"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb8d788c70c7ec9a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "64407e8b076bef6a",
+  "origen": "gemini-web"
 }

@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que disfruta de la fantasía y de libros cortos, porque El libro mágico y místico de todas las cosas (Literary Texts), de Dona Rice, tiene 34 páginas. Sirve para una lectura breve compartida o autónoma según la edad. No encaja con quien busca una novela larga para lectores mayores.",
+      "texto": "El libro mágico y místico de todas las cosas (Literary Texts), de Dona Rice, pertenece a la fantasía infantil. Su vinculación con Literary Texts y su extensión breve lo sitúan entre las lecturas de ficción para niños centradas en elementos mágicos y misteriosos.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, ligera para manos pequeñas y para llevar sus 34 páginas a clase o de viaje. Es un ejemplar para hojear y releer en papel. Quien quiera leerlo en pantalla no tiene esa opción aquí.",
+      "texto": "Teacher Created Materials, Inc publicó El libro mágico y místico de todas las cosas (Literary Texts) en tapa blanda, con 34 páginas. Esta edición en castellano lleva fecha editorial 2022-04-01.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El conjuro mágico / The Magic Spell: 2 (Mascotas mágicas) comparte con El libro mágico y místico de todas las cosas (Literary Texts) el interés por la magia dentro de la ficción infantil. La obra de César Mallorquí anuncia un conjuro y pertenece a Mascotas mágicas; la de Dona Rice plantea una temática mágica más amplia y forma parte de Literary Texts.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419191984"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7d800a798f9492e9",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

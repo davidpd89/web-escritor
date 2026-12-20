@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Toro firma Desde el alma: 11 en 168 páginas vinculadas a arte y diseño. Quien busque una novela o un ensayo de historia encontrará una propuesta visual y artística, no narrativa de ficción.",
+      "texto": "Arte y diseño es el terreno en el que Ediciones Fatcap sitúa Desde el alma: 11, de Toro, con 168 páginas en castellano. El título lo identifica como el n.º 11 y lo emparenta con otros Desde numerados, dato útil si se colecciona la serie completa.",
       "evidencias": [
+        "sinopsis_editorial",
+        "editorial",
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Desde el alma: 11, de Toro, se edita en tapa blanda de Ediciones Fatcap con 168 páginas vinculadas a arte y diseño. En papel se hojea con calma, se vuelve a una imagen y se comparte el ejemplar sin depender de una pantalla. No hay versión digital entre los formatos disponibles para ampliar o verlo en el móvil.",
+      "texto": "168 páginas en tapa blanda de Ediciones Fatcap, en castellano y dentro de arte y diseño, forman Desde el alma: 11, de Toro. La publicación editorial consta el 2026-02-12, con ISBN 9791399084856 para el ejemplar impreso. Kindle y audiolibro quedan fuera de los formatos registrados, dato a tener en cuenta si se coleccionan los Desde numerados.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "isbn13",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desde el barrio: 7, de Anteno, comparte con Desde el alma: 11 el arranque Desde y la numeración en el título. Cambia el punto de partida: el barrio y el 7 frente al alma y el 11 de Toro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788494901362"
       ]
     }
   ],

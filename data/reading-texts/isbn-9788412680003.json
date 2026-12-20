@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que busquen la voz de Felipe Sérvulo en Cúmulos de plutonio. No encaja con quien busque narrativa o ensayo, porque se trata de un poemario de 94 páginas publicado por In-verso Ediciones de Poesía.",
+      "texto": "Felipe Sérvulo titula Cúmulos de plutonio su libro de poesía en In-verso Ediciones de Poesía. El plutonio del título y las 94 páginas en tapa blanda definen una entrega breve, fechada el 2023-02-27.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cúmulos de plutonio solo consta en Tapa blanda, en la edición de In-verso Ediciones de Poesía de 94 páginas. Ese formato mantiene la maquetación del verso y resulta cómodo para lectura breve y para anotar.",
+      "texto": "94 páginas reúne Cúmulos de plutonio, de Felipe Sérvulo en In-verso Ediciones de Poesía desde el 2023-02-27. Consta en tapa blanda en castellano, sin Kindle ni audiolibro entre los formatos citados.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guía urbana de infancias, calles y espectros, de Albert Tugues, cambia el plutonio por infancias, calles y espectros. A la deriva (Eria), de Bartolomé Ferrando, resume su título en una deriva frente a los cúmulos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788494736223",
+        "isbn-9791387753757"
       ]
     }
   ],

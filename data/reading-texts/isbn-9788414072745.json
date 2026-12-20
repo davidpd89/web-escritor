@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con el público juvenil que busca novela histórica con un recorrido ágil de 160 páginas. Quien espere un ensayo académico o una ficción pensada para lectores adultos puede quedarse corto en extensión.",
+      "texto": "Mónica Rodríguez firma Nara: 189 (Alandar), narrativa juvenil de 160 páginas. El título lo identifica como el n.º 189 de Alandar, dato útil para ubicarlo en la colección.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es la única modalidad disponible para Nara: 189 (Alandar), de Mónica Rodríguez. Sus 160 páginas permiten transportarlo con facilidad y regalarlo en edición física de Editorial Luis Vives.",
+      "texto": "160 páginas en tapa blanda de Editorial Luis Vives forman Nara: 189 (Alandar). Consta solo en tapa blanda, sin Kindle citado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Leyenda del Cid (Colección Cucaña) nombra una leyenda y a el Cid en el título. Nara: 189 (Alandar), de Mónica Rodríguez, se presenta con el nombre Nara y dentro de Alandar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788411937801"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c41203e5fb613e49",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

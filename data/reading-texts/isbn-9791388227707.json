@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El puente sobre el río Arnoia encaja con adolescentes interesados en la narrativa contemporánea. Sus 358 páginas requieren mayor dedicación que una lectura breve, por lo que responde menos a quienes buscan cuentos independientes o textos de consulta rápida.",
+      "texto": "Un puente y el río Arnoia fijan el escenario que nombra Fernando Pérez en El puente sobre el río Arnoia. Libros Indie lo clasifica entre narrativa contemporánea y novela juvenil, y sus 358 páginas lo sitúan como novela extensa dentro de esa doble ubicación.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El puente sobre el río Arnoia se presenta en tapa blanda con una extensión de 358 páginas. La encuadernación flexible facilita el manejo de una novela de esta longitud, tanto para leerla en casa como para continuarla durante los desplazamientos.",
+      "texto": "358 páginas ocupa la novela de Fernando Pérez en el volumen de Libros Indie con cubierta blanda. Al constar solo ese formato, la lectura del puente sobre el río Arnoia no tiene alternativa registrada en Kindle ni en audiolibro.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aunque caminen por el valle de la muerte comparte un paisaje nombrado en el título, un valle frente al puente sobre el río Arnoia. Sobresaturación reduce su título a una sola palabra abstracta, sin el lugar concreto que destaca Fernando Pérez.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388227479",
+        "isbn-9788439732150"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "378c8530dd0a9b39",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

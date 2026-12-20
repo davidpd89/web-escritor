@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de teatro contemporáneo que buscan piezas breves del XIX Certámen animat.Sur firmadas por Víctor Iriarte, Manuel Alejandro del Rosario Urbin y Helena Carla Gonçalo Ferreira. No encaja con quien espera novela extensa o un ensayo general sobre arte y diseño.",
+      "texto": "Caza mayor, el homenaje y apagón son las tres piezas que reúne el título, vinculado al XIX Certámen animat.Sur. Víctor Iriarte, Manuel Alejandro del Rosario Urbin y Helena Carla Gonçalo Ferreira firman un volumen de teatro contemporáneo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda de Ediciones Invasoras. Con 78 páginas, es ligero para llevar al ensayo, anotar acotaciones y releer entre funciones. El formato blando se abre bien en mesa de lectura.",
+      "texto": "78 páginas en tapa blanda de Ediciones Invasoras reúnen Caza mayor / el homenaje / apagón: XIX Certámen animat.Sur: 177 (Teatro Contemporáneo). Firman Víctor Iriarte, Manuel Alejandro del Rosario Urbin y Helena Carla Gonçalo Ferreira. No consta Kindle ni audiolibro, y la fecha es 2026-10-16.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "titulo",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El aguante: 270 (Teatro), de Víctor Sánchez Rodríguez, es una pieza con ese título, frente a las tres que reúne este volumen. 1936: 278 (Teatro) sitúa su título en ese año concreto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410060616",
+        "isbn-9788410060739"
       ]
     }
   ],

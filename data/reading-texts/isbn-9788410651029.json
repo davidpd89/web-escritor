@@ -1,28 +1,41 @@
 {
   "id": "isbn-9788410651029",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tipografías conocidas y sus secretos ocupan a Jason Phillips y Anitra Nottingham en un libro de arte y diseño. Quien no trabaje con letras ni sienta curiosidad por su historia encontrará poco asidero en ese tema.",
+      "texto": "Jason Phillips y Anitra Nottingham dedican 176 páginas a revisar las tipografías que el lector cree conocer. Su planteamiento sirve a quien diseña, compone textos o quiere mirar las letras con criterio histórico y visual.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "176 páginas en tapa blanda permiten hojearlo sobre una mesa de trabajo y consultarlo por partes. Al no figurar Kindle, ver las tipografías depende del papel.",
+      "texto": "Hoaki edita Volver a las fuentes. Descubre los secretos de las tipografías que creías conocer. en tapa blanda. El volumen tiene 176 páginas y no aparece en otro formato.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fotografía Creativa. Descubre los trucos e ideas de los grandes maestros contemporáneos., de Lorna Yabsley, comparte el enfoque práctico visual, pero trata fotografía y no tipografías. Algunos detalles del románico. Mirar viendo II, de Antonio García Omedes, mira hacia el patrimonio románico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410651005",
+        "isbn-9788483216514"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c463a4faa48b96f",
+  "fuente_hash": "13c7e34ea637ecf2",
   "origen": "meta-web"
 }

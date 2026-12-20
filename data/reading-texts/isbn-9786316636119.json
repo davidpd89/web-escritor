@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia de las revistas de rock en Argentina entre 1955 y 2025. Con 520 páginas, no encaja con quien busca una visión breve o una biografía de un solo músico.",
+      "texto": "Argentina y sus revistas de rock entre 1955 y 2025 ocupan ¿Ídolos o qué?, de Sebastián Benedetti y Ponchi Fernández. Son 520 páginas para seguir esa prensa musical a lo largo de décadas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de un libro de 520 páginas como ¿Ídolos o qué? Una historia de las revistas de rock en Argentina (1955-2025) pide lectura en mesa o sillón y espacio para apoyar el volumen. No consta una versión digital que aligere ese peso, así que conviene pensarlo como libro de consulta en casa y de lectura por capítulos. Para quien lo regale a un aficionado a las revistas de rock, el papel permite hojearlo y volver a periodos concretos entre 1955 y 2025.",
+      "texto": "520 páginas hacen de ¿Ídolos o qué? un volumen grueso en tapa blanda de Gourmet Musical Ediciones. Sebastián Benedetti y Ponchi Fernández constan con fecha 2025-08-13 e ISBN 9786316636119. No hay Kindle ni audiolibro para seguir las revistas argentinas de rock.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Días de pescado. Spinetta, la psicodelia y el rock pesado se centra en Spinetta, mientras ¿Ídolos o qué? abarca las revistas de rock en Argentina entre 1955 y 2025. Uno mira a un músico; el otro, a las publicaciones.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786316636164"
       ]
     }
   ],

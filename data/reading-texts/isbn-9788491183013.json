@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busque un libro de salud centrado en las plantas, El lenguaje de las plantas (Salud), de Jordi Cañellas Puiggròs. Tiene 272 páginas en la edición de RBA Integral de 2025-05-14, una extensión para consultar por partes. No encaja con quien quiera solo recetas, ficción o una guía muy breve.",
+      "texto": "Jordi Cañellas Puiggròs plantea El lenguaje de las plantas dentro de la colección Salud. Quien se interesa por las plantas desde el bienestar tiene ese enfoque anunciado en título y colección.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El lenguaje de las plantas (Salud), de Jordi Cañellas Puiggròs, consta solo en tapa blanda de RBA Integral, práctica para consultar sus 272 páginas en papel, subrayar y volver a apartados concretos sin depender de pantalla. Su extensión lo hace más de consulta por partes que de llevar siempre encima. No hay Kindle ni audiolibro entre los formatos disponibles para quien prefiera leer en el móvil o escuchar.",
+      "texto": "272 páginas en tapa blanda forman El lenguaje de las plantas (Salud), de Jordi Cañellas Puiggròs, en RBA Integral. Salió el 2025-05-14 en castellano. La alternativa recogida no es Kindle ni audiolibro, sino ese volumen impreso de Salud.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mensaje de las plantas / The Message of Plants, de Andrea Medina, comparte las plantas como centro del título con El lenguaje de las plantas. Jordi Cañellas Puiggròs lo enmarca en Salud, mientras aquel título se presenta también en inglés.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786287640559"
       ]
     }
   ],

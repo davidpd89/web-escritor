@@ -1,32 +1,45 @@
 {
   "id": "isbn-9788410229440",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el estudio de Valencia en el siglo XIX y en la obra de Mariano Torreño Calatayud. Resulta menos indicada para quienes buscan narrativa de ficción o una monografía extensa, ya que cuenta con 116 páginas y se publica en Editorial Samaruc, S.l.",
+      "texto": "Valencia en el siglo XIX es el asunto de La Valencia decimonónica, de Mariano Torreño Calatayud. Con 116 páginas, combina historia y arte y diseño sobre una ciudad y una época concretas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible de La Valencia decimonónica se publica en tapa blanda por Editorial Samaruc, S.l. Con 116 páginas y fecha de publicación del 10 de diciembre de 2026, resulta manejable para llevar en mochila o consultar sobre la marcha. Para regalar o conservar en estantería, conviene tener en cuenta que no figura edición en tapa dura ni formato digital en el catálogo.",
+      "texto": "116 páginas en tapa blanda forman La Valencia decimonónica, de Mariano Torreño Calatayud. Editorial Samaruc, S.l. lo ofrece en castellano como volumen breve de historia y arte y diseño. No hay Kindle ni audiolibro para esta mirada al siglo XIX.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Edificios de Sevilla y el siglo XX mira la arquitectura de Sevilla en otro siglo, mientras La Valencia decimonónica se queda en Valencia y el siglo XIX. Comparten interés por ciudad y patrimonio construido, con ciudades y periodos distintos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412673890"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "87e92798090b0114",
-  "origen": "gemini-web"
+  "fuente_hash": "3fb7d517e79b680a",
+  "origen": "meta-web"
 }

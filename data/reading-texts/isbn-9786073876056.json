@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conectados para el amor / Wired for Love se dirige a lectores adultos interesados en la psicología de las relaciones y los vínculos familiares. Stan Tatkin firma una obra de no ficción situada entre la psicología y el desarrollo personal. No está planteada como una novela romántica, sino como una lectura sobre las relaciones humanas.",
+      "texto": "Stan Tatkin plantea una obra de 304 páginas vinculada a familia y crianza y psicología en el catálogo de Penguin Random House Grupo Editorial. Resulta adecuada para lectores interesados en relaciones y vínculos en castellano desde el 2026-12-08.",
       "evidencias": [
-        "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Conectados para el amor / Wired for Love está disponible en tapa blanda, con 304 páginas en castellano. El papel facilita volver a determinados apartados durante la lectura y conservar el volumen para consultas posteriores. Esta edición pertenece a Penguin Random House Grupo Editorial.",
+      "texto": "Tapa blanda corresponde a la edición impresa de 304 páginas en castellano con ISBN 9786073876056. Además de ese soporte físico, el catálogo recoge Audiolibro para quienes opten por formato sonoro.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Mi mamá tuvo la culpa? / Was It My Mom's Fault?, de Ana María Hoyos V. se acerca a Conectados para el amor / Wired for Love por su conexión con los lazos familiares. En contraste con Anatomía de una relación tóxica: Como reconocerla, salir de ella y recuperar tu vida, de David C, el libro de Stan Tatkin no se centra en romper una dinámica tóxica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786287640597",
+        "isbn-9788409923595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10ea521330f9b722",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d609fca9dedd012a",
+  "origen": "gemini-web"
 }

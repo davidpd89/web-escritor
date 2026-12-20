@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788411354776",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a las necesidades de estudiantes y trabajadores interesados en la organización de procesos logísticos dentro del ámbito empresarial. Su especialización encaja menos con lectores que buscan una visión general de la economía o formación dedicada exclusivamente a la gestión de personal.",
+      "texto": "Sistemas y procesos logísticos-COML022PO responde a quienes necesitan contenidos de logística y gestión operativa vinculados al código COML022PO. Jose Antonio Hueso Vidal plantea un material formativo centrado en la organización de procesos en este ámbito.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 160 páginas en tapa blanda, el volumen permite organizar el estudio de los sistemas logísticos en sesiones de extensión manejable. La edición en castellano puede utilizarse como material de formación en papel, con anotaciones y marcas para localizar conceptos durante consultas posteriores.",
+      "texto": "Avanza Editorial publica Sistemas y procesos logísticos-COML022PO únicamente en tapa blanda dentro de las opciones indicadas. El volumen cuenta con 160 páginas en castellano y figura con fecha del 2026-10-27.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Compras de energía-ELEE024PO se asemeja a Sistemas y procesos logísticos-COML022PO por su formato de referencia codificada para formación aplicada, aunque se concentra en el aprovisionamiento energético. Gestión de la morosidad-ADGN057PO (v2), también de Avanza Editorial, aborda el control financiero y de cobros en lugar de los flujos logísticos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411354707",
+        "isbn-9791388586859"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d41274129be6ae5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a7fa9b50e066b4b9",
+  "origen": "gemini-web"
 }

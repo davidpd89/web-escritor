@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de biografías y memorias interesados en la trayectoria de Tania Lamarca contada con Javier Savin. Sus 136 páginas no encajan con quien espera una biografía extensa y detallada.",
+      "texto": "Tania Lamarca protagoniza Volver a volar: La verdadera victoria de tania lamarca: 2, con Javier Savin como coautor. El título lo identifica como el n.º 2 y lo sitúa en biografías y memorias.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Volver a volar: La verdadera victoria de tania lamarca: 2 consta solo en tapa blanda, sin alternativa digital para leerlo en el móvil. Sus 136 páginas de biografías y memorias se llevan fácil, se leen en pocas sesiones y sirven también como regalo en papel sin un volumen grueso. Quien busque escucharlo o llevarlo en el lector no encontrará esa opción registrada.",
+      "texto": "136 páginas en tapa blanda componen la edición de Ediciones Valnera. Volver a volar no figura en otro formato.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi motor interior: No sé cómo terminará mi historia, pero en sus páginas nunca leerás que me rendí (No ficción), de Carlos Tatay, comparte el relato personal con Volver a volar: La verdadera victoria de tania lamarca: 2. Alpinismo de secano: La esencia de la escalada natural, de Eduard Sallent Vilanova, se centra en escalada natural, no en la trayectoria de Tania Lamarca.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788498297461",
+        "isbn-9788466685115"
       ]
     }
   ],

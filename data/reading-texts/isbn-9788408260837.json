@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788408260837",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara una estancia en París y busca rutas detalladas, mapas y consejos de expertos, como indica el título. Sus 424 páginas y la autoría compartida de Catherine Le Nevez, Jean-Bernard Carillet, Christopher Pitts y Nicola Williams apuntan a planificación con tiempo. No encaja con quien quiera una guía mínima de bolsillo o solo una lista breve de visitas.",
+      "texto": "París ocupa las 424 páginas firmadas por Catherine Le Nevez y tres autores más. Quien recorre la ciudad cuenta con rutas detalladas, mapas y consejos de expertos.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -12,18 +12,41 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda en la edición de Geoplaneta. Con 424 páginas, permite consultar mapas y rutas en papel, marcar recorridos y hojear antes de salir. Su tamaño pide mochila o bolso amplio, no bolsillo, y no consta opción digital para llevarla en el móvil.",
+      "modulo": "temas_y_enfoque",
+      "texto": "París 8 combina rutas detalladas, experiencias, mapas y consejos de expertos para recorrer la capital francesa. Su pertenencia a Guías de Ciudad Lonely Planet marca un alcance urbano, firmado por Catherine Le Nevez y tres autores más.",
       "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "424 páginas en tapa blanda publica Geoplaneta, ISBN 9788408260837, con fecha 2023-03-15. El impreso en castellano es la única presentación registrada de París 8, sin Kindle entre los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion",
+        "idioma",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "París de cerca 8: Todo lo imprescindible para una escapada: rutas a pie, mapas y los mejores lugares (Guías De cerca Lonely Planet) se anuncia para una escapada. París 8 se diferencia por su extensión de 424 páginas dentro de Guías de Ciudad Lonely Planet.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788408316336"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce2bf7fec6ef20ff",
+  "fuente_hash": "11e21be79c6d3fa1",
   "origen": "meta-web"
 }

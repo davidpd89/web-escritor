@@ -4,22 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica breve, de 166 páginas, con Hokkaido en el título. Mayte Calderón Grobet firma el libro; quien prefiera no ficción o una novela muy extensa encontrará otro planteamiento.",
+      "texto": "Hokkaido da nombre y escenario a Nocturno en Hokkaido, de Mayte Calderón Grobet, publicado por Editorial Traveler. Su encuadre histórico se desarrolla en 166 páginas, una extensión breve para una novela situada en ese lugar. La fecha 2025-09-22 y la edición en castellano completan la referencia para localizarla.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "categorias",
         "numero_paginas",
-        "titulo",
-        "autores"
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, en la edición de Editorial Traveler, con 166 páginas que se llevan bien en una bolsa o mochila pequeña. Es una novela histórica breve para leer en pocas sesiones, también en trayectos, sin el peso de un tomo extenso. Quien prefiera leer en el móvil no tiene opción digital entre los formatos disponibles.",
+      "texto": "Editorial Traveler ofrece Nocturno en Hokkaido, de Mayte Calderón Grobet, en tapa blanda. El volumen en castellano tiene 166 páginas, fecha 2025-09-22 e ISBN 9788412806595. La lista de formatos disponibles contiene únicamente Tapa blanda para esta novela situada en Hokkaido.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "idioma",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Daikon (Narrativa), de Samuel Hawley, comparte una referencia japonesa en el título, aunque no nombra Hokkaido. Contra Cruzada: Una novela histórica y bélica sobre el conflicto en Medio Oriente y la radicalización yihadista sitúa su conflicto en Medio Oriente, lejos del escenario de Mayte Calderón Grobet.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786072994287",
+        "isbn-9791399074284"
       ]
     }
   ],

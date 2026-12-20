@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Montserrat, Mare I Terra: madre y tierra / mother & land, de Sílvia Canalda Llobet, se encuadra en arte, diseño e historia. Sus 136 páginas corresponden a una obra de extensión contenida para lectores interesados en estas materias, pero no a una novela ni a una guía práctica de aprendizaje técnico.",
+      "texto": "Sílvia Canalda Llobet firma Montserrat, Mare I Terra: madre y tierra / mother & land, de 136 páginas. El título trilingüe y la edición del Ajuntament de Barcelona lo orientan a quien busca Montserrat desde la historia y el arte.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 136 páginas de Montserrat, Mare I Terra: madre y tierra / mother & land se presentan en tapa blanda, en una edición del Ajuntament de Barcelona. Es un volumen físico de extensión breve frente a obras de consulta más largas, con una cubierta flexible para manejarlo y conservarlo en papel.",
+      "texto": "Ajuntament de Barcelona figura como editorial de la versión en castellano firmada por Sílvia Canalda Llobet. El ejemplar suma 136 páginas en tapa blanda, sin alternativa en Kindle entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia y arte del jardín japonés, de Javier Vives, une historia y arte como Montserrat, Mare I Terra: madre y tierra / mother & land, pero aplicado al jardín japonés. El mundo clásico en el arte de las Islas Canarias: 23 (Divulgación Científica), de Antonio Ramón Navarrete Orcera, cambia Montserrat por las Islas Canarias.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788490425596",
+        "isbn-9788410404236"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c379f4dcfa7529e0",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

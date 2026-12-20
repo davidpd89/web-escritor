@@ -1,0 +1,46 @@
+{
+  "id": "isbn-9788418173127",
+  "familia": "infantil",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Harry Potter y la cámara secreta pertenece a la fantasía infantil de J.K. Rowling y el título lo identifica como el n.º 2 de Harry Potter. Esta entrega forma parte de la edición con portada ilustrada por Jonny Duddle, una característica concreta para quienes siguen esa presentación de la serie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La portada ilustrada por Jonny Duddle distingue esta publicación de Harry Potter y la cámara secreta. Penguin Bolsillo la editó en castellano el 2020-06-04, con 320 páginas y presentación de libro de bolsillo.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Harry Potter y la piedra filosofal (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 1) (edición con marcapáginas de regalo): Edición con marcapáginas de regalo pertenece a la misma línea de portadas que Harry Potter y la cámara secreta. El título identifica la primera obra como el n.º 1 y la segunda como el n.º 2 de Harry Potter; además, la versión afín incluye un marcapáginas de regalo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466393690",
+        "isbn-9788418796746"
+      ]
+    }
+  ],
+  "descartados": [
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: que_formato_elegir"
+  ],
+  "version": 3,
+  "fuente_hash": "f65bd9b5aa853fe3",
+  "origen": "copilot-web"
+}

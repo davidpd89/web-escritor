@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Plantasia se dirige a lectores infantiles y juveniles interesados en la fantasía contada mediante viñetas. Sus 144 páginas ofrecen una alternativa a la novela convencional, especialmente para quienes prefieren combinar la lectura de texto con imágenes.",
+      "texto": "Plantasia, de Vincent Dock, combina fantasía y aventuras dentro del cómic infantil. Su clasificación reúne estos elementos narrativos y lo sitúa entre las lecturas gráficas destinadas a niños interesados en historias fantásticas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Plantasia reúne 144 páginas de narrativa gráfica. La cubierta rígida protege el ejemplar durante las relecturas y facilita su conservación en una biblioteca infantil.",
+      "texto": "Plantasia se publica en tapa dura, con una extensión de 144 páginas. Esta edición de Brufalo en la Cupula, firmada por Vincent Dock, está disponible en castellano y tiene fecha de publicación de marzo de 2026.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anzu y el reino de la oscuridad, de Mai K. Nguyen, permite comparar Plantasia con otra propuesta de ficción gráfica vinculada a escenarios fantásticos. El título de Mai K. Nguyen identifica un reino asociado a la oscuridad, mientras Vincent Dock presenta un mundo denominado Plantasia, dentro de una obra clasificada como fantasía y aventuras.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410264137"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a7b6f663a850df3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3e9315a003b3c076",
+  "origen": "copilot-web"
 }

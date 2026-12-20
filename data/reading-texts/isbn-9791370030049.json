@@ -1,27 +1,39 @@
 {
   "id": "isbn-9791370030049",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales y estudiantes que necesitan fundamentos del diagnóstico en radiología en un manual de 1025 páginas. No encaja con quien busca una introducción breve ni con público infantil o juvenil.",
+      "texto": "Lee A. Grant MB ChB BA(Oxon) MRCS FRCR y Nyree Griffin MB ChB (Hons) MD MRCS FRCR firman Grainger y Allison. Fundamentos del diagnóstico en radiología. Quien busca fundamentos de diagnóstico radiológico, no un manual general de medicina, tiene aquí ese objeto.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 1025 páginas quedan en un volumen de consulta para mesa de estudio. En Kindle se lleva el manual entero en el móvil o en un lector, sin cargar el ejemplar impreso.",
+      "texto": "1025 páginas en tapa dura de Elsevier dan el tamaño de Grainger y Allison. Fundamentos del diagnóstico en radiología. La alternativa citada es Kindle, frente a ese volumen impreso de más de mil páginas.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diagnóstico por Imagen Aplicado a la Fisioterapia: Fundamentos, Marco Legal y Razonamiento Clínico Interdisciplinar. también habla de diagnóstico por imagen, pero aplicado a la fisioterapia. Grainger y Allison. Fundamentos del diagnóstico en radiología se centra en radiología.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387932824"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a39d42a8800072e2",
+  "fuente_hash": "373266be23a0e064",
   "origen": "meta-web"
 }

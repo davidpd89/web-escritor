@@ -1,29 +1,41 @@
 {
   "id": "isbn-9791387913137",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miguel Checa Martínez trata instituciones de estate planning y derecho internacional privado patrimonial en 302 páginas. Fuera quedan lectores sin interés patrimonial o que busquen divulgación general.",
+      "texto": "Estate planning y Derecho internacional privado patrimonial son las dos materias que une Miguel Checa Martínez. El título las presenta como instituciones dentro de la colección Varios.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Instituciones de estate planning y Derecho internacional privado patrimonial (Varios), de Miguel Checa Martínez, viene en tapa dura con 302 páginas. Esa encuadernación aguanta consulta frecuente en despacho y estantería; quien busque tapa blanda para transportar o pantalla para buscar términos no la encuentra entre los formatos disponibles.",
+      "texto": "Marcial Pons Ediciones Jurídicas y Sociales edita en tapa dura las 302 páginas de Miguel Checa Martínez. El libro trata estate planning y Derecho internacional privado patrimonial, en castellano. No hay tapa blanda ni Kindle entre los formatos recogidos.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La armonización del Derecho privado europeo, en especial del Derecho de familia (Monografías Jurídicas) también trata Derecho privado. Instituciones de estate planning y Derecho internacional privado patrimonial (Varios) se diferencia por el estate planning y el componente internacional patrimonial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387913373"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "999b90e91c02ef8c",
+  "fuente_hash": "9c7339f69e5e3d54",
   "origen": "meta-web"
 }

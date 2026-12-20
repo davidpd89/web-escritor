@@ -4,21 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de poesía que aceptan un libro de 119 páginas centrado, según el título, en alguien que dijo que volvía. No encaja con quien busca una novela con trama continuada.",
+      "texto": "Cristino Alberto Gómez Luciano titula su libro Dijiste que volvías, en segunda persona y con un regreso anunciado ya en portada. Son 119 páginas publicadas por Lulu.com el 2024-08-18. Esa brevedad y el tono directo del título lo concretan como volumen corto en castellano, sin serie indicada.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dijiste que volvías solo consta en tapa blanda de Lulu.com, con 119 páginas. Ese formato facilita abrirlo por cualquier punto, releer un poema suelto y marcar páginas con pestañas. Para llevarlo a diario es ligero; para leer en el móvil, en cambio, no hay opción digital.",
+      "texto": "Lulu.com lo edita en tapa blanda y en castellano, con fecha 2024-08-18. Las 119 páginas de Dijiste que volvías, de Cristino Alberto Gómez Luciano, no tienen alternativa en Kindle. Tampoco consta audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando dejó de llover, de Yago Gómez Duro, formula su título con un cuando temporal, como el dijiste de Cristino Alberto Gómez Luciano. Cuando habla mi corazón, de Ricardo Arroyo Alberto, pone el corazón como sujeto que habla.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388007248",
+        "isbn-9791387999254"
       ]
     }
   ],

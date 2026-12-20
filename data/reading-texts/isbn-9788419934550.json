@@ -1,29 +1,45 @@
 {
   "id": "isbn-9788419934550",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que necesitan una base de Ordenación territorial en clave de Medio Ambiente, como indica el subtítulo de la 4a. Edición. No encaja con quien busca una lectura divulgativa breve, porque son 312 páginas de enfoque técnico de Domingo Gomez Orea.",
+      "texto": "Domingo Gomez Orea firma Ordenación territorial en su 4a. Edición, dentro de Medio Ambiente. Es un texto de 312 páginas sobre ordenación territorial, actualizado hasta esa cuarta edición que indica el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Ediciones Mundi-prensa en castellano. Esas 312 páginas en tapa blanda aguantan el uso con planos y notas al margen mejor que una lectura rápida en pantalla.",
+      "texto": "9788419934550 identifica la 4a. Edición de Ordenación territorial (Medio Ambiente), fechada el 2026-10-13. Ediciones Mundi-prensa la publica en tapa blanda, con 312 páginas y sin versión en Kindle ni audiolibro. Domingo Gomez Orea queda en ese ejemplar impreso en castellano.",
       "evidencias": [
+        "isbn13",
+        "titulo",
+        "fecha_publicacion",
+        "editorial",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bioagroquímicos para una agricultura sostenible, de Simón Navarro García, Ginés Navarro García, Gabriel Pérez Lucas, se centra en insumos para una agricultura sostenible. Domingo Gomez Orea, en cambio, trata la ordenación territorial dentro de Medio Ambiente.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419934543"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7843389eeadbdc4",
+  "fuente_hash": "a5d9c4fa982b6be9",
   "origen": "meta-web"
 }

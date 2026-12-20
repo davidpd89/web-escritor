@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan historias románticas narradas mediante viñetas en lugar de novelas en prosa. El título lo identifica como el n.º 10, una numeración relevante para quienes prefieren comenzar las colecciones por sus primeras entregas.",
+      "texto": "El décimo tomo de TOMOMI, Tan frio como el azul y tan agresivo como el rojo 10, encaja con lectores habituales del manga romántico que siguen una numeración avanzada. Sus 162 páginas asumen el contexto previo de la serie en lugar de presentar a los personajes desde cero. Quien se acerque por primera vez a la obra encontrará un punto de entrada tardío.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda utiliza el formato Bunko y contiene 162 páginas en castellano. Su presentación compacta facilita el transporte y permite incorporar el volumen a una colección física sin ocupar el espacio de una edición de gran formato.",
+      "texto": "Panini Comics publica Tan frio como el azul y tan agresivo como el rojo 10 en tapa blanda (bunko), con 162 páginas en castellano y fecha de edición del 26 de noviembre de 2026. El catálogo no recoge alternativa en tapa dura ni edición electrónica o de audio. Quien busque el décimo tomo de TOMOMI en el catálogo solo cuenta con este ejemplar impreso de tamaño compacto.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "sinopsis_editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a El chico que me gusta no es un chico 04, de Sumiko Arai, la obra de TOMOMI comparte el cruce entre romance y cómic, aunque se presenta en un décimo volumen de formato bunko. Con Fumando juntos detras del super 09, de JINUSHI, coincide en la serialización numérica corta, pero mantiene su propio contraste cromático y de tono.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370582319",
+        "isbn-9791370581633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "19fd7ffa2dd2ba56",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

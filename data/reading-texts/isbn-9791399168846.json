@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ilusión y el eco se dirige a lectores interesados en el arte y el diseño desde la perspectiva del ensayo. Su orientación temática lo distingue de las obras de ficción y de las lecturas destinadas principalmente al entretenimiento narrativo.",
+      "texto": "La ilusión y el eco, firmado por Ricardo Martínez Llorca, corresponde a un ensayo vinculado al ámbito artístico dentro del catálogo. Su planteamiento se apoya en la edición publicada por Villa de Indianos sin detallar un programa práctico ni un caso clínico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Villa de Indianos contiene 294 páginas en castellano. Su encuadernación flexible permite alternar la lectura en casa con el transporte del volumen y realizar anotaciones directamente sobre el texto.",
+      "texto": "Con 294 páginas, La ilusión y el eco aparece únicamente en Tapa blanda bajo el sello Villa de Indianos. La ficha registra esta edición en castellano con fecha de publicación 2026-11-19.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Una belleza innata: El mapa mental de Hassan Fathy (ARTE), La ilusión y el eco no circunscribe su ficha a la figura de un arquitecto concreto. A diferencia de Música y electricidad. Conexiones y cortacircuitos en la era virtual del acelerador de partículas. (ENSAYO), su título no anuncia un cruce temático con la física de partículas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416995981",
+        "isbn-9781387634804"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f61b23fad911b69a",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

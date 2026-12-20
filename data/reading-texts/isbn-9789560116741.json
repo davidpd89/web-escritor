@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere poesía en piezas contadas, 100 poemas para matar el tiempo, de Manuel Vivanco, en 114 páginas. No encaja con quien busca narrativa o ensayo, porque la edición se incluye en poesía.",
+      "texto": "100 poemas para matar el tiempo anuncia cien poemas en el título y los reúne en 114 páginas de Poesía. Manuel Vivanco es el autor y RIL Editores publica el libro en castellano el 2025-01-05. Su ISBN es 9789560116741.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, está en Tapa blanda de RIL Editores con 114 páginas. Su extensión se presta a llevarlo en el bolso, abrirlo por cualquier poema en esperas cortas y marcar favoritos con dobleces o pestañas; para regalo, el ejemplar físico deja ver de inmediato el número de poemas del título.",
+      "texto": "RIL Editores presenta 100 poemas para matar el tiempo en tapa blanda, con 114 páginas y fecha 2025-01-05. Manuel Vivanco firma esta edición en castellano, identificada con el ISBN 9789560116741. No hay tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion",
+        "autores",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poemas de amor para Álvaro de Gilda Espinoza Valenzuela centra los poemas en el amor y en Álvaro, frente a los 100 poemas para matar el tiempo. Al irse la luz (POESIA) de José Manuel García Gil comparte poesía y cambia título y autor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789560115768",
+        "isbn-9788412885439"
       ]
     }
   ],

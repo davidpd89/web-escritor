@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La obra de Lao She encaja con lectores de ciencia ficción interesados en propuestas que también admiten una lectura literaria y ensayística. Su planteamiento se distancia de las preferencias de quienes buscan exclusivamente ficción realista o textos de divulgación científica.",
+      "texto": "Lao She firma Crónica de la Ciudad de los Gatos: 1 (Yinghuo), donde el título lo identifica como el n.º 1 dentro de la serie Yinghuo. Encaja con lectores de 272 páginas dispuestos a moverse entre la ciencia ficción y el cruce de ensayo, narrativa contemporánea y relatos que anota la editorial.",
       "evidencias": [
+        "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 272 páginas en castellano y permite repartir la lectura entre varias sesiones. Su cubierta flexible facilita el transporte del volumen y su manejo durante los desplazamientos cotidianos.",
+      "texto": "Arterias de Seda Editorial S.l. edita Crónica de la Ciudad de los Gatos: 1 (Yinghuo) únicamente en tapa blanda. Son 272 páginas en castellano publicadas el 11 de noviembre de 2026, sin alternativa en Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "sinopsis_editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Andrillo: 33 (Disovery) coincide con Crónica de la Ciudad de los Gatos: 1 (Yinghuo) en el formato seriado numerado, aunque el título de Lao She abre la entrega 1 y el otro lleva el 33. Además, Agente del tiempo propone otra entrada especulativa sin la carga de crónica urbana felina del catálogo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412931457",
+        "isbn-9788412987034"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "10fc3fb58179cbbe",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,34 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para pequeños lectores que disfrutan observando ilustraciones, levantando ventanas y escuchando versos rimados. Favorece la lectura compartida con adultos y responde menos a los intereses de quienes buscan una narración extensa con capítulos.",
+      "texto": "Rachel Piercey sigue a oso y sus amigos durante un año completo en el bosque, estación a estación. Los poemas rimados para leer en voz alta y las ventanas para levantar marcan una lectura compartida y manipulativa.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Lectio Ediciones presenta Un año paseando por el bosque como todo cartoné ilustrado por Freya Hartas. En solo 16 páginas concentra más de 60 ventanas para levantar, con fecha editorial 2026-10-28.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa dura cartoné es el único formato de Rachel Piercey y Freya Hartas, sin versión digital entre los disponibles. Sus 16 páginas alojan más de 60 ventanas, así que el objeto físico es parte del juego de levantar solapas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "autores",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "La edición de Lectio Ediciones reúne 16 páginas de cartoné con más de 60 ventanas manipulables. Combina las ilustraciones de Freya Hartas con poemas rimados que permiten explorar los cambios estacionales del bosque mediante la lectura en voz alta.",
+      "modulo": "lecturas_afines",
+      "texto": "Estrellita, ¿dónde estás?, de Alberta Torres, también reúne a amigos del bosque, allí esperando la estrellita de Navidad. Un año paseando por el bosque recorre en cambio un año entero y sus estaciones con poemas.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura conserva el componente manipulable de sus 16 páginas, concebidas para levantar ventanas mientras se escuchan los poemas. La construcción en cartoné aporta resistencia durante las sesiones de lectura compartida y las exploraciones repetidas de las ilustraciones.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370344153"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b21c840521599ccd",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

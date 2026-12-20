@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Antonio Fernández Lera y busca poesía breve en castellano. 223 esquinas: 16 (La garza roja) son 124 páginas editadas por Aflera dentro de Poesía. No encaja con quien busca narrativa o ensayo.",
+      "texto": "Centrado en la forma poética breve, 223 esquinas: 16 (La garza roja) de Antonio Fernández Lera reúne 124 páginas adscritas a poesía. El título lo identifica como el n.º 16 dentro de La garza roja. Aporta una entrega contenida para quienes siguen la numeración de esa serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 124 páginas. Ese formato de 223 esquinas: 16 (La garza roja) pesa poco, se lleva en el bolso y se subraya fácil para releer poemas.",
+      "texto": "Publicada en tapa blanda por Aflera, la edición de Antonio Fernández Lera consta de 124 páginas en castellano. Su registro de publicación corresponde al 2026-11-03. No figuran otras encuadernaciones ni formatos digitales en la ficha.",
+      "evidencias": [
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a La noche a solas: 17 (La garza roja), de Alfredo Buxán, comparte la pertenencia a la numeración de La garza roja, aunque ocupa el puesto anterior (16 frente a 17). Frente a Antologia Poetica-Machado, de Antonio Machado, se trata de una entrega seriada contemporánea de Antonio Fernández Lera y no de una antología clásica.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412988840",
+        "isbn-9788476401552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c5bdcfb052aafcae",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

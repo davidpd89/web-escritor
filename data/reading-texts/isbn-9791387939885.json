@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cargado de mí: 167, de Ignacio Arellano, encaja con quien busca poesía en castellano y prefiere un volumen breve. Sus 76 páginas permiten abordar la lectura por partes. No responde a quien busca una novela con una trama narrativa continuada.",
+      "texto": "Cargado de mí: 167, de Ignacio Arellano, se clasifica en poesía y salió con Editorial Renacimiento el 18 de mayo de 2026. Sus 76 páginas lo dejan como poemario breve, numerado con 167 en el título. Quien elige poesía por extensión corta encuentra aquí esa medida concreta.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 76 páginas de Cargado de mí: 167 se publican en tapa blanda, bajo el sello de Editorial Renacimiento. Es una edición física de extensión reducida, que puede transportarse sin el volumen de un libro largo. El formato permite consultar y releer sus páginas en papel.",
+      "texto": "Editorial Renacimiento publicó Cargado de mí: 167 el 18 de mayo de 2026 en castellano. Ignacio Arellano suma 76 páginas en tapa blanda como único formato registrado, sin Kindle ni audiolibro. El poemario numerado se lee así solo en ejemplar impreso.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "sinopsis_editorial",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo más frágil: 238 (Otros títulos), de Teresa Garbí, también lleva número en el título. Cargado de mí: 167, de Ignacio Arellano, se formula desde el yo cargado, frente a lo frágil de Teresa Garbí.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387939656"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2e19d74f21bff0ca",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

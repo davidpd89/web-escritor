@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788409929153",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Religión y espiritualidad en un volumen breve de 126 páginas con preguntas humanas y respuestas canalizadas de guías y ángeles. No encaja con quien espera una novela o un manual técnico, porque Cuando el alma pregunta: Preguntas humanas y respuestas canalizadas de guías y ángeles de Sonsoles de Juan Huelves se incluye en autoayuda.",
+      "texto": "Sonsoles de Juan Huelves estructura Cuando el alma pregunta: Preguntas humanas y respuestas canalizadas de guías y ángeles en 126 páginas dedicadas a consultas espirituales. Resulta más afín a quien busca un formato de pregunta y respuesta que a un tratado doctrinal sistemático.",
       "evidencias": [
         "titulo",
         "autores",
@@ -15,18 +15,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Cuando el alma pregunta de Sonsoles de Juan Huelves mantiene sus 126 páginas en un formato cómodo para lectura pausada y subrayado. En Kindle, el mismo texto se lleva entero en el móvil y permite búsquedas internas, con la misma edición de Sonsoles de Juan Huelves.",
+      "texto": "Kindle acompaña a Tapa blanda para Cuando el alma pregunta: Preguntas humanas y respuestas canalizadas de guías y ángeles, editado por Sonsoles de Juan Huelves. La edición impresa registrada suma 126 páginas en castellano desde el 2026-11-11.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La liberación de la sabiduría: El momento de las preguntas. (Advaita), de Michael A. Singer coincide con Cuando el alma pregunta: Preguntas humanas y respuestas canalizadas de guías y ángeles en el eje de las preguntas espirituales. ÁNGELES Y ARCÁNGELES: Una guía para practicantes de magia: 4 (Fnord), de Damien Wayne Echols toma un rumbo ritual y numerado distinto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411082570",
+        "isbn-9788412837223"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4af83332f80f235",
-  "origen": "meta-web"
+  "fuente_hash": "f5510c5c6d43a18f",
+  "origen": "gemini-web"
 }

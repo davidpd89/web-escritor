@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieran seguir a María Moreno mientras reaprende a moverse tras perder movilidad en la mitad derecha del cuerpo. No encaja con quien espere consejos clínicos ni una recuperación contada como progreso lineal.",
+      "texto": "La merma se dirige a lectores adultos interesados en la escritura autobiográfica que examina la enfermedad desde la experiencia de quien la padece. María Moreno relata las consecuencias de un ACV sobre su movilidad y su autonomía, pero también sobre su relación con el lenguaje: la necesidad de escribir con la mano izquierda modifica el estilo literario que había desarrollado.",
       "evidencias": [
+        "titulo",
         "autores",
         "edad_recomendada",
         "sinopsis_editorial"
@@ -13,23 +14,47 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Pone el foco en hospitales, cuidados intensivos y sesiones de rehabilitación durante la pandemia. También examina desear, mirar pantallas, valorar una prótesis con forma de garfio y adaptarse a escribir usando la mano izquierda.",
+      "texto": "La rehabilitación después de un ACV permite a María Moreno examinar la relación entre cuerpo, autonomía y lenguaje. La merma incorpora escenas de la UCI, una clínica durante el covid y sesiones de fisioterapia, junto con cuestiones como la representación de la discapacidad en TikTok y la transformación de su estilo al aprender a escribir con la izquierda.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda con solapas, las 160 páginas quedan en un volumen breve para leer y anotar. En Kindle, ese mismo texto se lleva en el móvil y permite ajustar la lectura en pantalla.",
+      "texto": "La merma se publica en tapa blanda con solapas y también en Kindle. Random House edita la versión impresa de María Moreno en castellano, con 160 páginas y el ISBN 9788439746621; Kindle ofrece la alternativa digital de este relato autobiográfico.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
+        "idioma",
+        "isbn13",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La merma / The Decline, de María Moreno, permite comparar dos presentaciones editoriales vinculadas a la misma autora y a una extensión de 160 páginas. La merma aparece en Random House con tapa blanda y solapas, mientras que el título La merma / The Decline incorpora una denominación bilingüe; ambas fichas se relacionan con las memorias y el ensayo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073878180"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3fd068527e92c723",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

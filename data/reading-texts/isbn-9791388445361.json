@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dragut. Turgut Reis, de Antonio García Municio, combina el interés por la novela histórica con el de las aventuras. Sus 118 páginas lo sitúan entre las lecturas breves, frente a las novelas históricas de gran extensión. No encaja tanto con quien prefiera conflictos contemporáneos alejados de la ambientación histórica.",
+      "texto": "Antonio García Municio titula su novela Dragut. Turgut Reis y la sitúa entre novela histórica y aventuras. Son 118 páginas en castellano, una extensión corta para una novela histórica centrada en Dragut. Exlibric la publica con fecha editorial 2026-09-21.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 118 páginas y encuadernación en tapa blanda, Dragut. Turgut Reis ofrece un volumen físico relativamente corto y fácil de transportar. La edición de Exlibric permite abordar la lectura sin cargar con un libro voluminoso. Es una elección práctica para quienes prefieren el papel en desplazamientos o lecturas breves.",
+      "texto": "118 páginas en tapa blanda forman la edición de Exlibric de Dragut. Turgut Reis. El texto está en castellano y la fecha editorial es 2026-09-21. Tapa blanda es el formato recogido para este volumen de Antonio García Municio.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desterrados de castilla: Aventura, traición y venganza en las Indias, de Antonio Ortega Castro, anuncia traición y venganza en las Indias, frente al eje Dragut de Antonio García Municio. El botín, de Tania James, ofrece otro título breve de aventuras sin ese referente histórico en el nombre.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410907478",
+        "isbn-9788410340268"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "953eba726180988b",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

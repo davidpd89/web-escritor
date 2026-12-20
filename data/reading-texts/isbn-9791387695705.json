@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de primeras lecturas que buscan fantasía y aventuras con unicornios, de la mano de Mara Lobo. Con 128 páginas en edición de Ediciones B, pide gusto por series como la que indica el título Iris y Luna en Magic Land 2 - El secreto del unicornio de las nieves: ¡Un libro con purpurina en la cubierta! (Primeras lecturas); quien evite la magia infantil y la cubierta con purpurina encontrará poco aquí.",
+      "texto": "Primeras lecturas con Iris y Luna en Magic Land sitúa esta entrega en el terreno infantil de fantasía y aventuras. El título lo identifica como el n.º 2 y anuncia el secreto del unicornio de las nieves, con Mara Lobo como autora.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 128 páginas resisten el uso diario y luce la purpurina de la cubierta en la estantería; en Kindle se lleva completo en el móvil para leer fuera de casa. El título lo identifica como el n.º 2.",
+      "texto": "128 páginas componen el volumen de Ediciones B, con purpurina en la cubierta según el título. Hay tapa dura y también Kindle para Iris y Luna en Magic Land 2 - El secreto del unicornio de las nieves: ¡Un libro con purpurina en la cubierta! (Primeras lecturas).",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Iris y Luna: cuidadoras de cachorritos mágicos 1 - ¡Un cole lleno de magia!: ¡Un libro con purpurina en la cubierta! (Primeras lecturas) comparte protagonistas, purpurina y Primeras lecturas, pero lo firma Aurora Quirón. Aquí Mara Lobo lleva a Iris y Luna a Magic Land y al unicornio de las nieves, mientras aquel título sitúa la magia en un cole.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387695057",
+        "isbn-9788410269194",
+        "isbn-9788410269149",
+        "isbn-9791387695453",
+        "isbn-9791387695644"
       ]
     }
   ],

@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la dimensión medicinal y artística de la perfumería. Su planteamiento temático se aleja de los libros de bienestar centrados exclusivamente en la alimentación, el ejercicio físico o la gestión de las emociones.",
+      "texto": "Perfumes Medicinales. Arte y Misterio anuncia un cruce entre perfume y uso medicinal. Manuela Plasencia Cano lo dirige a quien busca ese tema concreto, entre arte y misterio, según el propio título.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 254 páginas en castellano. La cubierta flexible permite transportar el volumen con mayor comodidad y alternar sesiones de lectura continuada con consultas puntuales sobre perfumería medicinal.",
+      "texto": "Manuela Plasencia Cano firma Perfumes Medicinales. Arte y Misterio en una edición de Grupo Editorial Círculo Rojo de 254 páginas en tapa blanda. No aparece otra presentación entre los formatos disponibles. La fecha que consta es 2026-10-16, con idioma es.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inteligencia natural / Natural Intelligence: Lo que nadie te ha dicho sobre como reducir tu exposicion a los quimicos toxicos trata la exposición a químicos tóxicos, un ángulo distinto del perfume medicinal. Equilibra tu cortisol / The Cortisol Reset Plan se centra en el cortisol.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073868785",
+        "isbn-9786073852968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9b42bdabed9d24d5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

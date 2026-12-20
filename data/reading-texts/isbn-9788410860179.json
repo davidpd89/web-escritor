@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "David Nel·lo Colom escribe Palomín como aventura infantil de 72 páginas en tapa blanda. Encaja con quien quiere un relato breve de aventuras para leer en pocas sesiones. No encaja con quien busque álbum ilustrado muy corto ni novela infantil larga por capítulos.",
+      "texto": "David Nel·lo Colom firma Palomín, incluido en aventuras e infantil por Editorial Casals. Las 72 páginas marcan una aventura breve frente a una novela juvenil extensa. El título se reduce al nombre Palomín, sin subtítulo que añada otro escenario.",
       "evidencias": [
         "autores",
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Casals edita Palomín en tapa blanda con 72 páginas. Esa ligereza lo hace apto para mochila, lectura autónoma y préstamo entre compañeros. A cambio, la cubierta flexible se marca antes que una rígida si se usa a diario.",
+      "texto": "Palomín suma 72 páginas en tapa blanda de Editorial Casals. No constan Kindle ni audiolibro entre los formatos disponibles. La edición en castellano consta con fecha editorial del 16 de febrero de 2026.",
       "evidencias": [
-        "editorial",
         "titulo",
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Isla, de Mariana Ruiz Johnson y Lui Mort, comparte el espacio infantil del catálogo. Palomín se distingue por llevar un solo nombre propio como título y la firma de David Nel·lo Colom.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399026566"
       ]
     }
   ],

@@ -1,32 +1,45 @@
 {
   "id": "isbn-9788467083989",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de política y actualidad interesados en la concordia, en un libro de 192 páginas de Adolfo Suárez Illana. Quien busque ficción o un análisis técnico extenso encontrará una obra breve y temática.",
+      "texto": "La posibilidad de alcanzar la concordia constituye el asunto de La concordia es posible, de Adolfo Suárez Illana. La obra pertenece al ensayo político y se vincula con el poder y la política, por lo que plantea una reflexión sobre la convivencia desde ese ámbito.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La concordia es posible, de Adolfo Suárez Illana, en tapa dura de Editorial Espasa, es un volumen de 192 páginas de política y actualidad que se conserva bien y se presta a regalo. El Kindle permite leerlo en el móvil en pausas cortas y buscar una frase sin hojear. Quien subraye o lo deje en la estantería sacará más partido a la tapa dura.",
+      "texto": "La concordia es posible cuenta con tapa dura y Kindle. El volumen impreso de Editorial Espasa tiene 192 páginas en castellano y corresponde al ISBN 9788467083989; Kindle permite acceder al mismo título en formato de lectura digital.",
       "evidencias": [
         "titulo",
-        "autores",
+        "formatos_disponibles",
         "editorial",
-        "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hacer mundo (¿Es posible?), de Carlos Corrochano, comparte con La concordia es posible el planteamiento de una posibilidad colectiva como cuestión central. Carlos Corrochano formula esa posibilidad alrededor de hacer mundo, mientras que Adolfo Suárez Illana la concreta en la concordia dentro del ámbito del ensayo político.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788483813072"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42779dfebba9366a",
-  "origen": "meta-web"
+  "fuente_hash": "2dc7661f866e3890",
+  "origen": "copilot-web"
 }

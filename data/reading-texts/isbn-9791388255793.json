@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Algún día pintaré flores, de Cristina Gómez Ruiz, encaja con lectores de poesía que buscan un libro corto de 86 páginas en tapa blanda. No encaja con quien busca narrativa o ensayo extenso.",
+      "texto": "Cristina Gómez Ruiz escribe Algún día pintaré flores, un libro de poesía de 86 páginas publicado por Exlibric. El título habla en futuro, pintaré, y deja las flores como acción pendiente, no como escena ya realizada. Su brevedad lo diferencia de poemarios más extensos de la misma editorial.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Algún día pintaré flores suma 86 páginas que caben en cualquier bolso y aguantan la lectura en papel. Al figurar solo ese formato, es la opción para lectura pausada y regalo.",
+      "texto": "Exlibric pone a la venta Algún día pintaré flores, de Cristina Gómez Ruiz, en tapa blanda y en castellano. La edición tiene 86 páginas y fecha de publicación 2026-09-07. No consta Kindle ni audiolibro para este poemario.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología de Flores Marchitas: 20 (Vorágine), de Mariano Lozano-P., presenta flores marchitas en una antología, frente a las flores por pintar de Cristina Gómez Ruiz. Cuando dejó de llover, de Yago Gómez Duro, cambia la pintura por la lluvia del título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399232486",
+        "isbn-9791388007248"
       ]
     }
   ],

@@ -1,39 +1,42 @@
 {
   "id": "isbn-9791388038914",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que prefieren participar resolviendo casos de lógica, mapas y reconstrucciones en vez de seguir una novela. No encaja con quien busque una trama continua sin dibujar, observar ni deducir en cada expediente.",
+      "texto": "Resolver casos fragmentados mediante deducción, mapas y dibujo sitúa a Vortibooks: Expediente Nexus en el terreno del librojuego participativo. David Velasco plantea una agencia llamada NEXUS donde el lector recompone estructuras ocultas en lugar de seguir una trama lineal.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, adecuada para escribir, dibujar y volver sobre las páginas de sus 240 páginas. Es el formato útil para resolver los expedientes sobre una mesa o compartirlos en papel.",
+      "texto": "La tirada de 240 páginas en tapa blanda de Vergara es la única presentación registrada para Vortibooks: Expediente Nexus. Su diseño interactivo de observar y reconstruir depende del espacio físico de las páginas en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La referencia cercana es Vortibooks: Expediente Pesadilla, también de David Velasco y dentro de los librojuegos. Este volumen se centra en NEXUS, con mapas imposibles y jardines que han perdido su diseño original.",
+      "texto": "Junto a Vortibooks: Expediente Pesadilla, de David Velasco comparte mecánica de librojuego y autoría, pero cambia los expedientes de reconstrucción de NEXUS por enigmas oníricos. En contraste con 80 crímenes imposibles de resolver (FUERA DE ESCENA), de Gareth Moore, Laura Jayne Ayres, aquí pesa más recomponer planos y conexiones visuales que resolver asesinatos.",
       "evidencias": [
-        "afines_catalogo",
         "autores",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388038921"
+        "isbn-9791388038921",
+        "isbn-9791388015816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eff9e41384dc7d62",
-  "origen": "meta-web"
+  "fuente_hash": "08565b290d1feb4a",
+  "origen": "gemini-web"
 }

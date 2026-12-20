@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ciencia ficción en viñetas y 208 páginas marcan la propuesta de Eric Zawadzki, Óscar Palmer y Deniz Camp. Quien no lea cómic o busque una novela solo en texto tendrá que cambiar de formato mental antes de empezar.",
+      "texto": "Eric Zawadzki, Óscar Palmer y Deniz Camp firman Sucesos críticos variados. Vol. 1 (Sillón Orejero), con tres autores acreditados. El título lo identifica como el n.º 1, y sus 208 páginas lo presentan como un volumen extenso de sucesos variados.",
       "evidencias": [
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor un volumen ilustrado de 208 páginas pensado para hojear y releer. Esa misma encuadernación lo hace menos ligero para llevarlo a diario que una edición flexible.",
+      "texto": "Astiberri Ediciones publica Sucesos críticos variados. Vol. 1 (Sillón Orejero), de Eric Zawadzki, Óscar Palmer y Deniz Camp, con 208 páginas en tapa dura en castellano. Tapa dura es el único formato disponible para este Vol. 1, así que la lectura queda ligada al volumen impreso.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sucesos críticos variados. Vol. 2 (Sillón Orejero) continúa la antología con el tiempo en crisis. Sucesos críticos variados. Vol. 1 (Sillón Orejero) abre esa secuencia antes del volumen siguiente.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387927547"
       ]
     }
   ],

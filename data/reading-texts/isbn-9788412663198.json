@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "encaja con lectores juveniles y adultos de novela gráfica y memoria, en la obra de Roger Escriche y Guillem Escriche titulada La última victoria (Memoria grafica). sus 128 páginas permiten leerla en una o dos sesiones y comentarla después. no encaja con quien busca una novela solo en texto, una historia sin memoria histórica o una lectura infantil.",
+      "texto": "Roger Escriche y Guillem Escriche firman La última victoria (Memoria grafica) en 128 páginas. La colección Memoria grafica sitúa el volumen en ese marco editorial concreto.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "solo consta en tapa dura, en la edición de Desfiladero Ediciones, con 128 páginas. la cubierta rígida protege un volumen ilustrado breve si se quiere conservar o prestar sin que se deteriore la cubierta. para leerlo fuera de casa hay que llevar el ejemplar físico, porque no consta otra opción entre los formatos disponibles.",
+      "texto": "128 páginas en tapa dura forman La última victoria (Memoria grafica), de Roger Escriche y Guillem Escriche. Desfiladero Ediciones lo publica en castellano como único formato recogido. La fecha indicada es 2024-11-07.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Insurrección (MEMORIA GRAFICA), de Jordi Peidro, comparte colección con La última victoria (Memoria grafica). Una se nombra desde una insurrección y la otra desde una última victoria.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412835694"
       ]
     }
   ],

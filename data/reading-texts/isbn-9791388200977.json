@@ -1,49 +1,49 @@
 {
   "id": "isbn-9791388200977",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a quien ya tiene otros tomos de Obra musical flor de espino: Vol. VI + los crooners VI de Flor de Espino y quiere mantener la serie de Arte y diseño ordenada. No cuadra con quien busca un libro fuera de la secuencia de crooners.",
+      "texto": "El volumen VI de la obra musical de Flor de Espino se identifica mediante el título Obra musical flor de espino: Vol. VI + los crooners VI. Su numeración y la mención de los crooners permiten situarlo dentro del conjunto de entregas musicales de la autora, sin atribuirle una posición narrativa que el título no establece.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Obra musical flor de espino: Vol. VI + los crooners VI de Flor de Espino solo aparece en Tapa blanda en esta edición. Con 109 páginas y texto en castellano, es un tomo de consulta breve que se guarda sin ocupar mucho junto a los demás de Arte y diseño.",
+      "texto": "El Séptimo Cielo edita Obra musical flor de espino: Vol. VI + los crooners VI en tapa blanda, con 109 páginas. Esta publicación de Flor de Espino está escrita en castellano y corresponde al ISBN 9791388200977, con fecha editorial 2026-10-01.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "autores",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
+        "autores",
         "idioma",
-        "categorias",
-        "formato_edicion"
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Obra musical flor de espino: Vol. I + los crooners I comparte autoría de Flor de Espino y la inclusión en Arte y diseño con el mismo foco en crooners. Se diferencia por ser el sexto volumen de la línea y por sus 109 páginas, que lo hacen más extenso que el arranque de la colección.",
+      "texto": "Obra musical flor de espino: Vol. IV + los crooners IV comparte con Obra musical flor de espino: Vol. VI + los crooners VI la autoría de Flor de Espino y su pertenencia a una obra musical numerada. El primero se identifica como volumen IV y el segundo como volumen VI, una diferencia de posición dentro de la serie que no implica por sí misma continuidad argumental.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388200922",
         "isbn-9791388200939",
         "isbn-9791388200946",
-        "isbn-9791388200953"
+        "isbn-9791388200953",
+        "isbn-9791388476334"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5118af5c3833082b",
-  "origen": "meta-web"
+  "fuente_hash": "d0a45f60a6b322b8",
+  "origen": "copilot-web"
 }

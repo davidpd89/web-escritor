@@ -4,24 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere acercarse a la revolución de 1848 a través de Alphonse De Lamartine. El título lo identifica con el número 5 y suma 228 páginas; quien busque el comienzo de una serie o una novela no encontrará eso aquí.",
+      "texto": "1848 marca Historia De La Revolucion De 1848, 5..., de Alphonse De Lamartine. Quien estudia esa revolución concreta tiene aquí un volumen identificado además con el 5 en el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Legare Street Press, en castellano, para las 228 páginas de Historia De La Revolucion De 1848, 5... de Alphonse De Lamartine. Ese grosor permite leerlo por sesiones y llevarlo en una bolsa sin cargar un tomo pesado. Al mostrar el título el número 5, conviene guardarlo junto a los demás volúmenes si se sigue la serie y se quiere localizar rápido cada parte.",
+      "texto": "228 páginas suma este tomo en tapa blanda de Legare Street Press. Figura solo en ese formato y en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
         "numero_paginas",
-        "titulo",
-        "autores"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Revolución Y Bombardeo De Barcelona En 1842... se centra en Barcelona y en 1842, con bombardeo incluido. Historia De La Revolucion De 1848, 5... se ocupa de la revolución de 1848.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021296559"
       ]
     }
   ],

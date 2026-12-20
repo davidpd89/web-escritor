@@ -4,25 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de la ciencia contada a través de historias y curiosidades, en lecturas de 224 páginas. Quien busque un manual técnico o un tratado sistemático encontrará aquí un enfoque divulgativo, no académico.",
+      "texto": "Carly Anne York plantea Historias de la curiosidad cientifica como un recorrido por episodios vinculados a la ciencia. Sus 224 páginas se sitúan entre la divulgación y las biografías y memorias según la clasificación editorial.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial Pinolia, con 224 páginas en castellano, se presta a leer con calma y a volver atrás para releer una historia concreta. En Kindle, ese mismo texto de Carly Anne York se lleva entero en el móvil, sin cargar con el volumen, y permite retomar la lectura en ratos cortos. Quien lea en casa y subraye preferirá el papel; quien lea en transporte o de viaje aprovechará más la versión digital.",
+      "texto": "Pinolia ofrece Historias de la curiosidad cientifica en tapa blanda y en Kindle. La edición impresa de Carly Anne York suma 224 páginas, mientras que el Kindle es la alternativa digital de los dos formatos citados.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Marie Curie. Ciencia y vida (Biografías), de Eugenio Manuel Fernández Aguilar, concentra el relato en una científica, frente a las historias plurales que anuncia Carly Anne York. Alessandro Volta (1745-1827): El triunfo de la electricidad (Divulgación Científica), de Antonio Moreno, también une ciencia y trayectoria personal, pero limitada a Alessandro Volta.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387941017",
+        "isbn-9788418965272"
       ]
     }
   ],

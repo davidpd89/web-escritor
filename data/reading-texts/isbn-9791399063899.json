@@ -4,20 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que prefieren novelas actuales en castellano y de extensión contenida. Quien busque un ensayo o un libro de consulta no encontrará aquí ese planteamiento.",
+      "texto": "Julia Gebhard titula Amarga una obra de 212 páginas publicada por Milmadres el 1 de mayo de 2026. Ese único adjetivo, sin subtítulo que lo explique, concentra la presentación en castellano. Frente a títulos que nombran madres o lugares, Amarga deja la expectativa en el tono que sugiere la palabra.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "idioma",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, cómodo para leer en casa o llevar en el bolso. Sus 212 páginas hacen que sea un volumen ligero para una lectura seguida.",
+      "texto": "Milmadres deja Amarga, de Julia Gebhard, en 212 páginas en tapa blanda y en castellano, con fecha del 1 de mayo de 2026. Kindle y audiolibro quedan fuera, así que no hay alternativa digital para ese título de una sola palabra. Su cercanía con RebelaTEA. Madres de Corazón azul, de Julián Emperador, no cambia esa presentación única.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "RebelaTEA. Madres de Corazón azul, de Julián Emperador, explicita madres y corazón azul, mientras Amarga deja su sentido en una palabra. Tuerta, de Marga Díaz Giménez, también opta por un título breve, pero nombra una condición distinta a la amargura sugerida por Julia Gebhard.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399063882",
+        "isbn-9791399063844"
       ]
     }
   ],

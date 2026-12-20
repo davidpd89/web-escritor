@@ -1,29 +1,42 @@
 {
   "id": "isbn-9791370118440",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que necesitan aplicar el Impuesto sobre Actividades Económicas en la práctica, por su análisis paso a paso. Quien busque ficción o una lectura general sobre derecho encontrará otro tipo de libro.",
+      "texto": "IAE e Impuesto sobre Actividades Económicas son el mismo objeto aquí: elementos esenciales del tributo y aplicación en la práctica, paso a paso. Departamento de Documentación Iberley lo firma para quien necesita resolver ese impuesto concreto, no una panorámica de la fiscalidad de actividades económicas en general.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Colex. Sus 120 páginas lo hacen manejable para consultar los elementos esenciales del IAE y tenerlo a mano durante el trabajo.",
+      "texto": "120 páginas en tapa blanda contienen el análisis de los elementos esenciales del IAE y de su aplicación práctica. Colex publicó la edición en castellano el 2026-05-29, con ISBN 9791370118440, sin Kindle ni audiolibro en formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fiscalidad de las comunidades de bienes. Paso a paso: Estudio del tratamiento y de las obligaciones fiscales de este tipo de entidades en los ... actividades económicas como si no lo hacen también estudia obligaciones fiscales paso a paso. La diferencia es el foco: una entidad concreta frente a los elementos esenciales del IAE.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370116439"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "098905afe8a050d3",
+  "fuente_hash": "4e406b0d78a5449a",
   "origen": "meta-web"
 }

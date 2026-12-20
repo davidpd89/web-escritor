@@ -1,30 +1,44 @@
 {
   "id": "isbn-9781021257598",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca química aplicada a la tintura y blanqueo de la lana, seda, lino, cáñamo y algodón, además del arte de imprimir o pintar las telas. Es una obra de J -B Vitalis, con 330 páginas, para leer como tratado técnico. No encaja con quien busca recetas actuales y seguras para teñir ropa en casa.",
+      "texto": "Tintura y blanqueo de lana, seda, lino, cáñamo y algodón ocupan la química aplicada de J -B Vitalis. También entra imprimir o pintar las telas, de modo que el lector buscado es quien estudia esos procesos textiles concretos y no la química en abstracto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Legare Street Press, con 330 páginas en castellano. Sirve para seguir los procesos por fibra, de la lana al algodón, y volver a una parte concreta con marcas. No consta en Kindle ni en audiolibro.",
+      "texto": "330 páginas suma Química Aplicada A La Tintura Y Blanqueo De La Lana, Seda, Lino, Cáñamo Y Algodón de J -B Vitalis. Legare Street Press la edita en tapa blanda y castellano el 2023-07-18, sin otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
         "idioma",
-        "titulo"
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Compendio De Geologia es otro compendio científico de época, pero dedicado a la geología y no a fibras textiles. Arte De Ensayar Oro Y Plata: Bosquejo Ó Descripcion Comparativa De La Copelacion De Las Substancias Metálicas Por Medio Del Plomo Ó Del Bismuto Y ... La Separacion Ó Apartado: Con Las Láminas... aplica la técnica a metales, mientras J -B Vitalis la aplica a lana, seda y algodón.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021289414",
+        "isbn-9781021229861"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4e7e46f5cbc6a3b",
+  "fuente_hash": "9defe22889e4b7ab",
   "origen": "meta-web"
 }

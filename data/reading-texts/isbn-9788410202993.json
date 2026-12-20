@@ -1,27 +1,41 @@
 {
   "id": "isbn-9788410202993",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en la antropología de la religión, el crimen organizado y las relaciones entre grupos enfrentados. Su propósito analítico lo diferencia tanto de una novela criminal como de una lectura centrada exclusivamente en la práctica devocional.",
+      "texto": "Chalma y el altar de Los Ojos Rojos marcan el recorrido que estudia Regnar Kristensen. En 229 páginas examina cómo esas caminatas de bandas de la Ciudad de México facilitaron La Unión Tepito.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda presenta el estudio en 229 páginas. Es un formato que permite distribuir la lectura por sesiones, realizar anotaciones personales y regresar a los pasajes dedicados a las relaciones entre religión y criminalidad.",
+      "texto": "229 páginas tiene el volumen de Regnar Kristensen en la serie Etnografia i Antropologia. Va encuadernado en tapa blanda, sin otra presentación disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cofradías en América durante la Edad Moderna: Investigaciones históricas y artísticas (Miscelánea), de Ismael Jiménez Jiménez, estudia religiosidad popular en América en la Edad Moderna. Habitar la ciudad: Hacia una teología urbana, tiempos y espacios de mujeres (Aletheia) plantea una teología urbana centrada en mujeres.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788497445603",
+        "isbn-9788410632882"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa48f3483b2a4314",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6623c251711bbadb",
+  "origen": "meta-web"
 }

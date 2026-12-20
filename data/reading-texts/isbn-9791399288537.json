@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de la poesía y sienten interés por las referencias mitológicas. Su naturaleza lírica y su extensión de 60 páginas responden a una experiencia distinta de la lectura de una novela con una trama desarrollada.",
+      "texto": "Calipso recibe las odas de Erik Lorenzo-Expósito en un poemario de 60 páginas. S Cuadernos de Safo lo publica como poesía, con esa figura del título como destinataria declarada. Su brevedad lo acerca a un cuaderno poético concentrado en un solo nombre.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda y las 60 páginas configuran un volumen de extensión reducida. Puede llevarse durante los desplazamientos o reservarse para sesiones breves de lectura y relectura de poesía.",
+      "texto": "60 páginas en tapa blanda forman Odas a Calipso, de Erik Lorenzo-Expósito. S Cuadernos de Safo lo publica en castellano el 20 de diciembre de 2026. No hay tapa dura ni formato digital disponibles, por lo que el poemario breve se adquiere en esa encuadernación.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la noche, de Ugo Foscolo, comparte con Odas a Calipso la dirección poética a un destinatario nombrado en el título. Amanecer en Bilbao, de Joseba Sasía Muñoz, cambia ese destinatario por Bilbao y por el amanecer. Frente a ambos, Erik Lorenzo-Expósito concentra sus 60 páginas en Calipso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791370332082",
+        "isbn-9791387806583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4cb8bee033ce2115",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

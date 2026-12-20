@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Romance que siguen a Liana Cincotti y quieren una historia en castellano de 352 páginas ambientada en tono contemporáneo. No encaja con quien busca ensayo o novela histórica sin eje amoroso.",
+      "texto": "Recogiendo Margaritas Los Domingos / Picking Daisies on Sundays, de Liana Cincotti, pertenece a la narrativa romántica para adultos. La obra se presenta como una novela de 352 páginas cuyo título vincula las margaritas y los domingos con su identidad narrativa.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "idioma"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda de Molino, con 352 páginas que dan cuerpo para lectura continuada y préstamo. Al ser el único formato, no hay versión Kindle ni audio para llevar en el móvil.",
+      "texto": "Recogiendo Margaritas Los Domingos / Picking Daisies on Sundays se publica en tapa blanda, con 352 páginas en castellano. Molino presenta esta edición de Liana Cincotti, identificada con el ISBN 9786073873000 y fechada el 22 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuenta atrás para salvarte: Un misterio romántico con páginas selladas (Ficción crossover), de Emma Colt, comparte con Recogiendo Margaritas Los Domingos / Picking Daisies on Sundays el componente romántico. La obra de Emma Colt combina romance y misterio e incorpora páginas selladas; la de Liana Cincotti se presenta como romance y utiliza las margaritas y los domingos como referencias centrales de su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427255876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a6029289630b5e6a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,38 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orienta su propuesta al público juvenil atraído por el romance con 416 páginas en español. Quien busque un relato breve o ajeno a la ficción romántica juvenil puede descartarlo. La edición de Editorial Planeta corresponde al arranque de la serie.",
+      "texto": "Save Me abre Maxton Hall, la serie de romance y narrativa juvenil de Mona Kasten. Quien empieza la saga debe leer este primer volumen de 416 páginas antes de Maxton Hall 2 y Maxton Hall 3. Editorial Planeta lo publicó el 2025-03-26.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "afines_catalogo",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Se presenta como Maxton Hall 1 (Edición especial): Save Me en tapa dura bajo el sello Editorial Planeta. El título lo identifica como el n.º 1 y reúne 416 páginas publicadas el 2025-03-26. Es una tirada pensada para quienes prefieren el volumen encuadernado de la obra de Mona Kasten.",
+      "texto": "Edición especial es la marca de este Maxton Hall 1: Save Me de Mona Kasten en Editorial Planeta. La misma presentación continúa en Maxton Hall 2 y Maxton Hall 3 según el catálogo. Salió el 2025-03-26 en tapa dura.",
       "evidencias": [
         "titulo",
         "autores",
-        "edicion",
         "editorial",
+        "afines_catalogo",
         "fecha_publicacion",
-        "numero_paginas"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura disponible en tapa dura, con 416 páginas editadas por Editorial Planeta. Este formato soporta mejor el uso repetido y el regalo en estantería que una edición de bolsillo. No contempla alternativa en Kindle ni audiolibro dentro de los datos recogidos.",
+      "texto": "416 páginas en tapa dura forman la edición especial de Editorial Planeta para Save Me. Mona Kasten abre con este volumen la serie Maxton Hall. No constan tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Maxton Hall 2 (Edición especial): Save You continúa directamente la serie de Mona Kasten tras Save Me. La diferencia es de orden: aquel es el segundo volumen y este abre la historia.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408300540"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d3003cd0f7814171",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

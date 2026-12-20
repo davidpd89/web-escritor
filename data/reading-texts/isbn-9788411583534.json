@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kael Tudor presenta Diez ardillitas como lectura infantil de 32 páginas, pensada para sesiones cortas y relectura inmediata. Funciona para quien busca un título breve protagonizado, según el título, por ardillitas, y no para quien ya pide capítulos largos o una novela juvenil. Su extensión también lo deja fuera si se busca una lectura que ocupe varias tardes.",
+      "texto": "Kael Tudor pone Diez ardillitas en el título, con el número y los animales como centro del libro infantil. La clasificación editorial lo deja en infantil, sin serie ni colección nombradas en el título. Con 32 páginas en castellano, es una lectura muy breve para ese público.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kael Tudor presenta Diez ardillitas en 32 páginas en tapa dura de Combel Editorial, pensadas para lectura compartida, aperturas repetidas y manos que todavía tratan los libros sin mucho cuidado. Entre los formatos disponibles figura solo esa edición rígida, sin tapa blanda más ligera ni Kindle para pantalla. Para regalar a un lector infantil o dejarlo en un rincón de cuentos, protege mejor; para llevarlo de viaje, resulta menos flexible que un cuento en rústica.",
+      "texto": "Combel Editorial edita Diez ardillitas en tapa dura, con fecha 2026-02-01. Son 32 páginas en castellano y es el único formato disponible, sin tapa blanda ni Kindle. Para Kael Tudor, la referencia física es ese volumen duro y corto de Combel Editorial.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "categorias"
+        "edicion",
+        "titulo",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La casa y el jardín de Maisy, de Lucy Cousins, comparte público infantil con Diez ardillitas. Insectos: Volume 1 (¡Preparados, listos, corre!), de Teresa Bellón Muñoz, cambia las ardillitas por insectos y añade numeración de volumen.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411583053",
+        "isbn-9788411583404"
       ]
     }
   ],

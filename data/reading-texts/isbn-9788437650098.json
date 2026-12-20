@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes leen literatura dramática por interés literario, académico o escénico. Su naturaleza teatral lo diferencia de las lecturas destinadas a quienes prefieren una novela convencional o buscan exclusivamente contenidos narrativos.",
+      "texto": "Tres títulos seguidos, La piedra oscura, Ushuaia y En mitad de tanto fuego, componen el volumen de Alberto Conejero. Está en Letras Hispánicas, dato que orienta su lectura teatral.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 336 páginas que pueden consultarse y anotarse durante el estudio de los textos teatrales. Kindle permite realizar búsquedas dentro del libro y conservar anotaciones digitales sin ocupar espacio en la biblioteca física.",
+      "texto": "Ediciones Cátedra reúne La piedra oscura, Ushuaia y En mitad de tanto fuego en 336 páginas en tapa blanda. La opción Kindle también consta en castellano. Alberto Conejero queda en volumen impreso blando o en Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Teatro completo (Bibliotheca AVREA), de Bertolt Brecht, ambos agrupan teatro bajo un título colectivo. Conejero enumera tres piezas; Brecht se presenta como teatro completo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788437630434"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dd05d9548555de87",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bridgerton: Felices para siempre encaja con lectores interesados en las relaciones sentimentales dentro de una ambientación histórica. Sus 288 páginas ofrecen una lectura de extensión moderada, alejada de los intereses de quien busca reconstrucciones históricas centradas en acontecimientos políticos o militares.",
+      "texto": "Bridgerton: Felices para siempre se sitúa dentro del universo Bridgerton de Julia Quinn y figura entre las obras de romance y relatos. Su título remite a los desenlaces sentimentales de la serie, por lo que su principal punto de interés es la continuidad de ese universo narrativo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite transportar sus 288 páginas con menos peso durante los desplazamientos. La tapa dura ofrece una encuadernación más rígida para conservar el ejemplar o regalarlo. Kindle permite leer la obra en dispositivos electrónicos y ajustar el tamaño de letra.",
+      "texto": "Bridgerton: Felices para siempre ofrece tres opciones: tapa dura, tapa blanda y Kindle. La edición de Titania identificada con el ISBN 9788410391710 corresponde a la tapa blanda, tiene 288 páginas y está publicada en castellano. La tapa dura constituye otra presentación impresa, mientras que Kindle es la alternativa digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El duque y yo (Bridgerton 1) y El vizconde que me amó (Bridgerton 2) comparten autora con Bridgerton: Felices para siempre. Los títulos de las dos primeras obras las identifican como los n.º 1 y 2, respectivamente, mientras que Bridgerton: Felices para siempre presenta un título sin numeración.",
+      "texto": "El duque y yo (Bridgerton 1) y Bridgerton: Felices para siempre pertenecen al catálogo de Julia Quinn y comparten la referencia a Bridgerton. El título de El duque y yo (Bridgerton 1) lo identifica como el n.º 1, mientras que Bridgerton: Felices para siempre se presenta bajo una referencia a los finales sentimentales y está clasificado también como relatos.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410391581",
-        "isbn-9788410391642"
+        "isbn-9788410391581"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "352459f308cc6af0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "40acff6185a9edcb",
+  "origen": "copilot-web"
 }

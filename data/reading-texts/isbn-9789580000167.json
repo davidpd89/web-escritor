@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diccionario Escolar Ilustrado/ Illustrated School Dictionary (Dictionaries), de Martn Moreno ngel, está orientado a estudiantes que necesitan consultar vocabulario mediante una obra escolar ilustrada. Sus 592 páginas corresponden a un libro de referencia en castellano. No encaja con quien busca cuentos, una novela infantil o una lectura narrativa continuada.",
+      "texto": "Diccionario Escolar Ilustrado/ Illustrated School Dictionary (Dictionaries), de Martn Moreno ngel, está concebido como una obra de consulta para el ámbito escolar. Su carácter ilustrado y su pertenencia a Dictionaries lo sitúan entre los materiales de referencia destinados al público infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Diccionario Escolar Ilustrado/ Illustrated School Dictionary (Dictionaries) se ofrece en tapa blanda, con 592 páginas. Esta edición de Norma S a Editorial permite consultar el diccionario en papel, especialmente sobre una mesa de estudio. Por su extensión, resulta más apropiado mantenerlo a mano como material de consulta que transportarlo continuamente.",
+      "texto": "Norma S a Editorial publica Diccionario Escolar Ilustrado/ Illustrated School Dictionary (Dictionaries) en tapa blanda. La edición contiene 592 páginas en castellano y está fechada el 2022-08-01.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "categorias"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diccionario Escolar Ilustrado/ Illustrated School Dictionary (Dictionaries) y Atlas ilustrado del mundo comparten el uso de ilustraciones como parte de una obra de referencia. El libro de Martn Moreno ngel se centra en la consulta de un diccionario escolar, mientras que el de Tom Mumbray organiza su contenido alrededor de la representación geográfica del mundo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781806070541"
       ]
     }
   ],

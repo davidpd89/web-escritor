@@ -1,26 +1,43 @@
 {
   "id": "isbn-9791399192261",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores atraídos por los cuentos vinculados a civilizaciones antiguas y por la narrativa de ambientación cultural. Su planteamiento en forma de cuentos responde a una búsqueda diferente de la de quien prefiere un manual de historia o de arqueología.",
+      "texto": "Cuentos de sumer y akkad es el subtítulo de La perfumera de UR. Miguel Gil León y María del Carmen Pernas Martínez sitúan esos cuentos en UR, con una perfumera como figura titular.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 116 páginas, una extensión que facilita su transporte. La presentación en forma de cuentos permite organizar la lectura en sesiones dedicadas a distintas piezas del volumen.",
+      "texto": "Sonámbulos Ediciones publica La perfumera de UR: Cuentos de sumer y akkad en tapa blanda, con Sonámbulos Ediciones S.l. en la edición. Miguel Gil León y María del Carmen Pernas Martínez firman un volumen de 116 páginas en castellano. La fecha editorial es el 1 de diciembre de 2026 y no consta otro formato.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "formatos_disponibles",
+        "edicion",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atrapados por la prehistoria: Investigación sobre el arte y los tiempos modernos (PIGMALION) mira al pasado desde la investigación, mientras La perfumera de UR: Cuentos de sumer y akkad lo hace con cuentos. Maria Stavrinaki habla de arte y tiempos modernos; aquí mandan sumer y akkad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399236422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "05433cd17c6a0360",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e2119728d079b6b9",
+  "origen": "meta-web"
 }

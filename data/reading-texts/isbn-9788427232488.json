@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan aventuras y humor en cómic, con un superhéroe gatuno como reclamo del título. No encaja con quien prefiere una novela sin viñetas o una lectura adulta.",
+      "texto": "Un gato superhéroe protagoniza Max Miau 1 - El superhéroe gatuno, de John Gallagher. El título lo identifica como el n.º 1, así que sirve como entrada a la serie para lectores infantiles de cómic.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 136 páginas se manejan como álbum impreso de Molino para leer y releer en papel. En Kindle se lleva en pantalla, útil para viajar sin añadir un tomo más a la mochila.",
+      "texto": "Molino ofrece 136 páginas en tapa blanda y también una versión Kindle de Max Miau 1 - El superhéroe gatuno. La elección queda entre el ejemplar impreso de John Gallagher y la lectura digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Max Miau 2 - Un superhéroe ¿sin poderes? (Ficción Kids): Un superhéroe sin poderes? / Donuts and Danger continúa al mismo personaje de John Gallagher en el siguiente número. Malicia y Caos 1 - Malos supermalos (Ficción Kids), de Ken Lamug, cambia de protagonistas y plantea el conflicto desde los malos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788427240407",
+        "isbn-9788427223554"
       ]
     }
   ],

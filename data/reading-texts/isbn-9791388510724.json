@@ -1,27 +1,45 @@
 {
   "id": "isbn-9791388510724",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de derecho, profesionales jurídicos y adultos interesados en la regulación de las parejas no casadas. Su enfoque en el derecho privado español lo diferencia de los libros destinados a quienes buscan consejos sentimentales o psicológicos sobre la convivencia.",
+      "texto": "El tratamiento de las parejas no casadas en el Derecho privado español constituye el objeto de este libro de Ángel Acedo Penco. Su enfoque jurídico se centra en una forma concreta de convivencia y la sitúa dentro del ordenamiento privado español, en una publicación de Atelier Libros.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite consultar sus 352 páginas en soporte físico durante el estudio o el trabajo jurídico. Este formato facilita el subrayado de pasajes y la incorporación de anotaciones al margen.",
+      "texto": "Las parejas no casadas en el Derecho privado español tiene 352 páginas en tapa blanda. La edición de Atelier Libros S.a. está publicada en castellano, lleva el ISBN 9791388510724 y tiene fecha del 10 de diciembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "edicion",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las parejas no casadas en el Derecho privado español comparte el estudio de relaciones jurídicas privadas con Análisis de algunas cuestiones relevantes desde el derecho público y privado a raíz de la aprobación de la Ley 12/2023, de 24 de mayo, por el derecho a la vivienda (Monografías). Ángel Acedo Penco centra su obra en las parejas no casadas; el título colectivo examina cuestiones jurídicas relacionadas con la legislación sobre vivienda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411947923"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cbd8073ae669faf0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9e49818e575ff0fa",
+  "origen": "copilot-web"
 }

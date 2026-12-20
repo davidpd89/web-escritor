@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lloro porque no tengo sentimientos: 5 (Sacacorchos), de Bárbara Mingo, encaja con lectores de ensayo contemporáneo. Quien busque ficción o una guía práctica encontrará otro tipo de texto.",
+      "texto": "Bárbara Mingo titula Lloro porque no tengo sentimientos: 5 (Sacacorchos) este ensayo de 200 páginas. El título lo identifica como el n.º 5 de Sacacorchos, para quien sigue esa colección.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lloro porque no tengo sentimientos: 5 (Sacacorchos), de Bárbara Mingo, se ofrece en tapa blanda en la edición de La Navaja Suiza Editores. Sus 200 páginas dan un ensayo de tamaño medio, cómodo para subrayar, anotar y llevar en el bolso. Al no haber otro formato disponible, la lectura en pantalla queda fuera de esta edición.",
+      "texto": "La Navaja Suiza Editores publica Lloro porque no tengo sentimientos: 5 (Sacacorchos) en tapa blanda con 200 páginas. Es el único formato recogido para Bárbara Mingo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ficcionario: 4 (Sacacorchos), de Ricardo Silva Romero, comparte colección Sacacorchos y precede en número a Lloro porque no tengo sentimientos: 5 (Sacacorchos). Bárbara Mingo cambia el eje hacia los sentimientos que nombra su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412765007"
       ]
     }
   ],

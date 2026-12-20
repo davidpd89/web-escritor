@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que prefieren relatos y textos breves frente a una novela larga, en 184 páginas de Mo Yan. Quien busque una única trama continuada encontrará aquí otra estructura.",
+      "texto": "Mo Yan firma La prostitución divina en una edición de Kailas Editorial clasificada en Relatos. Su extensión de 184 páginas sitúa la lectura en piezas breves, no en una novela larga de un solo arco.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Kailas Editorial, La prostitución divina se lee por piezas: sus 184 páginas de relatos de Mo Yan permiten terminar un texto, dejarlo marcado y retomar otro día sin recordar una trama larga. Es la opción para quien quiere subrayar, prestar el ejemplar o guardarlo junto a otros libros del autor. En Kindle, la ventaja es llevarlo en el móvil y leer un relato suelto en un trayecto corto, en una espera o antes de dormir, sin cargar ningún volumen. Si se busca lectura fragmentada siempre a mano, encaja el Kindle; si se prefiere papel para marcar y releer, la tapa blanda resuelve mejor.",
+      "texto": "Kailas Editorial publica 184 páginas con dos opciones registradas: Tapa blanda y Kindle. La tapa blanda corresponde a la edición impresa descrita; Kindle es la alternativa digital de La prostitución divina.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "titulo",
         "numero_paginas",
-        "categorias",
-        "autores"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La flor de algodón blanco comparte autor, Mo Yan, con La prostitución divina, por lo que la comparación parte de la misma firma. Frente a 13 Elefantes Rosados, de Gaba Agudo Adriani, cambia la autoría y se mantiene el terreno de los Relatos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387534134",
+        "isbn-9789801883333"
       ]
     }
   ],

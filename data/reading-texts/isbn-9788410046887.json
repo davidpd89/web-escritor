@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan misterio en una novela de 268 páginas de Enrique Vaqué. Quien prefiera fantasía, romance o una lectura gráfica encontrará aquí otro tipo de propuesta, centrada en el misterio.",
+      "texto": "Cuatro muñecas rusas, de Enrique Vaqué, es misterio que la editorial incluye además en novela juvenil. Quien busca un enigma para lectores jóvenes, con las cuatro muñecas rusas como imagen central, tiene esa pista en el título.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en una edición de 268 páginas pensada para lectura en papel. No consta en Kindle ni en audiolibro, así que no sirve para quien quiera leerlo en el móvil o escucharlo.",
+      "texto": "Editorial Sargantana presenta Cuatro muñecas rusas, de Enrique Vaqué, en rústica de 268 páginas y en castellano. La publicación data del 12 de marzo de 2026 y su ISBN es 9788410046887. Para esta novela de misterio, los formatos disponibles no incluyen Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuatro Cristales Rotos: Los secretos pesan más que la nieve, de Diego Molina, comparte el arranque con Cuatro y los secretos del subtítulo. El juego de la muerte: 116, de Tom Hindle, pone en cambio la muerte en el centro de su título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789564238357",
+        "isbn-9791387592615"
       ]
     }
   ],

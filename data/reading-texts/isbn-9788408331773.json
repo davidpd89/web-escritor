@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en testimonios personales sobre la recuperación emocional y la pérdida de motivación. Antonio Orozco aborda sus propias inseguridades y decisiones relacionadas con la salud, por lo que su enfoque es autobiográfico antes que el de un manual de ejercicios psicológicos.",
+      "texto": "Testimonio en primera persona sobre crisis vital, inseguridades y reconstrucción personal define el alcance de este volumen de Antonio Orozco. Combina relato vital y reflexión sobre la salud emocional, más cercano a la memoria confesional que a un tratado teórico.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "sinopsis_editorial"
@@ -13,17 +14,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 176 páginas, la edición de bolsillo en tapa blanda permite abordar el testimonio en sesiones de lectura relativamente breves. La tapa dura ofrece una presentación orientada al regalo o la conservación. Kindle facilita la lectura en dispositivos móviles y el audiolibro permite seguir el relato sin necesidad de leer en pantalla.",
+      "texto": "Edición de bolsillo de Booket con 176 páginas, acompañada en el catálogo por Tapa dura, Tapa blanda, Kindle y Audiolibro. El formato Audiolibro encaja con un relato testimonial de voz propia, mientras que Tapa dura y Kindle cubren la consulta pausada.",
       "evidencias": [
-        "numero_paginas",
         "edicion",
-        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de En Auschwitz no había Prozac: 12 consejos de una superviviente para curar tus heridas y vivir en libertad (Vivir Mejor), de Edith Eger, anclada en un trauma histórico extremo, este relato gira en torno a un parón vital íntimo. Frente a La voz del desierto: El Dakar me enseñó a competir. El desierto me enseñó a vivir (No ficción), de Cristina Gutiérrez, prescinde de la metáfora deportiva para centrarse en la pausa personal.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408316831",
+        "isbn-9788466685528"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "55020573fab67aea",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

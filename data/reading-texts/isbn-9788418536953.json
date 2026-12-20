@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que siguen antologías y revisitan el mito de Aquiles a través de la voz de Fulgencio Martínez López. No encaja con quien busca novela histórica larga o ensayo académico, porque son 166 páginas en formato breve y lírico.",
+      "texto": "Aquiles da nombre a la antología de Fulgencio Martínez López, identificada en el título como el n.º 1 de NON OMNIS MORIAR. Son 166 páginas de poesía reunida bajo esa referencia clásica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 166 páginas de La transformación de Aquiles: Antología: 1 (NON OMNIS MORIAR) permiten una lectura seguida y guardar marcas sin abultar la estantería. Al no haber otros formatos disponibles, es el que resuelve tanto la lectura en casa como el transporte ligero.",
+      "texto": "Fulgencio Martínez López publica La transformación de Aquiles: Antología: 1 (NON OMNIS MORIAR) en tapa blanda de Ars Poetica, con 166 páginas en castellano. No constan tapa dura, Kindle ni audiolibro para esta antología de poesía.",
       "evidencias": [
+        "autores",
         "titulo",
+        "edicion",
+        "editorial",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "formato_edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antologia Poetica-Machado reúne poesía bajo el nombre de Antonio Machado, mientras La transformación de Aquiles es una antología de Fulgencio Martínez López. Una se ordena en torno a Machado y la otra lleva Aquiles y NON OMNIS MORIAR en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788476401552"
       ]
     }
   ],

@@ -1,29 +1,58 @@
 {
   "id": "isbn-9781021299765",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan instrucciones para ilustrar, dirigir, consolar y curar a las personas escrupulosas, según el título de L Grimes. No encaja con quien espera una novela o un texto sin enfoque de conciencia.",
+      "texto": "Personas interesadas en la dirección de conciencia y el tratamiento de escrúpulos encuentran en Tratado De Los Escrupulos De Conciencia: Instrucciones Para Ilustrar, Dirigir, Consolar Y Curar A Las Personas Escrupulosas una obra centrada en ese oficio. L Grimes plantea pautas para orientar y acompañar a quienes sufren dudas morales constantes. Sus 212 páginas delimitan un estudio breve dentro de la tradición espiritual.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 212 páginas del tratado de L Grimes sobre escrúpulos de conciencia. Su extensión permite leerlo seguido para seguir las instrucciones o abrirlo por pasajes cuando se busca consolar o dirigir a una persona escrupulosa. Para quien lo consulte a menudo, el papel facilita marcar páginas y volver al mismo punto.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La instrucción, el consuelo y la corrección de los escrúpulos articulan el contenido de Tratado De Los Escrupulos De Conciencia: Instrucciones Para Ilustrar, Dirigir, Consolar Y Curar A Las Personas Escrupulosas. El texto de L Grimes se presenta como una guía práctica de orientación moral en castellano. Su publicación fechada el 2023-07-18 corresponde a una reedición de Legare Street Press.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Con 212 páginas y encuadernación en tapa blanda, el ejemplar de Legare Street Press reúne el texto completo en español bajo el ISBN 9781021299765. El catálogo registra únicamente Tapa blanda para esta referencia. La ficha editorial de 2023-07-18 no añade variantes alternativas de cubierta.",
+      "evidencias": [
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Goce Ó Posesion De Sí Mismo, de Louis Antoine De Caraccioli 1719 comparte con Tratado De Los Escrupulos De Conciencia: Instrucciones Para Ilustrar, Dirigir, Consolar Y Curar A Las Personas Escrupulosas el foco en el gobierno interior, pero se apoya en la reflexión del dominio propio frente a las instrucciones clínicas para escrúpulos de L Grimes. Frente a Filosofía Del Espíritu Y Del Corazón: Enseñada En Los Sagrados Libros De Los Proverbios, Eclesiastés, Sabiduría Y Eclesiástico, de Angel Sánchez, que gira en torno a textos sapienciales bíblicos, este tratado se concentra en el acompañamiento de la conciencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021287823",
+        "isbn-9781021236869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "656c1e2957e1b71c",
-  "origen": "meta-web"
+  "fuente_hash": "3e0e541b7d354f09",
+  "origen": "gemini-web"
 }

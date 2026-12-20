@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Café con sal, de Esther Vega Alonso, encaja con quien busca una lectura breve de autoayuda para pensar sobre su vida cotidiana. Con 148 páginas, se aborda en pocos ratos; quien busque una novela o un tratado extenso no encontrará ese tipo de texto aquí.",
+      "texto": "Café con sal, firmado por Esther Vega Alonso, se inscribe en Desarrollo personal con un recorrido de 148 páginas en castellano. La editorial también sitúa el título en autoayuda, por lo que encaja con quien busque un tratamiento directo de ese ámbito en extensión contenida.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato cómodo para leer en casa o fuera de ella. Con 148 páginas, se maneja con facilidad y se puede releer por capítulos sin cargar con un volumen pesado.",
+      "texto": "Grupo Editorial Círculo Rojo SL publica Café con sal en tapa blanda de 148 páginas, identificada en el catálogo como Tapa blanda · Grupo Editorial Círculo Rojo SL. La ficha recoge únicamente este formato impreso en castellano, publicado el 2026-10-16, sin edición en tapa dura ni versión digital.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "formato_edicion",
+        "numero_paginas",
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Amar sin perderte, de Elisheba: Amar sin perderte, de Elisheba., este título ofrece un planteamiento más abierto que el vínculo afectivo explícito del título comparado. Con Cuando el alma guía el corazón camina, de Amparo Blanco: Cuando el alma guía el corazón camina, de Amparo Blanco. comparte el registro introspectivo, aunque difiere en el enfoque titular de cada propuesta.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370670993",
+        "isbn-9791370671587"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b70852fa6effdb3e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

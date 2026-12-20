@@ -1,30 +1,42 @@
 {
   "id": "isbn-9791388015946",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "101 cosas que hacer en Madrid al menos una vez en la vida (FUERA DE ESCENA), de Arantxa Neyra, encaja con quien quiere ideas concretas para hacer en Madrid y vive o visita la ciudad. Con 288 páginas en tapa blanda, no es una guía de historia ni una novela ambientada en Madrid.",
+      "texto": "101 cosas que hacer en Madrid al menos una vez en la vida (FUERA DE ESCENA) plantea un repertorio urbano centrado en Madrid, elaborado por Arantxa Neyra. Encaja con quienes buscan planes locales reunidos en una sola referencia de Viajes. Salió a la venta el 2026-10-05.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda con 288 páginas, formato manejable para llevar por Madrid y consultar en marcha. En esa edición de Newton Compton Editores no hay tapa dura ni audiolibro, así que la lectura es en papel.",
+      "texto": "Con 288 páginas en Tapa blanda, la edición de Newton Compton Editores reúne el listado en un solo tomo. Es la única opción activa para este título en castellano. No figuran ediciones digitales ni sonoras asociadas.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Una semana en Madrid, de Pablo Salvador Barona Doblas, que acota el recorrido a un marco temporal de siete días, 101 cosas que hacer en Madrid al menos una vez en la vida (FUERA DE ESCENA) organiza el interés por cifra de propuestas en la ciudad. Frente a Venecia. Ciudad de pérdidas, de Enric Bou, cambia por completo el destino y el planteamiento sobre el lugar.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388445231",
+        "isbn-9791387521400"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f26c94e25e8713d5",
-  "origen": "meta-web"
+  "fuente_hash": "7b9240a1a85f62e0",
+  "origen": "gemini-web"
 }

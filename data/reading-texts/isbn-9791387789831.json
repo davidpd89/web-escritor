@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Breve y concentrado en 74 páginas, Tantos mundos en este (Análisis y crítica), de Marina Núñez, encaja con lectores atraídos por el ensayo y el análisis vinculado al arte y el diseño. No responde a lo que busca quien prefiera una novela extensa o un manual práctico paso a paso.",
+      "texto": "Tantos mundos en este (Análisis y crítica), de Marina Núñez, se sitúa en el ensayo relacionado con el arte y el diseño. La referencia a análisis y crítica identifica su orientación reflexiva, mientras que el título plantea la coexistencia de distintos mundos dentro de uno mismo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el formato de Guillermo Escolar Editor para Tantos mundos en este (Análisis y crítica), una extensión contenida de 74 páginas que se lee de una sentada o se guarda sin peso. No ofrece edición Kindle para el móvil ni audiolibro.",
+      "texto": "Guillermo Escolar Editor SL presenta Tantos mundos en este (Análisis y crítica) en tapa blanda, con 74 páginas. Esta publicación de Marina Núñez está escrita en castellano y lleva el ISBN 9791387789831.",
       "evidencias": [
+        "edicion",
         "titulo",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fundamentos de la estética marxista: Con una introducción crítica, de A. Zis, comparte con Tantos mundos en este (Análisis y crítica) el interés por la reflexión crítica sobre el arte. La diferencia está en el alcance anunciado: A. Zis aborda los fundamentos de una corriente estética concreta, mientras que Marina Núñez plantea una reflexión sobre la pluralidad de mundos dentro de uno mismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9785010150778"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f8957db9d10da0d8",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

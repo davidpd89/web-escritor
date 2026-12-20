@@ -4,28 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El oso Peposo: 0 (La casita esdrújula) de Alvaro GonBu encaja con lectores de infantil y juvenil que empiezan con libros ilustrados breves. Quien busque novela juvenil extensa o ensayo para adultos no encontrará aquí ese registro.",
+      "texto": "El oso Peposo: 0 (La casita esdrújula) pertenece a la literatura infantil y tiene como personaje titular a un oso. La obra de Alvaro GonBu forma parte de La casita esdrújula, una colección de Babidi-bú, y el título incorpora el número 0 como identificador.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El oso Peposo: 0 (La casita esdrújula) de Alvaro GonBu solo está en Tapa dura, edición de Babidi-bú en castellano. Con 48 páginas, el cartoné aguanta mejor el uso repetido, el préstamo entre hermanos y la lectura con manos pequeñas. Ese formato se abre plano para señalar ilustraciones y resiste la relectura nocturna.",
+      "texto": "Las 48 páginas de El oso Peposo: 0 (La casita esdrújula) se presentan en tapa dura. Babidi-bú publica esta edición infantil en castellano, con el ISBN 9791388310911 y fecha editorial del 28 de septiembre de 2026.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6ae30a4df7a6d28b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

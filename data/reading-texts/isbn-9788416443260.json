@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen crónicas de Patagonia con fondo histórico de José Luis Tellería Jorge y buscan lectura extensa de 462 páginas. No encaja con quien busca guía práctica de rutas cortas o manual breve para consulta rápida.",
+      "texto": "Patagonia es el destino de En el país de los huemules, de José Luis Tellería Jorge. El título lo identifica como el n.º 4 de Los trabajos y los días. Se clasifica en historia y viajes, con 462 páginas de recorrido.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 462 páginas que piden lectura reposada en casa y marcapáginas a mano. La edición de Libros del Jata permite anotar y transporta peor que un bolsillo, pero aguanta el uso prolongado.",
+      "texto": "462 páginas en tapa blanda publica Libros del Jata, en castellano, de En el país de los huemules. No hay Kindle ni audiolibro entre los formatos disponibles para este viaje a la Patagonia de José Luis Tellería Jorge. Esa edición lleva el ISBN 9788416443260 y fecha de publicación 2026-11-04.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
+        "idioma",
+        "titulo",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los navegantes: Un viaje a través del imperio perdido de Portugal (Tiempo de Memoria) también se estructura como viaje, pero por el imperio perdido de Portugal. En el país de los huemules se concentra en la Patagonia y en los huemules de su título.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411077927"
       ]
     }
   ],

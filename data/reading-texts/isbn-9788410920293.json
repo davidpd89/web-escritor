@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de infantil que siguen historias de animales y con quien busca el primer volumen de Biblioteca de la Naturaleza sobre Gina, la jirafa que quería ser libre. No encaja con quien busca una novela extensa para adultos, porque consta de 44 páginas y la editorial lo incluye en infantil.",
+      "texto": "Gina, la jirafa que quería ser libre: 1 (Biblioteca de la Naturaleza) presenta a una jirafa que quiere ser libre. Sergi Castillo Lapeira lo sitúa como n.º 1 de Biblioteca de la Naturaleza para público infantil.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Gina, la jirafa que quería ser libre: 1 (Biblioteca de la Naturaleza) de Sergi Castillo Lapeira solo está en tapa blanda, con 44 páginas en castellano de Bod - Books On Demand. Las 44 páginas en tapa blanda permiten la lectura en voz alta en una sentada y caben en mochila pequeña. El formato blando facilita pasar páginas a manos infantiles y llevarlo a biblioteca o parque.",
+      "texto": "44 páginas en tapa blanda componen Gina, la jirafa que quería ser libre: 1 (Biblioteca de la Naturaleza), de Sergi Castillo Lapeira. Bod - Books On Demand lo publica en castellano el 2026-11-09 como n.º 1 de Biblioteca de la Naturaleza. No aparece tapa dura ni Kindle para la historia de Gina.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
         "editorial",
-        "formatos_disponibles",
-        "formato_edicion",
-        "edicion"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1.100 preguntas, respuestas y curiosidades, de F. Valiente, Equipo Susaeta, comparte el público infantil. Sergi Castillo Lapeira cuenta la historia de Gina, la jirafa; aquel título se organiza en preguntas, respuestas y curiosidades.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370342135"
       ]
     }
   ],

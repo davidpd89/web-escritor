@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en cocina, pintxos, alma mediterránea y técnica japonesa. Quien busque recetas infantiles o cocina de un solo ingrediente encontrará aquí un enfoque de pintxos en 176 páginas.",
+      "texto": "Pintxos 360 grados: Alma mediterránea, técnica japonesa reúne en 176 páginas el cruce entre recetario de barra y técnica nipona firmado por Josep Barahona. Publicado por Larousse en castellano el 2026-10-15, encaja con quien busca aplicar métodos de cocina japonesa a bocados mediterráneos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 176 páginas se consultan bien en la cocina y se guardan con otros libros de recetas. En Kindle, las recetas se abren en el móvil mientras se compra o se cocina.",
+      "texto": "Larousse edita Pintxos 360 grados: Alma mediterránea, técnica japonesa en tapa blanda de 176 páginas y en Kindle. La edición impresa fija la paginación en castellano, mientras el formato Kindle ofrece la versión digital del mismo título.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "5 ingredientes, 15 minutos: Recetas con un máximo de 5 ingredientes y en 15 minutos se centra en la rapidez y el límite de ingredientes, mientras este título trabaja el contraste entre tradición mediterránea y técnica japonesa. Frente a ¡Al grano!: La guía para comprar, preparar y degustar el mejor café, cambia el foco desde la bebida hacia la preparación de pintxos.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388145087",
+        "isbn-9791388145124"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2d0c38ffecafed4f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

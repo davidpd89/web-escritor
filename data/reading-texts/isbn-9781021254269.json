@@ -1,41 +1,40 @@
 {
   "id": "isbn-9781021254269",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la visita de enfermos y en ayudar a bien morir desde un ministerio sagrado, como indica el título de Antonio Arbiol ((O F M )). No encaja con quien busca narrativa o una lectura devocional breve sin instrucciones.",
+      "texto": "Antonio Arbiol ((O F M )) escribe para quien acompaña a enfermos y ayuda a bien morir, con instrucciones para tan sagrado ministerio. La visita de enfermos y el exercicio santo ordenan el contenido en 260 páginas. Es un texto de práctica religiosa ante la enfermedad y la muerte, no de doctrina general.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 260 páginas, en la edición de Legare Street Press de Antonio Arbiol ((O F M )). Ese tamaño permite tenerlo cerca cuando se consultan las instrucciones para la visita de enfermos y para ayudar a bien morir. También se puede llevar a una visita concreta sin cargar un tomo de consulta grande.",
+      "texto": "260 páginas tiene el ejemplar en tapa blanda de Legare Street Press. Se ofrece en castellano sin otro formato recogido.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Ceremonial Manual De Todo Lo Perteneciente Al Santo Sacrificio De La Misa Rezada Y Cantada...... por su carácter de manual religioso. Se diferencia porque este se centra en enfermos y en bien morir, no en la misa.",
+      "texto": "Conducta De Confesores En El Tribunal De La Penitencia: Según Las Instrucciones De San Cárlos Borromeo Y La Doctrina De San Francisco De Sales ... también instruye en un ministerio, el de confesores. Aquí las instrucciones se dirigen a visitar enfermos y ayudar a bien morir.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781021255303"
+        "isbn-9781021220387"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a37bc37f1c2e4f0",
+  "fuente_hash": "0fc46489e24977bc",
   "origen": "meta-web"
 }

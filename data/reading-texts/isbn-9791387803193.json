@@ -1,27 +1,44 @@
 {
   "id": "isbn-9791387803193",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes de economía y lectores interesados en comprender el consumo desde la perspectiva microeconómica. Su orientación teórica responde a necesidades distintas de las de quien busca consejos prácticos sobre ahorro doméstico o finanzas personales.",
+      "texto": "Fundamentos de la teoría del consumo.: Un enfoque microeconómico, de Manel Antelo Suárez, se centra en el estudio del consumo desde la microeconomía. Su orientación formativa interesa a estudiantes de economía que necesitan trabajar con esta materia específica. El título delimita el enfoque teórico y la perspectiva económica utilizada.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 346 páginas y permite trabajar directamente sobre el texto durante el estudio. El soporte impreso facilita marcar conceptos económicos y recuperar apartados concretos durante las consultas posteriores.",
+      "texto": "Fundamentos de la teoría del consumo.: Un enfoque microeconómico tiene 346 páginas en tapa blanda. Ibergarceta Publicaciones publica esta edición en castellano, firmada por Manel Antelo Suárez. El volumen impreso corresponde al estudio de los fundamentos microeconómicos del consumo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(ADGD352PO) Transformación digital de la empresa, de María José Rivas, comparte con Fundamentos de la teoría del consumo.: Un enfoque microeconómico su orientación hacia la formación en materias económicas y empresariales. La diferencia está en el contenido: María José Rivas trata la transformación digital de las empresas, mientras que Manel Antelo Suárez estudia los fundamentos teóricos del consumo desde la microeconomía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "799479c7df44a5a5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d81ed07dbbf7230f",
+  "origen": "copilot-web"
 }

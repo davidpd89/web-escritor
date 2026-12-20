@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788420307374",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que practican Wing Chun y quieren vivencias de un viejo practicante contadas por Fernando Lasa Urrestarazu. No encaja con quien busca una novela o una guía general de artes marciales sin experiencia personal, porque el libro se sitúa en ocio y aficiones y tiempo libre.",
+      "texto": "Las vivencias de un practicante veterano de Wing Chun constituyen el asunto de Wing Chun. Vivencias de un viejo practicante. Fernando Lasa Urrestarazu presenta una obra centrada en su experiencia con esta disciplina, dentro del ámbito de las actividades de ocio y las aficiones.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,30 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda con 254 páginas de Editorial Alas, formato ligero para consulta en el gimnasio y para llevar a clase. La edición en tapa blanda permite abrirlo con una mano mientras se repasan posiciones.",
+      "texto": "Wing Chun. Vivencias de un viejo practicante tiene 254 páginas y se publica en tapa blanda. La edición de Editorial Alas está escrita en castellano, lleva fecha del 21 de septiembre de 2026 y corresponde al ISBN 9788420307374.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1 Jornadas Ecuestres/1st Equestrian Conference (EQUITACION) comparte el área de ocio y aficiones, pero sobre hípica, mientras Wing Chun. Vivencias de un viejo practicante se centra en artes marciales. 100 motivos para que te guste el rugby: 38 (Cien x 100) también es afición deportiva, con tono divulgativo de motivos, frente a vivencias personales de un practicante.",
+      "texto": "Del Cuartel Viejo al banquillo, de Paco Tarí, comparte con Wing Chun. Vivencias de un viejo practicante la referencia a una trayectoria vinculada a la práctica deportiva. La diferencia está en el asunto identificado por cada título: Fernando Lasa Urrestarazu centra el suyo en las vivencias de un practicante de Wing Chun, mientras que el libro de Paco Tarí sitúa su recorrido entre el Cuartel Viejo y el banquillo.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "categorias"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788493189631",
-        "isbn-9788418735837"
+        "isbn-9791399220971"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1de029d4a1261ef0",
-  "origen": "meta-web"
+  "fuente_hash": "ac355580b470509d",
+  "origen": "copilot-web"
 }

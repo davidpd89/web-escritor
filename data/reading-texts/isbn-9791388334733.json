@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388334733",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales de la automoción que necesitan (FMEM02) Managers de automoción 4.0: Estrategia y conocimiento de la transformación digital de María José Rivas. No encaja con quien busque una novela sobre coches o un ensayo general, porque es un manual encuadrado en Economía y empresa y en Manuales y formación.",
+      "texto": "(FMEM02) Managers de automoción 4.0: Estrategia y conocimiento de la transformación digital se centra en la preparación profesional relacionada con la digitalización de la automoción. María José Rivas vincula en el título la gestión estratégica y el conocimiento de la transformación digital con los managers del sector. El código FMEM02 distingue esta formación de los manuales empresariales generales.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,31 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 222 páginas en castellano editadas por Ra-ma S.a. Editorial y Publicaciones. El papel facilita la consulta continua en formación y la toma de notas al margen.",
+      "texto": "El volumen (FMEM02) Managers de automoción 4.0: Estrategia y conocimiento de la transformación digital contiene 222 páginas encuadernadas en tapa blanda. Ra-ma S.a. Editorial y Publicaciones lo edita en castellano, con fecha de publicación 2026-09-29. Su identificación editorial es el ISBN 9791388334733.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, comparte autora y estructura de manual, pero orientado al talento y no a la automoción. Frente a (ADGD352PO) Transformación digital de la empresa, de María José Rivas, coincide en temática de transformación digital, con sector y código formativo distintos.",
+      "texto": "(ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital comparte con (FMEM02) Managers de automoción 4.0: Estrategia y conocimiento de la transformación digital el interés por la digitalización en el trabajo. El primero relaciona ese cambio con las habilidades y la gestión del talento, mientras que el segundo delimita su ámbito a la estrategia y los managers de automoción. Ambos títulos son de María José Rivas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388334726",
-        "isbn-9791388334429"
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e8e8c1c0650fe19",
-  "origen": "meta-web"
+  "fuente_hash": "015d9189ad4053cb",
+  "origen": "copilot-web"
 }

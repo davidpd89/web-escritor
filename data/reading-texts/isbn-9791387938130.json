@@ -4,31 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novelas familiares centradas en los vínculos deteriorados, los secretos y la influencia del pasado sobre la identidad. Su atención a la tristeza y las relaciones conflictivas se aleja de las historias familiares de tono ligero o centradas en la reconciliación.",
+      "texto": "Patricia Capdevila sigue a Aitana hasta la exposición póstuma de Caterina, su prima lejana, en busca de respuestas. Los afectos: 36 (Barlovento) interesa a quien siga una historia familiar entre rama rica y rama pobre.",
       "evidencias": [
+        "autores",
         "sinopsis_editorial",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una novela de formación centrada en el descubrimiento de una herencia emocional conflictiva. La investigación familiar de Aitana permite relacionar las diferencias económicas entre sus parientes con su propia manera de entender los afectos. El entorno artístico forma parte de esa exploración de la identidad.",
+      "texto": "Bildungsroman a contrapelo es la forma que adopta el relato de Aitana y Caterina, con una libreta olvidada como impulso. Ambición, herencia emocional y dos Barcelona, burguesa y humilde, articulan la destrucción familiar.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 152 páginas, una extensión manejable para transportar el libro y repartir su lectura en sesiones breves. El soporte físico permite señalar los pasajes relacionados con los recuerdos y las conexiones familiares de la protagonista.",
+      "texto": "152 páginas en tapa blanda de Altamarea Ediciones forman la única opción para Patricia Capdevila. El título lo identifica como el n.º 36 dentro de Barlovento, sin Kindle ni audiolibro disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cerezo de mi enemigo: 39 (Barlovento), de Wang Ting-kuo, sitúa a Luo Yiming en una cafetería de las afueras. Los afectos: 36 (Barlovento) sigue a Aitana y Caterina entre dos Barcelona.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410435797"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "49b4eed73a615df1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

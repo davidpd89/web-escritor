@@ -1,35 +1,48 @@
 {
   "id": "isbn-9791388290572",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca un texto breve de José Manuel Domínguez Ledesma en la órbita de religión y espiritualidad. Con 174 páginas y edición de Platero CoolBooks catalogada como novela juvenil, no encaja con quien quiere novela extensa de otro género. Trocitos de vida se presenta como lectura corta en castellano.",
+      "texto": "Trocitos de vida, de José Manuel Domínguez Ledesma, se presenta como una novela juvenil vinculada temáticamente con la religión y la espiritualidad. Su título remite a fragmentos de experiencias vitales, mientras que su clasificación permite reconocer una orientación espiritual. Interesa a lectores juveniles que buscan narrativa relacionada con estas cuestiones.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda dentro de los formatos disponibles. Con 174 páginas en castellano, la tapa blanda de Platero CoolBooks pesa poco y cabe en cualquier bolso para leer entre trayectos. Es la edición de 2026-09-01 de Trocitos de vida de José Manuel Domínguez Ledesma.",
+      "texto": "Trocitos de vida cuenta con 174 páginas en tapa blanda. Platero CoolBooks publica esta edición en castellano, fechada el 2026-09-01. El volumen de José Manuel Domínguez Ledesma lleva el ISBN 9791388290572.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "editorial",
         "fecha_publicacion",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De lo que no se puede hablar (Narrativa), de Ángel Barahona Plaza, permite comparar dos obras vinculadas a la expresión de experiencias personales y cuestiones difíciles de comunicar. Trocitos de vida, de José Manuel Domínguez Ledesma, se presenta como novela juvenil relacionada con la espiritualidad, mientras que De lo que no se puede hablar (Narrativa) destaca por plantear los límites de aquello que puede expresarse.",
+      "evidencias": [
         "titulo",
         "autores",
-        "formato_edicion"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494733956"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb4a687240ddf686",
-  "origen": "meta-web"
+  "fuente_hash": "401161a922d196be",
+  "origen": "copilot-web"
 }

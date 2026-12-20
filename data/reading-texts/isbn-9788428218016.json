@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y aficionados que quieren una guía visual de astronomía explicada en gráficos. No encaja con quien busque una obra de ficción o un tratado técnico extenso, porque Astronomía en gráficos: Una guía visual para estudiantes y aficionados es divulgación en 192 páginas.",
+      "texto": "Estudiantes y aficionados son los destinatarios nombrados en Astronomía en gráficos: Una guía visual para estudiantes y aficionados, de Giles Sparrow. El subtítulo anuncia una guía visual, de modo que los gráficos organizan la explicación astronómica.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda en edición de Ediciones Omega, con 192 páginas de contenido gráfico. Ese soporte permite ver los gráficos a buen tamaño y pasar páginas con rapidez, algo útil en una guía visual.",
+      "texto": "Astronomía en gráficos: Una guía visual para estudiantes y aficionados llega en tapa blanda de Ediciones Omega, con 192 páginas en castellano. Giles Sparrow no tiene Kindle ni audiolibro entre los formatos disponibles, así que la guía visual se consulta en ese impreso. La fecha editorial es 2026-09-01.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "formato_edicion",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Geografía en gráficos usa también los gráficos como recurso expositivo, aunque su materia es la geografía. Astronomía en gráficos: Una guía visual para estudiantes y aficionados traslada ese planteamiento visual a la astronomía para estudiantes y aficionados.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788428218009"
       ]
     }
   ],

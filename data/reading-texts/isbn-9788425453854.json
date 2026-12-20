@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 152 páginas, Pensar desde tierras indígenas (Salto de Fondo) se ajusta a quien busca ensayo y reflexión filosófica de lectura contenida. No encaja con lectores que priorizan relatos de acción o divulgación puramente técnica. Juan Alejandro Chindoy firma este título en Herder Editorial.",
+      "texto": "Pensar desde tierras indígenas (Salto de Fondo), de Juan Alejandro Chindoy, plantea el pensamiento filosófico desde una perspectiva vinculada a las tierras indígenas. Su enfoque interesa a lectores adultos que buscan reflexiones sobre la filosofía situadas en ese contexto, dentro de la colección Salto de Fondo.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato disponible para este ensayo de 152 páginas en Herder Editorial. Su encuadernación ligera favorece subrayar ideas y guardarlo en mochila para consulta puntual. No contempla edición digital ni audio en el catálogo.",
+      "texto": "Pensar desde tierras indígenas (Salto de Fondo) tiene 152 páginas en tapa blanda. Herder Editorial publica esta edición de Juan Alejandro Chindoy en castellano, con fecha de publicación de marzo de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Otro modo de pensar (Astrolabio Ciencias Sociales), de Alejandro Llano Cifuentes, comparte con Pensar desde tierras indígenas (Salto de Fondo) el interés por las formas de pensamiento. La diferencia está en la perspectiva anunciada: Juan Alejandro Chindoy sitúa la reflexión en tierras indígenas, mientras Alejandro Llano Cifuentes plantea otro modo de pensar dentro de Astrolabio Ciencias Sociales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431331207"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9b0e9e4edc1f73c5",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la narrativa contemporánea en castellano que prefieren obras de extensión reducida. Sus 128 páginas ofrecen una alternativa para quienes buscan lecturas más breves que las novelas de largo recorrido.",
+      "texto": "Albalucía Ángel entrega en Las andariegas / The Wanderers una pieza breve de Narrativa contemporánea de 128 páginas. Resulta adecuada para quienes prefieran una lectura concentrada en castellano bajo el sello Alfaguara.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
+        "numero_paginas",
         "idioma",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda y las 128 páginas hacen de esta edición un volumen manejable para llevar durante los desplazamientos. Aunque el título incorpora una denominación en inglés, la edición de Alfaguara está en castellano.",
+      "texto": "Tapa blanda es la única edición de Las andariegas / The Wanderers en Alfaguara. Cuenta con 128 páginas en castellano y fecha de publicación editorial 2027-03-16.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "titulo",
+        "editorial",
+        "numero_paginas",
         "idioma",
-        "editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Amado amo (Hispánica) comparte el terreno de la Narrativa contemporánea en español y un formato breve de lectura. Respecto a A la sombra de las muchachas en flor (En busca del tiempo perdido 2) (Literaturas), se separa de una arquitectura de ciclo extenso.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "idioma"
+      ],
+      "enlaces": [
+        "isbn-9788410299290",
+        "isbn-9791387975548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "725bf01da1a01d63",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

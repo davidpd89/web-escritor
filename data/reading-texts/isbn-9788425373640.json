@@ -4,23 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pepa Fraile firma Los abrazos prometidos, clasificado como novela histórica. Sus 432 páginas convienen a quien acepta una lectura larga; no a quien busca un relato corto o infantil.",
+      "texto": "Pepa Fraile firma Los abrazos prometidos como novela histórica adulta de 432 páginas. Grijalbo también lo sitúa junto a familia y crianza, historia y narrativa contemporánea. Salió en castellano el 16 de abril de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los abrazos prometidos, de Pepa Fraile, suma 432 páginas en la edición de Grijalbo. Kindle reduce el peso en viajes y permite leer en el móvil en ratos cortos sin perder el punto. Tapa blanda conserva la presencia física para regalar, prestar o releer en casa con marcadores.",
+      "texto": "Grijalbo ofrece Los abrazos prometidos, de Pepa Fraile, en tapa blanda y en Kindle. En papel son 432 páginas en castellano. No consta tapa dura ni audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La frontera lleva su nombre (Ficción), de Elena Moreno Scheredre, se acerca a Los abrazos prometidos como narrativa de ficción. Pepa Fraile aparece clasificada en novela histórica, con 432 páginas en Grijalbo.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
+        "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425376948"
       ]
     }
   ],

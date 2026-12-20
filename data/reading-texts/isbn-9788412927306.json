@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica con componente de aventuras en una extensión contenida. No encaja con quien prefiera narrativa contemporánea o una obra extensa de desarrollo lento.",
+      "texto": "Jorge del Río abre Kujira con Los muertos no reclaman, identificado en el título como el n.º 1. Sus 164 páginas lo hacen una entrega breve de aventuras para empezar la serie por el principio.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Cetus Editorial, con 164 páginas, así que la decisión es de uso y no de formato. Su poco grosor la hace cómoda para mochila, trayectos y lectura en sesiones cortas, y también para terminarla en pocos días sin cargar un volumen pesado. Para regalar o conservar en estantería, en cambio, la cubierta flexible protege menos que una rígida.",
+      "texto": "Cetus Editorial lanzó Los muertos no reclaman el 2024-09-10 como entrega 1 de Kujira, en castellano. Jorge del Río suma 164 páginas en tapa blanda, sin Kindle ni audiolibro para empezar la serie en digital o en audio.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cazador de shinigamis: 2 (Kujira), de Erik Reenberg, continúa la misma colección Kujira tras el n.º 1 de Jorge del Río. Cambia el autor y el foco pasa de los muertos que no reclaman a un cazador de shinigamis.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412927344"
       ]
     }
   ],

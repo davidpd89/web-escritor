@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia sobre Ceuta y melilla y seis siglos de soberanía, en 184 páginas de Gerardo Muñoz Lorente. La españolidad de Ceuta y melilla; historia de seis siglos de soberanía une historia y política, así que el tema tiene una carga de debate actual. No encaja con quien prefiera ficción, un asunto sin discusión política o una historia de otro territorio.",
+      "texto": "Seis siglos de soberanía sobre Ceuta y Melilla articulan La españolidad de Ceuta y melilla; historia de seis siglos de soberanía, firmado por Gerardo Muñoz Lorente. Resulta adecuado para quienes siguen el cruce entre historia y poder y política a lo largo de 184 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Almuzara ofrece un ejemplar ligero de 184 páginas para leer, subrayar y llevar a una charla o a clase. Al ser un libro breve de historia y política, el papel facilita marcar pasajes y volver a ellos al preparar un argumento. Para guardarlo junto a otros libros de historia, la encuadernación flexible ocupa poco en la estantería.",
+      "texto": "Almuzara edita este volumen en tapa blanda, en castellano, con 184 páginas fechadas el 13 de octubre de 2026. No hay alternativa en tapa dura, Kindle ni audiolibro dentro de las opciones recogidas en la ficha.",
       "evidencias": [
-        "categorias",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de La batalla diplomática y política en torno a la Crisis de Octubre, de Elier Ramírez Cañedo, centrada en un episodio diplomático concreto, el trabajo de Gerardo Muñoz Lorente abarca un arco de seis siglos en torno a Ceuta y Melilla. Con Nuestro día llegará: Una historia política del IRA (GENERAL), de Daniel Finn, comparte la dimensión política de un conflicto territorial, pero se ciñe al caso español.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9781925317244",
+        "isbn-9791388244001"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f77437931e353794",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

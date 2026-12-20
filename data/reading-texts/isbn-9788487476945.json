@@ -1,30 +1,47 @@
 {
   "id": "isbn-9788487476945",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rubellos Petrinus sitúa Espagiria Alquímica en religión y espiritualidad, con filosofía y ensayo entre sus temas editoriales y 176 páginas. Interesa a quien se acerque a lo alquímico desde ese marco, no a quien busque química práctica de laboratorio. Tampoco es ficción histórica, aunque el título evoque materia antigua.",
+      "texto": "Rubellos Petrinus trata la espagiria alquímica en Espagiria Alquímica, de Mirach, S.l. Quien busca filosofía y espiritualidad en torno a la alquimia encuentra ese tema nombrado de forma directa.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mirach, S.l. lo edita en tapa blanda de 176 páginas, formato único para lectura pausada, subrayado y anotaciones al margen. No consta Kindle ni audiolibro, así que no hay escucha ni consulta rápida en el móvil. Su extensión breve lo hace fácil de llevar y de retomar por capítulos.",
+      "texto": "Espagiria Alquímica, de Rubellos Petrinus, se compra en Mirach, S.l. con ISBN 9788487476945. La referencia de 2026-01-15 es en tapa blanda y tiene 176 páginas en castellano, una extensión breve para su tema alquímico. Kindle y audiolibro no figuran como alternativas recogidas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma",
+        "isbn13",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Advaita-Vedanta: Blanco y en botella., de Antonio Plana, nombra otra tradición espiritual, distinta de la espagiria alquímica de Rubellos Petrinus. Conciencia: Despertar a lo que somos, de Silvia Caselles Martínez, pone el acento en la conciencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399101379",
+        "isbn-9788409915774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "abc5a5c8dadfe6cf",
+  "fuente_hash": "900c12ad2d5c8fa5",
   "origen": "meta-web"
 }

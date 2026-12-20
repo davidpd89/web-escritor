@@ -4,26 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dinosaurios y búsqueda visual definen Busca que te busca. La era de los dinosaurios para público infantil. Quien espere un cuento largo con capítulos encontrará un álbum breve de 20 páginas.",
+      "texto": "Los dinosaurios son el tema de Busca que te busca. La era de los dinosaurios, un libro infantil de Benjamin BECUE. El título anuncia una actividad de búsqueda relacionada con estos animales prehistóricos, dentro de una publicación de 20 páginas orientada a lectores infantiles.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "20 páginas en tapa blanda de Auzou se abren en el suelo o sobre una mesa baja para buscar dinosaurios señalando con el dedo. No hay versión digital entre los formatos disponibles, así que el uso es mirar, hojear y volver a empezar. Su brevedad lo hace manejable para manos pequeñas y para guardar en una mochila infantil.",
+      "texto": "Busca que te busca. La era de los dinosaurios se presenta en tapa blanda y tiene 20 páginas. Auzou publica esta edición en castellano de Benjamin BECUE, fechada en enero de 2026. Su extensión corresponde a un libro infantil breve centrado en la búsqueda de dinosaurios.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
         "titulo",
-        "formatos_disponibles"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ecd8f5bca92ee751",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

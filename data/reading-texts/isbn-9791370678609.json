@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Futbolista Frustrado: ¿Alguna vez soñaste con jugar en Primera? se dirige a lectores que se identifican con la aspiración de dedicarse al fútbol. Su planteamiento temático resulta más cercano a los aficionados a este deporte que a quienes buscan lecturas ajenas al ámbito futbolístico.",
+      "texto": "El sueño de jugar en Primera articula El Futbolista Frustrado, de Paco Gregorio, entre narrativa contemporánea y ocio y tiempo libre. Grupo Editorial Círculo Rojo lo publica en 172 páginas, con el fútbol como conflicto declarado desde el subtítulo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 172 páginas en una edición flexible y manejable. Su extensión facilita llevar el libro durante los desplazamientos o repartir la lectura entre distintos momentos de ocio.",
+      "texto": "Grupo Editorial Círculo Rojo publica El Futbolista Frustrado en tapa blanda, en castellano. La edición impresa tiene 172 páginas y es el único formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "formato_edicion",
+        "idioma",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Velocismo: Novela épica ambientada en MotoGP: psicología del deporte y mucha velocidad traslada el conflicto deportivo al motociclismo. Gambito de dama (Literaturas), de Walter Tevis, cambia el campo de fútbol por el tablero de ajedrez que anuncia su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412918601",
+        "isbn-9788420460284"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d5d4251b30e6f939",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

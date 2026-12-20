@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La historia personal de Víctor Elías centra Yo sostenido: Historia de un juguete casi roto (Biografías y Memorias). Sus 224 páginas se sitúan entre las memorias y la escritura autobiográfica, con un título que apunta a una experiencia de fragilidad personal. Encaja con lectores adultos interesados en testimonios de vida, no con quienes buscan una novela de ficción.",
+      "texto": "Víctor Elías encabeza Yo sostenido: Historia de un juguete casi roto (Biografías y Memorias) en Biografías y memorias, con autoayuda y ensayo en la clasificación editorial. Sus 224 páginas presentan esa historia de un juguete casi roto en primera persona del título, Yo sostenido.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Booket ofrece Yo sostenido: Historia de un juguete casi roto (Biografías y Memorias) como libro de bolsillo en tapa blanda. Sus 224 páginas permiten llevar el relato personal de Víctor Elías en una edición física de formato compacto. Es una opción para quienes prefieren leer memorias en papel y conservar el ejemplar.",
+      "texto": "Booket lo registra como Libro de bolsillo · Booket, en Tapa blanda, para Yo sostenido: Historia de un juguete casi roto (Biografías y Memorias). Son 224 páginas en castellano con ISBN 9788408315445.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
         "edicion",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Recuérdame bailando (Biografías y Memorias), de Mara Torres, comparte Biografías y Memorias con Yo sostenido: Historia de un juguete casi roto (Biografías y Memorias), pero su título apunta al baile. Yo soy el Diego: 1 (Biografías y Memorias), de Diego Armando Maradona, repite el yo inicial y cambia el protagonista.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408323778",
+        "isbn-9788408066484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8e2f054530737b3e",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

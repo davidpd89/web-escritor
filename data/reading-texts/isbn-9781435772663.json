@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro de desarrollo personal con enfoque en economía y autoayuda. No encaja con quien busca una novela ni un manual técnico, porque es un ensayo breve de 194 páginas de Diego Segura.",
+      "texto": "Diego Segura plantea Todo en exceso es bueno entre autoayuda y economía, dos terrenos que la editorial combina. Lulu Press publica 194 páginas en castellano, dentro de desarrollo personal y economía y empresa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Todo en exceso es bueno, de Diego Segura, con 194 páginas, se lleva en una bolsa pequeña y se puede subrayar o anotar en los márgenes. En Kindle, ese mismo texto de 194 páginas se lleva entero en el móvil y se lee en trayectos cortos sin cargar con el libro. Quien prefiera escuchar no tiene audiolibro en esta edición, así que tendrá que elegir entre papel o pantalla.",
+      "texto": "Kindle y tapa blanda reparten la lectura de Todo en exceso es bueno entre pantalla e impreso. El volumen de Lulu Press suma 194 páginas en castellano y lleva el ISBN 9781435772663.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "autores"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprendiendo de los mejores 5: Tu desarrollo personal es tu destino nombra el desarrollo personal en el subtítulo. Arrogante: El libro de mentalidad de Isra Bravo centra su propuesta en la mentalidad de Isra Bravo, no en el exceso de Diego Segura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413444819",
+        "isbn-9788413444666"
       ]
     }
   ],

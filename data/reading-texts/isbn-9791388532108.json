@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lo que calla el humo encaja con lectores interesados en la narrativa contemporánea que buscan una lectura de cierta extensión. Sus 448 páginas se ajustan menos a quienes prefieren relatos breves o libros que puedan terminar en pocas sesiones.",
+      "texto": "Cris de la Hera firma Lo que calla el humo, una novela contemporánea de 448 páginas. Quien busca narrativa actual extensa en castellano tiene aquí la propuesta de Editorial Autografía.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 448 páginas de Lo que calla el humo en un volumen físico con cubierta flexible. Por su extensión, resulta adecuado reservar un espacio de lectura en casa y utilizar un marcapáginas para distribuir el contenido entre distintas sesiones.",
+      "texto": "Cris de la Hera publica Lo que calla el humo con Editorial Autografía únicamente en tapa blanda. Son 448 páginas de narrativa contemporánea en castellano, fechadas el 27 de noviembre de 2026, sin Kindle ni audiolibro.",
       "evidencias": [
+        "autores",
         "titulo",
+        "editorial",
         "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Beatus Iberus sigue a Rafael, viudo, recorriendo el Ebro en bicicleta a sus setenta años. Lo que calla el humo no anuncia un viaje ni un protagonista en su título, y se extiende hasta 448 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399308334"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7aebd29f8d7afa6a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

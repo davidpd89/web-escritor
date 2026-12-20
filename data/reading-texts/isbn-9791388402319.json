@@ -1,28 +1,31 @@
 {
   "id": "isbn-9791388402319",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales de la intervención educativa que trabajan en centros de internamiento de menores infractores y necesitan un proyecto de intervención. No encaja con quien busque una lectura divulgativa sobre menores, porque el título acota el contenido a la intervención en esos centros.",
+      "texto": "Centros de internamiento de menores infractores son el escenario del proyecto de intervención de Beatriz Gómez Raya. Quien trabaja en intervención con menores infractores tiene el ámbito en el subtítulo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en edición de Palmito Books, S.l. Sus 72 páginas lo hacen manejable para consultar durante el trabajo en el centro.",
+      "texto": "El cambio es posible. Proyecto de intervención en centros de internamiento de menores infractores., de Beatriz Gómez Raya, se publica en tapa blanda de Palmito Books con 72 páginas. Los formatos disponibles se limitan a esa tapa blanda, sin Kindle ni audiolibro en la ficha. El ISBN 9791388402319 identifica esta edición en castellano, distinta de otros proyectos de Beatriz Gómez Raya.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Construyendo futuro. Intervención educativa ante la delincuencia juvenil, también de Beatriz Gómez Raya, comparte autora y tema de intervención educativa ante la delincuencia juvenil. La diferencia está en el formato de trabajo: este libro presenta un proyecto de intervención en centros de internamiento, no una intervención en un contexto más abierto.",
+      "texto": "Construyendo futuro. Intervención educativa ante la delincuencia juvenil, de Beatriz Gómez Raya, comparte autora y menores en conflicto. Este proyecto se sitúa en centros de internamiento; el otro nombra la delincuencia juvenil en general.",
       "evidencias": [
         "titulo",
         "autores",
@@ -35,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec669e07313873b2",
+  "fuente_hash": "723cbeb4f72aad75",
   "origen": "meta-web"
 }

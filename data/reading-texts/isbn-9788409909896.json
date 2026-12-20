@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desnuda a los 50, de Sol Fernández, encaja con quien busca biografías y memorias en castellano contadas en primera persona. No encaja con quien busca ficción o un manual temático, porque consta como 160 páginas de vivencia personal.",
+      "texto": "Sol Fernández firma Desnuda a los 50 con un enfoque centrado en esa etapa vital, pensado para lectores interesados en relatos de vida en primera persona. Su extensión de 160 páginas permite una lectura breve y directa dentro del catálogo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se puede elegir entre Tapa blanda y Kindle. En tapa blanda, sus 160 páginas se prestan al regalo y a la lectura en papel; en Kindle se lleva entero en el móvil para leer en ratos cortos.",
+      "texto": "Tapa blanda y Kindle son las dos opciones registradas para Desnuda a los 50, con 160 páginas en la edición impresa de Solbella Fernández Fraile. Publicada el 2026-11-06 en castellano, la versión digital ofrece lectura electrónica sin edición física alternativa.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atrevi2: Emprendedores en primera persona, de Manuel Fernández comparte el tono testimonial de Desnuda a los 50, aunque el primer volumen se centra en trayectorias emprendedoras. Donde aún nadie miraba: Origen e historia de la Fundación Emet Arco Iris (Memorias y biografías), de Alfonso Fernández Zamorano amplía el foco hacia la historia institucional de una entidad.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789569986949",
+        "isbn-9791370204976"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "894607ea5cb166c0",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,26 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Luis Muñoz Jimeno firma Una epopeya americana/libertad: 1 (Ébano), narrativa contemporánea con misterio en 216 páginas. Quien prefiera evitar el misterio o busque una novela muy extensa tiene aquí una extensión media y ese género.",
+      "texto": "José Luis Muñoz Jimeno titula Una epopeya americana/libertad: 1 (Ébano), donde el título lo identifica como el n.º 1. Son 216 páginas de misterio con epopeya americana y libertad unidas por una barra en el nombre.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Una epopeya americana/libertad: 1 (Ébano), de José Luis Muñoz Jimeno, tiene 216 páginas de narrativa contemporánea y misterio, identificada por el título como el n.º 1. Su tapa blanda de Bohodón Ediciones da un volumen ligero para terminar en pocas sesiones, prestarlo o guardarlo sin ocupar como una edición rígida; al ser el único formato disponible, quien lea habitualmente en móvil o busque tapa dura para conservar la serie no tiene esa opción en esta edición.",
+      "texto": "Bohodón Ediciones S.l. fechó el 12 de enero de 2026 la salida en castellano de Una epopeya americana/libertad: 1 (Ébano), en tapa blanda y con 216 páginas. Su ISBN es 9791387719418 y no se recogen Kindle ni audiolibro.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Beltenebros: 560 (Letras Hispánicas), de Antonio Muñoz Molina, lleva numeración de colección clásica. Una epopeya americana/libertad: 1 (Ébano), de José Luis Muñoz Jimeno, se marca como n.º 1 en Ébano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788437621456"
       ]
     }
   ],

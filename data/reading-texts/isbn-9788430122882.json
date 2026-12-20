@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gabriel Marcel y sus Pensamientos orientan Tú no morirás: Pensamientos: 128 (El Peso de los Días) a lectores de filosofía. Quien busque una novela o un manual sistemático encontrará una forma más fragmentaria por el subtítulo.",
+      "texto": "Gabriel Marcel reúne aquí pensamientos en el volumen 128 de El Peso de los Días, titulado Tú no morirás. Son 160 páginas de filosofía en forma breve, pensadas para leer por fragmentos y volver sobre cada idea.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tú no morirás: Pensamientos: 128 (El Peso de los Días), de Gabriel Marcel, se queda en 160 páginas en tapa blanda de Ediciones Sígueme. Su brevedad lo hace llevable para sesiones cortas de filosofía y para releer fragmentos marcados, como volumen físico de bolsillo amplio.",
+      "texto": "Ediciones Sígueme publica Tú no morirás en tapa blanda, con 160 páginas en castellano. No figura otra encuadernación ni versión en Kindle o audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fenomenología del dolor del cuerpo: 148 (Hermeneia), de Agustín Serrano de Haro, comparte el enfoque fenomenológico, aunque centra su objeto en el dolor corporal. Tú no morirás, en cambio, se presenta como pensamientos de Gabriel Marcel dentro de El Peso de los Días.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430122905"
       ]
     }
   ],

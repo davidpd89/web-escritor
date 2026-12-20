@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a aficionados al polo y lectores interesados en la historia de las instituciones deportivas. Su enfoque histórico e institucional resulta distinto del que buscan quienes necesitan aprender las reglas o la técnica de este deporte.",
+      "texto": "Historia de la Polo Association of the River Plate, de Maximiliano N. Colella, recorre esa institución en 226 páginas. Editorial Autores de Argentina lo publica en castellano y lo incluye en tiempo libre. El interés está acotado a la Polo Association of the River Plate.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 226 páginas se presentan en una edición en tapa blanda y en castellano. El formato físico permite alternar la lectura continuada con consultas posteriores y marcar los pasajes de interés histórico.",
+      "texto": "Editorial Autores de Argentina edita en castellano sus 226 páginas con fecha editorial de 19 de noviembre de 2026. Tapa blanda es el único formato disponible para la historia firmada por Maximiliano N. Colella. Su ISBN es 9789878785196.",
       "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Balón de Estado: Geopolítica, propaganda y diplomacia deportiva en la historia de los Mundiales trata los Mundiales desde la geopolítica. Historia de la Polo Association of the River Plate se limita a esa asociación de polo.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370674731"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dc23569975ca5da4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

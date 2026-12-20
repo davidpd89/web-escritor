@@ -1,36 +1,43 @@
 {
   "id": "isbn-9791387960391",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en fotografía que transforma lo cotidiano en asombro y en el porfolio de Chema Madoz con textos de Irene Vallejo, Nazareth Castellanos y Borja Casani. No encaja con quien espere una novela o un relato lineal, porque el eje son imágenes, en su mayoría inéditas.",
+      "texto": "Imágenes en su mayoría inéditas de Chema Madoz protagonizan Manual de un distraído. Textos de Irene Vallejo, Nazareth Castellanos y Borja Casani acompañan ese porfolio visual.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, con 312 páginas. En tapa dura las 312 páginas resisten la relectura visual y la exposición prolongada, y el volumen sirve como catálogo de la exposición en la sala Canal de Isabel II.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Un clavel hecho con virutas de un lápiz o un castillo de naipes sujeto con andamios ejemplifican su transformación de lo cotidiano. También aparecen una librería confundida con teclas de piano y un ovillo de hilo con una araña dentro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "La Fábrica Editorial publica el porfolio de Chema Madoz en tapa dura, con 312 páginas. Los textos de Irene Vallejo, Nazareth Castellanos y Borja Casani van dentro de ese mismo volumen impreso. No hay Kindle ni audiolibro listados.",
+      "evidencias": [
+        "editorial",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El infinito en un junco: La invención de los libros en el mundo antiguo: 105 (Biblioteca de Ensayo / Serie mayor), de Irene Vallejo, centrado en la historia del libro, este reúne fotografías de Chema Madoz con textos breves de Vallejo, Castellanos y Casani. Respecto a El cerebro en danza: 39 (ensayo), de Nazareth Castellanos, Joaquín de Luz, no explica danza y neurociencia, sino un universo visual poético.",
+      "texto": "El infinito en un junco: La invención de los libros en el mundo antiguo: 105 (Biblioteca de Ensayo / Serie mayor) es un ensayo de Irene Vallejo sobre los orígenes del libro. Aquí Irene Vallejo aporta un texto, pero el centro son las imágenes de Chema Madoz.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418657887",
         "isbn-9788466393041",
         "isbn-9788417860790"
       ]
@@ -38,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e81a93a8afaa9c99",
+  "fuente_hash": "df2bb2ffe6fd11a3",
   "origen": "meta-web"
 }

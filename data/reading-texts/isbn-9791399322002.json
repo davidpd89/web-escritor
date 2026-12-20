@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Caso: El novato: Serie del inspector Paco López encaja con lectores de misterio interesados en las investigaciones policiales y los personajes recurrentes. Sus 410 páginas responden a quienes buscan una lectura extensa, frente a quienes prefieren relatos policiales independientes y breves.",
+      "texto": "José Hernández Mondéjar sitúa Caso: El novato: Serie del inspector Paco López en una extensión de 410 páginas editada por Salamanquesa Ediciones el 18 de noviembre de 2026. Conviene a quienes buscan una novela extensa de intriga policial en español.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 410 páginas de esta entrega de la serie policial. El soporte físico facilita marcar pasajes y volver a fragmentos anteriores durante la lectura de la investigación.",
+      "texto": "Salamanquesa Ediciones distribuye este título exclusivamente en Tapa blanda, con 410 páginas y ISBN 9791399322002. Su ficha figura como Tapa blanda · Salamanquesa Ediciones sin variantes digitales.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Beltenebros: 560 (Letras Hispánicas), de Antonio Muñoz Molina: Beltenebros: 560 (Letras Hispánicas), de Antonio Muñoz Molina, esta entrega se presenta vinculada a la Serie del inspector Paco López y con 410 páginas. Con Cielo rojo sobre Glasgow (Serie Joseph Gunner 1) (Andanzas), de Alan Parks: Cielo rojo sobre Glasgow (Serie Joseph Gunner 1) (Andanzas), de Alan Parks coincide en el seguimiento seriado de un investigador, pero cambia el marco y la autoría a José Hernández Mondéjar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788437621456",
+        "isbn-9788411077958"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "492727266d5f8895",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

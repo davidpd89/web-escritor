@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manuel Valero Gómez reúne en Noche entreabierta: 57 un volumen de poesía de 68 páginas adecuado para lectores adultos acostumbrados a textos breves y líricos. Quien busque una trama argumental o un desarrollo ensayístico largo no conectará con esta propuesta.",
+      "texto": "Manuel Valero Gómez titula Noche entreabierta: 57 un libro de poesía de 68 páginas. Quien busca un poemario breve organizado en torno a esa noche entreabierta tiene extensión e imagen central antes de abrirlo. El 57 del título lo distingue dentro de la propuesta de Averso Poesía.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Su presentación en tapa blanda de 68 páginas facilita llevarlo en el bolsillo y releer poemas sueltos sin apenas volumen. No dispone de edición electrónica ni de audio en los formatos disponibles.",
+      "texto": "Averso Poesía publica Noche entreabierta: 57 en tapa blanda y en castellano, con 68 páginas. Manuel Valero Gómez queda en ese impreso breve como único formato disponible, sin Kindle ni audiolibro en la lista. La decisión se limita a ese volumen corto en papel.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "formatos_disponibles"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la noche comparte la noche del título, pero sin el entreabierta ni el 57 de Manuel Valero Gómez. 100 poemas para matar el tiempo anuncia 100 poemas y una finalidad temporal distinta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791370332082"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e0636faff7d7f2b9",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

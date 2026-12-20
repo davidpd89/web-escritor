@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que siguen romance juvenil en formato largo, con Bloom nº 01 (Cómic infantil juvenil) de Kevin Panetta, Savanna Ganucheau. No encaja con quien busca novela solo texto o un autoconclusivo, porque la historia está planteada como cómic de 368 páginas.",
+      "texto": "Kevin Panetta y Savanna Ganucheau firman Bloom nº 01, pensado para lectores jóvenes que siguen historias dibujadas por entregas. El título lo identifica como el n.º 01 y la lectura se extiende durante 368 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda en los formatos disponibles, con 368 páginas que soportan bien la lectura visual continuada. Al ser de Planeta Cómic, la edición en tapa blanda se guarda como tomo único en la estantería.",
+      "texto": "Bloom nº 01 (Cómic infantil juvenil), de Kevin Panetta y Savanna Ganucheau, se publica en tapa blanda por Planeta Cómic, ISBN 9788413426129. Son 368 páginas en castellano, con fecha 2022-06-01, una extensión larga para un n.º 01. No consta Kindle junto a ese volumen impreso, así que la opción recogida es la tapa blanda de 368 páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Honey lemon soda 1 (Shôjo) también abre numeración, pero se presenta como Shôjo frente a Cómic infantil juvenil de Bloom nº 01 (Cómic infantil juvenil). Hace falta más que una cara bonita para enamorarme nº 08: 8 (Manga Shojo) sitúa el enamoramiento ya en el título y va por el nº 08.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387918286",
+        "isbn-9791387962203"
       ]
     }
   ],

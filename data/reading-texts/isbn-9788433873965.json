@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788433873965",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales que trabajan con programas y políticas públicas y necesitan teoría y metodología. No es una lectura divulgativa general ni un ensayo breve, con 320 páginas.",
+      "texto": "Margarita Pérez Sánchez y Francisco Javier Alarcón González firman un manual sobre evaluación de programas y política públicas. La colección Manuales Major y el subtítulo teoría, metodología y perspectivas actuales lo sitúan en formación universitaria.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 320 páginas de Margarita Pérez Sánchez y Francisco Javier Alarcón González se trabajan mejor sobre la mesa: subrayar, comparar apartados y volver a la metodología al preparar un trabajo. La edición de Editorial Universidad de Granada en papel facilita usarlo como manual de consulta durante un curso. Para estudiar por capítulos, hojear hacia atrás resulta más rápido que en una lectura lineal.",
+      "texto": "Editorial Universidad de Granada lo edita en tapa blanda con 320 páginas. No consta Kindle ni audiolibro para Evaluación de programas y política públicas: teoría, metodología y perspectivas actuales (Manuales Major).",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores",
         "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sistema político Español (GRADO) comparte el terreno político y universitario de Evaluación de programas y política públicas: teoría, metodología y perspectivas actuales (Manuales Major). Planeación para el Desarrollo Municipal: (Manual) se centra en lo municipal, frente a los programas y la política públicas del título de Margarita Pérez Sánchez y Francisco Javier Alarcón González.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781506538631",
+        "isbn-9788436281842"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34e0ad24eafd0edb",
+  "fuente_hash": "08b35f816b44499d",
   "origen": "meta-web"
 }

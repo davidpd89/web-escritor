@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ema Dinkel plantea una novela romántica juvenil de 464 páginas, centrada según el título en no dejar que el pasado limite. Encaja mal con quien busque una lectura corta o ajena al romance contemporáneo juvenil.",
+      "texto": "Altitud se anuncia en Romántica con el subtítulo No dejes que el pasado te corte las alas. Ema Dinkel lo orienta al público juvenil, entre romance y juvenil. Sus 464 páginas corresponden a una historia extensa marcada por ese pasado.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "464 páginas de Ema Dinkel ocupan bastante en la mochila, así que Kindle ayuda si Altitud: No dejes que el pasado te corte las alas (Romántica) se lee en autobús, en esperas o a ratos antes de dormir. La tapa blanda conviene para subrayar escenas, prestar el ejemplar o colocarlo junto a otros romances juveniles. Quien lea en sesiones largas en casa notará menos la diferencia de peso y ganará el objeto físico.",
+      "texto": "464 páginas tiene el ejemplar en tapa blanda de Altitud: No dejes que el pasado te corte las alas (Romántica), de Ema Dinkel, publicado por Fandom Books. La edición en castellano, fechada el 2026-05-07 con ISBN 9788419831798, también está en Kindle. No consta audiolibro, así que la elección queda entre ese impreso extenso y la versión digital.",
       "evidencias": [
         "numero_paginas",
-        "autores",
-        "titulo",
         "formatos_disponibles",
-        "categorias"
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Entre líneas (Romántica), de Mai M. Moreno, comparte la etiqueta Romántica con Altitud. Ema Dinkel pone el pasado y las alas en el subtítulo; el otro título se resume en ese entre líneas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419831590"
       ]
     }
   ],

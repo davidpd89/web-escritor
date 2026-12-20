@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el desarrollo personal y su relación con el ámbito económico y profesional. La persona que eliges ser (Un café con Marisa) / The Person You Choose to Be (Coffee with Marisa), de Marisa Lazo, se sitúa en la autoayuda; no corresponde a una novela ni a un manual técnico especializado.",
+      "texto": "Marisa Lazo presenta La persona que eliges ser (Un café con Marisa) / The Person You Choose to Be (Coffee with Marisa) como desarrollo personal. El subtítulo Un café con Marisa marca un tono de conversación en 240 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 240 páginas de La persona que eliges ser (Un café con Marisa) / The Person You Choose to Be (Coffee with Marisa). Es un volumen físico en castellano publicado por Penguin Random House Grupo Editorial, que permite consultar y retomar sus contenidos en papel.",
+      "texto": "Penguin Random House Grupo Editorial reúne tapa blanda, Kindle y audiolibro para La persona que eliges ser (Un café con Marisa) / The Person You Choose to Be (Coffee with Marisa). El impreso tiene 240 páginas.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Horneando el éxito / Baking Success, de Gabriel Torres, también une trayectoria personal y éxito, con la cocina en el título. Esencialismo (Edición especial 10.º aniversario) / Essentialism (10th Anniversary Special Edition), de Greg McKeown, se centra en lo esencial.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073864596",
+        "isbn-9786073878982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da0b4fffafdef2bc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "27f2f04611250fa1",
+  "origen": "meta-web"
 }

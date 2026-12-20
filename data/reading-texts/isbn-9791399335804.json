@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en las relaciones entre la cultura visual, el mundo vegetal y los medios. Su planteamiento ensayístico se aleja de las necesidades de quienes buscan instrucciones prácticas de jardinería o ejercicios de diseño.",
+      "texto": "Imágenes, plantas y entornos de los medios son los tres ejes que anuncia Superficies vivas. Abelardo Gil-Fournier y Jussi Parikka firman un ensayo de 464 páginas sobre esa relación.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 464 páginas en un volumen físico destinado a una lectura extensa. La posibilidad de incorporar marcadores y anotaciones facilita recuperar conceptos durante sucesivas sesiones de lectura o estudio.",
+      "texto": "Bartlebooth publica Superficies vivas: Imágenes, plantas y entornos de los medios: 14 (Colección) en tapa blanda. El ensayo ocupa 464 páginas en castellano.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apocalipsis cine, de Peter Szendy, comparte el interés por las imágenes que Superficies vivas lleva a plantas y entornos de los medios. Peter Szendy acota su título al cine, mientras Abelardo Gil-Fournier y Jussi Parikka amplían el campo a las superficies vivas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789566439059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "18b0770be9bff725",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

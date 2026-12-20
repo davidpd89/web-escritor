@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de Andrew Huberman se dirige a personas interesadas en abordar el bienestar corporal desde la ciencia y la psicología con una orientación práctica. Sus 720 páginas encajan con quienes buscan una lectura extensa sobre salud, más que con quienes prefieren una introducción breve al tema.",
+      "texto": "Andrew Huberman plantea Protocolos: La Hoja de Ruta Hacia El Bienestar / Protocols: An Operating Manual for the Human Body como manual del cuerpo humano. Sus 720 páginas exigen una consulta por partes, no una lectura breve.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite marcar y consultar directamente distintos pasajes de sus 720 páginas. Kindle facilita localizar términos y recuperar anotaciones digitales sin transportar el volumen físico. El audiolibro permite distribuir la escucha entre paseos, desplazamientos y otras actividades cotidianas.",
+      "texto": "La salida editorial es el 30 de marzo de 2027, con Kindle y audiolibro además del impreso. Ese impreso va encuadernado en tapa blanda y alcanza 720 páginas. El ISBN 9786073950466 identifica la referencia en papel en castellano.",
       "evidencias": [
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Protocolos, de Andrew Huberman, es la otra edición afín con el mismo planteamiento de protocolos. Dormir para vivir: La ciencia del descanso en la era del cansancio, de Alfredo Rodríguez-Muñoz, estrecha el tema al descanso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408327370",
+        "isbn-9791387534271"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fc0da6922ca82045",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

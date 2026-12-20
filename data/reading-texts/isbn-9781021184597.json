@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La joya perdida: Diálogo dramático en prosa, original, de Josep Casulleras I Tenes, encaja con lectores que buscan una pieza breve para leer de una sentada o ensayar. Sus 20 páginas la hacen accesible como primer contacto con el diálogo dramático. No encaja con quien quiere una obra extensa o una novela.",
+      "texto": "El diálogo dramático en prosa es la forma elegida por Josep Casulleras I Tenes para La joya perdida: Diálogo dramático en prosa, original. La obra pertenece al teatro y presenta una estructura basada en el diálogo, con la joya perdida como elemento central de su título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, así que no hay que comparar ediciones. Sus 20 páginas forman un cuadernillo muy ligero, fácil de llevar y de leer en poco tiempo. La tapa blanda basta para una pieza tan breve.",
+      "texto": "La joya perdida: Diálogo dramático en prosa, original tiene 20 páginas en la edición de tapa blanda de Legare Street Press. El texto está publicado en castellano, lleva el ISBN 9781021184597 y tiene fecha editorial del 18 de julio de 2023.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El maestro de esgrima: Comedia en un acto y en prosa, de Juan De La Puerta Vizcaino, comparte con La joya perdida: Diálogo dramático en prosa, original el uso de la prosa teatral, pero se presenta como comedia de un acto. La malquerida: Drama en tres actos y en prosa, de Jacinto Benavente, también utiliza la prosa, aunque organiza su estructura en tres actos; Josep Casulleras I Tenes identifica su obra como diálogo dramático.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021175625",
+        "isbn-9781021172839"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c4702a0430a57451",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

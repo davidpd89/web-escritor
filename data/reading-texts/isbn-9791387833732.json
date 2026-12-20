@@ -4,19 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antoni Gaudí, vida y obra resume el pacto con el lector: trayectoria y producción en 416 páginas de Armand Puig. Quien prefiera una novela o un texto breve sobre arquitectura tendrá que asumir esa extensión.",
+      "texto": "Armand Puig recorre Antoni Gaudí, vida y obra (Biografía) en Arpa Editores. Vida y obra marcan el doble recorrido sobre Gaudí, en 416 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entre Tapa blanda y Kindle, el papel favorece consultar y regalar un volumen de 416 páginas. Kindle reduce el peso si la lectura va a repartirse entre casa y desplazamientos.",
+      "texto": "Tapa blanda de 416 páginas o Kindle: Arpa Editores anuncia esas dos vías para Antoni Gaudí, vida y obra (Biografía), ISBN 9791387833732. La impresa fija la paginación en castellano; no consta audiolibro ni tapa dura.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "titulo",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antoni Gaudí (Contemporánea | Ensayo), de Gijs van Hensbergen, trata también a Antoni Gaudí y se anuncia como Ensayo. Antoni Gaudí, vida y obra (Biografía), de Armand Puig, se anuncia como Biografía y une vida y obra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466388306"
       ]
     }
   ],

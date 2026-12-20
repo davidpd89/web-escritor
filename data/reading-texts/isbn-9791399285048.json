@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de Ensayo y Psicología que quieran un texto breve de Lou Andreas-Salomé, con 90 páginas. Queda fuera quien busque una novela o un manual extenso, porque su extensión y su inclusión editorial es ensayo.",
+      "texto": "Noventa páginas concentran la aproximación de Lou Andreas-Salomé a la vida psíquica vinculada al sexo. Psicosexualidad: 213 (Centellas) conviene a quien busca un ensayo corto en el cruce entre psicología y pensamiento. Su extensión reducida favorece una lectura directa centrada en los conceptos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Psicosexualidad: 213 (Centellas) figura en Tapa blanda. Con 90 páginas, la tapa blanda de Olañeta Ediciones se lee de una sentada y se guarda fácil para consulta corta.",
+      "texto": "Olañeta Ediciones publica esta entrega únicamente en tapa blanda, con fecha 2026-10-28. El volumen consta de 90 páginas en castellano, identificado como 213 (Centellas). Quien busque versión digital o sonora no dispone de ellas en esta ficha.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El erotismo: 215 (Centellas), de Lou Andreas-Salomé comparte autora y serie, prolongando el examen conceptual hacia el fenómeno erótico. En diálogo con El vínculo emocional con el dinero: un ensayo de psicología aplicada, de Agustina Villarreal, se aproxima por el cruce psicológico, aunque este título mantiene el marco de la autora en la colección Centellas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399285093",
+        "isbn-9786316521590"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fe6718ff27e1ded2",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

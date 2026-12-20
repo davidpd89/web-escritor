@@ -1,30 +1,45 @@
 {
   "id": "isbn-9788466245487",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adicción a las Pantallas en la Adolescencia: 4 (Psicología de la Conducta), de Borja Quicios Abergel, encaja con madres, padres y educadores que conviven con adolescentes y quieren entender esa conducta. Quien busque una novela sobre adolescencia o un tratado clínico general no encontrará aquí ese enfoque.",
+      "texto": "Borja Quicios Abergel trata la adicción a las pantallas en la adolescencia dentro de Psicología de la Conducta. El título lo identifica como el n.º 4 de esa serie y Libsa lo incluye en psicología.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial",
+        "titulo",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Adicción a las Pantallas en la Adolescencia: 4 (Psicología de la Conducta), de Borja Quicios Abergel, se consulta con facilidad en casa o en el aula. Con 128 páginas, permite localizar un tema concreto sin recorrer un volumen extenso.",
+      "texto": "Adicción a las Pantallas en la Adolescencia: 4 (Psicología de la Conducta), de Borja Quicios Abergel, tiene 128 páginas en Libsa. Su fecha es 2026-06-16 y consta en tapa blanda en castellano, sin Kindle ni audiolibro citados.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bullying en la Adolescencia: 3 (Psicología de la Conducta) precede en numeración a este n.º 4 y cambia las pantallas por el bullying. TDAH En la Adolescencia: 1 (Psicología de la Conducta) abre la serie con otro foco, el TDAH.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466245470",
+        "isbn-9788466245494"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e415e816b6f4c39",
+  "fuente_hash": "ed8a7e2b78c652a0",
   "origen": "meta-web"
 }

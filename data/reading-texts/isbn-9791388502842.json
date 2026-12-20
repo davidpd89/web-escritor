@@ -1,27 +1,46 @@
 {
   "id": "isbn-9791388502842",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Matemáticas que se tocan: Grupos interactivos con materiales manipulativos para comprender las matemáticas., de Raquel Collado Sánchez, encaja con docentes que trabajan las matemáticas con grupos interactivos y materiales manipulativos. No encaja con quien busque un libro de ejercicios para resolver en solitario ni con lectores infantiles.",
+      "texto": "Grupos interactivos con materiales manipulativos son el procedimiento que Raquel Collado Sánchez propone para comprender las matemáticas. Son 112 páginas de manual, centradas en tocar y trabajar en grupo.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 112 páginas se consultan con facilidad en el aula y se llevan de una clase a otra. Solo está disponible en ese formato, pensado para la consulta en papel durante la preparación y el trabajo en grupo.",
+      "texto": "Raquel Collado Sánchez publica Matemáticas que se tocan en tapa blanda de Palmito Books, con 112 páginas en castellano sobre grupos interactivos con materiales manipulativos. No hay tapa dura, Kindle ni audiolibro para este manual.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "edicion",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Construir para comprender: experimentación y tecnología en el taller de Educación Primaria comparte el comprender mediante la práctica con Matemáticas que se tocan. Ángel Javier Lozano Núñez se centra en el taller de Educación Primaria y Raquel Collado Sánchez en grupos interactivos con materiales manipulativos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388502385"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "23ba78f164d7d6b5",
+  "fuente_hash": "8047cce3bfcf6856",
   "origen": "meta-web"
 }

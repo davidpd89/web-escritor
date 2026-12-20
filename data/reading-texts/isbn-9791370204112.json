@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que leen poesía en castellano y disfrutan de un libro breve para leer despacio. No encaja con quien busque una novela ni con quien prefiera poemas pensados para público infantil.",
+      "texto": "Jesus Ruiz Mantilla publica Revés en Contraverso como libro de poesía de 126 páginas, con fecha 2026-06-09. El título de una sola palabra, Revés, no añade subtítulo ni colección que explique el poemario. Esa presentación seca distingue el volumen de poemarios anunciados por un tema explícito en portada.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Revés, de Jesus Ruiz Mantilla, existe solo en tapa blanda en la edición de Contraverso del 2026-06-09. Son 126 páginas de poesía en castellano. Kindle y audiolibro no figuran entre los formatos disponibles para este poemario.",
       "evidencias": [
         "titulo",
         "autores",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "categorias",
         "idioma"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 126 páginas se prestan a la lectura en voz baja y a la relectura de poemas sueltos. La edición de Contraverso en castellano se guarda con facilidad junto a otros libros de poesía.",
+      "modulo": "lecturas_afines",
+      "texto": "A solas, de María Jesús Martínez Ramos, comparte la brevedad titular con Revés, aunque apunta a la soledad y no a un revés. Arqueologías: 1765 (La Cruz del Sur), de Ada Salas, se diferencia por llevar colección y numeración en el título.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410907539",
+        "isbn-9788418935619"
       ]
     }
   ],

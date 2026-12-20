@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan un libro breve sobre monstruos, con 40 páginas. Quien espere una novela larga o una historia sin ilustraciones encontrará un planteamiento distinto, ya que el título lo presenta dentro de Ilustres ilustrados.",
+      "texto": "Bibi pregunta Y tú, ¿qué monstruo eres? (Ilustres ilustrados) en un libro clasificado en Infantil y juvenil. Gribaudo Kids lo edita con 40 páginas, medida propia de álbum infantil.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Y tú, ¿qué monstruo eres? (Ilustres ilustrados), de Bibi, se ofrece solo en tapa dura en la edición de Gribaudo Kids. Sus 40 páginas en castellano quedan protegidas para la manipulación repetida propia de un libro infantil y para entregarlo como regalo. Quien prefiera leer en pantalla no tiene una alternativa entre los formatos disponibles.",
+      "texto": "Bibi publica Y tú, ¿qué monstruo eres? (Ilustres ilustrados) en Gribaudo Kids solo en Tapa dura. Son 40 páginas en castellano, clasificado en Infantil y juvenil, con fecha 2025-10-08 y sin formato digital registrado.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dinosaurios contra alienígenas (Ilustres ilustrados), de Andrea Castellani, comparte la colección Ilustres ilustrados indicada en el título. Y tú, ¿qué monstruo eres? (Ilustres ilustrados) se diferencia al formular una pregunta sobre ser un monstruo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412763164"
       ]
     }
   ],

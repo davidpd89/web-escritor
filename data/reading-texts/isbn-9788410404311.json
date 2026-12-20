@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gekiga. La revolución del manga encaja con lectores interesados en el manga como manifestación artística y en el ensayo sobre cultura gráfica. Su orientación temática lo distingue de las obras destinadas a quienes buscan exclusivamente una historia de ficción contada mediante viñetas.",
+      "texto": "El gekiga, presentado como revolución del manga, es el tema de Ryan Holmberg en 352 páginas de Satori Ediciones. Es para quien lee manga y quiere un ensayo histórico sobre ese movimiento concreto, no una historia dibujada.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 352 páginas de Gekiga. La revolución del manga se presentan en tapa blanda y en castellano. El formato físico permite señalar pasajes y volver a ellos durante una lectura centrada en el estudio del manga.",
+      "texto": "352 páginas en tapa blanda forman Gekiga. La revolución del manga, de Ryan Holmberg, en Satori Ediciones y en castellano desde el 11 de mayo de 2026. El ensayo sobre el gekiga queda en ese volumen impreso extenso, sin Kindle, audiolibro ni tapa dura.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manga + anime. Una mirada transdisciplinar (Arte), de José Andrés Santiago Iglesias, amplía el foco al anime. Ryan Holmberg se concentra en el gekiga y su revolución dentro del manga.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410404038"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dbe1935c7d061124",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

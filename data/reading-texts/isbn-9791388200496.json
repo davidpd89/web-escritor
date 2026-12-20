@@ -1,33 +1,37 @@
 {
   "id": "isbn-9791388200496",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la serie de Eme Moragues dedicada a compositores y busca el volumen centrado en wolfgang amadeus Mozart. No encaja con quien espere una biografía extensa al uso: son 73 páginas enmarcadas en arte y diseño y firmadas por Eme Moragues.",
+      "texto": "wolfgang amadeus Mozart encabeza el Vol. V de Eme Moragues, de 73 páginas. Es la entrega a localizar cuando el recorrido por Obra musical eme moragues se hace buscando compositores concretos y toca detenerse en wolfgang amadeus Mozart. El Séptimo Cielo lo publica en castellano el 2026-10-01.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda entre los formatos disponibles, con 73 páginas editadas por El Séptimo Cielo. Ese acabado permite llevar el volumen y consultarlo en el atril sin depender de pantalla.",
+      "texto": "73 páginas forman el Vol. V + wolfgang amadeus Mozart en tapa blanda con El Séptimo Cielo. La fecha editorial es 2026-10-01 y el idioma recogido es castellano. No hay otra presentación entre los formatos disponibles, ni Kindle ni audiolibro, para esta entrega de Eme Moragues.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
         "editorial",
-        "titulo"
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y estructura con Obra musical eme moragues: Vol VIII + Franz Schubert, de Eme Moragues, ambos organizados por compositor dentro de la misma colección. Frente a Obra musical eme moragues: Vol. I + ludwig van Beethoven, este Vol. V + wolfgang amadeus Mozart mantiene a Eme Moragues pero cambia de figura estudiada.",
+      "texto": "Obra musical eme moragues: Vol. II + Franz Joseph haydn pertenece a la misma secuencia numerada. Se distingue de este Vol. V por el compositor citado, Franz Joseph haydn en lugar de wolfgang amadeus Mozart.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo"
       ],
       "enlaces": [
@@ -41,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "98017c097d7b21c8",
+  "fuente_hash": "e29173a22784e1a4",
   "origen": "meta-web"
 }

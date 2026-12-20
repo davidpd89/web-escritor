@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lo que no te podíamos contar encaja con lectores adultos que disfrutan de la narrativa contemporánea y de novelas breves. No encaja con quien busque un ensayo ni con quien prefiera novelas extensas.",
+      "texto": "Lo que no te podíamos contar, de Diego Vrsalovic Huenumilla, pertenece a la narrativa contemporánea y presenta desde el título una situación relacionada con aquello que permanece sin contar. Sus 128 páginas ofrecen una extensión breve dentro de la ficción contemporánea, con el acto de revelar información como referencia expresiva del título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 128 páginas se leen en pocas sesiones y se prestan a la relectura. Al ser el único formato disponible, la edición de RIL Editores en castellano es la opción para esa lectura.",
+      "texto": "RIL Editores publica Lo que no te podíamos contar en tapa blanda, con 128 páginas. La edición de Diego Vrsalovic Huenumilla está escrita en castellano y fechada en enero de 2024; esta encuadernación corresponde al formato recogido para la obra.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Quemarse la cabeza comparte con Lo que no te podíamos contar su pertenencia a la narrativa contemporánea y su publicación por RIL Editores. Diego Márquez Parot utiliza un título que evoca el desgaste mental, mientras que Diego Vrsalovic Huenumilla apunta hacia una información que permanece sin comunicar; esta última obra tiene 128 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560115973"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "65e2793ca02c3337",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

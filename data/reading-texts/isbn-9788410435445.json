@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Dacia Maraini y busca ensayo en un volumen de 200 páginas. No encaja si quiere ficción o guías prácticas, porque Buscando a Emma (Maestrale) se encuadra en ensayo y en esa extensión media.",
+      "texto": "Dacia Maraini sitúa este ensayo de 200 páginas en la colección Maestrale de Altamarea Ediciones, con fecha de 2026-10-14. Conviene a quienes buscan un texto ensayístico contenido en extensión y enmarcado en ese sello.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Buscando a Emma (Maestrale) presenta sus 200 páginas en la edición de Altamarea Ediciones, cómoda para anotar y conservar en biblioteca. Al ser el único formato entre los disponibles, centra la lectura en papel sin opción digital asociada.",
+      "texto": "Altamarea Ediciones comercializa Buscando a Emma (Maestrale) únicamente en Tapa blanda, con 200 páginas. El ISBN 9788410435445 no presenta alternativa en Kindle ni en tapa dura.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Escribir la intimidad: 04 (Maestrale), de Annie Ernaux, Rose-Marie Lagrave, este título comparte la colección Maestrale pero cambia la firma a Dacia Maraini. Con Deberías alegrarte: Lo que no se cuenta de la depresión posparto: 52 (Ensayo), de Diana Oliver coincide en el marco de ensayo, sin replicar su enfoque temático explícito.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387938390",
+        "isbn-9788410435704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "957f24968bc372e2",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

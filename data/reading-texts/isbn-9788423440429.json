@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ensayo y política de actualidad para quien sigue debates sobre medio ambiente y planteamientos de derechas. Descarta a quienes buscan ficción narrativa, intriga o lectura infantil.",
+      "texto": "Toni Timoner y Luis Quiroga plantean soluciones azules para un planeta verde desde la posición que anuncia El ecologista de derechas. Interesa a quien busca ese cruce entre ecologismo y derechas, no una exposición general sobre medio ambiente.",
       "evidencias": [
-        "categorias"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda de Deusto reúne las 296 páginas para subrayar y consultar con comodidad. Kindle permite llevar el texto de Toni Timoner y Luis Quiroga en cualquier dispositivo sin sumar peso.",
+      "texto": "Deusto publica El ecologista de derechas con 296 páginas en tapa blanda. También consta en Kindle, así que la elección es entre ese volumen impreso y la lectura digital del mismo título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La ciudad de los 15 minutos: Una solución para recuperar nuestro tiempo y nuestro planeta (Pensamiento), de Carlos Moreno, también propone una solución vinculada al planeta. Aquí el eje es el ecologista de derechas y sus soluciones azules, mientras que aquel título pone el acento en recuperar tiempo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430628346"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "72e63ed89377d981",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

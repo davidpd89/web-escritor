@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Laura Chivite publica poesía en 72 páginas, un formato breve para leer poemas sin compromiso de novela. Quien espere trama continuada o ensayo argumentativo encontrará otro tipo de lectura.",
+      "texto": "Superé a los soldados, de Laura Chivite, es una obra de poesía para lectores adultos. Su título formula una superación en primera persona frente a los soldados, una imagen que introduce una relación de resistencia o confrontación. La Bella Varsovia publica el libro en castellano.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "72 páginas de poesía de Laura Chivite se leen de forma fragmentaria, y ahí Kindle permite abrir Superé a los soldados en el móvil durante una espera breve sin llevar el ejemplar encima. La tapa blanda resulta mejor para abrir al azar, doblar una esquina, anotar al margen y volver a un poema concreto con las manos. Para regalo o estantería, el papel deja constancia física de un libro tan breve.",
+      "texto": "Superé a los soldados puede adquirirse en tapa blanda o Kindle. La edición impresa de La Bella Varsovia tiene 72 páginas y está publicada en castellano. Kindle ofrece la alternativa digital de la obra poética de Laura Chivite, mientras que las 72 páginas corresponden a la edición en papel.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
-        "autores",
         "titulo",
-        "formatos_disponibles"
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Balada de los esqueletos, de Allen Ginsberg, comparte con Superé a los soldados el uso de imágenes relacionadas con la muerte o la violencia dentro de títulos poéticos. Allen Ginsberg recurre a los esqueletos y a la forma de la balada, mientras que Laura Chivite plantea una superación personal frente a los soldados. La diferencia está en esas imágenes y en la voz que anuncia cada título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433929464"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4147404b21aeff4b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

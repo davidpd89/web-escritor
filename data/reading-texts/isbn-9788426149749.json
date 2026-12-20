@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "144 páginas de cómic infantil con fantasía firman la propuesta de Pablo C. Reyna, cuyo título lo identifica como el n.º 1. Quien busque solo texto, lectura adulta o una novela larga no encontrará ese formato aquí.",
+      "texto": "Desembrujos 24h arranca, según el título, con Una oferta muy golosa: 1, de Pablo C. Reyna. Editorial Juventud lo incluye en cómic y novela gráfica, fantasía e infantil, con 144 páginas.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Una oferta muy golosa: 1 (Desembrujos 24h), de Pablo C. Reyna, tiene 144 páginas en tapa blanda, formato flexible para un cómic infantil que se abre muchas veces y se lleva en la mochila. El papel mantiene el tamaño de lectura de las viñetas sin depender de tableta ni de batería. Como es el único formato disponible, no hay versión para leer en pantalla ni para escuchar.",
+      "texto": "144 páginas en tapa blanda componen el tomo de Pablo C. Reyna en Editorial Juventud, fechado el 1 de marzo de 2026. Una oferta muy golosa: 1 no figura en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Superpatata: El origen de Superpatata (Mamut 6+) comparte el terreno del cómic infantil, pero presenta el origen de Superpatata. Una oferta muy golosa: 1 se sitúa en Desembrujos 24h y en la fantasía.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788415051251"
       ]
     }
   ],

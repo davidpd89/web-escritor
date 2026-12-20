@@ -4,58 +4,63 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que disfrutan de las historias de supervivencia y de la resolución de problemas mediante conocimientos científicos. Interesa menos a quienes prefieren aventuras espaciales centradas en enfrentamientos militares o en civilizaciones extraterrestres.",
+      "texto": "La supervivencia de Mark Watney en Marte sostiene una historia de ciencia ficción basada en problemas técnicos y soluciones prácticas. El protagonista utiliza conocimientos de botánica y planificación para mantenerse con vida tras una evacuación que lo deja aislado de su tripulación.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela de ciencia ficción y supervivencia en la que el suspense nace de problemas materiales que requieren soluciones técnicas. La botánica, el ingenio y las dificultades de comunicación con la Tierra forman parte del conflicto. El humor del protagonista contrasta con las consecuencias potencialmente mortales de sus decisiones.",
+      "texto": "El aislamiento espacial determina el conflicto de El marciano, de Andy Weir. Mark Watney debe afrontar la falta de comunicación con la Tierra y desarrollar estrategias para sobrevivir hasta un posible rescate, mientras el humor acompaña sus intentos de resolver dificultades materiales.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo presenta esta edición limitada en tapa dura con cantos tintados. El acabado de los bordes de las páginas constituye su principal rasgo ornamental. El volumen contiene 408 páginas en castellano.",
+      "texto": "Los cantos tintados distinguen esta presentación limitada de El marciano publicada por Penguin Bolsillo. El volumen contiene 408 páginas en castellano y lleva el ISBN 9791388147272. Su fecha de publicación editorial es el 19 de noviembre de 2026.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura con cantos tintados está orientada a quienes buscan conservar una edición física con un acabado decorativo. Sus 408 páginas permiten una lectura repartida en varias sesiones, mientras que la encuadernación rígida favorece su conservación en la biblioteca.",
+      "texto": "El marciano ofrece dos alternativas impresas: tapa dura y tapa blanda. La edición de tapa dura de Penguin Bolsillo tiene 408 páginas y pertenece a la campaña limitada con cantos tintados; la tapa blanda constituye la otra opción de encuadernación para la novela de Andy Weir.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Artemisa (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados) comparte autor, género y acabado ornamental con esta edición. Ambas son novelas distintas de Andy Weir, aunque el conflicto de El marciano (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados) se centra específicamente en la supervivencia de un astronauta aislado.",
+      "texto": "Universo Andy Weir (edición estuche con: El marciano | Proyecto Hail Mary | Artemisa) (Best Seller | Ficción) incluye la misma historia de Mark Watney junto a otras dos novelas de Andy Weir. La diferencia está en el contenido: el estuche agrupa tres obras, mientras que esta edición limitada se concentra en la supervivencia del astronauta en Marte.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788413143781",
-        "isbn-9791388147470"
+        "isbn-9791387871185",
+        "isbn-9791388147470",
+        "isbn-9791387652043"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba2047ee4dd4a2a7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b1a738f2515ca80d",
+  "origen": "copilot-web"
 }

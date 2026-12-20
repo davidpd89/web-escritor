@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las transformaciones políticas y los cambios históricos desde 1600 hasta la actualidad. Su amplitud cronológica responde a una búsqueda distinta de la de quienes desean estudiar únicamente una revolución o un periodo concreto.",
+      "texto": "Desde 1600 hasta nuestros días se extiende el arco que Fareed Zakaria plantea sobre avances y retrocesos. Interesa a quien busca una lectura histórica de largo recorrido, no un episodio aislado.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 448 páginas en castellano. El formato físico permite distribuir la lectura en varias sesiones, marcar pasajes y volver a ellos durante la consulta de los distintos periodos históricos.",
+      "texto": "Debate ofrece 448 páginas en tapa blanda. También constan Kindle y audiolibro, tres vías para un mismo texto extenso.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Estados Unidos: 250 años de la república imperial, 1776 - 2026 / United States: 250 Years of the Imperial Republic, 17762026, de Carlos Alberto Patiño, ambos miran procesos políticos de siglos. Zakaria abarca desde 1600 y en plural, revoluciones; el otro se centra en Estados Unidos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786287874299"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b45dfac4ded57fd7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3ed1651e16f8d6f5",
+  "origen": "meta-web"
 }

@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791388502019",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja en empresa y quiere pasar del aula al entorno laboral con casos de transformación digital y sostenibilidad (ESG). No encaja con quien busque teoría económica abstracta o una lectura de ocio, porque su planteamiento es aplicado y de 80 páginas.",
+      "texto": "Casos prácticos integrados de transformación digital y sostenibilidad (ESG) en la empresa: del aula al entorno laboral real, de Cristina Sánchez Haro, encaja con quien busca trasladar conceptos de digitalización y sostenibilidad a supuestos aplicados. Publicado por Palmito Books en 80 páginas, conecta formación académica y práctica empresarial.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato ligero para trabajar sus 80 páginas con anotaciones en clase o en la oficina. Su brevedad permite consultarlo entre tareas sin convertirlo en un manual pesado.",
+      "texto": "Ochenta páginas encuadernadas en tapa blanda definen la única opción de los formatos disponibles para este manual de Cristina Sánchez Haro en Palmito Books, S.l. Carece de variantes en Kindle o audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Omnicanalidad y neuromarketing en el punto de venta: estrategias avanzadas de experiencia de cliente y ventas en el entorno actual, de Cristina Sánchez Haro, aquí el eje recae en casos integrados de transformación digital y ESG. Respecto a IA. Guía práctica para pymes: Planes de acción, herramientas y casos prácticos, de David García Martín, amplía el marco más allá de la inteligencia artificial hacia la sostenibilidad corporativa.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388502026",
+        "isbn-9791387874629"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cbdbff8d2ec583dc",
-  "origen": "meta-web"
+  "fuente_hash": "ff2a8c9e9133103c",
+  "origen": "gemini-web"
 }

@@ -1,29 +1,44 @@
 {
   "id": "isbn-9786073860284",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Poder y política que siguen la actualidad mexicana y buscan la mirada de Hernn Gmez Bruera. No encaja si busca ficción o un manual técnico, porque es un texto encuadrado en poder y política.",
+      "texto": "Hernn Gmez Bruera presenta a un infiltrado en el 4T en El ministro del poder. Un infiltrado en el 4T/ The Secretary in Power: Un infiltrado en el 4T. El ministro y el poder son el centro político del título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 328 páginas en la edición de Grijalbo Mondadori. Ese formato permite subrayar y llevar el volumen de El ministro del poder. Un infiltrado en el 4T/ The Secretary in Power: Un infiltrado en el 4T en desplazamientos.",
+      "texto": "El ministro del poder. Un infiltrado en el 4T/ The Secretary in Power: Un infiltrado en el 4T, de Hernn Gmez Bruera, se ofrece en Grijalbo Mondadori en tapa blanda, Kindle y audiolibro. El impreso tiene 328 páginas en castellano y está en política y actualidad, con fecha 2026-10-21. Con tres formatos disponibles, es junto a otros títulos del grupo una excepción frente a la tapa blanda única.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La disputa por México / The Dispute for Mexico, de lvaro Delgado Gmez y Alejandro Pez Varela, plantea una disputa por México. El ministro del poder. Un infiltrado en el 4T/ The Secretary in Power: Un infiltrado en el 4T se concentra en un ministro infiltrado en el 4T.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073866613"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6e62a6e147d45a9",
+  "fuente_hash": "f468436b2eadc520",
   "origen": "meta-web"
 }

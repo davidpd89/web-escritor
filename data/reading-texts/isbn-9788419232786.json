@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Equilibrado: Ni tan tarado. Ni tan cuadrado se orienta a lectores interesados en la psicología y el equilibrio personal. Su naturaleza ensayística encaja con quienes buscan reflexionar sobre estas cuestiones antes que con quienes prefieren una historia de ficción o un manual de formación profesional.",
+      "texto": "Ni tan tarado. Ni tan cuadrado plantea el equilibrio que busca Renée Pereira Duarte en Equilibrado. Quien busque un tratado clínico extenso tiene aquí 142 páginas con ese planteamiento en el título.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Equilibrado: Ni tan tarado. Ni tan cuadrado consta de 142 páginas. Su extensión permite distribuir la lectura en sesiones breves y utilizar el ejemplar físico para subrayar reflexiones psicológicas o incorporar anotaciones personales.",
+      "texto": "Álter Ego Ediciones publica en castellano las 142 páginas de Equilibrado en tapa blanda. El subtítulo Ni tan tarado y Ni tan cuadrado acompaña el texto de Renée Pereira Duarte. No constan Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desaprender: Rompe con los automatismos y recupera la calma en un mundo hiperconectado (Divulgación), de Miguel Ángel Álvarez de Mon, apunta a automatismos y calma. Equilibrado se presenta con la fórmula Ni tan tarado. Ni tan cuadrado de Renée Pereira Duarte.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788449345432"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "05a7662bb8651bce",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

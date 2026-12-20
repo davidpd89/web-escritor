@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan narrativa contemporánea de extensión contenida encontrarán en Ofelia ya duerme una obra de 160 páginas. Su perfil literario se aleja de las preferencias de quienes buscan específicamente fantasía, terror o ficción histórica.",
+      "texto": "Una extensión contenida de 160 páginas marca el perfil de Ofelia ya duerme, obra de narrativa contemporánea escrita por Lucía Lara Gavilán. Encaja con quien busca ficción actual en castellano de recorrido breve.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 160 páginas, Ofelia ya duerme tiene una extensión manejable en su edición de tapa blanda. También está disponible en Kindle, que permite adaptar el tamaño de letra y leer desde el móvil sin llevar el ejemplar físico.",
+      "texto": "Editorial Dos Bigotes publica este título en tapa blanda de 160 páginas y también en formato Kindle. Ambas opciones corresponden a la edición en castellano recogida en el catálogo.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cerca de Broma, de Lucía Marín, se sitúa en la narrativa breve contemporánea, aunque cada título construye su propio pulso de personajes. Respecto a Desplegarás la memoria, de Marek Torčík, la comparación queda en el terreno de la prosa actual sin compartir trama ni registro confirmado.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412837995",
+        "isbn-9788412965001"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6fac00599b860703",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

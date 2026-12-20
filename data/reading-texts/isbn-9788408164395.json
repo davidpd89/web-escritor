@@ -1,43 +1,56 @@
 {
   "id": "isbn-9788408164395",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para mochileros que preparan ruta larga por el continente. Sudamérica para mochileros 3 de Regis St.Louis y otros autores es una guía de 1104 páginas de Viajes; no encaja con quien busca ficción o un libro breve.",
+      "texto": "Rutas de larga distancia por Sudamérica orientan el público de Sudamérica para mochileros 3 (Guías de País Lonely Planet), con 1104 páginas. El título lo identifica como el n.º 3 de Guías de País Lonely Planet, editado por Geoplaneta. Regis St.Louis, Phillip Tang, Carolyn McCarthy y demás autores firman este tomo.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Sudamérica y el enfoque mochilero marcan esta edición en castellano de Geoplaneta, fechada el 21 de marzo de 2017. Con 1104 páginas, es la guía más extensa de todo el lote. El ISBN 9788408164395 fija su registro bibliográfico.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hay Tapa blanda y Kindle, con 1104 páginas en castellano, edición de Geoplaneta del 2017-03-21. La blanda es la referencia completa para anotar rutas y consultar mapas de Sudamérica para mochileros, pero abulta y pesa. El Kindle aligera el equipaje y permite búsquedas rápidas de ciudades en ruta.",
+      "texto": "Tapa blanda y Kindle son los formatos disponibles para Sudamérica para mochileros 3 (Guías de País Lonely Planet). Geoplaneta sostiene la edición impresa en 1104 páginas en castellano, sin audiolibro indicado. La versión Kindle convive con el volumen de papel.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "titulo",
         "editorial",
-        "fecha_publicacion",
-        "titulo"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro de Lonely Planet se relaciona con Argentina y Uruguay 7 (Guías de País Lonely Planet). Ambas son guías de país de la misma colección, pero esta cubre Sudamérica entera para mochileros y la otra se centra solo en Argentina y Uruguay.",
+      "texto": "Argentina y Uruguay 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) acota el recorrido a dos países, mientras Sudamérica para mochileros 3 (Guías de País Lonely Planet) abarca el subcontinente. En ruta por España y Portugal 2 (Guías En ruta Lonely Planet) comparte firmas como Gregor Clark y Regis St.Louis pero cambia de enfoque de ruta. El contraste separa el panorama continental del detalle binacional.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408193678"
+        "isbn-9788408266532",
+        "isbn-9788408248491"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f428461d80248d5",
-  "origen": "meta-web"
+  "fuente_hash": "f38b8833d72802bd",
+  "origen": "gemini-web"
 }

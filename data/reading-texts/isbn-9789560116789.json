@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee relatos breves de narrativa contemporánea, con Cuentos del vacío en 84 páginas de Andrés Riquelme Peña. No encaja con quien busca una novela larga, porque el volumen reúne cuentos en poca extensión.",
+      "texto": "Andrés Riquelme Peña publica Cuentos del vacío, un libro de relatos de 84 páginas. Quien busca narrativa contemporánea en formato breve, sin pasar a una novela, encuentra aquí esa extensión contenida.",
       "evidencias": [
+        "autores",
         "titulo",
-        "sinopsis_editorial",
         "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda y Kindle: el papel conviene para releer cuentos sueltos y Kindle permite llevar las 84 páginas en el móvil. Para lectura intermitente, el digital evita cargar el ejemplar.",
+      "texto": "Cuentos del vacío, de Andrés Riquelme Peña, está en tapa blanda de RIL Editores y también en Kindle. El impreso suma 84 páginas en castellano, con fecha 2025-01-05, así que la elección es entre ese volumen breve en papel y su versión digital.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología del cuento chileno comparte con Cuentos del vacío el terreno del cuento y la referencia chilena de su título. Se diferencia en la autoría: aquel se presenta como antología de Max G. Saéz, este como obra firmada por Andrés Riquelme Peña.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789563172874"
       ]
     }
   ],

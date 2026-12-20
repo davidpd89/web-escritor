@@ -4,32 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de la sátira social, los conflictos burocráticos y las situaciones absurdas protagonizadas por adultos. Su humor irreverente, combinado con cuestiones como el fallecimiento de un familiar y la acogida infantil, puede alejar a quienes buscan una comedia exclusivamente ligera.",
+      "texto": "Frank Johnson vive en una residencia de ancianos para reclamar el anticipo pagado antes de la muerte de su abuelo. Quien busca comedia sobre burocracia, con Elroy como niño de acogida y un suburbio de Nueva Jersey alterado, encontrará esa trama.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela combina comedia negra y crítica social mediante un conflicto económico con una residencia de mayores. El enfrentamiento con la burocracia adquiere una dimensión colectiva cuando el protagonista incorpora a sus iniciativas la relación con un menor de acogida.",
+      "texto": "Joe Barrett convierte la disputa por un reembolso en medidas delirantes de nobles propósitos impulsadas por Frank Johnson. La sátira apunta a la burocracia ineficaz y a la impostura, con diálogos y trama disparatada.",
       "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 384 páginas, una extensión que permite desarrollar el conflicto burocrático y las relaciones personales de los protagonistas. Su encuadernación flexible facilita llevar el volumen durante desplazamientos y repartir la lectura en distintas sesiones.",
+      "texto": "384 páginas en tapa blanda tiene Una cuestión de principios, de Joe Barrett, en Editorial Berenice. La comedia de Frank Johnson, Elroy y la residencia de ancianos consta solo en papel en castellano.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "idioma",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El viaje del profesor Caritat o Las desventuras de la Razón: Una comedia filosófica (Andanzas) se anuncia como novela de ideas, mientras Una cuestión de principios parte de un anticipo no reembolsado por una residencia. Frank Johnson y Elroy mueven la comedia hacia la burocracia y un suburbio de Nueva Jersey.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411078696"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "52bb03c4460826a1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

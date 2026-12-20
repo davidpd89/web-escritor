@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los mecanismos del humor son el centro de La comedia: Las claves y los mecanismos del humor (KAPLAN), de Marc Martín Costa. Su enfoque ensayístico sobre la comedia encaja con adultos interesados en comprender cómo funciona el humor, más que con quienes buscan una recopilación de chistes o una novela cómica.",
+      "texto": "Marc Martín Costa pone el foco en las claves y los mecanismos del humor, no en una recopilación de chistes. La comedia: Las claves y los mecanismos del humor (KAPLAN) interesa a quien quiere entender cómo se construye lo cómico desde el ensayo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 347 páginas de La comedia: Las claves y los mecanismos del humor (KAPLAN) se ofrecen en tapa blanda. Es una edición física de Laertes, en castellano, que permite consultar y releer los distintos aspectos del humor tratados en el libro. Su extensión conviene tenerla en cuenta si se busca una lectura breve.",
+      "texto": "347 páginas componen la versión de Laertes en tapa blanda. También consta Kindle, de modo que la alternativa es entre ese volumen impreso y la lectura digital del mismo título.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cantar sin permiso: Una escena en transformación, centrado según su título en una escena musical en cambio, este libro examina el humor y sus mecanismos. Ambos miran una práctica cultural, pero uno lo hace desde la música y el otro desde la comedia.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387694944"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a255ace572f2068b",
-  "origen": "copilot-web"
+  "fuente_hash": "61bd87ee1b13c7dc",
+  "origen": "meta-web"
 }

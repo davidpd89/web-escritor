@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción dispuestos a una novela de 736 páginas. El título lo identifica como el n.º 4, así que puede no encajar con quien busca una lectura breve o empezar sin contexto previo.",
+      "texto": "Historiadores de Oxford 4 sitúa Cese de alerta como cuarta entrega de la serie de Connie Willis, dato decisivo para el orden de lectura. Sus 736 páginas confirman una novela de ciencia ficción de gran extensión.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 736 páginas se leen en papel aunque el volumen resulte grueso para llevar a diario. En Kindle, Cese de alerta (Historiadores de Oxford 4) (Best Seller | Ficción) pesa lo mismo que el lector y se retoma en el móvil.",
+      "texto": "736 páginas como libro de bolsillo en tapa blanda o edición Kindle son las opciones de Penguin Bolsillo para Cese de alerta (Historiadores de Oxford 4), de Connie Willis. La edición en castellano es de 2023 y mantiene el mismo n.º 4 de la serie en ambas presentaciones.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El marciano (Best Seller | Ficción), de Andy Weir, comparte la colección Best Seller | Ficción, pero no forma parte de Historiadores de Oxford. La puerta de Abadón (The Expanse 3) (Best Seller | Ficción) también es entrega de serie, la tercera de The Expanse, frente a la cuarta de Connie Willis.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413143781",
+        "isbn-9791387871123"
       ]
     }
   ],

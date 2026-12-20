@@ -1,27 +1,43 @@
 {
   "id": "isbn-9788498748178",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para aficionados al patchwork que buscan proyectos textiles acompañados de patrones. Sus 27 propuestas abarcan quilts y accesorios, por lo que responde a un interés por la confección práctica antes que por la historia o la teoría del diseño textil.",
+      "texto": "Yoko Saito reúne quilts y accesorios de patchwork con formas 1-2-3 en 27 proyectos con sus patrones. Quien cose patchwork y quiere patrones para quilts y accesorios tiene aquí ese repertorio concreto.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda concentra los 27 proyectos y sus patrones en 80 páginas. El soporte físico permite consultar las formas junto a las telas, señalar las labores pendientes y mantener el libro cerca de la superficie de trabajo.",
+      "texto": "Yoko Saito reparte sus 27 proyectos con patrones en 80 páginas. Editorial el Drac fecha Quilts y accesorios de patchwork con 1-2-3 formas: 27 proyectos con sus patrones el 2026-09-02. Solo consta tapa blanda en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bolsos, accesorios y quilts creativos de patchwork: 44 proyectos con sus patrones, de Akemi Shibata, comparte quilts, accesorios y patrones de patchwork. Difiere en el número de proyectos, 44 frente a los 27 de Yoko Saito, y en que aquel título antepone los bolsos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498748123"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "634fa1ea6d24e1a0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3da3ec7df05df8da",
+  "origen": "meta-web"
 }

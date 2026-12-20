@@ -4,36 +4,59 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La pelota encaja con niños que están iniciándose en el manejo autónomo de los libros. Su extensión de 20 páginas y su construcción en cartón se ajustan menos a lectores que ya buscan historias extensas.",
+      "texto": "Joukje Akveld firma La pelota como libro de cartón infantil de 20 páginas en Editorial Kókinos. Su presentación lo vincula también a autoayuda, un dato que lo separa de un simple álbum de objetos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
+        "editorial",
         "edicion",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El libro puede explorarse de manera autónoma o en compañía de un adulto, pasando sus páginas de cartón. Su extensión permite completar una sesión breve y repetirla según el interés del niño.",
+      "texto": "La pelota, de Joukje Akveld, se usa pasando las 20 páginas de un libro de cartón de Editorial Kókinos, ISBN 9791387686574. Su clasificación infantil y su vínculo editorial con autoayuda marcan una lectura breve centrada en el objeto que nombra el título. La edición en castellano lleva fecha 2026-10-14.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "isbn13",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de cartón tiene 20 páginas y ofrece una superficie rígida que facilita su manipulación por manos pequeñas. Este formato resulta práctico para las primeras experiencias de lectura autónoma.",
+      "texto": "Tapa dura y páginas de cartón definen las 20 páginas de La pelota en Editorial Kókinos. Joukje Akveld no consta en Kindle ni audiolibro; la experiencia queda en el objeto impreso.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agua que baña (Elementos de la Naturaleza), de Patricia Strauch y Mauro Zoladz, se organiza en torno al agua frente a La pelota de Joukje Akveld. Babymoni: ¡Soy Feliz!: 5 (Babymoni en Español), de Rocio Bonilla, pertenece a la serie Babymoni en Español.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387686550",
+        "isbn-9788000079806"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6db063fc16a8af9f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

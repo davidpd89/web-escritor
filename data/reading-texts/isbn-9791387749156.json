@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía de Cari Thomas en 416 páginas y le atrae que el título junte sombras y magia. No encaja con quien evite lo fantástico o busque una lectura breve para terminar en pocas sesiones.",
+      "texto": "Cari Thomas aparece en Umbriel con Las sombras de la magia, clasificada en fantasía y también en aventuras y narrativa contemporánea. La fecha editorial es 2026-08-25. El título pone las sombras y la magia como eje reconocible antes de abrirlo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las sombras de la magia, de Cari Thomas, está solo en tapa blanda de Umbriel: 416 páginas, el grosor de una novela larga que se nota al llevarla todo el día. En papel se puede marcar el punto de lectura y prestarla al terminar, pero ocupa más que una edición digital en viajes o desplazamientos diarios. Quien lea sobre todo en Kindle o en el móvil no tiene esa alternativa con este título.",
+      "texto": "Umbriel edita Las sombras de la magia en tapa blanda, con 416 páginas. No consta versión en Kindle ni en audiolibro.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro de la magia práctica, de Alice Hoffman, comparte la magia como eje con Las sombras de la magia, de Cari Thomas. Ciudad fracturada, de Kate Golden, cambia el foco del título hacia una ciudad, frente a las sombras de Cari Thomas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387749187",
+        "isbn-9788410085831",
+        "isbn-9791387749217"
       ]
     }
   ],

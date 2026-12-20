@@ -1,29 +1,40 @@
 {
   "id": "isbn-9791387548308",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "144 páginas de Vicente Haya sobre los cuatro Evangelios en la lengua de Jesús apuntan a quien tenga interés religioso o por el arameo. El subtítulo, Saborear los cuatro Evangelios en la lengua de Jesús, deja el enfoque claro antes de abrirlo. Quien busque narrativa o un tema ajeno a la religión encontrará un asunto muy delimitado.",
+      "texto": "Los cuatro Evangelios leídos en arameo, la lengua de Jesús, son el centro del libro de Vicente Haya. El subtítulo Saborear los cuatro Evangelios en la lengua de Jesús marca un acercamiento lingüístico, dentro de la colección Fragmentos.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "144 páginas en tapa blanda forman un volumen breve de Fragmenta Editorial para leer despacio, subrayar y releer pasajes. No hay Kindle ni audiolibro entre los formatos recogidos, así que no se puede llevar en el móvil por esa vía. Su tamaño contenido facilita llevarlo encima pese a ser papel.",
+      "texto": "Fragmenta Editorial lo edita en tapa blanda con 144 páginas. Es el único formato disponible para El arameo en sus labios: Saborear los cuatro Evangelios en la lengua de Jesús: 17 (Fragmentos).",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La compasión en un mundo injusto: 77 (Fragmentos), de Juan José Tamayo Acosta, comparte la colección Fragmentos, pero desplaza el foco hacia la compasión. La vida de Jesús y sus enseñanzas.: 105 (A los cuatro vientos), de Manuel Segura Morales, trata de Jesús sin el eje del arameo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387548209",
+        "isbn-9788433031815"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc533d7f1edddaab",
+  "fuente_hash": "525a96800fa9ceae",
   "origen": "meta-web"
 }

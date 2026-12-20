@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lorca y el flamenco se dirige a lectores interesados en las conexiones entre literatura y expresión musical. Su enfoque ensayístico encaja menos con quienes buscan una novela, un poemario o una lectura centrada exclusivamente en la ficción.",
+      "texto": "La relación entre Lorca y el flamenco constituye el tema de Lorca y el flamenco, de Antonio Rodríguez Jiménez. El libro se orienta a lectores adultos interesados en el vínculo entre una figura literaria y una expresión artística, dentro de un enfoque ensayístico sobre el arte.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un volumen de 152 páginas que permite realizar anotaciones y señalar fragmentos durante la lectura. Kindle facilita la consulta de términos y el almacenamiento de pasajes destacados en formato digital.",
+      "texto": "Lorca y el flamenco se ofrece en tapa blanda y Kindle. La edición impresa de Almuzara contiene 152 páginas en castellano y corresponde al ISBN 9791370205072; Kindle permite acceder al ensayo en formato digital.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bailando la diversidad: Gestos y afectos para el encuentro entre cuerpos diversos: 5 (Mediaciones), de Veronica Valentini, Antonio Centeno, Marie Bardet, Bob Pop, Rachele Borghi, Brigitte Vasallo, Aïda Camprubí Hinojosa, comparte con Lorca y el flamenco el interés por las expresiones artísticas vinculadas al cuerpo. El primero aborda gestos, afectos y diversidad corporal; Antonio Rodríguez Jiménez centra su obra en la relación entre Lorca y el flamenco.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412716566"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "00dc6b685ab6156f",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -4,34 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia de la inmigración y en las figuras de Carlos Beck Bernard, Karl Oenike, Paul Zech y Maria Bamberg. No es la opción indicada para quien busca divulgación ligera, ficción o lectura recreativa rápida.",
+      "texto": "Regula Rohland de Langbehn, Karl Beck-Bernard, Adriana Cristina Crolla y Rodolfo E. Frank estudian aspectos varios de la inmigración. Carlos Beck Bernard, Karl Oenike, Paul Zech y Maria Bamberg son los nombres que concretan ese interés histórico.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Reúne aportaciones de varios autores, entre ellos Regula Rohland de Langbehn, Karl Beck-Bernard y Ines Yujnovsky, en torno a procesos migratorios. El enfoque se apoya en el marco histórico de los nombres citados en el propio título.",
-      "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 196 páginas publicadas por Lulu.com. Es un volumen de extensión contenida para consulta o subrayado en papel, sin alternativas en tapa dura, Kindle o audio.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Aspectos varios de la inmigración reúne casos ligados a Carlos Beck Bernard, Karl Oenike, Paul Zech y Maria Bamberg. Esos cuatro nombres marcan el enfoque frente a una historia general del fenómeno.",
       "evidencias": [
-        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "196 páginas en tapa blanda componen Aspectos varios de la inmigración en Lulu.com. La edición en castellano, fechada el 2024-02-02, reúne a Regula Rohland de Langbehn y otros ocho autores.",
+      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arganzuela: Atocha Delicias Legazpi se centra en Atocha, Delicias y Legazpi. Aspectos varios de la inmigración se organiza en cambio alrededor de Carlos Beck Bernard, Karl Oenike, Paul Zech y Maria Bamberg.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788415801788"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "70d24d36b70938cb",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

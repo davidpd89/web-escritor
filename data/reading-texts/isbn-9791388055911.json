@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Romance en formato Cómic y novela gráfica, Loved circus de Nemui Asada ofrece una lectura de 226 páginas en tapa blanda. No encaja con quien evita el cómic romántico o prefiere narrativa sin dibujo.",
+      "texto": "Romance y circo se cruzan ya en el nombre de Loved circus. Nemui Asada firma este cómic y novela gráfica de Milky Way Ediciones, publicado en castellano el 2026-08-27. Sus 226 páginas corresponden a un tomo único en la información de formatos, sin numeración de volumen en el título.",
       "evidencias": [
+        "categorias",
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 226 páginas que facilitan llevarlo y guardarlo. Milky Way Ediciones lo publica en ese formato desde 2026-08-27.",
+      "texto": "226 páginas contiene el ejemplar de Milky Way Ediciones en tapa blanda. No hay otro formato disponible para Loved circus.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Enamoraos,falsos ángeles, vol. 7 comparte el componente romántico que sugiere Loved circus, pero es un vol. 7. La nobleza de las flores, vol 20 llega al vol 20 y pone las flores en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388495168",
+        "isbn-9791388495175"
       ]
     }
   ],

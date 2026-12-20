@@ -1,34 +1,48 @@
 {
   "id": "isbn-9788408301264",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en astrología aplicada al rumbo geopolítico, como anuncia el subtítulo de José Millán. Quien busque análisis político sin astrología encontrará un enfoque distinto.",
+      "texto": "José Millán aplica la astrología al nuevo orden mundial y al rumbo geopolítico. Quien sigue claves astrológicas para leer la actualidad política encuentra ese cruce en 256 páginas. Booket lo publicó el 2025-04-09 dentro de Actualidad.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Astrología y geopolítica se cruzan en las claves que, según el subtítulo, marcarán el rumbo geopolítico. Actualidad es la colección de Booket para este libro de José Millán. La editorial lo vincula además a poder y política y a religión y espiritualidad.",
       "evidencias": [
         "titulo",
+        "editorial",
         "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Astrología para el nuevo orden mundial: Las claves astrológicas que marcarán el rumbo geopolítico (Actualidad), de José Millán, se ofrece en tapa blanda como libro de bolsillo de Booket. Sus 256 páginas resultan cómodas para consultar por partes, subrayar pasajes y llevarlo encima sin el volumen de una edición mayor. Ese formato encaja con una lectura fragmentada, de ida y vuelta a las claves astrológicas anunciadas en el título. No figuran Kindle ni audiolibro, así que no hay alternativa en pantalla o escucha para este título.",
+      "texto": "256 páginas en libro de bolsillo, recogido como tapa blanda, forman la edición de Booket. José Millán firma el volumen de Actualidad fechado el 2025-04-09. No constan tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "numero_paginas",
         "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "titulo",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Asalto evangélico. Una religión al servicio del poder: 6 (A fondo), de Alejandro Pérez Polo, este libro pone el acento en la astrología. Ambos cruzan creencias y poder, pero cambian el marco: evangelismo frente a claves astrológicas.",
+      "texto": "Asalto evangélico. Una religión al servicio del poder: 6 (A fondo), de Alejandro Pérez Polo, también cruza creencia y poder. José Millán lo hace desde la astrología y el rumbo geopolítico, no desde una religión organizada.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788446059202"
@@ -37,6 +51,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "406a2e2c6fe62384",
+  "fuente_hash": "80f4da19ddaa3f9a",
   "origen": "meta-web"
 }

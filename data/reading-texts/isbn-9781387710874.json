@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prefiere relatos a una novela continua: el título anuncia veinticinco relatos y un recuerdo, reunidos en 228 páginas de Luis Antonio Álvarez Ogando. Permite leer piezas sueltas, parar entre una y otra y retomar sin seguir una única trama. No encaja con quien busca una sola historia larga con los mismos personajes de principio a fin.",
+      "texto": "Veinticinco relatos y un recuerdo, de Luis Antonio Álvarez Ogando, presenta una estructura de narraciones breves acompañadas de un recuerdo. La referencia a las memorias, la familia y la crianza en su clasificación editorial añade una dimensión personal a esta recopilación, aunque el título sitúa los relatos como contenido principal.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Lulu.com es en tapa blanda y es el único formato disponible para estos 228 páginas de relatos. La cubierta flexible lo hace manejable para leer en casa y llevar en una bolsa, aunque se marca más que una tapa dura si se presta. No consta versión digital para leer los relatos en el móvil.",
+      "texto": "Lulu.com publica Veinticinco relatos y un recuerdo en tapa blanda, con 228 páginas en castellano. Esta edición de Luis Antonio Álvarez Ogando apareció el 2022-09-14. El volumen reúne bajo una misma encuadernación los relatos y el recuerdo anunciados en el título.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
         "edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Veinticinco relatos y un recuerdo puede compararse con Modern love: Historias reales de amor, pérdida y reconciliación (Relatos) por su combinación de narraciones breves y referencias a experiencias personales. Luis Antonio Álvarez Ogando anuncia una recopilación de relatos acompañada de un recuerdo, mientras que el libro de Daniel Jones identifica expresamente sus historias como reales y las vincula al amor, la pérdida y la reconciliación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418118296"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "63ba49a24d803606",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

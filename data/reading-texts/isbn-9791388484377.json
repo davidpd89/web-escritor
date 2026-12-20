@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic que buscan una obra breve de Sean Lewis y Hayden Sherman. Sus 120 páginas permiten leerlo en pocas sesiones. No encaja con quien busca una novela solo en texto o una lectura infantil.",
+      "texto": "Sean Lewis y Hayden Sherman firman Sobre Serpientes, un cómic clasificado en Fantasía y Aventuras. Sus 120 páginas lo colocan como volumen breve dentro de esa combinación de géneros.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sobre Serpientes se ofrece en tapa blanda, un formato ligero para llevar y leer fuera de casa. Con 120 páginas, el volumen resulta manejable para una lectura seguida. Es la única opción recogida entre los formatos disponibles.",
+      "texto": "Sobre Serpientes llega en castellano como volumen en tapa blanda de Moztros Producciones, con 120 páginas y fecha editorial del 14 de enero de 2027. La ficha de formatos recoge solo esa edición impresa para el cómic de Sean Lewis y Hayden Sherman.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Street Fighter VS Darkstalkers reúne a Ken Siu-Chong, Edwin Huang, Hanzo Steibach, Corey Lewis y Brendon Tapper en un cruce anunciado ya en su título. Sobre Serpientes, de Sean Lewis y Hayden Sherman, se presenta en cambio como título independiente de Fantasía y Aventuras.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387953461"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fbd80c74b2ee04e8",
+  "fuente_hash": "6ae518a45dbe0a35",
   "origen": "meta-web"
 }

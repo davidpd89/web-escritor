@@ -4,17 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Madrid 1945: La noche de los Cuatro Caminos (Imago Mundi), de Andrés Trapiello, sitúa la acción o el asunto en Madrid y en 1945. Ediciones Destino lo publica en tapa dura dentro de Imago Mundi.",
+      "texto": "Andrés Trapiello sitúa Madrid 1945: La noche de los Cuatro Caminos (Imago Mundi) en un lugar y un año muy precisos: Cuatro Caminos, 1945. Está clasificado en Historia y en Política y actualidad, con 512 páginas. Esa concreción lo acerca a quien lee historia de Madrid y política de posguerra, más que a quien busca una novela ambientada sin fecha cerrada.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "512 páginas en tapa dura o la versión en Kindle corresponden a Madrid 1945: La noche de los Cuatro Caminos (Imago Mundi), de Andrés Trapiello. Ediciones Destino lo publicó en castellano el 14 de septiembre de 2022. El ejemplar impreso es un volumen rígido de Imago Mundi; el Kindle evita cargar con esas 512 páginas en papel.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Madrid (Imago Mundi), de Andrés Trapiello, comparte ciudad y colección Imago Mundi con Madrid 1945: La noche de los Cuatro Caminos (Imago Mundi). Las armas y las letras: Literatura y guerra civil (1936-1939) (Contemporánea) se centra en literatura y guerra civil entre 1936 y 1939.",
+      "texto": "Madrid (Imago Mundi), de Andrés Trapiello, comparte ciudad, autor y colección. Las armas y las letras: Literatura y guerra civil (1936-1939) (Contemporánea) se centra en literatura y en los años 1936-1939, no en una noche de 1945.",
       "evidencias": [
         "titulo",
         "autores",
@@ -26,10 +39,7 @@
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "f4563d8bde058cfd",
   "origen": "meta-web"

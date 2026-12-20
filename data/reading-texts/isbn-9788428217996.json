@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Principiantes y ornitólogos son los dos perfiles mencionados expresamente en Guía de Campo del Observador de Aves: Para Principiantes y para Ornitólogos. Chris Packham plantea una obra vinculada a la observación de aves, tanto para quienes empiezan como para quienes ya practican esta actividad. Quien busque una narración de aventuras protagonizada por animales encontrará un libro de consulta de naturaleza diferente.",
+      "texto": "Chris Packham dirige Guía de Campo del Observador de Aves: Para Principiantes y para Ornitólogos tanto a principiantes como a ornitólogos. Su objeto es la observación de aves en el campo, según el propio título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 160 páginas están disponibles en tapa blanda, un formato físico que permite llevar Guía de Campo del Observador de Aves: Para Principiantes y para Ornitólogos durante las salidas de observación. La edición de Ediciones Omega está publicada en castellano. Su extensión facilita transportarla y consultar el contenido directamente sobre el terreno.",
+      "texto": "160 páginas en tapa blanda componen Guía de Campo del Observador de Aves: Para Principiantes y para Ornitólogos, de Chris Packham. Ediciones Omega publica en castellano esta guía con fecha editorial de 2026-02-17. El formato disponible registrado es la tapa blanda.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Patones, guía de escaladas: Pontón de la Oliva / Los Alcores / Peñarrubia / Cañón de Uceda / Patones pueblo también es una guía de campo, pero para escaladas en lugares concretos y no para observar aves. El fútbol, regla a regla: Manual práctico de consulta para todos los aficionados, delegados, entrenadores y árbitros. es un manual de consulta deportiva, distinto de la ornitología de Chris Packham.",
+      "evidencias": [
         "titulo",
-        "editorial",
-        "idioma"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498297287",
+        "isbn-9791399249316"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a4ae923aa7f88543",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

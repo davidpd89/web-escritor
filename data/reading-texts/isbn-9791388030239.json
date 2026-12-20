@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que se acercan a los libros mediante situaciones cotidianas, como la relacionada con una muela que anuncia el título. Su extensión de 32 páginas se presta a sesiones breves de lectura compartida, más que a quienes buscan historias largas.",
+      "texto": "Gracia Iglesias centra La muela de Manuela en Manuela y su muela, dentro de Miau. Sus 32 páginas corresponden a un álbum infantil breve, muy lejos de una novela infantil larga. La editorial lo incluye en infantil, dato que marca su público.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura facilita la manipulación repetida del ejemplar durante la lectura en familia y protege sus 32 páginas. La edición Kindle permite llevar el libro en un dispositivo electrónico sin ocupar espacio físico, especialmente durante desplazamientos.",
+      "texto": "32 páginas de Gracia Iglesias se ofrecen en tapa dura y en Kindle, con Ediciones Jaguar como editorial. Miau figura en el título de La muela de Manuela en ambas opciones. La diferencia es el soporte, no la extensión ni la colección.",
       "evidencias": [
+        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hay una gotera en la madriguera (Miau) comparte colección Miau y brevedad infantil. La muela de Manuela (Miau) se centra en una muela y en Manuela, frente a la gotera en la madriguera de aquel.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388030390"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4846b58f11121436",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

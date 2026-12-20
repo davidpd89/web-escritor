@@ -1,27 +1,40 @@
 {
   "id": "isbn-9788409897094",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a charcuteros y responsables de compras que buscan formación técnica sobre la adquisición de jamón ibérico. Su orientación profesional y comercial encaja menos con lectores interesados en recetas domésticas o en la cocina como afición.",
+      "texto": "Charcuteros y compradores profesionales son parte del público que Antonio Lopez de la Nieta Henares nombra al tratar la compra estratégica del jamon ibérico. El tema es decidir esa compra con criterio técnico, centrado en ese producto y no en recetas.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 173 páginas del manual frente al desgaste derivado de las consultas frecuentes. Su encuadernación rígida resulta práctica para conservarlo como material de consulta en el entorno profesional.",
+      "texto": "173 páginas en tapa dura forman La compra estratégica del jamon ibérico, editado por Antonio López de la Nieta Henares. Es el único formato registrado, sin Kindle ni tapa blanda para este texto técnico sobre compra.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Análisis de la rentabilidad en los establecimientos hoteleros-ADGD08 comparte el terreno económico aplicado, pero se ocupa de establecimientos hoteleros y no de la compra del jamon ibérico. Carbono en la agricultura tecnologia economia y mercados traslada la economía a la agricultura.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388586446",
+        "isbn-9788420013527"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7094ace0f75395a8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fa127b18631a0360",
+  "origen": "meta-web"
 }

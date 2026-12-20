@@ -1,28 +1,41 @@
 {
   "id": "isbn-9788428576031",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en mujeres bíblicas y en Génesis 2,18. Su pregunta sobre media naranja o compañera de trabajo lo aleja de quien busque un devocional diario o una novela.",
+      "texto": "Génesis 2,18 centra la pregunta de Marta García Fernandez: ¿Media naranja o compañera de trabajo? El volumen pertenece a Mujeres bíblicas y aborda esa expresión, Una ayuda adecuada, desde ese pasaje.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial San Pablo en tapa blanda tiene solo 80 páginas, por lo que se lleva sin esfuerzo a un grupo de estudio sobre mujeres bíblicas. Permite leer Una ayuda adecuada. Génesis 2,18: ¿Media naranja o compañera de trabajo? (Mujeres bíblicas) de una sentada y volver luego a la pregunta central con marcadores. En papel resulta fácil compartirlo, señalar pasajes y comentarlos en voz alta sin depender de una pantalla.",
+      "texto": "Editorial San Pablo lo publica en tapa blanda con 80 páginas. Es el único formato registrado para Una ayuda adecuada. Génesis 2,18: ¿Media naranja o compañera de trabajo? (Mujeres bíblicas).",
       "evidencias": [
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Doña Sabiduría, una figura relacional (Mujeres bíblicas) comparte la colección Mujeres bíblicas, con Nuria Calduch-Benages en lugar de Marta García Fernandez. Las mujeres en la misión apostólica de san Pablo: Ministerios de una Iglesia sinodal (Mujeres bíblicas) traslada el foco a san Pablo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428576024",
+        "isbn-9788428576048"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f5ac2e57898f700d",
+  "fuente_hash": "ae5264d97c60c7e7",
   "origen": "meta-web"
 }

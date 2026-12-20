@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sopa de cuentos (Jóvenes Lectores) encaja con niños que disfrutan de las historias fantásticas y prefieren leer cuentos antes que novelas extensas. La combinación de fantasía y relatos resulta menos adecuada para quienes buscan seguir una única trama larga durante todo el libro.",
+      "texto": "Sopa de cuentos (Jóvenes Lectores), de Luis Bernardo Pérez Puente, está pensado para el público infantil interesado en los cuentos fantásticos. La obra combina fantasía y relatos dentro de la colección Jóvenes Lectores. Su planteamiento se centra en la narración de cuentos, con el componente fantástico como rasgo destacado.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 96 páginas en castellano, una extensión que facilita organizar la lectura infantil en sesiones breves. Su cubierta flexible permite llevar el ejemplar en la mochila, tanto para la lectura autónoma como para compartir los cuentos en familia.",
+      "texto": "Sopa de cuentos (Jóvenes Lectores) tiene 96 páginas en tapa blanda. Editorial Bambú publica esta edición en castellano, firmada por Luis Bernardo Pérez Puente. El volumen impreso pertenece a la colección Jóvenes Lectores.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "idioma",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las aventuras navideñas de los Mimosaurios: Tres cuentos llenos de magia, amistad y espíritu navideño, de Laura Naiara Aldana Ramaker, comparte con Sopa de cuentos (Jóvenes Lectores) la combinación de cuentos y elementos fantásticos para el público infantil. La diferencia está en la temática anunciada: Laura Naiara Aldana Ramaker sitúa sus tres cuentos en el ambiente navideño, mientras que Luis Bernardo Pérez Puente presenta una colección de relatos fantásticos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409926671"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5d8a07bcad971fec",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

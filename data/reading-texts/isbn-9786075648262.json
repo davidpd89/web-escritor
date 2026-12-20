@@ -1,29 +1,50 @@
 {
   "id": "isbn-9786075648262",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere estudiar Narrativa tradicional china: el canon y la rebeldía: el canon y la rebeldía de la mano de Marisela Connelly y John Page dentro de ciencia. No encaja con quien busca una novela china y no un trabajo de referencia editado por El Colegio de México.",
+      "texto": "Estudiantes e investigadores interesados en la narrativa tradicional china y en la tensión entre canon y rebeldía tienen aquí un volumen de 376 páginas. Marisela Connelly y John Page firman esta edición de El Colegio de México publicada en castellano en octubre de 2026. Su extensión y procedencia académica lo orientan a consulta especializada.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Narrativa tradicional china: el canon y la rebeldía: el canon y la rebeldía circula en Tapa blanda y suma 376 páginas, extensión propia de manual para subrayar y consultar. Al haber solo esa edición, sirve tanto para mesa de estudio como para biblioteca.",
+      "texto": "Tapa blanda es el único formato disponible para Narrativa tradicional china: el canon y la rebeldía: el canon y la rebeldía, con 376 páginas editadas por El Colegio de México. No figuran ediciones en tapa dura, Kindle ni audiolibro en la ficha. La compra se resume en la edición impresa en rústica con ISBN 9786075648262.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "numero_paginas",
+        "isbn13",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Deterioro cognitivo en adultos mayores en Guerrero: Deterioro cognitivo en adultos mayores en dos comunidades de Guerrero, México, de Lolita Lisbeth Cano, Mónica Hernández, Yarelis de Armas, aborda salud geriátrica; esta obra trata narrativa tradicional china. Elementos De Orictognosia, Ó Del Conocimiento De Los Fósiles: Dispuestos, Según Los Principios De A. G. Wérner Para El Uso Del Real Seminario Del Minería De México, de Andrés Manuel del Río, Abraham Gottlob Werner, se centra en fósiles.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786630544725",
+        "isbn-9781021224354"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5bbc0623d52da88e",
-  "origen": "meta-web"
+  "fuente_hash": "99591d082690f5fe",
+  "origen": "gemini-web"
 }

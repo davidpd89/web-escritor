@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en narrativa contemporánea y en obras literarias de extensión moderada. Sus 224 páginas permiten abordar la lectura en un volumen único, frente a quienes buscan poesía, ensayo o novelas gráficas.",
+      "texto": "Las noches todas / All the Nights, escrita por Tomás González, encaja con lectores que buscan una ficción contenida de 224 páginas. El título plantea un marco temporal nocturno propio de la obra.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,19 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer Las noches todas / All the Nights en un ejemplar físico de 224 páginas, con un volumen compacto para llevar o consultar durante la lectura. Esta edición de Alfaguara está publicada en castellano y reúne la obra completa en un solo libro.",
+      "texto": "De extensión media con 224 páginas, Las noches todas / All the Nights solo cuenta con edición en tapa blanda en la ficha de Alfaguara. Quien busque edición electrónica o audiolibro no los verá listados junto al ISBN 9786287880641. La referencia editorial completa es «Tapa blanda · Alfaguara» en castellano, prevista para el 2027-04-06.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
         "editorial",
-        "idioma"
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amado amo (Hispánica), de Rosa Montero comparte el espacio de la narrativa contemporánea en el catálogo, pero parte de otro planteamiento de personajes. Bariloche (Hispánica), de Andrés Neuman, sitúa su referencia en un marco geográfico distinto.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387975548",
+        "isbn-9788420403663"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b5646d30e20b4513",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

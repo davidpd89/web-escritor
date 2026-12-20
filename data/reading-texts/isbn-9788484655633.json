@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788484655633",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que necesitan orientación sobre derecho ante un juicio, en 168 páginas. Quien busque ficción o una lectura de ocio sin componente jurídico puede elegir otro libro.",
+      "texto": "Rafael Ariza Guillen titula su libro Cómo afrontar un juicio: 5, una formulación práctica dentro de derecho. Las 168 páginas apuntan a una guía acotada sobre el juicio, no a un tratado general.",
       "evidencias": [
-        "categorias",
+        "autores",
         "titulo",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Cómo afrontar un juicio: 5 se maneja como un ejemplar de derecho de 168 páginas para llevar a una cita, anotar dudas y volver a un apartado concreto. El papel ayuda si se quiere señalar páginas con pestañas o compartirlo con otra persona implicada. Para una consulta rápida y repetida, ese formato ligero resulta más práctico que un tomo rígido.",
+      "texto": "Mira Editores publicó Cómo afrontar un juicio: 5 en tapa blanda en castellano. Esa edición tiene 168 páginas y es el único formato que consta.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "titulo",
-        "categorias",
+        "formatos_disponibles",
+        "idioma",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El control constitucional de las decisiones judiciales, de Rafael Chavero Gazdik, trata decisiones judiciales desde el control constitucional. Cómo afrontar un juicio: 5 se presenta como afrontar un juicio, con un enfoque más directo sobre el proceso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798905290268"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "634d5c7068649eb5",
+  "fuente_hash": "9ba3166b925b850b",
   "origen": "meta-web"
 }

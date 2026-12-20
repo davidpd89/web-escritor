@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para Dafne 1 (Distrito Manhwa), de KKAM, 3_jokseom, encaja con quien busca romance en cómic y novela gráfica. El título lo identifica como el n.º 1, así que conviene empezar por aquí y no a quien busque una novela sin dibujo.",
+      "texto": "KKAM y 3_jokseom firman Para Dafne 1 (Distrito Manhwa), un manhwa de romance identificado por el título como el n.º 1. Quien sigue series por orden puede empezar por este volumen antes de Para Dafne 2.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato que deja ver las 288 páginas con el dibujo a buen tamaño. Esa edición de Distrito Manga en castellano se guarda como primer volumen de la serie.",
+      "texto": "Distrito Manga edita este primer volumen en tapa blanda con 288 páginas. No figura Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Para Dafne 2 continúa la historia de Dafne tras la cicatriz provocada por la flecha de Eros, mientras que Para Dafne 1 abre la serie. Honey lemon soda 1 (Shôjo) también inicia una serie, pero con otra protagonista y sin Apolo ni Eros en su planteamiento citado.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387962050",
+        "isbn-9791387962203"
       ]
     }
   ],

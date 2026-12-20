@@ -1,29 +1,43 @@
 {
   "id": "isbn-9786209107054",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un texto técnico sobre caracterización química-microbiológica del VITAFERT y su actividad antimicrobiana in vitro, en 76 páginas. No encaja con quien busque divulgación general o ficción.",
+      "texto": "VITAFERT y su actividad antimicrobiana in vitro frente a bacterias patógenas definen el interés de este trabajo. Agustín Beruvides Rodríguez, Jesús Milián Domínguez y Ana Julia Rondón Castillo firman un texto técnico de 76 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La caracterización química-microbiológica del VITAFERT, de Agustín Beruvides Rodríguez, Jesús Milián Domínguez y Ana Julia Rondón Castillo, consta solo en tapa blanda, en la edición de Editorial Academica Espanola de 76 páginas. Es un estudio breve en papel, pensado para consultar la evaluación antimicrobiana in vitro frente a bacterias patógenas y citar páginas concretas. No consta edición digital para buscar términos dentro del texto.",
+      "texto": "9786209107054 marca el impreso en tapa blanda de Editorial Academica Espanola sobre el VITAFERT. El estudio de Agustín Beruvides Rodríguez, Jesús Milián Domínguez y Ana Julia Rondón Castillo ocupa 76 páginas en castellano, sin edición digital paralela.",
       "evidencias": [
+        "isbn13",
+        "formatos_disponibles",
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calidad química de infusiones y bebidas de consumo cotidiano: Composición, contaminantes, propiedades funcionales y métodos de análisis comparte el enfoque químico y analítico. Este libro, en cambio, se limita al VITAFERT y a bacterias patógenas in vitro.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786630345650"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e9b0df25d9f89219",
+  "fuente_hash": "2da7c0d3d32eb7b6",
   "origen": "meta-web"
 }

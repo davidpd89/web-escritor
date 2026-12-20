@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una historia corta en castellano centrada en lo familiar. Ella, de Gloria Gil Domènech, consta de 148 páginas en tapa blanda de Lulu.com, por lo que no encaja si se busca un ensayo largo o un relato con otro tema.",
+      "texto": "Gloria Gil Domènech titula Ella una obra de narrativa contemporánea publicada por Lulu.com. Sus 148 páginas la sitúan entre las novelas breves frente a títulos más extensos. La edición en castellano data del 2021-06-22.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion",
+        "titulo",
+        "categorias",
         "editorial",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con 148 páginas que permiten llevarlo en bolso y subrayar sin aparato. Es la edición de Lulu.com del 2021-06-22 pensada para lectura directa en papel.",
+      "texto": "148 páginas en tapa blanda componen Ella en la edición de Lulu.com en castellano. Su ISBN es 9781716555473, con publicación del 2021-06-22. No constan tapa dura, Kindle ni audiolibro en los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "fecha_publicacion",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ama de casa (Narrativa), de Maria Roig, nombra una condición doméstica en el título. Ella, de Gloria Gil Domènech, reduce ese foco a un pronombre y suma 148 páginas. De donde venimos / Where We Come From: A novel, de Oscar Cásares, añade en cambio un título bilingüe con pregunta de origen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9780525564935",
+        "isbn-9788426424785"
       ]
     }
   ],

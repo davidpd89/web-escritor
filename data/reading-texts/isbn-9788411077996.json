@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que leen poesía y quieren acercarse a los primeros poemas de Ida Vitale, escritos entre 1943 y 1946. No encaja con quien busca una novela, un relato con argumento o una antología amplia de toda su obra.",
+      "texto": "Poemas fechados entre 1943-1946 componen Poemas de juventud (1943-1946): 336 (Marginales), de Ida Vitale. Tusquets Editores lo incluye en poesía, con 104 páginas en castellano y el n.º 336 de Marginales en el título. Es una lectura de etapa temprana, delimitada por esas fechas y no por una antología general.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Tusquets Editores. Sus 104 páginas permiten una lectura breve y concentrada, cómoda para llevar en el bolso o releer un poema concreto sin buscar entre un volumen grueso.",
+      "texto": "Marginales n.º 336 acoge Poemas de juventud (1943-1946): 336 (Marginales) en tapa blanda, con 104 páginas de Ida Vitale. Tusquets Editores lo ofrece solo en tapa blanda entre los formatos disponibles, en castellano. No hay Kindle ni audiolibro para estos poemas de 1943-1946.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La sedimentación (Marginales), de Rosa Berbel, comparte la colección Marginales, mientras Poemas de juventud (1943-1946): 336 (Marginales) se define por la fecha temprana de Ida Vitale. Últimos poemas, de Vicente Huidobro, marca el extremo contrario en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411078450",
+        "isbn-9789563172997"
       ]
     }
   ],

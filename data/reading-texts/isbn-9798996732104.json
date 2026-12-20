@@ -1,30 +1,46 @@
 {
   "id": "isbn-9798996732104",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es un libro de economía y empresa que explica el Método Magda para escalar marca, de Magda Sotolongo. Encaja con lectores que buscan un texto breve de 161 páginas sobre marca. No encaja con quien espera novela o un manual fiscal general.",
+      "texto": "Quienes buscan escalar una marca desde la práctica empresarial tienen en Método Magda: Secretos para Escalar tu Marca una propuesta firmada por Magda Sotolongo. El volumen se mueve en el terreno de Economía y empresa y reúne 161 páginas publicadas en noviembre de 2026.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, que es el formato de la edición de Magda Editorial. Con 161 páginas, se lee como cuaderno de trabajo que se puede subrayar. No hay otros formatos listados para este título.",
+      "texto": "Con 161 páginas en tapa blanda, la edición de Magda Editorial corresponde al sello Tapa blanda · Magda Editorial en castellano. Es la única presentación registrada para Método Magda: Secretos para Escalar tu Marca en este catálogo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El método Briones / The Briones Method, de Beltrán Briones, Método Magda: Secretos para Escalar tu Marca comparte el enfoque de marca y gestión con Magda Sotolongo al frente. Con Dream Team: Los secretos para gestionar el mejor equipo (IMPULSA), de Ludovic Girodon, el contraste recae en el peso de los equipos frente al planteamiento de marca.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073876445",
+        "isbn-9788411005159"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f789af3379fe5765",
-  "origen": "meta-web"
+  "fuente_hash": "b7b4e2dc1e08882a",
+  "origen": "gemini-web"
 }

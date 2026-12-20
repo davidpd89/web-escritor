@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791387634780",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de arte y diseño interesados en la reactivación de lugares deteriorados que propone Los paisajes del desecho: Reactivación de los lugares del deterioro (POLIÊDRICA), de Israel Alba Ramis. Con 188 páginas en tapa blanda, no es el volumen para quien busque una guía práctica de manuales y formación generalista.",
+      "texto": "Interesa a quien busca formación sobre la reactivación de lugares deteriorados desde la práctica arquitectónica y visual. Los paisajes del desecho: Reactivación de los lugares del deterioro (POLIÊDRICA), de Israel Alba Ramis, se vincula a manuales y arte y diseño, con publicación fechada el 2026-11-16.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda en la edición de Ediciones Asimetricas,s.l, con 188 páginas. El formato blando aligera el transporte a obra o a clase y permite subrayar sin miedo a dañar una encuadernación de lujo.",
+      "texto": "Con 188 páginas en tapa blanda, Ediciones Asimetricas,s.l publica en castellano Los paisajes del desecho: Reactivación de los lugares del deterioro (POLIÊDRICA). Solo figura esa encuadernación.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "edicion"
+        "idioma",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el foco en la arquitectura con ALDO ROSSI Y EL GRUPO 2C: Redes internacionales de la revista 2c Construcción (ARQUITECTURA) y con Espacio escénico: (Terminología, fundamentos y proceso creativo) (Pragmatika). Frente al primero, centrado en redes internacionales y una revista, y al segundo, orientado a terminología y proceso escénico, Los paisajes del desecho: Reactivación de los lugares del deterioro (POLIÊDRICA) se concentra en el deterioro y su reactivación.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387634728",
+        "isbn-9791387634643"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc16af99e6214421",
-  "origen": "meta-web"
+  "fuente_hash": "b3da530bf0262941",
+  "origen": "gemini-web"
 }

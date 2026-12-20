@@ -4,19 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca terror en relatos y acepta una lectura larga de 416 páginas. No encaja con quien evite el género o prefiera una novela única, porque En ese infinito, nuestro final: 35 figura en terror y relatos.",
+      "texto": "Gemma Files firma un volumen de terror de 416 páginas titulado En ese infinito, nuestro final: 35. La extensión lo separa de una lectura breve y lo acerca a quien quiere quedarse un tiempo en ese registro.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, más flexible para leer un volumen de 416 páginas por sesiones. No hay formato digital entre los disponibles, así que la lectura queda ligada al ejemplar físico.",
+      "texto": "La biblioteca de Carfax lo edita en tapa blanda con 416 páginas. No consta otra opción entre los formatos disponibles, por lo que la decisión se reduce a esa edición.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bocadáver y otras autobiografías: 34, de John Langan, comparte la numeración visible en el título y el aire de conjunto de piezas. En ese infinito, nuestro final: 35 pone el acento en un final, mientras Bocadáver y otras autobiografías: 34 lo pone en las autobiografías.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412564099"
       ]
     }
   ],

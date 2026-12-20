@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes buscan una lectura poética de extensión contenida, con 98 páginas. Responde a intereses distintos de los lectores que prefieren seguir una trama novelesca o consultar contenidos de carácter práctico.",
+      "texto": "El rito (POESIA), de Carlota Roby, reúne 98 páginas clasificadas en poesía. El rito es la imagen que el título coloca como centro del libro, sin subtítulo que la explique. Valparaíso Ediciones lo publica como volumen breve de poemas.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 98 páginas en un volumen fácil de transportar. El formato físico permite intercalar lecturas breves, señalar pasajes y volver a ellos sin necesidad de seguir un recorrido continuo.",
+      "texto": "98 páginas en tapa blanda presentan El rito (POESIA), de Carlota Roby. Valparaíso Ediciones lo publica en castellano el 2026-11-09. No figura tapa dura, Kindle ni audiolibro junto a ese poemario.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando dejó de llover, de Yago Gómez Duro, comparte el título breve centrado en una imagen. Carlota Roby anuncia El rito (POESIA); Yago Gómez Duro anuncia el momento en que dejó de llover.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388007248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d59a75e0a89c7c76",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

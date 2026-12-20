@@ -4,29 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La literatura nos salvará de la extinción (La Dicha de Enmudecer) se dirige a lectores adultos interesados en el ensayo y en la reflexión sobre la literatura. La obra de Carla Benedetti tiene 144 páginas y se presenta como un texto de no ficción. Por su género, encaja menos con quien busca una novela de argumento y personajes o una lectura narrativa de entretenimiento.",
+      "texto": "La literatura nos salvará de la extinción (La Dicha de Enmudecer) plantea el papel de la creación literaria ante las amenazas que afectan a la humanidad. Carla Benedetti se dirige a lectores interesados en la relación entre literatura, pensamiento y transformación social, con una reflexión centrada en la posibilidad de imaginar alternativas al presente.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La capacidad de la literatura para cuestionar ideas establecidas constituye el argumento central de Carla Benedetti. En La literatura nos salvará de la extinción (La Dicha de Enmudecer), la autora recurre a referencias que van de Homero a Amitav Ghosh y a la noción de Günther Anders sobre nuestra relación con el tiempo para defender la imaginación de futuros diferentes.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La literatura nos salvará de la extinción (La Dicha de Enmudecer) se ofrece en tapa blanda, en una edición de 144 páginas publicada por Editorial Trotta. Su extensión permite abordar el ensayo en un volumen físico relativamente breve. El papel facilita subrayar, anotar los márgenes y volver a pasajes concretos durante la lectura.",
+      "texto": "Editorial Trotta publica La literatura nos salvará de la extinción (La Dicha de Enmudecer) en tapa blanda, con 144 páginas en castellano. La edición de Carla Benedetti, fechada el 1 de febrero de 2027, pertenece a La Dicha de Enmudecer y reúne su argumentación sobre el potencial transformador de la literatura.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "edicion"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antifascismo solar comparte con La literatura nos salvará de la extinción (La Dicha de Enmudecer) la preocupación por las respuestas culturales y políticas ante los problemas contemporáneos. Jaime Vindel centra su planteamiento en los conflictos de la transición energética, mientras Carla Benedetti examina cómo la creación literaria puede modificar los marcos de pensamiento que condicionan las respuestas a las amenazas globales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399262506"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb4f372e84ca6b05",
+  "fuente_hash": "f77531d59c4c7665",
   "origen": "copilot-web"
 }

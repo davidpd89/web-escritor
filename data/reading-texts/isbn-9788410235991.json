@@ -1,29 +1,41 @@
 {
   "id": "isbn-9788410235991",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Estrategia Del Oceano Azul - Crear Nuevos Espacios De Mercado Donde La Competencia Sea Irrelevante encaja con lectores de Economía y empresa que buscan marco para crear mercado. Con 376 páginas, pide lectura de estudio; no encaja con quien busca manual operativo rápido o fiscalidad española.",
+      "texto": "Nuevos espacios de mercado donde la competencia sea irrelevante resumen la estrategia de W. Chan Kim y Renée Mauborgne. El océano azul del título nombra ese planteamiento empresarial concreto.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Estrategia Del Oceano Azul - Crear Nuevos Espacios De Mercado Donde La Competencia Sea Irrelevante está en Tapa blanda. Las 376 páginas en tapa blanda permiten subrayar y llevarlo a reuniones; es edición de Profit Editorial pensada para consulta continuada.",
+      "texto": "Profit Editorial ofrece La Estrategia Del Oceano Azul - Crear Nuevos Espacios De Mercado Donde La Competencia Sea Irrelevante en tapa blanda. La edición suma 376 páginas y no consta en Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "AFIRE: Las empresas crecen con estrategia. Las culturas crecen con fuego. comparte estrategia empresarial como eje. Janan Knust une estrategia y cultura, mientras W. Chan Kim y Renée Mauborgne se centran en crear espacios de mercado sin competencia relevante.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789689743361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2a1a99d4b4a602f",
+  "fuente_hash": "dd4c1c5a778f9bb3",
   "origen": "meta-web"
 }

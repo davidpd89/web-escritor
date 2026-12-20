@@ -1,29 +1,46 @@
 {
   "id": "isbn-9791370477509",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en las implicaciones jurídicas de la emergencia climática, especialmente estudiantes y profesionales del derecho ambiental. Su ámbito europeo e iberoamericano y su atención a los derechos humanos lo diferencian de las lecturas centradas exclusivamente en las causas científicas del cambio climático.",
+      "texto": "Europa e Iberoamérica articulan el marco jurídico de esta obra colectiva de Karen Añaños Bedriñana, Luis Andrés Roel Alva y Andrés González Serrano. Examina los desafíos contemporáneos para la naturaleza, el medio ambiente y los derechos humanos ante la emergencia climática. Su registro corresponde a la práctica y el estudio del Derecho.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 458 páginas en tapa blanda permiten utilizar el volumen como material de estudio y consulta jurídica. La edición física en castellano facilita incorporar anotaciones y marcadores para localizar cuestiones relacionadas con la legislación ambiental y los derechos humanos durante sucesivas consultas.",
+      "texto": "Editorial Dykinson edita Derecho y emergencia climática en Europa e Iberoamérica: Desafíos contemporáneos para la naturaleza, el medio ambiente y los derechos humanos en tapa blanda con 458 páginas. El catálogo registra esta única modalidad bajo tapa blanda y el código 9791370477509 en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "titulo",
-        "categorias"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Consideraciones Principalistas sobre Derechos Humanos, de María Magdalena Flores González, José Guillermo García Murillo, José Gerardo Águila Carretero, Enrique Arámbula Maravilla, Altagracia González Acevez, María Susana García Soto, Arturo González Solís, Luis Arturo Jimenéz Castillo, Axel Francisco Orozco Torres, Alfredo Rivera Jaime coincide en el eje de derechos humanos desde una perspectiva doctrinal. Desafíos jurídicos en el sector agrario, de Lourdes Moreno Liso, en cambio, acota el análisis normativo a la actividad agraria en vez de a la emergencia climática.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417591557",
+        "isbn-9791370476199"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7946858400ecce13",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cd89b8a12e63a059",
+  "origen": "gemini-web"
 }

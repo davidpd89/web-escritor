@@ -1,31 +1,45 @@
 {
   "id": "isbn-9791370407049",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja en urbanismo y necesita en castellano un análisis del paso de la rigidez a la flexibilidad adaptativa. No encaja con quien busque novela, porque Planeamiento Urbanístico Estratégico. De la rigidez sistémica a la flexibilidad adaptativa (Monografías) es un título de derecho de 232 páginas.",
+      "texto": "El estudio jurídico del urbanismo articula Planeamiento Urbanístico Estratégico. De la rigidez sistémica a la flexibilidad adaptativa (Monografías), firmado por Juan Antonio Lobato Becerra. Sus 232 páginas encajan con lectores centrados en el derecho y la planificación territorial.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 232 páginas, edición de Editorial Tirant Lo Blanch en tapa blanda. Ese formato facilita el subrayado y el transporte para estudio, dentro del único formato disponible que es Tapa blanda.",
+      "texto": "Editorial Tirant Lo Blanch reúne Planeamiento Urbanístico Estratégico. De la rigidez sistémica a la flexibilidad adaptativa (Monografías) en 232 páginas en tapa blanda. Es el único formato disponible en este catálogo para la obra en castellano.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de La protección internacional del patrimonio cultural inmueble en tiempos de paz (Monografías), de Vanesa Menéndez Montero, el texto de Juan Antonio Lobato Becerra aborda el planeamiento urbanístico y su flexibilidad operativa. Con La transparencia pública activa (Monografías), de Severiano Fernández Ramos, comparte el formato monográfico de derecho público pero con otro objeto regulatorio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370407384",
+        "isbn-9791370590079"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "caa3ec3b2c82f6c7",
-  "origen": "meta-web"
+  "fuente_hash": "8b9abf9804e470fe",
+  "origen": "gemini-web"
 }

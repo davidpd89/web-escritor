@@ -4,53 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diamante y el Londres victoriano sostienen una fantasía clásica centrada en el bien, la generosidad y el destino. George MacDonald plantea un recorrido donde el vínculo con el Viento del Norte marca el pulso del relato.",
+      "texto": "Diamante tapa con heno los agujeros tras su cama para frenar el aire frío en el Londres victoriano. Esa decisión provoca la visita del Viento del Norte, convertido en una dama que luego se hace su amiga.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Cantos pintados y tapa dura distinguen esta tirada limitada de Atico de los Libros, fechada el 30 de noviembre de 2026. Reúne 400 páginas en castellano para una obra asociada a George MacDonald.",
+      "texto": "Cantos pintados y tapa dura identifican la edición limitada de 400 páginas de George MacDonald. El título la anuncia expresamente como limitada, frente a una presentación corriente de Más allá del viento del norte.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
         "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura define la presentación disponible en el catálogo para este título de 400 páginas. La edición de Atico de los Libros se identifica con el código 9791387592370 en castellano.",
+      "texto": "400 páginas suma el ejemplar limitado con cantos pintados sobre Diamante y el Viento del Norte. Kindle consta también entre las opciones, sin audiolibro citado para George MacDonald.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "isbn13",
-        "idioma"
+        "titulo",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Tercer viaje al Reino de la Fantasía, aquí el fantástico nace del Londres victoriano y del diálogo con el Viento del Norte, no de un viaje guiado por Geronimo Stilton. Respecto a Los Héroes del Tiempo 1. Un viaje peligroso (La isla del tiempo), prioriza una alegoría moral sostenida en 400 páginas frente a la aventura seriada.",
+      "texto": "Tercer viaje al Reino de la Fantasía propone volar con el Dragón de la Fantasía junto a Geronimo Stilton. George MacDonald parte en cambio del Londres victoriano y de la amistad entre Diamante y el Viento del Norte.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408081210",
-        "isbn-9788408299240"
+        "isbn-9788408081210"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10ba9111b9d42485",
-  "origen": "gemini-web"
+  "fuente_hash": "e4d22ea7009525bf",
+  "origen": "meta-web"
 }

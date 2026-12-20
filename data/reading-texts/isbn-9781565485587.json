@@ -1,41 +1,48 @@
 {
   "id": "isbn-9781565485587",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para parejas que buscan una guía breve de psicología y espiritualidad aplicada a la relación. Casados y Felices: Guía de psicología y espiritualidad para las relaciones de pareja, de John Yzaguirre, Claire Frazier-Yzaguirre, con 144 páginas, encaja con lectores de familia y crianza y religión y espiritualidad; no encaja con quien busca novela o estudio jurídico extenso.",
+      "texto": "John Yzaguirre y Claire Frazier-Yzaguirre escriben para parejas casadas que buscan una guía de psicología y espiritualidad. Casados y Felices une ambos planos en el subtítulo, sin separarlos en dos libros distintos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Casados y Felices aborda las relaciones de pareja uniendo psicología y espiritualidad en una misma guía. John Yzaguirre y Claire Frazier-Yzaguirre firman ese cruce, anunciado literalmente en el subtítulo. El planteamiento no separa el plano psicológico del espiritual: los presenta como dos vías para mirar el matrimonio.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle. En tapa blanda, sus 144 páginas se llevan y consultan como manual breve de pareja; en Kindle permite tenerlo en el móvil y buscar pasajes.",
+      "texto": "144 páginas tiene la guía de John Yzaguirre y Claire Frazier-Yzaguirre, disponible en tapa blanda y en Kindle. New City Press firma la edición impresa fechada el 2004-01-01. La elección queda entre ese impreso en castellano y la versión Kindle recogida en los formatos.",
       "evidencias": [
+        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Al comienzo era el amor: Psicoanálisis y fe (Biblioteca de Psicoanálisis), de Julia Kristeva, que cruza psicoanálisis y fe, este se centra en pareja desde psicología y espiritualidad. Con La presencia ignorada de Dios: Psicoterapia y religión (fuera de colección), de Viktor Frankl, comparte el cruce de psicoterapia y religión, pero aquel es de Frankl y este de John Yzaguirre, Claire Frazier-Yzaguirre.",
+      "texto": "La presencia ignorada de Dios: Psicoterapia y religión (fuera de colección) comparte el cruce entre psicoterapia y religión. Casados y Felices lo aplica a las relaciones de pareja, mientras que el título de Viktor Frankl lo formula en términos de psicoterapia y religión.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788425454462",
         "isbn-9788425454745"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ebfe3dfa775bed3e",
+  "fuente_hash": "457017c116eff80b",
   "origen": "meta-web"
 }

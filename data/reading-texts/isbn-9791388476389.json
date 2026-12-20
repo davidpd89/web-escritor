@@ -1,49 +1,48 @@
 {
   "id": "isbn-9791388476389",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien colecciona la obra de Flor de Espino y quiere el volumen dedicado a los crooners dentro de arte y diseño. No encaja con quien espera ficción narrativa o un manual técnico ajeno a la serie musical.",
+      "texto": "Los lectores interesados en la obra musical de Flor de Espino dedicada a los crooners encuentran en Obra musical flor de espino: Vol. XIV + los crooners XIV una entrega identificada por su numeración. El título la señala como el n.º XIV del conjunto, con la misma referencia musical que otras publicaciones de la autora.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Obra musical flor de espino: Vol. XIV + los crooners XIV, de Flor de Espino, solo está en Tapa blanda con 94 páginas en castellano, en la edición de El Séptimo Cielo del 2026-10-01. Con 94 páginas pesa poco, cabe en bolso y se archiva junto a otros volúmenes de la serie; al ser tapa blanda no añade volumen para el traslado y la consulta frecuente.",
+      "texto": "Las 94 páginas de Obra musical flor de espino: Vol. XIV + los crooners XIV se presentan en tapa blanda. El Séptimo Cielo publica esta edición en castellano, con el ISBN 9791388476389 y fecha editorial 2026-10-01.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
         "idioma",
-        "formato_edicion",
-        "edicion"
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Obra musical flor de espino: Vol. I + los crooners I, del mismo autor, coincide en autor, serie y temática de crooners. Cambia el número de volumen, XIV en este caso, por lo que aborda otro tramo del repertorio.",
+      "texto": "Obra musical flor de espino: Vol. IX + los crooners IX comparte con Obra musical flor de espino: Vol. XIV + los crooners XIV la referencia a los crooners y la autoría de Flor de Espino. La diferencia identificable está en sus números de volumen: IX en el primero y XIV en el segundo, que señalan entregas distintas del conjunto musical.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388200922",
         "isbn-9791388200939",
         "isbn-9791388200946",
-        "isbn-9791388200953"
+        "isbn-9791388200953",
+        "isbn-9791388476334"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "20e4cbf3d69b1923",
-  "origen": "meta-web"
+  "fuente_hash": "a5be695db65ee1a6",
+  "origen": "copilot-web"
 }

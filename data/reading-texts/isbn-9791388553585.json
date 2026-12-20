@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los diarios de la boticaria. vol.02 maomao resolviendo los misterios imperiales se orienta a lectores juveniles interesados en los misterios y el cómic. El título sitúa a Maomao ante enigmas vinculados al ámbito imperial. No corresponde a quien busca una historia centrada exclusivamente en el romance o una novela histórica documental.",
+      "texto": "maomao resolviendo los misterios imperiales define Los diarios de la boticaria. Vol.02 maomao resolviendo los misterios imperiales. Hyuganatsu Minoji y Kurata Shino Touko firman este Vol.02, así que sigue a un primer volumen.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los diarios de la boticaria. vol.02 maomao resolviendo los misterios imperiales está disponible en tapa blanda, en edición bunko de 400 páginas. La publica Editorial Ivrea en castellano. Su extensión es considerable para un volumen de cómic, por lo que conviene tenerla presente si se busca una lectura breve o un libro ligero para transportar.",
+      "texto": "400 páginas en tapa blanda (Bunko) forman el Vol.02 publicado por Editorial Ivrea. Está en castellano, es de diciembre de 2026 y su ISBN 9791388553585 corresponde a la única presentación.",
+      "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los diarios de la boticaria: Maomao resolviendo los misterios imperiales 01 es el volumen anterior al Vol.02 de Los diarios de la boticaria. Vol.02 maomao resolviendo los misterios imperiales, con el mismo maomao y los mismos misterios imperiales. Los diarios de la boticaria núm. 14 avanza hasta el núm. 14, lejos de este segundo volumen.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388450778",
+        "isbn-9791387885625",
+        "isbn-9791387885632"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "76e924d49fff97bf",
-  "origen": "copilot-web"
+  "fuente_hash": "64fcf28b844f2e14",
+  "origen": "meta-web"
 }

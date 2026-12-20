@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la amnistía y el pensamiento republicano en España. Su orientación política lo aleja de las preferencias de quienes buscan ficción histórica o lecturas centradas en el entretenimiento.",
+      "texto": "El debate sobre la amnistía y la conciencia republicana en España vertebra Crónicas de la amnistía: De la conciencia republicana de España, firmada por Pedro Manuel González López. Su brevedad y enfoque temático encajan con lectores interesados en crónica política e historia constitucional reciente.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El ejemplar en tapa blanda contiene 190 páginas en castellano. El formato físico permite marcar pasajes, incorporar anotaciones y recuperar fragmentos durante posteriores consultas sobre los asuntos políticos tratados.",
+      "texto": "Movimiento Ciudadano Hacia la República Constitucional edita este volumen en tapa blanda con 190 páginas. Es la única opción recogida en el catálogo para el ISBN 9788494545894, publicada el 2026-11-19.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Señuelos de libertad, capitalismo y otras falacias (Ensayos) comparte la reflexión crítica sobre sistemas políticos y conceptos públicos, aunque adopta un formato ensayístico más amplio que la crónica sobre la amnistía. Andalucía: Pueblo, cultura y conciencia: Expresiones culturales actuales que dan forma al andalucismo del siglo XXI reúne varias firmas sobre identidad territorial, un ángulo distinto al de Crónicas de la amnistía: De la conciencia republicana de España.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388179693",
+        "isbn-9791370201562"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d83e2918adb64c0a",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

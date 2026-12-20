@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kate Eberle mezcla romance y aventuras en 400 páginas con un libro que puede matar como reclamo del título. Quien busque realismo sin fantasía o una novela corta encontrará otra cosa.",
+      "texto": "Este libro puede matar combina fantasía, romance y misterio dentro del ámbito de la romantasy. Kate Eberle firma una obra cuyo título introduce una amenaza vinculada directamente a un libro, mientras su clasificación editorial también la relaciona con las aventuras. Su planteamiento reúne elementos sentimentales y de intriga.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "400 páginas en tapa blanda de Suma de Letras pesan menos que un tomo rígido para sesiones largas de lectura. En Kindle, Este libro puede matar se transporta en el móvil y evita cargar un volumen grueso en el bolso. Quien lea en casa puede quedarse con el papel; quien se desplace, con la pantalla.",
+      "texto": "Este libro puede matar se publica en tapa blanda y Kindle. La edición impresa de Suma de Letras tiene 400 páginas en castellano y está fechada el 18 de junio de 2026. Kindle ofrece la alternativa digital de esta novela de Kate Eberle.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando nadie mira: Una historia oscura de fantasía, romance y misterio sobrenatural.: 1 (Saga en las sombras) comparte con Este libro puede matar la combinación de fantasía, romance y misterio. Anaís Serrada identifica su obra como una historia oscura de carácter sobrenatural y vinculada a Saga en las sombras, mientras Kate Eberle presenta una amenaza relacionada con un libro. La primera anuncia expresamente su pertenencia a una saga; la segunda destaca el peligro asociado al objeto de su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409912780"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d10f783f0816c615",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

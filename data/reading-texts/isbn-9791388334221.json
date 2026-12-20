@@ -1,31 +1,45 @@
 {
   "id": "isbn-9791388334221",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cuida en casa a personas mayores y busca apoyo sobre bienestar emocional, como plantea Cuidar en casa. Bienestar emocional y apoyo a las personas mayores (Salud y Bienestar), de Violeta Recio, Mónica González Martín. No encaja con quien busca novela o un manual sin base en autoayuda.",
+      "texto": "El cuidado domiciliario de personas mayores y su bienestar emocional constituyen el objetivo de Cuidar en casa. Bienestar emocional y apoyo a las personas mayores (Salud y Bienestar). Violeta Recio y Mónica González Martín centran la obra en el apoyo a personas mayores dentro del hogar, desde una perspectiva relacionada con la psicología y la formación.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 300 páginas pensadas para consulta en casa y para marcar pasajes. El libro es Cuidar en casa. Bienestar emocional y apoyo a las personas mayores (Salud y Bienestar). De Violeta Recio, Mónica González Martín, el papel facilita subrayar y volver a lo útil.",
+      "texto": "Las 300 páginas de Cuidar en casa. Bienestar emocional y apoyo a las personas mayores (Salud y Bienestar) se presentan en tapa blanda. Ra-ma S.a. Editorial y Publicaciones publica esta edición de Violeta Recio y Mónica González Martín en castellano, con el ISBN 9791388334221.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estudios de Psicología. 25 años de contribuciones al desarrollo y bienestar de las personas, de Lucio Rehbein y Diego Manríquez, comparte con Cuidar en casa. Bienestar emocional y apoyo a las personas mayores (Salud y Bienestar) el interés por el bienestar psicológico. El primero reúne aportaciones al desarrollo y bienestar de las personas; Violeta Recio y Mónica González Martín delimitan su trabajo al cuidado doméstico y al apoyo emocional de las personas mayores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789560116888"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "737fc3a479acdf0e",
-  "origen": "meta-web"
+  "fuente_hash": "6591bdb80cb1d466",
+  "origen": "copilot-web"
 }

@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la literatura y en la repercusión de David Foster Wallace. Sus 104 páginas ofrecen una aproximación breve al asunto, distinta de la experiencia de leer una novela del escritor o una recopilación de sus textos.",
+      "texto": "El libro infinito (Serie ENDEBATE): Cómo David Foster Wallace asombró al mundo, de Antonio Lozano Sagrera, se centra en la figura y la repercusión de David Foster Wallace. Su planteamiento ensayístico orienta la lectura hacia el análisis de su importancia literaria. La obra forma parte de la Serie ENDEBATE de Debate.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 104 páginas, una extensión manejable para transportar el ensayo o realizar anotaciones sobre papel. La versión Kindle permite ajustar el tamaño de letra y consultar el texto desde dispositivos compatibles sin llevar un ejemplar físico.",
+      "texto": "El libro infinito (Serie ENDEBATE): Cómo David Foster Wallace asombró al mundo se publica en tapa blanda y Kindle. La edición impresa de Debate tiene 104 páginas y está escrita en castellano. Kindle ofrece la alternativa digital del ensayo de Antonio Lozano Sagrera, mientras que la extensión indicada corresponde al libro en papel.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ensayo sobre el libre albedrío: 2 (Tesis), de David Foster Wallace, permite comparar el pensamiento del escritor con el estudio que Antonio Lozano Sagrera le dedica en El libro infinito (Serie ENDEBATE): Cómo David Foster Wallace asombró al mundo. La diferencia es de perspectiva: David Foster Wallace firma un ensayo centrado en el libre albedrío, mientras que Antonio Lozano Sagrera analiza la figura del propio autor y su repercusión.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399089066"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dc6d159578deeaf2",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

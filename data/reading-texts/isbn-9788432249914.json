@@ -4,25 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores de narrativa contemporánea que prefieren obras de extensión contenida. Sus 184 páginas permiten abordar la lectura en pocas sesiones y encajan menos con quienes buscan una novela extensa o una obra de consulta especializada.",
+      "texto": "Margaryta Yakovenko firma Ocupación (Biblioteca Breve), narrativa contemporánea para lectores adultos publicada por Seix Barral el 2026-05-13. Sus 184 páginas y el título de una sola palabra, Ocupación, lo sitúan como una novela breve dentro de Biblioteca Breve. Está escrita en castellano.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 184 páginas en castellano dentro de la colección Biblioteca Breve, con una extensión manejable para llevar el ejemplar durante desplazamientos. Kindle permite ajustar la letra y continuar la lectura desde distintos dispositivos sin necesidad de transportar el libro físico.",
+      "texto": "184 páginas en tapa blanda, ISBN 9788432249914, definen el ejemplar impreso de Seix Barral. También figura en Kindle, en castellano y con fecha 2026-05-13. Ocupación (Biblioteca Breve) no tiene audiolibro registrado.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El detalle (Biblioteca Breve), de Jesús Carrasco, comparte Biblioteca Breve y un título breve centrado en un detalle. La mala costumbre (Biblioteca Breve), de Alana S. Portero, también está en Biblioteca Breve, pero nombra una costumbre frente a la ocupación de Margaryta Yakovenko.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432249938",
+        "isbn-9788432242120"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5406803e6828309c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

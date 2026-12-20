@@ -4,32 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en castellano, con 232 páginas firmadas por Rosa Romero en edición de Marge Books. No encaja con quien espera un manual técnico, un ensayo histórico o literatura infantil, porque el libro se encuadra en narrativa contemporánea y no en esas líneas.",
+      "texto": "El viaje de margarita, de Rosa Romero, se adscribe a narrativa contemporánea en el sello Marge Books. Con 232 páginas en castellano, responde a quienes buscan una extensión media dentro de esta línea editorial. La publicación fechada el 2026-11-05 reúne este título en el catálogo de la editorial.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "categorias",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El viaje de margarita, de Rosa Romero, presenta 232 páginas en edición de Marge Books en castellano, con peso y tamaño para lectura en casa y transporte. Al ser el único formato disponible, sirve para subrayar, prestar y conservar en estantería.",
+      "texto": "Tapa blanda de 232 páginas es la única opción recogida para El viaje de margarita. La edición corresponde a Marge Books en castellano, registrada el 2026-11-05. No convive con edición en tapa dura ni con formatos digitales.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bloom: volver a florecer (NARRATIVA GENERAL), de Robbie Couch, se sitúa en un registro narrativo amplio similar al de El viaje de margarita, aunque con otra firma editorial. Con Consumida, de Alison Bechdel, la comparación se limita al catálogo afín sin compartir autoría ni estructura declarada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387595579",
+        "isbn-9788419940865"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b79307b2b6ac7927",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

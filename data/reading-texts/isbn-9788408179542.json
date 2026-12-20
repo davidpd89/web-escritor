@@ -1,27 +1,51 @@
 {
   "id": "isbn-9788408179542",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con viajeros interesados en conocer Hawái a través de sus lugares y experiencias locales. Su finalidad práctica responde a la preparación de una visita, más que a la búsqueda de una narración literaria ambientada en el destino.",
+      "texto": "Hawái se presenta en Guías Lo mejor de Región Lonely Planet con experiencias y lugares auténticos. Sus 328 páginas apuntan a una selección del destino, no a una guía de país.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Experiencias y lugares auténticos define el criterio de Lo mejor de Hawái 1 en Geoplaneta. Amy C. Balfour encabeza a Greg Benchwick, Sara Benson y Adam Karlin en Guías Lo mejor de Región Lonely Planet. El título lo identifica como el n.º 1 y mantiene Hawái como único territorio.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La guía consta de 328 páginas en tapa blanda, un formato que permite llevar el ejemplar durante los desplazamientos. Su edición impresa facilita señalar lugares y consultar las páginas seleccionadas sin depender de un dispositivo electrónico.",
+      "texto": "328 páginas en tapa blanda de Geoplaneta componen Lo mejor de Hawái 1, publicado en 2018. Los formatos disponibles se limitan a ese impreso de Guías Lo mejor de Región Lonely Planet. Amy C. Balfour y Loren Bell no tienen Kindle asociado a esta edición.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo mejor de Japón 5: Experiencias y lugares auténticos (Guías Lo mejor de País Lonely Planet) repite la fórmula de experiencias y lugares auténticos en Japón. Costa oeste de EE UU 1 (Guías de Región Lonely Planet) amplía Hawái a una región continental.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408182351",
+        "isbn-9788408214496"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c225abfdce2552e1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2b430ae1e7b9bb85",
+  "origen": "meta-web"
 }

@@ -4,31 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las costumbres del mar (NARRATIVA GENERAL), de Shea Ernshaw, encaja con quien busca narrativa contemporánea en una lectura de 320 páginas. No encaja con quien prefiera una novela histórica, de fantasía o de romance puro.",
+      "texto": "Las costumbres del mar (NARRATIVA GENERAL), de Shea Ernshaw, pertenece a la narrativa contemporánea y sitúa el mar como referencia temática de su título. La expresión «costumbres del mar» anuncia una atención a prácticas o comportamientos vinculados con ese entorno, dentro de una obra presentada como narrativa general.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las costumbres del mar (NARRATIVA GENERAL), de Shea Ernshaw, se publica en tapa blanda de Stefano Books, en castellano y con 320 páginas. Esa edición en papel se presta a la lectura pausada y a retomar capítulos sin depender de batería. En Kindle, el mismo texto de 320 páginas se lleva entero en el móvil para leer en trayectos o fuera de casa.",
+      "texto": "Stefano Books publica Las costumbres del mar (NARRATIVA GENERAL) en tapa blanda y Kindle. La edición impresa de Shea Ernshaw contiene 320 páginas en castellano, mientras que Kindle constituye la alternativa digital de esta publicación.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "edicion",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los recuerdos de Libby (NARRATIVA GENERAL), de Stephanie Booth, comparte con Las costumbres del mar (NARRATIVA GENERAL) su presentación como narrativa general. La diferencia identificable está en el foco anunciado: Stephanie Booth sitúa los recuerdos de Libby en el centro del título, mientras que Shea Ernshaw destaca las costumbres relacionadas con el mar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387595562"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "806c5306e15479dd",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

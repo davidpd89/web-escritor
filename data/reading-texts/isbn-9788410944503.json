@@ -4,26 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien atraviesa menstruaciones rebeldes, insomnio, cambios de humor, deseo sexual o peso y busca una explicación de 216 páginas de Irina Matveikova. No encaja con quien no busque un libro de nutrición y bienestar en castellano sobre la transición de la menopausia editado por La Esfera de los Libros.",
+      "texto": "Irina Matveikova guía por la menopausia desde las menstruaciones rebeldes hasta insomnio, caída del pelo y cambios de humor, deseo sexual o peso. Plantea conocimiento para tomar decisiones sobre la salud, sin una solución única.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El GPS de la menopausia: Más experiencia, más libertad y una nueva forma de cuidar de ti misma reúne sus 216 páginas para lectura lineal y anotaciones. En Kindle, ese mismo texto de La Esfera de los Libros se consulta en el móvil cuando aparecen cambios de cuerpo y mente.",
+      "texto": "La Esfera de los Libros ofrece El GPS de la menopausia: Más experiencia, más libertad y una nueva forma de cuidar de ti misma en tapa blanda de 216 páginas y en Kindle. Ambas versiones corresponden a la guía de Irina Matveikova.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "autores",
         "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tu cerebro es cíclico: Una guía para entender por qué cambias a lo largo del ciclo y aliviar el síndrome premenstrual trata los cambios del ciclo menstrual y los días previos a la regla. El GPS de la menopausia: Más experiencia, más libertad y una nueva forma de cuidar de ti misma se ocupa de la etapa posterior, con insomnio, caída del pelo y cambios de peso.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408330523"
       ]
     }
   ],

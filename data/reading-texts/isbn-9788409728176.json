@@ -1,41 +1,43 @@
 {
   "id": "isbn-9788409728176",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en conocer el Delta del Ebro como destino de ocio y viaje. Su alcance geográfico concreto lo diferencia de las publicaciones destinadas a comparar numerosos destinos o explorar regiones más extensas.",
+      "texto": "Marc Ripol y May Borraz firman El Delta del Ebro, incluido en tiempo libre y viajes. Quien busca un destino concreto, el Delta del Ebro, encuentra aquí un título centrado solo en ese lugar.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 159 páginas y está escrita en castellano. Su extensión contenida favorece tanto la lectura antes de una escapada como el transporte del ejemplar durante el desplazamiento.",
+      "texto": "Editorial Calipso L&z publica El Delta del Ebro en tapa blanda con 159 páginas. Es el único formato disponible para esta edición en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 101 cosas que hacer en Barcelona al menos una vez en la vida (FUERA DE ESCENA) y 35 ascensiones mas bellas. Pirineo oriental: 158 (El mundo de los Pirineos) el interés por destinos geográficos delimitados. Frente al ocio urbano del primero y las ascensiones del segundo, centra su atención en el Delta del Ebro.",
+      "texto": "101 cosas que hacer en Barcelona al menos una vez en la vida (FUERA DE ESCENA) propone una lista urbana sobre Barcelona. El Delta del Ebro, de Marc Ripol y May Borraz, concentra en cambio su título en un único espacio fluvial.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388015724",
-        "isbn-9788482169699"
+        "isbn-9791388015724"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9638c3ef03fce93",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ed4e948a08b57dc1",
+  "origen": "meta-web"
 }

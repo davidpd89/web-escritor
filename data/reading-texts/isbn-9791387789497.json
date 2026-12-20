@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recetario de infortunios (Los secretos de Diotima) de Lucio Anneo Séneca y Francisco Quevedo Villegas encaja con quien disfruta de clásicos de filosofía en lecturas breves. No encaja con quien busca novela o manual práctico actual, porque es un texto de clásicos, filosofía y ensayo.",
+      "texto": "Los infortunios y su tratamiento desde la reflexión filosófica constituyen el asunto de Recetario de infortunios (Los secretos de Diotima). Lucio Anneo Séneca y Francisco Quevedo Villegas figuran como autores de esta obra vinculada a los clásicos, el ensayo y la filosofía. Su pertenencia a Los secretos de Diotima la sitúa dentro de una colección de pensamiento.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda de Guillermo Escolar Editor, con 96 páginas que caben en el bolsillo y se subrayan sin trasluz. Al ser breve, funciona para lectura en mesa y para regalo que se entrega completo.",
+      "texto": "Recetario de infortunios (Los secretos de Diotima) reúne 96 páginas en tapa blanda. Guillermo Escolar Editor publica esta edición en castellano, con el ISBN 9791387789497. El volumen está firmado por Lucio Anneo Séneca y Francisco Quevedo Villegas y pertenece a Los secretos de Diotima.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas de un estoico (REM Classics), de Lucio Anneo Séneca, comparte con Recetario de infortunios (Los secretos de Diotima) la autoría de Lucio Anneo Séneca y su vinculación con la reflexión filosófica clásica. La diferencia está en la forma anunciada: Cartas de un estoico se presenta mediante cartas, mientras que Recetario de infortunios utiliza la estructura conceptual de un recetario y añade la participación de Francisco Quevedo Villegas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410121478"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "39f094a4d8caa637",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

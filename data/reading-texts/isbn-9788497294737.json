@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788497294737",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con docentes y profesionales de la educación física que buscan recursos, actividades y proyectos sobre actividades físicas en el medio natural. No encaja con quien busca ocio sin aplicación educativa, porque Héctor Esteve Ibáñez y Víctor Sánchez Sanz plantean innovación, ciencia y educación en una sociedad digitalizada.",
+      "texto": "Héctor Esteve Ibáñez y Víctor Sánchez Sanz reúnen recursos, actividades y proyectos de actividades físicas en el medio natural. El subtítulo los vincula a innovación, ciencia y educación en una sociedad digitalizada.",
       "evidencias": [
         "titulo",
         "autores"
@@ -12,15 +12,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato práctico para consultar sus 204 páginas en clase, en sesiones de trabajo o al preparar actividades. Al no constar Kindle ni audiolibro entre los formatos disponibles, la lectura queda ligada al ejemplar en papel.",
+      "texto": "204 páginas en tapa blanda integran Las actividades físicas en el medio natural: Innovación, ciencia y educación: Recursos, actividades y proyectos para inspirar el cambio en una sociedad digitalizada (EDUCACION FISICA), de Héctor Esteve Ibáñez y Víctor Sánchez Sanz. Editorial Inde lo publicó en castellano el 12 de marzo de 2026 dentro de EDUCACION FISICA. Los formatos disponibles dejan fuera Kindle y audiolibro, así que la consulta de sus recursos y proyectos queda ligada a ese impreso.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Deporte, educación y sociedad: perspectivas, investigaciones y desafíos contemporáneos plantea un marco general, mientras Las actividades físicas en el medio natural: Innovación, ciencia y educación: Recursos, actividades y proyectos para inspirar el cambio en una sociedad digitalizada (EDUCACION FISICA) baja a recursos y proyectos. Ambos cruzan deporte y educación, con distinto nivel de aplicación.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788479917029"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd0e91acd72e1f57",
+  "fuente_hash": "e8e85de9cc54a0e2",
   "origen": "meta-web"
 }

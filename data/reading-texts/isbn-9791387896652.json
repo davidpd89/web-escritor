@@ -1,47 +1,54 @@
 {
   "id": "isbn-9791387896652",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Física, de Aristóteles, pertenece al ámbito de la filosofía y toma la física como materia de estudio. La edición de Gredos reúne 504 páginas, una extensión propia de una lectura centrada en el desarrollo del pensamiento del autor sobre esta disciplina.",
+      "texto": "Física, de Aristóteles, estudia los principios generales de la naturaleza y del movimiento desde la filosofía griega. Su contenido relaciona los seres vivos, el ser humano y los fenómenos celestes con cuestiones filosóficas y metafísicas, mediante una ordenación de materiales originalmente utilizados para la enseñanza.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La phýsis constituye el concepto central de Física y permite a Aristóteles estudiar distintas manifestaciones de la naturaleza. El análisis comprende los organismos vivos, los fenómenos atmosféricos y los astros, con especial atención al movimiento. Su enfoque integra cuestiones naturales y metafísicas que el pensamiento griego trataba de manera conjunta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Física se presenta en tapa dura en la edición de Gredos, con 504 páginas en castellano y fecha de publicación del 20 de enero de 2027. Kindle figura como segunda opción de formato, junto al volumen impreso.",
+      "texto": "Física se ofrece en tapa dura y Kindle. La edición impresa de Gredos tiene 504 páginas en castellano, mientras Kindle proporciona la alternativa digital del tratado de Aristóteles sobre la naturaleza y el movimiento.",
       "evidencias": [
         "titulo",
-        "editorial",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "fecha_publicacion"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Metafísica y Física permiten comparar dos materias distintas del pensamiento de Aristóteles: la metafísica y la física. Acerca del alma: 027 incorpora el estudio del alma a esa comparación, mientras Física mantiene como asunto central la disciplina indicada en su título.",
+      "texto": "Metafísica comparte con Física el pensamiento filosófico de Aristóteles y su interés por los principios fundamentales. Física examina la naturaleza y el movimiento, incorporando cuestiones metafísicas; Metafísica constituye otro tratado filosófico del mismo autor, identificado por un título centrado expresamente en esa disciplina.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788424939397",
         "isbn-9791387896294"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3657a814a5ba202c",
+  "fuente_hash": "484a0621323d05cd",
   "origen": "copilot-web"
 }

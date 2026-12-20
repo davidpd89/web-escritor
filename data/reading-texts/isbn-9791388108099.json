@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La heredera de Jasad: El trono calcinado libro 1 se dirige al público juvenil que busca historias donde coinciden la fantasía y el romance. Sus 552 páginas plantean una lectura extensa, alejada de lo que busca quien prefiere novelas románticas realistas o historias breves.",
+      "texto": "Sara Hashem abre El trono calcinado con La heredera de Jasad: El trono calcinado libro 1. Faeris lo incluye en fantasía, romance y novela juvenil, con 552 páginas para el arranque de la serie.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 552 páginas y permite conservar el volumen físico de la colección. El formato Kindle evita transportar un libro de esa extensión y permite ajustar el tamaño de letra durante la lectura en dispositivos compatibles.",
+      "texto": "552 páginas en tapa blanda tiene La heredera de Jasad: El trono calcinado libro 1 en Faeris. Kindle figura junto a esa tapa blanda entre los formatos disponibles en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La corona de Jasad: El trono calcinado libro 2, de Sara Hashem, continúa La heredera de Jasad: El trono calcinado libro 1 dentro de El trono calcinado. La heredera del primer título da paso a la corona en el segundo, con Jasad como lugar común.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388108488"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55560b3e82fb6ce0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "87f5176c448914b6",
+  "origen": "meta-web"
 }

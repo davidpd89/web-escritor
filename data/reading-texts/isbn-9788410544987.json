@@ -1,38 +1,42 @@
 {
   "id": "isbn-9788410544987",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Manuales y formación que estudian la sepsis y necesitan entender la interacción microorganismo-huésped y el diagnóstico microbiológico. No encaja con quien busca una guía divulgativa para pacientes o una narrativa clínica sin base técnica.",
+      "texto": "La sepsis constituye la materia central de este manual para estudiantes y profesionales interesados en microbiología clínica. Su enfoque relaciona la interacción entre el agente infeccioso y el organismo huésped con la identificación microbiológica de la infección.",
       "evidencias": [
-        "categorias",
-        "titulo"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda; con 60 páginas se maneja como manual de bolsillo que cabe junto al cuaderno de prácticas. Al no haber Kindle ni audiolibro, la consulta depende de tener el ejemplar físico a mano.",
+      "texto": "Cristina Fuentes Gómez figura entre los autores del manual, publicado en un volumen de 60 páginas con encuadernación de tapa blanda. La publicación en castellano de Monsalvez2007 S.l. está fechada el 17 de septiembre de 2026.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "edicion",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Casos clínicos de Microbiología e Inmunología. Del microorganismo a la respuesta inmunitaria. Parte II, de Paula Moreno Reverte y otros, comparte autoría y enfoque por casos, mientras Sepsis se concentra en un síndrome específico. Efecto de los nuevos fármacos inmunomoduladores en la infección, de Marina Bueno Ferrando y otros, mantiene el ámbito de microbiología e inmunología pero desde la terapéutica, no desde el diagnóstico.",
+      "texto": "Infecciones por bacilos gramnegativos multirresistentes en el paciente hematológico e inmunodeprimido: epidemiología, mecanismos de resistencia y nuevas estrategias terapéuticas comparte la perspectiva microbiológica de las infecciones, pero delimita los microorganismos y los pacientes estudiados. Bioestadística aplicada al laboratorio clínico se relaciona con la vertiente diagnóstica desde el análisis estadístico, en lugar de centrarse en la sepsis.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410544963",
-        "isbn-9788410544895"
+        "isbn-9788410544949",
+        "isbn-9788410545021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dffc43c2ac4bb48a",
-  "origen": "meta-web"
+  "fuente_hash": "c93e1fcdb33b1bcc",
+  "origen": "chatgpt-web"
 }

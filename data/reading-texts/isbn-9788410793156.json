@@ -1,28 +1,46 @@
 {
   "id": "isbn-9788410793156",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Maria Antònia Canals trata la lógica a todas las edades, útil para quien enseña o acompaña aprendizaje matemático. Quien busque un manual fiscal o administrativo no encontrará aquí su materia.",
+      "texto": "La lógica para distintas edades es el asunto que anuncia Maria Antònia Canals en Lógica a todas las edades (Dossiers). Editorial Octaedro lo presenta en ciencia y ensayo, con 112 páginas y fecha del 1 de marzo de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "112 páginas en tapa blanda de Editorial Octaedro se llevan bien a un aula o a una sesión de formación. La brevedad permite leerlo entero y volver a los apartados que se quieran aplicar.",
+      "texto": "Dossiers acoge este título de Maria Antònia Canals en tapa blanda de Editorial Octaedro, con 112 páginas. Salió el 1 de marzo de 2026 en castellano, sin tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caer en la red con Inteligencia (Artificial) (Sociedad y comunicación) trata la inteligencia artificial y la comunicación, un asunto distinto de la lógica. Lógica a todas las edades (Dossiers) se diferencia por poner la lógica en el título y en el centro.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413817934"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dee6dc2654017956",
+  "fuente_hash": "9b13bb398a434fb9",
   "origen": "meta-web"
 }

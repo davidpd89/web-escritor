@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que siguen la Colección Charlie Donlea; el título lo identifica como el n.º 9. No es una lectura breve ni infantil: Ojos de asesina suma 416 páginas dentro de ese género.",
+      "texto": "Charlie Donlea encabeza Ojos de asesina como número 9 de la Colección Charlie Donlea. Sus 416 páginas lo sitúan como thriller extenso centrado en una asesina nombrada en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Motus Thriller, en castellano; el título lo identifica como el n.º 9 de la Colección Charlie Donlea. Sus 416 páginas hacen de Ojos de asesina un volumen para leer en casa o llevar en la mochila, más ligero de transportar que una edición en tapa dura de esa extensión. En papel permite marcar capítulos, prestarlo y colocarlo junto a los demás títulos de Charlie Donlea de la colección.",
+      "texto": "Ojos de asesina, de Charlie Donlea, es el número 9 de la Colección Charlie Donlea en Motus Thriller. La edición en tapa blanda alcanza 416 páginas en castellano, con fecha del 7 de abril de 2026 e ISBN 9788419767585. No constan Kindle ni audiolibro para este thriller, así que quien siga la Colección Charlie Donlea solo tiene ese impreso de 416 páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "autores"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El asesino del metro, de Andrew Reid, sitúa al asesino en el metro desde el título. Ojos de asesina, en cambio, pone el foco en los ojos de una asesina y en la Colección Charlie Donlea.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399227406"
       ]
     }
   ],

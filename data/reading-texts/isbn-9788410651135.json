@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410651135",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de arte y diseño que quieren unir fotografía y práctica meditativa para capturar instantes. No encaja con quien busca una guía técnica de cámara o un libro de historia del arte.",
+      "texto": "Fotografía consciente. Una práctica meditativa para capturar instantes únicos, de Paul Sanders, relaciona la práctica fotográfica con la meditación. Su planteamiento gira en torno a fotografiar desde una atención consciente al instante, por lo que interesa a lectores que buscan explorar esa relación entre fotografía y percepción.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fotografía consciente. Una práctica meditativa para capturar instantes únicos solo está en Tapa blanda, con 192 páginas para ver las imágenes con calma y anotar. Al ser de Hoaki en castellano, funciona como libro de mesa y de consulta.",
+      "texto": "Fotografía consciente. Una práctica meditativa para capturar instantes únicos tiene una edición de 192 páginas en tapa blanda publicada por Hoaki. El volumen está escrito en castellano y su fecha de publicación es el 2026-09-02.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "idioma"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fotografía consciente. Una práctica meditativa para capturar instantes únicos comparte con Fotografía Creativa. Descubre los trucos e ideas de los grandes maestros contemporáneos. el interés por la práctica fotográfica. Paul Sanders sitúa el foco en la atención meditativa al capturar imágenes, mientras que el libro de Lorna Yabsley anuncia trucos e ideas de fotógrafos contemporáneos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410651005"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b8ff3c8358378d2",
-  "origen": "meta-web"
+  "fuente_hash": "db61940ddacc49c3",
+  "origen": "copilot-web"
 }

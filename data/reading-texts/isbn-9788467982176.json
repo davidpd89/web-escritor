@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kindergarten wars 11 combina humor y lectura gráfica para público juvenil, con el título lo identifica como el n.º 11. Quien quiera empezar la serie o prefiera una novela sin viñetas deberá elegir otra entrega u otro formato.",
+      "texto": "You Chiba firma Kindergarten wars en el tomo identificado por el título como el n.º 11. Norma Editorial lo sitúa en cómic juvenil y humor, con salida el 6 de marzo de 2026. Es para quien sigue la serie y llega a esa undécima entrega, no para empezar por el principio.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "categorias",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "204 páginas de Kindergarten wars 11 en tapa blanda dan un tomo gráfico juvenil que cabe en una mochila sin el peso de un volumen en tapa dura. Para leerlo en trayectos o prestarlo, el papel permite abrirlo por cualquier viñeta y volver atrás con rapidez. Quien prefiera llevar la serie en el móvil tendrá que asumir que solo consta este formato físico.",
+      "texto": "Norma Editorial edita Kindergarten wars 11 en tapa blanda, en castellano y con 204 páginas. Entre los formatos disponibles no figuran Kindle ni tapa dura. El tomo impreso de 204 páginas es la presentación de esta entrega de You Chiba.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Kindergarten wars 14 sigue la misma serie de You Chiba tres tomos después de Kindergarten wars 11, así que marca hacia dónde continúa la lectura. Bocchi The Rock 01, de Aki Hamazi, abre en cambio otra serie desde su 01. Frente a ese inicio, Kindergarten wars 11 ya es una entrega intermedia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467983722",
+        "isbn-9788410213517"
       ]
     }
   ],

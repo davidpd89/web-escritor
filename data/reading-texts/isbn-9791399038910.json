@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Barcelona no existe: 56 encaja con lectores adultos que buscan una obra breve de David Castillo, de 160 páginas en castellano. La edición de Pez de Plata se sitúa entre el ensayo, la narrativa contemporánea y los relatos, así que no responde a quien espera una novela extensa y cerrada. Tampoco es una lectura infantil ni un volumen para varias semanas.",
+      "texto": "Barcelona desaparece ya en el título Barcelona no existe: 56, de David Castillo. Esa negación de la ciudad define el punto de partida para quien busque una ficción construida sobre su ausencia.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, en la edición de Pez de Plata. Sus 160 páginas se prestan a llevarlo en el bolso y terminarlo en pocas sesiones.",
+      "texto": "Pez de Plata edita Barcelona no existe: 56, de David Castillo, en tapa blanda. Son 160 páginas en castellano, con fecha 2025-09-22, el 56 en el título y el ISBN 9791399038910. Entre los formatos disponibles aparece solo Tapa blanda, sin una opción en Kindle ni en audiolibro para este título.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agente del tiempo, de Brenda Peynado, pone el acento en un agente y en el tiempo, frente a la Barcelona negada por David Castillo. Binti: Fuego sagrado, de Nnedi Okorafor, se organiza alrededor del nombre Binti, mientras aquí el referente es una ciudad concreta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412931457",
+        "isbn-9788412571738"
       ]
     }
   ],

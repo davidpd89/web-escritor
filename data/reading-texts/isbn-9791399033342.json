@@ -1,28 +1,45 @@
 {
   "id": "isbn-9791399033342",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores interesados en escultura barroca y en la figura de Juan Martínez Montañés desde una nueva lectura. No es para quien busca novela o biografía novelada, porque el libro de Andrés Luque Teruel se inscribe en arte y diseño.",
+      "texto": "Andrés Luque Teruel revisa la figura de Juan Martínez Montañés en Juan Martínez Montañés: Un maestro determinante visto desde otra perspectiva con 288 páginas. Sirve a lectores interesados en escultura y revisión crítica de un maestro concreto. Quien busque una panorámica de varias escuelas artísticas echará en falta un espectro más amplio.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y tiene 288 páginas. Ese tamaño permite llevarlo a museos y consultas de archivo, y manejarlo con láminas e ilustraciones si las incluye la edición de Editorial Darte.",
+      "texto": "Doscientas ochenta y ocho páginas compone la edición de Editorial Darte en tapa blanda, el único formato registrado. Salió en castellano el 2026-10-16 bajo el ISBN 9791399033342, sin versión Kindle ni audiolibro. La consulta del libro pasa íntegramente por esa tirada impresa.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "formato_edicion",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Por encima de Xilx pregón navidad Sevilla 2026, de Andrés Luque Teruel, este volumen sostiene una extensión monográfica sobre el escultor en lugar de un pregón navideño. Respecto a Carlos Gardel - la voz del tango, de Mónica García Martínez, desplaza el interés desde la imaginería escultórica hacia otra disciplina artística.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788484554769",
+        "isbn-9791388158872"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef01351b6b10ea56",
-  "origen": "meta-web"
+  "fuente_hash": "089da1de9ffeee17",
+  "origen": "gemini-web"
 }

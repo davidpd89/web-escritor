@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien rota en cirugía torácica y necesita un manual en castellano para consultar durante la rotación. No encaja con quien busque una lectura general sobre ciencia, porque el libro se centra en la cirugía torácica y en el trabajo práctico de esa especialidad.",
+      "texto": "Cirugia toracica es el ámbito del manual de RAMOS, planteado desde la rotación por esa especialidad. Su lectura presupone interés profesional por ese servicio concreto, no por cirugía general.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "idioma",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 200 páginas se llevan con facilidad en la bata o en la mochila para consultar entre casos. Al ser el único formato disponible, la elección se reduce a ese ejemplar en papel de la edición de Marbán.",
+      "texto": "Rotando en cirugia toracica manual, de RAMOS, sale con Marbán en tapa blanda y 200 páginas en castellano. Los formatos disponibles se limitan a esa encuadernación, fechada el 2026-11-01, sin Kindle ni audiolibro para este manual de cirugia toracica.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Emergencias en cirugia de la mano flexilibro también es un manual quirúrgico por especialidad, centrado en la mano. Rotando en cirugia toracica manual se limita en cambio al tórax y a la experiencia de rotar por ese servicio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419356888"
       ]
     }
   ],

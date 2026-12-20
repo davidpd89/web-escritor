@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos de Andersen (Cuentos fantásticos), de Magela Ronda, encaja con lectores que buscan relatos de fantasía en formato ilustrado. No encaja con quien evita los cuentos clásicos o prefiere novela histórica y romance.",
+      "texto": "Hans Christian Andersen y sus bosques encantados reúnen estos cuentos fantásticos en edición de Magela Ronda. Las grandes ilustraciones a todo color acompañan relatos pensados para público infantil.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, con 160 páginas y con grandes ilustraciones a todo color. Esa encuadernación protege las páginas ilustradas y resiste la lectura compartida y la relectura.",
+      "texto": "160 páginas en tapa dura publica Susaeta Ediciones para los cuentos de Hans Christian Andersen adaptados en la edición de Magela Ronda. Las grandes ilustraciones a todo color acompañan los bosques encantados de Cuentos de Andersen (Cuentos fantásticos). No consta Kindle ni tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "sinopsis_editorial",
-        "formato_edicion"
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de Grimm (Cuentos fantásticos) comparte colección, bosques encantados e ilustraciones en la presentación. Cuentos de Andersen (Cuentos fantásticos) recoge a Hans Christian Andersen; el otro volumen reúne a los hermanos Grimm.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370344245"
       ]
     }
   ],

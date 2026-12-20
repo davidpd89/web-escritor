@@ -1,27 +1,44 @@
 {
   "id": "isbn-9788412493924",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la migraña desde el diagnóstico hasta la acción, como anuncia Atlas de la migraña en españa: Del diagnóstico a la acción. No encaja con quien busca una novela ni un texto breve de divulgación general, porque suma 170 páginas.",
+      "texto": "Migraña en españa, del diagnóstico a la acción: ese es el objeto del atlas de Paula Pereira Bouzas, Paulina Maravilla Herrera, Elena García García y Alvaro Hidalgo Vega. La firma colectiva y Fundación Weber lo sitúan como trabajo de conjunto.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Atlas de la migraña en españa: Del diagnóstico a la acción se ofrece solo en tapa blanda, un formato pensado para consultar sus 170 páginas sobre la mesa y volver a apartados concretos. Sirve para subrayar, poner marcas y compartir el ejemplar con otra persona interesada en la migraña. No hay edición para pantalla, así que no se puede llevar en el móvil ni buscar texto dentro.",
+      "texto": "Atlas de la migraña en españa: Del diagnóstico a la acción se edita en tapa blanda de Fundación Weber, con 170 páginas en castellano. Paula Pereira Bouzas y sus coautores firman esa única edición disponible. La fecha es 2026-10-06.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "IA. Guía práctica para pymes: Planes de acción, herramientas y casos prácticos, de David García Martín, comparte la orientación a la acción que anuncia el subtítulo del atlas. Difiere en el destinatario, pymes frente a migraña. Inteligencia Artificial aplicada al comercio, de Beatriz Coronado García, traslada esa aplicación al comercio.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387874629",
+        "isbn-9788410360808"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42d6d4426a49ac84",
+  "fuente_hash": "cfa4e19e7a9eeda1",
   "origen": "meta-web"
 }

@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela contemporánea en castellano de Nariné Kroyán. Con 284 páginas, pide una lectura seguida de narrativa; quien prefiera ensayo histórico o relato breve encontrará otro registro.",
+      "texto": "Nariné Kroyán firma Tiempo de moscas: 56 (Narrativa), una novela contemporánea de 284 páginas. El número 56 del título lo sitúa dentro de la colección Narrativa, dato útil para ubicarlo junto a otros volúmenes de esa serie editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato adecuado para sus 284 páginas y para leerlo en casa o fuera. Esa extensión permite avanzar en sesiones largas sin que el volumen resulte incómodo.",
+      "texto": "Tiempo de moscas: 56 (Narrativa), de Nariné Kroyán, salió el 2026-06-06 en Armaenia Editorial solo en tapa blanda. Son 284 páginas en castellano para el número 56 de Narrativa. Kindle y audiolibro no figuran entre los formatos disponibles, así que no hay versión digital de esta edición.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El lienzo blanco: 47 (Narrativa), de Antanas Skema, también lleva numeración de la colección Narrativa, como el 56 de Tiempo de moscas. Cambian autor y título, mientras que Hic sunt leones: 50 (Narrativa), de Katerina Poladjan, permite comparar otro número cercano de la misma colección.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418994500",
+        "isbn-9788418994654"
       ]
     }
   ],

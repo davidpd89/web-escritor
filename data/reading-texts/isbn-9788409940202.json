@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una Navidad diferente encaja con quienes buscan una lectura romántica relacionada con las fiestas navideñas. Sus 236 páginas ofrecen una extensión moderada para lectores que prefieren dedicar parte de las vacaciones a la ficción sentimental antes que a otros géneros narrativos.",
+      "texto": "Una Navidad diferente sitúa el romance en Navidad, con Tatjana Frigar y Mireia Hernández Bellavista como autoras. Quien busca romance navideño en 236 páginas tiene aquí esta novela.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de un ejemplar físico de 236 páginas, tanto para regalar como para conservar después de las fiestas. La edición Kindle facilita llevar la lectura durante los viajes navideños y continuarla desde un dispositivo compatible sin transportar el libro.",
+      "texto": "236 páginas forman la edición en tapa blanda de Independently Published, y también consta en Kindle. Una Navidad diferente se puede elegir entre tapa blanda y Kindle.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Medidas Desesperadas: Cuenta atrás para Navidad, de Nix Noir, comparte el marco navideño, pero su título añade una cuenta atrás. Una Navidad diferente se presenta desde la diferencia de esa Navidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409953677"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b35c09a7fcdd314a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

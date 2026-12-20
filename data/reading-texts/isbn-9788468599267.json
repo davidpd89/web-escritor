@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ensayo en castellano de Luis Alberto Arenas Rodríguez con una lectura breve. No encaja con quien espera novela o relato, porque la editorial lo incluye en ensayo y consta de 174 páginas.",
+      "texto": "El control remoto de nuestra vida se presenta como un ensayo de Luis Alberto Arenas Rodríguez. Su título plantea la cuestión del control sobre la propia vida, dentro de una obra de 174 páginas publicada por Bubok Publishing.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 174 páginas de El control remoto de nuestra vida se llevan y subrayan con comodidad. En Kindle, el mismo texto de Bubok Publishing queda disponible en el móvil sin añadir volumen.",
+      "texto": "El control remoto de nuestra vida puede adquirirse en tapa blanda o Kindle. La versión impresa de Bubok Publishing tiene 174 páginas en castellano y corresponde al ISBN 9788468599267, con fecha de publicación del 11 de diciembre de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El control remoto de nuestra vida puede ponerse en relación con Conflicto, de Luis Bodoque Gómez por las cuestiones que anuncian sus títulos. Luis Alberto Arenas Rodríguez plantea el control de la propia vida como asunto central, mientras que Conflicto sitúa el desacuerdo o la confrontación en primer plano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468592442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b04b09f752d70bba",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

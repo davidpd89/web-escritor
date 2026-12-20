@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Azul calado, de Joaquín Martín Quirosa, pertenece al ámbito de la poesía y cuenta con 84 páginas. Se orienta a lectores interesados en este género que prefieren volúmenes de extensión contenida. No corresponde a quien busque una novela con desarrollo argumental continuo, ya que su clasificación principal es poética.",
+      "texto": "Azul calado, de Joaquín Martín Quirosa, pertenece a la poesía y presenta una extensión de 84 páginas. Su título combina una referencia cromática con la idea de calado, mientras que la descripción editorial también lo vincula con la literatura juvenil.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 84 páginas de Azul calado se publican en tapa blanda bajo el sello Editorial Cuadranta. La extensión permite alternar sesiones de lectura y relectura sin manejar un volumen largo. Para quien acostumbra a volver sobre textos poéticos, el papel ofrece una forma directa de consultar distintas páginas del libro.",
+      "texto": "Editorial Cuadranta publica Azul calado en tapa blanda, con 84 páginas en castellano. Esta edición de Joaquín Martín Quirosa está fechada el 29 de junio de 2026 y corresponde a la presentación impresa de la obra.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "autores",
         "editorial",
-        "categorias"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Canto de silencio (Poesía), de Paz Martín-Pozuelo, comparte con Azul calado, de Joaquín Martín Quirosa, el uso de imágenes sensoriales en sus títulos poéticos. La diferencia está en el sentido evocado: Paz Martín-Pozuelo contrapone canto y silencio, mientras que Joaquín Martín Quirosa combina el color azul con la noción de calado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387838461"
       ]
     }
   ],

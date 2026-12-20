@@ -1,27 +1,40 @@
 {
   "id": "isbn-9788433040084",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a profesionales y estudiantes de psicología interesados en ampliar su formación en psicoterapia cognitiva. Su especialización en trastornos de la personalidad lo aleja de las lecturas generalistas de desarrollo personal.",
+      "texto": "Eckhard Roediger, Bruce Steven y Robert Brockman presentan un enfoque integrador de los trastornos de la personalidad, la desregulación emocional y el funcionamiento interpersonal. Quien se forma en terapia contextual de esquemas encuentra esos tres ámbitos en el título completo.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 408 páginas dedicadas a un ámbito especializado de la psicoterapia. El soporte físico permite incorporar anotaciones y señaladores para recuperar conceptos durante el estudio o la consulta profesional.",
+      "texto": "Desclée de Brouwer edita las 408 páginas en tapa blanda, dentro de la referencia 305 (PSICOTERAPIAS COGNITIVAS). No figura tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Planificacion del tratamiento e intervencion en terapia de: 303 (PSICOTERAPIAS COGNITIVAS), de Norman B. Epstein, Mariana K. Falconier, comparte la colección PSICOTERAPIAS COGNITIVAS y numeración cercana. Terapia contextual de esquemas. Un enfoque integrador de los trastornos de la personalidad, la desregulación emocional y el funcionamiento interpersonal.: 305 (PSICOTERAPIAS COGNITIVAS) se centra en esquemas, personalidad y desregulación emocional.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433040022"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "181c67ee08ca35da",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2666fa454674b95b",
+  "origen": "meta-web"
 }

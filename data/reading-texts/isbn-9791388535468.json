@@ -1,28 +1,41 @@
 {
   "id": "isbn-9791388535468",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de enfermería interesados en el acceso y uso de nuevas tecnologías para la diabetes y en la promoción de la equidad. No encaja con quien busque una guía general sobre diabetes para pacientes.",
+      "texto": "Acceso y uso de nuevas tecnologías para la diabetes, con desigualdades y promoción de la equidad, forman el tema de Alicia Giménez González. El papel de la enfermería es el ángulo profesional del libro.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para consultar las 72 páginas durante el estudio o el trabajo. Su extensión breve facilita llevarlo encima y repasar el papel de la enfermería en la promoción de la equidad.",
+      "texto": "Desigualdades en el acceso y uso de nuevas tecnologías para la diabetes y el papel de la enfermería en la promoción de la equidad consta solo en tapa blanda. Alicia Giménez González lo publica con Palmito Books en 72 páginas en castellano. No figuran tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Enfermería pediátrica en diabetes mellitus tipo 1: educación y autocontrol comparte diabetes y enfermería, pero se centra en educación pediátrica y autocontrol. Desigualdades en el acceso y uso de nuevas tecnologías para la diabetes y el papel de la enfermería en la promoción de la equidad pone el acento en acceso, tecnología y equidad.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388402227"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df81e44a9138aea7",
+  "fuente_hash": "c56533bb65c58919",
   "origen": "meta-web"
 }

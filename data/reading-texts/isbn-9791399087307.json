@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores adultos que siguen la guerra, la paz y el trabajo periodístico. No encaja con quien busque ficción: firman Jon Lee Anderson y Patricia Simón en 146 páginas.",
+      "texto": "Guerra, paz y periodismo: 10 (Voces 5W) pone a dialogar en 146 páginas a Jon Lee Anderson y Patricia Simón sobre guerra, paz y periodismo. Revista 5w lo fechó el 2025-09-22 como número 10 de Voces 5W, con dos firmas en portada.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Guerra, paz y periodismo: 10 (Voces 5W) solo consta en tapa blanda, en la edición de Revista 5w en castellano. Con 146 páginas, el ejemplar en papel se lleva en una mochila y se lee en trayectos sin cargar un volumen grueso. Quien prefiera leer en el móvil o escuchar no tiene aquí esas opciones entre los formatos disponibles.",
+      "texto": "146 páginas en castellano componen el ejemplar blando de Guerra, paz y periodismo: 10 (Voces 5W) que Revista 5w fechó el 2025-09-22. El ISBN 9791399087307 identifica esa única salida impresa de Jon Lee Anderson y Patricia Simón, sin Kindle registrado.",
       "evidencias": [
+        "numero_paginas",
+        "idioma",
         "titulo",
-        "formatos_disponibles",
         "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "isbn13",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Perder la guerra, de Jon Lee Anderson, comparte autor y el tema de la guerra con Guerra, paz y periodismo: 10 (Voces 5W). Aquí Jon Lee Anderson firma con Patricia Simón y suma paz y periodismo; Perder la guerra consta solo de Jon Lee Anderson.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433951298"
       ]
     }
   ],

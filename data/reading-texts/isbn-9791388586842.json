@@ -1,31 +1,49 @@
 {
   "id": "isbn-9791388586842",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con personal de locales de ocio nocturno que necesita un manual breve sobre emergencia y evacuación, que es el objeto de Planes de emergencia y evacuación en locales de ocio nocturno-SEAD307PO de Elsa Rubio Duce. No encaja con quien busca novela o divulgación general, porque la editorial lo incluye en economía, ensayo, ciencia y consta de 98 páginas técnicas.",
+      "texto": "Elsa Rubio Duce firma un manual sobre planes de emergencia y evacuación en locales de ocio nocturno. Quien se forma en ese ámbito encuentra el código SEAD307PO en el propio título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Planes de emergencia y evacuación en locales de ocio nocturno-SEAD307PO delimita su uso al ocio nocturno. Su contenido se orienta a emergencia y evacuación, no a gestión general de locales.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, único entre los formatos disponibles, sus 98 páginas se manejan como cuaderno de consulta en el local. El formato tapa blanda de la edición de Ediciones Playa Blanca permite llevarlo al puesto de trabajo y revisarlo antes de servicio.",
+      "texto": "Ediciones Playa Blanca publica Planes de emergencia y evacuación en locales de ocio nocturno-SEAD307PO en tapa blanda de 98 páginas. Elsa Rubio Duce firma esta edición en castellano, fechada el 2026-11-10, identificada por el código SEAD307PO.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Prevención de riesgos laborales y ergonomía en hostelería-SEAD02, de Elsa Rubio Duce, comparte autora y enfoque preventivo. Planes de emergencia y evacuación en locales de ocio nocturno-SEAD307PO se limita a emergencia y evacuación en ocio nocturno.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388586651"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e4574be10f4a6c7",
+  "fuente_hash": "4a748a27c402dc54",
   "origen": "meta-web"
 }

@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se pregunta por el origen emocional de los comportamientos desde psicología y ensayo, en 224 páginas. No encaja con quien busca ficción o un manual de ejercicios, porque el planteamiento anunciado es explicativo.",
+      "texto": "Origen emocional de nuestros comportamientos, El: 81 (Serendipity Maior) plantea desde el título el origen emocional de los comportamientos. Carlos López-Obrero Carmona lo desarrolla en 224 páginas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, ligera para leer y subrayar un volumen de 224 páginas de Carlos López-Obrero Carmona. No consta Kindle, así que no figura lectura en móvil para esta edición.",
+      "texto": "224 páginas en tapa blanda forman Origen emocional de nuestros comportamientos, El: 81 (Serendipity Maior) en Desclée de Brouwer. Carlos López-Obrero Carmona firma esta edición en castellano fechada el 2025-01-02, con ISBN 9788433032911. No constan tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cerebro hackeado: Cómo los móviles alteran nuestro comportamiento de Aarón Fernández del Olmo comparte la palabra comportamiento, pero lo vincula a los móviles. Dormir para vivir: La ciencia del descanso en la era del cansancio de Alfredo Rodríguez-Muñoz desplaza el foco al descanso, frente al origen emocional anunciado aquí.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387534271",
+        "isbn-9791387534219"
       ]
     }
   ],

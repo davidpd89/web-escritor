@@ -1,29 +1,46 @@
 {
   "id": "isbn-9789878923376",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Homenaje al tango, de Roberto Firpo, encaja con lectores adultos interesados en el tango desde el arte y la historia. Sus 90 páginas permiten una lectura breve y centrada en ese homenaje. Quien busque ficción, un manual de baile o un estudio muy extenso encontrará otro planteamiento.",
+      "texto": "Homenaje al tango, de Roberto Firpo, se clasifica en arte y diseño y también en historia según la ficha editorial. Con solo 90 páginas, es una aproximación breve al tango para quien quiere ese tema sin un volumen extenso.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 90 páginas. Es un volumen ligero para llevar, leer en pocas sesiones o regalar a alguien interesado en el tango. No consta alternativa de Kindle entre los formatos disponibles para leerlo en el móvil.",
+      "texto": "90 páginas en tapa blanda de GES – Grupo Editorial SUR, en castellano, forman Homenaje al tango, de Roberto Firpo. La edición del 6 de agosto de 2026 no tiene Kindle ni tapa dura, así que se compra como volumen blando breve.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1966. El año del nacimiento del rock / 1966. The Year Rock Was Born, de Alberto Blanco, también homenajea un género musical. Roberto Firpo se centra en el tango, no en un año concreto del rock.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073842242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5a0756dfab46a92",
+  "fuente_hash": "ab557cf870222ee9",
   "origen": "meta-web"
 }

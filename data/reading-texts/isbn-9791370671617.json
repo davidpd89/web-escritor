@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que buscan una novela de 374 páginas en castellano. Quien prefiera realismo contemporáneo sin elementos especulativos encontrará aquí otra propuesta.",
+      "texto": "Cinta Canalda firma Sin Aliento, ciencia ficción de 374 páginas para quien busca una novela extensa del género. Su extensión lo sitúa lejos del relato breve y pide lectura continuada.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sin Aliento, de Cinta Canalda, se ofrece en tapa blanda con 374 páginas en castellano. El papel se maneja en casa, se deja en mesilla y permite marcar páginas para retomar la novela. Por extensión entra en mochila, aunque pesa más que un libro breve de bolsillo.",
+      "texto": "Sin Aliento, de Cinta Canalda, se vende únicamente en tapa blanda de Grupo Editorial Círculo Rojo. El tomo en castellano suma 374 páginas, lleva ISBN 9791370671617 y fecha editorial 2026-10-30, sin alternativa Kindle.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Camino de Espejos, de Juan José Fernández-Santiago, ofrece otro título de ficción especulativa del catálogo. Sin Aliento se distingue por la autoría de Cinta Canalda y por sus 374 páginas frente a esa alternativa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370609481"
       ]
     }
   ],

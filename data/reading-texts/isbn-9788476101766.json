@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la gastronomía y en publicaciones sobre cocina. Maestros de la gastronomía, de Heraldo de Aragón, cuenta con 100 páginas y pertenece al ámbito culinario; por su temática, se distancia de los libros de ficción y de los estudios históricos generales.",
+      "texto": "Maestros de la gastronomía reúne el interés por la cocina bajo la firma de Heraldo de Aragón. El título habla de maestros, no de un recetario identificado por un plato concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Maestros de la gastronomía se presenta en tapa blanda, con 100 páginas en castellano. La edición física de Heraldo de Aragón S.a. permite consultar el contenido en papel y guardarlo junto a otros libros de cocina, sin depender de un dispositivo electrónico.",
+      "texto": "Heraldo de Aragón S.a. publica Maestros de la gastronomía en tapa blanda. Son 100 páginas en castellano.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Grandes maestros de la historia de la gastronomía, de Almudena Villegas Becerril, añade historia al mismo campo de los maestros. Cocina hebrea, La: Alimentación del pueblo judío en la Biblia (Gastronomía) acota el tema a esa alimentación y a la Biblia.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410523210",
+        "isbn-9788411310352"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d37fe3a6867668ea",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

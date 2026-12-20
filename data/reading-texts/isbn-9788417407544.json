@@ -1,10 +1,19 @@
 {
   "id": "isbn-9788417407544",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pedro de la Herrán y Génesis Shulamit Vian García dirigen su guía de adoración eucarística con niños a sacerdotes, catequistas y padres. Quien busque un cuento infantil o teología general encontrará una guía práctica y breve.",
+      "texto": "Sacerdotes, catequistas y padres son los destinatarios que nombra el subtítulo de Pedro de la Herrán y Génesis Shulamit Vian García. La guía sirve para preparar adoración eucarística con niños, no para que los niños la lean solos. Es una 2ª edición breve, de 76 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Adoración eucarística con niños es el centro, y CARLO ACUTIS da nombre a la colección que la acoge. Pedro de la Herrán y Génesis Shulamit Vian García la plantean como guía, con destinatarios adultos concretos. La 2ª edición revisa una propuesta ya existente.",
       "evidencias": [
         "titulo",
         "autores"
@@ -12,17 +21,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Guía de adoración eucarística con niños 2ª edición: Para sacerdotes, catequistas y padres (CARLO ACUTIS) tiene 76 páginas en tapa blanda de Bibliotheca Homo Legens. Es un cuadernillo ligero para preparar una sesión, anotar a mano y llevarlo entre casa y parroquia sin cargar un manual grueso. No hay Kindle entre los formatos disponibles para consultarlo en el móvil.",
+      "texto": "76 páginas en tapa blanda forman la edición de Bibliotheca Homo Legens de esta guía para sacerdotes, catequistas y padres. No consta Kindle ni audiolibro. Su brevedad encaja con un instrumento de preparación, no con un tratado eucarístico.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Divino amor hecho carne 3ª edición: La sagrada eucaristía como sacramento de caridad (Espiritualidad) comparte tema eucarístico. Esta guía baja a la adoración con niños y a sacerdotes, catequistas y padres.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388176005"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c20e24fac775763",
+  "fuente_hash": "987f58c11ecb7394",
   "origen": "meta-web"
 }

@@ -1,28 +1,46 @@
 {
   "id": "isbn-9788409918904",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para residentes de Psiquiatría que necesitan fundamentos, formulación e intervenciones clínicas de terapia sistémica. Manual de Terapia Sistémica para residentes de Psiquiatría: Fundamentos, formulación e intervenciones clínicas, de Claudia Noval Canga, no encaja con quien busca divulgación general sobre psicología.",
+      "texto": "Claudia Noval Canga dirige este Manual de Terapia Sistémica a residentes de Psiquiatría, no a un lector general de psicología. Fundamentos, formulación e intervenciones clínicas marcan un recorrido formativo de 496 páginas. Paula Mendivil García lo edita en castellano con fecha 2026-09-30.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo disponible en Tapa blanda, con 496 páginas. Ese volumen en papel facilita el subrayado, la consulta en prácticas y el estudio continuado, frente a una lectura rápida en pantalla.",
+      "texto": "496 páginas ocupa Paula Mendivil García en tapa blanda para el Manual de Terapia Sistémica de Claudia Noval Canga. Es un volumen extenso en castellano, fechado el 2026-09-30, pensado para residentes de Psiquiatría. No consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casos clínicos desde las terapias contextuales (Psicología) se anuncia desde los casos clínicos. Manual de Terapia Sistémica para residentes de Psiquiatría, en cambio, se presenta como manual con fundamentos, formulación e intervenciones clínicas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788436849967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1a48f884919f4459",
+  "fuente_hash": "04664c0abd79bee1",
   "origen": "meta-web"
 }

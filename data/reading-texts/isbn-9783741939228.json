@@ -1,29 +1,43 @@
 {
   "id": "isbn-9783741939228",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quien quiere un libro sobre J.B Camille Corot dentro de LOS GRANDES MAESTROS DEL ARTE, escrito por Cécile Amen. No encaja con quien busca ficción ni con quien prefiere un panorama de varios pintores.",
+      "texto": "Cécile Amen dedica este volumen de LOS GRANDES MAESTROS DEL ARTE a J.B Camille Corot. Quien busca un monográfico de arte centrado en un solo nombre encuentra aquí ese enfoque en 216 páginas.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, publicada por Konemann en castellano el 17 de marzo de 2026. Sus 216 páginas lo hacen más manejable que un volumen de gran formato para consultarlo en casa o regalarlo. En esta ficha no consta tapa blanda, Kindle ni audiolibro para leerlo en el móvil o escucharlo.",
+      "texto": "Konemann edita el J.B Camille Corot de Cécile Amen solo en tapa dura. Son 216 páginas en castellano dentro de LOS GRANDES MAESTROS DEL ARTE, con publicación del 17 de marzo de 2026. La alternativa en Kindle o audiolibro no figura para este monográfico.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Berthe morisot (LOS GRANDES MAESTROS DEL ARTE) sigue el mismo planteamiento monográfico, pero cambia la artista estudiada. Gauguin (LOS GRANDES MAESTROS DEL ARTE) mantiene la colección y desplaza el foco a Gauguin.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9783741939297",
+        "isbn-9783741939259"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "50e8826bfe0b8e79",
+  "fuente_hash": "32b93c637686e546",
   "origen": "meta-web"
 }

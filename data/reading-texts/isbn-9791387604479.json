@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lila Zemborain firma un libro de poesía de 168 páginas para quien lee poemarios completos y vuelve sobre ellos. Quien prefiera narrativa con argumento seguido encontrará otra forma de lectura.",
+      "texto": "La latitud del roce: 236 (Poesía), de Lila Zemborain, pertenece a la poesía y combina en su título una referencia espacial con el contacto físico. El título lo identifica como el n.º 236 de Poesía, una referencia para lectores adultos interesados en esta línea de publicaciones.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "168 páginas de poesía de Lila Zemborain en tapa blanda de Vaso Roto Ediciones dan un volumen que se abre bien para leer poemas sueltos y volver atrás sin pelear con el lomo. Al ser el único formato disponible, la decisión es de uso: llevarlo en el bolso, subrayar o dejar marcas entre páginas. Para regalar poesía sin entregar un tomo pesado, ese tamaño intermedio resulta práctico.",
+      "texto": "La latitud del roce: 236 (Poesía) tiene 168 páginas y encuadernación de tapa blanda. Vaso Roto Ediciones publica este volumen de Lila Zemborain en castellano, dentro de la línea Poesía, con fecha editorial de marzo de 2026.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "categorias",
-        "autores",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cero móvil de su boca: 243 (Poesía) comparte con La latitud del roce: 236 (Poesía) la línea Poesía y el uso de imágenes relacionadas con el cuerpo y el espacio. Gisela Heffes introduce la boca y el movimiento en su título, mientras que Lila Zemborain relaciona la latitud con el roce; ambos volúmenes llevan una identificación numérica propia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387604561"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "587eefe263d21635",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

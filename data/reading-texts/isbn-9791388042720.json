@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a pequeños lectores que disfrutan de los cuentos navideños con animales protagonistas y situaciones que ponen a prueba su valentía. Su planteamiento favorece la lectura compartida en familia, frente a quienes buscan libros infantiles de conocimientos o actividades.",
+      "texto": "Una rena joven llamada Centella recibe el encargo de ponerse al frente del trineo en el cuento navideño de Matt Tavares. Para su familia, acostumbrada a una vida dura bajo el sol, ese encargo cambia su situación de golpe.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 40 páginas y está concebida como un ejemplar de regalo. Incorpora una sobrecubierta vinculada a la película, con detalles dorados, y un póster exclusivo, elementos que acompañan la lectura familiar.",
+      "texto": "Duomo Ediciones publica Centella. La primera rena de Papá Noel (COLECCIÓN INFANTIL) en tapa dura, con 40 páginas en castellano. La sobrecubierta lleva detalles dorados y la edición incluye un póster exclusivo de regalo. Matt Tavares firma esta presentación de lujo, fechada el 2026-11-02.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bluey. Pack - ¡Papá y Mamá son geniales! Dos libros de Bluey para regalar el Día del Padre y el Día de la Madre: Incluye póster de regalo (Cuentos infantiles) también incorpora póster. Frente a ese pack familiar, Centella. La primera rena de Papá Noel (COLECCIÓN INFANTIL) se concentra en una sola historia navideña.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788448873394",
+        "isbn-9788448874308"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9638f80a8a103429",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

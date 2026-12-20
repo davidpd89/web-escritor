@@ -1,30 +1,45 @@
 {
   "id": "isbn-9798890987396",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los paranoicos se salvan: Consejos para afrontar la crisis que trajo la pandemia / Those That Are Paranoid Will Be Saved, de Mario Borghino, encaja con lectores adultos preocupados por la economía y por cómo afrontar una crisis. No encaja con quien busque una novela ni con quien quiera un tratado académico extenso, porque son 154 páginas de consejos centrados en la crisis que trajo la pandemia.",
+      "texto": "La gestión de las consecuencias económicas de la pandemia es el asunto de Los paranoicos se salvan: Consejos para afrontar la crisis que trajo la pandemia / Those That Are Paranoid Will Be Saved. Mario Borghino plantea consejos para afrontar esa crisis, con un enfoque relacionado con la economía y la preparación ante situaciones de incertidumbre.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 154 páginas, y se presta a una lectura rápida y a la consulta de sus consejos. Solo figura ese formato, sin tapa dura, Kindle ni audiolibro.",
+      "texto": "Los paranoicos se salvan: Consejos para afrontar la crisis que trajo la pandemia / Those That Are Paranoid Will Be Saved se publica en tapa blanda, con 154 páginas. PRH Grupo Editorial presenta esta edición de Mario Borghino en castellano, identificada mediante el ISBN 9798890987396.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1929: La historia de la mayor crisis del capitalismo en el siglo XX, de Andrew Ross Sorkin, comparte con Los paranoicos se salvan: Consejos para afrontar la crisis que trajo la pandemia / Those That Are Paranoid Will Be Saved el interés por las crisis económicas. La diferencia está en el tratamiento anunciado: Andrew Ross Sorkin reconstruye una crisis histórica del capitalismo, mientras que Mario Borghino plantea consejos para afrontar las consecuencias de la pandemia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387904548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "211aee3b5f02800b",
-  "origen": "meta-web"
+  "fuente_hash": "0f410efa4202e68f",
+  "origen": "copilot-web"
 }

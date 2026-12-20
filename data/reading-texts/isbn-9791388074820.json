@@ -1,27 +1,47 @@
 {
   "id": "isbn-9791388074820",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el dibujo y en el universo visual de Dragon Ball, más que en una historia contada con diálogos. Quien espere una novela o un manga con trama seguida no encontrará eso en El arte de dragon ball, de Jaime Costero.",
+      "texto": "Jaime Costero centra El arte de dragon ball en el trabajo visual de la franquicia a lo largo de 304 páginas. Atrae a seguidores del universo gráfico de Dragon Ball que busquen un estudio extenso.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege bien sus 304 páginas y se presta a hojear las imágenes con calma. También funciona como volumen para consultar y tener a mano en la estantería.",
+      "texto": "Plan B Publicaciones edita El arte de dragon ball en castellano con encuadernación en tapa dura y 304 páginas, registrada bajo el ISBN 9791388074820 y fecha 2026-10-01. La ficha detalla la edición Tapa dura · Plan B Publicaciones, S.l. como única opción disponible entre los formatos recogidos. Para quien necesite un ejemplar de Jaime Costero con cubierta rígida para revisar láminas y notas, no existe variante en rústica ni digital en este catálogo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conecta con Antoni Gaudí (Contemporánea | Ensayo), de Gijs van Hensbergen, en el interés por creadores con huella visual marcada. Se separa de Correspondencia, de Arnold Schönberg, articulada como intercambio epistolar y no como monografía artística.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466388306",
+        "isbn-9791399308907"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8eb1391a9080e9be",
-  "origen": "meta-web"
+  "fuente_hash": "69e459b6c7bdd9d5",
+  "origen": "gemini-web"
 }

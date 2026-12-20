@@ -4,24 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómics de superhéroes que disfrutan de la ciencia ficción y las colecciones por entregas. Su numeración resulta menos adecuada para quienes buscan comenzar una colección desde el principio o prefieren historias narradas exclusivamente en prosa.",
+      "texto": "Cuarta entrega de la etapa de Ryan North, Carlos Gomez e Ivan Fiorelli al frente de Fantastic Four, según identifica el título con el 04. Recopila los números 18-22 y pone el foco en Franklin Richards, presentado como inmortal, dios y mutante de nivel Omega con un secreto desconocido hasta ahora.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ciencia ficción en formato de cómic estadounidense centrada en un personaje que ha creado vida y universos enteros. La trama de estos cinco episodios de Fantastic Four gira en torno a una revelación sobre la identidad y el pasado de Franklin Richards.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 120 páginas permite llevar el cómic durante los desplazamientos sin cargar con una encuadernación rígida. El formato bunko facilita también su almacenamiento junto a otros volúmenes de la colección.",
+      "texto": "Panini Marvel publica este volumen en castellano en tapa blanda (bunko) con 120 páginas. Su publicación editorial está fijada el 2026-12-17 y no hay otras encuadernaciones en el catálogo.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "edicion",
+        "numero_paginas",
+        "fecha_publicacion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Biblioteca marvel 144. Los 4 fantasticos 20, de Stan Lee, Jack Kirby y John Romita Sr., que reúne material clásico como Fantastic Four 101-104 y The Lost Adventure, esta entrega de Ryan North ofrece una etapa reciente. Con Marvel premiere. Destino de x 02. Los trabajos de magik comparte el sello de recopilatorios modernos en grapa, aunque aquí el protagonismo recae en Franklin Richards y no en los mutantes de New Mutants 25-28.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370582135",
+        "isbn-9791370581596"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc5a787791bb166f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6402bf6687982881",
+  "origen": "gemini-web"
 }

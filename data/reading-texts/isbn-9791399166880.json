@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en los testimonios en primera persona y en el funcionamiento interno de una secta. No encaja con quien busque una novela de misterio ni con quien prefiera mantenerse al margen de relatos sobre manipulación y control.",
+      "texto": "La falsa gurú mira una secta desde dentro, como anuncia el subtítulo de Jesús Vasconceellos Soliño. Editorial Elvira lo clasifica entre biografías y memorias, historia y misterio. Sus 188 páginas cuentan esa experiencia interior frente a un relato externo sobre sectas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de 188 páginas, una extensión que permite leer el testimonio de Jesús Vasconceellos Soliño en pocos días. El formato de papel resulta cómodo para una lectura seguida en casa.",
+      "texto": "188 páginas en tapa blanda componen La falsa gurú en Editorial Elvira, en castellano. Jesús Vasconceellos Soliño firma esta edición fechada el 1 de junio de 2026. Esa tapa blanda es el único formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
         "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carmen Hernández. Notas biográficas: 134 (MAIOR), de Aquilino Cayuela, también reconstruye una vida identificada por un nombre propio. En La falsa gurú el centro no es una biografía al uso, sino una secta contada desde dentro. Esa mirada interior diferencia el libro de Jesús Vasconceellos Soliño de las notas biográficas de Aquilino Cayuela.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788422022046"
       ]
     }
   ],

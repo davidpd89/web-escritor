@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Narrativa contemporánea en castellano que buscan una novela extensa. No encaja con quien busca ensayo, memorias o una lectura breve, porque El tejedor de mentiras de Carmen Montalvo Jiménez consta de 426 páginas.",
+      "texto": "Mentiras y un tejedor de mentiras dan el motivo central de El tejedor de mentiras, de Carmen Montalvo Jiménez. Sus 426 páginas de narrativa contemporánea piden asumir una novela extensa construida alrededor de ese engaño anunciado en el título. Esstudio Ediciones la publica en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
+        "categorias",
+        "editorial",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 426 páginas en la edición de Esstudio Ediciones. Ese formato sostiene la lectura larga en casa y fuera, sin depender de dispositivo.",
+      "texto": "Esstudio Ediciones edita El tejedor de mentiras en tapa blanda, con 426 páginas en castellano. No aparece Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mariposas blancas (Edición Rúbrica), de Carmen Tarodo de Echenique, pone mariposas blancas en el título. El tejedor de mentiras se diferencia por centrar su imagen en tejer mentiras.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387638481"
       ]
     }
   ],

@@ -1,31 +1,48 @@
 {
   "id": "isbn-9788467982022",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere aprender en castellano a dibujar mundos artisticos superdeformed con Como dibujar mundos artisticos superdeformed de Shimarisu Yukichi. No encaja con quien busque historia o novela, porque la editorial la incluye en arte y diseño y consta de 160 páginas prácticas.",
+      "texto": "Arte y diseño orienta Como dibujar mundos artisticos superdeformed, obra de Shimarisu Yukichi editada por Norma Editorial. Sus 160 páginas se centran en la práctica del dibujo con esa estética.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, edición de Norma Editorial. Con 160 páginas, la tapa blanda permite tenerlo abierto junto a la mesa de dibujo y llevarlo en la mochila.",
+      "texto": "Norma Editorial edita Como dibujar mundos artisticos superdeformed en tapa blanda con 160 páginas, sin edición alternativa en el catálogo. El registro 9788467982022 corresponde a su salida en castellano el 2026-10-02.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "isbn13",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Como dibujar chicas manga: 1 (Como dibujar manga), de Haru-Sakura-Twinbox Ichikawa, este título enfoca los mundos artísticos superdeformed en 160 páginas en vez de abrir una serie numerada de figuras. Con Bestiario Yokai: Aprende a dibujar seres terroríficos y encantadores de la mitología japonesa. (DIBUJAR Y PINTAR), de Lance Red, difiere en el repertorio mitológico frente a la propuesta de Shimarisu Yukichi.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467959512",
+        "isbn-9789464991710"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b5a8a41b3bd7e4e",
-  "origen": "meta-web"
+  "fuente_hash": "30f9f9ca6bb29da8",
+  "origen": "gemini-web"
 }

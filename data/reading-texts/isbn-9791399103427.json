@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La palabra más bella del mundo encaja con lectores que buscan narrativa contemporánea en castellano escrita por Susana Garea. Sus 260 páginas permiten abordar una lectura de extensión media, frente a quienes buscan específicamente literatura infantil, poesía o libros de consulta.",
+      "texto": "La palabra más bella del mundo, de Susana Garea, se orienta a lectores adultos de ficción contemporánea interesados en historias cuyo título sitúa el lenguaje en primer plano. La formulación plantea una búsqueda o valoración de una palabra concreta, sin identificarla. Viento Norte Editorial publica la obra en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 260 páginas para leer en casa, prestar o regalar. Kindle permite llevar la obra en un dispositivo electrónico, ajustar el tamaño de la letra y continuar la lectura durante desplazamientos sin cargar con el ejemplar impreso.",
+      "texto": "La palabra más bella del mundo puede elegirse en tapa blanda o Kindle. La edición impresa de Viento Norte Editorial tiene 260 páginas y está publicada en castellano. Kindle constituye la alternativa digital de esta obra de Susana Garea, mientras que la extensión indicada corresponde al volumen en papel.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Volcán islandés de nombre impronunciable, de Iago Méndez, comparte con La palabra más bella del mundo el uso del lenguaje como elemento destacado del título. Iago Méndez remite a la dificultad de pronunciar un nombre relacionado con un volcán islandés, mientras que Susana Garea plantea la valoración de una palabra por su belleza. La comparación se centra en ese tratamiento del lenguaje, no en una trama compartida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412818062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6e429808047d1dc0",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

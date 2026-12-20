@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue cómic y novela gráfica deportivo, ligado a ocio y aficiones. AO ashi 39, de Yugo Kobayashi, el título lo identifica como el n.º 39, y no encaja con quien busca novela sin dibujo.",
+      "texto": "Yugo Kobayashi firma AO ashi 39, y el título lo identifica como el n.º 39 de su serie. Quien ya sigue esa numeración encuentra aquí la entrega siguiente a AO ashi 38, en formato de cómic.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "AO ashi 39, de Yugo Kobayashi, solo está listado en tapa blanda entre los formatos disponibles. Con 192 páginas en edición Tapa blanda · Norma Editorial, en idioma es y fecha de publicación 2026-09-04, es un tomo ligero para llevar y mantener la serie completa en papel.",
+      "texto": "Norma Editorial publica AO ashi 39 con 192 páginas y encuadernación en tapa blanda. No consta otra opción entre los formatos de esta ficha, así que la compra es esa edición impresa en castellano.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "AO ashi 38 precede directamente a este tomo de Yugo Kobayashi, mientras que AO ashi 40 se anuncia como último tomo. Capitán Tsubasa, 1 (Shônen - Captain Tsubasa), de Yoichi Takahashi, en cambio, abre su serie desde el primer número.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467979046",
+        "isbn-9788467979060",
+        "isbn-9791043309731"
       ]
     }
   ],

@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788415798897",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para aficionados al arte y el diseño con interés en la estética musical del siglo XX que busquen un estudio de 246 páginas. Quien busque una introducción general a las artes plásticas o una obra recreativa sin componente teórico quedará lejos de su propósito.",
+      "texto": "Tradición frente a vanguardia es el eje con el que Manuel Larios Varela aborda la estética musical del siglo XX en 246 páginas. Su lector natural estudia música o estética de ese siglo y busca ese contraste concreto, no una historia general de la música.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Su edición en tapa blanda de Arpegio reúne 246 páginas en un formato práctico para consultarlo en escritorio o biblioteca personal. En castellano y sin variante digital ni de audio, está pensado para hojear y volver sobre pasajes concretos.",
+      "texto": "Arpegio publicó el 1 de diciembre de 2026 las 246 páginas en castellano con tapa blanda. Tradicion y vanguardia en la estetica musical del siglo XX, de Manuel Larios Varela, queda en ese único tomo impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estética y videojuegos: 4 (Materiales de Arte y Estética) comparte el interés por la estética, aplicado a videojuegos. Manuel Larios Varela lo aplica a la música del siglo XX y a la tensión entre tradición y vanguardia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410911529"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "137daaf25822aad6",
-  "origen": "gemini-web"
+  "fuente_hash": "2ca9631c5717e60f",
+  "origen": "meta-web"
 }

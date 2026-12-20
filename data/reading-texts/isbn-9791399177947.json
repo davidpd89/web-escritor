@@ -4,31 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Clara, su origen valenciano y saharaui y su estancia en los campamentos de refugiados saharauis. No encaja con quien busque una historia cerrada en un solo lugar, porque la búsqueda de una película y de su origen mueve la novela.",
+      "texto": "Clara, con herencia valenciana y saharaui, sostiene Lo escrito: 66 mediante un desplazamiento hacia los asentamientos de refugiados saharauis para filmar un largometraje. Gonzalo Moure Trenor enlaza esa indagación sobre su procedencia con Luali Mustafá Sayed, figura consumida en el fuego de la revolución. Resulta afín a quienes buscan memoria, identidad y rebeldía.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Lo escrito: 66 plantea si lo que está escrito es inevitable, como ocurre en un guion cinematográfico. Gonzalo Moure Trenor cruza esa pregunta con el azar de un asiento de avión y la historia de Luali Mustafá Sayed.",
+      "texto": "Ficción contemporánea con trasfondo documental y político define la lectura de este título de Gonzalo Moure Trenor. El relato contrapone el guion cinematográfico a los giros del azar y el exilio en los campamentos saharauis. La trama enlaza el presente del rodaje con el recuerdo de Luali Mustafá Sayed.",
       "evidencias": [
-        "titulo",
         "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y consta de 288 páginas, un formato práctico para leerlo en desplazamientos o guardarlo sin ocupar mucho espacio. Es el único formato disponible, así que no hay alternativa en pantalla o audio entre las opciones indicadas.",
+      "texto": "Tapa blanda de 288 páginas es la única edición recogida en el catálogo para Lo escrito: 66, sin alternativa en tapa dura, Kindle ni audiolibro. Editorial Comba la edita en castellano con la mención Tapa blanda · Editorial Comba y el ISBN 9791399177947. Su publicación editorial figura el 2026-11-02 dentro de Narrativa contemporánea, por lo que no hay elección de soporte más allá de este ejemplar impreso.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El milagro de San Genaro, de Sándor Márai, comparte el peso del desarraigo y la memoria, pero Lo escrito: 66 traslada el foco a los campamentos de refugiados saharauis y al cine. Con Desierto sonoro, de Valeria Luiselli, coincide en el viaje atravesado por fronteras y tensión moral, aunque aquí el motor es el rodaje de Clara y la figura de Luali Mustafá Sayed.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388111099",
+        "isbn-9791387640705"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "54201c4ff9ef1d82",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

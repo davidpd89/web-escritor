@@ -1,29 +1,49 @@
 {
   "id": "isbn-9791388476266",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la obra musical de Eme Moragues y en las grandes bandas, presentes en el título. Por su temática artística, se aleja de las preferencias de quienes buscan una novela o una lectura de ficción.",
+      "texto": "Vol. XLIX + the Big bands I atrae a quien empieza the Big bands por su primera entrega en Obra musical eme moragues. Eme Moragues la publica en castellano, con fecha editorial 2026-10-01.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 87 páginas en castellano. Su extensión reducida facilita el transporte y permite incorporarla a una colección de publicaciones musicales sin ocupar demasiado espacio.",
+      "texto": "87 páginas tiene el Vol. XLIX en tapa blanda de El Séptimo Cielo, identificado por el ISBN 9791388476266 y editado en castellano. the Big bands I se limita a esa tapa blanda en la lista de formatos. Eme Moragues firma esta entrega con fecha editorial 2026-10-01.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical eme moragues: Vol. L + the Big bands II continúa the Big bands tras esta entrega. Obra musical eme moragues: Vol.Li + the Big bands III es la siguiente en esa subserie.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388476273",
+        "isbn-9791388476297",
+        "isbn-9791388476303",
+        "isbn-9791388476310",
+        "isbn-9791388476280"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "697c93de780731b8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2526707895429e01",
+  "origen": "meta-web"
 }

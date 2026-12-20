@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788491657460",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El diaconado femenino. Una posibilidad plantea una cuestión concreta dentro de la religión y la espiritualidad. Quien busque devoción diaria o narrativa encontrará un texto breve de 104 páginas centrado en esa posibilidad.",
+      "texto": "El diaconado femenino como posibilidad es la cuestión que plantea Jaume Fontbona Missé. Quien sigue debates de religión y espiritualidad tiene aquí ese tema concreto, en el 186 de Emaús.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "104 páginas de El diaconado femenino. Una posibilidad en tapa blanda forman un texto breve de religión y espiritualidad, llevadero para leerlo entero y llevarlo a una reunión. Para anotar argumentos y preparar intervenciones, el papel deja espacio para marcas y notas junto al texto. Quien quiera consultarlo en el móvil no tiene una versión digital entre los formatos disponibles.",
+      "texto": "104 páginas en tapa blanda componen El diaconado femenino. Una posibilidad: 186 (Emaús), de Jaume Fontbona Missé. Centre de Pastoral Litúrgica lo editó en castellano el 9 de marzo de 2026. Es un volumen breve y su único formato disponible es la tapa blanda.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Espiritualidad para personas no espirituales: 187 (Emaús) es el número siguiente de Emaús, pero trata la espiritualidad de personas no espirituales. El secreto de los ritos: 166 (Dossiers CPL) cambia de colección y se centra en los ritos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491657446",
+        "isbn-9788491657330"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9122d6ed13bc3652",
+  "fuente_hash": "9ae6f71a1236095f",
   "origen": "meta-web"
 }

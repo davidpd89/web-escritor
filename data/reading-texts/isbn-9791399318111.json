@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan fantasía y aventuras en castellano de la mano de Tamara Allegue. No encaja con quien quiere ensayo o romance sin elementos fantásticos, porque la obra se incluye en fantasía.",
+      "texto": "Tamara Allegue abre SIZIGIA con El renacer de la leyenda, y el título lo identifica como el n.º 1. Quien empieza la serie aquí encuentra 300 páginas donde se cruzan aventuras, fantasía y relatos según la clasificación editorial.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "SIZIGIA: El renacer de la leyenda: 1, de Tamara Allegue, está en Tapa dura y Tapa blanda con 300 páginas. La Tapa dura aguanta mejor la relectura y el regalo; la Tapa blanda pesa menos para llevar.",
+      "texto": "Mimaia Ediciones ofrece SIZIGIA: El renacer de la leyenda: 1, de Tamara Allegue, en tapa dura y en tapa blanda. Las dos opciones corresponden a la obra de 300 páginas en castellano, publicada el 20 de noviembre de 2026.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fantasía y leyenda, de Carlos Caravias Aguilar, comparte la leyenda como materia anunciada. SIZIGIA: El renacer de la leyenda: 1 se diferencia por presentarse como inicio numerado de SIZIGIA.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387805333"
       ]
     }
   ],

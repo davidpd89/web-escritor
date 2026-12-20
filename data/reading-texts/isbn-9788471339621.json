@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788471339621",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes de lengua y lectores interesados en el análisis gramatical. Su atención específica a la estructura de las oraciones simples responde a una necesidad de formación lingüística, frente a quienes buscan una introducción general al aprendizaje del idioma.",
+      "texto": "La sintaxis de la oración simple en español es el objeto de estudio de Sintaxis De La Oracion Simple En Español, La (Bibliotheca Philologica). Javier de Santiago Guervós y Jesús Fernández González firman un volumen de formación lingüística centrado en ese nivel concreto del análisis gramatical.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite trabajar con las 252 páginas del manual en soporte físico. Resulta funcional para subrayar conceptos, incorporar anotaciones y regresar a determinados contenidos durante el estudio de la sintaxis.",
+      "texto": "Bibliotheca Philologica identifica la colección a la que pertenece esta edición de 252 páginas en tapa blanda. Arco Libros - la Muralla publica el volumen en castellano, con el ISBN 9788471339621 y fecha editorial del 2026-07-01.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Planeación y desarrollo de centros de distribución: Enfoque integral comparte con Sintaxis De La Oracion Simple En Español, La (Bibliotheca Philologica) su orientación hacia el estudio especializado de una materia. El libro de Francisco Javier Torres Barajas y sus coautores se centra en los centros de distribución, mientras que Javier de Santiago Guervós y Jesús Fernández González delimitan su trabajo a la sintaxis de la oración simple en español.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388349522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3114965d4101be25",
-  "origen": "chatgpt-web"
+  "fuente_hash": "df0e2ffb72cdabed",
+  "origen": "copilot-web"
 }

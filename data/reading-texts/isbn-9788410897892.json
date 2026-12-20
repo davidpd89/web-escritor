@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia cultural de la Amazonía colombiana y en las diferencias entre costumbres y formas de vida. Sus 100 páginas permiten abordar este ámbito geográfico en una lectura de extensión reducida, distinta de una historia universal o de una guía turística.",
+      "texto": "Jorge Fuerbringer Bermeo dedica Amazonía colombiana V: Otras costumbres. Otras culturas a las costumbres y culturas anunciadas en el subtítulo. Quien sigue esa serie sobre la Amazonía colombiana encuentra aquí el volumen identificado como V en el título.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece 100 páginas en castellano, una extensión manejable para leer fuera de casa o incorporar el volumen a una colección de historia. La edición Kindle permite consultar el contenido desde un dispositivo electrónico, ajustar el tamaño de letra y realizar búsquedas de términos durante la lectura.",
+      "texto": "Letrame publica Amazonía colombiana V: Otras costumbres. Otras culturas, de Jorge Fuerbringer Bermeo, en tapa blanda y también en Kindle. La edición impresa tiene 100 páginas en castellano, ISBN 9788410897892 y fecha editorial del 18 de noviembre de 2026, con el V visible en el título. Es, por tanto, una entrega breve de Jorge Fuerbringer Bermeo: 100 páginas en papel frente a la misma entrega en Kindle, sin audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historias familiares en el siglo XX, de Fernando Marín Soto, explica costumbres y educación dentro de una familia. Amazonía colombiana V: Otras costumbres. Otras culturas desplaza en cambio el foco a la Amazonía colombiana y a otras culturas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781637659540"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f04d110be28b0417",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d23868d873f65ad1",
+  "origen": "meta-web"
 }

@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los sonetos constituyen la referencia formal de Sonetos..., de Miguel Sánchez Pesquera, un título incluido en poesía. Sus 210 páginas en castellano encajan con quien busca leer composiciones poéticas y no con quien prefiere una novela de argumento continuo o una obra teatral.",
+      "texto": "El soneto es la forma poética que identifica Sonetos..., de Miguel Sánchez Pesquera. La obra pertenece al género de poesía y se presenta como una recopilación centrada en esta composición de estructura métrica definida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sonetos... se publica en tapa blanda y tiene 210 páginas, una extensión que permite conservar el volumen como libro de consulta y lectura ocasional. La edición de Legare Street Press está en castellano y ofrece un soporte físico para volver a composiciones concretas sin necesidad de leer todo el volumen seguido.",
+      "texto": "Sonetos... tiene 210 páginas en la edición de tapa blanda publicada por Legare Street Press. El volumen está en castellano, lleva el ISBN 9781021257963 y tiene fecha editorial del 18 de julio de 2023.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
         "idioma",
-        "categorias"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sonetos Y Triolets, de A Melián Lafinur, comparte con Sonetos..., de Miguel Sánchez Pesquera, la presencia del soneto como forma poética central. La diferencia está en la variedad anunciada: A Melián Lafinur reúne sonetos y triolets, mientras que Miguel Sánchez Pesquera identifica su volumen únicamente con los sonetos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021300713"
       ]
     }
   ],

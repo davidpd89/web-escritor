@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el teatro y en una red escénica iberoamericana con varios autores. No encaja con quien busque una novela de un solo autor o una lectura narrativa convencional.",
+      "texto": "DREIMATURGIAS: Red Escena Iberoamericana se vincula al teatro y a la creación escénica iberoamericana. Germán Madrid, Walter Becker, Pati Domenech, Albeiro Pérez, Cora Cardona, Yaqueline Salazar y Rodrigo Rodríguez figuran como autores de esta publicación colectiva, orientada a lectores adultos interesados en la dramaturgia y las artes escénicas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 250 páginas, un formato manejable para consulta, estudio o trabajo en grupo. La cubierta flexible facilita llevarlo a ensayos, clases o reuniones de lectura.",
+      "texto": "DREIMATURGIAS: Red Escena Iberoamericana tiene 250 páginas en tapa blanda. Lulu.com publica esta edición en castellano, fechada en diciembre de 2025. El volumen reúne bajo la identificación Red Escena Iberoamericana una autoría colectiva vinculada al teatro y al arte.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dramaturgia 25 comparte con DREIMATURGIAS: Red Escena Iberoamericana su vinculación explícita con la escritura teatral. Germán Madrid Fernández figura como autor del primero, mientras que el segundo presenta una autoría colectiva encabezada por Germán Madrid. La diferencia está en la presentación de ambos proyectos: uno identificado como Dramaturgia 25 y otro como Red Escena Iberoamericana.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781257779222"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a2284bc32e699a1f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

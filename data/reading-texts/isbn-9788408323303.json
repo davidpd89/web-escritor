@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de romance juvenil que disfrutan de las novelas contemporáneas centradas en las relaciones sentimentales. El título lo identifica como el n.º 3 de la Serie Amores platónicos y sus 448 páginas encajan menos con quienes prefieren romances breves o buscan una lectura ajena a las colecciones numeradas.",
+      "texto": "Zoe & Axel (Serie Amores platónicos, 3) (Novela), de Ines Garber, pertenece a una serie de romance juvenil. El título identifica a Zoe y Axel como figuras centrales y señala expresamente su pertenencia a Serie Amores platónicos, con el número 3. Es una lectura vinculada a esa continuidad romántica, por lo que la posición indicada resulta relevante para seguir la serie.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda reúne 448 páginas en castellano. Este formato facilita transportar una novela extensa durante los desplazamientos y ocupa menos espacio que una edición convencional de mayor tamaño, sin renunciar a la lectura en papel.",
+      "texto": "Las 448 páginas de Zoe & Axel (Serie Amores platónicos, 3) (Novela) se publican en formato de bolsillo con encuadernación de tapa blanda. Booket edita esta obra de Ines Garber en castellano, con el ISBN 9788408323303. El volumen corresponde al título identificado con el número 3 de Serie Amores platónicos.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "edicion",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo llamarte amor 2. En susurros (Novela), de Alina Not, comparte con Zoe & Axel (Serie Amores platónicos, 3) (Novela) su relación con el romance juvenil y las narraciones identificadas mediante números. La diferencia está en su presentación: Cómo llamarte amor 2. En susurros anuncia una continuación bajo ese título, mientras que Zoe & Axel identifica a sus personajes y su pertenencia a Serie Amores platónicos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408292296"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5fd88183a7715546",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

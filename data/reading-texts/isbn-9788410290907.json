@@ -4,29 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuando éramos estrellas se dirige a lectores interesados en el arte, el diseño y la historia. La obra de Gonzalo Morales y Xavier Velasco reúne estas áreas en una edición de 144 páginas, por lo que su enfoque editorial se aleja de los géneros narrativos como el romance o el terror.",
+      "texto": "Cuando éramos estrellas está centrado en la historia visual del rock en español durante las décadas de los ochenta y noventa. Gonzalo Morales y Xavier Velasco reúnen fotografías de la escena musical de México y Latinoamérica, especialmente de una etapa anterior a la difusión generalizada de imágenes por internet.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las fotografías permiten reconstruir los comienzos del rock en español como expresión cultural en México y Latinoamérica. El libro documenta una etapa en la que la circulación de imágenes era limitada y muestra el contexto previo a la expansión comercial del género. Su enfoque utiliza el archivo visual como testimonio de una transformación musical y social.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuando éramos estrellas se publica en tapa dura, con 144 páginas y edición de RM en castellano. Es una opción física para conservar en la biblioteca o entregar como regalo, con una encuadernación rígida y una extensión relativamente breve. Su publicación editorial está fechada el 20 de enero de 2027.",
+      "texto": "Cuando éramos estrellas se publica en tapa dura, con 144 páginas dedicadas a la memoria fotográfica del rock en español. La edición de RM está escrita en castellano y reúne imágenes de la escena musical mexicana y latinoamericana de las décadas de los ochenta y noventa.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
         "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 fotografías que remueven la conciencia comparte con Cuando éramos estrellas el uso de imágenes como testimonio de acontecimientos históricos y culturales. El libro de Varios autores reúne fotografías conocidas de la historia contemporánea, mientras Gonzalo Morales y Xavier Velasco delimitan su archivo al rock en español de México y Latinoamérica durante los años ochenta y noventa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac2a9906f716eeeb",
+  "fuente_hash": "2ca5a7ca88022db0",
   "origen": "copilot-web"
 }

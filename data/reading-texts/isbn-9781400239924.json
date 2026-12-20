@@ -1,32 +1,44 @@
 {
   "id": "isbn-9781400239924",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Religión y espiritualidad que buscan un libro de 288 páginas de Max Lucado con oraciones breves. No encaja con quien quiere novela, cómic o infantil, porque Comienza con la oración: 250 Oraciones de esperanza y fortaleza se incluye en religión y espiritualidad.",
+      "texto": "250 Oraciones de esperanza y fortaleza forman el contenido que anuncia el título de Max Lucado. Quien busque oraciones reunidas en un solo volumen tiene aquí 288 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Comienza con la oración: 250 Oraciones de esperanza y fortaleza conserva sus 288 páginas de Grupo Nelson para subrayar y tener a mano. En Kindle el mismo texto se lleva en el móvil para consulta diaria sin cargar el libro.",
+      "texto": "Grupo Nelson ofrece tapa blanda y Kindle, con 288 páginas en la edición impresa. La fecha editorial es 2023-03-28 y el idioma es castellano.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo orar: Reflexiones y ensayos, de C. S. Lewis, plantea la oración desde reflexiones y ensayos. Comienza con la oración: 250 Oraciones de esperanza y fortaleza, de Max Lucado, la plantea como recopilación numerada de oraciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781400233427",
+        "isbn-9788409946440"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b7f1f2f3e71ecf6",
+  "fuente_hash": "55169b93c771b5d5",
   "origen": "meta-web"
 }

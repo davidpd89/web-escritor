@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia local de Valladolid y su dimensión legendaria. Por su temática, encaja menos con quienes buscan una panorámica histórica general o una novela de ficción ambientada en la ciudad.",
+      "texto": "Las leyendas vinculadas a Valladolid constituyen el interés principal de esta obra de Enrique Bernal de la Rosa. Valladolid legendario: 1 (Colección raigambre) se sitúa en el ámbito histórico y conecta con lectores interesados en las tradiciones y relatos asociados a esta ciudad.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 168 páginas y tiene una extensión manejable para alternar la lectura en casa con los desplazamientos. El formato permite marcar pasajes y realizar anotaciones durante la lectura.",
+      "texto": "Valladolid legendario: 1 (Colección raigambre) se presenta en tapa blanda, con 168 páginas. La Playa de los Libros publica esta edición en castellano, fechada el 2026-12-15. El título identifica la entrega como el n.º 1 de Colección raigambre.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Almería legendaria: 2 (Colección Hércules) comparte con Valladolid legendario: 1 (Colección raigambre) el interés por el carácter legendario de ciudades españolas. Diego Fernández López centra su obra en Almería, dentro de Colección Hércules, mientras que Enrique Bernal de la Rosa dedica la suya a Valladolid y la integra en Colección raigambre.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412983876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "805cddf75e2c8d67",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

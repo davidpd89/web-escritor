@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee biografías y memorias vinculadas al arte, en un volumen de 240 páginas de Laura Ferrero y Marc Pallarès. La edición de Alfaguara lo sitúa también junto a narrativa contemporánea y arte y diseño. No encaja con quien busque una novela inventada, un manual práctico o ficción de género.",
+      "texto": "El amor después del amor (Hispánica) lleva la marca Hispánica en el título y firman Laura Ferrero y Marc Pallarès. Alfaguara lo clasifica entre biografías y memorias, narrativa contemporánea y arte y diseño, con 240 páginas. Salió el 2025-05-29 en castellano.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
         "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Alfaguara de 240 páginas, sin opción para el móvil entre los formatos disponibles. El papel permite hojear, volver a un pasaje y dejarlo en la estantería junto a otros títulos de arte. Quien prefiera pantalla tendrá que asumir el ejemplar físico.",
+      "texto": "Alfaguara presenta El amor después del amor (Hispánica) en tapa blanda de 240 páginas. La fecha es 2025-05-29 y el idioma, castellano. No hay Kindle ni audiolibro entre los formatos disponibles de Laura Ferrero y Marc Pallarès.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "fecha_publicacion",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Éramos unos niños (Narrativa), de Patti Smith, mira a una etapa anterior frente al después que marca El amor después del amor (Hispánica). Vida de Leonardo: El chico de Vinci, el hombre universal, el errante (Narrativa basada en hechos reales) centra en cambio una vida en Leonardo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788420477503",
+        "isbn-9788426433107"
       ]
     }
   ],

@@ -1,28 +1,39 @@
 {
   "id": "isbn-9788411693868",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien trabaja o estudia el Trabajo decente. Evolución y nuevas perspectivas en el ámbito internacional (Monografías), de Olga Lenzi, encuentra una monografía situada en Derecho, Economía y empresa y Manuales y formación. No encaja con quien busca narrativa o una introducción divulgativa, porque el enfoque es jurídico y especializado.",
+      "texto": "Olga Lenzi estudia el trabajo decente en su evolución y nuevas perspectivas en el ámbito internacional. La colección Monografías indica un planteamiento especializado sobre ese tema.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 316 páginas de Trabajo decente. Evolución y nuevas perspectivas en el ámbito internacional (Monografías) aguantan el subrayado y la consulta en despacho o aula. En Kindle, el mismo texto se lleva en el móvil y permite localizar conceptos y notas con rapidez.",
+      "texto": "Editorial Tirant Lo Blanch suma Kindle a la tapa blanda de 316 páginas. Ambas opciones corresponden a la misma monografía de Olga Lenzi.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Convenio de doble imposición entre España y Alemania (Monografías) comparte colección, pero se centra en un convenio entre España y Alemania. Trabajo decente. Evolución y nuevas perspectivas en el ámbito internacional amplía el foco al ámbito internacional.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410856127"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "410bd26c50483c37",
+  "fuente_hash": "fad713c59b18e680",
   "origen": "meta-web"
 }

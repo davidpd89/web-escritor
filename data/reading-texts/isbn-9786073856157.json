@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance que quieren una novela de 392 páginas de Alfonso Aguirre. No encaja con quien busca relatos navideños o cartas breves, porque este título se presenta como una novela extensa en tapa blanda.",
+      "texto": "Alfonso Aguirre firma Nada fue lo que creímos / Not As We Thought, con título también en inglés. Penguin Random House Grupo Editorial lo publica en castellano con 392 páginas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "autores",
-        "formatos_disponibles"
+        "titulo",
+        "editorial",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, así que las 392 páginas se leen en papel y ocupan su sitio en la mochila o en la mesilla. No hay Kindle entre los formatos disponibles para llevarlo en el móvil.",
+      "texto": "392 páginas componen el volumen en tapa blanda de Penguin Random House Grupo Editorial. Nada fue lo que creímos / Not As We Thought no recoge Kindle ni audiolibro entre sus formatos.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cicatrices 2 / Scars 2 también presenta su título en castellano e inglés, aunque el título lo identifica como el n.º 2. El invierno entre nosotros / A Winter Between Us comparte esa doble titulación y sitúa la relación en invierno, frente a la expectativa negada de Nada fue lo que creímos / Not As We Thought.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073867405",
+        "isbn-9786073862172"
       ]
     }
   ],

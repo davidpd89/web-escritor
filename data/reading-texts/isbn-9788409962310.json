@@ -1,27 +1,43 @@
 {
   "id": "isbn-9788409962310",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quien se interesa por el tenis de mesa y busca un journal de 250 páginas firmado por Jaime Morata Fernández e Iván Ortega Moreno. No encaja con quien busca narrativa o un libro sobre otro deporte.",
+      "texto": "Journal de tenis de mesa lleva dos firmas, Jaime Morata Fernández e Iván Ortega Moreno, y nombra ese deporte en el título. Jaime Morata Fernández figura como editorial de la edición en castellano, fechada en 2026-12-08. Se sitúa en ocio y aficiones, con el formato journal como seña.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, más ligera para consultar y transportar un volumen de 250 páginas. Ese formato resulta práctico si se va a abrir con frecuencia durante la práctica o el seguimiento de partidas.",
+      "texto": "250 páginas tiene la tapa blanda de Jaime Morata Fernández. Journal de tenis de mesa consta solo en ese formato impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro negro del boxeo: los 10 problemas de la dulce ciencia, de Hugo Daniel Fernández López, se centra en el boxeo y anuncia 10 problemas. Journal de tenis de mesa se centra en el tenis de mesa y se presenta como journal.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409909056"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f22b52e5b28e50ce",
+  "fuente_hash": "b468009d3409dbee",
   "origen": "meta-web"
 }

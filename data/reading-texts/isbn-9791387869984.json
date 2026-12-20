@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que disfrutan de historias sobre la amistad y las relaciones entre personas. No encaja con quien busque un ensayo sobre arte ni un libro corto para una sola tarde.",
+      "texto": "Mis amigos (Historias de hoy) pertenece a la narrativa contemporánea de Fredrik Backman y sitúa la amistad en el centro de su título. La obra se presenta dentro de Historias de hoy y también aparece vinculada al ámbito del arte y el diseño, dos referencias que delimitan su identidad editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 488 páginas se leen cómodas en casa y aguantan bien las marcas y las pausas de una lectura larga. En Kindle, ese mismo texto viaja entero en el móvil o el lector sin cargar con el peso del volumen.",
+      "texto": "Mis amigos (Historias de hoy) puede elegirse en tapa blanda o Kindle. La edición impresa de Temas de Hoy tiene 488 páginas y está publicada en castellano; Kindle constituye la alternativa digital del mismo título de Fredrik Backman.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo se filma un unicornio (Las Hespérides) permite comparar Mis amigos (Historias de hoy) con otra obra cuyo título remite a la creación artística. Emilio Belmonte sitúa el cine en el planteamiento de la primera, mientras Fredrik Backman presenta una obra de narrativa contemporánea vinculada también al arte y centrada, desde su título, en la amistad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418657863"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7d59229c47b5888d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

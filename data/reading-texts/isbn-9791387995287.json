@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Beyond Mars. Aventuras en el conturon de asteroides, de Jack Williamson y Lee Elias, encaja con lectores jóvenes que disfrutan de las aventuras espaciales en viñetas. Quien espere una novela larga de ciencia ficción sin dibujos no encontrará aquí ese formato.",
+      "texto": "Beyond Mars. Aventuras en el conturon de asteroides, de Jack Williamson y Lee Elias, combina ciencia ficción y aventuras espaciales en formato de cómic. El título sitúa la acción en un cinturón de asteroides, mientras que su clasificación entre los clásicos identifica otra característica de la obra. Su planteamiento se orienta a lectores interesados en aventuras gráficas de ambientación espacial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda (bunko), un tamaño compacto que facilita llevar sus 170 páginas en la mochila o el bolso. Ese formato permite leer las viñetas con comodidad y releer la aventura sin ocupar mucho espacio.",
+      "texto": "Beyond Mars. Aventuras en el conturon de asteroides tiene 170 páginas en tapa blanda, con presentación Bunko. Diabolo Ediciones publica esta edición de Jack Williamson y Lee Elias en castellano. La denominación Bunko identifica la presentación concreta del volumen dentro de su encuadernación en tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formato_edicion"
+        "edicion",
+        "editorial",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cleopatra en el espacio 1 - La profecía de las estrellas (Ficción Kids), de Mike Maihack, comparte con Beyond Mars. Aventuras en el conturon de asteroides la aventura espacial contada mediante cómic. La diferencia está en el público y el escenario anunciado: Mike Maihack presenta una propuesta infantil vinculada a Cleopatra y las estrellas, mientras que Jack Williamson y Lee Elias sitúan sus aventuras en el cinturón de asteroides.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427222823"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "67c1ce5e3488a7b6",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

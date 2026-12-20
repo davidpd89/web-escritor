@@ -1,35 +1,36 @@
 {
   "id": "isbn-9781021251459",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De La Imitacion De Cristo Y Menosprecio Del Mundi En Cuatro Libros..., de Thomas (a Kempis), Nieremberg, encaja con quien busca un texto clásico de vida espiritual cristiana. Sus 592 páginas y su estructura en cuatro libros piden lectura pausada, no una consulta rápida.",
+      "texto": "Cuatro libros estructuran De La Imitacion De Cristo Y Menosprecio Del Mundi En Cuatro Libros... de Thomas (a Kempis) y Nieremberg. Cristo y el menosprecio del Mundi definen su materia.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato manejable para un volumen de 592 páginas de lectura repetida. La edición de Legare Street Press en castellano se presta a la lectura por capítulos y a la relectura.",
+      "texto": "Thomas (a Kempis) y Nieremberg aparecen juntos en la salida en tapa blanda con ISBN 9781021251459. Legare Street Press la fechó el 2023-07-18 y suma 592 páginas en castellano. Esa es la única encuadernación disponible para los cuatro libros.",
       "evidencias": [
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
+        "isbn13",
         "editorial",
-        "idioma"
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Los Quatro Libros De La Imitación De Christo Y Menosprecio Del Mundo, de Thomas (a Kempis), esta edición presenta la misma obra con la aportación de Nieremberg. Ambas comparten autor y materia; esta se distingue por su edición y por sus 592 páginas.",
+      "texto": "Los Quatro Libros De La Imitación De Christo Y Menosprecio Del Mundo comparte autor, Thomas (a Kempis), y la división en cuatro libros. De La Imitacion De Cristo Y Menosprecio Del Mundi En Cuatro Libros... añade a Nieremberg entre los autores, diferencia visible frente a aquella.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ],
       "enlaces": [
         "isbn-9781021287076"
@@ -38,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ccae64b1bebb40e",
+  "fuente_hash": "29db7e21d05f03ea",
   "origen": "meta-web"
 }

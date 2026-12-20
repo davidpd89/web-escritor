@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788427712553",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de religión y espiritualidad interesados en Nuestras Madres En La Fe (SIN COLECCION) de Pierre-Marie Delfieux. No encaja con quien busque narrativa, porque suma 100 páginas en esa materia.",
+      "texto": "Pierre-Marie Delfieux escribe Nuestras Madres En La Fe (SIN COLECCION) desde el ámbito de religión y espiritualidad. Con 100 páginas, plantea una lectura breve centrada en esas madres en la fe que nombra el título.",
       "evidencias": [
-        "categorias",
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Nuestras Madres En La Fe (SIN COLECCION) reúne 100 páginas de Narcea Ediciones en un volumen breve para leer y consultar en papel. El ejemplar ligero se lleva a un grupo de lectura o se regala sin el peso de un tratado extenso. Quien prefiera pantalla no tiene esa vía entre los formatos ofrecidos.",
+      "texto": "Narcea Ediciones sacó Nuestras Madres En La Fe (SIN COLECCION) en tapa blanda en junio de 2021. Son 100 páginas en castellano, sin otro formato registrado junto a esa edición.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "titulo",
+        "formatos_disponibles",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La singularidad de Jesucristo. Comentarios bíblicos: 16 (Colección Testimonio), de Juan Ignacio Palacio Morena, también trata materia religiosa, pero anuncia comentarios bíblicos. Nuestras Madres En La Fe (SIN COLECCION) pone el foco en las madres en la fe y no lleva número de colección en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418433467"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38dce20fd762d80f",
+  "fuente_hash": "56cf2d659a5594a8",
   "origen": "meta-web"
 }

@@ -1,31 +1,36 @@
 {
   "id": "isbn-9791388200540",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien reúne los volúmenes de Eme Moragues y le interesa el dedicado a Richard Wagner en arte y diseño. No encaja con quien busca partituras completas o un relato de ficción.",
+      "texto": "Vol. X + Richard Wagner interesa a quien localiza a Richard Wagner dentro de Obra musical eme moragues sin recorrer toda la serie. Es la entrega X de Eme Moragues, en castellano y con fecha editorial 2026-10-01.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Únicamente está en Tapa blanda, con 63 páginas breves que se guardan y transportan sin ocupar. La edición en tapa blanda de El Séptimo Cielo conserva la continuidad visual con el resto de la serie.",
+      "texto": "El Vol. X suma 63 páginas en tapa blanda de El Séptimo Cielo, con ISBN 9791388200540 y texto en castellano. Richard Wagner queda limitado a esa tapa blanda en la lista de formatos. Eme Moragues firma una entrega breve, con fecha editorial 2026-10-01.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En relación con Obra musical eme moragues: Vol. II + Franz Joseph haydn, del mismo autor, coincide en autor y en pertenecer a la obra musical por volúmenes. Se distingue por el compositor, aquí Richard Wagner, y por el número X.",
+      "texto": "Obra musical eme moragues: Vol VIII + Franz Schubert queda dos números antes y cambia Richard Wagner por Franz Schubert. Obra musical eme moragues: Vol. II + Franz Joseph haydn pertenece a los volúmenes iniciales.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo"
       ],
       "enlaces": [
@@ -39,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d800d099648900bb",
+  "fuente_hash": "d411582ed5bde1ec",
   "origen": "meta-web"
 }

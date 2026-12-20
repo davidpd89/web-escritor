@@ -1,29 +1,47 @@
 {
   "id": "isbn-9791388148743",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de derecho, profesionales jurídicos y lectores interesados en los fundamentos teóricos de la pena. Su planteamiento crítico encaja con quienes desean examinar la justificación del castigo, más que con quienes buscan instrucciones prácticas para resolver procedimientos judiciales.",
+      "texto": "Orienta a estudiantes o especialistas que necesitan un repaso breve sobre la justificación y crítica de la pena. Teorías legitimadoras y deslegitimadoras de la pena: una revisión crítica, de Manuel Salcedo Artigot, se mueve entre la formación jurídica y el análisis doctrinal. Su extensión contenida favorece una lectura sintética del problema.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 98 páginas en castellano y está publicada por Uno Editorial. Su extensión facilita incorporarla al material de estudio, subrayar conceptos jurídicos y consultar argumentos concretos durante la preparación de trabajos académicos.",
+      "texto": "Uno Editorial ofrece Teorías legitimadoras y deslegitimadoras de la pena: una revisión crítica únicamente en tapa blanda, con 98 páginas. La ficha registra esta edición en castellano con fecha 2026-10-19 e ISBN 9791388148743.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "categorias"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a De La Teoria Democratica Al Pragmatismo Electoral, de Carlos Manuel Rosales, el volumen de Manuel Salcedo Artigot se centra en la teoría de la pena a lo largo de 98 páginas. Con Empresario y competencia (Manuales de Derecho), de Manuel Ángel López Sánchez, comparte el enfoque formativo jurídico, pero acota el debate a la legitimación punitiva.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789564076270",
+        "isbn-9788431341671"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79f9e5056210ae68",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ee791e3aee7240bb",
+  "origen": "gemini-web"
 }

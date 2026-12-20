@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca biografías y memorias y relatos de viajes centrados en Argentina, con Buenos Aires y la Patagonia como escenarios. No encaja con quien espera ficción histórica o ciencia ficción, pues consta de 269 páginas de vivencia personal.",
+      "texto": "Buenos Aires y la Patagonia marcan el recorrido de Un Gallego en Argentina: Libro Uno: Buenos Aires y la Patagonia, de Juan Salado. El título lo identifica como el n.º Uno, dato clave si se busca seguir el orden de la serie.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 269 páginas de Un Gallego en Argentina: Libro Uno: Buenos Aires y la Patagonia se subrayan y aguantan el viaje en mochila. En Kindle se lleva entero en el móvil para consultar durante el recorrido.",
+      "texto": "269 páginas tiene la edición en tapa blanda de Juan Salado Rodríguez. También consta en Kindle, así que la elección es entre ese volumen impreso y la versión digital del mismo Libro Uno.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El viaje de mi padre (Hispánica) se acerca por el desplazamiento como eje del relato, aunque su título pone el foco en el padre de Julio Llamazares. Juan Salado, en cambio, anuncia dos territorios concretos, Buenos Aires y la Patagonia, y un Libro Uno.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788420479279"
       ]
     }
   ],

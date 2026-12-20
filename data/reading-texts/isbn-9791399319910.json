@@ -1,26 +1,42 @@
 {
   "id": "isbn-9791399319910",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Por qué dejaste de hablar con los ángeles? se dirige a lectores interesados en la espiritualidad y en la comunicación con los ángeles desde una perspectiva religiosa o espiritual. Su planteamiento temático se distancia de las lecturas orientadas a la explicación científica de fenómenos sobrenaturales.",
+      "texto": "Quienes buscan lecturas sobre espiritualidad y vínculo con lo angélico tienen en la propuesta de Alicia Luengo Bernardo una obra centrada en esa pregunta desde el título. Se dirige a lectores adultos atraídos por el enfoque de Isis Hathor Publishing en castellano.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 276 páginas y permite realizar anotaciones físicas durante la lectura o conservar pasajes señalados. La edición Kindle facilita llevar la obra en el móvil, ajustar el tamaño de letra y recuperar fragmentos mediante marcadores digitales, especialmente durante desplazamientos.",
+      "texto": "Entre Tapa blanda y Kindle, la diferencia inmediata está en que la edición impresa de Isis Hathor Publishing reúne 276 páginas en español. El formato digital ofrece la misma obra sin el volumen físico de la encuadernación en rústica.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Mensajes de tus ángeles y maestros: 100 mensajes espirituales que iluminan el camino de tu alma, estructurado como repertorio de mensajes, ¿Por qué dejaste de hablar con los ángeles? plantea una interrogación directa sobre la ruptura del diálogo. Con Cómo trabajar con ángeles en los ámbitos del Cielo: Abriendo la puerta al ámbito angelical coincide en el motivo de los ángeles, pero parte de una formulación retrospectiva.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781953684486",
+        "isbn-9788409903719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e9b8655663d3d535",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3a6977f01cf13d7c",
+  "origen": "gemini-web"
 }

@@ -1,30 +1,44 @@
 {
   "id": "isbn-9791399213638",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta pertinente para quienes buscan contenidos vinculados a la fisioterapia y al deporte femenino en castellano, con autoría de Rocío Abalo Núñez. Queda lejos de quien procura ficción o un recetario general.",
+      "texto": "Rocío Abalo Núñez encabeza la autoría de Fisioterapia en el deporte femenino: 57. El título delimita dos cosas: la disciplina, fisioterapia, y su aplicación al deporte femenino. Editorial Fragua lo incluye en ciencia y lo presenta como manual de 246 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El catálogo recoge Fisioterapia en el deporte femenino: 57 únicamente en tapa blanda. Con 246 páginas editadas por Editorial Fragua, es práctico para consulta puntual en mesa, aunque no contempla lectura en móvil ni escucha en audio.",
+      "texto": "Editorial Fragua publica en tapa blanda y en castellano Fisioterapia en el deporte femenino: 57. El manual alcanza 246 páginas y lleva fecha editorial del 10 de diciembre de 2026. Rocío Abalo Núñez figura como primera autora.",
       "evidencias": [
-        "titulo",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "50 Preguntas clave en: Analgesia multimodal en cirugía y dolor musculoesquelético también aborda un asunto sanitario concreto desde su título. Fisioterapia en el deporte femenino: 57 se separa porque su foco declarado es la fisioterapia aplicada al deporte femenino.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388501197"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a48db62019488d89",
-  "origen": "gemini-web"
+  "fuente_hash": "27db8fbd764b0423",
+  "origen": "meta-web"
 }

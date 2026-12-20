@@ -1,27 +1,41 @@
 {
   "id": "isbn-9786630029598",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a profesionales de auditoría, responsables de sistemas tecnológicos y estudiantes interesados en aplicar el análisis de datos al control interno. Su especialización encaja menos con quienes buscan aprender informática básica o iniciarse en la gestión empresarial sin abordar cuestiones técnicas.",
+      "texto": "Shelsea Stephanie Melgara Mendoza centra la auditoría de sistemas en ciencia de datos, evidencia digital y gobierno tecnológico. El objetivo declarado es fortalecer el control interno, un tema de trabajo técnico y empresarial.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda concentra en 84 páginas un contenido especializado sobre auditoría tecnológica y análisis de datos. El formato impreso permite señalar conceptos relacionados con el control interno y mantener el volumen como material de consulta en el entorno profesional.",
+      "texto": "Shelsea Stephanie Melgara Mendoza publica Auditoría de sistemas basada en datos con Editorial Academica Espanola en tapa blanda, con fecha 2026-10-16. Son 84 páginas en castellano sobre ciencia de datos, evidencia digital y gobierno tecnológico. Esa brevedad y el formato único definen la edición frente a manuales más extensos.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comercio Electrónico Empresario Tecnológico, de Borja Salazar Ruiz, también une empresa y tecnología, aunque se orienta al comercio electrónico. Auditoría de sistemas basada en datos se centra en ciencia de datos, evidencia digital y gobierno tecnológico para fortalecer el control interno.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433016119"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "95b23b915763c5d5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "854e858339ae8d91",
+  "origen": "meta-web"
 }

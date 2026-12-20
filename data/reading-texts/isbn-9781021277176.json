@@ -1,28 +1,42 @@
 {
   "id": "isbn-9781021277176",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que consultan leyes, decretos, reglamentos y circulares expedidas en el Estado De Michoacán. No encaja con quien busca doctrina comentada, porque es una recopilación normativa.",
+      "texto": "Michoacán es el ámbito de las leyes, decretos, reglamentos y circulares recopilados en los Volumes 25-29. Sus 814 páginas sirven para seguir normas expedidas en ese estado, no constituciones federales. La consulta quien trabaja con esa recopilación estatal concreta.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda tiene 814 páginas de leyes, decretos, reglamentos y circulares expedidas en el Estado De Michoacán. Sirve para consulta puntual en casa, buscando una norma concreta entre los volumes que recoge el título. Su extensión lo hace poco práctico para llevarlo a diario o para leerlo de principio a fin en pocas sesiones.",
+      "texto": "814 páginas en tapa blanda contienen los Volumes 25-29 de la recopilación de Michoacán. Legare Street Press la editó en castellano el 2023-07-18. Leyes, decretos, reglamentos y circulares quedan reunidos en ese único tomo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coleccion De Pragmáticas, Cedulas, Provisiones, Autos Acordados, Y Otras Providencias Generales Expedidas Por El Consejo Real En El Reynado Del Señor Don Carlos Iii ... también agrupa providencias expedidas. Su origen es el Consejo Real, frente a las normas del Estado De Michoacán.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021291172"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce0cd70d00a1cd78",
+  "fuente_hash": "ee677ddbe3cb366a",
   "origen": "meta-web"
 }

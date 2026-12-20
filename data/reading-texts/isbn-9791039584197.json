@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Primeras lecturas que quieren misterios en la nieve. Aprendiz de detective 6. Misterio en la nieve (Primeras lecturas), de Emmanuel Tredez, tiene 40 páginas y se encuadra en misterio y thriller. No encaja con quien busca teoría crítica y derecho o poesía sobre dormir y despertar.",
+      "texto": "Aprendiz de detective 6. Misterio en la nieve pertenece a Primeras lecturas. Emmanuel Tredez firma un misterio breve de 40 páginas, con el título identificándolo como el n.º 6.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda entre los formatos disponibles. Con 40 páginas, es manejable para mochila y lectura en voz alta. No consta edición en tapa dura ni en Kindle para este número de la colección.",
+      "texto": "Auzou publica Aprendiz de detective 6. Misterio en la nieve (Primeras lecturas) en Tapa blanda. 40 páginas componen la única edición recogida en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El detective Sopapo y tú 7. El caso del monstruo de las nieves acerca nieve y caso detectivesco a Aprendiz de detective 6. Misterio en la nieve (Primeras lecturas). Emmanuel Tredez firma el misterio en la nieve e Isaac Palmiola y Fran Fuego firman el caso del monstruo de las nieves.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408326328"
       ]
     }
   ],

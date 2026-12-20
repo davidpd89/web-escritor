@@ -1,43 +1,45 @@
 {
   "id": "isbn-9788419555632",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en el diseño gráfico y su dimensión histórica. Su planteamiento monográfico encaja menos con quienes buscan una introducción general al arte o una lectura de ficción.",
+      "texto": "Gustavo Pedroza: 6 (Iberoamérica Gráfica. Maestros) lleva el 6 en el título dentro de Iberoamérica Gráfica. Maestros. El volumen de Arte y diseño, de Sonia Díaz, Felipe Taborda y Gabriel Martínez, tiene 88 páginas.",
       "evidencias": [
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 88 páginas en tapa blanda constituyen un volumen de extensión reducida. La encuadernación flexible facilita su manejo y permite incorporarlo a una colección de consulta sobre diseño gráfico sin ocupar demasiado espacio.",
+      "texto": "Gustavo Pedroza: 6 (Iberoamérica Gráfica. Maestros), de Sonia Díaz, Felipe Taborda y Gabriel Martínez, se edita en Experimenta solo en Tapa blanda. Son 88 páginas en castellano de Arte y diseño, con fecha 2026-07-01.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Quim Marin y Vicente Larrea comparten con Gustavo Pedroza: 6 (Iberoamérica Gráfica. Maestros) la autoría de Sonia Díaz, Felipe Taborda y Gabriel Martínez. Los tres volúmenes se centran en figuras diferentes del diseño gráfico, lo que permite escoger la lectura según el profesional que interese conocer.",
+      "texto": "Waleska Belisario: 5 (Iberoamérica Gráfica. Maestros) comparte colección y firma de Sonia Díaz, Felipe Taborda y Gabriel Martínez. Gustavo Pedroza: 6 (Iberoamérica Gráfica. Maestros) cambia el nombre central y pasa del 5 al 6.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419555687",
-        "isbn-9788419555434"
+        "isbn-9788419555496"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55719ac81357eb8f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d52e5ecc1bde0643",
+  "origen": "meta-web"
 }

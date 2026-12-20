@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se busca novio (Ficción crossover), de Alexis Hall, encaja con quien busca romance contemporáneo y quiere seguir una historia larga con tiempo para los personajes. Con 512 páginas y la etiqueta de Molino en romance, no encaja con quien busca lecturas breves o fuera del género romántico.",
+      "texto": "Se busca novio (Ficción crossover), de Alexis Hall, se sitúa en romance y también se menciona como novela juvenil y narrativa contemporánea. Sus 512 páginas piden tiempo para una historia larga, no una lectura de una tarde. La etiqueta Ficción crossover del título avisa de ese cruce entre público juvenil y adulto que marca la edición de Molino.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
+        "sinopsis_editorial",
+        "numero_paginas",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 512 páginas de Se busca novio (Ficción crossover), de Alexis Hall. Ese formato de Molino facilita marcar páginas y prestarlo, y resulta práctico para regalo o para tenerlo a mano en casa.",
+      "texto": "Molino editó Se busca novio (Ficción crossover) en tapa blanda en castellano. El volumen alcanza 512 páginas, sin alternativa en Kindle registrada.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alguien nuevo (Serie Alguien 1) (Ficción crossover), de Laura Kneidl, comparte la etiqueta Ficción crossover con Se busca novio (Ficción crossover). La diferencia es que Alguien nuevo (Serie Alguien 1) (Ficción crossover) se identifica como inicio de serie y el título de Alexis Hall no lleva numeración.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788427224643"
       ]
     }
   ],

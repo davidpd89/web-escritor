@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de El robo del galileo, de Elena Arjona, que buscan misterio en 320 páginas dentro de novela juvenil. No encaja con quien quiere ensayo histórico o romance, porque la edición de Platero CoolBooks se sitúa en misterio con conflicto de robo.",
+      "texto": "Elena Arjona construye El robo del galileo como un relato de 320 páginas que la editorial sitúa en misterio y novela juvenil. Encaja con quienes buscan un caso de intriga en castellano de extensión media.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 320 páginas de El robo del galileo se llevan bien en mochila y permiten anotar pistas. Al estar solo en ese formato en formatos disponibles, no hay alternativa en Kindle o audiolibro para esta edición de Platero CoolBooks.",
+      "texto": "Platero CoolBooks ofrece El robo del galileo únicamente en Tapa blanda, con 320 páginas publicadas el 2026-10-01. No hay edición digital ni audiolibro en esta ficha, de modo que la Tapa blanda define toda la experiencia.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Alarcón y el caso protestante, de Adrián Fonseca, El robo del galileo comparte el componente de investigación, si bien su ficha lo vincula a la etiqueta juvenil de Platero CoolBooks. Con El acantilado de cristal, de Alberto Muriel Pina, se aproxima por el terreno del misterio, aunque difiere en el planteamiento propio de sus 320 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388290671",
+        "isbn-9791388290718"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b089fc32e69727db",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

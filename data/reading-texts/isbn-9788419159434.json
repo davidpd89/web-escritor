@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La futura revolución española: 0 (Biblioteca del XIX) interesa a quien lea ensayo político con perspectiva histórica. Quien busque actualidad inmediata o una novela encontrará un texto de 200 páginas sobre una revolución futura planteada desde otra época.",
+      "texto": "Biblioteca del XIX sitúa La futura revolución española de Lucas MALLAD Y PUEYO en una colección de textos de ese siglo. Su lectura interesa a quien sigue historia, poder y política desde una voz de época.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "200 páginas de La futura revolución española: 0 (Biblioteca del XIX) en tapa blanda dan un ensayo político e histórico de extensión media, cómodo para anotar al margen y releer por partes. Para regalarlo o guardarlo en una estantería de ensayo, el ejemplar físico mantiene visible su pertenencia a Biblioteca del XIX. Quien lea habitualmente en pantalla tendrá que pasar al papel, porque no consta otro formato.",
+      "texto": "200 páginas en tapa blanda componen La futura revolución española: 0 (Biblioteca del XIX), de Lucas MALLAD Y PUEYO. Ediciones 19 lo publicó en castellano el 9 de marzo de 2026. Entre los formatos disponibles figura solo esa tapa blanda.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La lucha de clases en Francia de 1848 a 1850: 65 (Biblioteca Histórica) también mira un proceso revolucionario, pero centrado en Francia y en esos años. Voces Jóvenes Para Regenerar La Democracia Española, en cambio, plantea la regeneración democrática desde autores varios.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387939632",
+        "isbn-9791388088100"
       ]
     }
   ],

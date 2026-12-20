@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788429030150",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Offside Legal: Derecho del Fútbol Ecuatoriano. De la Cancha a la Corte: De la Cancha a la Corte (Derecho deportivo), de Juan de Dios Crespo Pérez y Jorge Isaac Tapia Delgado, encaja con quien trabaja o estudia el derecho aplicado al fútbol ecuatoriano. No encaja con quien busque una crónica deportiva o una lectura general sobre fútbol sin contenido jurídico.",
+      "texto": "El derecho del fútbol ecuatoriano es la materia de Offside Legal: Derecho del Fútbol Ecuatoriano. De la Cancha a la Corte: De la Cancha a la Corte (Derecho deportivo), de Juan de Dios Crespo Pérez y Jorge Isaac Tapia Delgado. Su enfoque jurídico relaciona la actividad futbolística con los procedimientos legales, una perspectiva vinculada al ejercicio profesional del derecho deportivo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 172 páginas se consultan con facilidad y se transportan sin peso en la cartera o la mochila. Es una edición manejable para subrayar y llevar a clase, al despacho o al campo.",
+      "texto": "Offside Legal: Derecho del Fútbol Ecuatoriano. De la Cancha a la Corte: De la Cancha a la Corte (Derecho deportivo) se publica en tapa blanda, con 172 páginas. Editorial Reus S.a. edita este volumen en castellano, con fecha del 18 de septiembre de 2026. Su ISBN es 9788429030150.",
       "evidencias": [
+        "titulo",
+        "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abogacía Internacional: Nuevos horizontes de una profesión global, de Ana Fernández Pérez, comparte con Offside Legal: Derecho del Fútbol Ecuatoriano. De la Cancha a la Corte: De la Cancha a la Corte (Derecho deportivo) el interés por ámbitos jurídicos especializados. Ana Fernández Pérez examina la abogacía desde una perspectiva internacional, mientras que Juan de Dios Crespo Pérez y Jorge Isaac Tapia Delgado delimitan su obra al derecho del fútbol ecuatoriano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388078644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c39c59401ede705f",
-  "origen": "meta-web"
+  "fuente_hash": "c606025b49814158",
+  "origen": "copilot-web"
 }

@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El arte de crear / The Art of Creating encaja con lectores adultos interesados en crear y en el trabajo personal que plantea Joseph Nguyen. Con 128 páginas en castellano, es una lectura breve para hacer por partes, no un tratado extenso sobre historia del arte. Tampoco es una novela ni un libro dirigido a público infantil.",
+      "texto": "Crear es el verbo central de El arte de crear / The Art of Creating, de Joseph Nguyen. Su título bilingüe y sus 128 páginas lo sitúan como una lectura breve sobre el acto de crear.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda. Sus 128 páginas forman un volumen ligero para llevar y releer por partes.",
+      "texto": "Joseph Nguyen firma El arte de crear / The Art of Creating en la tapa blanda de Penguin Random House Grupo Editorial. La edición en castellano suma 128 páginas, lleva fecha 2025-09-23 y se identifica con el ISBN 9786073856898. Su lista de formatos disponibles se limita a Tapa blanda, pese al título bilingüe con The Art of Creating.",
       "evidencias": [
+        "autores",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Esto no es arte: 10 maneras de volver a crear como un niño (Inspiración), de Austin Kleon, también habla de crear, pero lo ordena en 10 maneras. Los demonios creativos y como acabar con ellos, de Richard Holman, pone el acento en los demonios creativos, frente al arte de crear de Joseph Nguyen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788403526501",
+        "isbn-9788425235856"
       ]
     }
   ],

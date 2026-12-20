@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con adultos que hacen la compra y quieren criterios para elegir alimentos en el supermercado, según plantea Boticaria García. No es un recetario ni una novela, sino una guía de consumo.",
+      "texto": "Boticaria García convierte el supermercado en el terreno de El jamón de york no existe. Quien quiere comprar saludable y revisar qué esconden los productos encuentra aquí una guía centrada en esa compra cotidiana.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, práctica para consultar sus 344 páginas en casa antes de comprar. No aparece edición en Kindle para llevar la guía en el móvil dentro de la tienda.",
+      "texto": "La Esfera de los Libros publica esta guía en tapa blanda, con 344 páginas. Entre los formatos disponibles no figura Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tu cerebro tiene hambre: Edición limitada a precio especial (Colección Especial), también de Boticaria García, pone el hambre y el cerebro en primer plano. El jamón de york no existe: La guía para comprar saludable y descubrir los secretos del supermercado se desplaza a la compra y a los secretos del supermercado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408323792"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "464dab395d3c7f88",
+  "fuente_hash": "e2db3b0502cdb45d",
   "origen": "meta-web"
 }

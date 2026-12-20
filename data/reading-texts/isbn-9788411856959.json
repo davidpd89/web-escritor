@@ -1,40 +1,42 @@
 {
   "id": "isbn-9788411856959",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de formación técnica y profesionales interesados en conservar y reparar instalaciones de antenas en edificios. Su ámbito de estudio es más específico que el de un manual general de telecomunicaciones.",
+      "texto": "Antenas en edificios es el objeto de UF0425 Mantenimiento y Reparación de Instalaciones de Antenas en Edificios. Euroinnova Editorial S.L. delimita así el manual a mantenimiento y reparación, no al montaje inicial.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 100 páginas en castellano y permite combinar el estudio con la consulta técnica. Su extensión facilita llevar el manual a clase, subrayar conceptos y recuperar contenidos durante el repaso.",
+      "texto": "Euroinnova Editorial publica UF0425 Mantenimiento y Reparación de Instalaciones de Antenas en Edificios en tapa blanda. Son 100 páginas en castellano, con fecha 2026-09-18, para esa unidad sobre antenas en edificios.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "UF0424 Montaje de Instalaciones de Recepción y Distribución de Señales de Radiodifusión comparte el ámbito técnico de las telecomunicaciones, pero aborda el montaje frente a la reparación. UF0423 Recepción y Distribución de Señales de Radiodifusión se centra en el tratamiento y la distribución de señales, mientras que este manual aborda la conservación de las instalaciones de antenas.",
+      "texto": "UF0424 Montaje de Instalaciones de Recepción y Distribución de Señales de Radiodifusión trata el montaje de recepción y distribución, frente al mantenimiento de antenas de UF0425. UF0428 Mantenimiento y Reparación de Instalaciones de Telefonía y Comunicación Interior comparte mantenimiento y reparación, pero aplicado a telefonía y comunicación interior.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788411856935",
+        "isbn-9788411856980",
         "isbn-9788411856942"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dec526fb667b9646",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e12df4c4175dbc1c",
+  "origen": "meta-web"
 }

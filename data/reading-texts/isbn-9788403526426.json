@@ -1,31 +1,33 @@
 {
   "id": "isbn-9788403526426",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores que disfrutan resolviendo acertijos y poniendo a prueba su capacidad de deducción. Contiene más de 70 acertijos y plantea un caso que debe resolverse, por lo que exige una participación distinta de la lectura convencional de una novela de misterio.",
+      "texto": "Más de 70 acertijos y un caso por resolver centran la propuesta de Dr. Gareth Moore. El título lo identifica como el n.º 2 de El club del Misterio, con La coartada perfecta como caso.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 224 páginas en un soporte físico que permite trabajar con los acertijos y realizar anotaciones. También facilita volver a ejercicios anteriores durante la resolución del caso.",
+      "texto": "Aguilar reúne los más de 70 acertijos y el caso de La coartada perfecta en 224 páginas en tapa blanda. Esa presentación en castellano, fechada el 28 de mayo de 2026, es la única entre los formatos disponibles. Dr. Gareth Moore firma esta entrega identificada en el título como El club del Misterio 2.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El club del Misterio 1 - Asesinato en el pueblo: Más de 70 acertijos y un caso por resolver (Inspiración) comparte autoría y planteamiento con este libro. Ambos títulos combinan la resolución de acertijos con un caso de misterio, aunque presentan casos diferenciados y sus títulos los identifican como entregas consecutivas.",
+      "texto": "El club del Misterio 1 - Asesinato en el pueblo: Más de 70 acertijos y un caso por resolver (Inspiración) comparte estructura de acertijos y caso único. Frente a ese asesinato en el pueblo, aquí el eje es La coartada perfecta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788403526419",
@@ -35,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b80b3e667c1e6ed",
-  "origen": "chatgpt-web"
+  "fuente_hash": "82b01dc386b63619",
+  "origen": "meta-web"
 }

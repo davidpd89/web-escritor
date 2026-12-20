@@ -1,31 +1,56 @@
 {
   "id": "isbn-9788408214472",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepare la visita a Perú y quiera seleccionar lo mejor del país. No encaja con quien busque una novela, porque es una guía de Brendan Sainsbury, Alex Egerton, Carolyn McCarthy, Phillip Tang y Luke Waterson.",
+      "texto": "Selección de destinos y recorridos por Perú orienta Lo mejor de Perú 4 (Guías Lo mejor de País Lonely Planet) hacia viajeros que planifican una estancia en el país. Brendan Sainsbury, Alex Egerton, Carolyn McCarthy, Phillip Tang y Luke Waterson firman esta guía de 328 páginas en castellano. Encaja con quien busca un compendio selectivo dentro de la serie de Editorial Planeta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Criterios de selección de la línea Guías Lo mejor de País Lonely Planet enmarcan esta cuarta edición publicada el 23 de junio de 2020. Aborda el destino peruano en 328 páginas en castellano bajo el sello Editorial Planeta. Prioriza los puntos destacados del país frente a un desglose enciclopédico.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y en Kindle, con 328 páginas, en la edición de Editorial Planeta de 2020. La tapa blanda funciona para consultar la guía sobre la marcha y marcar las paradas de Perú; en Kindle el mismo contenido se lleva sin añadir peso a la mochila. Quien prepare la visita puede elegir papel para consultar o pantalla para aligerar el equipaje.",
+      "texto": "Tapa blanda y Kindle figuran entre los formatos disponibles para Lo mejor de Perú 4 (Guías Lo mejor de País Lonely Planet). La edición impresa de Editorial Planeta suma 328 páginas en castellano, mientras que Kindle ofrece la versión digital del título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
         "numero_paginas",
-        "fecha_publicacion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Perú 7 (Guías de País Lonely Planet) amplia el recorrido por Perú con mayor extensión que Lo mejor de Perú 4 (Guías Lo mejor de País Lonely Planet). Argentina y Uruguay 7 (Guías de País Lonely Planet) traslada la misma colección de viajeros a Argentina y Uruguay.",
+      "evidencias": [
         "titulo",
-        "formato_edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408210092",
+        "isbn-9788408193678"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "02c30e3269362268",
-  "origen": "meta-web"
+  "fuente_hash": "4d98686c1fb2f899",
+  "origen": "gemini-web"
 }

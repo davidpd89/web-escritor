@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que prefieren libros de 170 páginas. El título lo identifica como el n.º 44, dato a tener en cuenta si se busca una obra suelta de Asli Erdogan.",
+      "texto": "Asli Erdogan firma La ciudad bajo el manto rojo, número 44 de Narrativa en Armaenia Editorial. Su extensión es de 170 páginas, con fecha 2024-08-15. La ciudad del título y ese manto rojo marcan el foco concreto frente a otros números de la misma colección Narrativa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda es un volumen manejable de 170 páginas para llevar en el bolso. No hay opción digital entre los formatos, así que la lectura en el móvil queda fuera.",
+      "texto": "Armaenia Editorial lo ofrece en tapa blanda, con 170 páginas en castellano. Es el número 44 de Narrativa, La ciudad bajo el manto rojo, de Asli Erdogan, fechado el 2024-08-15. No aparecen tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "titulo",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El lienzo blanco: 47 (Narrativa) comparte colección y cercanía numérica con este 44, pero cambia la ciudad por un lienzo. Hic sunt leones: 50 (Narrativa) también pertenece a Narrativa y lleva su título en latín.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418994500",
+        "isbn-9788418994654",
+        "isbn-9788426407757"
       ]
     }
   ],

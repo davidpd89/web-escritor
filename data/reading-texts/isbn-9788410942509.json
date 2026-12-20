@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que buscan una ficción sobre el CNI, la CIA y el Mosad tras un terrorista. Sus 454 páginas piden constancia, por lo que no encaja con quien prefiera lecturas breves o alejadas del espionaje.",
+      "texto": "El CNI, la CIA y el Mosad persiguen a un terrorista en Pez negro: El CNI, la CIA y el Mosad a la caza de un terrorista sanguinario (FICCIÓN), de Jorge Dezcallar. Sus 454 páginas desarrollan esa caza entre servicios de inteligencia.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato manejable para leer en casa o llevar en una mochila. Con 454 páginas, conviene apoyarlo al leer para no forzar el lomo durante sesiones largas.",
+      "texto": "La Esfera de los Libros publica las 454 páginas de Pez negro: El CNI, la CIA y el Mosad a la caza de un terrorista sanguinario (FICCIÓN) en tapa blanda. Jorge Dezcallar firma esta única presentación recogida entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Angel negro (FICCIÓN), de Manuel Gago, comparte la mención FICCIÓN y un título con el color negro. La diferencia visible está en el subtítulo de Jorge Dezcallar, que nombra al CNI, la CIA y el Mosad, frente al título breve de Manuel Gago.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788417302276"
       ]
     }
   ],

@@ -4,25 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que buscan la combinación de terror y narrativa gráfica dentro de las publicaciones de Panini Marvel. Su temática se distancia de los intereses de quienes prefieren cómics humorísticos o aventuras alejadas de los elementos propios del terror.",
+      "texto": "La violencia sangrienta y los vampiros son los elementos centrales de Marvel premiere. Caza sangrienta. Red band. Esta versión del enfrentamiento de los Vengadores con una invasión sobrenatural se orienta a lectores adultos interesados en el terror dentro del Universo Marvel.",
       "evidencias": [
-        "categorias",
-        "editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una invasión masiva de vampiros desencadena el conflicto de Marvel premiere. Caza sangrienta. Red band. Los Vengadores participan junto con otros personajes del Universo Marvel en una historia de terror cuya versión Red Band acentúa el contenido sangriento. La recopilación incorpora Blood Hunt: Red Band 1-5.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 184 páginas del cómic se reúnen en una edición bunko con cubierta flexible. La tapa blanda permite transportarlo durante los desplazamientos y conservarlo junto a otros volúmenes físicos de la colección sin añadir la rigidez de una encuadernación en tapa dura.",
+      "texto": "Las 184 páginas de Marvel premiere. Caza sangrienta. Red band se presentan en tapa blanda de tipo Bunko. Panini Marvel publica el volumen en castellano, con trabajos de Pepe Larraz, Jed Mackay y Sara Pichelli, e incluye material de FCBD 2024: Blood Hunt.",
       "evidencias": [
         "titulo",
-        "edicion",
         "numero_paginas",
+        "edicion",
+        "editorial",
+        "idioma",
+        "autores",
+        "sinopsis_editorial",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Predator: blanco, negro y sangre comparte con Marvel premiere. Caza sangrienta. Red band la presencia de violencia y amenazas letales dentro del cómic. La diferencia está en su estructura y conflicto: Predator: blanco, negro y sangre reúne una antología sobre un cazador, mientras que Marvel premiere. Caza sangrienta. Red band desarrolla un enfrentamiento colectivo de los Vengadores contra vampiros.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370581664"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bcf818045cc9b752",
-  "origen": "chatgpt-web"
+  "fuente_hash": "605d18d5e0d66a27",
+  "origen": "copilot-web"
 }

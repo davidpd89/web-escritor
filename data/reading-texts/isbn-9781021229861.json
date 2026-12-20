@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781021229861",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia geología y busca un compendio amplio y sistemático. No encaja con quien busque una divulgación breve o una novela, porque Compendio De Geologia de Piera, D Juan Vilanova y reúne 660 páginas de materia.",
+      "texto": "Geologia en forma de compendio es la propuesta de Piera, D Juan Vilanova y, con 660 páginas que indican una obra extensa. Quien busque ese compendio concreto, y no un manual breve de mineralogía, tiene aquí el título directo Compendio De Geologia.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 660 páginas, un volumen denso pensado para la consulta prolongada. El formato blando lo hace más ligero que una encuadernación rígida de ese grosor, aunque conviene apoyarlo al leer y guardarlo sin doblar el lomo.",
+      "texto": "660 páginas suma Compendio De Geologia de Piera, D Juan Vilanova y en tapa blanda de Legare Street Press. Publicado en castellano el 2023-07-18, no tiene alternativa en Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual De Mineralogía Y Nociones De Geología... se acerca por mineralogía y nociones de geología, con planteamiento de manual. Manual Del Farmacéutico Ó Compendio Elemental De Farmacia...... comparte la forma de compendio, pero cambia la geologia por la farmacia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021203816",
+        "isbn-9781021291837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba51a1b48ce020ee",
+  "fuente_hash": "78b90d261e1f91d7",
   "origen": "meta-web"
 }

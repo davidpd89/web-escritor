@@ -1,29 +1,41 @@
 {
   "id": "isbn-9788420013541",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en ciencia de los alimentos y en el diseño experimental, con un pie en la divulgación científica y otro en economía y empresa. Queda lejos de quienes buscan narrativa ligera o lectura recreativa sin base técnica.",
+      "texto": "Cristian Rojas y Davide Ballabio firman CIENCIA de los ALIMENTOS: Diseño experimental, centrado en el diseño experimental aplicado a los alimentos. Es un manual técnico por su planteamiento y extensión.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en Tapa blanda de CIENCIA de los ALIMENTOS: Diseño experimental alcanza las 488 páginas con Editorial Acribia. Su extensión y encuadernación resultan prácticas para consulta de mesa y estudio continuado.",
+      "texto": "488 páginas en tapa blanda de Editorial Acribia componen esta edición en castellano. No figura otro formato disponible.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diseño De Organizaciones: 0 (Biblioteca de Gestión), de Marta Álvarez Alday y Macarena Cuenca Amigo, comparte la palabra diseño, pero aplicado a organizaciones. CIENCIA de los ALIMENTOS: Diseño experimental, de Cristian Rojas y Davide Ballabio, lo aplica a los alimentos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788433030931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "487a5711d983420f",
-  "origen": "gemini-web"
+  "fuente_hash": "ad65e17b989beeee",
+  "origen": "meta-web"
 }

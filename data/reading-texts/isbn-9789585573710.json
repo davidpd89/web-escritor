@@ -4,25 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee clásicos y textos de religión y espiritualidad de Jerónima del Espíritu Santo. No encaja con quien busque ficción contemporánea, porque Yo con mi rudeza / Me and My Rudeness se incluye en Biografías y memorias y consta de 200 páginas en tapa blanda.",
+      "texto": "Escrito por Jerónima del Espíritu Santo, Yo con mi rudeza / Me and My Rudeness ofrece un testimonio de 200 páginas con fecha del 2026-11-17. El título bilingüe reúne memoria y espiritualidad clásica en español. Quienes leen literatura devocional antigua encuentran aquí una obra breve y cerrada.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
+        "fecha_publicacion",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo en Tapa blanda. Con 200 páginas, se puede subrayar y llevar en bolso sin ocupar mucho.",
+      "texto": "Con ISBN 9789585573710, esta obra de Jerónima del Espíritu Santo figura únicamente en encuadernación rústica en el catálogo. No constan ediciones en audiolibro ni en lector digital para este título.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "autores",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "27823c70183f0923",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

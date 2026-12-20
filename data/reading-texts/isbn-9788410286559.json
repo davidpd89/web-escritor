@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados en un barrio presentado como sin salida y en crecer con la idea de huir, según el subtítulo de Pilar Molina. No encaja con quien busca una historia extensa o de otro género, porque son 202 páginas en tapa blanda.",
+      "texto": "Un barrio sin salida y crecer como huida: ese es el eje que anuncia el subtítulo de Bifurcación, de Pilar Molina. Con 202 páginas en Otras narrativas, se orienta a quien busca una novela contemporánea concentrada en el entorno y la salida de él.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Ediciones Alfar. Sus 202 páginas forman un volumen manejable para llevar a diario, sin alternativa Kindle entre los formatos disponibles.",
+      "texto": "202 páginas componen el volumen de Ediciones Alfar en tapa blanda. Bifurcación también está en Kindle, sin opción de audiolibro entre sus formatos.",
       "evidencias": [
-        "formatos_disponibles",
+        "numero_paginas",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gorriona (Otras narrativas), de Reyes Aguilar, comparte colección con Bifurcación y un marco de narrativa actual. Dónde puedo dejarlo (Narrativas hispánicas), de Alejandra Costamagna, cambia de colección; el libro de Pilar Molina se distingue por poner el barrio y la huida en su propio subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410286702",
+        "isbn-9788433949332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eaf365c1baf125da",
+  "fuente_hash": "bfd2794b7d99c5ac",
   "origen": "meta-web"
 }

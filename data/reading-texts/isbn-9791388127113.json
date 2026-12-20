@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados tanto en el cine como en la escritura autobiográfica. Queda fuera de las preferencias de quienes buscan exclusivamente un manual técnico de realización cinematográfica o una historia de ficción.",
+      "texto": "Emilio García Riera enlaza El cine es mejor que la vida con 70 años de ser yo en un mismo volumen. Athenaica Ediciones lo publica en castellano. Cine y trayectoria personal conviven desde el título.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 400 páginas y permite alternar sesiones de lectura con consultas posteriores. El soporte físico facilita señalar pasajes relacionados con el cine y las memorias personales.",
+      "texto": "Athenaica Ediciones publica El cine es mejor que la vida: Seguido de 70 años de ser yo, de Emilio García Riera, con ISBN 9791388127113 y 400 páginas en tapa blanda. La edición en castellano está fechada en 2026-04-15. Kindle y audiolibro no acompañan a este volumen.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "editorial",
         "titulo",
-        "categorias"
+        "autores",
+        "isbn13",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida mejor: El Bola, la fama, el cine y todo lo demás (Imago Mundi) comparte cine y vida contada con Emilio García Riera. Juan José Ballesta nombra a El Bola y la fama; García Riera suma 70 años de ser yo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423365845"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6d2ba48ecf745c53",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

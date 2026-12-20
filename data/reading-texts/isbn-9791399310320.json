@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La tregua que nunca existió se dirige a lectores interesados en la historia desde la no ficción. Sus 162 páginas encajan con quienes buscan una lectura histórica de extensión moderada, en lugar de una novela ambientada en el pasado.",
+      "texto": "Paola Herráez Pérez firma La tregua que nunca existió, que Editorial la Rueca incluye en historia y el catálogo vincula también a política y actualidad. Son 162 páginas en castellano, una extensión breve para seguir un asunto histórico planteado ya desde el título como una tregua negada.",
       "evidencias": [
+        "autores",
         "titulo",
+        "editorial",
+        "sinopsis_editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de La tregua que nunca existió permite disponer de un ejemplar físico para consultar, subrayar o incorporar anotaciones. Sus 162 páginas facilitan el transporte y la lectura fuera de casa.",
+      "texto": "162 páginas en tapa blanda componen la edición de Editorial la Rueca. Es el único formato recogido para La tregua que nunca existió.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carlistas contra Franco: La fuerza opositora que Montejurra 76 quiso destruir (ORREAGA) nombra un conflicto y un episodio concretos. La tregua que nunca existió plantea en su título una tregua negada, sin ese anclaje en Montejurra 76.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410246959"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2af4c6ed7150ec2d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9421b0dca214bd20",
+  "origen": "meta-web"
 }

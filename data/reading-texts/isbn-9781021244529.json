@@ -4,32 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a investigadores y lectores interesados en localizar documentación histórica organizada en legajos. Su naturaleza de catálogo responde a necesidades de consulta documental antes que a la búsqueda de una narración histórica continua.",
+      "texto": "Archivo General De Indias cataloga legajos para quien consulta patronato y contaduría general del Consejo de Indias. Cubre las secciones primera y segunda, en 222 páginas de catálogo. Su lector busca localizar legajos, no leer una historia narrativa.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El contenido se ocupa de la clasificación documental correspondiente al patronato y a la contaduría general del Consejo de Indias. Su planteamiento es archivístico y comprende las secciones primera y segunda del archivo.",
+      "texto": "Legajos de las secciones primera y segunda, patronato y contaduría general del Consejo de Indias, forman lo catalogado. Archivo General De Indias ordena ese material como instrumento de consulta. El enfoque es archivístico y de referencia sobre esas dos secciones.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 222 páginas de esta edición en tapa blanda permiten disponer del catálogo como volumen físico de consulta. El formato facilita señalar entradas y mantener referencias localizadas durante el trabajo con documentación histórica.",
+      "texto": "222 páginas en tapa blanda tiene este catálogo en Legare Street Press, edición de 2023 en castellano. Es el único formato disponible para los legajos de las secciones primera y segunda. No consta Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Linajes Nobles De España: Catálogo De Todos Los Apellidos Y Escudos De Armas Que A Cada Uno Pertenecen... comparte la forma de catálogo de consulta. Aquí lo catalogado son legajos del Archivo general de Indias, secciones primera y segunda.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021209283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "102e353884d79b61",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores desde los 12 años que siguen romances juveniles y quieren continuar Píntalo dorado 2, de Andrea Tomé. No encaja con quien busque romance para adultos o una primera entrega independiente.",
+      "texto": "Andrea Tomé firma Sueños de hielo. Píntalo dorado 2 (SERIE AZUL(+12)), y el título lo identifica como el n.º 2 dentro de la SERIE AZUL(+12). Son 496 páginas de romance y narrativa juvenil publicadas en castellano por Santillana Educación.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para una lectura larga de 496 páginas en casa o fuera de ella. Quien prefiera leer en el móvil o escuchar la historia no tiene aquí esa opción.",
+      "texto": "496 páginas suma la tapa blanda en castellano de Santillana Educación para Sueños de hielo. Píntalo dorado 2 (SERIE AZUL(+12)). Su ISBN 9788491226208 corresponde a esa presentación fechada el 2026-04-30, sin Kindle recogido.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "editorial",
+        "titulo",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alguien nuevo (Serie Alguien 1) (Ficción crossover), de Laura Kneidl, abre la Serie Alguien con el 1, frente al 2 de Sueños de hielo. Píntalo dorado 2 (SERIE AZUL(+12)). Nuevos comienzos (Serie Green Valley 1), de Lilly Lucas, también lleva el 1 y nombra Green Valley, mientras Andrea Tomé nombra el hielo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788427224643",
+        "isbn-9788408305033"
       ]
     }
   ],

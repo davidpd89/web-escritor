@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ensayo breve de 100 páginas de Sergio Dominguez-jaen sobre Cartas semitas (SIN COLECCION). No encaja con quien espera novela extensa o manual técnico, sino lectura de guías y referencia y ensayo.",
+      "texto": "Cartas semitas, de Sergio Dominguez-jaen, se lee como ensayo breve: 100 páginas y el adjetivo semitas en el título marcan su alcance. Mercurio Editorial lo publicó el 2023-05-23 dentro de SIN COLECCION.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 100 páginas de Cartas semitas (SIN COLECCION) se leen en una tarde y se guardan sin ocupar. Al figurar como único formato, es la vía directa para anotar y llevar el texto de Mercurio Editorial.",
+      "texto": "100 páginas en tapa blanda forman la edición de Mercurio Editorial de Cartas semitas, en castellano y fechada el 2023-05-23. Sergio Dominguez-jaen aparece así en un volumen breve de SIN COLECCION, sin otra presentación recogida.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas a un joven poeta comparte la palabra cartas en el título, pero se dirige a un joven poeta según su propio nombre. Cartas semitas, de Sergio Dominguez-jaen, marca otra orientación con el adjetivo semitas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788417951627",
+        "isbn-9788430629190"
       ]
     }
   ],

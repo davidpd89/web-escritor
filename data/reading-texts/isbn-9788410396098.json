@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan fantasía con romance, en la línea de La reina que fue y será (Lo más visto), de Paula Lafferty. Quien prefiera una lectura corta o sin componente romántico tendrá que asumir sus 496 páginas y ese cruce de géneros.",
+      "texto": "Paula Lafferty mezcla fantasía, romance y novela juvenil en La reina que fue y será (Lo más visto), según Montena. Sus 496 páginas lo hacen una lectura juvenil extensa, con la reina del título como centro visible de la propuesta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa dura, en la edición de Montena. Con 496 páginas, la cubierta rígida ayuda a conservar el ejemplar si se relee o se presta, aunque pesa más para llevarlo a diario que un libro de bolsillo.",
+      "texto": "496 páginas en tapa dura componen La reina que fue y será (Lo más visto), de Paula Lafferty, en Montena. La edición en castellano del 12 de marzo de 2026 no ofrece tapa blanda ni Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un oscuro olvido (Lo más visto), de Kristen Ciccarelli, comparte sello Lo más visto con La reina que fue y será (Lo más visto). La reina de Paula Lafferty se distingue por poner la corona en el propio título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387924454"
       ]
     }
   ],

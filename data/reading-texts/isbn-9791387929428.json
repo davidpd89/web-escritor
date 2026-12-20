@@ -1,32 +1,46 @@
 {
   "id": "isbn-9791387929428",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca contemplación desde la religión y espiritualidad tiene aquí el planteamiento de Domingo Barbolla Camarero en 160 páginas. Quien prefiera ficción, historia o un devocional con ejercicios diarios encontrará otro tipo de lectura.",
+      "texto": "Domingo Barbolla Camarero presenta a un monje errante en camino hacia la contemplación. La obra se sitúa en religión y espiritualidad y suma 160 páginas. Editorial Sindéresis la publica en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El monje errante: camino hacia la contemplación, de Domingo Barbolla Camarero, suma 160 páginas en tapa blanda de Editorial Sindéresis. Ese tamaño permite leerlo en sesiones cortas, subrayar pasajes sobre contemplación y prestarlo sin cargar un tomo de religión y espiritualidad voluminoso. Para quien lo consulte a menudo, el papel facilita marcar páginas y volver a ellas sin pantalla.",
+      "texto": "Editorial Sindéresis edita El monje errante en tapa blanda con 160 páginas. Está en castellano, con fecha de 2026-01-05. No aparece Kindle ni audiolibro para el libro de Domingo Barbolla Camarero.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "categorias"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Camino a la libertad comparte la palabra camino en el título. El monje errante: camino hacia la contemplación precisa ese camino como contemplación y lo encarna en un monje errante.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781365989513"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e76d457cabead862",
+  "fuente_hash": "c4d7a06693e9bebe",
   "origen": "meta-web"
 }

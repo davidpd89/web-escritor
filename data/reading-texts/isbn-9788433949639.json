@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el arte a través de críticas, reportajes y entrevistas. No encaja con quien busque una novela o una introducción breve, porque La fiebre del arte: Críticas, reportajes, entrevistas (1982-2026) (Crónicas), de María del Mar Arnús, recorre más de cuatro décadas.",
+      "texto": "La fiebre del arte: Críticas, reportajes, entrevistas (1982-2026) (Crónicas), de María del Mar Arnús, reúne distintas formas de escritura sobre arte a lo largo del periodo 1982-2026. Su contenido combina críticas, reportajes y entrevistas, por lo que permite acercarse al ámbito artístico mediante textos de diferentes formatos y épocas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 240 páginas se llevan con facilidad para leer por capítulos. En Kindle, el mismo texto se consulta en el móvil y permite volver a una crítica o entrevista concreta.",
+      "texto": "La fiebre del arte se ofrece en tapa blanda y Kindle. Editorial Anagrama publica la edición impresa de María del Mar Arnús con 240 páginas en castellano; Kindle proporciona la alternativa digital para esta recopilación de críticas, reportajes y entrevistas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Régimen escópico y experiencia.: Figuraciones de la mirada y el cuerpo en la literatura y las artes comparte con La fiebre del arte el interés por las formas de observar e interpretar las manifestaciones artísticas. Alicia Montes y María Cristina Ares relacionan la mirada y el cuerpo con la literatura y las artes, mientras que María del Mar Arnús reúne críticas, reportajes y entrevistas publicados entre 1982 y 2026.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781944508425"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b1ef1511e7b04dd1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

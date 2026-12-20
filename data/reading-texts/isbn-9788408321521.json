@@ -4,40 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mapa de los anhelos (edición especial con cantos tintados) encaja con lectores de romance contemporáneo que prefieren novelas extensas en papel. Sus 496 páginas y la encuadernación en tapa dura responden a quienes buscan una lectura larga y una edición física diferenciada. No está orientado a quienes buscan una novela breve o una historia centrada en la fantasía.",
+      "texto": "Alice Kellen firma El mapa de los anhelos (edición especial con cantos tintados), romance de 496 páginas de Editorial Planeta. Su extensión y su edición especial lo distinguen dentro de la obra romántica de Alice Kellen.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de El mapa de los anhelos (edición especial con cantos tintados) se distingue por los cantos tintados anunciados en el título y su encuadernación en tapa dura. Editorial Planeta la publica en castellano el 25 de junio de 2026, con 496 páginas. Su presentación permite identificarla frente a otras ediciones de la misma novela.",
+      "texto": "Cantos tintados definen El mapa de los anhelos (edición especial con cantos tintados) frente a una edición corriente. Editorial Planeta la presenta en tapa dura, con 496 páginas y publicación en 2026.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible de El mapa de los anhelos (edición especial con cantos tintados). Reúne las 496 páginas de la novela en un volumen físico con los cantos tintados que identifica el título. Es una opción para leer en papel, conservar la edición o regalar un ejemplar con una presentación diferenciada.",
+      "texto": "9788408321521 identifica la edición en castellano de El mapa de los anhelos (edición especial con cantos tintados), de Alice Kellen, con fecha 2026-06-25. Editorial Planeta la registra únicamente en tapa dura, sin versión Kindle ni audiolibro asociada a ese ISBN.",
       "evidencias": [
         "titulo",
+        "autores",
+        "isbn13",
+        "idioma",
+        "fecha_publicacion",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sigue lloviendo, de Alice Kellen, comparte autoría romántica con El mapa de los anhelos (edición especial con cantos tintados). Este volumen se diferencia por sus cantos tintados, su tapa dura y sus 496 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788408307976"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3140ec0e1e0db968",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

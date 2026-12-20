@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Es esto un libro de cocina?: Aventuras en la cocina (Grandes chefs), de Heston Blumenthal, encaja con quien sigue la cocina desde el ocio y el tiempo libre. No encaja con quien busca un recetario breve centrado en un solo ingrediente o tipo de plato.",
+      "texto": "Heston Blumenthal plantea ¿Es esto un libro de cocina?: Aventuras en la cocina dentro de Grandes chefs. Son 368 páginas de cocina publicadas por Planeta Gastro.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de ¿Es esto un libro de cocina?: Aventuras en la cocina (Grandes chefs) es en tapa dura y tiene 368 páginas. La cubierta rígida ayuda a consultarlo repetidamente y a guardarlo junto a otros libros de cocina.",
+      "texto": "Planeta Gastro edita este volumen de Heston Blumenthal en tapa dura. Tiene 368 páginas y no consta Kindle.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "autores",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cosas de casa: Recetas imbatibles (Grandes chefs), de Jordi Roca, comparte la colección Grandes chefs. Heston Blumenthal pregunta si es un libro de cocina, mientras Jordi Roca anuncia recetas en el subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408317166"
       ]
     }
   ],

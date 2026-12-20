@@ -1,30 +1,44 @@
 {
   "id": "isbn-9788419619969",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una lectura de 212 páginas sobre la vida de los animales desde la mirada de Religión y espiritualidad. No es una novela ni un manual de adiestramiento, así que no encaja si buscas ficción o consejos prácticos de Ocio y tiempo libre.",
+      "texto": "Animales y Más Allá se cruzan en La vida de los animales en el Más Allá, de Laila Del monte. Ediciones Isthar Luna Sol lo incluye en autoayuda y tiempo libre, con 212 páginas. Quien busque cuidados prácticos de animales encontrará otro tema: aquí el foco es su vida en el Más Allá.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee como libro de 212 páginas de Ediciones Isthar Luna Sol, cómodo para subrayar y tener a mano. En Kindle ocupa poco y se lleva entero en el móvil para consultas breves.",
+      "texto": "212 páginas en tapa blanda o Kindle ofrece Ediciones Isthar Luna Sol para La vida de los animales en el Más Allá, de Laila Del monte. La edición en castellano tiene fecha editorial 2026-10-22. No constan tapa dura ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Memoria Animal: Nuestro pueblo hermano nos habla... también pone a los animales como interlocutores. La vida de los animales en el Más Allá sitúa esa vida animal después de la muerte, en el Más Allá.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419619907"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "63bd10400e5f557e",
+  "fuente_hash": "5eba5bb5111c54c8",
   "origen": "meta-web"
 }

@@ -1,30 +1,40 @@
 {
   "id": "isbn-9781021258038",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El derecho civil aragonés, la doctrina foral y la jurisprudencia son los asuntos que reúne Derecho Civil Aragones Ilustrado Con La Doctrina De Los Autores Forales: Con El Derecho Comun Y Con La Jurisprudencia Aragonesa Del Tribunal Supremo De Justicia.... Sus 520 páginas encajan con lectores de formación jurídica o interesados en la tradición legal aragonesa, no con quienes busquen una introducción breve al derecho.",
+      "texto": "Derecho civil aragonés, doctrina de los autores forales y jurisprudencia del Tribunal Supremo de Justicia articulan esta obra. Su extensión de 520 páginas la sitúa como consulta detallada sobre ese derecho foral.",
       "evidencias": [
         "titulo",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El volumen jurídico de 520 páginas está editado en tapa blanda por Legare Street Press. Derecho Civil Aragones Ilustrado Con La Doctrina De Los Autores Forales: Con El Derecho Comun Y Con La Jurisprudencia Aragonesa Del Tribunal Supremo De Justicia... puede consultarse en papel para localizar y revisar pasajes relativos a la doctrina foral y la jurisprudencia aragonesa.",
+      "texto": "520 páginas en tapa blanda recogen el Derecho Civil Aragones Ilustrado Con La Doctrina De Los Autores Forales en la edición de Legare Street Press, en castellano y fechada el 2023-07-18. Es la única presentación disponible, así que la decisión no es entre encuadernaciones, sino asumir ese volumen extenso sobre derecho común y jurisprudencia aragonesa.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
         "editorial",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El derecho aragonés, un derecho vivo: COLECCIÓN «CÁTEDRA DE DERECHO CIVIL Y FORAL ARAGÓN» (monografico) coincide en el ámbito aragonés y foral. Aquí el acento recae en autores forales, derecho común y jurisprudencia aragonesa del Tribunal Supremo de Justicia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370115142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4a32bcf965eb04a",
-  "origen": "copilot-web"
+  "fuente_hash": "ab96e444961c63e3",
+  "origen": "meta-web"
 }

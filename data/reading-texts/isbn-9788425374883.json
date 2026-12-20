@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Misterio y thriller que buscan intriga extensa de 512 páginas firmada por Pablo Alaña. No encaja con quien busca infantil o romance ligero.",
+      "texto": "Pablo Alaña firma La doble víctima como novela de intriga de 512 páginas. Su extensión y el planteamiento de una doble víctima la orientan a lectores adultos de misterio que buscan una lectura larga.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, las 512 páginas de La doble víctima (Novela de intriga) aguantan mejor la relectura y el regalo; pesa más en mochila. En Kindle se lleva entero en el móvil y aligera los tramos largos.",
+      "texto": "512 páginas separan las dos vías de La doble víctima: tapa dura de Grijalbo o Kindle. Pablo Alaña no tiene audiolibro registrado para esta novela de intriga, así que la escucha queda fuera. La edición en castellano lleva fecha editorial de 2026-10-08.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hijo del asesino (Best Seller | Ficción), también de Pablo Alaña, entrelaza pasado y presente, mientras La doble víctima se presenta desde su título como caso de dos víctimas. El verano de los juguetes muertos (Inspector Salgado 1) (Novela de intriga), de Toni Hill, se ordena en cambio alrededor del Inspector Salgado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466393447",
+        "isbn-9788425373442"
       ]
     }
   ],

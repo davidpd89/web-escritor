@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Andamios invisibles se dirige a quienes buscan una lectura poética en castellano. Sus 186 páginas ofrecen una extensión que permite distribuir la lectura en distintas sesiones y releer fragmentos, frente a las preferencias de quienes buscan una narración novelesca.",
+      "texto": "Manuel Pinos Quílez reúne poesía en Andamios invisibles, un volumen de 186 páginas. Los andamios invisibles del título dan la imagen central del libro.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite recorrer las 186 páginas de Andamios invisibles sin depender de una pantalla. En una obra poética, el soporte impreso facilita detenerse en determinados pasajes, señalar páginas y recuperar fragmentos durante las relecturas.",
+      "texto": "Manuel Pinos Quílez edita Andamios invisibles en tapa blanda de Nautilus Ediciones, con fecha de 30 de noviembre de 2026. Son 186 páginas de poesía en castellano. Tapa blanda es el único formato recogido, sin tapa dura, Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nada está en su lugar, de Montse Grao, formula un desorden en el título, mientras Andamios invisibles nombra una estructura que no se ve. Ciudades para habitar despacio: (Poemas), de José Manuel Sito Lerate, se anuncia como Poemas y pone las ciudades en primer plano.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410241855",
+        "isbn-9788499737324"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b4591b8c1aafb6b7",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La espera amorosa: 1 (Singular), de Marta Díaz González, encaja con quien busca un ensayo breve para pensar sobre la espera en el amor. No encaja con quien espere una novela romántica o una guía de consejos, porque su propuesta es reflexiva y contenida en 184 páginas.",
+      "texto": "Marta Díaz González firma La espera amorosa: 1 (Singular), un ensayo breve de 184 páginas en castellano. Publicado por Siglo XXI de España Editores el 2026-11-11, el título lo identifica como el n.º 1.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero que se adapta a sus 184 páginas y a una lectura pausada en casa o fuera de ella. La edición no ofrece otras opciones de lectura, así que la elección es entre este ejemplar físico y no leerlo en otro soporte.",
+      "texto": "Siglo XXI de España Editores edita La espera amorosa: 1 (Singular) en tapa blanda con 184 páginas. El registro de los formatos disponibles contempla únicamente esta encuadernación en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro del catálogo, Historias de amor: 1 (Biblioteca clásica siglo XXI), de Julia Kristeva: Historias de amor: 1 (Biblioteca clásica siglo XXI), de Julia Kristeva. dialoga con el motivo amoroso desde el sello de Siglo XXI. Como se construye un outsider, de Howard Becker: Como se construye un outsider, de Howard Becker. se aparta de ese eje para centrarse en la construcción social de la marginación.",
+      "evidencias": [
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432322266",
+        "isbn-9788432321795"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "af1b259d531c145f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

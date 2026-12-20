@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388514173",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita un protocolo concreto de exploración de genitales masculinos para estudio o práctica clínica. Ecografía de genitales masculinos: Protocolo de exploración (PROTOCOLOS DE ECOGRAFIA), de Playformación SL, no encaja con lector general ni infantil, porque su tema es técnico y forma parte de Manuales y formación.",
+      "texto": "Quienes buscan un protocolo de exploración centrado en los genitales masculinos encuentran en Ecografía de genitales masculinos: Protocolo de exploración (PROTOCOLOS DE ECOGRAFIA) una pauta acotada a esa área. Playformación SL firma esta entrega dentro de la serie PROTOCOLOS DE ECOGRAFIA.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,19 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ecografía de genitales masculinos: Protocolo de exploración (PROTOCOLOS DE ECOGRAFIA), de Playformación SL, solo está en Tapa blanda, edición de Playformación Editorial Docente, con 85 páginas. Ese formato permite llevarlo a sala y abrirlo junto al ecógrafo para seguir el protocolo. No hay versión en Tapa dura, Kindle o audiolibro en los formatos disponibles.",
+      "texto": "El catálogo registra Ecografía de genitales masculinos: Protocolo de exploración (PROTOCOLOS DE ECOGRAFIA) en tapa blanda, con 85 páginas y fecha de publicación 2026-10-18. Playformación Editorial Docente edita este ejemplar en castellano sin variantes en otros formatos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas",
+        "fecha_publicacion",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Ecografía de la pared abdominal: Protocolo de exploración (PROTOCOLOS DE ECOGRAFIA), mantiene el mismo esquema de protocolo de exploración de Playformación SL pero cambia el territorio anatómico. Con Ecografía de rodilla: Protocolo de exploración coincide en el formato de pauta de exploración, aunque se desplaza a la articulación de la rodilla.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388514166",
+        "isbn-9791388514197"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29edcc289ade0135",
-  "origen": "meta-web"
+  "fuente_hash": "f5e2100899d400f5",
+  "origen": "gemini-web"
 }

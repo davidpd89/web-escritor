@@ -1,0 +1,35 @@
+{
+  "id": "isbn-9791256431403",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Ulises protagoniza Las aventuras de Ulises, de Varios autores, publicado por Moon DIX el 2026-07-01. Moon DIX lo clasifica en Aventuras y lo presenta en castellano, sin número de serie en el título. Esa ausencia de numeración lo separa de una entrega que exija empezar por un volumen anterior concreto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ulises (Novelas ficción), de Varios autores, comparte protagonista nominal con Las aventuras de Ulises, pero se presenta bajo Novelas ficción. Regreso a la Grecia de los mitos (Aventuras con enigmas), de Varios autores, desplaza el foco hacia Grecia y los enigmas frente al nombre propio de Ulises.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370314170",
+        "isbn-9781836069522"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "2c93ad7a24836624",
+  "origen": "meta-web"
+}

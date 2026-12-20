@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía interesados en recorrer la producción literaria de un mismo autor durante distintas etapas creativas. Sus 580 páginas y el periodo comprendido entre 1965 y 2026 responden a la búsqueda de una recopilación extensa, frente a la preferencia por poemarios breves.",
+      "texto": "Marcos-Ricardo Barnatán reúne seis décadas de escritura poética (1965-2026) en A los astros y a la luna. Poesía reunida (1965-2026). Conviene a lectores que buscan una panorámica cronológica de un autor frente a una antología temática breve. Su extensión amplia pide una lectura pausada y por tramos.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 580 páginas de poesía en castellano. Por su extensión, admite tanto una lectura continuada como la consulta de poemas en sesiones independientes, aunque supone transportar un volumen considerable pese a su encuadernación flexible.",
+      "texto": "Editorial Dilema reúne este volumen en 580 páginas en tapa blanda, en castellano, con fecha 2026-10-30. El formato impreso concentra todo el recorrido poético de A los astros y a la luna. Poesía reunida (1965-2026) en una única tirada en rústica. Cada ejemplar mantiene la secuencia cronológica de 1965 a 2026 sin divisiones en tomos separados.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
-        "categorias"
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hábito. Poesía reunida (1995-2025), de Maurizio Medo se asemeja en el formato de recopilación prolongada de un mismo autor, aunque abarca un arco temporal distinto. La hermosa nada. Poesía reunida (1994-2026), de Rosa Lentini comparte esa vocación de balance poético, pero responde a otra voz y trayectoria.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788498277494",
+        "isbn-9788498277593"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a0685e98a9287256",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

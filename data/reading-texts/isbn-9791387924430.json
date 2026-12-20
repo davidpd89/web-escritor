@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Breathe Out (Silver Springs 1) encaja con lectores juveniles interesados en las historias románticas de ambientación contemporánea. Sus 400 páginas ofrecen una lectura de extensión considerable para quienes buscan desarrollar su interés por este género, frente a quienes prefieren relatos breves o novelas históricas.",
+      "texto": "Silver Springs arranca con Breathe Out, romance y narrativa juvenil de Alexandra Monet. El título lo identifica como el n.º 1, así que es punto de entrada a esa serie de 400 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 400 páginas en un ejemplar físico que puede conservarse junto a otros libros de la colección. La edición Kindle permite continuar la lectura fuera de casa sin transportar el volumen y adaptar el tamaño de letra a las preferencias personales.",
+      "texto": "400 páginas en tapa blanda de Montena o Kindle permiten leer Breathe Out (Silver Springs 1), inicio de serie de Alexandra Monet. El audiolibro no figura entre los formatos disponibles para este romance juvenil.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Reach out, de Alexandra Monet, comparte autoría pero no lleva Silver Springs ni numeración en el título. Good Rebels, de Gabby Araya, cambia de autora frente al arranque de serie de Alexandra Monet.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388222214",
+        "isbn-9786073876773"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "758a4ca4fd0dc4f2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

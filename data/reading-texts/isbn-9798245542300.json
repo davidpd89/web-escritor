@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Camille M. reúne 100 lecciones para recuperar tu valor y ponerte en primer lugar, en la línea del desarrollo personal. Quien evite los libros de lecciones de autoayuda o busque un relato personal continuo no encontrará aquí ese formato.",
+      "texto": "Camille M. organiza Desde hoy me elijo en 100 lecciones para recuperar tu valor y ponerte en primer lugar, clasificado como Desarrollo personal. La estructura en lecciones numeradas define una lectura por unidades breves.",
       "evidencias": [
         "autores",
         "titulo",
@@ -13,12 +13,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "161 páginas en tapa blanda de Independently Published permiten leer las 100 lecciones por partes y marcar las que se quieran repasar. Es el formato disponible para tener Desde hoy me elijo: 100 lecciones para recuperar tu valor y ponerte en primer lugar en papel a mano.",
+      "texto": "Independently Published edita 161 páginas en tapa blanda, con fecha 2026-01-25, para las 100 lecciones de Camille M. La lista de formatos disponibles recoge solo tapa blanda.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Te lo digo como amiga: 100 cosas que me habría gustado escuchar cuando estaba a punto de rendirme (porque aquí no se rinde una mierd*) también usa 100 unidades breves. Desde hoy me elijo: 100 lecciones para recuperar tu valor y ponerte en primer lugar las presenta como lecciones.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798199834025"
       ]
     }
   ],

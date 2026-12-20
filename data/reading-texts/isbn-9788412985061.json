@@ -1,28 +1,40 @@
 {
   "id": "isbn-9788412985061",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La atención educativa al alumnado con altas capacidades intelectuales es el centro de Educación inclusiva y altas capacidades intelectuales: La respuesta en el aula y en el centro: 104 (Colección Manuales). Su enfoque sobre el aula y el centro escolar encaja con docentes y profesionales educativos, pero no con quien busca una obra de divulgación general sobre la inteligencia.",
+      "texto": "Ceferino Artiles Hernández trata la educación inclusiva y las altas capacidades intelectuales con respuesta en el aula y en el centro. Colección Manuales refuerza ese destino formativo centrado en aula y centro.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 114 páginas, el manual de Ceferino Artiles Hernández se publica en tapa blanda. Este formato permite consultar en papel los contenidos relacionados con la educación inclusiva y las altas capacidades intelectuales, tanto para una lectura seguida como para volver a los apartados de interés profesional.",
+      "texto": "Horsori Editorial publica Educación inclusiva y altas capacidades intelectuales: La respuesta en el aula y en el centro: 104 (Colección Manuales) en tapa blanda. Tiene 114 páginas y no consta otro formato.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Educación artística inclusiva. Fundamentos y praxis para tiempos postdigitales, de Carlos Escaño y Julia Mañero, comparte la educación inclusiva como eje. Ceferino Artiles Hernández la vincula a las altas capacidades intelectuales en el aula y en el centro; el otro título, a la educación artística.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "formatos_disponibles",
-        "titulo"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370474768"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5e1230c522f2f36a",
-  "origen": "copilot-web"
+  "fuente_hash": "6daa3d90ce50f22c",
+  "origen": "meta-web"
 }

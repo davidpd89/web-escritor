@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan del romance y quieren empezar una serie, porque el título lo identifica como el n.º 1 de Adéntrate en la oscuridad. Quien busque un libro autoconclusivo o una lectura infantil no encajará con estas 480 páginas.",
+      "texto": "Navessa Allen abre con A oscuras (Adéntrate en la oscuridad 1) (Campaña | Ahora por menos) una serie identificada en el título con el 1. Es romance en 480 páginas, pensado para empezar por esa primera entrega.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en edición de libro de bolsillo de Penguin Bolsillo. Sus 480 páginas se llevan con facilidad en el bolso o la mochila para leer A oscuras (Adéntrate en la oscuridad 1) (Campaña | Ahora por menos) en trayectos y en casa.",
+      "texto": "Penguin Bolsillo lo edita como libro de bolsillo en tapa blanda, con 480 páginas. No hay otro formato registrado para esta edición de A oscuras (Adéntrate en la oscuridad 1) (Campaña | Ahora por menos).",
       "evidencias": [
-        "titulo",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De rodillas (Adéntrate en la Oscuridad 2) (Best Seller | Ficción), de Navessa Allen, continúa la numeración que A oscuras (Adéntrate en la oscuridad 1) (Campaña | Ahora por menos) inicia. Comparten autora y serie, y se diferencian por el orden: 1 frente a 2.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387871802"
       ]
     }
   ],

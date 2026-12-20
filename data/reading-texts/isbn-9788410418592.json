@@ -1,39 +1,40 @@
 {
   "id": "isbn-9788410418592",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a adultos con deterioro cognitivo moderado que necesitan trabajar sus habilidades mentales. Su finalidad es distinta de la de los cuadernos de pasatiempos destinados exclusivamente al entretenimiento.",
+      "texto": "Nivel rojo y deterioro moderado sitúan este Vol. II de estimulación cognitiva para adultos. Javier Guillem Saiz y Enrique Rubio Polo Sl gradúan así el cuaderno por encima del deterioro leve.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 48 páginas destinadas a la estimulación cognitiva. Su extensión reducida facilita el manejo del cuaderno durante las sesiones de trabajo y su traslado entre distintos espacios.",
+      "texto": "Editorial Rubio presenta Habilidades mentales RUBIO | Nivel rojo. Deterioro moderado. Vol. II | Estimulación cognitiva para adultos: 2 en tapa blanda. Tiene 48 páginas en castellano, único formato disponible.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autores y finalidad con Habilidades mentales RUBIO | Nivel amarillo. Deterioro leve Vol. II | Estimulación cognitiva para adultos: 2. La diferencia fundamental reside en el grado de deterioro cognitivo al que se dirige cada cuaderno: moderado en el nivel rojo y leve en el amarillo.",
+      "texto": "Habilidades mentales. Estimulación cognitiva para adultos. (Nivel verde. Vol. II): 2 comparte Vol. II y estimulación cognitiva para adultos, en nivel verde. Este título es nivel rojo y añade deterioro moderado, una graduación distinta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410418585"
+        "isbn-9788410418578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ed6892729be90dd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "25b3f0a1364d9255",
+  "origen": "meta-web"
 }

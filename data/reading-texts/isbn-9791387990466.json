@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novela navideña autoconclusiva de 135 páginas con bruja, herencia mágica y romance, firmada por Anne Aband. No encaja con quien evita la fantasía romántica o quiere una saga larga, porque es un título breve y cerrado.",
+      "texto": "Combina romance y fantasía navideña autoconclusiva en Una bruja por Navidad: Una herencia mágica para Navidad-cozy witchery (Novelas Navideñas autoconclusivas), firmada por Anne Aband. Conviene a quien prefiere una historia cerrada de ambientación festiva y componente mágico.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle, con 135 páginas de Astera Editorial. En tapa blanda queda como regalo pequeño; en Kindle se lleva entero en el móvil para lectura rápida.",
+      "texto": "Astera Editorial ofrece 135 páginas en tapa blanda y también dispone de edición en Kindle para quienes prefieran lectura electrónica. El sello en castellano figura como Astera Editorial con fecha del 21 de octubre de 2026.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "titulo"
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a El libro de magia de Betsy Tong, de Anne Aband, comparte autora y registro mágico pero cambia el marco navideño autoconclusivo por otro foco narrativo. En contraste con El gran premio: Una comedia romántica mágica con reality shows de hechizos, amor improbable y sabotaje de encantamientos en el corazón de Miami: 332 (HQN), de Lia Amador, sustituye el formato de concurso y escenario urbano por una herencia de temporada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399001686",
+        "isbn-9791370172077"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e6aba5ee08015fe8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

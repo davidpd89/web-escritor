@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "BEST SELLER: La mentira más vendida del mundo., de Auto Diego Sebastian Lizewski Berman, encaja con lectores que disfrutan del humor sobre el mundo editorial y las modas literarias. No encaja con quien busque un manual para escribir un éxito de ventas, porque su enfoque es humorístico y breve, con 132 páginas.",
+      "texto": "BEST SELLER: La mentira más vendida del mundo. plantea una lectura humorística alrededor de la idea del éxito comercial y la mentira. Auto Diego Sebastian Lizewski Berman utiliza la expresión BEST SELLER como parte del título, que introduce un contraste entre popularidad y engaño. Su planteamiento se sitúa entre el humor y la reflexión sobre lo que se vende.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para leerlo en casa o en el transporte. Sus 132 páginas permiten terminarlo en pocas sesiones sin que ocupe mucho en la bolsa.",
+      "texto": "Azur Grupo Editorial publica BEST SELLER: La mentira más vendida del mundo. en tapa blanda, con 132 páginas. La edición en castellano de Auto Diego Sebastian Lizewski Berman lleva el ISBN 9788419585325. El volumen corresponde a la publicación del 2026-06-10.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El humor de Borges: 103 (Los Cuatro Vientos), de Roberto Alifano, comparte con BEST SELLER: La mentira más vendida del mundo. el interés por el humor vinculado al ámbito literario. La diferencia está en el objeto anunciado: Roberto Alifano se centra en el humor de Borges, mientras que Auto Diego Sebastian Lizewski Berman utiliza la expresión BEST SELLER y la idea de una mentira comercial como eje de su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388381294"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0c6191e66e832c62",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

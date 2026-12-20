@@ -1,26 +1,43 @@
 {
   "id": "isbn-9791399118704",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para quien tramita o controla subvenciones locales y necesita su marco normativo, procedimiento y control, como resume el título de Antonio Arias Rodríguez y Julio García Muño. No encaja con quien busque ayudas concretas sin entrar en la norma que las regula.",
+      "texto": "Marco normativo, procedimiento y control ordenan Las subvenciones locales, de Antonio Arias Rodríguez y Julio García Muño. El Consultor de los Ayuntamientos lo edita como obra jurídica centrada en el ámbito local.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 250 páginas se prestan a la consulta repetida junto a expedientes y normativa impresa. En Kindle se accede al texto desde el móvil o el ordenador cuando surge una duda de procedimiento fuera de la oficina.",
+      "texto": "El Consultor de los Ayuntamientos edita Las subvenciones locales: marco normativo, procedimiento y control en tapa blanda de 250 páginas y en Kindle. El texto de Antonio Arias Rodríguez y Julio García Muño salió en castellano el 28 de marzo de 2026. No consta tapa dura para esta obra sobre subvenciones locales.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La actividad recaudatoria en las Entidades locales comparte el foco en entidades locales y su gestión económica. Aquí el asunto es la recaudación, mientras que Las subvenciones locales trata su marco normativo, procedimiento y control.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399173949"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "026dc507af1dbbdc",
+  "fuente_hash": "4158afb0865685fa",
   "origen": "meta-web"
 }

@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de poesía interesados en la producción de Pablo Anadón correspondiente al periodo 2015-2020. Sus 194 páginas permiten acercarse a la obra del autor mediante lecturas sucesivas o sesiones breves, frente a quienes buscan una narración extensa articulada alrededor de una trama.",
+      "texto": "Lectores de poesía contemporánea en castellano encuentran en este volumen de Pablo Anadón una reunión de su obra escrita entre 2015 y 2020. Editorial Pre-Textos lo publica dentro de la colección La Cruz del Sur.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 194 páginas de poesía correspondiente al periodo 2015-2020. El soporte impreso permite marcar composiciones, realizar anotaciones al margen y regresar a determinados pasajes sin depender de un dispositivo electrónico.",
+      "texto": "Editorial Pre-Textos saca El talismán de la alegría: Poesía (2015-2020) (La Cruz del Sur) exclusivamente en tapa blanda, con 194 páginas en castellano. Es el único formato registrado para esta edición.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arqueologías: 1765 (La Cruz del Sur), de Ada Salas, comparte la misma colección editorial, aunque cada obra responde a la voz poética de su autor. En contraste, 120 poemas para Pablo de Rokha, de Varios autores, reúne una selección colectiva en lugar de centrarse en el periodo de un único poeta.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781312778887",
+        "isbn-9788418935619"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fbfc89866a2315f9",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

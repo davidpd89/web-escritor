@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388179778",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La difusión en archivos en el siglo XXI (Ciencias y técnicas de la cultura), de María del Olmo Ibáñez, encaja con quien estudia o trabaja con archivos y busca un manual corto en castellano. Con 120 páginas, no es un relato divulgativo general ni ficción; quien busque una historia quedará fuera.",
+      "texto": "María del Olmo Ibáñez trata la difusión en archivos en el siglo XXI dentro de Ciencias y técnicas de la cultura. Es un manual adulto breve, de 120 páginas, para interés archivístico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,39 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda entre los formatos disponibles, con 120 páginas. Esa extensión cabe en una tarde de estudio y se subraya en papel; esta edición de Ediciones Trea no ofrece audiolibro ni Kindle.",
+      "modulo": "contenido_y_uso",
+      "texto": "La difusión en archivos en el siglo XXI nombra el objeto de trabajo del volumen de María del Olmo Ibáñez. Su inclusión en Ciencias y técnicas de la cultura lo sitúa junto a otros títulos de esa colección de Ediciones Trea.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Ediciones Trea reúne La difusión en archivos en el siglo XXI en tapa blanda, con 120 páginas y en castellano. Forma parte de Ciencias y técnicas de la cultura y su fecha editorial es el 5 de octubre de 2026. Kindle y audiolibro no figuran entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Archivo de la Catedral de Badajoz: Clasificación y descripción del fondo capitular (Ciencias y técnicas de la cultura) comparte colección y materia archivística, pero describe un fondo capitular concreto. La difusión en archivos en el siglo XXI se diferencia por ocuparse de la difusión, no de clasificar ese fondo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410263505"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0cdc4e8a260e6613",
+  "fuente_hash": "a363114f345241e0",
   "origen": "meta-web"
 }

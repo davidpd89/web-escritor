@@ -1,29 +1,48 @@
 {
   "id": "isbn-9791388476105",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Obra musical flor de espino: Vol. XIX + el country IV de Flor de Espino y quiere continuar el bloque dedicado al country. No encaja si busca ficción o biografía narrativa, porque la editorial lo incluye en arte y diseño.",
+      "texto": "El título Obra musical flor de espino: Vol. XIX + el country IV identifica una publicación de Flor de Espino relacionada con el country. Su denominación la señala como el n.º XIX de la obra general y utiliza IV para la entrega de country, distinguiéndola de otros volúmenes de la autora.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 104 páginas ofrecen lectura por entregas sin peso extra en la mochila. Al estar solo en Tapa blanda, es la edición física disponible de El Séptimo Cielo para este volumen.",
+      "texto": "Las 104 páginas de Obra musical flor de espino: Vol. XIX + el country IV corresponden a una edición en tapa blanda. El Séptimo Cielo publica este volumen en castellano, con el ISBN 9791388476105 y fecha editorial 2026-10-01.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical flor de espino: Vol. XVII + el country II comparte con Obra musical flor de espino: Vol. XIX + el country IV la autoría de Flor de Espino y la referencia musical al country. La primera publicación lleva XVII y country II en su título, mientras que la segunda utiliza XIX y country IV, diferenciando sus respectivas entregas.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "editorial"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388476082",
+        "isbn-9791388476419",
+        "isbn-9791388476129",
+        "isbn-9791388476136",
+        "isbn-9791388476143"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a419d30cfc214fe1",
-  "origen": "meta-web"
+  "fuente_hash": "8e05c25ff525e39c",
+  "origen": "copilot-web"
 }

@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La novela de Lars Saabye Christensen encaja con lectores jóvenes interesados en la narrativa contemporánea y las referencias musicales presentes en su título. Sus 640 páginas requieren una dedicación mayor que una novela juvenil breve, algo que conviene considerar si se busca una lectura corta.",
+      "texto": "Lars Saabye Christensen presenta Beatles. Una novela: Hubo un tiempo en que el presente tuvo la mejor banda sonora de la historia. como novela. La banda sonora de la historia da el marco temporal y musical anunciado.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 640 páginas, la edición en tapa blanda permite disfrutar de la lectura en papel, aunque supone transportar un volumen considerable. El formato Kindle reduce el peso que se lleva encima y facilita continuar la lectura fuera de casa.",
+      "texto": "640 páginas en castellano ocupa Beatles. Una novela: Hubo un tiempo en que el presente tuvo la mejor banda sonora de la historia., de Lars Saabye Christensen. Neoperson Club la publica en tapa blanda y en Kindle, con fecha 2026-03-19. Quien dude entre ambos debe contar con una novela larga de 640 páginas en su versión impresa.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El león de marzo núm. 03: 3, de Chica Umino, se numera como tomo frente a la novela unitaria de Lars Saabye Christensen. El león de marzo núm. 18 prolonga esa numeración hasta el 18.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387885359",
+        "isbn-9791387885731"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b03b05b743b3538c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "911ddf31cf4086b7",
+  "origen": "meta-web"
 }

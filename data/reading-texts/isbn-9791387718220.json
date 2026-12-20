@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pablo Albo firma Espaguetis (ESP), fantasía y aventuras en 56 páginas para primeros lectores. Quien busca un álbum sin aventura o un texto para adultos encontrará otro tipo de libro.",
+      "texto": "Espaguetis (ESP), de Pablo Albo, se presenta para primeros lectores con fantasía, aventuras e infantil entre sus clasificaciones. Sus 56 páginas lo diferencian de una novela infantil larga y lo acercan a una primera lectura autónoma breve. También se cita familia y crianza entre los ámbitos editoriales de la obra.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Espaguetis (ESP), de Pablo Albo, tiene 56 páginas de fantasía y aventuras para primeros lectores. La Tapa dura aguanta mejor que un niño lo coja solo, lo relea y lo deje en la estantería sin que se doble la cubierta. Como regalo infantil, además, se percibe como libro para guardar y no como cuadernillo de paso.",
+      "texto": "56 páginas en tapa dura forman Espaguetis (ESP), de Pablo Albo, en la edición de Novela para Primeros Lectores. El volumen está en castellano, tiene fecha editorial de 2026-02-16 y se clasifica en fantasía y aventuras. El formato disponible registrado es la tapa dura.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
         "editorial",
-        "formatos_disponibles"
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Maga Blue 1. Descubre la Magia inicia una serie centrada en una maga, mientras Espaguetis (ESP) parte de un alimento como gancho del título. Los Gamers Piratas 1. Destino: Mítica Infinite (Superhéroes Roberto Santiago) mezcla videojuegos y piratas, un escenario distinto al planteado por Pablo Albo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388217234",
+        "isbn-9788408260226"
       ]
     }
   ],

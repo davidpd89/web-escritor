@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que empiezan a escuchar y leer poemas, y con adultos que les leen en voz alta. No encaja con quien busca una novela larga o poesía para adultos, porque Llegará mi voz a tu planeta (ILUSTRADOS), de Angelina Delgado Librero, es un libro infantil ilustrado.",
+      "texto": "Angelina Delgado Librero combina poesía e ilustración infantil en Llegará mi voz a tu planeta (ILUSTRADOS). La voz que busca llegar a un planeta marca el asunto central para quien lea poesía infantil en castellano. La etiqueta ILUSTRADOS señala además que la imagen forma parte de la propuesta.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "titulo",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, fácil de manejar para manos pequeñas y para llevar a clase o de viaje. Sus 60 páginas permiten lecturas cortas y repetidas sin que el libro resulte pesado.",
+      "texto": "9788410016637 identifica la edición del 2026-10-26 de A Buen Paso Editorial. Reúne 60 páginas en castellano y tapa blanda dentro de ILUSTRADOS, sin Kindle ni audiolibro disponibles.",
       "evidencias": [
+        "isbn13",
+        "fecha_publicacion",
+        "editorial",
+        "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "AMA a Ese Perro / Love That Dog, de Sharon Creech, pone un perro en el centro de su título bilingüe. Llegará mi voz a tu planeta (ILUSTRADOS), de Angelina Delgado Librero, orienta en cambio la voz hacia un planeta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073951548"
       ]
     }
   ],

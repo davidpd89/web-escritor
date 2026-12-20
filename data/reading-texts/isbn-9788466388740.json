@@ -4,27 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que también aceptan un componente de novela histórica. María Oruña firma una obra extensa, de 616 páginas, para leer con continuidad. Quien busque una lectura breve o contemporánea sin trasfondo histórico puede preferir otra opción.",
+      "texto": "El albatros negro (Best Seller | Ficción), de María Oruña, combina misterio y novela histórica. La obra pertenece a una narrativa que relaciona la intriga con elementos históricos, según su clasificación editorial. Penguin Bolsillo publica esta referencia en castellano.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Penguin Bolsillo reduce el peso de un libro de 616 páginas para llevarlo fuera de casa. En Kindle, esa misma extensión se transporta en el móvil o en un lector electrónico y se retoma sin cargar el volumen. La tapa blanda conviene a quien subraya o presta libros; el Kindle, a quien lee en trayectos.",
+      "texto": "Penguin Bolsillo publica El albatros negro (Best Seller | Ficción) en libro de bolsillo y Kindle. La edición impresa de María Oruña tiene 616 páginas en castellano y lleva el ISBN 9788466388740. El libro de bolsillo corresponde a una encuadernación de tapa blanda, mientras que Kindle ofrece la alternativa digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
+        "edicion",
+        "formato_edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Babilonia, 1580 (Best Seller | Ficción), de Susana Gijón, comparte con El albatros negro (Best Seller | Ficción) la combinación de referencias históricas y narrativa de misterio. La diferencia está en la identificación temporal: Susana Gijón incorpora expresamente 1580 a su título, mientras que María Oruña utiliza la figura del albatros negro como elemento distintivo. Ambas obras pertenecen a Best Seller | Ficción.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466379922"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c774a362e23ac2d2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Columbine, de Dave Cullen, se sitúa en el ámbito de la política y la actualidad, con una extensión de 496 páginas. Su clasificación editorial también lo relaciona con las biografías y memorias, por lo que se orienta a lectores adultos interesados en obras de no ficción sobre acontecimientos y experiencias humanas. No corresponde a quien busca una novela de suspense inventada.",
+      "texto": "Columbine, sin subtítulo, es el centro nominal del libro de Dave Cullen publicado por Contra. La editorial lo incluye en biografías y memorias según la descripción en castellano, aunque el catálogo lo agrupa en Política y actualidad. Sus 496 páginas indican un tratamiento largo y documental, no una crónica breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "sinopsis_editorial",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Columbine está disponible en tapa blanda y Kindle, dos formas de acceder a sus 496 páginas. La edición en papel de Contra permite mantener el volumen como libro de consulta, mientras que Kindle evita transportar físicamente una obra de esta extensión. El texto está publicado en castellano y firmado por Dave Cullen.",
+      "texto": "496 páginas en tapa blanda forman el ejemplar de Contra. Columbine también se ofrece en Kindle, único formato digital recogido.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "autores"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dopesick: Médicos, camellos y una industria farmacéutica voraz (Conocimiento), de Beth Macy, se centra en médicos e industria farmacéutica, frente al lugar que nombra Columbine. Contra el poder: La historia documentada de una persecución política, de Juan Valencia Durazo, anuncia una persecución política documentada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789564242354",
+        "isbn-9791399074451"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d92536ac58344009",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

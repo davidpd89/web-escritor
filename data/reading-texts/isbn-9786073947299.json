@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Romance con toques de aventuras y fantasía que siguen Universidad Sorrowsong. No encaja con quien busca una entrega autoconclusiva breve, porque Daybreak (Universidad Sorrowsong 2) / Daybreak (Sorrowsong University Book 2) es la segunda parte y tiene 440 páginas.",
+      "texto": "Universidad Sorrowsong llega a su n.º 2 en Daybreak (Universidad Sorrowsong 2) / Daybreak (Sorrowsong University Book 2). Autumn Woods y Susanne Valenti firman 440 páginas que continúan esa secuencia universitaria.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aparece en Tapa blanda, con 440 páginas que acompañan la lectura continuada de una segunda entrega. El volumen firmado por Autumn Woods y Susanne Valenti mantiene el mismo corte de la saga.",
+      "texto": "440 páginas en tapa blanda componen Daybreak en su versión impresa. No consta en Kindle ni en audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Universidad Sorrowsong 1. Nightshade: Edición con cantos tintados (Ficción) es el paso previo dentro de la misma universidad. Universidad Sorrowsong 2. Daybreak se presenta como desenlace de Nightshade, con Autumn Woods como autora citada.",
+      "evidencias": [
         "autores",
-        "titulo"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408313052",
+        "isbn-9788408324485"
       ]
     }
   ],

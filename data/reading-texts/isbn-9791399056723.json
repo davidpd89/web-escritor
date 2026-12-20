@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la poesía de autor y en publicaciones de la colección Bilingüe Mar. Queda fuera de las preferencias de quienes buscan una historia desarrollada mediante personajes y acontecimientos propios de una novela.",
+      "texto": "The Catch: El sentido: 24 (Bilingüe Mar) pertenece al ámbito de la poesía y lleva la firma de Fiona Sampson. Su título lo identifica con el número 24 de Bilingüe Mar, una referencia concreta para lectores que siguen esta colección de Editorial Ultramarina C&d.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 190 páginas en tapa blanda permiten alternar la lectura en casa con las sesiones fuera de ella. El ejemplar físico también facilita señalar los pasajes a los que se quiera regresar o incorporar anotaciones personales.",
+      "texto": "The Catch: El sentido: 24 (Bilingüe Mar) cuenta con una edición en tapa blanda de 190 páginas, publicada por Editorial Ultramarina C&d. El volumen figura en castellano y pertenece a la colección Bilingüe Mar, con el número 24 incorporado al título.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "The Catch: El sentido: 24 (Bilingüe Mar) se relaciona con El incendio del Reichstag / Burning of Reichstag: 20 (Bilingüe Mar), de Cristián Gómez, por su pertenencia a Bilingüe Mar. La diferencia visible está en sus títulos: Fiona Sampson presenta The Catch: El sentido, mientras que Cristián Gómez identifica un acontecimiento histórico concreto, el incendio del Reichstag.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412709537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "06b8380eb5143990",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

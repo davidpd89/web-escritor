@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788436282795",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes del GRADO que preparan Derecho mercantil y administraciones públicas y necesitan base en derecho; Derecho mercantil y administraciones públicas (GRADO) de Alicia Arroyo Aparicio, Mercedes Vérgez Sánchez, Pablo Sanz Bayón se incluye en derecho. No encaja con quien busca narrativa o divulgación general sin enfoque académico.",
+      "texto": "Alicia Arroyo Aparicio, Mercedes Vérgez Sánchez y Pablo Sanz Bayón firman un manual de Derecho mercantil y administraciones públicas (GRADO). GRADO marca su uso formativo y el cruce entre derecho mercantil y administraciones públicas.",
       "evidencias": [
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Uned edita Derecho mercantil y administraciones públicas (GRADO) en tapa blanda de 227 páginas. Ese manual de Alicia Arroyo Aparicio, Mercedes Vérgez Sánchez y Pablo Sanz Bayón es el único formato disponible. No figura Kindle ni tapa dura.",
+      "evidencias": [
+        "editorial",
         "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
         "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 227 páginas, resulta ligero para llevar a clase y subrayar; es el formato que aparece para la edición de Uned. La edición de Uned en castellano mantiene el texto para consulta directa en papel.",
+      "modulo": "lecturas_afines",
+      "texto": "Fundamentos de Derecho Mercantil (Tratados y Manuales de Empresa) se presenta como fundamentos de la materia. Derecho mercantil y administraciones públicas (GRADO) añade las administraciones públicas, a diferencia de Principios de Derecho Mercantil (Tomo I) (Manuales), de Sanchez Calero Fernando.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "edicion"
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413464121",
+        "isbn-9788410857797"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c0cb7dd8b64008ed",
+  "fuente_hash": "3f28418ef6f33945",
   "origen": "meta-web"
 }

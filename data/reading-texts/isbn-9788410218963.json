@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y aventuras dispuestos a una novela de 396 páginas de V. J. Pierce. Quien busque una lectura breve, realista o en formato gráfico encontrará una propuesta distinta en extensión y género.",
+      "texto": "Nuestro nombre es Alma, de V. J. Pierce, se clasifica en fantasía y aventuras, con Alma como nombre que da título a la novela. Quien elige fantasía aventurera y no romance o misterio contemporáneo se orienta por esa doble etiqueta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee en papel una novela de 396 páginas, con el peso propio de esa extensión. En Kindle se lleva entera en el móvil o en un lector electrónico, una ventaja práctica si se lee fuera de casa.",
+      "texto": "396 páginas tiene la rústica de Grupo Editorial Arcanas, publicada el 12 de marzo de 2026 en castellano, y también hay Kindle. La alternativa digital evita el tomo impreso de casi cuatrocientas páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vínculos de sangre: Libro primero, de Alberto Melis Belloch, se anuncia como libro primero de una saga, frente a Nuestro nombre es Alma. La saga de Oscuridad y Luz II: Demonios de luz, de Alberto Melis Belloch, también forma parte de una saga numerada.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410218390",
+        "isbn-9788410218727"
       ]
     }
   ],

@@ -1,28 +1,38 @@
 {
   "id": "isbn-9791370651688",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales y estudiantes interesados en comprender la aplicación práctica del impuesto sobre transmisiones patrimoniales y actos jurídicos documentados. Su especialización fiscal lo aleja de quienes buscan una introducción general al derecho.",
+      "texto": "Transmisiones patrimoniales, operaciones societarias y actos jurídicos documentados son las tres materias que debe buscar el lector. ITPyAJD se presenta como guía para comprender, liquidar y aplicar el impuesto.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 210 páginas de contenido especializado. El formato físico permite señalar los apartados sobre tributación y volver a los casos de liquidación durante el estudio o la consulta profesional.",
+      "texto": "210 páginas componen el volumen de Colex en tapa blanda y castellano. Departamento de Documentación Iberley aparece como autor de esta guía paso a paso.",
       "evidencias": [
         "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fiscalidad de los seguros de vida-ahorro. Paso a paso: Claves para determinar la tributación según el producto contratado, el beneficiario y la forma de cobro comparte el planteamiento fiscal paso a paso. Su objeto son seguros de vida-ahorro, no transmisiones patrimoniales ni actos jurídicos documentados.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370651046"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa4f46b69f24c490",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a0c0566b429b1639",
+  "origen": "meta-web"
 }

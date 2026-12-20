@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 120 páginas, Granada la bella (CIUDADES), de Ángel Ganivet, encaja con lectores interesados en ensayo y viajes de extensión breve. Quien busque tramas de ficción extensas o guías prácticas contemporáneas notará otro propósito. Está editado en castellano con fecha 2026-09-21.",
+      "texto": "Granada es el objeto de Ángel Ganivet en este volumen de la colección CIUDADES. Sus 120 páginas lo acercan a quien lee clásicos breves sobre lugares concretos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "fecha_publicacion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el formato disponible para Granada la bella (CIUDADES), lo que acompaña bien sus 120 páginas ligeras. Funciona como lectura de fin de semana o para llevar en mochila sin ocupar el volumen de una encuadernación rígida.",
+      "texto": "Casimiro Libros presenta Granada la bella (CIUDADES) únicamente en tapa blanda, con 120 páginas en castellano. El código 9791387675264 y la fecha 2026-09-21 distinguen esta salida de Ángel Ganivet. Kindle, tapa dura y audiolibro no figuran entre sus formatos.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Idearium español: Seguido de El porvenir de España comparte la firma de Ángel Ganivet y su escritura ensayística sobre identidad y territorio. Allí España ocupa el centro junto a El porvenir de España. Granada la bella (CIUDADES) reduce el foco a Granada y lo hace en 120 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9798992561814"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eaf060a7e385c20b",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

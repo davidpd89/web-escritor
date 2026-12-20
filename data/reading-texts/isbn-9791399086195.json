@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poemas en castellano firmados por Fran Picón que encajan con lectores habituados a la poesía breve y a la edición de Olifante Ediciones de Poesía. Con 84 páginas y publicación prevista para el 9 de julio de 2026, resulta menos adecuada para quienes buscan tramas extensas, novelas o divulgación.",
+      "texto": "Al Otro Lado Del Abismo: 421, de Fran Picón, pertenece al ámbito de la poesía. Su título introduce la imagen del abismo como referencia central y lo identifica como el n.º 421. La publicación en Olifante Ediciones de Poesía lo sitúa entre las obras de creación poética de este sello.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 84 páginas en tapa blanda bajo Olifante Ediciones de Poesía, resulta un volumen ligero para llevar en el bolso o releer en sesiones cortas. No ofrece edición Kindle ni audiolibro en los datos del catálogo.",
+      "texto": "Las 84 páginas de Al Otro Lado Del Abismo: 421 se presentan en tapa blanda. Olifante Ediciones de Poesía publica esta edición en castellano, identificada con el ISBN 9791399086195. El volumen de Fran Picón corresponde al título numerado como 421.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Artesanía del alma: 602, de Elena Piles, comparte con Al Otro Lado Del Abismo: 421, de Fran Picón, su vinculación con la poesía y la presencia de una numeración en el título. La diferencia temática está en las imágenes que anuncian: Artesanía del alma remite al trabajo interior, mientras que Al Otro Lado Del Abismo plantea la idea de un límite y de lo que existe más allá.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388007798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ad95aa317a59011a",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

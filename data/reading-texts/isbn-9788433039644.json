@@ -1,29 +1,45 @@
 {
   "id": "isbn-9788433039644",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales que quieren usar la escritura expresiva, como indica el título de Lucía Etxebarria de Asteinza. No es un taller general de escritura creativa para público aficionado.",
+      "texto": "Lucía Etxebarria de Asteinza firma un manual práctico de escritura expresiva para profesionales. La colección Biblioteca de Psicología lo sitúa entre psicología y formación profesional.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda, con 256 páginas, funciona como manual de trabajo: se abre por un apartado, se anota al margen y se vuelve a él al preparar una sesión. Lucía Etxebarria de Asteinza se dirige a profesionales, así que el papel ayuda a usarlo junto a cuadernos y materiales de consulta. La edición de Desclée de Brouwer se guarda bien en una estantería de psicología y se hojea rápido entre capítulos.",
+      "texto": "Manual práctico de escritura expresiva para profesionales: 293 (Biblioteca de Psicología), de Lucía Etxebarria de Asteinza, tiene 256 páginas en tapa blanda. Desclée de Brouwer fecha la edición el 2025-09-16, con ISBN 9788433039644. El n.º 293 de Biblioteca de Psicología aparece en el título del impreso en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores",
         "titulo",
-        "editorial"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La confianza en psicoterapia: 282 (Biblioteca de Psicología), de John G. Allen, comparte Biblioteca de Psicología con el n.º 282 frente al 293. La formulación como base para planificar el tratamiento psicoterapéutico: 291 (Biblioteca de Psicología), de Mardi J. Horowitz, se centra en planificar el tratamiento, no en escritura expresiva.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433032775",
+        "isbn-9788433039514"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "091b849170da0414",
+  "fuente_hash": "fa9a1b517045635c",
   "origen": "meta-web"
 }

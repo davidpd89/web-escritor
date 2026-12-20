@@ -4,24 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio de Rober Cagiao en 288 páginas, una extensión intermedia para leer en varias sesiones. Quien prefiera otro género o una novela mucho más larga tendrá que mirar otra ficha.",
+      "texto": "Rober Cagiao titula su novela Cadena de Favores (VR), donde una cadena de favores sugiere vínculos que se van enlazando. Sus 288 páginas y su ubicación en misterio orientan la elección hacia una intriga de extensión media.",
       "evidencias": [
         "autores",
+        "titulo",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cadena de Favores (VR), de Rober Cagiao, permite elegir entre la tapa blanda de VR en castellano y Kindle. El papel, con 288 páginas, conviene a quien lee en casa, subraya o quiere prestar el ejemplar después. Kindle conviene a quien prefiere llevarlo en el móvil o en el lector, retomarlo en trayectos cortos y no depender del peso ni del espacio en la mochila.",
+      "texto": "288 páginas tiene la versión impresa de VR en tapa blanda. Kindle figura como alternativa digital.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "sinopsis_editorial",
         "numero_paginas",
+        "editorial",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuatro muñecas rusas comparte un título construido con objetos encadenados en la imaginación del lector. Cadena de Favores (VR) nombra favores, mientras que Enrique Vaqué nombra muñecas rusas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410046887"
       ]
     }
   ],

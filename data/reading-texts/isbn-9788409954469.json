@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan misterio y thriller en una extensión media de 203 páginas. No es la mejor opción para quienes prefieran ensayo, manuales técnicos o tramas extensas de larga duración.",
+      "texto": "Una celebración inolvidable convierte una celebración en punto de partida de la intriga de Pedro J. Torres Muñoz. El relato ocupa 203 páginas y no se anuncia como parte de una serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece un manejo cómodo para terminar sus 203 páginas en pocas sesiones o regalarlo sin gran volumen. No figura con edición Kindle ni audiolibro para leer o escuchar en el móvil.",
+      "texto": "38ediciones publica Una celebración inolvidable en tapa blanda, con 203 páginas en castellano. No consta edición en tapa dura ni digital.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asesinato en canfranc, de SR. Juan José Sánchez Milla, nombra un asesinato y Canfranc. Una celebración inolvidable, de Pedro J. Torres Muñoz, parte de una celebración sin lugar en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409933426"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bcb9369c6a3c1640",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

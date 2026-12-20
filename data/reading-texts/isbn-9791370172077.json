@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan comedias románticas con hechizos y reality shows tienen aquí una propuesta de Lia Amador con 336 páginas. No encaja con lectores que prefieran fantasía épica sin componente amoroso ni tramas realistas sin magia.",
+      "texto": "El gran premio: Una comedia romántica mágica con reality shows de hechizos, amor improbable y sabotaje de encantamientos en el corazón de Miami: 332 (HQN) mezcla comedia romántica, hechizos y Miami. Lia Amador lo desarrolla en 336 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Harlequin Ibérica reúne 336 páginas en un formato ligero para leer en desplazamientos o en casa. Al no contar con edición digital ni audiolibro en esta ficha, no sirve para quien prioriza lectura en pantalla o escucha.",
+      "texto": "Lia Amador aparece en Harlequin Ibérica dentro de HQN con el número 332. El gran premio figura solo en tapa blanda entre los formatos disponibles. Son 336 páginas en castellano, fechadas el 18 de marzo de 2026 con ISBN 9791370172077.",
       "evidencias": [
+        "autores",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Academia selentia, de Judith Camacho, comparte vecindad de catálogo con la fantasía y el romance de El gran premio. Lia Amador sitúa su comedia romántica mágica entre reality shows de hechizos y sabotaje de encantamientos en Miami. Ese escenario televisivo y mágico diferencia su propuesta en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399059663"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7b1a77d064702593",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

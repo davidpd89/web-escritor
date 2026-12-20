@@ -1,30 +1,47 @@
 {
   "id": "isbn-9789709632842",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mensajes de Sabiduría Celestial de Sandra Bautista Cruz encaja con lectores que buscan textos de autoayuda con orientación espiritual, en 150 páginas. Su enfoque se aleja de quien prefiera un manual académico o una guía doctrinal concreta de una confesión.",
+      "texto": "La sabiduría celestial constituye el tema de Mensajes de Sabiduría Celestial, de Sandra Bautista Cruz. La obra se orienta a lectores adultos interesados en contenidos espirituales relacionados con la reflexión personal, dentro de una publicación clasificada también como autoayuda.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es Tapa blanda, de 150 páginas, ligera para leer y anotar en casa. No exige atril y se guarda fácil en bolso. No existe en este catálogo en Kindle, tapa dura ni audiolibro.",
+      "texto": "Mensajes de Sabiduría Celestial tiene 150 páginas en tapa blanda. Rosa Ma. Porrúa Ediciones publica esta edición de Sandra Bautista Cruz en castellano, con el ISBN 9789709632842 y fecha del 22 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La liberación de la sabiduría: El momento de las preguntas. (Advaita), de Michael A. Singer, comparte con Mensajes de Sabiduría Celestial el interés por la sabiduría desde una perspectiva espiritual. El primero relaciona ese proceso con las preguntas y el Advaita; Sandra Bautista Cruz presenta su propuesta mediante la idea de mensajes de sabiduría celestial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411082570"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ee8496accf27aba",
-  "origen": "meta-web"
+  "fuente_hash": "f7b43a7749de0996",
+  "origen": "copilot-web"
 }

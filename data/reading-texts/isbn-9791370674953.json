@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de biografías y memorias que prefieren obras de extensión reducida, con una longitud de 100 páginas. Por su adscripción a la literatura biográfica, encaja menos con quienes buscan específicamente una historia de ficción.",
+      "texto": "Nadia firma No te pierdas, no te vayas, incluido en biografías y memorias por Grupo Editorial Círculo Rojo. El título formula dos exhortaciones, no perderse y no irse, como puerta de entrada al relato.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 100 páginas, una extensión que permite transportar el volumen con facilidad y distribuir su lectura en sesiones cortas. El formato físico también permite incorporar anotaciones o señalar pasajes mediante marcadores.",
+      "texto": "Grupo Editorial Círculo Rojo publica No te pierdas, no te vayas, de Nadia, en tapa blanda con 100 páginas. Entre los formatos disponibles no hay Kindle, así que este libro de biografías y memorias queda en el impreso breve en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carta de amor a mi perro muerto, de Juan M. Pradas, adopta la forma de carta y un destinatario concreto en el título. No te pierdas, no te vayas se presenta en cambio con dos imperativos dirigidos a quien lee, sin destinatario nombrado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370671952"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "19201377e0b60f26",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan de un cuento corto y con adultos que quieren acercarlos al arte de Antoni Tàpies sin una lección larga. No encaja con quien busque una novela infantil o un libro extenso, porque tiene 24 páginas.",
+      "texto": "El Mapa Del Tesoro: Un cuento inspirado en Antoni Tàpies: 1 (Crispetes d'Art/Palomitas de Arte/Art Popcorn) acerca al público infantil una narración relacionada con Antoni Tàpies. Alba Puig Romañach firma este cuento que vincula la literatura infantil con una figura del arte.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, fácil de sostener en la lectura compartida y de llevar en una mochila pequeña. Sus 24 páginas permiten leerlo entero en una sesión y volver a mirar las ilustraciones con calma.",
+      "texto": "Las 24 páginas de El Mapa Del Tesoro: Un cuento inspirado en Antoni Tàpies: 1 (Crispetes d'Art/Palomitas de Arte/Art Popcorn) se presentan en tapa blanda. Editorial Mediterrània, SL publica esta edición en castellano, con fecha del 19 de junio de 2026.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo dibujar cualquier cosa para niños: 365 animales, personajes, comida y mucho más para dibujar paso a paso, de Christopher Hart, plantea el aprendizaje del dibujo mediante instrucciones. El Mapa Del Tesoro: Un cuento inspirado en Antoni Tàpies: 1 (Crispetes d'Art/Palomitas de Arte/Art Popcorn) comparte el interés por la creación artística, pero adopta una estructura narrativa en lugar de presentar ejercicios de dibujo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498748239"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6fd007ca1b085753",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

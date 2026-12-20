@@ -1,30 +1,51 @@
 {
   "id": "isbn-9791370472450",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien dibuja, enseña o estudia arte y quiere pensar la contemporaneidad desde el dibujo. No encaja con quien busque un cuaderno de ejercicios o una novela, porque Un modo de pensar desde el dibujo. Propuestas gráficas para entender la contemporaneidad, de Margarita González Vázquez y Ricardo Horcajada González, propone reflexión gráfica en 458 páginas.",
+      "texto": "Margarita González Vázquez y Ricardo Horcajada González piensan la contemporaneidad desde el dibujo. Quien estudia propuestas gráficas con ese enfoque encuentra un volumen de 458 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Propuestas gráficas para entender la contemporaneidad es el subtítulo que precisa el planteamiento de Margarita González Vázquez y Ricardo Horcajada González. Pensar desde el dibujo significa aquí usar lo gráfico como modo de conocimiento, dentro de Arte y diseño.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en la edición de Editorial Dykinson, S.l. Sus 458 páginas piden lectura pausada y consulta, con espacio para volver a las propuestas gráficas cuando haga falta.",
+      "texto": "458 páginas en tapa blanda en castellano publica Editorial Dykinson el 2026-08-27. Es un volumen extenso de Margarita González Vázquez y Ricardo Horcajada González, recogido únicamente en esa presentación.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Teatro sin teatro: para una teoría del no-actor, de Anxo Abuín González, Guadalupe Soria Tomás, teoriza sobre el no-actor. Este libro, en cambio, teoriza desde el dibujo y sus propuestas gráficas para la contemporaneidad.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370474034"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e6b8243ca6087a2",
+  "fuente_hash": "d1daa30ceeef4288",
   "origen": "meta-web"
 }

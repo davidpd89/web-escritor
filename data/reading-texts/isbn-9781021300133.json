@@ -1,37 +1,36 @@
 {
   "id": "isbn-9781021300133",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia derecho civil y quiere el tratado de Robert Joseph Pothier sobre los contratos de beneficencia. Quien busque normativa actual, modelos de contrato o divulgación jurídica encontrará un tratado histórico y doctrinal.",
+      "texto": "Beneficencia delimita el Tratado De Los Contratos De Beneficencia de Robert Joseph Pothier frente a sus tratados de compra y venta o seguros. Con 288 páginas, se lee como pieza separada dentro de esa serie de contratos. Interesa a quien necesita distinguir la beneficencia de otros contratos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aquí la elección está cerrada: tapa blanda de Legare Street Press, en castellano. Tratado De Los Contratos De Beneficencia, de Robert Joseph Pothier, tiene 288 páginas, suficientes para una lectura seguida y para localizar una materia sin hojear un tomo enorme. Quien lo use para estudiar lo tendrá a mano en la mesa, con marcas en los apartados que más consulte.",
+      "texto": "288 páginas en tapa blanda reúnen los contratos de beneficencia tratados por Robert Joseph Pothier. Legare Street Press editó el texto en castellano el 2023-07-18. No hay tapa dura ni edición digital entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tratado Del Contrato De Compra Y Venta, de Robert Joseph Pothier, es del mismo autor y del mismo género de tratado, pero sobre la compra y venta. Tratado De Los Contratos De Beneficencia, de Robert Joseph Pothier, trata los contratos de beneficencia.",
+      "texto": "Tratado Del Contrato De Compra Y Venta, de Robert Joseph Pothier, comparte autor y forma de tratado contractual. Se distingue porque su contrato es la compra y venta, no la beneficencia.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781021301284"
@@ -40,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "140f44b1768b4f97",
+  "fuente_hash": "4e3c97062294f69c",
   "origen": "meta-web"
 }

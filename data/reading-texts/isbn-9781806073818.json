@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a pequeños lectores interesados en historias ambientadas en lugares cotidianos, como una pastelería. Sus 32 páginas encajan con sesiones breves de lectura compartida, frente a las necesidades de quienes ya buscan novelas infantiles de mayor extensión.",
+      "texto": "Bienvenidos a Villa Alegre es la serie de La pastelería de Villa Alegre, de Lesley SIMS. Con 32 páginas y ubicación en infantil, es un cuento breve ambientado en una pastelería de Villa Alegre.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 32 páginas en castellano. Su reducida extensión facilita que los pequeños lectores manejen el ejemplar durante la lectura acompañada y puedan volver a él en sesiones cortas.",
+      "texto": "32 páginas en tapa blanda bastan para La pastelería de Villa Alegre (Bienvenidos a Villa Alegre), de Lesley SIMS. Ediciones Usborne lo publica en castellano con fecha 2026-10-21, en Clásicos e Infantil y juvenil. No consta Kindle ni audiolibro, así que el cuento se lee en ese álbum impreso breve.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "idioma",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ratoncito se va a dormir (Ratoncito y su día a día) también forma parte de una serie infantil, centrada en irse a dormir. La pastelería de Villa Alegre (Bienvenidos a Villa Alegre) se sitúa en cambio en una pastelería y en Villa Alegre.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781806072750"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4805b87998a6a469",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

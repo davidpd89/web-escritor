@@ -4,24 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la poesía en castellano que buscan una obra de cierta extensión. Sus 202 páginas ofrecen espacio para una lectura distribuida en distintas sesiones, frente a las preferencias de quienes buscan una historia de ficción con desarrollo argumental.",
+      "texto": "Doscientas dos páginas componen Voces de Camden, el poemario de Sara Tabares editado por Editorial Autografía en castellano. Su extensión duplica a la de un libro de poemas breve y responde a lectores de poesía que buscan un volumen más amplio.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "idioma",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Quien prefiera leer poesía en papel dispone de una edición en tapa blanda de 202 páginas que permite señalar y recuperar pasajes. La versión Kindle facilita transportar la obra y consultarla desde un lector electrónico o un dispositivo móvil compatible.",
+      "texto": "Voces de Camden, de Sara Tabares, llega en tapa blanda bajo el sello de Editorial Autografía con 202 páginas en castellano y ofrece además formato Kindle. Ambas opciones reúnen el poemario completo.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En cualquier parte del corazón, de António Ferrandiz Revuelto, comparte el registro poético en castellano, aunque sin la referencia geográfica a Camden que marca el título de Sara Tabares. Por otro lado, Habla De Las Ausentes, El: 5 (Horizontes), de Eva Tabares Ordoñez, forma parte de una colección numerada, mientras que Voces de Camden se presenta como volumen independiente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388532184",
+        "isbn-9791388299315"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "950fd7674a696a63",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

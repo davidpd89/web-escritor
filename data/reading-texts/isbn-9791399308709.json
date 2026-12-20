@@ -4,55 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trece escritores reúnen sus relatos en Diversos: Antología de relatos - Primer Premio de Relatos Fundación Las Fuentes: 1. Entre sus participantes figuran Javier Vázquez Losada, Sofía Corrales Funes, Carlos F. Grigsby y Mònica Roig Tió, cuyas obras comparten este volumen colectivo.",
+      "texto": "Una antología colectiva de relatos premiada reúne a Javier Vázquez Losada, Sofía Corrales Funes y Juan Luis Carlosena Palau. Editorial Graviola publica Diversos con Carlos F. Grigsby, Emma Prieto Rubio y Mònica Roig Tió entre sus autores.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Antología de relatos es la forma declarada en el título, con varias autorías en un mismo volumen de 246 páginas. Carlos F. Grigsby, Emma Prieto Rubio y Mònica Roig Tió aparecen junto a otros nombres, así que la lectura avanza por piezas de firmas distintas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 246 páginas de Diversos: Antología de relatos - Primer Premio de Relatos Fundación Las Fuentes: 1 están reunidas en una edición de tapa blanda de Editorial Graviola. Es un volumen impreso de autoría colectiva, con trece participantes y publicado en noviembre de 2026.",
+      "texto": "Editorial Graviola publica Diversos: Antología de relatos - Primer Premio de Relatos Fundación Las Fuentes: 1 en tapa blanda. Son 246 páginas en castellano y no consta otra encuadernación entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "edicion",
+        "titulo",
         "numero_paginas",
-        "fecha_publicacion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lóbrego 2 - Horror: Antología de Horror comparte con Diversos: Antología de relatos - Primer Premio de Relatos Fundación Las Fuentes: 1 la estructura de una recopilación de relatos de varios autores. La diferencia está en la temática de horror que identifica expresamente el volumen de Lóbrego, mientras Diversos se presenta como una antología vinculada a un premio de relatos sin limitarse a ese género.",
+      "texto": "Lóbrego 2 - Horror: Antología de Horror reúne también a muchos autores, pero anuncia horror desde el título. Diversos: Antología de relatos - Primer Premio de Relatos Fundación Las Fuentes: 1 se vincula en cambio a ese premio de relatos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791399139150"
       ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de narrativa breve vinculada a un certamen literario. La participación de numerosos escritores convierte sus 246 páginas en una recopilación de voces narrativas, con una estructura distinta de la novela de autor único.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
     }
   ],
-  "descartados": [
-    "encaje_documentado: habla de las fuentes en vez de informar: las fuentes",
-    "faltan módulos: encaje_documentado"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "88508d5ac6f0a52e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,30 +1,47 @@
 {
   "id": "isbn-9788412543780",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las claves de una buena Demanda Contencioso-Administrativa. Psicología, mitología y jurisprudencia (LIBROS TECNICOS Y DE CONSULTA), de José Ramón Chaves García, se dirige a quien trabaja o estudia en derecho. No encaja con quien busque una lectura de ficción o divulgación general.",
+      "texto": "José Ramón Chaves García cruza psicología, mitología y jurisprudencia para hablar de una buena demanda contencioso-administrativa. Las claves de una buena Demanda Contencioso-Administrativa. Psicología, mitología y jurisprudencia (LIBROS TECNICOS Y DE CONSULTA) suma 288 páginas. Editorial Amarante lo publicó en 2022 dentro de LIBROS TECNICOS Y DE CONSULTA.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las claves de una buena Demanda Contencioso-Administrativa. Psicología, mitología y jurisprudencia (LIBROS TECNICOS Y DE CONSULTA), de José Ramón Chaves García, solo existe en tapa blanda de Editorial Amarante. Sus 288 páginas permiten subrayar y anotar en los márgenes durante el estudio o llevarlo al despacho para consultarlo. No hay versión en Kindle ni audiolibro, así que quien lea en pantalla no tiene opción con este título.",
+      "texto": "Editorial Amarante ofrece Las claves de una buena Demanda Contencioso-Administrativa. Psicología, mitología y jurisprudencia (LIBROS TECNICOS Y DE CONSULTA) en tapa blanda. José Ramón Chaves García firma 288 páginas en castellano, con fecha 2022-06-01. No se recoge Kindle junto a esa edición impresa.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Breviario Jurisprudencial de la prueba en la Justicia Administrativa (LIBRO JURIDICO DE CONSULTA), de José Ramón Chaves García, se centra en la prueba frente a la demanda de Las claves de una buena Demanda Contencioso-Administrativa. Psicología, mitología y jurisprudencia (LIBROS TECNICOS Y DE CONSULTA). Aplicaciones prácticas de la IA en la actividad administrativa y su control judicial introduce la IA en la actividad administrativa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412357363",
+        "isbn-9788498905465"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e687073daee9e54c",
-  "origen": "perplexity-web"
+  "fuente_hash": "348929cbed608e0a",
+  "origen": "meta-web"
 }

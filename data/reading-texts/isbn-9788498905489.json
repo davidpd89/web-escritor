@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788498905489",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes, profesionales y lectores interesados en el derecho penal y su legislación. Por su temática jurídica, responde a necesidades de estudio y consulta, no a las de quienes buscan una novela sobre delitos o investigaciones criminales.",
+      "texto": "Gonzalo QUINTERO OLIVARES firma Las leyes penales, un título centrado en esa materia jurídica concreta. Sus 318 páginas marcan una extensión de consulta especializada, no una introducción breve al derecho.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 318 páginas en castellano y permite combinar la lectura de estudio con la consulta puntual. El soporte impreso facilita el subrayado de conceptos jurídicos y la incorporación de anotaciones durante la lectura.",
+      "texto": "Portal Derecho, S.a. (iustel) firma la edición en castellano de Las leyes penales, de Gonzalo QUINTERO OLIVARES. Son 318 páginas en tapa blanda, con fecha editorial 2026-11-16 y sin otra presentación recogida.",
       "evidencias": [
-        "formatos_disponibles",
+        "edicion",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una mirada multidisciplinar sobre el ámbito Penitenciario: Un espacio de reflexión enmarcado en el proyecto vr4react comparte el terreno penal, pero se desplaza al ámbito penitenciario y al proyecto vr4react. Las leyes penales, de Gonzalo QUINTERO OLIVARES, mantiene el foco en las leyes penales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788498905496"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a7c7388dcf1fe58",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d9700e9d2e44e0b9",
+  "origen": "meta-web"
 }

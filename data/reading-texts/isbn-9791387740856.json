@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados en el misterio y las cuestiones familiares. Se aleja de las preferencias de quienes buscan una lectura centrada exclusivamente en las relaciones sentimentales.",
+      "texto": "Gil Pratsobrerroca sitúa El juego del silencio en Roja y negra, dentro de misterio y thriller. Quien sigue esa colección y busca un título organizado en torno al silencio puede identificarlo por esa marca editorial.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Reservoir Books permite leer la obra en papel y conservarla en la biblioteca personal. Sus 344 páginas ofrecen una extensión adecuada para repartir la lectura en varias sesiones.",
+      "texto": "Reservoir Books edita El juego del silencio en tapa blanda, con 344 páginas. No figura Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo cazar a tu asesino anuncia la caza de un asesino en el título, mientras que El juego del silencio pone el silencio como juego central. Los Huérfanos (Novela Negra) / The Orphans (Noir), de Carmen Mola, se distingue por los huérfanos del título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073948067",
+        "isbn-9788410257382"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "237337ed45132558",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

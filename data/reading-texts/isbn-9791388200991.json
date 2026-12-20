@@ -1,45 +1,48 @@
 {
   "id": "isbn-9791388200991",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El público más afín es el interesado en la obra musical de Flor de Espino y en las publicaciones relacionadas con los crooners. Su orientación artística lo aleja de las lecturas destinadas a quienes buscan una trama de ficción o una historia protagonizada por personajes.",
+      "texto": "La referencia a los crooners sitúa Obra musical flor de espino: Vol. VIII + los crooners VIII dentro de la producción musical de Flor de Espino. El título lo identifica como el n.º VIII de la obra y permite localizar esta entrega entre las publicaciones de la misma autora dedicadas a los crooners.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 93 páginas en tapa blanda, constituye un volumen físico de extensión reducida dentro de la producción musical de Flor de Espino. La encuadernación flexible facilita su transporte y permite reunir varias entregas impresas sin dedicarles demasiado espacio en la estantería.",
+      "texto": "Las 93 páginas de Obra musical flor de espino: Vol. VIII + los crooners VIII se presentan en tapa blanda. El Séptimo Cielo publica esta edición en castellano, identificada mediante el ISBN 9791388200991 y con fecha editorial 2026-10-01.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Obra musical flor de espino: Vol. III - los crooners III y Obra musical flor de espino: Vol. IV + los crooners IV pertenecen a la misma línea temática y comparten autoría con este libro. La diferencia identificable entre las publicaciones es su numeración, que permite distinguir las entregas al reunir la colección.",
+      "texto": "Obra musical flor de espino: Vol. IX + los crooners IX comparte con Obra musical flor de espino: Vol. VIII + los crooners VIII la referencia musical a los crooners y la autoría de Flor de Espino. La diferencia está en la numeración de las entregas: el primer título señala el volumen IX y el segundo, el VIII, sin que esa distinción establezca una continuidad narrativa.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388200922",
         "isbn-9791388200939",
         "isbn-9791388200946",
-        "isbn-9791388200953"
+        "isbn-9791388200953",
+        "isbn-9791388476334"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1514da32caf6a914",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2b9efdacbcf32d05",
+  "origen": "copilot-web"
 }

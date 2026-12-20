@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Quien Mora en las Aguas, de Víctor Véliz, y disfruta de fantasía y aventuras en novela de 272 páginas. No encaja con quien evita mundos fantásticos o prefiere relatos cortos independientes.",
+      "texto": "Víctor Véliz titula Quien Mora en las Aguas una novela de fantasía y aventuras de 272 páginas. Editorial Nubes de Magallanes la clasifica en aventuras y fantasía, con un habitante de las aguas como centro nominal y extensión de novela completa.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 272 páginas que dan espacio para desarrollar la aventura sin alargarse en exceso. Ese volumen funciona para lectura continuada en casa y para llevarlo fuera sin ocupar mucho.",
+      "texto": "272 páginas en tapa blanda, en castellano, componen la edición de Editorial Nubes de Magallanes de Quien Mora en las Aguas. Víctor Véliz no cuenta aquí con tapa dura ni Kindle, así que la fantasía se lee en ese único impreso.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "editorial",
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corrientes: Crónicas del Agua y la Destrucción comparte el agua como elemento titular con Quien Mora en las Aguas. Charles Furudo añade destrucción y forma de crónicas, mientras Víctor Véliz se centra en quien mora en las aguas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409897681"
       ]
     }
   ],

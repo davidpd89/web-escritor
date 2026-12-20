@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores de Poesía que busquen Derribarán tu piel: Este libro trata del amor y de todas sus posibilidades de destrucción, de Patricia Figuero Correa. Con 70 páginas, no ofrece narrativa larga ni desarrollo novelístico, sino poemas centrados en el amor y su desgaste.",
+      "texto": "Patricia Figuero Correa escribe sobre el amor y sus posibilidades de destrucción en Derribarán tu piel: Este libro trata del amor y de todas sus posibilidades de destrucción. Es poesía en 70 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa blanda, con 70 páginas que se leen en una o dos sentadas y caben en un bolsillo. Ese formato de Derribarán tu piel facilita llevarlo y releer fragmentos sin depender de dispositivo.",
+      "texto": "Libero Editorial edita las 70 páginas en tapa blanda. No figuran Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pildoras de papel (Poesía) comparte el terreno poético, pero su título sugiere piezas breves como píldoras. Derribarán tu piel: Este libro trata del amor y de todas sus posibilidades de destrucción anuncia un único eje, el amor y su destrucción.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788494528828"
       ]
     }
   ],

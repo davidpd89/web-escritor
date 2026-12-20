@@ -4,29 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo en forma de conversaciones, firmado por Daniel Saldaña París, Sofía Balbuena y Sabina Urraca. Quien busque ficción o un solo autor encontrará aquí tres voces y 240 páginas.",
+      "texto": "Daniel Saldaña París, Sofía Balbuena y Sabina Urraca conversan en Gente sin paz (Conversaciones), ensayo de 240 páginas. Quien busca un libro de conversaciones entre tres autores, y no un ensayo de una sola voz, tiene aquí ese formato.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 240 páginas de conversaciones de Daniel Saldaña París, Sofía Balbuena y Sabina Urraca se leen marcando intervenciones y volviendo a una respuesta concreta. Es un formato manejable para llevarlo fuera y leer una conversación por sesión sin cargar un volumen grueso. También permite subrayar en papel los pasajes que se quieran comentar después.",
+      "texto": "Daniel Saldaña París, Sofía Balbuena y Sabina Urraca firman Gente sin paz (Conversaciones) en Almadia Aljosan S.r.l.u., ensayo de 240 páginas fechado el 2025-10-03. Se elige entre tapa blanda en castellano y Kindle, sin tapa dura ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "titulo",
-        "autores"
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Borracha menor, de Sofía Balbuena, comparte una de las autorías de estas conversaciones. El nervio principal (Narrativas hispánicas), de Daniel Saldaña París, permite en cambio seguir a otro de los participantes en solitario.",
+      "texto": "Borracha menor, de Sofía Balbuena, comparte una de las voces de las conversaciones, pero firma en solitario. El nervio principal (Narrativas hispánicas), de Daniel Saldaña París, hace lo mismo con otro de los participantes y en narrativa.",
       "evidencias": [
-        "autores",
         "titulo",
         "afines_catalogo"
       ],
@@ -38,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "83e2a10bd686fe4e",
+  "fuente_hash": "162c7cc1736cfd0a",
   "origen": "meta-web"
 }

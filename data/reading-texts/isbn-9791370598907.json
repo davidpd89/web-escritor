@@ -1,27 +1,50 @@
 {
   "id": "isbn-9791370598907",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes de derecho y profesionales interesados en la actividad parlamentaria y los procedimientos legislativos. Su orientación jurídica especializada se aleja de las lecturas introductorias sobre política destinadas al público general.",
+      "texto": "Rubén Ignacio Moreira Valdez, Jorge Alcocer Villanueva y Morelos Canseco Gómez encabezan una autoría colectiva sobre parlamento y técnica legislativa. Quien estudia ese ámbito jurídico en clave mexicana tiene aquí una monografía de Editorial Tirant Lo Blanch.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Derecho Parlamentario y Técnicas Legislativas (Monografías Maior -México-) reúne a veinte autores en 476 páginas. La colección Monografías Maior -México- sitúa el volumen como obra colectiva de consulta jurídica.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 476 páginas y permite trabajar sobre el ejemplar físico durante el estudio. Kindle facilita transportar la obra completa y localizar términos jurídicos mediante la búsqueda digital.",
+      "texto": "Editorial Tirant Lo Blanch ofrece tapa blanda y Kindle para las 476 páginas de Derecho Parlamentario y Técnicas Legislativas (Monografías Maior -México-). La elección queda entre el volumen impreso en castellano y la edición Kindle.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estado de derecho, función jurisdiccional y administración pública en México comparte el marco mexicano y la autoría colectiva. Se diferencia en el objeto: aquí mandan el derecho parlamentario y las técnicas legislativas, no la función jurisdiccional ni la administración pública.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388349805"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15ce1b422b249479",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d8c444be0e228bac",
+  "origen": "meta-web"
 }

@@ -4,36 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia y en la invención europea del más allá egipcio. Quien busque un relato de aventuras o una guía de viaje encontrará divulgación histórica, en un volumen de 384 páginas.",
+      "texto": "Quienes se interesan por la invención del más allá egipcio en Egipto y el mito de la vida eterna: La invención europea del más allá egipcio (Divulgación histórica) cuentan con un volumen de 384 páginas. Rune Nyord firma esta obra editada por Editorial Pinolia.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata el mito de la vida eterna vinculado a Egipto y su invención europea, según anuncia el subtítulo. El enfoque de Rune Nyord pone el acento en esa construcción posterior, no solo en creencias antiguas aisladas.",
+      "texto": "El estudio de la vida eterna vinculada a Egipto centra este título publicado el 18 de septiembre de 2026. Su lectura combina el tono de divulgación histórica con el pulso documental propio de la historia y la religión, repartido en 384 páginas.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Editorial Pinolia reúne 384 páginas en castellano y se presta o se regala como un volumen de divulgación histórica para leer en casa. En Kindle, el texto de Rune Nyord se lleva entero en el móvil o en un lector, algo útil si la lectura se reparte en sesiones y se quiere retomar sin cargar peso. El papel facilita hojear y marcar; el digital facilita llevarlo encima.",
+      "texto": "Tapa blanda y Kindle son los dos formatos registrados para esta obra de Editorial Pinolia, S.l., con 384 páginas en la edición en castellano. La publicación figura el 18 de septiembre de 2026 bajo el ISBN 9791388075391.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "editorial",
-        "sinopsis_editorial",
-        "titulo",
-        "autores"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Muerte, Poder Y Apoteosis En El Antiguo Egipto: Los reinos Antiguo y Medio, de Julia Troche, este volumen examina la invención europea del más allá en vez de centrarse en el poder y la apoteosis de esos reinos. Frente a Las religiones del antiguo Egipto y de Babilonia: La concepción de lo divino entre egipcios y babilonios (El velo de Isis), de Archibald Henry Sayce, no amplía el contraste comparativo hacia Babilonia.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413055572",
+        "isbn-9788498277425"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b614000a574b484a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791387915131",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Granada es el destino de esta guía de Rafael Arjona Molina y Lola Wals, dentro de Guía Total - Urban - España. Quien viaja a otra ciudad o busca un relato de viaje literario no encontrará aquí su recorrido; quien prepara una visita a Granada sí tiene el foco puesto en esa ciudad.",
+      "texto": "Granada es el destino de Granada (Guía Total - Urban - España), una guía de viajes firmada por Rafael Arjona Molina y Lola Wals. Su pertenencia a Guía Total - Urban - España la sitúa entre las publicaciones destinadas a conocer destinos urbanos españoles.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,19 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Al preparar la visita a Granada, las 280 páginas de Rafael Arjona Molina y Lola Wals se revisan mejor en tapa blanda de Anaya Touring, marcando qué ver cada día. Ya en la calle, Kindle evita sumar la guía a la mochila y permite consultar Granada (Guía Total - Urban - España) desde el móvil entre una visita y otra.",
+      "texto": "Granada (Guía Total - Urban - España) puede adquirirse en tapa blanda o Kindle. La edición impresa de Anaya Touring tiene 280 páginas y está fechada el 26 de febrero de 2026; Kindle ofrece la versión digital de la guía de Rafael Arjona Molina y Lola Wals.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "formatos_disponibles",
         "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lisboa (Guía Total - Urban) comparte con Granada (Guía Total - Urban - España) la colección Guía Total - Urban y el enfoque en un destino urbano concreto. Rita Custódio y Àlex Tarradellas Gordo firman la guía dedicada a Lisboa, mientras que Rafael Arjona Molina y Lola Wals se ocupan de Granada dentro de la línea dedicada a España.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788491582816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a46ff0d8a3966aec",
-  "origen": "meta-web"
+  "fuente_hash": "df0f70c190726e3a",
+  "origen": "copilot-web"
 }

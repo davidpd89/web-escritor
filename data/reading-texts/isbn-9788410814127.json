@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788410814127",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con docentes de inglés que necesitan diseñar situaciones de aprendizaje en Secundaria y Bachillerato como propone Las situaciones de aprendizaje en Secundaria y Bachillerato en el área de Inglés (Márgenes). No encaja con quien busca narrativa o libro de texto para alumno, porque el enfoque de Miguel Ángel Jiménez Rodríguez y coautores es didáctico y profesional.",
+      "texto": "Docentes y futuros profesores del área de Inglés en Secundaria y Bachillerato encuentran en Las situaciones de aprendizaje en Secundaria y Bachillerato en el área de Inglés (Márgenes) un apoyo centrado en la programación didáctica. Miguel Ángel Jiménez Rodríguez, Maria Neus Álvarez Rubio, Inmaculada López Lull y Lisa Úrsula Werner abordan el diseño de unidades de aula en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 178 páginas en edición de Tirant Humanidades. En tapa blanda esas 178 páginas se consultan rápido en el departamento y permiten marcar actividades.",
+      "texto": "Tirant Humanidades publica Las situaciones de aprendizaje en Secundaria y Bachillerato en el área de Inglés (Márgenes) en una única edición de tapa blanda con 178 páginas. Al no contar con variante digital ni audiolibro en el catálogo, la consulta del material queda ligada a este volumen impreso.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Patrimonio vivo. Cultura, territorio y turismo en Iberoamérica (Plural), este volumen se enfoca en el aula de Inglés en Secundaria y Bachillerato. También difiere de Migración y agricultura en el sistema-mundo (Estudios de economía y sociología) por su orientación didáctica en lugar de sociológica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370385705",
+        "isbn-9791370382568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60838e7890fa50e4",
-  "origen": "meta-web"
+  "fuente_hash": "c6586a6bdddb21a6",
+  "origen": "gemini-web"
 }

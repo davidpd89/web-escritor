@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere identificar hongos y setas comestibles y venenosas con una guía de micología. No encaja con quien busca un recetario ni una lectura narrativa sobre el bosque.",
+      "texto": "Liz O'Keefe ordena hongos y setas entre comestibles y venenosas en una guía de Micología. Son 192 páginas de Libsa, fechadas el 2025-08-20, para consultar esa distinción concreta. El número 1 del título lo coloca como inicio de la serie Micología.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege una guía de 192 páginas como Setas: Una Guía de Hongos y Setas Comestibles y Venenosas: 1 (Micología) si se va a consultar muchas veces en casa antes o después de salir al campo. Ese formato también ayuda a mantenerla como referencia en la estantería, junto a otras guías. Al no constar versión digital, quien necesite consultarla en el móvil durante una salida deberá contar solo con el ejemplar físico.",
+      "texto": "192 páginas en tapa dura forman Setas: Una Guía de Hongos y Setas Comestibles y Venenosas: 1 (Micología). Libsa registra ISBN 9788466244855 y fecha 2025-08-20 para Liz O'Keefe. No hay tapa blanda ni Kindle entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "titulo",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Flores silvestres comestibles: Una guía + Un cuaderno de campo: 1 (Los Mosaicos de la Naturaleza), de François Couplan, también trata lo comestible en la naturaleza. Setas, de Liz O'Keefe, se limita a hongos comestibles y venenosos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418735950"
       ]
     }
   ],

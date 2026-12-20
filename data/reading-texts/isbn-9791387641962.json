@@ -4,31 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca narrativa contemporánea en castellano con una extensión contenida de 264 páginas encuentra aquí una opción directa; no encaja con quienes priorizan ensayo, divulgación o series largas.",
+      "texto": "Cuando seas feliz, golpea tú primero pertenece a la narrativa contemporánea de Tatiana Ţîbuleac. El título contrapone la felicidad con la acción de golpear primero, una formulación que introduce tensión en el planteamiento de la obra sin identificar un conflicto narrativo concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La encuadernación en tapa dura de Impedimenta presenta Cuando seas feliz, golpea tú primero, de Tatiana Ţîbuleac, en 264 páginas pensadas para biblioteca, subrayado o regalo. Kindle resulta práctica para leer en el móvil o en viaje sin cargar con el volumen físico. Audiolibro encaja si se prefiere seguir la historia en desplazamientos o tareas diarias.",
+      "texto": "Cuando seas feliz, golpea tú primero ofrece tapa dura, Kindle y audiolibro. La edición impresa de Impedimenta tiene 264 páginas en castellano y lleva el ISBN 9791387641962. Kindle permite acceder al texto en formato electrónico, mientras que el audiolibro ofrece una versión sonora de la obra.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Primero llega el silencio comparte con Cuando seas feliz, golpea tú primero el uso de una frase breve que introduce una expectativa temporal. Ioana Stăncescu sitúa el silencio como acontecimiento inicial, mientras que Tatiana Ţîbuleac contrapone la felicidad con una reacción anticipada. Son dos planteamientos titulares distintos dentro de la narrativa.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387641825"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6b589f4f0c53920d",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia antigua, el patrimonio monumental y sus manifestaciones artísticas. Su enfoque en la antigua Grecia responde a una búsqueda más específica que la de una historia general de las civilizaciones.",
+      "texto": "David Stuttard recorre la antigua Grecia a través de cincuenta monumentos. La colección Ilustrados marca el planteamiento: historia apoyada en monumentos concretos. También se clasifica en arte y diseño, porque el patrimonio construido es el hilo del recorrido.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura favorece la conservación de una obra destinada a consultas y relecturas sobre patrimonio histórico. Sus 256 páginas hacen que resulte práctica como volumen de biblioteca personal o como regalo relacionado con la historia y el arte.",
+      "texto": "Desperta Ferro Ediciones lo publica en tapa dura con 256 páginas, en castellano. Es el único formato disponible de La antigua Grecia en cincuenta monumentos. Su ISBN es 9791399153712.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias",
+        "idioma",
+        "titulo",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Damas, torres y leones. Los íberos a través de su escultura (Ilustrados) comparte colección y mirada a restos materiales. Cambia el territorio y la cultura: los íberos y su escultura frente a la antigua Grecia y sus monumentos.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399078893"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b0d32b99ee7d735e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

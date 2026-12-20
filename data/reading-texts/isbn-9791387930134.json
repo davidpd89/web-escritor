@@ -4,19 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de poesía que buscan un libro breve, de 76 páginas, de Sara Fuente Matallanos. Quien prefiera narrativa larga o ensayo encontrará aquí poemas en un volumen corto, no una historia continuada.",
+      "texto": "Sara Fuente Matallanos titula Cosas por decir(nos) un libro de poesía de 76 páginas. El paréntesis del título y la brevedad marcan una lectura poética concentrada, publicada por Talón de Aquiles.",
       "evidencias": [
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace que sus 76 páginas se lleven con facilidad y se relean en trayectos cortos. Para regalarlo, su brevedad permite acompañarlo de una dedicatoria sin convertirlo en un volumen pesado.",
+      "texto": "76 páginas en tapa blanda forman Cosas por decir(nos), de Sara Fuente Matallanos, en Talón de Aquiles. El poemario en castellano fechado el 2025-07-07 no añade Kindle ni audiolibro a los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi soledad, de Machín Huguet, comparte la brevedad del título y un tono íntimo sugerido por la soledad. Cosas por decir(nos) se diferencia porque apunta a lo no dicho entre personas, con ese (nos) final y la firma de Sara Fuente Matallanos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388486531"
       ]
     }
   ],

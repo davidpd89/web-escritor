@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen la serie Los diarios de la boticaria núm. 16 de Hyuganatsu y quieren continuar en tapa blanda con sus 168 páginas. No encaja con quien busca prosa sin imágenes, porque Devir lo edita como cómic y novela gráfica, con base de aventuras y fantasía.",
+      "texto": "Hyuganatsu continúa Los diarios de la boticaria con el volumen que el título identifica como el n.º 16. Devir lo incluye en cómic y novela gráfica, aventuras y fantasía. Su publicación editorial figura el 2026-09-30 en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en edición de Devir de 168 páginas. Ese formato conserva el dibujo a doble página y se guarda bien junto a los tomos anteriores de la colección.",
+      "texto": "Los diarios de la boticaria núm. 16 figura solo en tapa blanda entre los formatos disponibles de Devir. Son 168 páginas en castellano de Hyuganatsu. El ISBN registrado es 9791387885960, con fecha 2026-09-30.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "autores",
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los diarios de la boticaria núm. 15, de Hyuganatsu, queda inmediatamente antes en la numeración. Los diarios de la boticaria núm. 16 avanza un paso dentro de la misma serie y con el mismo autor. Esa cercanía numérica marca el orden entre ambas entregas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387885823",
+        "isbn-9791388450778"
       ]
     }
   ],

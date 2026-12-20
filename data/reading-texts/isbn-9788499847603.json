@@ -4,34 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores interesados en la historia social de la salud, la memoria colectiva y las identidades profesionales. Por su temática, responde a intereses históricos y culturales antes que a la búsqueda de consejos médicos o pautas de bienestar personal.",
+      "texto": "Las identidades profesionales y la salud en la España contemporánea reúnen a quince autores, entre ellos Joaquim Maria Puigvert i Solà y Alfons Zarzoso Orellana, en un volumen de 354 páginas. Encaja con quien busca estudios colectivos sobre memoria y cultura material.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La relación entre memoria, cultura material y salud en la España contemporánea articula Lugares de memoria y cultura material: Las identidades profesionales y la salud en la España contemporánea: 1 (Salut, Cultura, Societat). Documenta Universitaria lo inscribe en historia, ensayo y ciencia.",
+      "evidencias": [
+        "titulo",
+        "editorial",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Examina las relaciones entre memoria, cultura material, profesiones y salud en la sociedad española contemporánea. Su autoría colectiva reúne distintas aportaciones alrededor de un campo de estudio que combina cuestiones históricas y sociales.",
+      "modulo": "que_formato_elegir",
+      "texto": "Documenta Universitaria edita este título en tapa blanda y castellano, con 354 páginas registradas el 2026-10-05. El catálogo recoge únicamente esa presentación para el ISBN 9788499847603.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "editorial",
+        "formato_edicion",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "isbn13"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 354 páginas en castellano. Es un volumen físico que permite subrayar pasajes, incorporar anotaciones y señalar contenidos para consultas posteriores.",
+      "modulo": "lecturas_afines",
+      "texto": "Lugares de represión y reclusión: Patrimonio y disputas en la representación de la memoria traumática: 568 (Investigación y Debate), de David González Vázquez, Jordi Guixé Corominas comparte con Lugares de memoria y cultura material: Las identidades profesionales y la salud en la España contemporánea: 1 (Salut, Cultura, Societat) el trabajo sobre lugares de memoria. Difiere de Ernestina González, un pulso antifranquista: 58 (España en Armas), de Ana María Díaz Marcos, enfocado en una trayectoria individual.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419877741",
+        "isbn-9788410677050"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6922e08121a5a574",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

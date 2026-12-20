@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El espadachín enmascarado Vol. 02 encaja con lectores de aventuras que prefieren la narración mediante viñetas. Quienes buscan una novela de aventuras escrita íntegramente en prosa encontrarán aquí una modalidad narrativa diferente.",
+      "texto": "El espadachín enmascarado Vol. 02 pertenece a una serie de aventuras en formato cómic. El título lo identifica como el n.º 02 y sitúa a un espadachín enmascarado como figura central. La obra de Pedro Quesada se presenta como una entrega numerada, un dato relevante para quienes siguen la colección.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 216 páginas y ofrece una cubierta rígida para proteger el volumen durante sucesivas lecturas. Su encuadernación también resulta adecuada para conservar el cómic en una colección o entregarlo como regalo.",
+      "texto": "El espadachín enmascarado Vol. 02 reúne 216 páginas en tapa dura. Plan B Publicaciones edita en castellano este volumen de Pedro Quesada, identificado con el ISBN 9791388074752. La encuadernación corresponde a la entrega que el título identifica como Vol. 02.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pack 2 - Terry y los piratas, de Milton Caniff, comparte con El espadachín enmascarado Vol. 02 su vinculación con las aventuras y las publicaciones gráficas. La diferencia está en el referente anunciado: Terry y los piratas apunta a aventuras relacionadas con piratas, mientras que la obra de Pedro Quesada se centra en la figura de un espadachín enmascarado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388074875"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2faf1b828bcd151f",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

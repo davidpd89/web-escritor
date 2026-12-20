@@ -1,30 +1,42 @@
 {
   "id": "isbn-9788482169743",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rutas montañeras a cuevas: 75 (Euskal Herria liburuak), de Javier Pascual Otalora, encaja con lectores que buscan rutas de montaña con acceso a cuevas en Euskal Herria. No encaja con quien busca una guía de viaje urbana o una novela, porque es un repertorio de 75 itinerarios.",
+      "texto": "Setenta y cinco rutas montañeras a cuevas de Euskal Herria marcan el contenido de Javier Pascual Otalora. Quien planifica salidas de montaña con destino subterráneo encuentra aquí ese itinerario concreto, no ascensiones a cumbres.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 176 páginas reúnen 75 rutas y aguantan el uso en mochila mejor que una impresión suelta. Es una edición de Sua Edizioak en castellano pensada para llevar al monte.",
+      "texto": "Sua Edizioak publica Rutas montañeras a cuevas: 75 (Euskal Herria liburuak) en tapa blanda. Son 176 páginas en castellano, sin alternativa en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 35 ascensiones mas bellas. Pirineo oriental: 158 (El mundo de los Pirineos), centrado en ascensiones, este título de Javier Pascual Otalora se orienta a cuevas de Euskal Herria. Senderismo por la montaña pasiega y aledaños: 50 rutas para disfrutar de nuestro patrimonio natural comparte el formato de rutas, pero cambia el territorio y el destino.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788482169699",
+        "isbn-9791399291803"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34d58f8bffd1e11e",
+  "fuente_hash": "68479b7b48909e99",
   "origen": "meta-web"
 }

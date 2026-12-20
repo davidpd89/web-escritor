@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ray Candelas mezcla misterio y novela histórica en 392 páginas. Quien prefiera un thriller ambientado solo en el presente o una novela histórica sin intriga tendrá que aceptar esa mezcla.",
+      "texto": "Ray Candelas ambienta Hôtel Métropole (Novelas ficción) en un hotel nombrado en francés, con novela histórica y misterio. Son 392 páginas, extensión de novela larga para ese cruce de época y enigma.",
       "evidencias": [
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "392 páginas de misterio y novela histórica de Ray Candelas se avanzan con menos carga en Kindle, sobre todo en tren, esperas o viajes donde el tomo estorba. La tapa dura de RBA Libros deja Hôtel Métropole (Novelas ficción) como ejemplar sólido para conservar, prestar o regalar a quien lee en papel. Al ser una extensión media, la pantalla no es obligada: decide si prima llevarlo encima o guardarlo después.",
+      "texto": "Hôtel Métropole (Novelas ficción), de Ray Candelas, se publica en RBA Libros en tapa dura y en Kindle, con fecha 2026-06-10. La edición impresa suma 392 páginas en castellano. No hay tapa blanda ni audiolibro, por lo que quien no quiera tapa dura tiene Kindle como única alternativa.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
+        "titulo",
         "autores",
-        "formatos_disponibles",
         "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una decepción escandalosa (Novelas ficción), de Lynn Messina, comparte la colección Novelas ficción con Hôtel Métropole (Novelas ficción). El primer caso de Unamuno (Best Seller | Ficción), de Luis García Jambrina, cambia el hotel por un caso ligado a Unamuno.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410981324",
+        "isbn-9788466379847"
       ]
     }
   ],

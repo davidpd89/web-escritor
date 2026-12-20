@@ -1,26 +1,43 @@
 {
   "id": "isbn-9788411947923",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que trabajan o estudian derecho público y privado y necesitan análisis tras la Ley 12/2023, de 24 de mayo, por el derecho a la vivienda. No encaja con quien busca una guía doméstica sencilla sobre alquiler o compra.",
+      "texto": "Ley 12/2023, de 24 de mayo, por el derecho a la vivienda es el objeto de este análisis de derecho público y privado. Juristas que trabajen vivienda encuentran una monografía colectiva de 314 páginas en Colex.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, formato físico para consultar sus 314 páginas y marcar pasajes jurídicos. No hay opción en pantalla entre los formatos citados, así que pesa más el uso de escritorio o biblioteca.",
+      "texto": "314 páginas en tapa blanda tiene el análisis de la Ley 12/2023, de 24 de mayo, por el derecho a la vivienda, publicado por Colex el 2024-12-11. La monografía colectiva se consulta en esa edición impresa en castellano, sin Kindle ni audiolibro entre sus formatos.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho y práctica jurídica en transformación: eficiencia procesal, tecnología y tutela de derechos: COLECCIÓN «ESTUDIOS JURÍDICOS APLICADOS» (monografico) aborda eficiencia procesal y tecnología. Este análisis se estrecha en cambio a la Ley 12/2023, de 24 de mayo, por el derecho a la vivienda.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370119645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b624ffb6c82b1fd0",
+  "fuente_hash": "97a8b6ae27158059",
   "origen": "meta-web"
 }

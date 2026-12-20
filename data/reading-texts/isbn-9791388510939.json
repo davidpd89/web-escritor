@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791388510939",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para especialistas en Derecho, operadores jurídicos y opositores que trabajen sobre potestades administrativas y reparación frente a terceros. No encaja con lectores que busquen narrativa, consulta divulgativa ni áreas distintas del ámbito jurídico.",
+      "texto": "Potestad administrativa de reparación frente a terceros es el problema jurídico que delimita el título. Aina Salom Parets lo estudia en 238 páginas de derecho. El interés está en esa potestad concreta y en su alcance frente a terceros.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda, con 238 páginas editadas por Atelier Libros en castellano. Es una extensión manejable para el estudio de escritorio, el subrayado y el traslado entre despachos o bibliotecas.",
+      "texto": "238 páginas en tapa blanda edita Atelier Libros para Aina Salom Parets. La potestad administrativa de reparación frente a terceros se ofrece en castellano, solo en papel. Kindle y audiolibro no figuran como opciones.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El fraude en la adquisición de empresas. Análisis jurídico-penal de la negociación, due diligence y compraventa. comparte análisis jurídico, centrado en fraude empresarial. La potestad administrativa de reparación frente a terceros trata administración y terceros.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388510533"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "36a8c99e0154e841",
-  "origen": "gemini-web"
+  "fuente_hash": "65ff5fa9cf4c54f4",
+  "origen": "meta-web"
 }

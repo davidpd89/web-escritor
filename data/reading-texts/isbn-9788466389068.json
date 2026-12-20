@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Britney Spears firma La mujer que soy (Best Seller | Ficción) en 280 páginas de biografías y memorias. Quien busque ficción inventada o no siga a Britney Spears tendrá un relato personal.",
+      "texto": "La mujer que soy (Best Seller | Ficción) es una obra de Britney Spears clasificada entre las biografías y memorias. Su contenido se sitúa en el ámbito del relato personal, con 280 páginas para lectores interesados en conocer la trayectoria de Britney Spears desde este género.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "280 páginas en tapa blanda de Penguin Bolsillo caben en un bolso y se leen bien fuera de casa, por tramos. Al ser el único formato disponible para La mujer que soy (Best Seller | Ficción), no hay opción de pantalla ni de cubierta rígida para regalar. La ventaja práctica es el tamaño manejable para llevarlo encima.",
+      "texto": "Penguin Bolsillo presenta La mujer que soy (Best Seller | Ficción) como libro de bolsillo de 280 páginas en castellano. La edición de Britney Spears corresponde a una encuadernación en tapa blanda, que es el formato recogido para esta publicación.",
       "evidencias": [
         "titulo",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "autores",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La mujer que soy (Best Seller | Ficción), de Britney Spears, comparte el terreno autobiográfico con Calla canalla. Memorias (Best Seller | Ficción), de María Jiménez. Ambas obras se vinculan a figuras con una trayectoria artística, pero la primera se presenta como el relato de Britney Spears y la segunda identifica expresamente su carácter de memorias en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466378550"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "94c78fbc2175828d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

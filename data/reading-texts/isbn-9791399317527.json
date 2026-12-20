@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta coloreando y quiere un cuaderno temático de viaje firmado por Volodymyr Samoiliuk. No encaja con quien busque novela o ensayo, porque Lily. Colorea el viaje inesperado es un libro de 96 páginas de ocio y aficiones.",
+      "texto": "Lily protagoniza un viaje inesperado para colorear, según el título de Volodymyr Samoiliuk. Quien busca un libro de colorear con un personaje y un recorrido tiene esa combinación en Sayvi Studio S.l.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura de Sayvi Studio S.l., con 96 páginas que resisten el uso con lápices y rotuladores. Esa rigidez de Lily. Colorea el viaje inesperado mantiene las páginas planas al colorear y sirve para regalo. No hay edición en tapa blanda entre los formatos disponibles.",
+      "texto": "Lily. Colorea el viaje inesperado, de Volodymyr Samoiliuk, tiene 96 páginas en tapa dura de Sayvi Studio S.l. Para colorear el viaje de Lily está ese álbum impreso en castellano, fechado el 2026-10-31, como único formato ofrecido.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "edicion"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Magia oscura. Colorea: Fantasía gótica: 7 (COSY) también es para colorear, con fantasía gótica. Lily. Colorea el viaje inesperado cambia ese ambiente por el viaje inesperado de Lily.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387690656"
       ]
     }
   ],

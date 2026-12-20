@@ -1,28 +1,42 @@
 {
   "id": "isbn-9791388250910",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Comentarios a la Ley de arrendamientos urbanos, de Cristina Argelich Comelles, encaja con quien necesite interpretar y aplicar la Ley de arrendamientos urbanos en su trabajo o estudio. No encaja con quien busque una guía divulgativa para alquilar una vivienda sin entrar en el texto legal.",
+      "texto": "Arrendamientos urbanos concentra la consulta de quien necesita comentarios a esa ley, no un manual general de vivienda. Cristina Argelich Comelles firma Comentarios a la Ley de arrendamientos urbanos, clasificado en Derecho y con 484 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 484 páginas dan cabida a un comentario extenso y ordenado de la ley. El volumen se maneja mejor como obra de consulta en el despacho o en la biblioteca que como lectura ligera de bolsillo.",
+      "texto": "484 páginas hacen de este comentario de Atelier Libros un volumen extenso en tapa blanda, fechado el 2026-09-18. No consta Kindle ni audiolibro, así que la consulta recogida es la impresa en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ley de arrendamientos urbanos y legislación complementaria: Contiene concordancias, legislación complementaria e índice analítico (texto legal basico) ofrece el texto legal con concordancias e índice analítico. Comentarios a la Ley de arrendamientos urbanos se presenta como comentarios, no como recopilación normativa.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370115609"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9beda21cf36ef1d2",
+  "fuente_hash": "1183ffbd0c272390",
   "origen": "meta-web"
 }

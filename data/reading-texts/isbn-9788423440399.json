@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de historia y ensayo interesados en la crónica de una pandemia y en gestionar lo imposible, como plantea Juan Abarca Cidón. Sus 208 páginas dan una visión contenida, no un tratado extenso. No es para quien busque una novela o un manual médico.",
+      "texto": "Una crónica sobre la gestión durante una pandemia vertebra Cuando todo se tambalea: Gestionar lo imposible: crónica de una pandemia, escrito por Juan Abarca Cidón. En 208 páginas, el libro trata un episodio de historia reciente desde el prisma de la ciencia y el ensayo.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 208 páginas cómodas para leer y anotar en papel la crónica de Juan Abarca Cidón. Kindle permite llevar Cuando todo se tambalea: Gestionar lo imposible: crónica de una pandemia en el móvil y retomarla en trayectos. Si se quieren marcar fechas y decisiones, el papel resulta más práctico.",
+      "texto": "Deusto edita Cuando todo se tambalea: Gestionar lo imposible: crónica de una pandemia en tapa blanda con 208 páginas en castellano, además de ofrecer una edición Kindle. Ambos formatos recogen el texto publicado el 2026-09-23 en el sello Deusto.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro del catálogo puede cotejarse con Cultura española en democracia: Una crónica breve de 50 años (1975-2024) (Referentes), de Sergio Vila-Sanjuán, y con El hechizo del frío: Una historia de la humanidad y el hielo: 174 (El Ojo del Tiempo), de Max Leonard. Mientras el texto de Juan Abarca Cidón se concentra en la gestión de una pandemia concreta, la crónica de Sergio Vila-Sanjuán abarca cincuenta años de cultura española y el libro de Max Leonard recorre la relación histórica entre la humanidad y el hielo.",
+      "evidencias": [
         "autores",
-        "titulo"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423366156",
+        "isbn-9791388032547"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b55792e55bfde420",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

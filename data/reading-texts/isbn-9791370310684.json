@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja mejor con quien busca fantasía y romance en una extensión media de 328 páginas. Quien prefiera relatos realistas o lecturas centradas en el ensayo encontrará menos afinidad con Pociones y prejuicios (Lit - New Adult).",
+      "texto": "La combinación de fantasía y romance define Pociones y prejuicios (Lit - New Adult), de Tee Harlowe. Su clasificación como romantasy y su pertenencia a Lit - New Adult sitúan la obra en una ficción que relaciona elementos mágicos, anunciados mediante las pociones, con una dimensión sentimental.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es la única opción disponible para Pociones y prejuicios (Lit - New Adult), con 328 páginas publicadas por RBA Libros. Ofrece un lomo resistente para consulta repetida o regalo, sin alternativa digital ni audio en esta ficha.",
+      "texto": "Pociones y prejuicios (Lit - New Adult) se publica en tapa dura y tiene 328 páginas. RBA Libros edita esta obra de Tee Harlowe en castellano el 16 de septiembre de 2026, con el ISBN 9791370310684.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alas de ónix (Empíreo 3) Edición coleccionista enriquecida y limitada, de Rebecca Yarros, comparte con Pociones y prejuicios (Lit - New Adult) su vinculación con la fantasía romántica. El título de Rebecca Yarros identifica una entrega numerada de Empíreo y una edición coleccionista, mientras que Tee Harlowe presenta una obra de Lit - New Adult cuyo título relaciona pociones y prejuicios.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408310129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1ce88653f5f242e2",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

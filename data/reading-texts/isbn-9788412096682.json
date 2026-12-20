@@ -4,19 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos que se mueven entre la narrativa contemporánea y el cómic, con una extensión de 252 páginas. Quien busque un álbum infantil breve o una novela histórica quedará fuera de esta propuesta.",
+      "texto": "Runners, de Samuel Molina Sadornil, se incluye en cómic y novela gráfica y también en narrativa contemporánea. Son 252 páginas en castellano. Editorial Soldesol lo publicó el 2024-11-18.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa blanda, con 252 páginas, publicado por Editorial Soldesol. Con ese grosor, la cubierta flexible facilita leerlo en distintos lugares y guardarlo en una mochila sin el volumen añadido de una tapa dura. No aparece Kindle para leerlo en pantalla ni una edición rígida pensada para conservarlo como álbum de colección.",
+      "texto": "252 páginas en tapa blanda reúne Runners, de Samuel Molina Sadornil, en Editorial Soldesol. La edición en castellano tiene fecha 2024-11-18 y se incluye en cómic y novela gráfica y en narrativa contemporánea. No hay Kindle ni audiolibro entre los formatos disponibles, por lo que ese impreso es la única vía citada.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Consumida comparte el terreno del cómic y la novela gráfica con Runners. La autoría cambia, Alison Bechdel frente a Samuel Molina Sadornil, y también el título que anuncia el tema.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419940865"
       ]
     }
   ],

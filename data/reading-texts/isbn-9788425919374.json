@@ -4,47 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuada para lectores que buscan una biografía extensa vinculada a la política y a la historia española. No encaja con quien prefiera textos breves o relatos ajenos al seguimiento detallado de trayectorias institucionales.",
-      "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Examina la figura de Alfonso Osorio en el marco de una transición política, combinando biografía y análisis institucional. El enfoque corre a cargo de Adrián Magaldi Fernández bajo el sello del Centro de Estudios Politicos y Constitucionales.",
+      "texto": "Historiadores y lectores de la transición española siguen aquí a Alfonso Osorio a través de Adrián Magaldi Fernández. Centro de Estudios Politicos y Constitucionales publicó la biografía el 2022-06-06, con 564 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "categorias"
+        "fecha_publicacion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Alfonso Osorio permite examinar la transición desde una biografía política concreta. Política y Sociedad en la Historia de España acoge el estudio de Adrián Magaldi Fernández, centrado en perder poder según anuncia El arte de perder.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 564 páginas privilegian la portabilidad frente al volumen de una obra de consulta de gran formato. Conviene para lectura pausada de mesa o escritorio, con el desgaste propio de un lomo flexible.",
+      "texto": "564 páginas en tapa blanda publica Centro de Estudios Politicos y Constitucionales, ISBN 9788425919374. Fechada el 2022-06-06, esa presentación en castellano es la única registrada, sin Kindle ni tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con La ley para la reforma política (Astrolabio Historia), de Adrián Magaldi Fernández por compartir autoría y marco histórico-político. Difiere en el eje narrativo: mientras ese volumen se concentra en una norma, El arte de perder: Alfonso Osorio, una biografía en transición (Política y Sociedad en la Historia de España) vertebra el recorrido a través de una biografía.",
+      "texto": "Adolfo Suárez: La opción más difícil (Biografías) sigue a Adolfo Suárez como protagonista de la transición. El arte de perder se diferencia por biografiar a Alfonso Osorio con Adrián Magaldi Fernández, dentro de Política y Sociedad en la Historia de España.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788431340407"
+        "isbn-9788430628537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2015d4a92423055",
-  "origen": "gemini-web"
+  "fuente_hash": "622eca0b357c7883",
+  "origen": "meta-web"
 }

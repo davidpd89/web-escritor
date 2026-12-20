@@ -1,31 +1,42 @@
 {
   "id": "isbn-9788854062269",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corea del Sur: National Geographic Traveler de Lucia Grilli encaja con quien prepara un viaje y quiere guía en castellano de 384 páginas. No encaja con quien busca novela o relato de ficción, porque es título incluido en viajes y pensado como referencia de destino.",
+      "texto": "Corea del Sur centra la guía de Lucia Grilli en National Geographic Traveler. 384 páginas dedican el volumen a ese país como destino de viaje.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda dentro de National Geographic Guias. Con 384 páginas, la tapa blanda facilita llevarlo en maleta, abrirlo sobre mapa y consultarlo por capítulos durante el recorrido.",
+      "texto": "National Geographic Guias publica Corea del Sur: National Geographic Traveler en Tapa blanda. 384 páginas forman la única edición recogida en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Perú - Guía National National Geographic Traveler repite National Geographic Traveler frente a Corea del Sur: National Geographic Traveler. Lucia Grilli firma Corea del Sur y Rob Rachowiecki firma Perú.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "editorial"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788854062252"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3116a0c7c9762240",
+  "fuente_hash": "2ca99005f54129fb",
   "origen": "meta-web"
 }

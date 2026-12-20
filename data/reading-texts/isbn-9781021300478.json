@@ -4,21 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de teatro que buscan una comedia en dos actos inspirada en una rima de Bécquer. No encaja con quien espera una novela o un poemario, porque la obra está escrita como pieza teatral.",
+      "texto": "Bécquer inspira esta comedia en dos actos de Serafín Alvarez Quintero y Joaquín Alvarez Quintero. Quien lee teatro breve con punto de partida poético tiene en La rima eterna: Comedia en dos actos, inspirada en una rima de Bécquer una pieza delimitada por esos dos actos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la Tapa blanda de Legare Street Press, con 158 páginas para una comedia en dos actos. Ese grosor permite llevarla a un ensayo, marcar entradas y salidas y releer una escena sin cargar un volumen pesado. Para leerla en casa también funciona como ejemplar de consulta rápida junto a otras obras de teatro.",
+      "texto": "158 páginas reúne Legare Street Press para La rima eterna: Comedia en dos actos, inspirada en una rima de Bécquer. El único formato disponible es tapa blanda, en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
         "titulo",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comedia En Prosa, La Posadera Y El Enemigo De Las Mugeres: En Tres Actos... también es comedia teatral, aunque suma tres actos y se anuncia en prosa. La rima eterna: Comedia en dos actos, inspirada en una rima de Bécquer se distingue por partir de una rima de Bécquer.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021290540"
       ]
     }
   ],

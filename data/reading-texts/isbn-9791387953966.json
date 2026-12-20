@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores que siguen a Fred Van Lente y Erik Tamayo dentro del cómic y novela gráfica con ciencia ficción y aventuras. No es para quien busque novela sin viñetas, porque el título lo identifica como el n.º 2 de una serie en viñetas.",
+      "texto": "Fred Van Lente y Erik Tamayo firman Valiant Beyond: Los Nuevos Harbinger vol. 2, identificado en el título como vol. 2 y clasificado en Juvenil, Aventuras, Ciencia ficción y Cómic y novela gráfica. Sus 80 páginas y esa numeración lo sitúan como entrega breve de serie para público juvenil.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Valiant Beyond: Los Nuevos Harbinger vol. 2 solo está en tapa blanda. Con 80 páginas en castellano, de Fred Van Lente y Erik Tamayo, es una entrega corta que se lee en una sentada y ocupa poco junto a otros títulos de Moztros Producciones.",
+      "texto": "Moztros Producciones publica Valiant Beyond: Los Nuevos Harbinger vol. 2 en tapa blanda de 80 páginas, con fecha 2026-12-10. Es el único formato disponible en castellano para esta entrega de Fred Van Lente y Erik Tamayo.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "autores",
-        "editorial"
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Copra: Libro 2 comparte la condición de segundo volumen en el título, pero cambia Harbinger por Copra. Teenage Mutant Ninja Turtles vol. 3 se identifica como vol. 3 y pone a las Teenage Mutant Ninja Turtles en el centro, frente a Los Nuevos Harbinger.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387953867",
+        "isbn-9791388484049",
+        "isbn-9791388484384",
+        "isbn-9791388484162"
       ]
     }
   ],

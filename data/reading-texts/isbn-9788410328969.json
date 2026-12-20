@@ -1,30 +1,53 @@
 {
   "id": "isbn-9788410328969",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hablar de paz con los kurdos y entender la nueva política internacional es el eje de Vicenç Fisas Armengol. Sus 238 páginas no encajan con quien evite la actualidad internacional o busque ficción.",
+      "texto": "Vicenç Fisas Armengol orienta este ensayo hacia lectores que buscan claves sobre la política internacional vinculada a los kurdos. Sus 238 páginas en Icaria Editorial encajan con quienes siguen conflictos contemporáneos y procesos de paz.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Poder y política estructuran el planteamiento de este volumen, integrado en la colección 189 (Más Madera). El texto examina la cuestión kurda desde la óptica de la política internacional y las vías de paz.",
+      "evidencias": [
+        "categorias",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hablando de paz con los kurdos, de Vicenç Fisas Armengol, suma 238 páginas en Tapa blanda de Icaria Editorial, formato útil para subrayar claves de política internacional y releerlas cuando salga una noticia relacionada. No hay formato digital entre los disponibles, así que la consulta rápida en móvil queda fuera y el trabajo se hace sobre el papel.",
+      "texto": "Icaria Editorial distribuye esta obra en tapa blanda con 238 páginas en castellano. El registro corresponde a la edición de 12 de febrero de 2026, identificada con el ISBN 9788410328969.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vicenç Fisas i Armengol reaparece en La violencia colectiva como ideología: Tecnofascismo, autocracia y violencia estructural: 565 (Antrazyt), centrada en dinámicas de violencia estructural, en contraste con Las claves de la guerra: Armamento y conceptos para entender los conflictos modernos (Ensayo), de Juanjo Fernández. Mientras el libro de Juanjo Fernández se detiene en el armamento y los conceptos bélicos, Hablando de paz con los kurdos: Claves para entender la nueva política internacional: 189 (Más Madera) prioriza la negociación y el tablero diplomático.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387991524",
+        "isbn-9791388182358"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "13ca85dc6d0cbe10",
-  "origen": "meta-web"
+  "fuente_hash": "8f5978c9d0382e3c",
+  "origen": "gemini-web"
 }

@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El año de las flores (Novela), de Violeta Julbe, encaja con lectores adultos que buscan narrativa contemporánea. No encaja con quien busque un manual práctico, porque la editorial lo incluye en narrativa contemporánea.",
+      "texto": "El año de las flores (Novela) pertenece a la narrativa contemporánea y utiliza un periodo anual y las flores como referencias de su título. Violeta Julbe firma una novela cuya identidad temática se presenta mediante esa combinación de tiempo y naturaleza, dentro de la ficción contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El año de las flores (Novela), de Violeta Julbe, ofrece tapa blanda y Kindle. La tapa blanda, con 304 páginas, se presta a la lectura seguida en casa o fuera y a conservar el ejemplar en la estantería. El Kindle lo lleva entero en el móvil para leer en desplazamientos sin cargar el libro en papel.",
+      "texto": "El año de las flores (Novela) puede elegirse en tapa blanda o Kindle. La edición impresa de Roca Editorial tiene 304 páginas en castellano y está fechada el 18 de junio de 2026. Kindle ofrece la alternativa digital de esta obra de Violeta Julbe.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La puta Margarita y otras flores de mi pueblo comparte con El año de las flores (Novela) el uso de las flores como referencia del título dentro de la narrativa. Cristina Armunia Berges introduce un pueblo y una figura llamada Margarita, mientras Violeta Julbe relaciona las flores con el transcurso de un año. La primera concreta un entorno local y la segunda destaca un periodo temporal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399121506"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "78de27341460677f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

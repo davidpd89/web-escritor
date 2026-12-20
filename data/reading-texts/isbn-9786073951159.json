@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en la ficción romántica de ambientación contemporánea. Sus 465 páginas responden mejor a quien busca una novela extensa que a quien prefiere relatos breves o lecturas centradas exclusivamente en la acción.",
+      "texto": "Juvenil con cruce de romance y diseño gráfico, Poster Boy: Somos Entretenimiento / Poster Boy: We Are Entertainment llega de la mano de Jay Sandoval. Su publicación está prevista para el 26 de enero de 2027 en Editorial Planeta. Quien busque una historia centrada en el vínculo amoroso con presencia de códigos visuales encontrará aquí su terreno.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer en papel una novela de 465 páginas. Frente a un libro breve, su extensión invita a distribuir la lectura en distintas sesiones y utilizar un marcapáginas para retomarla.",
+      "texto": "Cuatrocientas sesenta y cinco páginas reúne la edición de Editorial Planeta en castellano, encuadernada en tapa blanda. El catálogo registra únicamente esta presentación física bajo el ISBN 9786073951159.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Entre líneas (Romántica), de Mai M. Moreno: Entre líneas (Romántica), de Mai M., la propuesta de Jay Sandoval comparte el foco sentimental juvenil pero incorpora el cruce con la estética visual. Con Mi primer amor (Love Army 1) (Wattpad), de Elsa M.R.: Mi primer amor (Love Army 1) (Wattpad), de Elsa M.R.. se acerca en el registro amoroso para lectores jóvenes, aunque el catálogo la vincula al origen seriado en Wattpad.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419831590",
+        "isbn-9788417671471"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "763ff1af308c5eb7",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

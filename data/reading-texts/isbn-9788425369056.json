@@ -1,28 +1,46 @@
 {
   "id": "isbn-9788425369056",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca acercarse al mundo artístico sin partir de una novela ni de un manual técnico. Kate Bryan plantea ese acercamiento en 304 páginas; quien prefiera ficción o una historia cerrada encontrará otro tipo de lectura.",
+      "texto": "Kate Bryan propone un acercamiento al mundo artístico pensado, según el subtítulo, para que todos podamos disfrutarlo. Quien busque entender el arte sin partir de un manual académico tiene ahí la promesa explícita del título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El caprichoso mundo artístico es la expresión que usa el subtítulo para plantear el tema. El enfoque es de acercamiento y disfrute, formulado en El arte de entender el arte.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, formato manejable para leer en casa o llevarlo en una bolsa. Sus 304 páginas hacen que la edición en papel sea la opción para subrayar y volver a consultarla.",
+      "texto": "304 páginas edita Grijalbo en tapa blanda. No constan otros formatos disponibles para El arte de entender el arte.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo entender el arte contemporáneo (ENSAYO Y BIOGRAFIAS) acota su pregunta al arte contemporáneo. El arte de entender el arte: Un acercamiento al caprichoso mundo artístico para que todos podamos disfrutarlo (Ocio, entretenimiento y viajes) plantea un acercamiento más general al mundo artístico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412562002"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "742a6e176496815e",
+  "fuente_hash": "c96e6c3374c92971",
   "origen": "meta-web"
 }

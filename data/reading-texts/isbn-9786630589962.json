@@ -1,29 +1,42 @@
 {
   "id": "isbn-9786630589962",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales sanitarios, estudiantes y adultos interesados en la relación entre los entornos naturales y la salud infantil. Su objeto de estudio son los menores con patologías crónicas, por lo que responde a un interés sanitario específico y no a la búsqueda de actividades infantiles de ocio.",
+      "texto": "Niños con patología crónica y exposición a la naturaleza definen el tema de Maria José Hernández Vera, Tamara Esparza Pérez e Irene Saura Pérez. Son 68 páginas de Editorial Academica Espanola.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 68 páginas en castellano. Su extensión reducida facilita una lectura de estudio concentrada y permite conservar el ejemplar como material de consulta sobre naturaleza y salud infantil, con anotaciones al margen.",
+      "texto": "68 páginas en tapa blanda es la edición de Editorial Academica Espanola para Exposición a la Naturaleza En Niños Con Patología Crónica. No figura Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aturdimiento miocárdico neurogénico: Revisión de la evidencia actual en Pediatría comparte autoras con Exposición a la Naturaleza En Niños Con Patología Crónica, pero se centra en aturdimiento miocárdico. Neumología y patología respiratoria pediátrica: Oposición al Servicio Murciano de Salud · Pediatría hospitalaria (Temas 33 a 41) es material de oposición.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786630527643",
+        "isbn-9786630514155"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "539da14b034026aa",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e9f6531d0929d43d",
+  "origen": "meta-web"
 }

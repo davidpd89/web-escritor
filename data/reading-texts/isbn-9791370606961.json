@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de ciencia ficción que aceptan una novela larga, de 448 páginas. Quien prefiera lecturas breves o historias infantiles encontrará aquí una extensión y un género distintos.",
+      "texto": "Novela extensa de ciencia ficción en castellano, Kronicas de un pueblo de Francisco Javier García Elizalde suma 448 páginas. Encaja con lectores dispuestos a sostener un relato largo centrado en la vida de un pueblo.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kronicas de un pueblo se puede leer en tapa blanda o en Kindle, y la diferencia pesa por sus 448 páginas de ciencia ficción. En papel se tiene el volumen completo para leer en casa y seguir el avance a simple vista; en Kindle esa extensión se lleva en el móvil o en el lector sin cargar el libro físico. Para leer en desplazamientos largos, el formato digital evita el bulto de una novela extensa.",
+      "texto": "Tapa blanda y Kindle son las dos vías de acceso a Kronicas de un pueblo, ambas con 448 páginas en la edición del 28 de octubre de 2026. Grupo Editorial Círculo Rojo respalda el impreso en papel y el formato electrónico para esta obra.",
       "evidencias": [
         "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Camino de Espejos, de Juan José Fernández-Santiago: Camino de Espejos, de Juan José Fernández-Santiago., Kronicas de un pueblo sitúa su argumento en el ámbito local de un pueblo bajo el paraguas de la ciencia ficción. Con Beïllum: La historia de los Príncipes, de Ricardo Domingo Nacher: Beïllum: La historia de los Príncipes, de Ricardo Domingo Nacher. comparte el peso de la construcción de mundo, pero cambia el enfoque hacia la crónica de un núcleo poblacional.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370603519",
+        "isbn-9791370609481"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e86b304dedf2a2a4",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

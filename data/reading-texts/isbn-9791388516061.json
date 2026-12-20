@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia local y el patrimonio de Cáceres, especialmente con quienes disfrutan conociendo el pasado de los lugares que visitan. Su orientación histórica responde a un interés distinto del de quienes buscan exclusivamente información turística práctica.",
+      "texto": "Troy Nahumko sitúa Huellas que permanecen: Voces y piedras de Cáceres en Cáceres, con voces y piedras como subtítulo. Cuatro Hojas lo publica dentro de historia en 416 páginas, un volumen extenso sobre ese lugar.",
       "evidencias": [
+        "autores",
         "titulo",
+        "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 416 páginas de la edición en tapa blanda permiten abordar la lectura en varias sesiones o consultar el volumen antes y después de visitar Cáceres. El formato físico también permite señalar pasajes de interés y conservar el ejemplar en una colección dedicada a la historia local.",
+      "texto": "Cuatro Hojas edita Huellas que permanecen: Voces y piedras de Cáceres en tapa blanda, con 416 páginas en castellano y fecha 2026-11-09. No consta Kindle ni audiolibro para este volumen.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "editorial",
         "titulo",
-        "categorias"
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Visitas monásticas: Un viaje apasionante por los monasterios de nuestro país se organiza en torno a monasterios. Huellas que permanecen: Voces y piedras de Cáceres acota en cambio su foco a Cáceres, con voces y piedras en el subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419197597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "972783fde8263d18",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,14 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que siguen a Morante y quieren repasar su temporada 2025. Quien no tenga interés en esa figura ni en esa temporada encontrará un libro muy centrado en un solo año.",
+      "texto": "Diego Sánchez de la Cruz y Javier Romero Jordano siguen a Morante en su temporada 2025. Quien busca ese año concreto, del calvario a la gloria según el título, no una biografía completa.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Recoge el paso del calvario a la gloria en la temporada 2025 de Morante, presentada como trágica, épica e histórica. Lo firman Diego Sánchez de la Cruz y Javier Romero Jordano como testamento de esa temporada.",
+      "texto": "Morante ocupa el centro, pero el recorte es su temporada 2025, presentada como trágica, épica e histórica. Diego Sánchez de la Cruz y Javier Romero Jordano ordenan ese año como paso del calvario a la gloria, a modo de testamento de la temporada.",
       "evidencias": [
         "titulo",
         "autores"
@@ -19,18 +20,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Jarana Editores protege mejor las 134 páginas dedicadas a la temporada 2025 de Morante, por lo que encaja si se quiere guardar el ejemplar o regalarlo a quien siguió esa temporada. El Kindle, en cambio, permite leer el texto de Diego Sánchez de la Cruz y Javier Romero Jordano en el móvil o en un lector sin llevar el libro encima.",
+      "texto": "Jarana Editores publica tapa dura de 134 páginas y versión Kindle. Son 134 páginas en impreso frente a la opción digital.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una vida con el Betis (SIN COLECCION) recorre una vida ligada a un club, mientras Morante, del calvario a la gloria se limita a la temporada 2025. Ambos parten de una figura seguida de cerca, con alcance temporal distinto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418720512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "30531a7150575b88",
+  "fuente_hash": "de479122d76d1f33",
   "origen": "meta-web"
 }

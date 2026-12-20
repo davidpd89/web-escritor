@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Tupak Ernesto Obando Rivera y busca un texto corto de desarrollo personal vinculado a economía. No encaja con quien espera una novela o un manual extenso, porque son 52 páginas centradas en esa temática.",
+      "texto": "Hypernatural, más allá de los sentidos - Volumen 1, de Tupak Ernesto Obando Rivera, plantea un tema relacionado con los límites de la percepción y el desarrollo personal. Su clasificación también lo vincula con economía y empresa, por lo que interesa a lectores que exploran estas materias desde una perspectiva de crecimiento personal. El título lo identifica como el volumen 1.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda en Editorial Academica Espanola, con 52 páginas. Ese formato permite subrayar y llevarlo en la mochila sin depender de batería.",
+      "texto": "Hypernatural, más allá de los sentidos - Volumen 1 tiene 52 páginas en tapa blanda. Editorial Academica Espanola publica esta edición en castellano, fechada el 31 de agosto de 2026. El volumen de Tupak Ernesto Obando Rivera lleva el ISBN 9786630411409.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "fecha_publicacion",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprendiendo de los mejores 5: Tu desarrollo personal es tu destino, de Francisco Alcaide Hernández, comparte con Hypernatural, más allá de los sentidos - Volumen 1 su vinculación con el desarrollo personal. El primero relaciona ese desarrollo con el destino individual, mientras que el segundo plantea una exploración de aquello que queda más allá de los sentidos.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413444819"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8c461dc1bf88f868",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

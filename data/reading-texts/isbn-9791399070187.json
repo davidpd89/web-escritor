@@ -4,25 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que prefieren una novela de 176 páginas de Liliana Muñoz. Quien busque una historia infantil, un ensayo o una obra de gran extensión encontrará una propuesta distinta en Los umbrales.",
+      "texto": "Los umbrales, de Liliana Muñoz, pertenece a la narrativa contemporánea para adultos y presenta los umbrales como referencia central de su título. Su clasificación editorial también lo vincula con la historia, dentro de una obra publicada por Editorial Tránsito.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 176 páginas forman un volumen manejable para leer en casa o transportar. En Kindle se lleva en el móvil o en un lector electrónico y permite ajustar el tamaño de letra durante la lectura.",
+      "texto": "Los umbrales se ofrece en tapa blanda y Kindle. La edición impresa de Editorial Tránsito reúne 176 páginas en castellano, mientras Kindle figura como alternativa digital del libro de Liliana Muñoz.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "45ca4bd924123a3c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

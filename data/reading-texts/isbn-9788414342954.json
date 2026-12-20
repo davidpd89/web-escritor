@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en la antigua Grecia y en relatos vinculados a la historia. Quien busque un manual extenso o una lectura para adultos encontrará aquí un libro breve, de 80 páginas, firmado por Ana Alonso.",
+      "texto": "La antigua Grecia es el tema de Historias enredadas en la antigua Grecia (OCIO Y CONOCIMIENTOS - Historias enredadas), de Ana Alonso. El libro pertenece al ámbito infantil y combina historia con la presentación de relatos sobre ese periodo. Su colección, Ocio y conocimientos, sitúa la propuesta entre la lectura recreativa y el aprendizaje histórico.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 80 páginas forman un volumen manejable para leer en casa o llevar en la mochila. En Kindle, el texto se puede abrir en una tableta o en un lector electrónico sin cargar con el ejemplar impreso.",
+      "texto": "Las 80 páginas de Historias enredadas en la antigua Grecia (OCIO Y CONOCIMIENTOS - Historias enredadas) corresponden a la edición en tapa blanda de Anaya Infantil y Juvenil. El título también se ofrece en Kindle. La edición impresa está publicada en castellano y lleva el ISBN 9788414342954.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La historia de España en 25 historias (No ficción ilustrados), de Javier Alonso López, comparte con Historias enredadas en la antigua Grecia (OCIO Y CONOCIMIENTOS - Historias enredadas) la presentación de contenidos históricos mediante historias. La diferencia está en el ámbito geográfico: Javier Alonso López se centra en España, mientras que Ana Alonso dedica su libro a la antigua Grecia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788490432938"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7b59915a6ab10742",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,40 +1,50 @@
 {
   "id": "isbn-9788408312352",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara una estancia en Argelia y quiere rutas detalladas, mapas y consejos de expertos en un solo volumen. Quien busque una novela ambientada en ese país no encontrará aquí una trama, sino una guía de 336 páginas.",
+      "texto": "Argelia es el destino que cubre esta guía de Lonely Planet, dirigida a quienes necesitan planificar itinerarios por el país. Anthony Ham, Virginia Maxwell y Jenny Walker reúnen mapas, rutas detalladas y consejos de expertos para identificar lugares de interés y organizar las visitas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las rutas por Argelia constituyen el eje práctico de Argelia 1: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet). La guía combina cartografía, propuestas de experiencias y orientaciones de especialistas, con una organización centrada en el territorio nacional y sus recorridos.",
+      "evidencias": [
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, pensada para llevarla durante el viaje y abrirla para consultar mapas y rutas. Con 336 páginas, conviene valorar el espacio en la mochila frente a dejarla como consulta previa en casa.",
+      "texto": "Las 336 páginas de Argelia 1: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) se presentan en tapa blanda. Geoplaneta publica esta guía en castellano, con mapas y rutas anunciados en el título, en un volumen identificado con el ISBN 9788408312352.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Australia 5: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) comparte estructura de guía de país y parte de la autoría, con Anthony Ham y Virginia Maxwell. Cambia el destino, Australia frente a Argelia, así que la elección depende del viaje que se prepare.",
+      "texto": "Tanzania 6: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) comparte con Argelia 1: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) la estructura de guía nacional basada en itinerarios, mapas y recomendaciones. Anthony Ham participa en ambas obras, pero cada una organiza su contenido alrededor de un país distinto: Tanzania o Argelia.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408218746"
+        "isbn-9788408280910"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "128839ab8ef5280d",
-  "origen": "meta-web"
+  "fuente_hash": "9e037cc90837b06b",
+  "origen": "copilot-web"
 }

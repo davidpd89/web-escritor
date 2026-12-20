@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diálogos sobre educación y problemáticas sociales se dirige a lectores adultos interesados en reflexionar sobre la educación y su relación con los problemas sociales. Alma Liliana Albino Jaramillo firma un ensayo de 176 páginas. Por su orientación temática, se aleja de la ficción narrativa y de los libros centrados exclusivamente en actividades educativas prácticas.",
+      "texto": "Alma Liliana Albino Jaramillo plantea Diálogos sobre educación y problemáticas sociales como conversación sobre esos dos ejes en 176 páginas. Quien sigue debates educativos vinculados a problemas sociales, más que manuales de aula, tiene aquí ese enfoque dialogado. Lo publica Liberlibro.com A.c. en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Diálogos sobre educación y problemáticas sociales está disponible en tapa blanda, con 176 páginas en castellano. El formato físico permite consultar el texto y volver a determinados pasajes durante su lectura. La edición corresponde a Liberlibro.com A.c.",
+      "texto": "176 páginas en tapa blanda de Liberlibro.com A.c. forman la edición en castellano. Solo hay ese formato disponible.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Detrás del pupitre: Radiografía de la violencia en educación y decálogo para erradicarla, de Sr. Eduardo Zaldívar Robles, acota la violencia en educación. Diálogos sobre educación y problemáticas sociales, de Alma Liliana Albino Jaramillo, abre el foco a problemáticas sociales en plural.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409964826"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a0743f00380822c3",
-  "origen": "copilot-web"
+  "fuente_hash": "fd489c4aff6e2679",
+  "origen": "meta-web"
 }

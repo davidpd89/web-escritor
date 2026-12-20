@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788409928415",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen poder y política en libro extenso. Un gobierno perfecto, de Feliciano Morales Martín, consta de 452 páginas y se edita en tapa blanda. No encaja con quien busca poesía o títulos de arte y diseño.",
+      "texto": "Feliciano Morales Martín titula su propuesta Un gobierno perfecto. 452 páginas dan extensión a un planteamiento sobre gobierno dentro de poder y política.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda entre los formatos disponibles, con 452 páginas. Esa extensión pide marcapáginas y lectura en mesa, no en una sola sentada. No hay edición en tapa dura ni en Kindle recogida para este título.",
+      "texto": "Plazabierta.com publica Un gobierno perfecto en Tapa blanda. 452 páginas forman la única edición recogida en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gobernanza y Gestión Pública en Panamá: Reformas y Desafíos institucionales comparte el terreno del gobierno con Un gobierno perfecto. Feliciano Morales Martín formula un gobierno perfecto y Argelia Zambrano Barletta encabeza un trabajo sobre Panamá.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789962285021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0815927002c96769",
+  "fuente_hash": "7f1750fbbfa484e2",
   "origen": "meta-web"
 }

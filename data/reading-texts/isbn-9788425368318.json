@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "encaja con lectores adultos de novela histórica que aceptan una lectura larga de Alejandra Beigbedere, con 480 páginas. también puede interesar a quien sigue la narrativa contemporánea con fondo histórico y relación con el arte. no encaja con quien busca un libro breve, una historia ambientada solo en el presente o una lectura juvenil.",
+      "texto": "Alejandra Beigbedere publica Una pluma en el aire como novela histórica, también ubicada en narrativa contemporánea y arte y diseño. Ese cruce con arte y diseño la distingue dentro de la novela histórica.",
       "evidencias": [
         "autores",
-        "numero_paginas",
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "solo consta en tapa dura, en la edición de Grijalbo, con 480 páginas. la cubierta rígida protege mejor un volumen extenso si se va a conservar, releer o regalar. a cambio, es la opción menos cómoda para llevar a diario, porque no consta una edición en tapa blanda ni en formato digital entre los formatos disponibles.",
+      "texto": "Una pluma en el aire, de Alejandra Beigbedere, se publica en Grijalbo solo en tapa dura. El volumen alcanza 480 páginas y salió el 2024-10-17. No consta tapa blanda entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lienzo de sangre: Las doce llaves, 3 (Novela), de María Villamayor, se identifica como entrega numerada de Las doce llaves. Una pluma en el aire, de Alejandra Beigbedere, se presenta sin esa numeración de serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408306108"
       ]
     }
   ],

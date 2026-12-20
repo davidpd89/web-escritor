@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788420013527",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carbono en la agricultura tecnologia economia y mercados, de Luis Lopez Bellido, encaja con quien trabaja o estudia agricultura, economía y mercados y busca un texto centrado en el carbono. No encaja con quien busque ficción o divulgación general, porque la editorial lo incluye en economía.",
+      "texto": "El carbono aplicado a la agricultura es el campo de estudio de Carbono en la agricultura tecnologia economia y mercados, de Luis Lopez Bellido. Su enfoque reúne tecnología agrícola, economía y funcionamiento de los mercados, por lo que se orienta a lectores interesados en la dimensión técnica y comercial de la actividad agraria.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, así que la elección es ese formato. Sus 216 páginas permiten consultarlo y transportarlo con facilidad, tanto para el estudio como para la consulta en el trabajo.",
+      "texto": "Las 216 páginas de Carbono en la agricultura tecnologia economia y mercados se presentan en tapa blanda. Acribia Editorial publica esta edición de Luis Lopez Bellido en castellano, identificada con el ISBN 9788420013527. Es el formato recogido para este volumen sobre tecnología, economía y mercados agrícolas.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Migración y agricultura en el sistema-mundo (Estudios de economía y sociología) comparte con Carbono en la agricultura tecnologia economia y mercados el estudio de la agricultura desde una perspectiva económica. La primera obra relaciona la actividad agraria con los movimientos migratorios y el sistema-mundo; Luis Lopez Bellido centra su libro en el carbono, la tecnología y los mercados.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370382568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03ef2596f08a4bcc",
-  "origen": "meta-web"
+  "fuente_hash": "607c88d70078ae68",
+  "origen": "copilot-web"
 }

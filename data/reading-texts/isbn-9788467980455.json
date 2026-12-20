@@ -4,40 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para lectores habituales de cómic y novela gráfica que sigan entregas seriadas, y menos indicado para quien prefiera prosa sin viñetas o un tomo autoconclusivo. Rompiendo el hielo 13, de Kocha Agasawa, cuenta con 208 páginas en castellano. El título lo identifica como el n.º 13.",
+      "texto": "Rompiendo el hielo 13, de Kocha Agasawa, continúa una historia juvenil de relaciones sentimentales cuyo título lo identifica como el n.º 13. Koyuki y Minato ya forman pareja, mientras Miki afronta el momento de expresar sus sentimientos a Yôta. El conflicto se centra en la incertidumbre sobre la respuesta que recibirá.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La confesión amorosa de Miki a Yôta constituye el núcleo del conflicto de Rompiendo el hielo 13. La relación establecida entre Koyuki y Minato funciona como antecedente de esa decisión, mientras la conversación privada entre Miki y Yôta introduce la expectativa sobre una posible correspondencia sentimental.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el formato disponible para Rompiendo el hielo 13, editado por Norma Editorial. Sus 208 páginas mantienen un volumen manejable para leer en desplazamientos o guardar en serie. Tampoco ofrece edición Kindle ni audiolibro.",
+      "texto": "Rompiendo el hielo 13 se publica en tapa blanda, con 208 páginas. Norma Editorial presenta esta entrega de Kocha Agasawa en castellano y dentro del formato de cómic y novela gráfica.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "autores",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y continuidad de serie con Rompiendo el hielo 12, de Kocha Agasawa, mientras que TÚ y yo somos polos opuestos, vol 8, de Kocha Agasawa, mantiene el mismo creador con otra cabecera. La diferencia para quien lee está en el tramo de numeración y en que el título lo identifica como el n.º 13.",
+      "texto": "Rompiendo el hielo 12 y Rompiendo el hielo 13 pertenecen a la misma obra de Kocha Agasawa, y sus títulos los identifican como los números 12 y 13. El segundo sitúa el conflicto sentimental en la declaración de Miki a Yôta, después de que Koyuki y Minato hayan iniciado su relación; el primero corresponde a la entrega numerada inmediatamente anterior.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467980448",
-        "isbn-9791388495076"
+        "isbn-9788467980448"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d120f59baabc2843",
-  "origen": "gemini-web"
+  "fuente_hash": "4119a70640d85615",
+  "origen": "copilot-web"
 }

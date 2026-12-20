@@ -1,29 +1,45 @@
 {
   "id": "isbn-9786073874342",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue a Osho y busca una introducción al zen en castellano. No encaja con quien espera ficción o un manual académico, porque El principio Zen / The Zen Principle se encuadra en religión y espiritualidad y tiene 280 páginas.",
+      "texto": "Osho reúne en El principio Zen / The Zen Principle reflexiones vinculadas a la tradición zen y a la espiritualidad. Sus 280 páginas en castellano ofrecen un desarrollo extenso, publicado por Penguin Random House Grupo Editorial el 2026-10-20.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 280 páginas aguantan bien la relectura y las notas al margen; en Kindle se lleva entero en el móvil para leer fuera de casa; en Audiolibro permite retomar el texto sin tener el libro delante.",
+      "texto": "Tres opciones componen los formatos disponibles en El principio Zen / The Zen Principle: Tapa blanda, Kindle y Audiolibro. La edición impresa de 280 páginas de Penguin Random House Grupo Editorial convive así con el formato electrónico y el audio.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ira: Comprender y transformar la energía del fuego interior (Crecimiento personal), de Osho, mantiene la voz del mismo autor pero enfoca el trabajo en una emoción concreta frente a El principio Zen / The Zen Principle. Anatomía del corazón: Compasión budista para transformar tu vida / A Fearless Heart: How the Courage to Be Compassionate Can Transform Our Lives, de Thupten Jinpa, aborda la compasión desde otra firma.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425370137",
+        "isbn-9786073864572"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "665842d98727649e",
-  "origen": "meta-web"
+  "fuente_hash": "a70a772c782b96a5",
+  "origen": "gemini-web"
 }

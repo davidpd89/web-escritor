@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo en castellano interesados en crítica cultural y retrospectiva. La cultura que nos mira: retrospectiva crítica para algún futuro, de José Ramón Alba, con 317 páginas, no encaja con quien busca ficción o manual técnico.",
+      "texto": "José Ramón Alba plantea una retrospectiva crítica para algún futuro en La cultura que nos mira. Es ensayo sobre cultura, con mirada retrospectiva y proyección hacia el futuro, en 317 páginas.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La cultura que nos mira: retrospectiva crítica para algún futuro, de José Ramón Alba, sale en tapa blanda con José Ramón Alba como editorial. Son 317 páginas en castellano de ensayo. No hay otro formato para esta retrospectiva crítica.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 317 páginas permiten lectura anotada y transporte en mochila. Al aparecer solo tapa blanda, es el formato que sostiene el ensayo para uso personal y de estudio.",
+      "modulo": "lecturas_afines",
+      "texto": "Abordajes: sobre comunicación y crítica de la cultura (Fuera de Colección), de Antonio Méndez Rubio, comparte cultura y comunicación como temas del título. La cultura que nos mira: retrospectiva crítica para algún futuro añade ese giro hacia algún futuro en su subtítulo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433878045"
       ]
     }
   ],

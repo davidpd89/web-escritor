@@ -1,31 +1,52 @@
 {
   "id": "isbn-9791388234545",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con directivos y profesionales que discuten adopción de inteligencia artificial más allá de la productividad. Ganar la carrera equivocada, de Mariano Frangi, analiza qué diferenciará a las empresas cuando la IA sea normal y por qué todas hacen lo mismo. No encaja con quien busca manual técnico de IA o narrativa juvenil.",
+      "texto": "Mariano Frangi pregunta qué diferenciará a una empresa cuando la IA sea normal y todos implanten lo mismo. Quien dirige o asesora comités de dirección sigue casos empresariales y conversaciones con directivos y especialistas en IA.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 222 páginas se manejan bien para subrayar y llevar a reuniones. Es el único formato, editado por NPQ. La edición en castellano facilita la lectura seguida sin depender de pantalla.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Productividad, costes y oferta ampliada aparecen como motivos habituales para implantar IA en Ganar la carrera equivocada. Mariano Frangi busca el patrón tras las novedades tecnológicas y el riesgo de llegar primero al lugar equivocado.",
       "evidencias": [
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Npq Editores publica Ganar la carrera equivocada en castellano, con 222 páginas en tapa blanda. Mariano Frangi firma esta única presentación registrada entre los formatos disponibles. No figura Kindle ni tapa dura para este ensayo empresarial.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
-        "idioma"
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "IA para CEOs sin tiempo: El manual hecho para CEOs de la nueva era empresarial se presenta como manual para CEOs. Ganar la carrera equivocada discute en cambio qué diferenciará a las empresas cuando la IA sea normal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388422171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0500e301b37e5f69",
+  "fuente_hash": "5afa39922b3e38b5",
   "origen": "meta-web"
 }

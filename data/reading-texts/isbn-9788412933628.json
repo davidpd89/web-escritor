@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De cuervos y lobos: 1, de Zahara C. Ordóñez, encaja con lectores jóvenes de fantasía que disfrutan los libros largos y las historias que continúan. Son 744 páginas, así que pide constancia durante días o semanas y no una lectura entre otras. No encaja con quien busque realismo, un tomo autoconclusivo breve o una primera novela corta para probar el género.",
+      "texto": "744 páginas marcan la extensión de De cuervos y lobos: 1, de Zahara C. Ordóñez. El título lo identifica como el n.º 1 y la editorial lo sitúa entre aventuras, fantasía y novela juvenil.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Uzanza Editorial lo publica en tapa blanda, el único formato de esta ficha. La cubierta flexible reduce peso frente a una edición rígida, pero las 744 páginas siguen formando un tomo grueso para mochila y para leer en la cama. En casa se maneja mejor apoyado, y al transportarlo conviene proteger las esquinas.",
+      "texto": "744 páginas hacen de De cuervos y lobos: 1 un tomo extenso, y Uzanza Editorial lo presenta en tapa blanda en castellano. No consta Kindle ni audiolibro entre sus formatos. Su fecha editorial, 2024-10-23, y el ISBN 9788412933628 ayudan a distinguir esta salida.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dos reinos oscuros: 3 (Coronas oscuras), de Kendare Blake, también forma parte de una serie numerada de fantasía. De cuervos y lobos: 1 se diferencia en su punto de partida, porque el título lo identifica como el n.º 1 frente al n.º 3 del otro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419467805"
       ]
     }
   ],

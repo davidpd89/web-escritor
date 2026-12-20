@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee versos y busca un volumen de 108 páginas de Lázaro Castillo, con la noche presente ya en el título. No encaja con quien espera una historia seguida o un libro de enigmas, porque su lectura avanza por piezas breves y por imágenes.",
+      "texto": "A la entrada de la noche - At night´s door, de Lázaro Castillo, presenta el título en castellano y en inglés. Son 108 páginas de poesía en Letras Cubanas, con la noche como imagen central del título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "108 páginas en tapa blanda es el impreso de Letras Cubanas para Lázaro Castillo. También hay Kindle, de modo que A la entrada de la noche - At night´s door puede leerse en papel o en digital.",
       "evidencias": [
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "autores",
         "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 108 páginas quedan en papel para leer y releer marcando páginas a mano. En Kindle, el mismo poemario se lleva en el móvil para leer en trayectos cortos sin cargar el libro.",
+      "modulo": "lecturas_afines",
+      "texto": "A la noche, de Ugo Foscolo, comparte la noche del título, pero no la doble titulación de Lázaro Castillo. Al silencio de la noche: Y otros poemas, de Emiliano Martín, anuncia otros poemas junto al poema principal.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370332082",
+        "isbn-9781300719113"
       ]
     }
   ],

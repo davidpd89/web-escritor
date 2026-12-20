@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia sobre exilio y emigración de navarros en argentina. JOSÉ LUIS Lizarbe Osés desarrolla el tema en 268 páginas, por lo que no encaja con quien prefiera una novela o una lectura breve de divulgación.",
+      "texto": "JOSÉ LUIS Lizarbe Osés centra Navarros en argentina en el exilio y la emigración de navarros hacia argentina. Las 268 páginas de historia se acotan a ese origen y ese destino, no a la emigración española en general.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, con 268 páginas. Ese formato protege mejor el volumen para conservarlo y consultarlo repetidamente, aunque resulta menos ligero para llevarlo de un sitio a otro.",
+      "texto": "Editorial Mintzoa edita Navarros en argentina: Exilio y emigración, de JOSÉ LUIS Lizarbe Osés, únicamente en tapa dura. La edición en castellano tiene 268 páginas y fecha de publicación editorial del 20 de noviembre de 2026.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El asociacionismo de la emigración española en el exterior: significación y vinculaciones (SIN COLECCION), de Juan Andrés Blanco Rodríguez y Arsenio Dacosta Martínez, trata la emigración española en general. Navarros en argentina: Exilio y emigración acota el foco a navarros y a argentina.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788477378679"
       ]
     }
   ],

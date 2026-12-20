@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La piel del duelo de Esther Ramirez Matos encaja con quien busca un texto breve sobre duelo desde el ámbito de salud. No encaja con quien espera novela o biografía extensa, porque son 120 páginas centradas en un proceso psicológico concreto.",
+      "texto": "Esther Ramirez Matos aborda el proceso de duelo en La piel del duelo, un volumen breve de 120 páginas pensado para quienes buscan acercarse a este tema desde la psicología. La extensión contenida facilita una lectura seguida sin desarrollo enciclopédico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -15,17 +15,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es Tapa blanda, de 120 páginas, publicada por Esther Ramirez Matos. Ese formato permite subrayar y volver a pasajes cortos, útil en un libro de apoyo que se consulta en momentos distintos.",
+      "texto": "Tapa blanda es la única edición disponible de La piel del duelo, con 120 páginas bajo el sello de Esther Ramirez Matos. Publicada en castellano el 2026-11-06, no incluye variantes en tapa dura ni soporte digital en este catálogo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acompañar al niño en su duelo (PROYECTO), de Consuelo Santamaria trata la misma pérdida que La piel del duelo, pero enfoca la intervención en la infancia. Biblioterapia: Descubre el libro perfecto para cada capítulo de tu vida (Guías ilustradas), de Molly Masters plantea el acompañamiento emocional mediante lecturas temáticas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788429332988",
+        "isbn-9791388220012"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5949cb4399124147",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

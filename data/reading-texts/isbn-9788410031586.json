@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de cómic de aventuras con humor que quieran acercarse a Superagente 327 (1969-1976), de Martin Lodewijk. No encaja con quien busca una novela en prosa o una historia sin viñetas.",
+      "texto": "Entre 1969 y 1976 se sitúa el arco que el título asigna a Superagente 327 (1969-1976), de Martin Lodewijk. Quien siga el cómic europeo de esos años encuentra aquí un volumen clasificado también en aventuras y humor, además de cómic y novela gráfica.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,13 +13,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única edición disponible es la de Fuera Borda en tapa dura, con 144 páginas de Superagente 327 (1969-1976), de Martin Lodewijk. La cubierta rígida protege las esquinas si el álbum se guarda en estantería, se presta o se relee, y da más apoyo al sostenerlo abierto para mirar las viñetas. A cambio, ocupa y pesa más que una tapa blanda del mismo tamaño para llevarlo a diario.",
+      "texto": "144 páginas en tapa dura componen la edición de Fuera Borda fechada el 2025-04-30. Superagente 327 (1969-1976) se publica en castellano y concentra en ese tomo el arco 1969-1976 del título.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
+        "fecha_publicacion",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Chick bill 1969-1970, de Tibet y Duchâteau, cubre según su título un tramo más corto que Superagente 327 (1969-1976). La pandilla 1964-1976, de Jean Roba, comparte el cierre en 1976, pero arranca en 1964 frente al inicio en 1969 del volumen de Martin Lodewijk.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419740779",
+        "isbn-9788410390935"
       ]
     }
   ],

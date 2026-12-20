@@ -1,47 +1,45 @@
 {
   "id": "isbn-9788422023081",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un texto breve de Papa Francisco de la colección DOCUMENTOS. No encaja con quien quiere una obra extensa de conocimiento infantil, porque consta de 48 páginas y se encuadra en religión y espiritualidad.",
+      "texto": "Papa Francisco firma Laudate deum. Papa Francisco: 98 (DOCUMENTOS), un texto de religión y espiritualidad de solo 48 páginas. Su numeración como 98 dentro de DOCUMENTOS lo distingue de una autobiografía o de un libro infantil del mismo autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Biblioteca Autores Cristianos hace que sus 48 páginas de Laudate deum. Papa Francisco: 98 (DOCUMENTOS) se lean en una tarde y se archiven sin ocupar. Al ser texto breve de Papa Francisco en castellano dentro de religión y espiritualidad, prima la portabilidad sobre la durabilidad.",
+      "texto": "Biblioteca Autores Cristianos publicó Laudate deum. Papa Francisco: 98 (DOCUMENTOS) el 2023-10-04 en tapa blanda, con 48 páginas en castellano. Ese documento breve se ofrece solo en impreso.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formato_edicion",
         "editorial",
-        "idioma",
-        "categorias",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a A de amor, B de bondad: La palabra del Papa para niñas y niños (Libros de conocimiento), también de Papa Francisco, este título no es para niñas y niños sino documento de la colección DOCUMENTOS. Con C'est la confiance: 100 (DOCUMENTOS) comparte autoría de Papa Francisco y colección, pero cambia el contenido y el número de documento.",
+      "texto": "C'est la confiance: 100 (DOCUMENTOS), de Papa Francisco, comparte autor y colección DOCUMENTOS con numeración cercana. Laudate deum se diferencia de Esperanza. La autobiografía: Memorias del papa Francisco (Best Seller | Ficción), de Papa Francisco, porque este es un documento numerado y no una autobiografía.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408204299",
-        "isbn-9788422023128"
+        "isbn-9788422023128",
+        "isbn-9788466389211"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3bed06bc177ca803",
+  "fuente_hash": "cf165d515f227718",
   "origen": "meta-web"
 }

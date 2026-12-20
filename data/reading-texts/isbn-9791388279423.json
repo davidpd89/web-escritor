@@ -1,32 +1,43 @@
 {
   "id": "isbn-9791388279423",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de Daniel Vergel está dirigido a quienes disfrutan de los acertijos, los juegos de palabras y la investigación de crímenes mediante pistas. Sus actividades requieren participación activa, por lo que encaja menos con lectores que prefieren novelas policíacas de lectura convencional.",
+      "texto": "Grisburgo concentra 80 casos por resolver y uno extra final, según Daniel Vergel. Cada expediente pide identificar asesino, arma y escenario mediante palabras buscadas, anagramas y mensajes ocultos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 208 páginas en un ejemplar físico, especialmente adecuado para completar los pasatiempos directamente sobre el papel. Es el único formato disponible y permite resolver los casos sin depender de una pantalla.",
+      "texto": "208 páginas en tapa blanda de Temas de Hoy reúnen Sopicidios: Resuelve el último caso y participa en el sorteo de un viaje a Roma (Voces de hoy), de Daniel Vergel. Incluye un mapa de Grisburgo, 80 casos, un caso extra y 4 niveles de dificultad. La fecha editorial es 2026-11-25 y no hay Kindle entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crucicrímenes: Observa la escena del crimen. Completa el crucigrama. Resuelve el caso (Libro interactivo) resuelve asesinatos completando crucigramas. Sopicidios cambia esa mecánica por sopas variadas y una ciudad, Grisburgo, que une sus expedientes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388220586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6e53135c43f7c97",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9ff661c368436337",
+  "origen": "meta-web"
 }

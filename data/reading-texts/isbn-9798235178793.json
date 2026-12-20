@@ -1,28 +1,47 @@
 {
   "id": "isbn-9798235178793",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuada para lectores interesados en biografías y memorias deportivas, en particular quienes siguen el fútbol y la trayectoria de Wojciech Szcz¿sny. Quienes busquen ficción, novela extensa o manuales especializados pueden notar un enfoque más acotado.",
+      "texto": "Wojciech Szcz¿sny centra la entrega que Leo Arroyo firma para público infantil y juvenil. Pertenece a Orgullo Blaugrana y se clasifica en biografías y memorias, con 128 páginas. Es lectura futbolera breve sobre un protagonista concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 128 páginas ofrecen una lectura breve y directa, fácil de consultar o transportar en un desplazamiento corto. Es la opción indicada para quienes prefieren papel ligero frente a ediciones extensas o formatos de audio.",
+      "texto": "128 páginas en castellano componen el ejemplar en tapa blanda que Lince dedica a Wojciech Szcz¿sny. Leo Arroyo firma esta entrega, identificada en el título como el n.º 17 de Orgullo Blaugrana. La publicación editorial corresponde a diciembre de 2026. El formato recogido es el impreso en tapa blanda, pensado para público infantil y juvenil.",
       "evidencias": [
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La historia de Robert Lewandowski: 18 (Orgullo Blaugrana) mantiene autor y colección, con Robert Lewandowski como protagonista en lugar de Wojciech Szcz¿sny. Leyendas de la F1. Fernando Alonso cambia el fútbol de Orgullo Blaugrana por la F1 y por Fernando Alonso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798237123968",
+        "isbn-9788410043817"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38f2224516740a62",
-  "origen": "gemini-web"
+  "fuente_hash": "46159b1d6e860b33",
+  "origen": "meta-web"
 }

@@ -4,30 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en castellano de 76 páginas firmada por Edgardo Dobry, con el título De tilos que sueñan con Catalina de Médici: 69 (ποίησις [poíesis]) editado por Libros de la Resistencia. No encaja con quien espera narrativa con trama, ya que la editorial lo incluye en poesía y consta de 76 páginas.",
+      "texto": "La poesía de Edgardo Dobry en De tilos que sueñan con Catalina de Médici: 69 (ποίησις [poíesis]) se dirige a lectores de verso breve con referencias históricas. Publicado el 15 de octubre de 2026 por Libros de la Resistencia, el volumen reúne 76 páginas en castellano. Su alcance es más específico que el de una antología general por el peso de su título y cifra.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores",
         "titulo",
+        "autores",
+        "fecha_publicacion",
         "editorial",
-        "idioma",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, edición de Libros de la Resistencia con 76 páginas. El formato manejable favorece la lectura pausada y el subrayado, sin versión Kindle ni audiolibro en lo disponible.",
+      "texto": "Solo aparece Tapa blanda, con 76 páginas bajo el sello Libros de la Resistencia. La ficha recoge la mención Tapa blanda · Libros de la Resistencia y el ISBN 9788419943552. No se listan ediciones en tapa dura, formato electrónico ni audiolibro.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "edicion",
+        "isbn13"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d14faf582a7fcdb5",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

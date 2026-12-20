@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la comunicación y la cultura desde el ensayo de Antonio Méndez Rubio. No encaja con quien busque ficción o una lectura de entretenimiento.",
+      "texto": "La comunicación y el análisis cultural son los asuntos centrales de Abordajes: sobre comunicación y crítica de la cultura (Fuera de Colección), de Antonio Méndez Rubio. El libro pertenece al ensayo y vincula la comunicación con el estudio de la cultura. Su clasificación también lo relaciona con el arte y el diseño.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,35 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, una opción práctica para leer y anotar sus 236 páginas con calma. Al ser la única edición disponible, la elección es este ejemplar físico, cómodo para consulta y relectura.",
+      "texto": "Editorial Universidad de Granada publica Abordajes: sobre comunicación y crítica de la cultura (Fuera de Colección) en tapa blanda. El volumen de Antonio Méndez Rubio consta de 236 páginas en castellano y lleva el ISBN 9788433878045. La fecha de publicación de esta edición es 2026-04-20.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "España en viñetas: La creación del estado de las Autonomías a través del humor gráfico (1977 - 1983): 3 (Comunicación), de Itziar Reguero Sanz, comparte con Abordajes: sobre comunicación y crítica de la cultura (Fuera de Colección) el interés por la comunicación como fenómeno cultural. La diferencia está en el alcance: Itziar Reguero Sanz estudia el humor gráfico durante un periodo político concreto, mientras que Antonio Méndez Rubio plantea una reflexión general sobre comunicación y crítica cultural.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413203812"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c31aebb1abf9eea6",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

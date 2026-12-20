@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con el público infantil atraído por relatos breves sobre dinosaurios, y no con lectores adultos o aficionados a tramas continuadas. Sus 48 páginas en castellano editadas por Susaeta Ediciones facilitan sesiones cortas.",
+      "texto": "Cuentos de 5 minutos marca lecturas breves protagonizadas por dinosaurios en Susaeta - Dinosaurios (Cuentos de 5 minutos). Susaeta Ediciones lo incluye en infantil y también en relatos. Se publica el 9 de septiembre de 2026 en castellano.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "idioma",
-        "autores"
+        "autores",
+        "categorias",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, con 48 páginas en castellano de Susaeta Ediciones. Funciona bien como ejemplar de regalo o consulta breve, sin alternativas en tapa blanda, lectura en el móvil ni audio.",
+      "texto": "48 páginas en tapa dura reúne Susaeta - Dinosaurios (Cuentos de 5 minutos), con ISBN 9791370341572. Susaeta Ediciones lo edita en castellano. Los formatos disponibles no recogen tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "autores"
+        "titulo",
+        "isbn13",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - Unicornios (Cuentos de 5 minutos) mantiene los cuentos de 5 minutos y sustituye los dinosaurios por unicornios. Animales reúne seis cuentos ilustrados con animales como protagonistas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370341596",
+        "isbn-9791370341589",
+        "isbn-9791370343149"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4b5d6791f3add330",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

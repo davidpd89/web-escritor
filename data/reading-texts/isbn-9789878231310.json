@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en Historia y Política y actualidad que quieran el análisis de Pedro Peretti sobre latifundio, peronismo y derechos humanos. No encaja con quien busca ficción ligera, porque El campo de la dictadura: Latifundio, peronismo y derechos humanos (HISTORIA URGENTE) es una obra de 348 páginas en castellano.",
+      "texto": "El recorrido de Pedro Peretti por latifundio, peronismo y derechos humanos atrae a lectores interesados en historia política y conflictos agrarios. El campo de la dictadura: Latifundio, peronismo y derechos humanos (HISTORIA URGENTE) examina ese cruce desde la colección HISTORIA URGENTE.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 348 páginas de El campo de la dictadura: Latifundio, peronismo y derechos humanos (HISTORIA URGENTE) permiten subrayar y consultar con calma. En Kindle, ese mismo texto de Pedro Peretti se lleva entero en el móvil y facilita la búsqueda de nombres y fechas.",
+      "texto": "Con 348 páginas en castellano, Marea ofrece El campo de la dictadura: Latifundio, peronismo y derechos humanos (HISTORIA URGENTE) en tapa blanda y Kindle. La edición impresa se registra como Tapa blanda · Marea, mientras que Kindle cubre la lectura en pantalla.",
       "evidencias": [
         "titulo",
-        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Desobedientes: Familiares de genocidas por la Memoria, la Verdad y la Justi (HISTORIA URGENTE), de Verónica Estay Stange, comparte el sello HISTORIA URGENTE pero enfoca la tenencia de la tierra y el peronismo en vez del testimonio familiar. Con Castejón (1931-1945): Historia, represión y conculcación de derechos humanos: 261 (Ensayo y Testimonio), de Aitor Pescador Medrano, coincide en el eje represivo con distinta escala territorial y documental.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789878231297",
+        "isbn-9788491723288"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e4962bba545e312d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

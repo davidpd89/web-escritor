@@ -1,28 +1,39 @@
 {
   "id": "isbn-9788427151529",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que trabajan o se forman en liderazgo, educación y aprendizaje, el terreno que anuncia Lo que aprendí del liderazgo (EDUCACION Y APRENDIZAJE): Ideas emergentes: 36. No es una novela ni un texto de ocio: quien busque ficción encontrará un libro de formación de Aurelio Villa Sánchez.",
+      "texto": "Aurelio Villa Sánchez recoge en Lo que aprendí del liderazgo (EDUCACION Y APRENDIZAJE): Ideas emergentes: 36 su aprendizaje sobre liderazgo. El número 36 lo coloca en la colección EDUCACION Y APRENDIZAJE.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, en la edición de Ediciones Mensajero. Sus 264 páginas en papel facilitan consultar, subrayar y llevar el ejemplar a una sesión de trabajo o de estudio sin depender de un dispositivo.",
+      "texto": "264 páginas en tapa blanda tiene la edición de Ediciones Mensajero de Aurelio Villa Sánchez. Ese formato impreso es el único disponible.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Creatividad, innovación y emprendedorismo en organizaciones educativo-culturales en la Era Digital, de Felipe Chibás Ortiz, comparte el terreno educativo y organizativo. Lo que aprendí del liderazgo se concentra en el liderazgo, frente a la creatividad y el emprendedorismo de aquel título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789591330253"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "36a5861796102cf6",
+  "fuente_hash": "3cd18ce45ad6f65c",
   "origen": "meta-web"
 }

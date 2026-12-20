@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788471339720",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con docentes y formadores interesados en IA, arte y cultura digital desde la pedagogía. No encaja con quien busca ficción o un ensayo divulgativo sin aplicación en el aula. El subtítulo Innovación y Formación orienta su uso profesional.",
+      "texto": "La relación entre pedagogía, IA, arte y cultura digital constituye el eje de esta obra de Hanane Benali Taouis, Sidoní López Pérez y Cristina Blanco García. Pertenece a Innovación y Formación y aborda estas materias desde una perspectiva educativa vinculada a la transformación digital.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pedagogía de lo posible: IA, arte y cultura digital transformadoras figura en Tapa blanda, con 478 páginas publicadas por Arco Libros. Al ser un tomo extenso de Manuales y formación, el blando aligera el transporte diario y deja margen para anotaciones.",
+      "texto": "Las 478 páginas de Pedagogía de lo posible: IA, arte y cultura digital transformadoras (Innovación y Formación) se publican en tapa blanda. Arco Libros edita este volumen en castellano, con fecha del 10 de diciembre de 2026 e ISBN 9788471339720.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "categorias"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pedagogía de lo posible: IA, arte y cultura digital transformadoras (Innovación y Formación) comparte la atención a la innovación educativa con Al ecosistema digital desde las fórmulas educativas innovadoras (Innovación y Formación). La primera reúne pedagogía, inteligencia artificial, arte y cultura digital; la segunda sitúa las fórmulas educativas innovadoras como vía de entrada al ecosistema digital.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788471339744"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "043a774182ac75f3",
-  "origen": "meta-web"
+  "fuente_hash": "b1d1878b4c378099",
+  "origen": "copilot-web"
 }

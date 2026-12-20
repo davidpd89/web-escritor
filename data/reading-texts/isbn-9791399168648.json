@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela-ensayo de Cristián Saracco sobre marca y criterio dentro de Economía y empresa. No encaja con quien espera ficción pura o manual técnico corto, porque Branding con criterio: Una novela-ensayo que, como brújula de arena, nos interpela (TEMATICOS) tiene 380 páginas y enfoque de ensayo.",
+      "texto": "Narrado como novela-ensayo con la imagen de una brújula de arena, Branding con criterio: Una novela-ensayo que, como brújula de arena, nos interpela (TEMATICOS) de Cristián Saracco cruza reflexión económica y forma literaria. Quien busque un acercamiento híbrido al branding encontrará aquí una propuesta distinta de un manual técnico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Branding con criterio: Una novela-ensayo que, como brújula de arena, nos interpela (TEMATICOS) reúne 380 páginas en un volumen de Libros de Cabecera manejable para lectura continuada. Al no haber otros formatos disponibles, es la opción para subrayar y llevar en mochila.",
+      "texto": "Libros de Cabecera edita este título en tapa blanda, en castellano y con 380 páginas desde el 2026-11-09. No figuran en el catálogo otras variantes como tapa dura, e-book o audiolibro.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de A toda máquina: China y la gran carrera por el futuro, centrado en la competencia tecnológica y económica de China, Branding con criterio: Una novela-ensayo que, como brújula de arena, nos interpela (TEMATICOS) se apoya en el formato de novela-ensayo. Respecto a Economía versus política: Peligros de las medidas que los economistas aconsejan a los políticos (ENSAYO), prioriza la interpelación sobre el branding frente al análisis de políticas públicas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410424470",
+        "isbn-9788412818796"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a31e873ce4029657",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

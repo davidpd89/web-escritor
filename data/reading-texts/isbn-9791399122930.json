@@ -1,44 +1,45 @@
 {
   "id": "isbn-9791399122930",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el terror que buscan una obra de extensión reducida. Sus 144 páginas permiten abordar la lectura sin dedicarle el tiempo que exige una obra extensa, aunque su temática se aleja de los gustos de quienes evitan el género de terror.",
+      "texto": "Alea 3 Horror Tales: 2 añade Horror Tales a Alea 3 y el título lo identifica como el n.º 2. Francisco Tapia-Fuentes lo sitúa entre terror y tiempo libre en la clasificación recogida, con 144 páginas. Con Pluma y Píxel fecha la publicación el 2026-06-04.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Con Pluma y Píxel contiene 144 páginas en castellano. Su extensión y encuadernación favorecen la lectura durante desplazamientos y permiten llevar el ejemplar en una mochila sin el peso adicional de las cubiertas rígidas. Para quienes coleccionan las publicaciones de Francisco Tapia-Fuentes, el formato físico también permite conservar el volumen junto a Alea 3: Juego de rol: 1.",
+      "texto": "144 páginas en tapa blanda forman Alea 3 Horror Tales: 2 en Con Pluma y Píxel. La fecha recogida, 2026-06-04, lo separa de la entrega anterior de Alea 3. Los formatos disponibles no recogen Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "sinopsis_editorial",
-        "autores",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alea 3: Juego de rol: 1 comparte autor y denominación principal con Alea 3 Horror Tales: 2, aunque su título remite específicamente a los juegos de rol. Ratas de trinchera: 10 (Serie Fantasía) también pertenece a la producción de Francisco Tapia-Fuentes, pero se identifica con la fantasía frente a la temática de terror de este volumen.",
+      "texto": "Alea 3: Juego de rol: 1 precede en la numeración a Alea 3 Horror Tales: 2 y nombra expresamente el juego de rol. Expediente Z 1. Infección desplaza el foco a un expediente y una infección.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788412831276",
-        "isbn-9788412831221"
+        "isbn-9788412957211"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ff2e3587921c899c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3fd443e642e66e74",
+  "origen": "meta-web"
 }

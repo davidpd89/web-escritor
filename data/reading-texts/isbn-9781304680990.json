@@ -4,19 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en biografías y memorias y en un texto breve de 121 páginas. Quien busque ficción o una obra extensa encontrará aquí un planteamiento distinto, firmado por César Daniel Mendoza Del Pino.",
+      "texto": "Mateo es el destinatario nombrado por César Daniel Mendoza Del Pino en Cartas Para Mateo: Edición 2024. Sus 121 páginas en Lulu.com, clasificadas en biografías y memorias, adoptan la forma de cartas dirigidas a esa persona.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "autores"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato ligero para sus 121 páginas y para leerlo en casa o de viaje. No hay opción en Kindle ni en audiolibro entre los formatos disponibles.",
+      "texto": "121 páginas en tapa blanda publica Lulu.com para Cartas Para Mateo: Edición 2024, de César Daniel Mendoza Del Pino y fecha 2024-03-08. Ese volumen breve se identifica como Tapa blanda · Lulu.com y es el único formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas de Amor a mí Misma: Mensajes Compasivos y Conscientes a mis Versiones del Pasado, de Lda. Ana Rodríguez, comparte la forma de cartas. César Daniel Mendoza Del Pino se dirige a Mateo, mientras Lda. Ana Rodríguez se dirige a sí misma.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781300892045"
       ]
     }
   ],

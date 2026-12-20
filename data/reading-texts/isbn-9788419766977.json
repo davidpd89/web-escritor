@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en biografías y memorias y en vidas vinculadas a un lugar, en las 358 páginas de María Jesús Acín. No encaja con quien busque una novela o una lectura breve, porque Yésero. Un rampallo de vidas reúne varias vidas en un volumen amplio.",
+      "texto": "Yésero. Un rampallo de vidas, de María Jesús Acín, se anuncia desde el subtítulo como conjunto de vidas ligadas a Yésero. Pregunta Ediciones lo incluye en biografías y memorias.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, la edición de Pregunta Ediciones. Sus 358 páginas hacen que la tapa blanda sea manejable para leerlo en casa en sesiones largas y para llevarlo sin el peso de una tapa dura.",
+      "texto": "Pregunta Ediciones publica Yésero. Un rampallo de vidas en tapa blanda. El volumen suma 358 páginas en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Llegan cartas: Archivo Antonio Fernández Molina, de Chus Tudelilla, se apoya en un archivo nombrado en el título, mientras María Jesús Acín reúne vidas en torno a Yésero. Ernestina González, un pulso antifranquista: 58 (España en Armas), de Ana María Díaz Marcos, centra su título en una sola persona.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419877741",
+        "isbn-9791388386039"
       ]
     }
   ],

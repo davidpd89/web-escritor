@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El eco de una noche amarga encaja con lectores que alternan las novelas de misterio con la ficción histórica y disponen de tiempo para una lectura de 370 páginas. Resulta menos afín a quienes buscan historia documental o narrativa ajena al suspense.",
+      "texto": "El cruce entre misterio y ambientación histórica define el encaje de El eco de una noche amarga, de Eduardo Pérez Arribas. Su extensión de 370 páginas apunta a una trama desarrollada con espacio para el suspense y el contexto de época.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para leer las 370 páginas de El eco de una noche amarga existen dos opciones: tapa blanda y Kindle. El ejemplar físico permite conservar la obra en papel, mientras que la edición digital evita transportar el volumen y facilita retomar la lectura durante los desplazamientos.",
+      "texto": "Ediciones Hades ofrece esta novela en tapa blanda de 370 páginas y también en Kindle. La edición impresa en castellano corresponde al catálogo de la editorial, mientras que la versión digital permite acceder al mismo texto sin encuadernación física.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Flores y funerales: 2 (Crimen y misterio), de Kate Khavari, coincide en el cruce entre intriga criminal y marco de época, aunque allí pesa la numeración de serie. Frente a La sonata sin nombre (Grandes novelas), de Beatriz O'Shea, se mantiene en el terreno del misterio vinculado a lo histórico sin la etiqueta de colección.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466685108",
+        "isbn-9791387752040"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "558f4dc40dca63d5",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

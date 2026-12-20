@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de misterio y thriller que siguen a la Doctora Kay Scarpetta; el título lo identifica como el n.º 3. Quien prefiera una novela cerrada sin serie previa o busque romance encontrará aquí otro tipo de lectura, de Patricia Cornwell.",
+      "texto": "Doctora Kay Scarpetta 3 sitúa esta obra de Patricia Cornwell en el tramo inicial de la serie, pensada para quienes siguen el orden de publicación. La edición de Penguin Bolsillo salió el 2026-03-17 dentro del marco de misterio y terror.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en edición de Penguin Bolsillo como libro de bolsillo. Con 376 páginas, es el formato para llevar y leer fuera de casa sin el peso de una edición grande.",
+      "texto": "Trescientas setenta y seis páginas reúnen esta edición en castellano de Penguin Bolsillo, disponible solo en tapa blanda. Su referencia catalográfica es Libro de bolsillo · Penguin Bolsillo (9791388147135).",
       "evidencias": [
+        "numero_paginas",
+        "idioma",
+        "editorial",
         "formatos_disponibles",
         "edicion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Identidad desconocida (Doctora Kay Scarpetta 10) (Best Seller | Ficción), de Patricia Cornwell mantiene la misma firma y etiqueta de catálogo, pero avanza hasta el décimo puesto de la serie. Por su parte, Cruel y extraño (Doctora Kay Scarpetta 4) (Best Seller | Ficción), de Patricia Cornwell toma el relevo inmediato con 376 páginas en el volumen actual.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387871918",
+        "isbn-9791388147227"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8420c7fe07fcda87",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

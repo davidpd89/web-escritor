@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica interesados en crónicas de la frontera, como indica el subtítulo. No encaja con quien prefiera narrativa contemporánea o una lectura de menos de 282 páginas.",
+      "texto": "Crónicas de la frontera sitúa La guerra de la Sal, de Eduardo Garrigues, en un conflicto fronterizo contado como novela histórica. La colección Tezontle y sus 282 páginas marcan una extensión media para ese planteamiento.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de FCE de España. Sus 282 páginas dan un ejemplar transportable para leer fuera de casa sin cargar un tomo rígido. Quien priorice conservarlo en la estantería o prestarlo varias veces no tiene opción en tapa dura y deberá proteger la cubierta.",
+      "texto": "FCE de España edita La guerra de la Sal: Crónicas de la frontera (Tezontle) en tapa blanda. El volumen suma 282 páginas y no figura en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El olor de las especias (Tezontle), de Alfonso Mateo-Sagasta, comparte colección Tezontle y un título ligado a un producto histórico como la sal. La guerra de la Sal añade el subtítulo Crónicas de la frontera, que desplaza el foco hacia un territorio en disputa.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788437508603"
       ]
     }
   ],

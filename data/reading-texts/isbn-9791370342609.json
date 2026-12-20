@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores infantiles interesados en las aventuras y en acercarse a los clásicos literarios mediante adaptaciones. Sus 96 páginas encajan menos con quienes buscan una lectura íntegra de la obra original o prefieren relatos muy breves.",
+      "texto": "Tom Sawyer llega en adaptación de Lucía Mora dentro de Nuevos clásicos juveniles, con 96 páginas. Esa extensión indica una versión reducida para público infantil de sus aventuras.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura está orientada a la lectura en papel y a la conservación del volumen. Con 96 páginas, permite distribuir la lectura en varias sesiones y mantener el libro como parte de una biblioteca infantil.",
+      "texto": "Susaeta Ediciones publica esta adaptación de Tom Sawyer en tapa dura de 96 páginas. No consta otro formato para Susaeta - Las aventuras de Tom Sawyer (Nuevos clásicos juveniles).",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - La isla del tesoro (Nuevos clásicos juveniles), de Adaptación de Aurora Molina, comparte colección y formato de clásico adaptado. Aquí el protagonista del título es Tom Sawyer, mientras allí el centro es una isla del tesoro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370342593"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f729ca59e4054786",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

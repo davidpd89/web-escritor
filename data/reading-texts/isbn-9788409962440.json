@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer en castellano el testimonio de Ángela Llamí sobre vivir con escriptofobia, contado en Tras las palabras: Vivir con escriptofobia con 140 páginas. No encaja si busca un tratado clínico extenso o una historia sin vínculo con biografías y memorias y desarrollo personal.",
+      "texto": "Centrado en la experiencia de vivir con escriptofobia, Tras las palabras: Vivir con escriptofobia cruza testimonio personal y reflexión sobre el bloqueo ante la escritura. Ángela Llamí firma y edita este volumen de 140 páginas publicado en diciembre de 2026.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Ángela Llamí, con 140 páginas, se deja subrayar, prestar y llevar en la mochila. En Kindle, esos mismos contenidos se llevan enteros en el móvil y permiten ajustar letra y márgenes sin cambiar de edición.",
+      "texto": "Entre Tapa blanda y Kindle, la diferencia inmediata en el catálogo es el soporte de lectura, con 140 páginas registradas para la edición impresa de Ángela Llamí. No constan ediciones en audiolibro ni en tapa dura.",
       "evidencias": [
+        "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vinculado a Ser sin ser madre: Mapa para la NO maternidad por la matrona de las mujeres sin hijos (Testimonios de vida), de Gloria Labay Rodríguez, comparte el peso del testimonio en primera persona. Sin embargo, el foco temático se separa de la maternidad o su ausencia para situarse en la escriptofobia. También se aparta de La vida que encontré, de Yessi Morel, por el asunto específico que vertebra el relato.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410908147",
+        "isbn-9791387761899"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2802bee5252147fd",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

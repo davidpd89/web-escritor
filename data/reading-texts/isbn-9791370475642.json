@@ -1,27 +1,47 @@
 {
   "id": "isbn-9791370475642",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales y estudiantes de derecho interesados en la autonomía del poder judicial y su relación con la política. Su enfoque jurídico se aleja de las lecturas de entretenimiento y de quienes buscan una introducción general al funcionamiento de los tribunales.",
+      "texto": "Derecho centra Desafíos contemporáneos de la independencia judicial: Politización, juicios paralelos y garantías del Estado de Derecho, escrito por Inmaculada López-Barajas Perea. Sus 150 páginas reúnen el tratamiento del tema en Editorial Dykinson.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite consultar y transportar el libro durante la jornada académica o profesional. Sus 150 páginas facilitan una lectura centrada en cuestiones concretas de la independencia judicial y permiten realizar anotaciones sobre el papel.",
+      "texto": "Editorial Dykinson, S.l. distribuye Desafíos contemporáneos de la independencia judicial: Politización, juicios paralelos y garantías del Estado de Derecho en tapa blanda con 150 páginas, sin edición digital ni audiolibro listados. La fecha de publicación registrada es 2026-10-02 bajo el ISBN 9791370475642.",
       "evidencias": [
+        "titulo",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Cuba en el siglo XXI: 25 años de estado y derecho, de Bruno Aguilera Barchet, comparte el marco institucional, aunque el libro de Inmaculada López-Barajas Perea acota el foco en la independencia judicial y los juicios paralelos en 150 páginas. Frente a Desafíos jurídicos en el sector agrario, de Lourdes Moreno Liso, cambia el ámbito sectorial hacia las garantías del Estado de Derecho.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370476427",
+        "isbn-9791370476199"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "46471c48b0f1fcfc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fcb5fbd1921a47aa",
+  "origen": "gemini-web"
 }

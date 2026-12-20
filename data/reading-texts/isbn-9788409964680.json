@@ -1,28 +1,42 @@
 {
   "id": "isbn-9788409964680",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "RobArte. Sopas de letras.: Volumen 1. de Patricia Mestres López encaja con quien busca ocio y tiempo libre centrado en sopas de letras para ratos largos. No encaja con quien quiere una lectura narrativa, porque es un libro de pasatiempos.",
+      "texto": "Las sopas de letras ocupan las 292 páginas de RobArte. Sopas de letras.: Volumen 1. Patricia Mestres López lo sitúa en ocio y tiempo libre, para quien busca pasatiempos con palabras en un volumen extenso.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, RobArte. Sopas de letras.: Volumen 1. reúne 292 páginas para trabajar con lápiz y volver atrás si hace falta. Al estar solo en ese formato, concentra toda la experiencia en papel.",
+      "texto": "292 páginas componen la edición en tapa blanda de Oscar Rodríguez Pallàs. Ediciones Rompecocos. RobArte. Sopas de letras.: Volumen 1. no aparece en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "editorial",
+        "titulo",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "RobArte Junior. Sopas de letras.: Volumen 1 comparte autora y tipo de pasatiempo, con la marca Junior en el título. Esta versión sin Junior, RobArte. Sopas de letras.: Volumen 1., se diferencia por esa presentación y por sus 292 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788409964154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1749a5a91d96151b",
+  "fuente_hash": "3538b98163dd19c8",
   "origen": "meta-web"
 }

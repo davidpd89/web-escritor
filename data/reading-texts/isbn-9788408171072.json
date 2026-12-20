@@ -4,39 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Empieza la ESO. ¡Sálvese quien pueda!: Ilustraciones de Kim Amate (Diarios) se dirige a lectores interesados en el comienzo de la educación secundaria y en libros con ilustraciones. Por su temática escolar, encaja menos con quienes buscan lecturas centradas en la etapa preescolar o en los primeros cursos de primaria.",
+      "texto": "Empieza la ESO. ¡Sálvese quien pueda! se orienta al lector que inicia la ESO y sigue la colección Diarios. María Menéndez-Ponte Cruzat escribe el texto y Kim Amate aporta las ilustraciones citadas en el título. Las 224 páginas dan extensión de novela-diario a ese cambio de etapa.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Editorial Planeta se presenta en tapa dura, en castellano y con 224 páginas. El título acredita las ilustraciones de Kim Amate y la ficha editorial identifica a María Menéndez-Ponte Cruzat entre sus autores. Su ISBN es 9788408171072 y su fecha de publicación editorial es el 10 de junio de 2026.",
+      "texto": "Editorial Planeta lo presenta en Diarios con ilustraciones de Kim Amate. El subtítulo ¡Sálvese quien pueda! y la referencia a la ESO distinguen este título de otros diarios escolares.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "idioma",
-        "numero_paginas",
-        "isbn13",
-        "fecha_publicacion"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite tener las 224 páginas de Empieza la ESO. ¡Sálvese quien pueda!: Ilustraciones de Kim Amate (Diarios) en un volumen físico, adecuado para conservar en una estantería o entregar como regalo. Kindle permite llevar la lectura en un dispositivo compatible sin transportar el libro impreso. La elección depende de si se prefiere consultar las páginas en papel o leer en pantalla.",
+      "texto": "224 páginas en tapa dura y una versión Kindle componen la oferta de Editorial Planeta para Empieza la ESO. ¡Sálvese quien pueda! La impresa muestra en papel las ilustraciones de Kim Amate que acompañan el texto de María Menéndez-Ponte Cruzat dentro de Diarios. La fecha editorial registrada es 2026-06-10 y el idioma es castellano.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de un alien pringado: Atrapado en las redes, de María Menéndez-Ponte, también usa la forma de diario, pero con un alien como reclamo. Empieza la ESO. ¡Sálvese quien pueda! pone el cambio de etapa escolar en primer plano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387972110"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2788117b6bb51dff",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

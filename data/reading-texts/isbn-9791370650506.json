@@ -1,27 +1,40 @@
 {
   "id": "isbn-9791370650506",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien compra o vende de segunda mano y quiere saber si debe pagar impuestos, tanto dentro como fuera de plataformas digitales. Encaja con particulares y pequeños vendedores que necesitan un paso a paso fiscal; no encaja con quien busque una novela.",
+      "texto": "Vender objetos usados o comprarlos, también en plataformas digitales, puede generar impuestos. Se revisan las implicaciones fiscales antes de cerrar la compra o la venta. La duda central es si esa operación de segunda mano tributa.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 146 páginas. El formato permite tenerlo a mano para consultar durante la compraventa y anotar.",
+      "texto": "146 páginas en tapa blanda, en castellano, dedican el volumen de Colex a si comprar o vender de segunda mano obliga a pagar impuestos. El recorrido distingue operaciones dentro y fuera de plataformas digitales y las implicaciones fiscales previas a cada compra o venta. Departamento de Documentación Iberley lo firma con fecha editorial 2026-09-28.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Implicaciones fiscales de las rentas en especie. Paso a paso: Claves sobre la fiscalidad de las retribuciones no monetarias mira retribuciones no monetarias. Este mira compraventas de segunda mano y plataformas digitales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370116194"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "81dad1995fc33fa0",
+  "fuente_hash": "43b5b8dc0e531105",
   "origen": "meta-web"
 }

@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791388502026",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja en tienda, ventas o experiencia de cliente y quiere aplicar estrategias de omnicanalidad y neuromarketing en el punto de venta. No encaja con quien busque una introducción general a la empresa o una lectura de ocio, porque su enfoque es práctico y de 72 páginas.",
+      "texto": "Omnicanalidad y neuromarketing en el punto de venta: estrategias avanzadas de experiencia de cliente y ventas en el entorno actual, de Cristina Sánchez Haro, responde a profesionales o estudiantes que buscan criterios operativos sobre venta y experiencia de cliente. Su extensión de 72 páginas en Palmito Books prioriza un enfoque sintético.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato ligero para consultar sus 72 páginas en el mostrador o llevarlo a una reunión. Su brevedad lo hace manejable como material de consulta rápida durante la jornada.",
+      "texto": "Edición breve de 72 páginas en tapa blanda, el título de Cristina Sánchez Haro figura exclusivamente en Tapa blanda dentro de Palmito Books, S.l. No dispone de versión Kindle ni audiolibro en la ficha.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En comparación con Casos prácticos integrados de transformación digital y sostenibilidad (ESG) en la empresa: del aula al entorno laboral real, de Cristina Sánchez Haro, este volumen se centra en el punto de venta y el neuromarketing más que en escenarios ESG. Frente a Punto de venta y psicología del consumidor-COMM068PO, de Miren Iciar Madera Larrechea, incorpora la dimensión omnicanal junto a la respuesta del comprador.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388502019",
+        "isbn-9791388586347"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6346983606db008f",
-  "origen": "meta-web"
+  "fuente_hash": "03df1b6268199b40",
+  "origen": "gemini-web"
 }

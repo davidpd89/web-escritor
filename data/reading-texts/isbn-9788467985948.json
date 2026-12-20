@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Droga: Una historia mundial encaja con quien quiere historia contada en Cómic y novela gráfica y busca el trabajo de Pécau y OTERO en 132 páginas. No encaja con quien necesita manual farmacológico o ensayo sin componente gráfico.",
+      "texto": "Droga: Una historia mundial, firmada por Pécau y OTERO, encaja con quien busca un acercamiento histórico en viñetas sin perder el foco en el formato de historieta. Norma Editorial publicó esta entrega en castellano el 2026-10-23, sumando el enfoque de historia y cómic y novela gráfica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, Droga: Una historia mundial ofrece 132 páginas con encuadernación resistente para conservar viñetas y relecturas. El tamaño en papel permite apreciar el dibujo mejor que la lectura en móvil.",
+      "texto": "Con 132 páginas en castellano, la edición de Norma Editorial se ofrece únicamente en Tapa dura bajo el ISBN 9788467985948. No hay alternativa digital ni en rústica, por lo que toda la lectura pasa por ese volumen físico.",
+      "evidencias": [
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Krieg Machine (COMIC EUROPEO), de Pécau, Mavric, Anddronik, comparte la firma de Pécau y el registro de cómic europeo, pero Droga: Una historia mundial gira en torno a un recorrido histórico sobre sustancias en lugar de un conflicto bélico. Con La segunda guerra mundial. Una historia gráfica, de Antony Beevor, coincide en el cruce entre historia y viñetas, aunque cambia el marco cronológico y el equipo autoral.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467944617",
+        "isbn-9788412138375"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4fadc2a1c1f5b5d5",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

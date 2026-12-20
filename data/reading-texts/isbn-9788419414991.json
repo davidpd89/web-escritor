@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de divulgación científica interesados en los genes y en cómo se escribe el guión de la vida. No encaja con quien busque una lectura breve, porque suma 448 páginas coordinadas por Adrian (Coordinador) Villalba.",
+      "texto": "Genes; escribiendo el guión de la vida (Ensayo y divulgación) pone los genes en el centro desde el título. Adrian (Coordinador) Villalba coordina un volumen de 448 páginas de Divulgación científica.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,15 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, formato que permite consultar un volumen de 448 páginas y marcar pasajes. Al no figurar Kindle, el peso del ejemplar físico importa si se va a transportar a diario.",
+      "texto": "Genes; escribiendo el guión de la vida (Ensayo y divulgación), coordinado por Adrian (Coordinador) Villalba, sale en Guadalmazán solo en Tapa blanda. Son 448 páginas en castellano de Divulgación científica, publicadas el 2025-10-07, sin formato digital registrado.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Así se forjan las pandemias. Animales, virus y epidemias (Divulgación Científica), de Pedro Rubio Nistal, centra su título en virus y epidemias. Genes; escribiendo el guión de la vida (Ensayo y divulgación) se diferencia por poner los genes como asunto principal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387941116"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7a7464444026307",
+  "fuente_hash": "50e6d58ac4b23623",
   "origen": "meta-web"
 }

@@ -1,30 +1,45 @@
 {
   "id": "isbn-9791370331597",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el derecho penal y el bioderecho, y en el homenaje a Carlos maria Romeo casabona. Quien busque una novela o una lectura de divulgación general encontrará aquí un texto jurídico especializado.",
+      "texto": "El volumen homenaje Del derecho penal al bioderecho. Libro homenaje a Carlos maria Romeo casabona. 3, de Emilio Jose Armaza Armaza, está concebido para especialistas y estudiosos del ámbito jurídico. Sus 199 páginas se articulan en torno al tránsito del derecho penal al bioderecho.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Comares con 199 páginas, un formato ligero para consultar y subrayar el homenaje a Carlos maria Romeo casabona. Su extensión contenida permite localizar pasajes sobre derecho penal y bioderecho sin manejar un tomo pesado. Quien necesite consultarlo en la mesa de trabajo o llevarlo en la mochila encontrará en la tapa blanda la única opción de este título.",
+      "texto": "Editorial Comares edita Del derecho penal al bioderecho. Libro homenaje a Carlos maria Romeo casabona. 3 solo en tapa blanda. El ejemplar cuenta con 199 páginas y figura bajo la referencia Tapa blanda · Comares desde el 14 de octubre de 2026.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Constitución, justicia y Estado de derecho: Libro homenaje a Pablo Lucas Murillo de la Cueva (Fuera de colección), de Luis Maria Diez Picazo, este título comparte la forma de libro homenaje pero enfoca el bioderecho. Con El empleo en el ámbito local, de Francisco Vila Tierno y otros, Juan Carlos Álvarez Cortés y otros, María Nieves Moreno Vida y otros, difiere por centrarse en la transición penal-bioderecho en 199 páginas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788490454930",
+        "isbn-9788425921704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7cd0e87630585de9",
-  "origen": "meta-web"
+  "fuente_hash": "01c3073d89b6242a",
+  "origen": "gemini-web"
 }

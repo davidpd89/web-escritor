@@ -4,28 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica centrada en Francesc Macià y Alfonso XII, como anuncia el título de José M. Carrera. Quien prefiera ficción contemporánea sin personajes históricos encontrará aquí un planteamiento opuesto.",
+      "texto": "El contraste entre Francesc Macià y el monarca citado en el título centra Vidas opuestas: Francesc Macià y Alfonso XII, de José M. Carrera. Resulta adecuado para lectores interesados en retratos políticos paralelos de la España del siglo XX.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La obra plantea un díptico de párrafos cortos y estilo periodístico sobre el primer presidente de la Generalitat moderna y el reinado borbónico previo a la Guerra Civil. El texto recoge también a Alfonso XIII de Borbón, dimitido tras las elecciones municipales de 1931 y exiliado en Roma.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, publicada por Laetoli en castellano, con 252 páginas. Para una novela histórica centrada en Francesc Macià y Alfonso XII, ese grosor permite leerla en papel en varias sesiones sin cargar un tomo voluminoso. Como regalo o para conservarla en la estantería, la tapa blanda exige más cuidado en las esquinas y el lomo que una encuadernación rígida.",
+      "texto": "Laetoli edita Vidas opuestas: Francesc Macià y Alfonso XII en tapa blanda de 252 páginas en castellano, identificada con el ISBN 9791399172256. La publicación figura el 14 de diciembre de 2026 y concentra el díptico histórico en un tomo de extensión media. El catálogo no registra otras encuadernaciones ni modalidades digitales.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de La sombra del odio, de Varios autores, centrada en el estallido de la Guerra Civil a partir de Alfonso Perea, Vidas opuestas: Francesc Macià y Alfonso XII contrapone dos trayectorias políticas. Con Hojas rojas, de Carles Martret i Adrubau, comparte el seguimiento de figuras históricas, pero aquí no se recorre una genealogía familiar.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388529016",
+        "isbn-9791399232462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d17b50cabb646ed5",
-  "origen": "meta-web"
+  "fuente_hash": "3eb18b3302b0ad8d",
+  "origen": "gemini-web"
 }

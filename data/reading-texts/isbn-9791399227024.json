@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ritual encaja con lectores que buscan historias de terror con elementos de misterio. Se sitúa fuera de las preferencias de quienes evitan las lecturas inquietantes o buscan una experiencia narrativa centrada en el humor.",
+      "texto": "Ritual, de Angela Pinaud, pertenece al ámbito del terror y aparece asociado editorialmente al misterio. Su título introduce la idea de una práctica ritual como elemento identificador de la obra, una referencia concreta para lectores adultos interesados en estas formas de narrativa.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 292 páginas, una extensión que permite distribuir la lectura en varias sesiones. El soporte físico facilita retomar el relato mediante un marcapáginas sin depender de dispositivos electrónicos.",
+      "texto": "Apache Libros presenta Ritual en tapa blanda, con una extensión de 292 páginas. Esta edición en castellano está identificada por el ISBN 9791399227024 y tiene fecha de publicación editorial del 2026-07-01.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Duérmete: 5 (Salem) y Ritual comparten su vinculación con lecturas de terror y títulos que evocan acciones concretas. La obra de David Jasso García se identifica con el número 5 de Salem, mientras que Angela Pinaud presenta Ritual como un título independiente de esa colección.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399126273"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1cf3af1fa1eee897",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

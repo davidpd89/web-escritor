@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan de la fantasía y de las historias sobre inventar y contar historias, con El alquimista de historias: 1 (Infantil-Juvenil) de Sonsoles Conde. No encaja con quien busque una novela realista o una lectura breve, porque se trata de una narración juvenil de 320 páginas con marco fantástico.",
+      "texto": "Pensado como arranque de serie —el título lo identifica como el n.º 1—, El alquimista de historias: 1 (Infantil-Juvenil) encaja con lectores juveniles que buscan fantasía en castellano. Sonsoles Conde sitúa la obra en el tránsito entre lo infantil y lo juvenil, con una extensión de 320 páginas que sostiene un arco largo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,15 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para llevar sus 320 páginas al instituto o de viaje. Funciona para una lectura seguida y para releer pasajes, sin la rigidez de una edición de consulta.",
+      "texto": "Con 320 páginas en tapa blanda, la edición de Editorial Verbum es la única vía de lectura registrada para El alquimista de historias: 1 (Infantil-Juvenil). Su encuadernación corresponde a Tapa blanda · Editorial Verbum, S.l., publicada el 2026-10-15.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Criaturas imposibles: Gran fenómeno internacional: 1 (La isla del tiempo), de Katherine Rundell, el título de Sonsoles Conde comparte el punto de partida de primer volumen con vocación fantástica. En cambio, Alicia En El Pais De Las Maravillas N/e (Aula de Literatura) - 9788468200392, de Luis Maristany Del Rayo, Lewis Carroll, Agustín Sánchez Aguilar aporta un marco clásico escolar distinto al planteamiento de 2026-10-15.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468200392",
+        "isbn-9788408286974"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5fbc49d871912252",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

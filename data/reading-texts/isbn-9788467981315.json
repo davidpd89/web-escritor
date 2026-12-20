@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con quienes siguen sagas de cómic y novela gráfica en castellano y no encaja con quien busque un volumen único o un tratado técnico. Casate con mi esposo 03: 3, obra de Sung Sojak y Studio Lico, reúne 276 páginas. El título lo identifica como el n.º 3.",
+      "texto": "Casate con mi esposo 03: 3, de Sung Sojak y Studio Lico, continúa una historia de relaciones sentimentales marcada por el engaño y la ruptura matrimonial. El título lo identifica como el n.º 3 y presenta a Jiwon intentando modificar la relación entre Sumin y Minhwan después de recibir una propuesta de matrimonio.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Jiwon recibe una propuesta matrimonial de Minhwan y trata de favorecer su acercamiento a Sumin. La revelación de un engaño modifica sus planes y desemboca en una ruptura durante un encuentro familiar. El conflicto combina relaciones sentimentales, decisiones estratégicas y consecuencias de la deslealtad.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Casate con mi esposo 03: 3 se ofrece en tapa blanda bajo el sello Norma Editorial. Sus 276 páginas favorecen una lectura cómoda en mano frente a tomos de mayor peso, sin alternativas en Kindle ni audiolibro. Como regalo, funciona mejor para quien ya colecciona el resto de la tirada.",
+      "texto": "Casate con mi esposo 03: 3 se presenta en tapa blanda, con 276 páginas. Norma Editorial publica esta entrega de Sung Sojak y Studio Lico en castellano, dentro de su catálogo de cómic y novela gráfica.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "autores",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Casate con mi esposo 02: 2, de Sung Sojak y Studio Lico, es el referente más cercano por compartir equipo creativo y continuidad de título. Se distinguen en el punto de la serie, ya que el título lo identifica como el n.º 3.",
+      "texto": "Casate con mi esposo 02: 2 comparte con Casate con mi esposo 03: 3 la autoría de Sung Sojak y Studio Lico y la continuidad de la misma historia. Los títulos las identifican como las entregas 2 y 3, respectivamente; la tercera desarrolla el intento de Jiwon de emparejar a Sumin con Minhwan y su decisión de romper el compromiso tras conocer el engaño.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +49,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8ac0a92e13f7359",
-  "origen": "gemini-web"
+  "fuente_hash": "880b17cd359c68d5",
+  "origen": "copilot-web"
 }

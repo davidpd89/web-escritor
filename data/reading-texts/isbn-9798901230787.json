@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Madre / The Mother se dirige a lectores adultos interesados en la novela histórica y en obras de cierta extensión. Sus 512 páginas permiten distinguirla de una lectura breve; encaja menos con quien busca fantasía, humor infantil o una novela corta.",
+      "texto": "José María Zavala firma La Madre / The Mother como novela histórica de 512 páginas. El título bilingüe y la extensión marcan una lectura larga dentro de ese género.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
         "numero_paginas"
@@ -13,31 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Madre / The Mother ofrece cuatro opciones: tapa dura para una edición física rígida, tapa blanda para manejar sus 512 páginas con una cubierta flexible, Kindle para leerlas en un dispositivo y audiolibro para escucharlas. La elección depende de si se prefiere conservar el volumen, transportarlo, leer en pantalla o prescindir de la lectura visual.",
+      "texto": "Ediciones B cita cuatro opciones para el ISBN 9798901230787: tapa dura, tapa blanda, Kindle y audiolibro. La referencia impresa de La Madre / The Mother suma 512 páginas y tiene fecha editorial de 2026-12-22. Esa amplitud de formatos distingue la salida de José María Zavala de una edición limitada a un solo soporte.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "titulo",
+        "numero_paginas",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Madre / The Mother puede compararse con La madre y El Padre Pío español: La vida desconocida de Fray Sebastián de Jesús (Best Seller | Ficción), obras vinculadas a José María Zavala. La madre aborda la fe, la maternidad y el perdón, mientras que El Padre Pío español: La vida desconocida de Fray Sebastián de Jesús (Best Seller | Ficción) se presenta como una historia de vida. La Madre / The Mother figura como novela histórica de 512 páginas.",
+      "texto": "La madre, también de José María Zavala, se presenta con fe, maternidad y perdón como ejes. La Madre / The Mother comparte autor y figura materna en el título, con el añadido bilingüe The Mother.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466685368",
-        "isbn-9788466396424"
+        "isbn-9788466685368"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0de2039db8e9de5d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

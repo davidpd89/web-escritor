@@ -1,30 +1,49 @@
 {
   "id": "isbn-9781664184589",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Máscaras: Derrumbando Paredes de Rony Joseph encaja con quien busca un texto breve de religión y espiritualidad. Con 108 páginas, se lee en pocas sesiones. Quien espere una novela contemporánea extensa o un ensayo académico no encontrará ese desarrollo aquí.",
+      "texto": "Rony Joseph titula Máscaras: Derrumbando Paredes una obra clasificada en religión y espiritualidad. Xlibris US la publica en castellano con 108 páginas. Máscaras y paredes son las imágenes que ordenan el título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "editorial",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Xlibris US, sus 108 páginas hacen un volumen ligero para llevar y anotar. En Kindle, el mismo contenido en castellano queda disponible en el móvil para lectura fragmentada. No consta edición en tapa dura ni audiolibro.",
+      "texto": "Xlibris US ofrece Máscaras: Derrumbando Paredes, de Rony Joseph, en tapa blanda y en Kindle. El impreso tiene 108 páginas en castellano y fecha 2021-07-15, clasificado en religión y espiritualidad. Se elige entre ese tomo breve en papel y su versión digital.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "EL amor y la felicidad están dentro de ti, de Luis Federico Méndez Bández, nombra amor y felicidad frente a las máscaras de Rony Joseph. La Culpa: el origen del sufrimiento, de Salvador Sánchez Camacho, se centra en la culpa y el sufrimiento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410906938",
+        "isbn-9791388477744"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8d17de7f944693f1",
+  "fuente_hash": "5a4f5d5db0d8f713",
   "origen": "meta-web"
 }

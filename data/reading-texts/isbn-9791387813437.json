@@ -1,28 +1,41 @@
 {
   "id": "isbn-9791387813437",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a profesionales interesados en el liderazgo y la planificación estratégica ante escenarios futuros. Su temática se distancia de las publicaciones centradas exclusivamente en contabilidad, fiscalidad o finanzas personales.",
+      "texto": "Miquel Lladó trata Anticiparse al futuro: Pensamiento estratégico y liderazgo anticipador para lectores de empresa. El subtítulo concreta la promesa: pensar estratégicamente y liderar anticipándose.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 256 páginas y permite realizar anotaciones directamente sobre el papel durante la lectura. El formato Kindle facilita consultar el contenido desde el móvil o un lector electrónico durante los desplazamientos.",
+      "texto": "Plataforma Editorial publica Anticiparse al futuro: Pensamiento estratégico y liderazgo anticipador en tapa blanda y Kindle. El impreso tiene 256 páginas; el Kindle elimina la encuadernación en tapa blanda.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Liderazgo silencioso: El poder de influir sin hacer ruido, de Fernando Díez Ruiz, comparte liderazgo con Miquel Lladó pero lo plantea silencioso. 100 aforismos de liderazgo y management humanista, de Xavier Marcet, se diferencia por su forma de 100 aforismos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388406393",
+        "isbn-9791388406195"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c8a0fc84e915b8b4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ab8e08d35cd309f6",
+  "origen": "meta-web"
 }

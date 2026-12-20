@@ -4,19 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica y misterio que sigan una carrera contra el tiempo alrededor de manuscritos. El subtítulo anuncia una verdad mortal ligada a esos manuscritos, así que hay tensión y riesgo. No encaja con quien busque una historia contemporánea sin componente histórico ni peligro.",
+      "texto": "Gilly Macmillan plantea una carrera contra el tiempo donde cada manuscrito puede ocultar una verdad mortal. La biblioteca en llamas se presenta con la referencia HISTÓRICA en el título y suma 352 páginas.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en la edición de Stefano Books. Sus 352 páginas dan un volumen manejable para leer a diario y transportar. Es la opción en papel para quien no quiera depender de una pantalla.",
+      "texto": "Stefano Books edita La biblioteca en llamas en tapa blanda, con 352 páginas. No aparece otra opción entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "edicion",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La esposa del zorro (HISTÓRICA), de Yangsze Choo, comparte la referencia HISTÓRICA en el título. La biblioteca en llamas, de Gilly Macmillan, gira en cambio en torno a manuscritos y una verdad mortal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387595388"
       ]
     }
   ],

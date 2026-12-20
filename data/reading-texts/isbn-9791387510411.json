@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la lectura y en cómo acompaña el crecimiento, que buscan un ensayo de Miguel Beas Miranda. No encaja con quien busque una novela, porque Nacemos para leer. Leemos para crecer es un ensayo.",
+      "texto": "Miguel Beas Miranda plantea la lectura como crecimiento ya en el doble enunciado de su título sobre nacer, leer y crecer. Educación lo publica como ensayo de 222 páginas en castellano, centrado en leer para crecer.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Educación, sus 222 páginas en castellano permiten subrayar y volver a pasajes concretos durante una lectura pausada. En Kindle se lleva entero en el móvil para leer en ratos cortos sin cargar con el libro físico. La edición en tapa blanda se abre con comodidad para anotar al margen, mientras que la de Kindle facilita retomar justo donde se quedó.",
+      "texto": "Educación publica Nacemos para leer. Leemos para crecer en tapa blanda y en Kindle. La edición impresa en castellano tiene 222 páginas; Kindle es la versión digital.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
         "idioma",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crecer sin calle: La educación que recibimos cuando la vida ocurría fuera de casa también vincula crecer y educación, pero desde la calle y fuera de casa. Nacemos para leer. Leemos para crecer vincula ese crecimiento a la lectura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399303964"
       ]
     }
   ],

@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 2 de Becados de la LUHS, así que encaja con quien ya sigue esa serie de Romance. No encaja con quien busca una novela autoconclusiva sin relación con entregas anteriores.",
+      "texto": "Becados de la LUHS da nombre a la serie de Nazaret Rodríguez, y el título lo identifica como el n.º 2. Aunque nunca lo sepas es una novela de romance, por lo que conviene seguir el orden de la serie.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 368 páginas funcionan para lectura en casa y préstamo. En Kindle permite llevar Aunque nunca lo sepas: 2 (Becados de la LUHS) de Nazaret Rodríguez completo en el móvil y retomar donde se dejó.",
+      "texto": "368 páginas tiene la tapa blanda de Nazaret Rodríguez Peinado, en castellano. También hay Kindle, así que la elección es entre esa edición impresa y la digital. La impresa lleva el ISBN 9788409930685.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde aún late el verano: Cuando el amor deja de esconderse: 2 (Un amor de verano) también es una segunda entrega romántica. Aunque nunca lo sepas se sitúa en Becados de la LUHS, mientras aquel título se anuncia dentro de Un amor de verano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409928682"
       ]
     }
   ],

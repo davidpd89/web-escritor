@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica de Aitana Castaño y Alfonso Zapico en 208 páginas. No encaja con quien prefiera lectura infantil o humor gráfico, porque Carboneras: 26 figura en novela histórica.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Pez de Plata en castellano, con 208 páginas de Aitana Castaño y Alfonso Zapico. El volumen se maneja bien en papel para leerlo en casa o llevarlo encima sin cubierta rígida. No hay opción en pantalla en esta ficha, así que Carboneras: 26 se lee en físico.",
+      "texto": "Aitana Castaño y Alfonso Zapico firman Carboneras: 26 para quien busca novela histórica en castellano. Pez de Plata lo sitúa también en narrativa contemporánea, una doble etiqueta que marca su encaje.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "idioma",
+        "categorias",
+        "sinopsis_editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "208 páginas en rústica componen el volumen de Pez de Plata de Carboneras: 26, de Aitana Castaño y Alfonso Zapico, fechado el 22 de marzo de 2021. Está en castellano, con ISBN 9788412078480. La presentación registrada es Tapa blanda · Pez de Plata, la única encuadernación de la ficha.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "idioma",
+        "isbn13",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las madrinas: 58 comparte la autoría de Aitana Castaño y Alfonso Zapico, con el 58 en el título frente al 26 de Carboneras: 26. Café Budapest (Sillón Orejero), solo de Alfonso Zapico, cambia además de colección al llevar Sillón Orejero.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399038934",
+        "isbn-9788410332867"
       ]
     }
   ],

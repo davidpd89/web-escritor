@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil y con una lectura breve de 52 páginas de Antonio Skármeta. Quien busca actividades o preguntas encontrará un libro infantil narrativo, no un cuaderno de juegos.",
+      "texto": "La composición (Especial) (Libros de América) es una obra infantil de Antonio Skármeta. Su identificación como parte de Libros de América y su extensión de 52 páginas permiten situarla entre las publicaciones infantiles breves, con un título centrado en la composición.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 52 páginas y facilita compartir el libro en casa o en clase. También es la presentación adecuada para regalar La composición (Especial) (Libros de América).",
+      "texto": "Las 52 páginas de La composición (Especial) (Libros de América) se presentan en tapa dura. Ediciones Ekaré publica esta edición en castellano de la obra de Antonio Skármeta, fechada en diciembre de 2025. El volumen lleva las identificaciones Especial y Libros de América.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El jardín secreto (edición especial conmemorativa) (Ediciones Conmemorativas) comparte con La composición (Especial) (Libros de América) su presentación como edición especial de una obra literaria. Frances Hodgson Burnett firma la primera, identificada como conmemorativa, mientras que Antonio Skármeta aparece en una publicación vinculada a Libros de América. La diferencia comprobable está en el carácter conmemorativo de una edición y la identificación editorial de la otra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491058489"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "49a8c3671a4d5c39",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

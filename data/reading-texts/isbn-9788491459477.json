@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El oso proteston (Álbumes ilustrados) está dirigido a niños que disfrutan de las historias ilustradas y a familias interesadas en abordar cuestiones relacionadas con el comportamiento. Sus 32 páginas favorecen la lectura compartida frente a las narraciones infantiles de mayor extensión.",
+      "texto": "El oso proteston (Álbumes ilustrados) está destinado al público infantil y presenta a un oso caracterizado por sus protestas. Herve le Goff firma este título de la colección Álbumes ilustrados, publicada por Picarona. La obra combina un protagonista animal con una característica de comportamiento expresada en el título.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una encuadernación rígida adecuada para la manipulación frecuente durante la lectura infantil. Las 32 páginas del álbum permiten compartir una sesión de lectura breve entre adultos y niños.",
+      "texto": "Las 32 páginas de El oso proteston (Álbumes ilustrados) se presentan en tapa dura. Picarona publica esta edición en castellano de Herve le Goff, identificada mediante el ISBN 9788491459477. El volumen pertenece a Álbumes ilustrados y está fechado el 2026-10-05.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Desordenasaurio (Álbumes ilustrados), de Rachel Bright, comparte con El oso proteston (Álbumes ilustrados) la presencia de un personaje animal definido por su comportamiento. Rachel Bright utiliza el desorden como rasgo identificador, mientras que Herve le Goff presenta un oso protestón. Ambos títulos pertenecen a Álbumes ilustrados, pero plantean características distintas de sus protagonistas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788414074121"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ec90b04907bc77f0",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

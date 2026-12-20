@@ -4,32 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la genealogía, la historia familiar y la transmisión de los linajes. Su temática especializada queda alejada de quienes buscan una introducción general a la historia o una narración de ficción.",
+      "texto": "Genealogistas e investigadores de linajes nobiliarios encuentran aquí un estudio centrado en la línea de varones agnados de Casa De Cabrera En Cordoba: Obra Genealogica Histórica, Dedicada A El Señor D. Fernando De Cabrera, Mendez De Sotomayor ... Que Lleva En Cordoba La Unica Linea De Varones Agnados De Esta Casa. Francisco Ruano y Joannes Ribadas dedican la obra a D. Fernando De Cabrera, Mendez De Sotomayor en su edición de Legare Street Press.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra aborda la historia de una casa familiar desde una perspectiva genealógica. Su estudio se centra en las relaciones de parentesco y en la continuidad del linaje por vía masculina.",
+      "texto": "La genealogía nobiliaria articulada alrededor de la casa Cabrera vertebra el volumen. Su enfoque documental reúne filiaciones y referencias dedicadas a D. Fernando De Cabrera, Mendez De Sotomayor bajo el sello Legare Street Press.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 612 páginas en un volumen físico. Su extensión permite plantear la lectura por sesiones y utilizar el ejemplar para consultas genealógicas con anotaciones o marcadores.",
+      "texto": "Seiscientas doce páginas en tapa blanda conforman la edición de Legare Street Press publicada el 2023-07-18. El catálogo registra únicamente Tapa blanda para el ISBN 9781021179142 en español.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia Genealógica Y Heráldica De La Monarquía Española: Casa Real Y Grandes De España, Volume 3... comparte la filiación dinástica, mientras Casa De Cabrera En Cordoba: Obra Genealogica Histórica, Dedicada A El Señor D. Fernando De Cabrera, Mendez De Sotomayor ... Que Lleva En Cordoba La Unica Linea De Varones Agnados De Esta Casa acota el foco a una sola rama. La Corte En Córdoba: Reseña Histórica De La Recepcion Y Estancia De Ss. Mm. Y Aa. En La Provincia De Córdoba En 1862... prioriza el linaje frente a la crónica de recepción regia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021291479",
+        "isbn-9781021274434"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "186b1d06d41ba591",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

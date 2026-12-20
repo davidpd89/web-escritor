@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere un relato corto sobre fracaso y actividad empresarial contado en primera persona por Juan Carlos Rodríguez Pérez. No encaja con quien busca un manual académico o biografías históricas extensas, porque son 114 páginas encuadradas en desarrollo personal y economía.",
+      "texto": "El fracaso es el tema que articula Hasta los cojones de fracasar, de Juan Carlos Rodríguez Pérez. La obra combina el ámbito del desarrollo personal con referencias a la experiencia biográfica y al mundo económico, según su clasificación editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, edición de Editorial Anáfora en tapa blanda, con 114 páginas. Con esa extensión cabe en cualquier bolso, se lee en una tarde y se subraya sin miedo para repasar el relato de Juan Carlos Rodríguez Pérez. En blanda también resulta más sencillo para prestar y regalar que un volumen de referencia.",
+      "texto": "Hasta los cojones de fracasar, de Juan Carlos Rodríguez Pérez, tiene una edición de 114 páginas en tapa blanda, publicada por Editorial Anáfora. Es una obra de extensión breve que reúne materias de desarrollo personal, biografías y memorias, y economía y empresa. La edición está en castellano y lleva fecha del 26 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "categorias",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Horneando el éxito / Baking Success, de Gabriel Torres, y Hasta los cojones de fracasar, de Juan Carlos Rodríguez Pérez, sitúan los resultados personales o profesionales en el centro de sus títulos. La diferencia es el punto de partida: Gabriel Torres identifica el éxito, mientras que Juan Carlos Rodríguez Pérez plantea explícitamente el fracaso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073878982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e8969c5da906504f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,28 +1,49 @@
 {
   "id": "isbn-9781664237599",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de religión y espiritualidad interesados en las señales de los tiempos que anuncia el título. Sus 90 páginas no encajan con quien busca un tratado extenso.",
+      "texto": "Joe Irizarry centra Señales De Los Tiempos En 2020 en ese año y en El Comienzo De Los Dolores. Westbow Press lo clasifica en religión y espiritualidad. Con 90 páginas en castellano, es una obra corta sobre ese momento concreto.",
       "evidencias": [
+        "autores",
         "titulo",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se tiene el ejemplar físico de 90 páginas de Señales De Los Tiempos En 2020: El Comienzo De Los Dolores, útil para subrayar y prestar. En Kindle se lleva en el móvil y se lee en trayectos cortos sin cargar otro libro. Para regalo encaja mejor el papel; para una primera lectura fuera de casa, la edición digital ocupa menos.",
+      "texto": "Westbow Press publica Señales De Los Tiempos En 2020: El Comienzo De Los Dolores en tapa blanda y en Kindle. El impreso de Joe Irizarry tiene 90 páginas en castellano y fecha 2021-06-29. Es una obra breve de religión y espiritualidad, así que la elección es entre ese tomo corto en papel y la edición digital.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida después del adiós: Una historia de señales, amor, esperanza y fe en Jesucristo comparte la palabra señales con el título de Joe Irizarry. Carmen Hernández. Notas biográficas: 134 (MAIOR) se centra en cambio en una persona concreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788422022046",
+        "isbn-9788410645073"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c8b073b93dd8474",
+  "fuente_hash": "ca95bb37d3cda5ca",
   "origen": "meta-web"
 }

@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños que disfrutan de los álbumes ilustrados y de la lectura compartida con adultos. Sus 20 páginas corresponden a una lectura breve, distinta de los libros infantiles de narrativa extensa.",
+      "texto": "Infantil y Álbumes ilustrados definen El tren del País de los Sueños (Álbumes ilustrados), de Becky Watson. Editorial Luis Vives lo publica en castellano con solo 20 páginas. El tren y el País de los Sueños son los dos elementos que anuncia el título.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 20 páginas en un volumen físico destinado al público infantil. La cubierta rígida facilita su conservación cuando se utiliza para lecturas compartidas o se manipula con frecuencia.",
+      "texto": "Únicamente tapa dura consta para El tren del País de los Sueños (Álbumes ilustrados). Editorial Luis Vives lo edita en castellano con 20 páginas e ISBN 9788414074220. No hay Kindle ni tapa blanda registrados, y la fecha es el 15 de octubre de 2026.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Busca busca en el bosque (Álbumes ilustrados) comparte la colección Álbumes ilustrados con El tren del País de los Sueños (Álbumes ilustrados). Uno anuncia un bosque para buscar; el otro, un tren hacia el País de los Sueños.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788414065990"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6d2a502c6ee56298",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

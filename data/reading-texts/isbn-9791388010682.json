@@ -1,42 +1,45 @@
 {
   "id": "isbn-9791388010682",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Economía y empresa y Derecho que buscan Sol y fortuna de Luciano José García-Baylleres en 250 páginas. No encaja con quien busca novela o guía práctica de empresa con casos actuales.",
+      "texto": "Sol y fortuna, firmado por Luciano José García-Baylleres, reúne en 250 páginas una obra vinculada a la economía y al derecho. Publicada por Universo de Letras el 2026-09-22, sirve como referencia inicial para quienes consultan ambos campos en castellano.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 250 páginas de Universo de Letras funcionan para anotar y prestar. En Kindle, ese mismo texto se lleva entero en el móvil y facilita la consulta rápida.",
+      "texto": "Universo de Letras edita Sol y fortuna en Tapa blanda y en Kindle. La edición impresa en castellano cuenta con 250 páginas, mientras que el formato Kindle ofrece la misma obra en soporte digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Adios capitalismo: 9 (Papeles de Trabajo), de Agustin V Startari, coincide en Economía y empresa pero con distinto recorte temático y autoría. Frente a Bitcoin: una nueva forma de propiedad privada (Ventana Abierta), de Clara García Prieto, comparte el área económica y jurídica, aunque Sol y fortuna no se presenta centrado en un activo concreto.",
+      "texto": "Sol y fortuna comparte terreno con Bitcoin: una nueva forma de propiedad privada (Ventana Abierta), de Clara García Prieto, al situarse en el cruce entre propiedad y economía. A diferencia de El precio del suelo: Una historia de nuestro bien más preciado, desde el feudalismo a la burbuja inmobiliaria (ACTUALIDAD), de Mike Bird, aquí no figura un recorrido histórico delimitado por eras.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798215871898",
-        "isbn-9788430994205"
+        "isbn-9788430994205",
+        "isbn-9788411005302"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e44b9237a11bb435",
-  "origen": "meta-web"
+  "fuente_hash": "2a0b29b297439b81",
+  "origen": "gemini-web"
 }

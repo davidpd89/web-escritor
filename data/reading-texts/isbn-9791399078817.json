@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia del Oeste americano y en el sello especializado de Desperta Ferro Ediciones. Quienes busquen ficción romántica, guías rápidas o manuales ajenos a la historia no encontrarán su terreno.",
+      "texto": "Deadwood. Oro, revólveres y whisky en el salvaje Oeste (HISTORIA DE AMERICA), de Peter Cozzens, anuncia oro, revólveres y whisky en el salvaje Oeste. Su terreno es la historia, con biografías y memorias y ensayo también citados por la editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de 464 páginas sirve para estudio o lectura sostenida en mesa y se adapta bien a biblioteca personal. No se ofrece en tapa dura, Kindle ni audiolibro en este catálogo.",
+      "texto": "Desperta Ferro Ediciones edita Deadwood. Oro, revólveres y whisky en el salvaje Oeste (HISTORIA DE AMERICA) en tapa blanda, con 464 páginas en castellano e ISBN 9791399078817. Es el único formato que consta, sin Kindle ni tapa dura.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "formato_edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "sinopsis_editorial",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo la sombra del Vesubio: Vida de Plinio: 120 (Biblioteca de Ensayo / Serie mayor), de Daisy Dunn, centra su título en Plinio y el Vesubio. Deadwood. Oro, revólveres y whisky en el salvaje Oeste (HISTORIA DE AMERICA) centra el suyo en Deadwood y el salvaje Oeste.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418708459"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c20d356b9b9118dc",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -1,33 +1,42 @@
 {
   "id": "isbn-9791388514364",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales sanitarios que necesitan un protocolo de exploración venosa de miembros inferiores. No encaja con lectores de narrativa o divulgación general, porque Ecografía doppler venoso de miembros inferiores: Protocolo de exploración, de Playformación SL, es un manual incluido en ciencia.",
+      "texto": "La exploración venosa mediante Doppler en las piernas define el alcance de Ecografía doppler venoso de miembros inferiores: Protocolo de exploración, obra de Playformación SL. Su contenido se centra en ese estudio vascular concreto dentro de los manuales de formación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda en la edición de Playformación Editorial Docente, con 89 páginas en castellano. El peso reducido permite tener Ecografía doppler venoso de miembros inferiores: Protocolo de exploración, de Playformación SL, junto al equipo y subrayar el protocolo. Su extensión breve facilita una lectura completa en una tarde antes de la práctica.",
+      "texto": "Playformación Editorial Docente ofrece esta edición en tapa blanda con 89 páginas en castellano, publicada el 2026-10-13. No figuran otras presentaciones para este título.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "formatos_disponibles"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Ecografía doppler de los troncos supraaórticos: Protocolo de exploración comparte el estudio Doppler y la autoría de Playformación SL, pero aplica el protocolo a los vasos supraaórticos en lugar de a los miembros inferiores. En comparación con Ecografía de hombro: Protocolo de exploración, se separa la modalidad Doppler vascular de la exploración de una articulación.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388514357",
+        "isbn-9791388514180"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e881b64b25c16b35",
-  "origen": "meta-web"
+  "fuente_hash": "023475d1ccfd4176",
+  "origen": "gemini-web"
 }

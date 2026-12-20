@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lector que sigue manga romántico en castellano y busca un inicio de serie. Planeta Manga: El violinista y el nerd nº 01: 1 (Universo Planeta Manga), de Inma R., tiene 232 páginas y la editorial lo incluye en cómic y novela gráfica y novela juvenil, así que no encaja si se quiere novela solo en texto o historia autoconclusiva.",
+      "texto": "Inma R. abre Planeta Manga: El violinista y el nerd nº 01 dentro de Universo Planeta Manga. El título junta a un violinista y un nerd y se clasifica entre romance, juvenil y cómic y novela gráfica. Son 232 páginas para este primer número identificado.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda según formatos disponibles. Con 232 páginas mantiene el formato habitual de Planeta Cómic, fácil de coleccionar y de leer en el orden de viñetas propio del manga.",
+      "texto": "Planeta Cómic lo publica en tapa blanda con 232 páginas. No consta otra presentación para este nº 01.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Planeta Manga: Just Friends (Universo Planeta Manga), de Ana Oncina Tortosa, comparte colección y formato manga. El violinista y el nerd se distingue por llevar nº 01 y la autoría de Inma R.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387779955",
+        "isbn-9791387781248",
+        "isbn-9788413426280"
       ]
     }
   ],

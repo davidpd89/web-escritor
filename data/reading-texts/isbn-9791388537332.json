@@ -4,38 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan aventuras y tiempo libre en un libro de 40 páginas. Las hermanas de la Isla mágica: 0 (WOOOBOOKS), de Ana Pérez Salvatierra, pone a unas hermanas y una isla mágica en el título, así que no encaja con quien espera un misterio detectivesco o un libro de datos.",
+      "texto": "Una pelea por llegar primera y por un trozo de bizcocho enfrenta a Sara con Clara en su isla. Para niños con hermanos, el punto está en que el enfado parte el suelo y solo reconciliarse les permite volver a compartir hogar.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Ana Pérez Salvatierra cuenta la historia en 40 páginas para leerla seguida, de los juegos en la naturaleza a la pelea que divide la isla. El recorrido permite detenerse en el momento del orgullo y en el perdón mutuo que cierra el conflicto entre Sara y Clara.",
+      "evidencias": [
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, en la edición de Babidi-bú. Con 40 páginas, la cubierta rígida ayuda a que aguante lecturas repetidas y a que se mantenga bien si se regala o se guarda junto a otros libros infantiles.",
+      "texto": "Sara y Clara protagonizan las 40 páginas que Babidi-bú publica en tapa dura y en castellano. Ana Pérez Salvatierra firma esta edición de Las hermanas de la Isla mágica: 0 (WOOOBOOKS), sin versión en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "numero_paginas",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Detective Flory en el misterio de los juegos perdidos (WOOOBOOKS), de Francis J. Quirós, porque ambos comparten la referencia WOOOBOOKS en el título. La diferencia está en el tipo de aventura anunciada: aquí unas hermanas en una isla mágica y allí una detective ante unos juegos perdidos.",
+      "texto": "Lucas y la puerta escondida: 0 (Triceratops) comparte el formato breve infantil, pero aquí el motor no es una puerta sino la grieta que parte la isla de Sara y Clara. La diferencia está en el conflicto: discusiones y venganzas entre hermanas frente a una búsqueda tras una puerta.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388436581"
+        "isbn-9791388150449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce5bcf75e34bb7d5",
+  "fuente_hash": "11dc5e9ac9ef4a73",
   "origen": "meta-web"
 }

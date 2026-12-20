@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una aproximación desde la neurociencia a la identidad de género, con enfoque de psicología y divulgación científica. No encaja con quien espera ficción o una guía clínica práctica, porque el libro de Dra. Emilia Redolar es ensayo divulgativo.",
+      "texto": "La identidad de género examinada desde la neurociencia es el asunto central de Lo que somos bajo la piel: La identidad de género desde la neurociencia (Imago Mundi). Dra. Emilia Redolar plantea una lectura para adultos interesados en la relación entre cerebro, identidad y psicología desde una perspectiva científica.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Lo que somos bajo la piel: La identidad de género desde la neurociencia (Imago Mundi) suma 400 páginas y resulta más cómodo para subrayar y consultar. En Kindle se lleva entero en el móvil y permite búsquedas rápidas del texto.",
+      "texto": "Lo que somos bajo la piel: La identidad de género desde la neurociencia (Imago Mundi) se ofrece en tapa blanda y Kindle. La edición impresa de Ediciones Destino consta de 400 páginas en castellano y lleva el ISBN 9788423370511; Kindle es la alternativa electrónica.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El extraño orden de las cosas: La vida, los sentimientos y la creación de las culturas (Imago Mundi) comparte con Lo que somos bajo la piel: La identidad de género desde la neurociencia (Imago Mundi) el interés por explicar aspectos de la experiencia humana desde la ciencia. Antonio Damasio relaciona sentimientos y cultura, mientras Dra. Emilia Redolar delimita su estudio a la identidad de género desde la neurociencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788423368587"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b2c780e5d1f59e51",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

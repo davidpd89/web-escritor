@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los misteriosos casos de la avenida Ginnami (NEFELIBATA) encaja con lectores que buscan enigmas dentro de la narrativa contemporánea. Sus 416 páginas ofrecen una lectura de considerable extensión, menos ajustada a quienes prefieren relatos breves o historias ajenas al misterio.",
+      "texto": "La avenida Ginnami da nombre y escenario a Los misteriosos casos de la avenida Ginnami (NEFELIBATA), de Magi Inoue. Sus 416 páginas y los casos en plural lo sitúan para quien busca misterio contemporáneo extenso dentro de NEFELIBATA, no una novela corta de un solo enigma.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite disfrutar de las 416 páginas en papel y marcar el punto de lectura entre sesiones. Kindle resulta funcional para quienes leen durante sus desplazamientos, pues evita transportar un volumen de esa extensión y permite adaptar el tamaño de letra.",
+      "texto": "Duomo Ediciones lo publica en tapa blanda con 416 páginas y también en Kindle. No aparece audiolibro ni tapa dura entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colgada (NEFELIBATA), de Asako Yuzuki, comparte la colección NEFELIBATA con Magi Inoue. Los misteriosos casos de la avenida Ginnami (NEFELIBATA) anuncia varios casos en una avenida, frente al título singular Colgada (NEFELIBATA).",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387574734"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dab84c19bc079e18",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

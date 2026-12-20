@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía breve que aceptan un libro de 60 páginas de Fran Garcerá, con Multiverso en el título. No encaja con quien busca novela o ensayo extenso, aunque la edición se sitúa también cerca de ensayo y filosofía.",
+      "texto": "Fran Garcerá firma Egwyddor: 5 (Multiverso), un libro de 60 páginas clasificado en Poesía por Kaótica Libros. El título lo identifica como el n.º 5 y sitúa Multiverso entre paréntesis, dos datos que lo distinguen dentro de la obra de Fran Garcerá. La fecha editorial es 2025-01-01.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, suficiente para un volumen de 60 páginas que se lee y se guarda sin peso. No consta Kindle, por lo que la lectura en móvil no figura entre las opciones de esta edición.",
+      "texto": "60 páginas en tapa blanda forman Egwyddor: 5 (Multiverso) en la salida de Kaótica Libros fechada el 2025-01-01. Fran Garcerá es el autor de esta edición en castellano, con ISBN 9788412855876. Kindle y audiolibro no están entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Javier Sánchez Aguilar: Antología poética de Javier Sánchez Aguilar se presenta como antología, mientras Egwyddor: 5 (Multiverso) se identifica con un número y la palabra Multiverso. Pruebas de haber vivido de Francisco Manuel Ruiz Ramos comparte vecindad poética y cambia de autor y de título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781470909178",
+        "isbn-9791388292194"
       ]
     }
   ],

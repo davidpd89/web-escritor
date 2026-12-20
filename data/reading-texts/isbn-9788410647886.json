@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Operación Blackout está dirigida a lectores adultos que buscan espionaje, conspiraciones internacionales y amenazas relacionadas con infraestructuras críticas. Su conflicto parte de un apagón eléctrico europeo y del regreso de un agente de inteligencia; no se centra en investigaciones policiales de ámbito doméstico ni en enigmas cotidianos.",
+      "texto": "Aficionados al espionaje institucional encuentran en Operación Blackout el regreso al servicio de Anxo Pereira, veterano agente del CNI. Jorge Gómez Pena apoya el relato en su etapa previa como exagente de contrainteligencia del CNI. La trama gira en torno a un apagón eléctrico masivo que paraliza Europa.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Operación Blackout es un thriller de espionaje construido alrededor de una crisis energética y una operación de inteligencia. Anxo Pereira, antiguo agente del CNI, debe investigar una conspiración de alcance internacional, con decisiones que afectan a la seguridad colectiva y una amenaza que aumenta conforme avanza la investigación.",
+      "texto": "Un thriller de espionaje con escenarios internacionales define la propuesta de Operación Blackout. Cada pista acerca a Anxo Pereira a una conspiración vinculada a un apagón eléctrico masivo en Europa.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -22,16 +22,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Operación Blackout se publica en tapa blanda y Kindle, con una edición física de 256 páginas. La tapa blanda permite conservar y prestar el volumen, mientras que Kindle facilita llevar la novela en un dispositivo electrónico sin transportar el ejemplar impreso.",
+      "texto": "Harpercollins ofrece Operación Blackout en tapa blanda de 256 páginas y en edición Kindle. La edición en castellano consta con fecha de publicación 2026-11-04.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La caza del ejecutor: Edición limitada a precio especial (Colección Especial), de Vicente Vallés, vinculada a la huida de un responsable de inteligencia exterior ruso, Operación Blackout sitúa el detonante en un apagón en Europa. Con El persa (Novela (Best Seller)), de David McCloskey, comparte el tablero de servicios secretos, aunque aquí el foco parte del CNI español.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387928612",
+        "isbn-9788467084382"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2315fe615efa6654",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

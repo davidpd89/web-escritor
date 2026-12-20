@@ -4,38 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de romance que ya conozcan el inicio de la serie y busquen 400 páginas en tapa dura. Quien espere una historia autoconclusiva o un registro ajeno a la narrativa juvenil encontrará menos encaje. La fecha de publicación coincide con la de las otras entregas listadas.",
+      "texto": "Save You lleva en el título el n.º 2 de Maxton Hall, de Mona Kasten. Quien sigue la serie en orden tiene aquí el volumen intermedio, identificado también como Edición especial de Editorial Planeta.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "fecha_publicacion"
+        "titulo",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta entrega figura como Maxton Hall 2 (Edición especial): Save You, firmada por Mona Kasten y editada por Editorial Planeta. El título lo identifica como el n.º 2 y cuenta con 400 páginas publicadas el 2025-03-26. Mantiene el acabado en tapa dura de la colección.",
+      "texto": "Editorial Planeta publicó esta Edición especial el 2025-03-26 con el subtítulo Save You. Esa denominación y la fecha distinguen el ejemplar de otras presentaciones de Maxton Hall 2.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
         "editorial",
         "fecha_publicacion",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La ficha recoge únicamente tapa dura para sus 400 páginas en castellano. Es un formato sólido para completar una estantería o regalar junto al resto de la colección. No ofrece opciones digitales ni de audio en este catálogo.",
+      "texto": "400 páginas suma Save You en tapa dura. No hay constancia de tapa blanda, Kindle o audiolibro, así que el formato disponible es únicamente el rígido.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Maxton Hall 1 (Edición especial): Save Me, de Mona Kasten, precede en numeración a Save You dentro de la misma serie. Maxton Hall 3 (Edición especial): Save Us, también de Mona Kasten, continúa después, por lo que el orden marca la diferencia principal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408300533",
+        "isbn-9788408300557"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5af0804b21811ee9",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

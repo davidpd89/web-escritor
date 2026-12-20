@@ -4,31 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados en conflictos familiares, divorcio y retratos psicológicos intensos. Quien busque una historia romántica ligera o una trama de acción encontrará aquí un tono muy distinto.",
+      "texto": "Un divorcio anunciado una noche en el dormitorio abre La primera casa, de Avni Doshi. Quien siga el derrumbe de un matrimonio de trece años, con dos hijas en la casa construida juntos, encontrará ese psicodrama.",
       "evidencias": [
         "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Avni Doshi plantea un psicodrama en torno a una mujer cuyo marido le pide el divorcio tras trece años de matrimonio. Aislada con sus dos hijas, revisa su carta astral, afronta la intromisión de sus padres y de su hermana y entrelaza sus recuerdos con antiguos mitos.",
+      "texto": "Carta astral, cigarras anunciadas, padres que se entrometen y una hermana perfecta rodean a la protagonista aislada. Mitos de mujeres decapitadas y diosas vengativas se entrelazan con recuerdos de infancia y vida conyugal.",
       "evidencias": [
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 272 páginas, la Tapa blanda resulta cómoda para leer en mano durante varias sesiones o para regalar en papel. La opción en Kindle permite llevar el texto completo en el móvil o en un lector electrónico.",
+      "texto": "272 páginas en tapa blanda de Gatopardo Ediciones contienen el psicodrama matrimonial de Avni Doshi en La primera casa. Kindle aparece también, sin tapa dura entre los formatos registrados.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bosadi presenta a Naledi, que pensaba tener casa, marido y futuro por estrenar. Avni Doshi parte del anuncio de divorcio tras trece años y deja a su protagonista con dos hijas y una horda de cigarras en camino.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399126099"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d306cd2e9252da18",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

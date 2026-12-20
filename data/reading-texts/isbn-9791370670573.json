@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción interesados en una obra de 230 páginas firmada por Enrique \"Terry\". No encaja con quien busca narrativa infantil ni un texto breve de consulta.",
+      "texto": "Quien busque narrativa contemporánea de extensión media encontrará ¿Por qué no escribe usted un libro?, firmado por Enrique \"Terry\". Su planteamiento parte de la pregunta del propio título, en castellano y con 230 páginas.",
       "evidencias": [
-        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "autores"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¿Por qué no escribe usted un libro?, de Enrique \"Terry\", consta solo en tapa blanda, sin alternativa digital registrada para leer en pantalla. Con 230 páginas, el volumen en papel resulta ligero para trayectos y para leer fuera de casa sin cargar una edición gruesa. Quien prefiera subrayar o prestar el ejemplar tendrá que hacerlo sobre ese único formato.",
+      "texto": "Grupo Editorial Círculo Rojo edita ¿Por qué no escribe usted un libro? en Tapa blanda, con 230 páginas fechadas el 28 de octubre de 2026. Es la única opción disponible en el catálogo para esta obra de Enrique \"Terry\".",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El día después del silencio, de Maria Pilar López García: El día después del silencio, de Maria Pilar López García., esta obra de Enrique \"Terry\" se apoya en un título interrogativo y metadiscursivo. También difiere de Donde Nadie Responde, de Fran Rosmarino: Donde Nadie Responde, de Fran Rosmarino. en el punto de partida del relato, manteniendo el marco de ficción en español.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370674175",
+        "isbn-9791370674687"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e836961307bb6c29",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

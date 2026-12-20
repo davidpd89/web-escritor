@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere acercarse a la física desde los átomos hasta los agujeros negros sin leer un tratado extenso. Sus 176 páginas lo dejan fuera para quien busca una novela o un manual técnico con ejercicios.",
+      "texto": "Desde los átomos hasta los agujeros negros marca el recorrido de Alba Moreno en La vida es física: Desde los átomos hasta los agujeros negros (Divulgación). Quien busque una panorámica física amplia, no un tema único, encuentra aquí ese arco completo.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La vida es física: Desde los átomos hasta los agujeros negros (Divulgación), de Alba Moreno, se ofrece en tapa blanda como libro de bolsillo de Booket. Sus 176 páginas se llevan bien en el bolso para leer por tramos, subrayar pasajes sobre átomos o agujeros negros y volver a consultarlos en papel. Quien suela leer en el móvil o en lector electrónico tendrá que contar con que esta edición es impresa y se maneja como un ejemplar breve de consulta.",
+      "texto": "Booket publica 176 páginas en tapa blanda, dentro de libro de bolsillo. No consta Kindle ni audiolibro entre los formatos de esta edición.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cerebro, el teatro del mundo: Descubre cómo funciona y cómo crea nuestra realidad (Divulgación) concentra su mirada en el cerebro, mientras Alba Moreno va de los átomos a los agujeros negros. Gracias a la vida: La naturaleza indispensable (Divulgación) desplaza el foco hacia la naturaleza.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408307990",
+        "isbn-9788423369539"
       ]
     }
   ],

@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carlos III centra esta biografía de Robert Hardman, pensada para quien sigue vidas reales y figuras públicas. Quien prefiera ficción o una lectura breve se enfrenta a 432 páginas de recorrido biográfico.",
+      "texto": "Robert Hardman centra Carlos III: Su verdadera historia (BIOGRAFIAS Y MEMORIAS) en la figura de Carlos III. Sus 432 páginas plantean una biografía extensa, no una semblanza breve, publicada por La Esfera de los Libros.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Carlos III: Su verdadera historia (BIOGRAFIAS Y MEMORIAS), de Robert Hardman, alcanza 432 páginas, una extensión que en Kindle evita cargar el tomo en viajes o leerlo apoyado en la cama. Tapa blanda conviene si se quieren marcar páginas, prestar la biografía o colocarla junto a otros libros de La Esfera de los Libros.",
+      "texto": "432 páginas tiene la versión en tapa blanda de La Esfera de los Libros. También hay Kindle, de modo que la elección es entre ese volumen impreso y la lectura digital del mismo título de Robert Hardman.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo), de James Shapiro, acota su relato a un año, mientras Carlos III: Su verdadera historia (BIOGRAFIAS Y MEMORIAS) se presenta como historia completa de su protagonista. Alberto Iniesta, la caricia de Dios en las periferias (fuera de colección), de Emilia Robles, cambia el foco regio por el de Alberto Iniesta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388032813",
+        "isbn-9788425439919"
       ]
     }
   ],

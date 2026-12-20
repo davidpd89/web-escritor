@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una lectura breve, de 72 páginas, donde conviven leyendas, rimas y ensayo según el subtítulo de Bella Roz. Es adecuado para quien quiere textos cortos y cambios de forma dentro de un mismo volumen. Quien prefiera una novela larga, una trama continuada o un único género cerrado encontrará aquí una propuesta más fragmentada.",
+      "texto": "El corazón de cuarzo: Leyendas, rimas y ensayo combina formas literarias distintas en una misma obra. Bella Roz anuncia desde el título la presencia de leyendas, composiciones rimadas y ensayo, por lo que su planteamiento interesa a lectores adultos que buscan una combinación de poesía, relatos y reflexión escrita.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Letra Minúscula es en tapa blanda y tiene solo 72 páginas. Su tamaño reducido facilita llevarlo en el bolso, leerlo en sesiones cortas y guardarlo sin ocupar apenas espacio. No hay Kindle ni audiolibro entre los formatos disponibles, por lo que la opción es el ejemplar impreso ligero.",
+      "texto": "El corazón de cuarzo: Leyendas, rimas y ensayo se presenta en tapa blanda y tiene 72 páginas. Editorial Letra Minúscula publica esta edición en castellano de la obra de Bella Roz, fechada en octubre de 2025. Su extensión corresponde a un volumen que reúne las formas literarias anunciadas en el subtítulo.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Que hacer en caso de una noche de insomnio, pesadillas y sueños exóticos, de Michelle Hernández Arganis, anuncia insomnio y sueños en el título. El corazón de cuarzo: Leyendas, rimas y ensayo, de Bella Roz, combina tres formas que el propio título enumera.",
+      "texto": "Clasicos rimas y leyendas comparte con El corazón de cuarzo: Leyendas, rimas y ensayo la combinación de rimas y leyendas. Gustavo Adolfo Bécquer aparece como autor del primero, mientras que Bella Roz incorpora además el ensayo a las formas literarias anunciadas. Esa tercera vertiente diferencia el alcance de ambos títulos para quien busca poesía junto a otros tipos de escritura.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786072602151"
+        "isbn-9788420468792"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ddf86a7bf124f7bf",
-  "origen": "meta-web"
+  "fuente_hash": "43f3967d5e4f0d46",
+  "origen": "copilot-web"
 }

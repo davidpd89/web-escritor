@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Memoria y violencia sostienen un drama en un acto de Ignacio del Burgo pensado para público adulto de teatro. Quien prefiera narrativa larga o comedia ligera tendrá aquí una pieza breve y tensa, de lectura o representación concentrada.",
+      "texto": "Memoria y violencia articulan este drama en un acto de Ignacio del Burgo, pensado para leer teatro breve centrado en la culpa. El subtítulo sitúa el conflicto en esos dos ejes, sin una trama novelesca extensa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ignacio del Burgo concentra El eco de la culpa: Drama en un acto sobre memoria y violencia (Godot (Teatro)) en 40 páginas de Editorial Berenice. La tapa blanda, único formato disponible, cabe en una carpeta de ensayo y permite marcar entradas y pausas a lápiz; quien quiera leerlo en el móvil tendrá que hacerlo desde el ejemplar impreso.",
+      "texto": "Editorial Berenice publica El eco de la culpa en tapa blanda, con 40 páginas, dentro de Godot (Teatro). Es el único formato registrado para esta edición en castellano de Ignacio del Burgo. Su fecha editorial es 2026-02-24, dato útil para distinguirla de otras piezas de la colección.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1936: 278 (Teatro) también es una pieza teatral, aunque su título remite a un año concreto frente a la memoria y la violencia de Ignacio del Burgo. Antología de teatro / Theater Anthology reúne teatro en formato de antología, mientras El eco de la culpa es un solo drama en un acto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410060739",
+        "isbn-9786073881289"
       ]
     }
   ],

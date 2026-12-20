@@ -1,27 +1,44 @@
 {
   "id": "isbn-9791370203054",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el liderazgo empresarial y en las responsabilidades asociadas a los puestos directivos. Su planteamiento se orienta hacia la dirección de empresas, frente a quienes buscan profundizar en fiscalidad o contabilidad.",
+      "texto": "¿De verdad quieres ser CEO? Liderazgo audaz (Economía y Empresa), de Iñaki Ortega Cachón, se centra en el liderazgo empresarial y en la decisión de asumir la dirección de una organización. La pregunta del título sitúa la aspiración a ser CEO como punto de partida y la relaciona con una forma de liderazgo definida como audaz.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite abordar sus 136 páginas en pocas sesiones y conservar anotaciones sobre liderazgo junto al texto. La edición Kindle facilita la consulta desde el móvil y permite recuperar fragmentos mediante el buscador del dispositivo.",
+      "texto": "¿De verdad quieres ser CEO? Liderazgo audaz (Economía y Empresa) puede elegirse en tapa blanda o Kindle. La edición impresa de Almuzara tiene 136 páginas y está publicada en castellano. Kindle ofrece la alternativa digital del libro de Iñaki Ortega Cachón, mientras que la extensión indicada corresponde al volumen en papel.",
       "evidencias": [
         "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La travesía del liderazgo: Cómo los CEO se transforman desde dentro para liderar mejor comparte con ¿De verdad quieres ser CEO? Liderazgo audaz (Economía y Empresa) el interés por la dirección empresarial y las exigencias del liderazgo. La primera obra centra su planteamiento en la transformación personal de quienes ya ejercen como CEO, mientras que Iñaki Ortega Cachón parte de la decisión de aspirar a ese cargo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418308345"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3fd3b5d9551dbe84",
-  "origen": "chatgpt-web"
+  "fuente_hash": "768c6f074ea6cc14",
+  "origen": "copilot-web"
 }

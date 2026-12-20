@@ -4,36 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en Huelva y en las publicaciones ilustradas de temática local. Su carácter ensayístico responde a una búsqueda de contenidos de no ficción, frente a quienes prefieren una novela ambientada en la ciudad.",
+      "texto": "Diego Lopa firma Las caras de Huelva. 9ª Edición Ilustrada, una propuesta de Historia centrada en Huelva. La publicación de Editorial Niebla en castellano, fechada el 2026-09-25, encaja con quien busca una aproximación ilustrada a esta ciudad.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "categorias",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Se trata de la 9ª edición ilustrada de la obra de Diego Lopa, publicada por Editorial Niebla. El volumen contiene 316 páginas, está encuadernado en tapa blanda y su fecha de publicación es el 25 de septiembre de 2026.",
+      "texto": "Novena edición ilustrada editada por Editorial Niebla en castellano con 316 páginas e ISBN 9791399183276. Su ficha registra la fecha 2026-09-25 y la encuadernación Tapa blanda · Editorial Niebla, con un enfoque próximo al ensayo y a la historia local de Huelva.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
+        "idioma",
         "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "isbn13",
+        "fecha_publicacion",
+        "edicion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite manejar las 316 páginas de esta edición ilustrada con una encuadernación flexible. El soporte impreso permite alternar la lectura del texto con la observación de las ilustraciones y conservar el ejemplar para futuras consultas.",
+      "texto": "Tapa blanda · Editorial Niebla reúne 316 páginas en esta entrega de Las caras de Huelva. 9ª Edición Ilustrada. No hay alternativa en tapa dura, Kindle ni audiolibro entre los formatos disponibles registrados.",
       "evidencias": [
+        "edicion",
+        "numero_paginas",
         "titulo",
-        "formatos_disponibles",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Huelva Ilustrada: Breve Historia ..., de Juan Agustín de Mora Negro Y Garrocho, comparte el anclaje en Huelva y el componente ilustrado, aunque Diego Lopa llega a su 9ª Edición Ilustrada en 316 páginas. Frente a 1900: 40 años por la cultura en Huelva (1986-2026), de Víctor Pineda, este volumen no delimita su marco a un periodo de 1986-2026.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399259711",
+        "isbn-9781021292537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6a4348f784163b59",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

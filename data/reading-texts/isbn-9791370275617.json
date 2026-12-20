@@ -1,29 +1,35 @@
 {
   "id": "isbn-9791370275617",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en comprender los algoritmos empleados en inteligencia artificial y estudiar ejemplos de modelos. Su enfoque técnico responde a intereses distintos de los de quienes buscan únicamente una panorámica general sobre esta tecnología o sus repercusiones sociales.",
+      "texto": "Manual de formación centrado en algoritmos y ejemplos de modelos, escrito por Yolanda López Benítez. Sus 254 páginas encajan con quien necesita un volumen técnico extenso para estudio o consulta pautada.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El volumen en tapa blanda contiene 254 páginas dedicadas a algoritmos y ejemplos de modelos. La edición impresa permite trabajar con anotaciones junto al contenido técnico, señalar conceptos y volver a los ejemplos durante sesiones de estudio sucesivas.",
+      "texto": "Tapa blanda de 254 páginas es la única edición registrada para Algoritmos de la inteligencia artificial. Ejemplo de modelos. IC Editorial publica este volumen en castellano sin alternativa digital ni cubierta rígida.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Introducción a la inteligencia artificial comparte autora y materia, pero adopta un planteamiento introductorio frente al interés específico de este volumen por los algoritmos y los modelos. Proyecto de inteligencia artificial y big data desplaza el foco hacia el desarrollo de proyectos relacionados con estas tecnologías y el tratamiento de datos.",
+      "texto": "Introducción a la inteligencia artificial, de Yolanda López Benítez comparte firma y editorial con Algoritmos de la inteligencia artificial. Ejemplo de modelos, pero el enfoque en ejemplos de modelos marca un recorrido más específico. Con Proyecto de inteligencia artificial y big data, de Yolanda López Benítez coincide el tono formativo y difiere el alcance de proyecto y datos.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -34,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34f3916e56c003f4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4f51b14f050961d3",
+  "origen": "gemini-web"
 }

@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía y aventuras con misterio y quiere empezar una serie; el título lo identifica como el n.º 1. No encaja con quien evita primeros tomos que dejan tramas abiertas o no disfruta de mundos fantásticos.",
+      "texto": "El título lo identifica como el n.º 1 de Spondylus - Libro 1: La Bruma de los Tiempos, firmado por José Antonio Fenoll Martín-Cobos Fenoll Martín-Cobos. Combina fantasía y aventuras en una entrega inicial publicada el 2026-11-19. Quien busque un arranque de serie en castellano con este enfoque tiene aquí el punto de partida.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, con 238 páginas que aguantan mejor el uso continuado y el regalo como inicio de colección. Esa encuadernación de tapa dura mantiene el lomo sin dobleces durante la lectura seguida.",
+      "texto": "Tapa dura es la única opción registrada para Spondylus - Libro 1: La Bruma de los Tiempos, con 238 páginas. La edición de Jose Antonio Fenoll Martín-cobos reúne el texto en castellano bajo el ISBN 9788409953479.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "edicion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Lina Lupina 2. Misterio en Vamp City, de Antonio Sachs, Lourdes Navarro: Lina Lupina 2., este volumen se sitúa en la apertura de Spondylus - Libro 1: La Bruma de los Tiempos y no en una segunda entrega. También difiere de Amanda Black 1 - Una herencia peligrosa, de Juan Gómez-Jurado, Bárbara Montes: Amanda Black 1 - Una herencia peligrosa, de Juan Gómez-Jurado, Bárbara Montes. al no figurar aquí una pareja de coautores ni un caso de misterio explícito en su ficha.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408282655",
+        "isbn-9788417921378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "64b7f8eda315ad7d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

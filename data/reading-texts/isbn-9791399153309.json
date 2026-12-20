@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca divulgación científica en infantil y juvenil, con una edición ilustrada de 104 páginas. No encaja con quien quiere una novela con trama ni con quien evita los libros centrados en un solo tema natural.",
+      "texto": "Las aves y su estudio constituyen el tema de Ornitología, de Giselle Clarkson. El libro pertenece al ámbito infantil y combina esa orientación con una materia de divulgación científica. Su contenido se identifica con la ornitología, la disciplina dedicada al estudio de los pájaros.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 104 páginas resisten mejor el uso repetido y la consulta, y la edición de Libros del Zorro Rojo queda bien para regalo. Al ser el único formato disponible, no hay alternativa en tapa blanda, Kindle o audiolibro.",
+      "texto": "Ornitología, de Giselle Clarkson, se presenta en tapa dura y tiene 104 páginas. Libros del Zorro Rojo publica esta edición infantil de divulgación científica en castellano. El volumen dedicado al estudio de las aves está identificado mediante el ISBN 9791399153309.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma",
+        "categorias",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Quién come a quién? (Aprender y descubrir), de Aleksandra Mizielinska y Daniel Mizielinski, comparte con Ornitología el interés por el mundo animal desde una perspectiva de aprendizaje. ¿Quién come a quién? plantea una pregunta sobre las relaciones alimentarias entre seres vivos, mientras que Giselle Clarkson centra Ornitología en el estudio de las aves. La diferencia está entre una relación ecológica y un grupo concreto de animales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788494164552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9aa3b4dfbb0bde88",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

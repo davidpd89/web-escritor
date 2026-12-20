@@ -1,29 +1,46 @@
 {
   "id": "isbn-9788427733541",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esperanza cristiana es el asunto que nombra Moreno, de Buenafuente, Ángel en el título. Quien busque espiritualidad sin referencia cristiana, o una lectura de ficción, mirará hacia otro lado.",
+      "texto": "349 es el número que Espiritualidad asigna a este libro sobre la esperanza cristiana de Moreno, de Buenafuente, Ángel. Sus 214 páginas en castellano lo colocan como lectura religiosa breve dentro de esa colección de Narcea Ediciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Moreno, de Buenafuente, Ángel aparece en una edición de Narcea Ediciones con 214 páginas en tapa blanda, un grosor intermedio para leer en casa o transportar sin que ocupe como un volumen de consulta. La flexibilidad ayuda si se lee por tramos y se marca el punto de parada. No consta versión para móvil entre los formatos disponibles.",
+      "texto": "Rústica y 214 páginas definen la referencia 9788427733541 de Narcea Ediciones, fechada el 2026-02-05. No hay Kindle ni audiolibro para acompañar ese ejemplar impreso en castellano.",
       "evidencias": [
-        "autores",
-        "editorial",
+        "formato_edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "isbn13",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Esperanza para náufragos: Manual de usuarios para el siglo XXI, de Adrien Candiard, comparte la esperanza, pero la formula como manual para náufragos. Esperanza para la familia, de Virgilio Zaballos Blázquez, la dirige expresamente al ámbito familiar.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432169373",
+        "isbn-9791399277913"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "19f6c48bf7420513",
+  "fuente_hash": "df20eaab8376aa06",
   "origen": "meta-web"
 }

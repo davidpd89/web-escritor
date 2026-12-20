@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Spanish - Eureka Math Grade 3 Learn Workbook #1 (Modules 1-2), de Great Minds, encaja con escolares de Grade 3 que empiezan el curso de matemáticas en castellano con los módulos 1 y 2. Quien busque un libro de relatos no encontrará aquí ese planteamiento.",
+      "texto": "Spanish - Eureka Math Grade 3 Learn Workbook #1 (Modules 1-2) está destinado al aprendizaje de matemáticas de Grade 3. Great Minds organiza este cuaderno Learn de Eureka Math alrededor de los módulos 1-2, y el título lo identifica como el n.º 1 de esa modalidad de trabajo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,19 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es en tapa blanda de Great Minds, en castellano, para trabajar los módulos 1 y 2 de Grade 3 en sus 274 páginas. Esa extensión corresponde a dos módulos completos, así que el cuaderno acompaña varias semanas de clase sin cambiar de volumen. La tapa blanda lo hace manejable en la mochila y deja escribir en cada página sin que el libro se cierre solo.",
+      "texto": "Las 274 páginas de Spanish - Eureka Math Grade 3 Learn Workbook #1 (Modules 1-2) están encuadernadas en tapa blanda. Great Minds publicó esta edición en castellano el 2021-03-15, con ISBN 9781640548893. El volumen corresponde al cuaderno Learn de los módulos 1-2 de Grade 3.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
         "editorial",
         "idioma",
-        "numero_paginas",
-        "titulo"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Spanish - Eureka Math Grade 2 Learn Workbook #1 (Modules 1-3) comparte con Spanish - Eureka Math Grade 3 Learn Workbook #1 (Modules 1-2) la estructura Learn de Eureka Math y su organización por módulos. La diferencia está en el nivel y la cobertura: el primero corresponde a Grade 2 y comprende los módulos 1-3; el segundo pertenece a Grade 3 y comprende los módulos 1-2.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781640548763"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9a73889bc744f1c1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

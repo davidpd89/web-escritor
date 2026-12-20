@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rosa y manzana acompaña el título de Kathrin Schärer en una propuesta infantil pensada para lectura compartida en familia o aula. Quien espere una novela extensa, un ensayo técnico o tramas complejas para adultos quedará fuera de su público.",
+      "texto": "¿Todos? ¡No todos! (Rosa y manzana), de Kathrin Schärer, pertenece a la literatura infantil. Su título plantea una oposición entre una afirmación colectiva y una excepción, expresada mediante preguntas y exclamaciones. La obra forma parte de Rosa y manzana, colección vinculada a publicaciones infantiles.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el formato de este ejemplar de 64 páginas editado por Lóguez Ediciones. La encuadernación resiste mejor el manoseo repetido y el regalo infantil, sin opción de Kindle ni audiolibro.",
+      "texto": "¿Todos? ¡No todos! (Rosa y manzana) reúne 64 páginas en tapa dura. Lóguez Ediciones publica esta edición de Kathrin Schärer en castellano, con el ISBN 9788412975482. El volumen pertenece a la colección Rosa y manzana.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La reina de los colores (Rosa y manzana), de Jutta Bauer, comparte con ¿Todos? ¡No todos! (Rosa y manzana) su pertenencia a la colección Rosa y manzana y su orientación infantil. La primera identifica a una reina y los colores como referencias centrales; la segunda utiliza una pregunta y una negación para plantear una diferencia entre todos y algunos. Sus títulos anuncian enfoques distintos dentro de la misma colección.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788489804609"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1ba989615d461155",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

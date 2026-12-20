@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la participación de las mujeres en el espionaje desde una perspectiva biográfica e histórica. Por su carácter de no ficción, responde menos a los intereses de quienes buscan una novela de intriga protagonizada por agentes secretos ficticios.",
+      "texto": "Marta Ponce reúne en Mujeres espías un recorrido breve por mujeres vinculadas al espionaje. Sus 58 páginas lo sitúan como una lectura corta sobre ese tema concreto, dentro de biografías y memorias e historia.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura tiene 58 páginas, una extensión que permite abordar su lectura en sesiones breves. La cubierta rígida aporta protección al volumen y facilita su conservación dentro de una colección de libros biográficos e históricos.",
+      "texto": "Mujeres espías, de Marta Ponce, sale con Avenauta en tapa dura y sin tapa blanda, Kindle ni audiolibro entre los formatos disponibles. Son 58 páginas en castellano, una extensión breve para un volumen de biografías y memorias e historia publicado en 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Algo quedará de mí: Historia de diez heroínas de la Resistencia en el campo de Ravensbrück (Ensayo), centrado en diez heroínas y en Ravensbrück, Mujeres espías se define por el espionaje. Ambos ponen a mujeres en el centro, pero el segundo título acota el escenario a ese campo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387605735"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "be3b1bd7d3c44cf5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

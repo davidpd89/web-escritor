@@ -1,30 +1,42 @@
 {
   "id": "isbn-9791370141615",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a estudiantes universitarios y lectores que necesitan formación especializada en derecho financiero y tributario. Su carácter docente y su extensión de 504 páginas lo alejan de las introducciones jurídicas breves destinadas al público general.",
+      "texto": "El estudio universitario del Derecho Financiero y Tributario es el objetivo de Lecciones de Derecho Financiero y Tributario II: 10.ª edición: 252 (Textos docentes). La obra pertenece a la colección Textos docentes y presenta su 10.ª edición, con una orientación académica específica dentro de la formación jurídica.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 504 páginas y permite trabajar directamente sobre el texto durante el estudio universitario. El formato impreso facilita incorporar anotaciones marginales, marcar apartados jurídicos y recuperar contenidos durante las sesiones de repaso.",
+      "texto": "Las 504 páginas de Lecciones de Derecho Financiero y Tributario II: 10.ª edición: 252 (Textos docentes) corresponden a una edición en tapa blanda de Prensas de la Universidad de Zaragoza. El volumen está publicado en castellano y lleva el ISBN 9791370141615.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las subvenciones locales: marco normativo, procedimiento y control, de Antonio Arias Rodríguez y Julio García Muño, comparte con Lecciones de Derecho Financiero y Tributario II: 10.ª edición: 252 (Textos docentes) el interés por las normas jurídicas relacionadas con los recursos públicos. El primero delimita su estudio a las subvenciones locales, mientras que el segundo se presenta como un texto docente de Derecho Financiero y Tributario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399118704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5dbae99fd29d389a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e3cb8f6f94ea7ac4",
+  "origen": "copilot-web"
 }

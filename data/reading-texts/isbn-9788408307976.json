@@ -4,19 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Alice Kellen y busca una historia de amor más breve, de 208 páginas, bajo el título Sigue lloviendo. No encaja con quien prefiera una novela extensa o una trama alejada de los vínculos personales.",
+      "texto": "208 páginas hacen de Sigue lloviendo, de Alice Kellen, un romance breve en Editorial Planeta. La lluvia que sigue en el título marca el centro de la novela, frente a un estuche o una bilogía.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 208 páginas se conservan mejor para relectura o regalo. En Kindle se lee en el móvil en trayectos cortos.",
+      "texto": "Editorial Planeta ofrece Sigue lloviendo en tapa dura de 208 páginas y en Kindle. No consta tapa blanda ni audiolibro entre sus formatos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Club del Olvido (edición especial), de Alice Kellen, comparte autora y romance con Sigue lloviendo. Se diferencia por ser edición especial y nombrar un club del olvido, no la lluvia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408318255"
       ]
     }
   ],

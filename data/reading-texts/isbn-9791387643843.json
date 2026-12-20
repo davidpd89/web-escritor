@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan misterio en un formato corto, de 150 páginas, firmado por María José Abella Maeso. Quien quiera una investigación larga o una saga con varios volúmenes tendrá aquí una lectura mucho más concentrada.",
+      "texto": "En ningún lugar, de María José Abella Maeso, pertenece a la narrativa de misterio. Eride Ediciones publica esta obra en castellano y la identifica expresamente con ese género. Su título, En ningún lugar, constituye la referencia principal de una propuesta narrativa centrada en el misterio.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En ningún lugar, de María José Abella Maeso, está en tapa blanda en la edición de Eride Ediciones y suma 150 páginas de misterio. Es un ejemplar breve para llevar en el bolso, leer en trayectos o terminar en pocas sesiones sin cargar con un tomo grueso. La contrapartida es que la lectura depende del papel: para prestarlo, releerlo o guardarlo hay que manejar ese mismo ejemplar físico.",
+      "texto": "Las 150 páginas de En ningún lugar, de María José Abella Maeso, corresponden a una edición en tapa blanda de Eride Ediciones. El volumen está publicado en castellano, lleva el ISBN 9791387643843 y tiene fecha de publicación 2026-04-10. Esta referencia se ofrece en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "edicion",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agua pasada: En Beresteira, nadie muere por azar, de Rodrigo Carretero, comparte con En ningún lugar, de María José Abella Maeso, su vinculación con el misterio. La diferencia está en la concreción del título: Agua pasada sitúa su propuesta en Beresteira y alude a muertes que no suceden por azar, mientras que En ningún lugar utiliza una referencia espacial indefinida como título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387664978"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "631fb298874d2435",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

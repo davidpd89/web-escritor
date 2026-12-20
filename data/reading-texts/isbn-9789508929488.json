@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un ensayo breve sobre psicoanálisis contemporáneo; El psicoanalisis en tiempos de vertigo, de Julio Moreno, se inscribe en psicología y ensayo. No encaja con quien espere ficción o manual práctico, porque la edición es un texto reflexivo de 152 páginas.",
+      "texto": "El psicoanalisis en tiempos de vertigo sitúa el psicoanálisis en un tiempo de vértigo, en el ensayo de Julio Moreno. Quien lee psicología y ensayo sobre psicoanálisis en 152 páginas tiene aquí esa formulación.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, El psicoanalisis en tiempos de vertigo ofrece 152 páginas fáciles de subrayar y transportar. Al haber solo ese formato, no hay alternativa en tapa dura, Kindle o audiolibro para este título concreto.",
+      "texto": "152 páginas componen la edición en tapa blanda de Lugar Editorial (argentina). El psicoanalisis en tiempos de vertigo no consta en Kindle ni en audiolibro.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "formato_edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ensayo de extimidad, de Alfredo Nemirovsky, comparte el formato de ensayo breve con un concepto en el título. El psicoanalisis en tiempos de vertigo se diferencia por vincular psicoanálisis y vértigo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789508929525"
       ]
     }
   ],

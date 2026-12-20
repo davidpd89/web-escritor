@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los animales y los dibujos de neón constituyen el eje temático de Susaeta - Mundo animal (Doodles de neón). Sus 32 páginas y su clasificación infantil lo acercan a quienes buscan una publicación breve relacionada con la representación de animales. No responde a quien busca una enciclopedia zoológica extensa o una novela protagonizada por animales.",
+      "texto": "Mundo animal delimita el motivo infantil de este volumen Doodles de neón de Susaeta Ediciones. Las 32 páginas se vinculan a ocio y aficiones, además de infantil, y mantienen los animales como centro anunciado. Consta en castellano desde el 2026-04-14.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Susaeta - Mundo animal (Doodles de neón) tiene 32 páginas y se ofrece en tapa blanda. Este soporte permite manejar el libro como un cuaderno físico de extensión reducida y guardarlo sin el volumen de una cubierta rígida. Es una elección centrada en la lectura y consulta sobre papel.",
+      "texto": "32 páginas en castellano, en tapa blanda de Susaeta Ediciones, suma Susaeta - Mundo animal (Doodles de neón), fechado el 2026-04-14. No constan tapa dura, libro de cartón, Kindle ni audiolibro para este volumen infantil de ocio y aficiones. El ISBN 9791370340056 lo distingue de Susaeta - El espacio y Susaeta - Unicornios dentro de Doodles de neón.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "categorias",
+        "isbn13",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - El espacio (Doodles de neón), de Susaeta Ediciones, comparte colección Doodles de neón. La diferencia está en el motivo: el espacio frente al mundo animal de este volumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370340049"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a48b3f3c8db58376",
-  "origen": "copilot-web"
+  "fuente_hash": "f5690530ec6ad94f",
+  "origen": "meta-web"
 }

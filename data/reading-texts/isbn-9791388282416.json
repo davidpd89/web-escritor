@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela en castellano entre la narrativa contemporánea y el terror, con 358 páginas para una lectura sostenida. No encaja con quien espera un libro infantil o una guía, porque La Tragantía, de Mamen Conde Puertas, se incluye en narrativa contemporánea y terror.",
+      "texto": "La Tragantía, de Mamen Conde Puertas, combina narrativa contemporánea y terror según su identificación editorial. La obra reúne 358 páginas y presenta una propuesta de ficción en la que el terror forma parte de su clasificación temática.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 358 páginas se sostienen bien para leer en casa y llevar en el bolso sin el peso de una edición más rígida. Es la única presentación disponible, así que sirve tanto para la primera lectura como para prestarlo después.",
+      "texto": "La Tragantía se publica en tapa blanda, con 358 páginas en castellano, bajo el sello Aliar 2015 Ediciones. La extensión corresponde a una novela de Mamen Conde Puertas que combina narrativa contemporánea y terror, según su clasificación editorial. Esta edición está fechada el 23 de junio de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pecado I: Mea culpa, de Abel Verdugo Segura, figura entre las lecturas relacionadas con La Tragantía. Ambos títulos remiten a conceptos con posibles connotaciones inquietantes, aunque El pecado I: Mea culpa anuncia expresamente culpa y pecado, mientras que La Tragantía utiliza una denominación singular y se identifica editorialmente con el terror y la narrativa contemporánea.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388290541"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c402de897646a1d",
-  "origen": "meta-web"
+  "fuente_hash": "aa4c439f80aff763",
+  "origen": "copilot-web"
 }

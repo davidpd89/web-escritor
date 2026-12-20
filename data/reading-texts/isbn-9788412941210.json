@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea breve, de 136 páginas, de Sara Riveiro Capeáns. Quien espere una novela larga encontrará aquí una extensión corta y un título centrado en un gato.",
+      "texto": "Sara Riveiro Capeáns titula Hay un gato una obra de 136 páginas publicada el 2025-04-11 por Amor de Madre Editoras. Quien busca una lectura breve en castellano, con un gato anunciado desde el título, tiene aquí esa combinación concreta de autora, extensión y motivo.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "autores",
-        "titulo"
+        "titulo",
+        "numero_paginas",
+        "fecha_publicacion",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hay un gato, de Sara Riveiro Capeáns, solo consta en tapa blanda de Amor de Madre Editoras, en castellano. Con 136 páginas, es un libro breve y ligero para llevar en bolso, leer en sesiones cortas y terminar sin reservar muchas jornadas. No consta Kindle ni tapa dura, de modo que la única vía registrada es esa edición impresa.",
+      "texto": "Amor de Madre Editoras fecha el 2025-04-11 el ejemplar de Hay un gato, con ISBN 9788412941210. Tiene 136 páginas en castellano y encuadernación en tapa blanda. No aparece una alternativa en Kindle, audiolibro o tapa dura para esta edición.",
+      "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "isbn13",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nosotras vinimos tarde, de Elisa Coll Blanco, habla en plural femenino desde el título. Hay un gato, de Sara Riveiro Capeáns, se anuncia con un animal y una frase breve de presencia.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494704383"
       ]
     }
   ],

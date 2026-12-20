@@ -1,28 +1,42 @@
 {
   "id": "isbn-9791399297812",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Su temática encaja con adultos interesados en las figuras del cine y su relación con el alcohol y la sexualidad. Resulta menos acorde con quienes buscan una aproximación al cine centrada exclusivamente en sus aspectos técnicos o visuales.",
+      "texto": "Alcohol, sexo y estrellas de cine forman el triángulo de El método Smirnoff. Juan Tejero García-Tejero lo plantea para quien sigue el cine a través de sus estrellas y esos dos ingredientes.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 428 páginas en castellano. Por su extensión, permite distribuir la lectura sobre las estrellas cinematográficas en varias sesiones, con una cubierta flexible que facilita el transporte frente a una encuadernación rígida.",
+      "texto": "428 páginas en tapa blanda publica Cult Boks para El método Smirnoff: Alcohol, sexo y estrellas de cine, de Juan Tejero García-Tejero. Es la presentación más extensa de esta tanda de ediciones en castellano, sin Kindle ni audiolibro registrados. Consta publicada el 2026-10-16.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adela Medrano. Una vida brillando en el cine industrial y la academia: 6 (Hemisferios de Igualdad) sigue una vida en el cine industrial y la academia. Aquí, en cambio, el título une alcohol, sexo y estrellas de cine bajo el método Smirnoff.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466939782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "02160d32d2ef7c44",
-  "origen": "chatgpt-web"
+  "fuente_hash": "48ba7828233bf0de",
+  "origen": "meta-web"
 }

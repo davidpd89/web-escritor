@@ -4,40 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los inadaptados encaja con lectores interesados en los clásicos de Carmen de Burgos que prefieren obras de extensión contenida. Sus 182 páginas se ajustan menos a quienes buscan una lectura narrativa de largo recorrido.",
+      "texto": "Rodalquilar y Níjar marcan el pulso de Los inadaptados, una novela breve de 182 páginas pensada para quien lee ficción social centrada en el abuso de poder. Carmen de Burgos construye el relato desde el apuro de Dolores y la detención de Víctor, sin rodeos costumbristas decorativos.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El encaje combina el retrato de época con un conflicto judicial y moral desencadenado por un vapor encallado y un cargamento de naranjas. La trama avanza como drama de urgencia, con el peso de las influencias locales sobre cada trámite.",
+      "evidencias": [
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Los inadaptados tiene 182 páginas. Su extensión facilita llevar el ejemplar en el bolso o la mochila y alternar la lectura en casa con los desplazamientos.",
+      "texto": "Con 182 páginas en castellano, la edición de Editorial Balduque para Los inadaptados llega únicamente en tapa blanda bajo el sello Tapa blanda · Editorial Balduque S.l. El catálogo clasifica el volumen en Clásicos y Narrativa contemporánea y no ofrece alternativa en tapa dura, libro electrónico ni audiolibro. Es una extensión contenida para leer una novela de conflicto local en un solo tramo impreso.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "idioma",
+        "numero_paginas",
+        "categorias",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La malcasada y La rampa: Mujeres en busca de independencia permiten ampliar la lectura de Carmen de Burgos después de Los inadaptados. El segundo título presenta de manera expresa la búsqueda de autonomía femenina, mientras que Los inadaptados remite desde su título a la falta de integración.",
+      "texto": "La malcasada, de Carmen de Burgos traslada el choque social a la presión de una ciudad entera sobre una separación, con mayor extensión y foco íntimo. Dolor de mercado (Hispánica), de Bob Pop también examina el precio de exponerse, aunque desde la autoficción contemporánea y no desde el caciquismo rural.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399337655",
         "isbn-9791399165517",
-        "isbn-9791399337686"
+        "isbn-9791388473074"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01b55fa3fe4433f3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b3bca1c275d553ca",
+  "origen": "gemini-web"
 }

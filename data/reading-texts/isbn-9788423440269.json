@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en inmigración, cualificación laboral y estado de bienestar. Quien busque ficción o un texto neutral sin tesis marcada encontrará aquí una postura explícita desde el título de Eduardo Arriero.",
+      "texto": "Eduardo Arriero defiende inmigrantes cualificados frente a una inmigración desordenada, masiva y de baja cualificación. Quien sigue el debate sobre estado de bienestar e inmigración tiene esa tesis en el subtítulo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda por qué una inmigración desordenada, masiva y de baja cualificación pondría en riesgo el estado de bienestar. El enfoque parte de defender la inmigración cualificada, como indica el propio título.",
-      "evidencias": [
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Deusto en tapa blanda tiene 192 páginas, un grosor cómodo para leer en transporte y subrayar argumentos de Eduardo Arriero. En Kindle el mismo texto se lleva en el móvil, útil para buscar términos como inmigración o estado de bienestar y retomar la lectura sin el ejemplar. Para regalar o prestar, el papel deja ver de inmediato el título completo.",
+      "texto": "Inmigración desordenada, masiva y de baja cualificación es la combinación que Eduardo Arriero presenta como riesgo para nuestro estado de bienestar. Frente a ella, el título defiende inmigrantes cualificados como condición. Deusto lo clasifica en ensayo, economía y empresa y política y actualidad.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "192 páginas en castellano tiene ¿Inmigrantes? Sí, pero cualificados, de Eduardo Arriero, en la edición en tapa blanda de Deusto fechada el 2026-04-01. La otra vía registrada es Kindle, sin tapa dura ni audiolibro entre los formatos disponibles. El ISBN 9788423440269 corresponde al impreso sobre inmigración cualificada y estado de bienestar.",
+      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Detrás de la puerta limpia: El precio oculto de la limpieza hotelera en Gran Bretaña, de Shu Chen Hou, también trata trabajo y coste social. Eduardo Arriero se centra en cualificación migratoria y estado de bienestar, frente a la limpieza hotelera en Gran Bretaña.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781807615215"
       ]
     }
   ],

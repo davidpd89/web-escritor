@@ -4,19 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue El guardaespaldas de Honeko Akabane 6 (Shônen), de Masamitsu Nigatsu, y busca un tomo de aventuras con humor en formato cómic. Quien no lea manga o no siga la serie se encontrará a mitad de una historia en curso.",
+      "texto": "Masamitsu Nigatsu sitúa El guardaespaldas de Honeko Akabane 6 (Shônen) en el terreno shônen, con Honeko Akabane como referencia del título. El título lo identifica como el 6, por lo que conviene situarlo dentro de su serie.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 192 páginas, un formato ligero para leer en casa o llevar en la mochila. Su extensión lo hace manejable para una lectura seguida y cómodo para coleccionar junto a los demás tomos.",
+      "texto": "Distrito Manga publica el tomo 6 de Honeko Akabane únicamente en tapa blanda, con 192 páginas. Masamitsu Nigatsu aparece así en papel y en castellano, dentro de la línea Shônen que indica el título. La fecha editorial, 2026-06-11, ayuda a distinguirlo del volumen siguiente.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El guardaespaldas de Honeko Akabane 7 (Shônen), de Masamitsu Nigatsu, sigue a este volumen con estudiantes de tercero y organizaciones criminales. La diferencia inmediata es el orden: este es el 6 y el afín es el 7.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387962142"
       ]
     }
   ],

@@ -4,31 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia de la medicina y la transmisión de conocimientos terapéuticos entre civilizaciones antiguas. Su enfoque histórico queda alejado de las necesidades de quien busca consejos sanitarios aplicables en la actualidad.",
+      "texto": "Los estudiosos de la medicina antigua encontrarán en José María Manuel García Osuna un recorrido especializado entre papiros egipcios y la tradición grecorromana. El volumen reúne 375 páginas centradas en el tránsito desde los textos médicos del antiguo Egipto hasta De materia médica de Dioscórides. Editado por Alderaban Alfonsipolis Editorial, exige interés por la evolución documental de las prácticas curativas.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra examina la influencia de los conocimientos terapéuticos egipcios en la medicina grecorromana. Su enfoque histórico relaciona los textos médicos antiguos con la transmisión de conocimientos sobre los tratamientos entre distintas culturas.",
+      "texto": "El tránsito terapéutico entre el antiguo Egipto y el mundo grecorromano articula el argumento de Herencia terapéutica del antiguo Egipto en la medicina grecorromana: De los papiros médicos a de materia médica de dioscórides. José María Manuel García Osuna examina cómo los saberes de los papiros médicos dialogan con el corpus asociado a Dioscórides. La obra se inscribe en Historia dentro del catálogo de Alderaban Alfonsipolis Editorial.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 375 páginas y permite consultar la obra en papel. Su encuadernación flexible facilita el manejo durante sesiones de estudio, la toma de apuntes y la consulta de pasajes concretos.",
+      "texto": "Tapa blanda es la única presentación registrada para esta edición de 375 páginas en castellano. El sello Alderaban Alfonsipolis Editorial identifica el ejemplar con el ISBN 9788416373819. No figuran variantes digitales ni en audiolibro en la ficha.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Una ventana abierta al antiguo Egipto: Proyecto Djehuty: 25 años excavando en Luxor (DIVULGACION), de José Manuel Galán, este título prioriza la transmisión textual médica frente al balance de excavación en Luxor. Con Aegyptos. Mitos y verdades del antiguo Egipto, de José Luis Negro, comparte el marco egipcio, aunque aquí el foco recae en la herencia terapéutica hacia la tradición grecorromana.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410677180",
+        "isbn-9788498277623"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c9254b970eea2cf0",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

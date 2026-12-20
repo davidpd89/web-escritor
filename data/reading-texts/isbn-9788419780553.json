@@ -1,31 +1,40 @@
 {
   "id": "isbn-9788419780553",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para alumnado del CFGM ATENCIÓN A PERSONAS EN SITUACIÓN DE DEPENDENC que cursa el módulo de Atención y apoyo psicosocial en castellano. No encaja con lectores de ficción, porque es un manual de 184 páginas incluido en derecho por la editorial.",
+      "texto": "Atención y apoyo psicosocial es la materia que anuncia el título para el CFGM de atención a personas en situación de dependencia. Es una nueva edición pensada para ese ciclo, no un manual general de cuidados.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa blanda, con 184 páginas, edición de Editorial Altamar. Ese formato facilita el estudio, el transporte en mochila y las anotaciones al margen.",
+      "texto": "184 páginas en tapa blanda componen la edición de Editorial Altamar, en castellano. Es el único formato disponible, sin versión Kindle ni audiolibro. Corresponde a la nueva edición identificada con el ISBN 9788419780553.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "titulo",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apoyo domiciliario. Nueva edición. (CFGM ATENCIÓN A PERSONAS EN SITUACIÓN DE DEPENDENC) pertenece al mismo ciclo, pero trata el apoyo domiciliario. Atención y apoyo psicosocial se ocupa, en cambio, de la atención y el apoyo psicosocial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419780591"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be18317749653e80",
+  "fuente_hash": "c2180e438b684d6e",
   "origen": "meta-web"
 }

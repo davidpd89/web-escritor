@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aras. Leyendas de la ciudad blanca: IV El trono de Aras, de Jaume Castejón Martí, encaja con quien sigue relatos de fantasía y aventuras y quiere continuar una serie ya iniciada. El título lo identifica como el n.º IV, así que no encaja con quien busque una historia independiente ni con quien prefiera empezar por el primer volumen.",
+      "texto": "El título lo identifica como el n.º IV dentro de Aras. Leyendas de la ciudad blanca, con El trono de Aras como subtítulo. Jaume Castejón Martí lo escribe en fantasía y aventuras con 384 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Grupo Editorial Círculo Rojo. Con 384 páginas, es un volumen manejable para leer en casa o llevar de viaje y para seguir la trama sin un ejemplar demasiado pesado.",
+      "texto": "Grupo Editorial Círculo Rojo da IV El trono de Aras en tapa blanda y en Kindle, con salida el 1 de noviembre de 2026. Son 384 páginas en castellano de Jaume Castejón Martí, sin audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ARAS. Leyendas de la ciudad blanca 5. Las Mil Islas continúa Aras con Las Mil Islas, mientras este volumen es IV El trono de Aras. La rueca resquebrajada (Novela), de Alix E. Harrow, cambia de serie y de autora frente a Jaume Castejón Martí.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409934577",
+        "isbn-9788418870279"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3eb0bdcf9c47f0cb",
+  "fuente_hash": "9be07e094cb010c7",
   "origen": "meta-web"
 }

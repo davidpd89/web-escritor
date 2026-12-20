@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores infantiles y familias que buscan abordar la pérdida y los vínculos afectivos mediante un cuento. Su temática emocional lo aleja de las lecturas centradas exclusivamente en el entretenimiento o las aventuras.",
+      "texto": "Un cuento infantil de 36 páginas sobre el duelo y, sobre todo, el amor es la propuesta de Núria Aparicio. Te llevo conmigo se anuncia en Cuentos infantiles, con esa pérdida nombrada desde el subtítulo. Su extensión breve marca una lectura compartida y acotada sobre el tema.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 36 páginas y permite compartir la lectura del cuento en papel entre adultos y niños. El formato Kindle facilita tenerlo disponible en un dispositivo electrónico para leerlo fuera de casa.",
+      "texto": "Beascoa lo presenta en tapa dura con 36 páginas. La alternativa registrada es Kindle, sin audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Bluey. Un cuento - Con amor de Bluey (Cuentos infantiles), comparte el terreno del cuento infantil y el amor como eje nombrado. Te llevo conmigo añade el duelo de forma explícita, mientras el título de Bluey no lo menciona.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788448865115",
+        "isbn-9788448865108",
+        "isbn-9788448869991"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bbfc7819582234a1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,33 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Biografías y memorias y Política y actualidad que buscan testimonios a cuatro voces reunidos en Si en esta noche lluviosa tu techo fuera el cielo. No encaja con quien quiere solo ficción ligera, porque es una obra de 288 páginas publicada por Blackie Books con enfoque documental y coral.",
+      "texto": "Cuatro voces —Batool Abu Akleen, Nahil Mohana, Ala'a Obaid y Sondos Sabra— sostienen un testimonio de biografías y memorias con lectura política y actualidad. Quien busque un volumen de 288 páginas publicado el 2026-10-14 en Blackie Books encontrará un enfoque documental alejado de la ficción pura, aunque la editorial lo mencione también en narrativa contemporánea.",
       "evidencias": [
-        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
+        "fecha_publicacion",
         "editorial",
-        "autores",
-        "formato_edicion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, las 288 páginas de Blackie Books aguantan mejor el uso continuado y el regalo, con edición en castellano de 2026-10-14. En Kindle, el mismo texto de Si en esta noche lluviosa tu techo fuera el cielo se lleva completo en el móvil para leer fuera de casa y alternar con la edición física.",
+      "texto": "Blackie Books publica esta edición en Tapa dura con 288 páginas y también ofrece disponibilidad en Kindle. La ficha marca Tapa dura · Blackie Books como formato de referencia del ISBN 9791388154935, sin edición en tapa blanda ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "titulo",
-        "formato_edicion",
-        "idioma",
-        "fecha_publicacion"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Diario de un prisionero, de Nicolas Sarkozy, este título reúne a cuatro autoras en lugar de centrarse en el registro unipersonal de un exmandatario. Con Me crie como un fascista (Los Tres Mundos), de Antonio Maestre comparte el cruce entre memoria y política, pero cambia el foco desde la trayectoria individual hacia una crónica coral.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387810634",
+        "isbn-9788432249662"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b5f762f7211deadc",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

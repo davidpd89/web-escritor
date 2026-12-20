@@ -1,41 +1,45 @@
 {
   "id": "isbn-9791399036275",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Ocio y tiempo libre que sigan el universo de Corny Groń y busquen una guía complementaria; el título lo identifica como el n.º 2 y su autor es Kuba Skurzyński. No encaja con quien busque una novela autoconclusiva sin relación con la serie.",
+      "texto": "Más allá de Corny Groń: Guía del Aventurero: 2 propone un recorrido en forma de guía con el título identificado como el n.º 2. Kuba Skurzyński firma esta entrega editada por Outremer Ediciones el 2026-10-26.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa dura, donde las 344 páginas de Más allá de Corny Groń: Guía del Aventurero: 2 se conservan mejor para consulta y colección. La edición en castellano de Outremer Ediciones mantiene mapas y material de referencia en ese soporte.",
+      "texto": "Outremer Ediciones edita Más allá de Corny Groń: Guía del Aventurero: 2 en tapa dura con 344 páginas en castellano. Solo aparece esta encuadernación en el catálogo para el ISBN 9791399036275.",
       "evidencias": [
         "titulo",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es con El Castillo de la Reina Velada: 3 (Corny Groń), de Kuba Skurzyński, que comparte autor y universo, pero es una entrega narrativa mientras que Más allá de Corny Groń: Guía del Aventurero: 2 funciona como guía. Ambos pertenecen al mismo ciclo, aunque difieren en función dentro de la saga.",
+      "texto": "Frente a Corny Groń: 1, de Jakub Skurzyński, este volumen continúa el universo con el enfoque de guía del aventurero y el n.º 2. Con El Castillo de la Reina Velada: 3 (Corny Groń), de Kuba Skurzyński comparte autoría y marco de Corny Groń, aunque aquel figura como el n.º 3.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399036299"
+        "isbn-9791399036299",
+        "isbn-9791399036282"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa5b837b8eb58335",
-  "origen": "meta-web"
+  "fuente_hash": "a2ee77f03007beaa",
+  "origen": "gemini-web"
 }

@@ -1,27 +1,45 @@
 {
   "id": "isbn-9788410650985",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con diseñadores gráficos, estudiantes de diseño y lectores interesados en aprovechar el espacio vacío de una composición para crear logotipos. Su especialización temática responde menos a quienes buscan una introducción general a las artes plásticas.",
+      "texto": "Ralph Kenke centra Diseñar logos con el espacio negativo en un recurso concreto del diseño de logos. Quien trabaja identidad visual y quiere estudiar el espacio negativo tiene un libro específico sobre ese tema, no un manual general de diseño.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 192 páginas sobre el uso del espacio negativo en el diseño de logotipos. El ejemplar físico permite mantener el libro cerca de la superficie de trabajo y consultarlo mientras se desarrollan propuestas gráficas.",
+      "texto": "192 páginas en tapa blanda recogen Diseñar logos con el espacio negativo, de Ralph Kenke. Hoaki lo publica en castellano con fecha 2027-01-10, dentro de arte y diseño. No constan Kindle ni audiolibro, así que la consulta de los logos queda ligada a este volumen impreso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo crear y consolidar tu propia marca de joyería comparte el interés por la marca, pero se limita a la joyería. Diseñar logos con el espacio negativo se concentra en logos, mientras Diseñando con color. El degradado en el diseño gráfico pone el foco en el color.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410650534",
+        "isbn-9788410650381"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6397c0783f628dd4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5efaa7cc2527ccf8",
+  "origen": "meta-web"
 }

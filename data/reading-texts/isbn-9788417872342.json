@@ -1,28 +1,41 @@
 {
   "id": "isbn-9788417872342",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes de dirección de cocina y profesionales interesados en gestionar plantillas de restauración. Su enfoque empresarial responde a necesidades de organización laboral, más que al aprendizaje de recetas o técnicas culinarias.",
+      "texto": "Restauración y dirección de equipos centran este manual para CFGS DIRECCIÓN DE COCINA. Trata puestos de trabajo, reclutamiento, motivación y formación del personal.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 144 páginas de contenido formativo. Su extensión permite llevar el manual a clase, subrayar conceptos y consultar cuestiones relacionadas con la gestión de personal durante el estudio.",
+      "texto": "144 páginas en tapa blanda y en castellano publica Editorial Altamar, con fecha editorial 2026-10-30, para Recursos humanos y dirección de equipos en restauración. Es el módulo de CFGS DIRECCIÓN DE COCINA sobre puestos, reclutamiento, motivación, formación y dirección de equipos. No constan Kindle ni audiolibro entre los formatos disponibles, así que solo figura ese impreso formativo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gestión de la producción en cocina (CFGS DIRECCIÓN DE COCINA) comparte ciclo con este manual. Aquí el foco son recursos humanos y dirección de equipos en restauración, no la producción culinaria.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788417872335"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21d8b3b5df8f0b95",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4d96bbb4713134ce",
+  "origen": "meta-web"
 }

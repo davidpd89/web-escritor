@@ -1,28 +1,44 @@
 {
   "id": "isbn-9788412673890",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de arte y diseño interesados en la arquitectura y los edificios de Sevilla durante el siglo XX. No es la opción más indicada para quien busque guías de viaje rápidas o relatos de ficción ambientados en la ciudad.",
+      "texto": "Sevilla y sus edificios del siglo XX centran el interés de Fausto Arboledas Sánchez en este volumen. Quien sigue la arquitectura sevillana de ese periodo encuentra aquí un recorrido acotado a la ciudad, no una historia general del arte.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de 250 páginas publicada por Adaliz Ediciones permite consultar el volumen con comodidad sobre mesa o en estantería. La disponibilidad única en papel en castellano favorece la revisión visual directa frente a la lectura en pantalla.",
+      "texto": "250 páginas en tapa blanda recogen Edificios de Sevilla y el siglo XX, de Fausto Arboledas Sánchez, en la edición en castellano de Adaliz Ediciones fechada el 1 de diciembre de 2026. Quien lo busque en papel lo encontrará con esa encuadernación y esa extensión, propias de un volumen de arte y diseño centrado en Sevilla.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "editorial",
-        "idioma"
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La arquería de nuevos ministerios: Cuarenta años de exposiciones y arquitectura. 1973-2023, centrado en un espacio expositivo concreto, este libro mira los edificios de Sevilla en el siglo XX. Ambos tratan arquitectura española, pero uno se ordena por una sede y el otro por una ciudad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387634872"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d29527a345f38d5c",
-  "origen": "gemini-web"
+  "fuente_hash": "ce51e829f7f7f64e",
+  "origen": "meta-web"
 }

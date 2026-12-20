@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788449345012",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trabajar en equipo es el eje de Colin M. Fisher, entre psicología y economía y empresa. Quien busque liderazgo individual encontrará un planteamiento colectivo, no centrado en una sola figura.",
+      "texto": "Colin M. Fisher plantea el trabajo en equipo como asunto central en La unión hace la fuerza: Descubre el poder secreto de trabajar en equipo (Contextos). Sus 320 páginas se mueven entre psicología y empresa, con el equipo como unidad de análisis.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Colin M. Fisher desarrolla el trabajo en equipo en 320 páginas: en tapa blanda se puede subrayar, dejar en una mesa común y comentar pasajes con otras personas del equipo. Kindle conviene si la lectura se reparte entre reuniones y desplazamientos, porque permite buscar una idea concreta sin cargar el tomo. Para regalarlo dentro de una empresa, el papel facilita también prestarlo después.",
+      "texto": "Ediciones Paidós ofrece 320 páginas en tapa blanda y también versión Kindle. La elección es entre el volumen impreso de Contextos y el archivo digital del mismo texto.",
       "evidencias": [
-        "autores",
-        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo manejar conflictos en el trabajo: De forma profesional y constructiva (Vida Práctica) aborda el conflicto laboral, mientras Colin M. Fisher pone el acento en trabajar en equipo. Gestión por Creencias: La ventaja adaptativa que la gestión por competencias no explica se desplaza hacia las creencias de gestión, no hacia la dinámica del equipo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399305036",
+        "isbn-9788409924073"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "97506f78360df884",
+  "fuente_hash": "c4d0f8372ab901ad",
   "origen": "meta-web"
 }

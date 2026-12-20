@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Paria encaja con lectores de ciencia ficción que prefieren obras de extensión contenida. Sus 144 páginas permiten organizar la lectura en pocas sesiones y se ajustan menos a quienes buscan una narración extensa o prefieren historias ajenas a la ficción especulativa.",
+      "texto": "El Paria pone a un marginado como figura central en la ciencia ficción de Fernando Manuel Muñoz Barrera. Grupo Editorial Círculo Rojo lo incluye en ciencia ficción, con 144 páginas. Quien busca una novela breve del género centrada en un paria encuentra ese planteamiento.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 144 páginas en tapa blanda forman un volumen de extensión reducida para quienes prefieren leer en papel. La edición en castellano permite llevar la obra durante los desplazamientos y distribuir la lectura en sesiones breves sin recurrir a un dispositivo electrónico.",
+      "texto": "144 páginas en tapa blanda publica Grupo Editorial Círculo Rojo SL en castellano. El Paria, de Fernando Manuel Muñoz Barrera, se ofrece en ese tomo impreso de ciencia ficción. Es el único formato registrado y su extensión es breve.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inocencias destruidas, inocencias restauradas, de Jj Santos, comparte editorial y ciencia ficción, pero anuncia un arco de inocencia perdida y recuperada. El final, de Antonio Fidel Cruz Dueñas, pone el acento en un cierre, no en un paria.",
+      "evidencias": [
+        "afines_catalogo",
+        "editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370675851",
+        "isbn-9791370607630"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4b4be286f05afddd",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

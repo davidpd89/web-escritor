@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica dispuestos a una obra de 590 páginas de Slobodan Snajder. Quien busque una lectura breve o contemporánea sin componente histórico tendrá otro recorrido.",
+      "texto": "Slobodan Snajder firma Los años de bronce: 43 (Narrativa), clasificada como novela histórica y vinculada también a historia y narrativa contemporánea. Sus 590 páginas piden una lectura adulta y sostenida, lejos de una novela corta de época.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los años de bronce: 43 (Narrativa), de Slobodan Snajder, consta solo en tapa blanda por Armaenia Editorial. Con 590 páginas, la cubierta flexible reduce peso y permite abrir el volumen sin forzar tanto el lomo durante una lectura de varios días. El inconveniente es que un libro tan grueso en blanda se deforma antes si se transporta suelto en una bolsa.",
+      "texto": "Armaenia Editorial lo publica en tapa blanda, con 590 páginas en castellano y fecha del 2024-03-20. Narrativa identifica la colección de Los años de bronce: 43 (Narrativa), sin Kindle ni audiolibro recogidos para este volumen extenso.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El ángel de la desaparición: 58 (Narrativa) comparte autor y colección con Los años de bronce: 43 (Narrativa). Slobodan Snajder pasa allí del bronce de los años a un ángel de la desaparición.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418994708"
       ]
     }
   ],

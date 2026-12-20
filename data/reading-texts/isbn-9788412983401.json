@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prueba narrativa contemporánea breve, con Elisa / Sofía en el título y solo 80 páginas de fjromero. No encaja con quien busca una novela larga y cerrada, porque el título lo identifica como el n.º 1 de La enciclopedia inabarcable.",
+      "texto": "fjromero titula su libro 0. Elisa / Sofía.: 1 (La enciclopedia inabarcable.), con dos nombres separados por barra. Adel Editores lo publica en 80 páginas de narrativa contemporánea.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "0. Elisa / Sofía.: 1 (La enciclopedia inabarcable.), de fjromero, viene en Tapa blanda de Adel Editores con 80 páginas. Es un formato breve para leer en trayectos, guardar en un bolsillo amplio de mochila y prestar sin peso; si se quiere conservar la serie, el papel facilita ordenar este n.º 1 junto a entregas posteriores.",
+      "texto": "Adel Editores saca 0. Elisa / Sofía.: 1 (La enciclopedia inabarcable.) en tapa blanda, con 80 páginas y fecha 2025-01-03. fjromero firma esta edición en castellano, identificada con el ISBN 9788412983401. Tapa dura, Kindle y audiolibro no aparecen entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion",
+        "autores",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vida y milagros: 2 (La enciclopedia inabarcable) de Carlos Javier Van de Velde Quilón comparte La enciclopedia inabarcable y lleva el 2, frente al 1 de Elisa / Sofía. Amok (Clásicos) de Stefan Zweig cambia de colección a Clásicos y de autor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412983449",
+        "isbn-9791387833510"
       ]
     }
   ],

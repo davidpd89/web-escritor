@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Picospardo´s: 22, de Javier García-Mauriño, encaja con quien lee teatro y busca una obra en tapa blanda de 170 páginas. Quien prefiera novela larga o relato en prosa encontrará aquí otro formato de lectura.",
+      "texto": "Picospardo´s: 22 (Pigmalión Candilejas) pertenece al ámbito teatral y está firmado por Javier García-Mauriño. El título lo identifica como el n.º 22 de Pigmalión Candilejas, una colección de Grupo Editorial Sial Pigmalión, por lo que su referencia principal es el texto dramático.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, así que la elección es esa edición de 170 páginas. Resulta manejable para leer en casa o llevar encima y para anotar durante un ensayo o una lectura en voz alta.",
+      "texto": "Picospardo´s: 22 (Pigmalión Candilejas) se publica en tapa blanda, con 170 páginas. Grupo Editorial Sial Pigmalión editó este volumen teatral en castellano el 2021-07-29. Su ISBN es 9788418888045 y la edición conserva la identificación de Pigmalión Candilejas en el título.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Del teatro y otros males que acechan en los corrales: 26 (Pigmalión Candilejas) comparte con Picospardo´s: 22 (Pigmalión Candilejas) su pertenencia a una colección de textos teatrales. El primero menciona expresamente el teatro y los corrales, mientras que el segundo se presenta bajo el título Picospardo´s; ambos llevan numeraciones diferentes dentro de Pigmalión Candilejas.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419370396"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "740cb60592a6173c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

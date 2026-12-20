@@ -1,30 +1,50 @@
 {
   "id": "isbn-9788428575843",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los tiempos litúrgicos y la experiencia de lo sagrado son el centro de El resonar de la Palabra: La experiencia de lo sagrado a través de los tiempos litúrgicos (Teselas). Sus 344 páginas lo orientan hacia lectores adultos interesados en la reflexión religiosa y la liturgia. No responde a quien busca una novela de ficción o una introducción general a religiones ajenas al marco litúrgico del título.",
+      "texto": "Juan Manuel Palma Martínez reúne en Teselas una reflexión sobre lo sagrado ligada a los tiempos litúrgicos. Quien sigue el calendario litúrgico y busca leerlo desde la Palabra encuentra aquí ese eje, no un devocionario diario.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los tiempos litúrgicos ordenan el recorrido y la experiencia de lo sagrado marca el enfoque. El título El resonar de la Palabra sitúa el acento en escuchar esa Palabra a lo largo del año litúrgico.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 344 páginas de El resonar de la Palabra: La experiencia de lo sagrado a través de los tiempos litúrgicos (Teselas) están reunidas en una edición de tapa blanda de Editorial San Pablo. El volumen físico permite volver a sus contenidos durante la lectura o consulta sobre los tiempos litúrgicos. Por su extensión, se presta a una lectura distribuida en varias sesiones.",
+      "texto": "344 páginas en tapa blanda, en castellano, componen la salida de Editorial San Pablo fechada el 2026-09-01 para Juan Manuel Palma Martínez. Teselas es la colección indicada en el título, y esa es la única presentación recogida, sin Kindle ni audiolibro.",
+      "evidencias": [
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Evangelio 2027 Letra grande: Ciclo B. Con comentarios y discursos del Papa León XIV a los tiempos litúrgicos (Evangelios y Misales), centrado en el Ciclo B y en letra grande, este volumen de Juan Manuel Palma Martínez plantea una experiencia de lo sagrado por tiempos litúrgicos. Ambos comparten ese marco litúrgico, pero uno aporta textos y comentarios del Papa León XIV y el otro una reflexión firmada.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428575577"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84a84fe95541052f",
-  "origen": "copilot-web"
+  "fuente_hash": "697e9862e87ca8af",
+  "origen": "meta-web"
 }

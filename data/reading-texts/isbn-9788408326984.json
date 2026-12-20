@@ -4,36 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores juveniles que buscan una novela perteneciente al género romántico. Por su extensión de 400 páginas, encaja con quienes prefieren dedicar varias sesiones a una misma historia antes que leer relatos independientes o narraciones breves.",
+      "texto": "María Vaquero firma esta novela de 400 páginas dirigida al público juvenil atraído por el romance. Su ficha la sitúa dentro de una tirada de Colección Especial con precio reducido.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Se trata de una edición limitada de la Colección Especial, publicada por Booket en formato de bolsillo. El volumen contiene 400 páginas en castellano y combina la extensión de una novela con un formato físico pensado para facilitar su transporte.",
+      "texto": "Booket edita Aquello que dejamos atrás: Edición limitada a precio especial (Colección Especial) como tirada de bolsillo en castellano con ISBN 9788408326984. Sus 400 páginas mantienen la firma de María Vaquero dentro de una presentación específica distinta de otras reimpresiones del catálogo.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
         "edicion",
+        "idioma",
+        "isbn13",
         "numero_paginas",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda en formato de bolsillo permite transportar las 400 páginas de esta novela romántica juvenil en un volumen compacto. Resulta funcional para distribuir la lectura entre desplazamientos y sesiones en casa, manteniendo un ejemplar físico que puede prestarse o conservarse.",
+      "texto": "Tapa blanda de bolsillo es el único formato recogido para estas 400 páginas de María Vaquero en Booket, sin variante Kindle ni audiolibro. La edición en castellano (ISBN 9788408326984) fija la elección en ese formato reducido de la Colección Especial.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "categorias"
+        "autores",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En relación con El cielo que nos une (Novela), conserva la voz de María Vaquero y el registro romántico, pero se presenta como tirada limitada de bolsillo. Con Aurora (La Academia, 2): Edición limitada a precio especial (Colección Especial) comparte el sello de edición especial, sin pertenecer a su serie.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408319993",
+        "isbn-9788408325635"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "102a431793e52f2b",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee Ensayo y Filosofía y quiere continuar la serie Esferas de Peter Sloterdijk. No encaja si busca una introducción breve, porque son 928 páginas de Biblioteca de Ensayo / Serie mayor.",
+      "texto": "Peter Sloterdijk desarrolla en Esferas II. Globos la Macrosferología dentro de Biblioteca de Ensayo / Serie mayor. Sus 928 páginas marcan una lectura filosófica extensa, distinta de un ensayo breve de intervención.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 928 páginas de Ediciones Siruela pesan para lectura prolongada y ocupan bastante en estantería. En Kindle, se consulta y se transporta sin cargar el volumen de Esferas II. Globos: Macrosferología: 164 (Biblioteca de Ensayo / Serie mayor).",
+      "texto": "Ediciones Siruela ofrece tapa blanda y Kindle para un texto de 928 páginas. El impreso corresponde a la edición en tapa blanda de Ediciones Siruela; la alternativa digital es Kindle.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Prometeo arrepentido: Del regalo del fuego al incendio global: 95 (Biblioteca de Ensayo / Serie menor), también de Peter Sloterdijk, comparte autor y Biblioteca de Ensayo. Cambia la serie, Serie menor frente a Serie mayor, y el asunto, del fuego al incendio global frente a Globos y la Macrosferología.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388032530"
       ]
     }
   ],

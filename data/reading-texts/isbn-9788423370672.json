@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hambre de abolición: un manifiesto: Sobre cómo la literatura española ha abordado la prostitución (Referentes), de Noemí Trujillo, encaja con quien quiere un ensayo en castellano sobre cómo la literatura española ha abordado la prostitución. La editorial la incluye en ensayo, con 144 páginas, y no encaja con quien busque ficción o cómic y novela gráfica.",
+      "texto": "Noemí Trujillo examina en Hambre de abolición: un manifiesto: Sobre cómo la literatura española ha abordado la prostitución (Referentes) el tratamiento de este tema en las letras españolas. Combina el tono de manifiesto con el análisis de política y actualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La edición en tapa blanda de Ediciones Destino, con 144 páginas, funciona para subrayar y guardar; en Kindle se lleva entero en el móvil para consulta rápida.",
+      "texto": "Ediciones Destino comercializa Hambre de abolición: un manifiesto: Sobre cómo la literatura española ha abordado la prostitución (Referentes) en tapa blanda, con 144 páginas en castellano, y en Kindle. El ejemplar impreso figura como Tapa blanda · Ediciones Destino, fechado el 2026-10-07 con ISBN 9788423370672. Quien busque una edición breve para subrayar o cotejar citas de ensayo dispone de formato físico, mientras que Kindle cubre la lectura digital sin tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "titulo"
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Siempre han hablado por nosotras: Feminismo e identidad. Un manifiesto valiente y necesario (Referentes), comparte la forma de manifiesto dentro de Referentes pero acota el foco a la literatura española sobre la prostitución. Con Ceuta: Crónica de una avalancha y de una farsa soberana: 206 (Investigación) se separa en el método al priorizar la lectura crítica de textos frente a la crónica.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423356041",
+        "isbn-9791399081848"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bacada9129ff0837",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -1,28 +1,49 @@
 {
   "id": "isbn-9791399168297",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Libro de san frutos se dirige a lectores adultos interesados en publicaciones de temática artística. Su orientación hacia el arte y el diseño responde a intereses distintos de los de quienes buscan novelas románticas o relatos de aventuras.",
+      "texto": "San Frutos Frutos reúne en 150 páginas un volumen vinculado a la esfera visual y artística. El título y la extensión sugieren una aproximación monográfica compacta, pensada para quien busque piezas breves o referencias puntuales. No encaja con quienes esperen un compendio enciclopédico de gran volumen.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 150 páginas en castellano. Las cubiertas rígidas proporcionan protección adicional al volumen durante su conservación en una biblioteca personal y su consulta repetida.",
+      "texto": "Ediciones Derviche ofrece Libro de san frutos únicamente en tapa dura, con 150 páginas en castellano y registro del 2026-10-30. No figura en tapa blanda, Kindle ni audiolibro. La única variante disponible en este catálogo es esa encuadernación rígida de San Frutos Frutos.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agua, de Ana Crespo García comparte la brevedad de una ficha escueta, pero Libro de san frutos se asocia de forma expresa a las artes visuales en su edición de Ediciones Derviche. Con ALDO ROSSI Y EL GRUPO 2C: Redes internacionales de la revista 2c Construcción (ARQUITECTURA), de Marísa García Vergara, David Mesa Cedillo, Antonio Pizza contrasta por su carácter coral y documental frente a la firma única de San Frutos Frutos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388385285",
+        "isbn-9791387634728"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03cf5238ab2be776",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7547238614f0bce6",
+  "origen": "gemini-web"
 }

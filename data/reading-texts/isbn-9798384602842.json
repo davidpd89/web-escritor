@@ -4,32 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños pequeños que disfrutan cantando, escuchando sonidos y observando su reflejo. Su propuesta se centra en la participación musical, más que en la lectura autónoma de cuentos extensos.",
+      "texto": "Minnie Mouse, canciones cariñosas y un espejo para mirarse mientras se canta sitúan el libro en público infantil. Tiene 12 páginas y viene de PI Kids.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El niño puede pulsar los 5 botones para escuchar sonidos y cantar mientras observa su reflejo en el espejo incorporado. La actividad combina la exploración sonora con el reconocimiento de la propia imagen.",
+      "texto": "Mirarse al espejo mientras se canta es la acción que propone Disney minnie Mouse: Canciones cariñosas. Los 5 botones de sonidos acompañan ese juego en 12 páginas.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne 12 páginas y los elementos físicos necesarios para participar en las actividades musicales. El espejo y los botones forman parte de una experiencia que combina la manipulación del libro con la escucha.",
+      "texto": "Nota musical con espejo identifica esta edición en tapa dura de PI Kids. Consta de 12 páginas en castellano.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Disney Stitch: Stitch anda suelto! - libro de escuchar y aprender - libro interactivo con 10 botones de sonidos - PI kids comparte botones de sonidos y PI kids. Minnie Mouse suma espejo y canciones cariñosas con 5 botones, frente a escuchar y aprender con Stitch.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798384604259"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d28644749c68fdb8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

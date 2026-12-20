@@ -1,42 +1,45 @@
 {
   "id": "isbn-9791388198632",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja en cine, fotografía y arte y necesita entender la composición de plano. La edición de Imprimelibros lo encuadra en arte y diseño y en Manuales y formación. No encaja con quien busca novela o relato de ficción.",
+      "texto": "Composición de plano para cine, fotografía y arte define el campo de Miguel Ángel Postigo Palacios. Atiende a quien compone imágenes en esos tres ámbitos y busca un manual centrado en el plano.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda en los formatos disponibles. Con 318 páginas, es un volumen manejable para mesa de trabajo, subrayado y consulta con imágenes. En Imprimelibros, en tapa blanda.",
+      "texto": "Composición de plano para cine, fotografía y arte suma 318 páginas en tapa blanda en Imprimelibros. Miguel Ángel Postigo Palacios no tiene aquí alternativa en tapa dura, Kindle ni audiolibro. La edición en castellano lleva fecha 2026-09-26 e ISBN 9791388198632.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diseño de Iluminación para Cine, del mismo autor Miguel Ángel Postigo Palacios, comparte enfoque de oficio cinematográfico, centrado en luz en lugar de encuadre. 77 preguntas sobre el espacio arquitectónico, de Andrea Deplazes, también habla de espacio, pero desde arquitectura y no desde plano de cine y fotografía.",
+      "texto": "Diseño de Iluminación para Cine comparte autor y atención a la imagen de cine. La diferencia está en que Miguel Ángel Postigo Palacios aborda allí la iluminación, mientras aquí el centro es la composición de plano para cine, fotografía y arte.",
       "evidencias": [
         "afines_catalogo",
         "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9791388198649",
-        "isbn-9788425236518"
+        "isbn-9791388198649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa543d2e240df79b",
+  "fuente_hash": "2f3bce5b52916fcc",
   "origen": "meta-web"
 }

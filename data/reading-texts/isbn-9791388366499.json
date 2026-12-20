@@ -1,44 +1,42 @@
 {
   "id": "isbn-9791388366499",
-  "familia": "residual",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Memento Social 2027, de Lefebvre, es el volumen social de 2027 dentro de la serie Memento y está clasificado en derecho. Su extensión, 2212 páginas, lo sitúa como obra de consulta amplia frente a títulos breves de la misma serie. La publicación editorial indicada es el 11 de marzo de 2027.",
+      "texto": "Especialistas en derecho laboral, asesores y empresarios que gestionan relaciones de trabajo y Seguridad Social consultan esta obra. Compila reformas legislativas y jurisprudencia nacional y europea con más de 37.500 citas para anticipar efectos prácticos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "2212 páginas componen Memento Social 2027, de Lefebvre, en tapa blanda y en castellano. Es el único formato que figura para este volumen social, sin Kindle ni audiolibro indicados. La fecha editorial es el 11 de marzo de 2027.",
+      "texto": "Volumen de 2212 páginas en tapa blanda, único formato disponible para esta edición de Lefebvre. Incorpora además el servicio Extras Mementos en www.efl.es y avisos semanales por correo electrónico sobre modificaciones.",
       "evidencias": [
         "numero_paginas",
-        "titulo",
-        "autores",
+        "formato_edicion",
         "formatos_disponibles",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Memento Fiscal 2027 comparte serie y año con Memento Social 2027, cambiando lo social por lo fiscal en el título. Formularios Prácticos Social 2027 mantiene lo social, pero anuncia formularios en vez de memento.",
+      "texto": "A diferencia de Memento Fiscal 2027, de Lefebvre, concentra su análisis en el ámbito laboral y de Seguridad Social en vez de en la fiscalidad general. Con Memento Sostenibilidad. NEIS simplificadas (revisión 2026), de Lefebvre, coincide en la actualización normativa, aunque ese otro título trata la información corporativa de sostenibilidad.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388366475",
-        "isbn-9791388366253"
+        "isbn-9791388366437"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c20fd7fdc75f97f",
-  "origen": "meta-web"
+  "fuente_hash": "79e29dd7338a8bcc",
+  "origen": "gemini-web"
 }

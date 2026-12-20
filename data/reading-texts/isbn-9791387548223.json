@@ -1,28 +1,57 @@
 {
   "id": "isbn-9791387548223",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer directamente los escritos de Francisco de Asís y acercarse a su idea de pobreza como libertad. Quien busque una biografía novelada o un estudio histórico amplio encontrará aquí textos breves de carácter espiritual.",
+      "texto": "Cántico del hermano Sol y otros escritos: 102 (Fragmentos), de Francisco de Asís, se vincula con la espiritualidad cristiana centrada en la pobreza voluntaria y el respeto por la naturaleza. Su contexto es la transformación religiosa de Francisco de Asís y el movimiento que surgió de su experiencia. La lectura está relacionada con la tradición franciscana y sus principios espirituales.",
       "evidencias": [
         "titulo",
+        "autores",
         "sinopsis_editorial",
-        "autores"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La renuncia a la riqueza y la relación espiritual con la naturaleza son los principales temas asociados a Francisco de Asís en Cántico del hermano Sol y otros escritos: 102 (Fragmentos). Su trayectoria incluye una crisis religiosa entre 1202 y 1205, seguida de una vida dedicada al trabajo manual y la oración. El contexto histórico conecta estas ideas con el movimiento religioso que se desarrolló durante la Edad Media.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 110 páginas se llevan con facilidad y permiten una lectura pausada, por fragmentos. El formato ligero favorece releer un escrito concreto sin cargar con un volumen extenso.",
+      "texto": "Fragmenta Editorial publica Cántico del hermano Sol y otros escritos: 102 (Fragmentos) en tapa blanda. El volumen atribuido a Francisco de Asís tiene 110 páginas en castellano y corresponde al ISBN 9791387548223. El título lo identifica como el número 102 de Fragmentos y su fecha de publicación es el 11 de noviembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vida de San Francisco de Asís, de Álvaro Pombo, y Cántico del hermano Sol y otros escritos: 102 (Fragmentos) comparten la figura de Francisco de Asís y su experiencia religiosa. Álvaro Pombo reconstruye su vida mediante las voces de la primera comunidad franciscana; Cántico del hermano Sol y otros escritos reúne textos atribuidos al propio Francisco de Asís. La diferencia está entre una narración biográfica y una recopilación de escritos espirituales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434440951"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b983f32de679f225",
-  "origen": "meta-web"
+  "fuente_hash": "69835eecf3c33164",
+  "origen": "copilot-web"
 }

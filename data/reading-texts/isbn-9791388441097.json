@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan aventura en viñetas clásicas y recopilaciones de archivo. Príncipe valiente integral: 1950-1957, de Harold Foster, tiene 360 páginas y la editorial lo sitúa en cómic y novela gráfica. No encaja con quien prefiera solo texto sin imágenes o historias actuales de pocas páginas.",
+      "texto": "1950-1957 delimita el tramo reunido en Príncipe valiente integral, de Harold Foster. Sin Fronteras lo incluye en cómic y novela gráfica y también en aventuras. Quien siga al Príncipe valiente por años tiene aquí el bloque 1950-1957 identificado.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa dura, que es la edición de Sin Fronteras. Con 360 páginas, la tapa dura protege mejor las páginas de viñetas y aguanta la consulta repetida. Para esta obra, el formato grande permite ver el dibujo con más detalle.",
+      "texto": "360 páginas en tapa dura forman Príncipe valiente integral: 1950-1957. Sin Fronteras no ofrece tapa blanda ni Kindle en los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
+        "formatos_disponibles",
+        "titulo",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Príncipe valiente integral: 1943-1950, de Harold R. Foster, cubre el tramo anterior, 1943-1950. Este integral continúa la secuencia temporal con 1950-1957 y mantiene a Príncipe valiente en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388074608"
       ]
     }
   ],

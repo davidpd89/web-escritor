@@ -1,29 +1,52 @@
 {
   "id": "isbn-9791399221848",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en Marilyn Monroe como figura cultural y en las publicaciones de carácter ensayístico. Encaja menos con quienes buscan una novela de ficción o una introducción breve firmada por una sola persona.",
+      "texto": "MARILYN MONROE centra un volumen firmado, entre otros, por Esperanza Alvarez Castillo, Julio Pérez Perucha y Elisa Jordan. Su subtítulo la presenta como Luminaria en tiempos confusos/ A Beacon in Confusing Times.",
       "evidencias": [
         "titulo",
-        "autores",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Arte y diseño y ensayo son las materias en que se incluye esta obra colectiva sobre MARILYN MONROE. La lista de autores llega hasta Kerri Eklund, con nombres como Miguel Ángel Almodóvar y José Luis Téllez.",
+      "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 454 páginas y está publicada en castellano. Por su extensión, el formato físico permite organizar la lectura en varias sesiones y señalar pasajes mediante marcadores o anotaciones.",
+      "texto": "454 páginas en castellano reúnen a Esperanza Alvarez Castillo, Julio Pérez Perucha, Elisa Jordan y otros autores hasta Kerri Eklund en torno a MARILYN MONROE. Providence Ediciones lo publica solo en tapa blanda, dentro de arte y diseño y ensayo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inmortal Marilyn 1926-2026 comparte el nombre Marilyn y añade las fechas 1926-2026 en el título. Coruña brutalista: Una década de arquitecturas radicales (1965-1975) también es obra colectiva, pero trata arquitecturas radicales de 1965-1975.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412922950",
+        "isbn-9791388302268"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e821be83527e6034",
-  "origen": "chatgpt-web"
+  "fuente_hash": "689aff6d6e87c1f5",
+  "origen": "meta-web"
 }

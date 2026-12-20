@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía contemporánea que buscan un libro breve y concentrado. Arte de podar el silencio: 167 (Anaquel de Poesía), de Daniel Bolado, pertenece a poesía y no a novela ni a ensayo extenso.",
+      "texto": "El silencio como materia poética da título a Arte de podar el silencio: 167 (Anaquel de Poesía), de Daniel Bolado. Figura como número 167 de Anaquel de Poesía, un dato útil para quien sigue esa colección o busca un poemario breve identificado por su silencio.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,12 +13,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Arte de podar el silencio: 167 (Anaquel de Poesía) reúne sus 92 páginas en un cuaderno ligero, fácil de llevar y de leer de una sentada. Ese formato en tapa blanda es el único disponible para esta edición.",
+      "texto": "92 páginas tiene Arte de podar el silencio: 167 (Anaquel de Poesía) en tapa blanda, en la edición de Cuadernos del Laberinto del 2026-10-20. Daniel Bolado aparece en castellano y solo en impreso, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "formato_edicion"
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La temperatura de la igualdad: 166 (Anaquel de Poesía), de A. Miguel García Corral, comparte colección y numeración próxima, aunque cambia el silencio por la igualdad como imagen central. Al silencio de la noche: Y otros poemas, de Emiliano Martín, coincide en el silencio del título y se anuncia como conjunto de poemas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387751609",
+        "isbn-9781300719113"
       ]
     }
   ],

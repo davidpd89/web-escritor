@@ -4,35 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las implicaciones de la inteligencia artificial para el trabajo con textos. Su orientación ensayística se aleja de lo que busca quien necesita un manual de programación o instrucciones para utilizar herramientas digitales.",
+      "texto": "José Francisco Ruiz Casanova plantea un ensayo adulto sobre traducción, lectura y escritura en tiempos de la IA. El título Ignorancia Artificial marca el ángulo crítico de partida.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Altamarea Ediciones presenta el ensayo de José Francisco Ruiz Casanova en castellano y con 144 páginas. El título lo identifica como el n.º 55 de la colección Ensayo.",
+      "texto": "Altamarea Ediciones numera Ignorancia Artificial como 55 dentro de Ensayo, con 144 páginas en tapa blanda. José Francisco Ruiz Casanova une traducción, lectura y escritura en tiempos de la IA en el subtítulo. La fecha editorial 2026-06-17 y la clasificación en ciencia y ensayo refuerzan su carácter ensayístico.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "idioma",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y subrayar el ensayo directamente sobre el papel. Con 144 páginas, tiene una extensión manejable para transportarlo y distribuir la lectura en sesiones breves.",
+      "texto": "144 páginas en tapa blanda es la única presentación registrada de Altamarea Ediciones. La brevedad corresponde a un ensayo centrado en tres prácticas: traducción, lectura y escritura.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Palabras y algoritmos: Cómo la inteligencia artificial transformará la escritura (INFORMATICA), de Camilo Chacón Sartori, se enfoca en la transformación de la escritura. Ignorancia Artificial suma traducción y lectura a ese debate sobre la IA.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788426739551"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "053ab6c66660a7ee",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

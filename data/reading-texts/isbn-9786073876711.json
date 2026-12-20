@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien quiere acercarse a la vida de la escritora Elena Garro encuentra en Yo, Elena Garro / I, Elena Garro, de Carlos Landeros, un volumen de 184 páginas incluido en biografías y memorias. No encaja con quien busca una novela, un recetario o un manual técnico, porque el eje es el relato biográfico.",
+      "texto": "Elena Garro es la figura central de Yo, Elena Garro / I, Elena Garro, una obra de Carlos Landeros situada en el ámbito biográfico. La formulación del título adopta una primera persona asociada directamente a su protagonista. El interés de la lectura se concentra en esa figura individual, dentro de la literatura de vidas y memorias.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Yo, Elena Garro / I, Elena Garro, de Carlos Landeros, está en Tapa blanda, Kindle y Audiolibro. La Tapa blanda, con 184 páginas, sirve para regalo y relectura; el Kindle lleva el texto en el móvil y el Audiolibro permite la escucha.",
+      "texto": "Yo, Elena Garro / I, Elena Garro puede elegirse en tapa blanda, Kindle o audiolibro. La edición impresa de Lumen reúne 184 páginas en castellano y está fechada el 17 de noviembre de 2026. Kindle ofrece la versión digital y el audiolibro incorpora la posibilidad de escuchar la obra de Carlos Landeros.",
       "evidencias": [
         "titulo",
-        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El largo regreso de Josefina Carabias (Ensayo) comparte con Yo, Elena Garro / I, Elena Garro el interés por una figura femenina identificada por su nombre. César Suárez plantea su obra alrededor del regreso de Josefina Carabias, mientras Carlos Landeros sitúa a Elena Garro en el centro mediante una formulación en primera persona. La diferencia está en la perspectiva que anuncia cada título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788426433282"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5e0a6363592adf22",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

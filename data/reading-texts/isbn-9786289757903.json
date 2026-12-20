@@ -4,16 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la ciencia ficción breve, la escritura colectiva y la dimensión comunitaria de las historias. Se distancia de las preferencias de quienes buscan una novela extensa construida alrededor de una única trama.",
+      "texto": "Karonlains Alarcón Forero y otros ocho autores firman cuentos situados en Bosa en 3036. Quien prefiere relatos breves de ciencia ficción comunitaria frente a una novela única tiene aquí esa estructura.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una colección de cuentos de ciencia ficción escritos por distintos autores bajo un enfoque comunitario. La presencia de 3036 en el título introduce una referencia temporal futura, mientras que la estructura de relatos permite distribuir la lectura en distintas sesiones.",
+      "texto": "Bosa en 3036 sirve de marco común a cuentos de ciencia ficción comunitaria firmados por Karonlains Alarcón Forero, Said Abdunur Pedraza, Johnnier Aristizábal Santa y otros autores. La lectura es por relatos y con varias voces, dentro de ciencia ficción y relatos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -22,17 +21,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 252 páginas de narrativa breve. El formato físico permite alternar sesiones dedicadas a distintos cuentos y regresar a las contribuciones de cada autor sin necesidad de seguir una lectura continuada.",
+      "texto": "Editorial Máktaba publica Bosa, 3036 en tapa blanda, con 252 páginas para los cuentos de ciencia ficción comunitaria. No aparece Kindle ni audiolibro, así que la opción recogida es ese volumen impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "editorial",
         "titulo",
-        "autores"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de Ciencia Ficción: 2, de Howard Phillips Lovecraft, también reúne cuentos del género, pero de un solo autor. Bosa, 3036: Cuentos de ciencia ficción comunitaria suma varias firmas y un territorio y año compartidos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412917857"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b81b453308cf3256",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

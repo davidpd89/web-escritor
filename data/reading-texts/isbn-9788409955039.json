@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kira y la Princesa Audalta está dirigido al público infantil interesado en las historias de princesas y el desarrollo personal. Sus 31 páginas permiten plantear una lectura breve, frente a quienes buscan una novela extensa o un manual de autoayuda para adultos.",
+      "texto": "Treinta y una páginas breves estructuran Kira y la Princesa Audalta, de Daniela Ionescu Lupsa. Responde a quienes buscan una lectura infantil en castellano con enfoque de autoayuda.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 31 páginas en castellano. Su reducida extensión facilita llevar el ejemplar en la mochila y dedicar una sesión de lectura compartida en familia sin necesidad de distribuir el contenido durante varios días.",
+      "texto": "Daniela Florentina Ionescu Lupsa publica Kira y la Princesa Audalta únicamente en Tapa blanda, con 31 páginas en castellano. Al no contar con alternativa digital ni audiolibro en el catálogo, la edición en rústica es la única vía para leerlo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El acompañamiento guiado conecta Kira y la Princesa Audalta con Una frase para caminar: Cuaderno de 52 semanas para Ser · para niños y niñas, de Consoli Quintana. A diferencia de ese cuaderno semanal de Consoli Quintana, la obra de Daniela Ionescu Lupsa plantea un relato breve de 31 páginas centrado en Kira y la Princesa Audalta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409951345"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a5354da2bf780456",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

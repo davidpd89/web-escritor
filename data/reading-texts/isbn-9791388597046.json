@@ -1,34 +1,44 @@
 {
   "id": "isbn-9791388597046",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Reivindicación Social mediante el Graffiti de Pedro Pablo Goicoechea García encaja con quien sigue el graffiti como práctica visual con dimensión social; menos con quien busca manual de técnica pictórica paso a paso. Su adscripción a arte y diseño y sus 78 páginas apuntan a lectura breve y temática.",
+      "texto": "El grafiti como herramienta de protesta vertebra La Reivindicación Social mediante el Graffiti, obra de Pedro Pablo Goicoechea García. Se dirige a quienes siguen el arte urbano desde una perspectiva de reivindicación en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Reivindicación Social mediante el Graffiti de Pedro Pablo Goicoechea García se presenta en tapa blanda, con 78 páginas, edición de Ulzama Ediciones en castellano del 2026-10-10. Al ser 78 páginas en tapa blanda, se lee en una tarde, se lleva a clase o a una exposición y se deja anotado sin peso. Su formato breve facilita el regalo y la consulta puntual.",
+      "texto": "Setenta y ocho páginas en rústica conforman el volumen de Ulzama Ediciones para La Reivindicación Social mediante el Graffiti. Solo dispone de tapa blanda, con ISBN 9791388597046 y fecha del 10 de octubre de 2026.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "edicion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ALDO ROSSI Y EL GRUPO 2C: Redes internacionales de la revista 2c Construcción (ARQUITECTURA), de Marísa García Vergara, David Mesa Cedillo, Antonio Pizza comparte con La Reivindicación Social mediante el Graffiti el interés por el espacio público, pero se centra en redes editoriales de arquitectura. Agua, de Ana Crespo García aborda un motivo distinto al del muralismo reivindicativo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388385285",
+        "isbn-9791387634728"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b68a5e7b89c4b2b",
-  "origen": "meta-web"
+  "fuente_hash": "25e8a0961c3bafbe",
+  "origen": "gemini-web"
 }

@@ -4,34 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan Biografías y memorias en castellano y siguen la obra de Tara Westover en Una educación (edición especial limitada Verano) (Campaña | Ahora por menos). Con 472 páginas de relato autobiográfico, no encaja con quien quiere ficción romántica o un ensayo histórico centrado en fuentes de archivo.",
+      "texto": "Una educación, de Tara Westover, se clasifica en biografías y memorias y ocupa 472 páginas en Penguin Bolsillo. Quien busque un relato personal extenso, frente a una memoria breve, tiene aquí esa extensión como dato decisivo. Esta presentación es además edición especial limitada Verano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Esta es la edición especial limitada Verano dentro de Campaña | Ahora por menos, en libro de bolsillo de Penguin Bolsillo. Consta de 472 páginas y fecha de publicación 2026-07-02. Se distingue por ese etiquetado de edición limitada y por su formato de bolsillo.",
-      "evidencias": [
-        "titulo",
-        "edicion",
         "numero_paginas",
-        "fecha_publicacion",
         "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Figura solo en Tapa blanda en los formatos disponibles. Sus 472 páginas en libro de bolsillo facilitan llevarlo y marcar. Es edición de Penguin Bolsillo en castellano.",
+      "modulo": "esta_edicion",
+      "texto": "Verano y Campaña | Ahora por menos distinguen esta Una educación de Tara Westover de una presentación ordinaria en Penguin Bolsillo. Se trata de una edición especial limitada, en libro de bolsillo y en castellano, con fecha editorial 2026-07-02. El contenido se anuncia con 472 páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "472 páginas en libro de bolsillo forman la única presentación disponible de Una educación en Penguin Bolsillo. Figura como tapa blanda, sin Kindle ni audiolibro entre los formatos disponibles. Es la edición especial limitada Verano de Tara Westover.",
+      "evidencias": [
         "numero_paginas",
-        "edicion",
-        "idioma"
+        "sinopsis_editorial",
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de Anne Frank (edición limitada) (Campaña Ahora por menos) comparte el formato de edición limitada en campaña, pero es un diario de Anne Frank. Una educación, de Tara Westover, se presenta en cambio como biografías y memorias en edición especial limitada Verano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466378895"
       ]
     }
   ],

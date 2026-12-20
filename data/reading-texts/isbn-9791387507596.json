@@ -1,29 +1,48 @@
 {
   "id": "isbn-9791387507596",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a lectores de narrativa contemporánea interesados en la obra de Mohamed Lemrini El Ouahhabi y en textos que rozan el ensayo. Quien busque cómics, guías prácticas o literatura infantil no encontrará aquí su terreno.",
+      "texto": "Mohamed Lemrini El Ouahhabi escribe Entre las dos orillas, ensayo de 289 páginas en Diwan Mayrit. La imagen de las dos orillas organiza el título y sitúa la reflexión entre dos lados. La editorial lo incluye en ensayo y política y actualidad.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "De 289 páginas, este título de Diwan Mayrit solo está disponible en tapa blanda, un formato cómodo para llevar en mochila o bolso. No ofrece opciones Kindle ni audiolibro para quienes prefieren pantalla o escucha.",
+      "texto": "Diwan Mayrit edita Entre las dos orillas, de Mohamed Lemrini El Ouahhabi, en tapa blanda con 289 páginas. La edición del 2026-06-04, ISBN 9791387507596, es la única vía, sin Kindle ni audiolibro. Es un ensayo de extensión media, entre ensayo y política y actualidad, para leer en ese impreso en castellano.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contra la España vacía (Hispánica), de Sergio del Molino, también parte de un territorio en tensión, la España vacía. Entre las dos orillas, de Mohamed Lemrini El Ouahhabi, plantea en cambio una posición entre dos orillas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788420460512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "201571709f3be170",
-  "origen": "gemini-web"
+  "fuente_hash": "cf4e620c5b33437e",
+  "origen": "meta-web"
 }

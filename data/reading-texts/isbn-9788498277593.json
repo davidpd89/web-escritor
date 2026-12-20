@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía interesados en conocer la producción literaria de una misma autora a lo largo del periodo 1994-2026. Su carácter recopilatorio responde a una búsqueda distinta de la de quienes prefieren una novela con argumento continuo.",
+      "texto": "Compilación poética de Rosa Lentini que reúne obra escrita entre 1994 y 2026 bajo el título La hermosa nada. Poesía reunida (1994-2026). Conviene a quien busca el recorrido cronológico completo de una autora en castellano más que un poemario aislado. Editorial Dilema la publicó el 2026-11-20 en un tomo de 644 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda concentra 644 páginas de poesía en un único volumen. Por su extensión, admite una lectura fragmentada y la consulta de poemas en distintos momentos, especialmente en casa.",
+      "texto": "Únicamente en tapa blanda figura esta edición de Editorial Dilema, con 644 páginas en castellano. No constan variantes en tapa dura, formato digital Kindle ni audiolibro para La hermosa nada. Poesía reunida (1994-2026).",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A los astros y a la luna. Poesía reunida (1965-2026), de Marcos-Ricardo Barnatán, comparte la vocación antológica de largo aliento, aunque abarca más de seis décadas frente al arco de 1994-2026 de Rosa Lentini. Por su parte, S-t técnica mixta: (colección de poemas), de Aldo Sanz, apunta a una selección puntual en lugar de una reunión extensa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498277463",
+        "isbn-9788498277500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0df5d030953bba77",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

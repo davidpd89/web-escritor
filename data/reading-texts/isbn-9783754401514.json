@@ -1,42 +1,44 @@
 {
   "id": "isbn-9783754401514",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Art for All: Surrealistas encaja con lectores interesados en el surrealismo y la historia del arte. Sus 504 páginas responden a un interés por la materia más amplio que el de quien busca una introducción breve o una lectura de ficción.",
+      "texto": "Andrea Kettenmann, Gilles Néret, Janis Mink, Marcel Paquet y Ulrich Bischoff firman un volumen sobre surrealistas de 504 páginas. Quien busca historia del arte y diseño en un solo tomo de Taschen tiene aquí esa reunión de autores.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de 504 páginas está orientada a la consulta en casa y a la conservación en una biblioteca personal. La cubierta rígida protege el volumen durante las consultas repetidas, aunque su extensión resulta menos práctica para llevarlo a diario.",
+      "texto": "Taschen edita Art for All: Surrealistas en tapa dura y en castellano, con 504 páginas. Los formatos disponibles se limitan a esa encuadernación.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Frida Kahlo: Obra pictórica completa y Kahlo el interés por el arte y la participación de Andrea Kettenmann en su autoría. Mientras estos títulos centran su atención en una artista concreta, Art for All: Surrealistas aborda un movimiento artístico.",
+      "texto": "Frida Kahlo: Obra pictórica completa, de Andrea Kettenmann y Marina Vázquez Ramos, se centra en una artista frente al conjunto de surrealistas de Art for All: Surrealistas. Art for All: Arquitectura californiana mantiene el sello Art for All pero cambia el surrealismo por arquitectura californiana.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9783754400562",
-        "isbn-9783822806807"
+        "isbn-9783822806807",
+        "isbn-9783754401477"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4444216c6998bee4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9888e6b6e36f981d",
+  "origen": "meta-web"
 }

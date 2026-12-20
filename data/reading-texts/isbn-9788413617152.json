@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para público infantil que empieza a trabajar las matemáticas, en concreto los patrones. Quien busque un cuento largo sin actividad matemática encontrará solo 22 páginas centradas en ese aprendizaje.",
+      "texto": "Una fiesta de patrones pertenece a Los fantasmáticos y a Shackleton Kids, con Andrea Iachini como autora. El subtítulo lo define como libro infantil para aprender matemáticas sin miedo y su extensión es de 22 páginas. Shackleton Books lo publica el 30 de marzo de 2026.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 22 páginas resisten mejor el manejo repetido por manos pequeñas y el uso en clase. En Kindle se lleva en un dispositivo y evita cargar el ejemplar físico, aunque se pierde el tacto del libro impreso.",
+      "texto": "Shackleton Books edita Una fiesta de patrones en tapa dura de 22 páginas y en Kindle. El libro infantil de Andrea Iachini sobre matemáticas salió el 30 de marzo de 2026 en castellano. La opción en papel es ese volumen breve en tapa dura; la alternativa registrada es la digital.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Enigmas de mitología, de Víctor Sabaté, comparte el planteamiento infantil de aprender mediante enigmas o patrones. Una fiesta de patrones se centra en matemáticas con Los fantasmáticos, no en mitología.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387709983"
       ]
     }
   ],

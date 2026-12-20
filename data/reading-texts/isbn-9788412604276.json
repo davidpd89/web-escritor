@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de terror y misterio que acepten una novela de 300 páginas de Laura Lee Bahr. El título lo identifica como el n.º 1, así que no encaja igual con quien busque una lectura breve y cerrada en pocas páginas.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Fantasma: 1 (Midian), de Laura Lee Bahr, consta en tapa blanda en la edición de Orciny Press, con 300 páginas en un formato flexible para leer en el sofá, en la cama o fuera de casa. Ese grosor pide una bolsa o mochila pequeña, y el papel permite marcar el punto de lectura y volver atrás sin depender de una pantalla.",
+      "texto": "Fantasma: 1 (Midian), de Laura Lee Bahr, combina terror con misterio y thriller en 300 páginas. El título lo identifica como el n.º 1 de Midian, frente a entregas posteriores de esa misma colección. Orciny Press lo publicó en castellano en 2024.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Fantasma: 1 (Midian) aparece en tapa blanda por Orciny Press, en castellano y con 300 páginas de Laura Lee Bahr. La fecha de esta edición es 2024-01-08. No consta Kindle junto a ese impreso de Midian.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carne de ángel: 16 (Midian), de Laura Lee Bahr, comparte Midian, pero cambia el fantasma por la carne de ángel y lleva el n.º 16. Días oscuros: 52 (Noches Negras) pasa a Noches Negras con el n.º 52.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412387988",
+        "isbn-9791387690397"
       ]
     }
   ],

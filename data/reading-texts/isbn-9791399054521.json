@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a lectores infantiles que disfrutan de la fantasía narrada mediante viñetas y prefieren historias de extensión reducida. Sus 64 páginas ofrecen una alternativa a la narrativa exclusivamente textual, especialmente para quienes buscan iniciarse en la lectura autónoma de cómics.",
+      "texto": "Ceci protagoniza Ceci y los objetos rotos, volumen 5 de La Sonrisa del Gato según su título. Élodie Shanta firma un cómic infantil de fantasía de 64 páginas centrado en objetos rotos.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 64 páginas de este cómic infantil durante su manipulación y las relecturas. La edición impresa permite apreciar la composición de las viñetas y conservar el ejemplar junto a otros títulos de la colección La Sonrisa del Gato.",
+      "texto": "Ceci y los objetos rotos: 5 (La Sonrisa del Gato), de Élodie Shanta, se publica en tapa dura con Galimatazo. Este cómic tiene 64 páginas en castellano y fecha de 2026, como volumen 5 de La Sonrisa del Gato. No figura tapa blanda ni Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
         "numero_paginas",
-        "categorias",
-        "titulo"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Superpatata: El origen de Superpatata (Mamut 6+), de Artur Laperla, comparte el cómic infantil y un protagonista con nombre propio. Ceci y los objetos rotos, de Élodie Shanta, es el volumen 5 de La Sonrisa del Gato y gira en torno a objetos rotos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788415051251"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4e38c012eeb0d7e0",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de novela histórica interesados en historias desarrolladas a lo largo de una saga. Sus 432 páginas encajan menos con quienes prefieren lecturas breves, y el título lo identifica como el n.º 1.",
+      "texto": "Marina Marazza abre con Sangre de las Langhe la saga de los Barolo, dato que el título marca como 1. Busca lectores de novela histórica dispuestos a seguir una saga familiar desde su primer volumen.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda reúne 432 páginas en un formato pensado para facilitar el transporte del ejemplar. Kindle permite llevar la novela completa en un dispositivo compatible y adaptar la presentación del texto a las preferencias de lectura.",
+      "texto": "Penguin Bolsillo publica 432 páginas en tapa blanda, en libro de bolsillo. También consta Kindle, sin audiolibro entre los formatos citados para esta novela.",
       "evidencias": [
-        "edicion",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Allí donde nace el día (Best Seller | Ficción), de Sarah Lark, comparte el marco de ficción histórica amplia. Sangre de las Langhe se distingue porque su título lo presenta como inicio de La saga de los Barolo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788413144283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f2d287458044599c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

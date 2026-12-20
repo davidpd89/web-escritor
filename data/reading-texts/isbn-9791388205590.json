@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee biografías y memorias vinculadas al arte y el diseño y prefiere un libro breve, de 118 páginas, como No malgastes tu juventud, de Carlos Rego. La extensión permite una lectura completa sin entrar en una biografía monumental. No encaja con quien busca ficción, un manual técnico o una historia general del arte.",
+      "texto": "Carlos Rego firma No malgastes tu juventud, situado por Sílex Ediciones entre biografías y memorias y arte y diseño. Sus 118 páginas lo dejan en lectura corta para quien se acerque a ese cruce entre memoria y arte, lejos de una biografía voluminosa de varios cientos de páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sílex Ediciones lo ofrece en tapa blanda, práctica para un libro breve de 118 páginas que se lee en sesiones cortas. La cubierta flexible facilita llevarlo encima y abrirlo sin rigidez, también para subrayar pasajes. Si se quiere conservar como ejemplar de referencia, habrá que tratarlo con más cuidado que una edición dura.",
+      "texto": "Sílex Ediciones lo saca el 2026-10-14 en tapa blanda, en castellano y con 118 páginas. Esa brevedad hace que la única edición disponible sea un volumen ligero de papel; Kindle y audiolibro no figuran como alternativas para No malgastes tu juventud.",
       "evidencias": [
         "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amaia: Plano secuencia pone un nombre propio, Amaia, al frente del título, mientras No malgastes tu juventud formula una advertencia sobre la juventud. Cristina de Suecia (Creadoras del Prado: artistas y promotoras) se inscribe en una colección sobre creadoras, dato que no aparece en el título de Carlos Rego.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388205606",
+        "isbn-9791388205545"
       ]
     }
   ],

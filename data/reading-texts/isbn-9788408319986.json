@@ -4,42 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busque una novela romántica extensa encontrará 656 páginas en The Striker (Dioses del juego, 1): Edición limitada a precio especial (Colección Especial), de Ana Huang. El título lo identifica como el n.º 1 de Dioses del juego. Su extensión y su pertenencia al romance lo alejan de las lecturas breves y de quienes prefieren historias sin una trama sentimental central.",
+      "texto": "Dioses del juego sitúa The Striker como el n.º 1 según su título, dentro del romance de Ana Huang. Sus 656 páginas abren esa serie para quien empieza por esta entrega.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publica The Striker (Dioses del juego, 1): Edición limitada a precio especial (Colección Especial) en formato de bolsillo y en castellano. Esta versión de Ana Huang tiene 656 páginas y está prevista para mayo de 2026. La denominación de edición limitada a precio especial forma parte del título, mientras que su presentación física corresponde a una encuadernación de tapa blanda.",
+      "texto": "Precio especial y Colección Especial distinguen esta tirada limitada de The Striker, inicio de Dioses del juego. Booket la edita como libro de bolsillo de 656 páginas en castellano.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "edicion",
         "numero_paginas",
-        "fecha_publicacion",
-        "idioma",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro de bolsillo de Booket reúne las 656 páginas de The Striker (Dioses del juego, 1): Edición limitada a precio especial (Colección Especial) en tapa blanda. Es una presentación flexible para transportar una novela extensa sin la rigidez de una cubierta dura. La elección depende, por tanto, de si se prioriza esa flexibilidad frente a una encuadernación rígida.",
+      "texto": "Booket ofrece The Striker en tapa blanda como libro de bolsillo de 656 páginas. No aparecen Kindle ni audiolibro entre los formatos disponibles de Ana Huang en esta edición.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Twisted Love (Serie Twisted, 1) (Novela) abre Serie Twisted, mientras The Striker abre Dioses del juego según el n.º 1 de su título. Ana Huang firma ambos inicios de serie, con Twisted Love en Serie Twisted y The Striker en Colección Especial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408322344"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "079d590aed26df63",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

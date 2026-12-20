@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aspirina, de Park Min-gyu, encaja con quien busca relatos con humor dentro de la narrativa contemporánea. Quien prefiera una novela larga o un registro sin humor encontrará aquí otra propuesta.",
+      "texto": "Park Min-gyu firma Aspirina (SIN COLECCION) como libro de relatos con humor. Son 256 páginas en la edición de Malas Tierras Editorial, con piezas breves en lugar de una novela continua.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Aspirina, de Park Min-gyu, ofrece sus 256 páginas en un ejemplar manejable para leer por relatos. El formato ligero facilita llevarlo fuera de casa y retomar cada relato cuando haya un rato.",
+      "texto": "256 páginas reúne el volumen en tapa blanda de Malas Tierras Editorial, publicado el 2023-10-11. Aspirina (SIN COLECCION), de Park Min-gyu, se lee en castellano en esa única presentación impresa. No figuran Kindle ni audiolibro entre sus formatos.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fatal, gracias comparte el humor en relatos breves, aunque lo firma Oti Corona Bonet. Frente a ese título, Aspirina (SIN COLECCION) se presenta sin colección y con autoría de Park Min-gyu.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788494704390"
       ]
     }
   ],

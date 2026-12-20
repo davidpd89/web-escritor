@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por los astros que nos crearon, como plantea el título de Roberto Trotta, en 456 páginas. Nacidos de las estrellas: Qué seríamos sin los astros que nos crearon (Ensayo) es una lectura larga de divulgación científica, para avanzar por partes. No encaja con quien busque ficción, una introducción muy breve o un tema ajeno a las estrellas.",
+      "texto": "Roberto Trotta pregunta qué seríamos sin los astros que nos crearon en Nacidos de las estrellas: Qué seríamos sin los astros que nos crearon (Ensayo). Quien busca ciencia sobre el origen estelar, en forma de ensayo, tiene aquí ese eje.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, más ligera para un volumen de 456 páginas que una edición rígida equivalente. Permite leer, subrayar y anotar en papel, y llevarlo sin el peso añadido de una cubierta dura. Quien prefiera pantalla deberá contar con que no figura una opción digital entre los formatos disponibles.",
+      "texto": "Nacidos de las estrellas: Qué seríamos sin los astros que nos crearon (Ensayo), de Roberto Trotta, salió el 2025-02-10 con Editorial Pasado y Presente. El volumen alcanza 456 páginas en tapa blanda y en castellano. No consta Kindle para el ISBN 9788412899511.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La tierra y la vida: Una conversación de cuatro mil millones de años (Ensayo), de Andrew Knoll, comparte el ensayo científico con Nacidos de las estrellas: Qué seríamos sin los astros que nos crearon (Ensayo). Andrew Knoll mira la tierra y la vida; Roberto Trotta parte de los astros que nos crearon.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399120646"
       ]
     }
   ],

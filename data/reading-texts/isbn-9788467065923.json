@@ -4,37 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con seguidores del misterio y el thriller dispuestos a sostener una novela larga de 448 páginas. Quienes busquen relatos breves o una historia sin tensión psicológica ni intriga quizá prefieran otra opción.",
+      "texto": "Torcuato Luca de Tena firma una novela de misterio de 448 páginas. Quien busque narrativa contemporánea con intriga tiene aquí Los renglones torcidos de Dios en una edición extensa.",
       "evidencias": [
-        "categorias",
+        "autores",
         "numero_paginas",
-        "titulo"
+        "categorias",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Edición de Austral Editorial en castellano que suma el Prólogo de Eva García Sáenz de Urturi a la novela de Torcuato Luca de Tena. Cuenta con encuadernación en tapa dura y 448 páginas.",
+      "texto": "Eva García Sáenz de Urturi aporta el prólogo que anuncia el título de esta edición de Austral Editorial. Salió el 18 de mayo de 2022, dato que la separa de ediciones sin ese prólogo.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura respalda sus 448 páginas frente a la relectura y el préstamo, además de funcionar bien como ejemplar de regalo. Es un formato con peso perceptible, por lo que no siempre resulta el más práctico para leer de pie.",
+      "texto": "448 páginas en tapa dura componen la única opción registrada para Los renglones torcidos de Dios. Austral Editorial no ofrece aquí tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aquitania: Edición limitada a precio especial (Colección Especial), de Eva García Sáenz de Urturi, comparte prologuista convertida en autora. El Silencio de la Ciudad Blanca (edición especial con cantos decorados): SERIE KRAKEN: 1 (Autores Españoles e Iberoamericanos) pertenece a una serie numerada, a diferencia de la novela de Torcuato Luca de Tena.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408326649",
+        "isbn-9788408310884",
+        "isbn-9788408322702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "53888826db5dd8fb",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

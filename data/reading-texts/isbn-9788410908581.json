@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi testamento (A los 52) encaja con lectores interesados en las memorias personales y la reflexión espiritual. Se aleja de las preferencias de quienes buscan ficción de entretenimiento o instrucciones prácticas organizadas como un manual.",
+      "texto": "Óscar Corcuera Canflanca escribe Mi testamento (A los 52), con la edad señalada en el propio título. Quien busca memorias con componente de religión y espiritualidad tiene ese cruce en un volumen de 306 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite recorrer sus 306 páginas en papel, marcar pasajes y añadir anotaciones personales. La edición Kindle facilita la lectura en dispositivos electrónicos y permite ajustar el tamaño de la letra durante sesiones prolongadas.",
+      "texto": "Mi testamento (A los 52), de Óscar Corcuera Canflanca, está en tapa blanda y en Kindle con Editorial Letra Minúscula. El impreso en castellano reúne 306 páginas y lleva fecha del 26 de noviembre de 2026; el Kindle ofrece la lectura digital.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El convento: Cómo fui y volví del infierno (Testimonios de vida), de Kamila González, anuncia ida y vuelta desde un convento. Mi testamento (A los 52) se formula como testamento personal a una edad concreta, sin ese escenario conventual en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388220036"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e090654ef0135f4d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

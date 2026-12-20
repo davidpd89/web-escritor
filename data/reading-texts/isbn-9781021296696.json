@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en historia y en un auto de fe celebrado en Logroño en 1610. Sus 136 páginas pueden no encajar con quien busca una historia general, ficción o lectura infantil.",
+      "texto": "Logroño, en los Dias 7 Y 8 De Novembre Del Año De 1610, es el escenario fechado que firma Gines De Posadilla. Quien busca el relato de un auto de fe celebrado en una ciudad y en dos días concretos, y no una historia general de la época, lo encuentra desarrollado en 136 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa blanda para Auto De Fe Celebrado En La Ciudad De Logroño En Los Dias 7 Y 8 De Novembre Del Año De 1610..., de Gines De Posadilla. Con 136 páginas, es un volumen ligero para llevar, leer en pocas sesiones y anotar fechas o nombres junto al texto. El papel facilita volver al episodio de Logroño y comparar pasajes sin depender de un lector electrónico.",
+      "texto": "136 páginas en tapa blanda componen Auto De Fe Celebrado En La Ciudad De Logroño En Los Dias 7 Y 8 De Novembre Del Año De 1610..., de Gines De Posadilla. Legare Street Press lo editó en castellano el 2023-07-18 y es el único formato disponible para este texto breve.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Arte Universal De La Guerra, aquí hay un acto celebrado en Logroño en 1610 y allí un arte de la guerra sin lugar ni fecha en el título. Uno se lee como caso fechado y el otro como materia general.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021170354"
       ]
     }
   ],

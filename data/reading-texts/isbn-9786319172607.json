@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en Historia y arte y diseño que quieren conocer el origen de la Beatlemanía en Argentina de la mano de Rodrigo Buján. No encaja con quien busca una novela o un manual práctico, porque se trata de un relato documental de 320 páginas.",
+      "texto": "Rodrigo Buján firma una investigación centrada en los inicios de la Beatlemanía en Argentina, con interés para lectores atraídos por la historia musical y cultural. El trabajo se vincula a la publicación del 15 de octubre de 2026 bajo el sello Editorial Vademécum. Su enfoque se apoya en el vínculo entre música popular y contexto histórico en el ámbito hispanohablante.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 320 páginas permiten consultar fotos, notas y capítulos con calma y guardar el ejemplar en colección. En Kindle, el mismo contenido se lleva entero en el móvil para lecturas en transporte o consultas rápidas sin peso.",
+      "texto": "El catálogo reúne Tapa blanda y Kindle para Twist y grillos: El origen de la Beatlemanía en Argentina, frente a una edición impresa de 320 páginas en castellano. En Editorial Vademécum figura como Tapa blanda · Editorial Vademécum con ISBN 9786319172607. Quien busque numeración de páginas exacta cuenta con el dato de 320 páginas en la versión física.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "edicion",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cuerpo y máquina: Mecanización y economía del cuerpo en la época de las vanguardias (Textos de Arquitectura y Diseño), de Josep Crosas, este título desplaza el foco desde el análisis arquitectónico de las vanguardias hacia el fenómeno de la Beatlemanía en Argentina. Con El mundo del revés: Encuentros con los maestros neerlandeses (Fuera de colección), de Benjamin Moser, comparte la aproximación a figuras y episodios culturales, aunque sin centrarse en retratos de artistas plásticos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798901510803",
+        "isbn-9788433947864"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6bb852003ddf694f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

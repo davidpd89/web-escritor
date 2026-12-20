@@ -1,27 +1,43 @@
 {
   "id": "isbn-9791370650100",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a profesionales del derecho y personas interesadas en conocer el procedimiento monitorio para recuperar cantidades adeudadas. Su especialización en esta vía de reclamación lo aleja de quienes buscan una introducción general al derecho.",
+      "texto": "Reclamar deudas dinerarias por la vía monitoria es el asunto central, con requisitos y especialidades del procedimiento. Departamento de Documentación Iberley lo plantea como recorrido paso a paso para esa reclamación concreta.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 162 páginas y permite consultar físicamente los distintos aspectos del procedimiento. El formato facilita el uso como material de trabajo, con anotaciones y marcadores para localizar apartados durante consultas posteriores.",
+      "texto": "162 páginas en tapa blanda recogen los requisitos y especialidades de la reclamación de deudas dinerarias por la vía monitoria. Colex publicó esta edición en castellano el 2026-09-17, con ISBN 9791370650100, y no consta Kindle ni audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casos prácticos sobre el despido (Supuestos prácticos) comparte el enfoque aplicado de Departamento de Documentación Iberley, pero examina despidos disciplinarios, objetivos y colectivos. Aquí el conflicto es cobrar una deuda dineraria mediante monitorio, no calificar un despido.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370651749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4121184c30272d1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b32aeb8e793cc693",
+  "origen": "meta-web"
 }

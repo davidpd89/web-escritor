@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a niños que disfrutan de los álbumes ilustrados y muestran interés por la Navidad y la música. Sus 12 páginas permiten compartir una sesión breve de lectura en familia, frente a quienes buscan cuentos extensos para leer de manera autónoma.",
+      "texto": "Guido van Genechten firma Navidad musical (Álbumes ilustrados), un título de 12 páginas pensado para primeros lectores. Editorial Luis Vives lo publica en castellano con fecha del 2026-10-15.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una cubierta rígida que protege las 12 páginas de este álbum ilustrado durante su manipulación. La extensión permite recorrer el libro completo en una sesión breve y conservarlo para volver a utilizarlo durante las fiestas navideñas.",
+      "texto": "Tapa dura concentra la oferta de Navidad musical (Álbumes ilustrados) en el catálogo de Editorial Luis Vives, con edición Tapa dura · Editorial Luis Vives (edelvives) e ISBN 9788414073414. Con 12 páginas en castellano y lanzamiento el 2026-10-15, no ofrece variante en tapa blanda ni electrónica.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "isbn13",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Para Jay... ¡todos los días son Navidad! (Álbumes ilustrados), de Dawn McNiff: Para Jay... comparte el motivo navideño y la serie, pero con otra autoría y desarrollo. Busca busca en el bosque (Álbumes ilustrados), de Caroline Dall'Ava: Busca busca en el bosque (Álbumes ilustrados), de Caroline Dall’Ava. pertenece a la misma línea de álbumes ilustrados, aunque gira en torno a la búsqueda en el bosque.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788414073568",
+        "isbn-9788414065990"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "34ed1a9654307ec7",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

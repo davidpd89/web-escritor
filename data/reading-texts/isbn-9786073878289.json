@@ -4,23 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de relatos interesados también en la narrativa contemporánea y el ensayo. Encaja menos con quienes buscan específicamente una novela extensa o un manual de aplicación práctica.",
+      "texto": "Quien busque piezas breves de Emiliano Monge encontrará en En lengua privada / In Private Language un volumen de 240 páginas. La edición de Penguin Random House Grupo Editorial reúne relatos en castellano con fecha de salida el 2027-01-19.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 240 páginas en tapa blanda ofrecen una edición física manejable para alternar sesiones de lectura. Kindle permite llevar el volumen completo en un dispositivo compatible y modificar el tamaño de letra según las preferencias del lector.",
+      "texto": "La opción Tapa blanda ofrece 240 páginas en castellano bajo Penguin Random House Grupo Editorial, mientras que Kindle aporta la alternativa electrónica. Ambas vías corresponden a En lengua privada / In Private Language, con publicación editorial el 2027-01-19.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "editorial",
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Nuestra muerte escondida / Our Hidden Death, de Uriel Reyes comparte la misma fecha de lanzamiento en Penguin Random House Grupo Editorial y el formato de relatos, pero En lengua privada / In Private Language no lleva la etiqueta de terror. Respecto a Canasta de cuentos mexicanos / Basket of Mexican Short Stories, de B. Traven, ambos reúnen cuentos en español, aunque difieren en autoría y momento editorial.",
+      "evidencias": [
+        "afines_catalogo",
+        "fecha_publicacion",
+        "editorial",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073869072",
+        "isbn-9786073879323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5d7bc0e09a3aa644",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,32 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca poesía breve en castellano de Juana María González. Con 52 páginas en tapa blanda de RIL Editores, no encaja con quien espera novela larga o ensayo. La llama afuera: 176 (Ærea) se presenta como poemario, no como narrativa.",
+      "texto": "La llama afuera: 176 (Ærea), de Juana María González, pertenece a la poesía y utiliza la imagen de una llama situada en el exterior como referencia central. Interesa a lectores de expresión poética que buscan una obra breve, de 52 páginas. El título lo identifica como el n.º 176 de Ærea.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda entre los formatos disponibles de RIL Editores. Con 52 páginas, es un cuaderno breve en castellano que se lee de una sentada y se guarda fácil para relectura. Es la edición en tapa blanda del 2026-09-01 de La llama afuera: 176 (Ærea) de Juana María González.",
+      "texto": "La llama afuera: 176 (Ærea) tiene 52 páginas en tapa blanda. RIL Editores publica esta edición en castellano, fechada el 2026-09-01. El volumen de Juana María González pertenece a Ærea y está identificado con el ISBN 9791388353147.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "idioma",
         "fecha_publicacion",
-        "titulo",
         "autores",
-        "edicion"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A solas, de María Jesús Martínez Ramos, comparte con La llama afuera: 176 (Ærea) su vinculación con la expresión poética y los títulos de carácter evocador. El primero introduce una situación de soledad, mientras que el segundo utiliza la imagen de una llama exterior. La llama afuera: 176 (Ærea) pertenece a la colección Ærea.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410907539"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9e283c863532a8df",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

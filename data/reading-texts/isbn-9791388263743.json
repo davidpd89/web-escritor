@@ -4,25 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que buscan una obra de narrativa contemporánea de extensión reducida. Sus 112 páginas permiten abordar la lectura en pocas sesiones, frente a quienes prefieren novelas extensas o sagas de varios volúmenes.",
+      "texto": "Gertrudis Gómez de Avellaneda, María Zambrano, Carmen Conde y Alejandra Pizarnik aparecen entre seis poetas de los siglos XIX y XX. Ana María Martínez Mongay las trata en biografías noveladas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Gertrudis Gómez de Avellaneda en el Niágara, María Zambrano cruzando una frontera y Carmen Conde en la silla K abren escenas de seis poetas. Ana María Martínez Mongay convierte esos momentos en biografías noveladas con semblanzas. Intriga, humor, drama y poesía enlazan vida y obra en cada relato.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Loto Azul publica la obra en tapa blanda, con 112 páginas en castellano. La combinación de encuadernación flexible y extensión reducida facilita llevar el ejemplar en la mochila y aprovechar trayectos o descansos para avanzar en la lectura.",
+      "texto": "112 páginas en tapa blanda reúnen los seis relatos de Ana María Martínez Mongay. Editorial Loto Azul los publica como Desvelando desvelos: 227 (Narrativa). No consta Kindle ni audiolibro para el volumen.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Todo queda en casa: Cuentos escogidos (Narrativa) recoge cuentos de Alejandra Pizarnik. Desvelando desvelos: 227 (Narrativa) la incluye como una de seis poetas, junto a María Zambrano y Carmen Conde.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788426426253"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "044ae6470f601f4d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "95252f361e3bb59c",
+  "origen": "meta-web"
 }

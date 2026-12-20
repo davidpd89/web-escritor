@@ -4,42 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El nuevo viaje de El Principito (ed. tapa blanda) (Biblioteca Saint-Exupéry) pertenece a la narrativa juvenil y se vincula expresamente con El Principito. Eloy Moreno firma esta obra de 120 páginas, incluida en Biblioteca Saint-Exupéry. Su extensión y su relación con ese personaje delimitan una lectura juvenil breve.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Salamandra publica El nuevo viaje de El Principito (ed. tapa blanda) (Biblioteca Saint-Exupéry) en una edición de tapa blanda de 120 páginas. También figuran tapa dura, Kindle y audiolibro entre sus formatos. La edición identificada en el título es la de encuadernación flexible; las demás ofrecen otra encuadernación o acceso electrónico y sonoro a la obra de Eloy Moreno.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Invisible (edición Luna), de Eloy Moreno, comparte con El nuevo viaje de El Principito (ed. tapa blanda) (Biblioteca Saint-Exupéry) su relación con la narrativa juvenil. La diferencia está en sus puntos de partida: Invisible plantea el deseo de volverse invisible, mientras El nuevo viaje de El Principito (ed. tapa blanda) (Biblioteca Saint-Exupéry) se vincula por su título con El Principito y forma parte de Biblioteca Saint-Exupéry.",
+      "texto": "Biblioteca Saint-Exupéry acoge El nuevo viaje de El Principito (ed. tapa blanda) (Biblioteca Saint-Exupéry), de Eloy Moreno, orientado a público juvenil. Con 120 páginas, es una novela corta frente a otras obras juveniles más extensas del autor.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Salamandra ofrece tapa dura, tapa blanda, Kindle y audiolibro para este título de 120 páginas. La ficha corresponde a tapa blanda, con fecha 2026-06-11.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Invisible, también de Eloy Moreno, no lleva en el título la referencia a El Principito ni a Biblioteca Saint-Exupéry. Diferente (edición limitada · Verano) (Campaña | Ahora por menos) se distingue por presentarse como edición limitada de verano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788419514318"
+        "isbn-9788416588435",
+        "isbn-9791387652296"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2e6f577c8854688c",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

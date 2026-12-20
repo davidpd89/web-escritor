@@ -1,28 +1,41 @@
 {
   "id": "isbn-9791370030933",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a estudiantes de enfermería y profesionales sanitarios interesados en los fundamentos conceptuales de su disciplina. Su planteamiento teórico responde a necesidades de formación especializada, distintas de las de quien busca consejos domésticos sobre salud o cuidados personales.",
+      "texto": "Modelos y teorías en enfermería, de Martha Raile Alligood, reúne el marco teórico de la disciplina. Quien estudia esos modelos encuentra un manual extenso, distinto de una guía de actuación ante un paciente concreto.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite trabajar sobre las 592 páginas con subrayados, separadores y anotaciones durante el estudio. La edición Kindle facilita llevar el contenido en un dispositivo electrónico y consultar los modelos de enfermería sin transportar el volumen físico.",
+      "texto": "592 páginas separan las dos opciones de Modelos y teorías en enfermería: tapa blanda de Elsevier o Kindle. Martha Raile Alligood firma este manual en castellano, sin audiolibro entre los formatos disponibles. El impreso concentra esa extensión teórica en un solo volumen en tapa blanda.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Enfermería y envejecimiento aborda un ámbito asistencial concreto, el envejecimiento. Modelos y teorías en enfermería se diferencia por ocuparse de los modelos y las teorías que sustentan la enfermería.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413828459"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d441c9bbcdcd373e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d22d6eee575ee0ef",
+  "origen": "meta-web"
 }

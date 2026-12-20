@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la narrativa contemporánea en castellano y busca una lectura contenida de 240 páginas como La piedad (Biblioteca Breve) de Jorge Begega. No encaja con quien busca literatura infantil o ensayo académico extenso, porque la edición de Seix Barral se presenta en narrativa contemporánea.",
+      "texto": "Jorge Begega firma una obra de 240 páginas dentro de Biblioteca Breve, concebida como narrativa contemporánea y con cruce hacia el ensayo. Encaja con quienes leen prosa breve de sello literario sin buscar una trama de género ni una serie numerada.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
+        "titulo",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 240 páginas de La piedad (Biblioteca Breve) se llevan con comodidad y permiten subrayar y prestar. En Kindle, el mismo texto de Jorge Begega queda disponible en el móvil sin añadir volumen físico, según los formatos disponibles.",
+      "texto": "Seix Barral edita este volumen en Tapa blanda con 240 páginas y lo acompaña de opción en Kindle. El registro de la ficha corresponde a Tapa blanda · Seix Barral bajo el ISBN 9788432251412.",
+      "evidencias": [
+        "editorial",
+        "formato_edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro del mismo sello Biblioteca Breve, El detalle (Biblioteca Breve), de Jesús Carrasco comparte la pertenencia a la colección, mientras que La piedad (Biblioteca Breve) reúne 240 páginas en narrativa contemporánea y ensayo. Respecto a Madre de corazón atómico (Biblioteca Breve), de Agustín Fernández Mallo, ambos figuran en el catálogo de Seix Barral con distinta autoría y extensión.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432249938",
+        "isbn-9788432243608"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c30c3e81e8a3483d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

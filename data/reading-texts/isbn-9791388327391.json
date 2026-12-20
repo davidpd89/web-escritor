@@ -4,21 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de poesía que leen volúmenes de poemas de un solo autor. Quien busque una historia con trama continuada encontrará otro tipo de lectura en sus 162 páginas.",
+      "texto": "Eco de lunas ausentes: 59 es un libro de poesía de José Siles con 162 páginas en castellano. Averso Poesía lo publica con fecha editorial 2026-08-11 y el título une eco y lunas ausentes como imagen de partida. Su extensión supera la de un cuaderno breve y el 59 lo numera dentro de su serie.",
       "evidencias": [
+        "titulo",
         "categorias",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Eco de lunas ausentes: 59, de José Siles, se ofrece en tapa blanda. Con 162 páginas, el ejemplar permite leer poemas en orden o abrirlo por cualquier punto y marcar los que se quieran releer. No consta alternativa de Kindle entre los formatos disponibles.",
+      "texto": "162 páginas tiene Eco de lunas ausentes: 59, de José Siles, en tapa blanda de Averso Poesía. La edición es en castellano, con publicación editorial 2026-08-11, dentro de poesía. No ofrece Kindle ni tapa dura entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
         "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El silencio no habita en todas partes: 64, de Lola Terol, comparte numeración y brevedad de título poético. Eco de lunas ausentes: 59, de José Siles, se separa por la imagen lunar y por sus 162 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388327445"
       ]
     }
   ],

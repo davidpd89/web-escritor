@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791387991357",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Capitalismo de muerte y humanidad desechable centran el planteamiento de Andrés Piqueras en 190 páginas. Quien busque ficción o una guía práctica de economía personal no encontrará ese enfoque en este título.",
+      "texto": "Andrés Piqueras titula Capital excedente. Humanidad desechable capitalismo de muerte un ensayo de 190 páginas sobre capital excedente y capitalismo. Une humanidad desechable y capitalismo de muerte en el título.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 190 páginas, la tapa blanda resulta manejable para subrayar y transportar Capital excedente. Humanidad desechable capitalismo de muerte. Es el formato recogido para esta edición de El Viejo Topo.",
+      "texto": "190 páginas en tapa blanda forman Capital excedente. Humanidad desechable capitalismo de muerte, de Andrés Piqueras, en El Viejo Topo. Con fecha 2026-02-27, no consta Kindle ni audiolibro para este título sobre capitalismo.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escapar del capitalismo: Una intervención (Ensayo), de Clara E. Mattei, comparte el capitalismo como objeto de ensayo. Andrés Piqueras habla de capital excedente y humanidad desechable; Capitalismo extractivo: Cómo las materias primas y el amiguismo impulsan la economía global se centra en materias primas y amiguismo.",
+      "evidencias": [
         "titulo",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410424647",
+        "isbn-9791399229981"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f09f4a80d4a97fe",
+  "fuente_hash": "0890e6bcff2b8ef2",
   "origen": "meta-web"
 }

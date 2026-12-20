@@ -4,19 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que buscan una historia de amor con un chico conocido en el metro, como plantea Christoper, el chico del metro (Juvenil y fantasia), de Jesús M. Marcos. Quien prefiera un romance entre adultos o una trama histórica como eje principal puede orientarse a otra lectura.",
+      "texto": "Christoper, el chico del metro, de Jesús M. Marcos, anuncia juvenil y fantasía en el paréntesis del título. Quien busque romance juvenil con un chico del metro como centro tiene esa pista en portada.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda, con 260 páginas, es práctica para llevar en la mochila, leer en el transporte y prestar después a otra persona. Su extensión pide varias sesiones, así que el papel ayuda a marcar el punto y retomar la historia de Christoper sin depender de una pantalla. Para regalar a un lector joven, el tomo físico se entrega y se guarda en la estantería.",
+      "texto": "Christoper, el chico del metro (Juvenil y fantasia), de Jesús M. Marcos, suma 260 páginas en tapa blanda de Romantic Ediciones. El ISBN 9788418616228 y la fecha 2025-09-11 corresponden a esa edición en castellano, incluida en romance y novela histórica. Tapa blanda es el formato que figura para este título juvenil de 260 páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A doce pasos de ti (ROMANTICA), de Carmen Amil, comparte el romance señalado en el paréntesis. Alfa, de Ali Hazelwood, se distingue por un título de una sola palabra frente al chico del metro de Jesús M. Marcos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399124552",
+        "isbn-9788419988799"
       ]
     }
   ],

@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia de Estados Unidos y en cómo se formó su clase media. No encaja con quien busque una novela o una lectura breve, porque América victoriana: La invención de la clase Media en estados Unidos: 1 (Historia), de Montserrat Huguet, desarrolla ese tema en 356 páginas.",
+      "texto": "Montserrat Huguet estudia en América victoriana la invención de la clase Media en estados Unidos. Siglo XXI de España Editores lo incluye en historia y suma 356 páginas en castellano para quien sigue la formación de esa clase social.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer sus 356 páginas en casa o en trayectos largos. Su encuadernación ligera facilita subrayar y volver a pasajes concretos durante una lectura pausada.",
+      "texto": "356 páginas en tapa blanda publica Siglo XXI de España Editores para América victoriana, en castellano. No hay Kindle ni audiolibro entre los formatos recogidos para el estudio de Montserrat Huguet sobre la clase Media.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gobernar la extranjería. La construcción jurídica de la nacionalidad entre España y américa, siglo XIX: 159 (Carlos III. Historia del Derecho) trata nacionalidad y extranjería. América victoriana: La invención de la clase Media en estados Unidos: 1 (Historia) se centra en clase Media.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370475031"
       ]
     }
   ],

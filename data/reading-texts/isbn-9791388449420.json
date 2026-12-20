@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que siguen historias centradas en un personaje con nombre propio como Dion, el esclavo. No encaja con quien evita la ficción ambientada en el pasado o prefiere relatos contemporáneos. Edición en tapa blanda de 264 páginas de Avant Editorial.",
+      "texto": "Dion, presentado como esclavo, centra esta novela histórica de Pedro Rubén Piñol García. Quien lee ficción histórica articulada en torno a un personaje nombrado tiene ese foco desde el título.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 264 páginas de Avant Editorial. Ese formato sostiene la lectura continua de Dion, el esclavo, de Pedro Rubén Piñol García, y facilita el préstamo o el regalo.",
+      "texto": "Dion, el esclavo, de Pedro Rubén Piñol García, tiene 264 páginas en tapa blanda de Avant Editorial. La novela histórica se lee en ese volumen en castellano fechado el 2026-10-31, único formato frente a una edición digital o en tapa dura.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El manuscrito de las almas (Novela), de Rubén Cordón, pone en el centro un manuscrito ligado a las almas. Dion, el esclavo, de Pedro Rubén Piñol García, pone en el centro a Dion y su condición de esclavo dentro de una novela histórica de 264 páginas, así que el parecido está en el foco en un elemento singular y la diferencia en que aquí ese elemento es una persona esclavizada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387629779"
       ]
     }
   ],

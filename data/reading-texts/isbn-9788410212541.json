@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jorge del Río Pérez reúne poesía en Cuerpos desnudos: 1, con 68 páginas en tapa blanda. Encaja con quien busca un poemario breve para leer a ratos y releer poemas sueltos. No encaja con quien espere narrativa, ensayo o una antología amplia de varios autores.",
+      "texto": "Jorge del Río Pérez titula su poemario Cuerpos desnudos: 1, incluido en poesía por El Semillero. El título lo identifica como el n.º 1 y pone los cuerpos desnudos como motivo anunciado. Son 68 páginas en castellano, una extensión breve para un poemario.",
       "evidencias": [
         "autores",
-        "categorias",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Semillero edita Cuerpos desnudos: 1 en tapa blanda con 68 páginas. Un poemario así de breve se lleva en un bolso y se abre por cualquier página sin perder el hilo. Quien lo quiera para regalo tendrá un objeto ligero, menos solemne que una edición rígida.",
+      "texto": "Cuerpos desnudos: 1, de Jorge del Río Pérez, suma 68 páginas en castellano en tapa blanda de El Semillero. No consta Kindle, tapa dura ni audiolibro entre los formatos disponibles para esta edición. El ISBN es 9788410212541 y la fecha editorial, el 16 de febrero de 2026.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "formatos_disponibles",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Urdimbre, de Jorge Merino Molinero, comparte el poemario breve como forma en el catálogo. Cuerpos desnudos: 1 se diferencia por nombrar los cuerpos en el título y llevar numeración.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399121759"
       ]
     }
   ],

@@ -1,27 +1,48 @@
 {
   "id": "isbn-9791388510007",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a juristas, estudiantes de derecho y lectores preocupados por la relación entre la riqueza y el funcionamiento del sistema penal. Su objeto de estudio es el trato favorable asociado al poder económico y las propuestas para corregirlo, no la narración de casos criminales.",
+      "texto": "Demelsa Benito Sánchez y Miriam Ruiz Arias estudian en La plutofilia del sistema penal. Manifestaciones y propuestas para su erradicación las manifestaciones y vías de corrección del sesgo económico en el derecho penal. Consta de 380 páginas editadas el 2026-09-18 por Atelier Libros en castellano.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "fecha_publicacion",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 380 páginas de la edición en tapa blanda permiten organizar la lectura en varias sesiones de estudio. El formato físico facilita distinguir mediante anotaciones los pasajes dedicados a las manifestaciones de la plutofilia penal y aquellos centrados en las medidas para combatirla.",
+      "texto": "Con 380 páginas en tapa blanda, La plutofilia del sistema penal. Manifestaciones y propuestas para su erradicación de Demelsa Benito Sánchez y Miriam Ruiz Arias es el volumen más extenso de este lote y no tiene otras ediciones en el catálogo. Publicado por Atelier Libros S.a. en castellano el 2026-09-18 con ISBN 9791388510007, prescinde de cubierta rígida y de formatos electrónicos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El fraude en la adquisición de empresas. Análisis jurídico-penal de la negociación, due diligence y compraventa., de Nuria Pastor Muñoz, conecta con La plutofilia del sistema penal. Manifestaciones y propuestas para su erradicación en el cruce entre delito económico y respuesta penal. Gobernanza algorítmica de la justicia y el delito en el marco europeo de la IA: IA, mitos, realidad y desafíos (Monografía), de Miriam Esther Garcia Perez, traslada el foco penal hacia los sistemas algorítmicos europeos.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388510533",
+        "isbn-9791370610340"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c87c58e0d601bcc8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1dfa7ad3d51ff91b",
+  "origen": "gemini-web"
 }

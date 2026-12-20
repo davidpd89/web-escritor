@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788436241297",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Procesos psicológicos básicos desde un análisis funcional: ese planteamiento de grado marca el lector. Quien estudie psicología tiene un texto de asignatura; quien busque divulgación breve o autoayuda hallará un registro académico.",
+      "texto": "Vicente Jesús Pérez Fernández, María Teresa Gutiérrez Domínguez, Andrés García García y Jesús Gómez Bujedo firman Procesos psicológicos básicos. Un análisis funcional (GRADO). La marca GRADO orienta el texto al estudio universitario de los procesos psicológicos básicos desde un análisis funcional.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Procesos psicológicos básicos. Un análisis funcional (GRADO) llega en Tapa blanda de Uned, con 325 páginas para un curso completo. Ese papel admite subrayado, pestañas y vuelta rápida a definiciones antes de un examen; al no haber edición digital, quien estudie en tren o biblioteca sin cargar peso tendrá que llevar el volumen entero.",
+      "texto": "Uned fechó el 2026-01-22 Procesos psicológicos básicos. Un análisis funcional (GRADO), ISBN 9788436241297, en castellano. La tirada impresa suma 325 páginas en tapa blanda. No consta Kindle ni audiolibro para el texto firmado por Vicente Jesús Pérez Fernández, María Teresa Gutiérrez Domínguez, Andrés García García y Jesús Gómez Bujedo.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "titulo",
+        "isbn13",
+        "idioma",
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casos clínicos desde las terapias contextuales (Psicología), de Luis Valero Aguayo, Antonio Ruiz García y Davinia María Resurrección Mena, comparte el campo de la psicología. Procesos psicológicos básicos. Un análisis funcional (GRADO) anuncia procesos básicos y análisis funcional, frente a casos clínicos y terapias contextuales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788436849967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e92339fdeea6b076",
+  "fuente_hash": "c30a9b1f9e1cc7e2",
   "origen": "meta-web"
 }

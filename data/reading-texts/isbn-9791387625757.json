@@ -1,30 +1,45 @@
 {
   "id": "isbn-9791387625757",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para estudiantes o lectores que necesitan una base gramatical de hebreo bíblico; no encaja con quien busca lectura recreativa o una novela. Lo firman Fausto Fermín Liriano Hernández y Humphrey Hill Hardy II en 180 páginas editadas por Clie en castellano.",
+      "texto": "Fausto Fermín Liriano Hernández y Humphrey Hill Hardy II presentan una introducción gramatical al hebreo bíblico. Sus 180 páginas en castellano responden a quien busca una base de estudio vinculada a los textos bíblicos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
+        "titulo",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 180 páginas pensadas para el estudio sobre mesa y el repaso de reglas. Es un formato práctico para anotaciones al margen y para regalar a quien inicia el idioma.",
+      "texto": "Clie edita este manual únicamente en tapa blanda, sin variante digital ni audiolibro en la ficha. La edición en castellano suma 180 páginas con publicación prevista para febrero de 2027.",
       "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "idioma",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Historia de la moral cristiana: Escritura, tradición y reflexión teológica (Astrolabio Religión), de Arturo José Bellocq Montano, Franscisco Javier Insa Gómez, este volumen se centra en la lengua antes que en el recorrido doctrinal. Con Adoptados para adoptar: Hacia una teología bíblica y pastoral de la adopción, de Sofía Noemy Quintanilla Ramírez, coincide en el anclaje bíblico pero no en el enfoque gramatical.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788431341008",
+        "isbn-9791387625535"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6fca0e304423e04",
+  "fuente_hash": "06ed191262259e1d",
   "origen": "gemini-web"
 }

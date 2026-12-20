@@ -1,28 +1,40 @@
 {
   "id": "isbn-9781021291172",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que consultan pragmáticas, cedulas, provisiones y autos acordados expedidos por el Consejo Real. No encaja con quien busca un manual comentado, porque es una colección de providencias generales.",
+      "texto": "Pragmáticas, cedulas, provisiones y autos acordados del Consejo Real en el reynado de Don Carlos Iii reúne esta coleccion. La consulta quien sigue providencias generales de ese reynado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 688 páginas de pragmáticas, cedulas, provisiones y autos acordados del Consejo Real en el reinado de Don Carlos Iii. Es un volumen de consulta en casa para localizar una disposición concreta y contrastarla con otras del mismo reinado. Para lectura seguida o transporte diario, su extensión exige planificar sesiones y espacio.",
+      "texto": "688 páginas en tapa blanda reúnen pragmáticas, cedulas, provisiones y autos acordados del Consejo Real. Legare Street Press publicó la coleccion en castellano el 2023-07-18. Las providencias del reynado de Don Carlos Iii quedan en un solo volumen.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Recopilación De Leyes, Decretos, Reglamentos Y Circulares Expedidas En El Estado De Michoacán, Volumes 25-29... también recopila normas expedidas. Aquella procede del Estado De Michoacán; esta, del Consejo Real en el reynado de Don Carlos Iii.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021277176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "06b9e3386a2a9062",
+  "fuente_hash": "7c08288653bdacad",
   "origen": "meta-web"
 }

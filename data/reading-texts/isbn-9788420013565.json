@@ -1,33 +1,44 @@
 {
   "id": "isbn-9788420013565",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un manual de manejo apícola zootécnico en su segunda edición para consulta técnica. No encaja con quien quiere novela o divulgación general, porque es un texto de formación de 184 páginas.",
+      "texto": "Pablo Montesinos Arraiz orienta Manejo apícola zootécnico: Segunda edición hacia la formación técnica en el manejo de colmenas y producción apícola. Encaja con quienes buscan criterios zootécnicos aplicables más que una lectura divulgativa general. Esta segunda edición reúne 184 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Manejo apícola zootécnico: Segunda edición reúne 184 páginas manejables para llevar al colmenar, consultar manejo y subrayar procedimientos. Al estar solo en ese soporte, reúne la edición en castellano de Editorial Acribia, S.a. publicada el 2026-11-27.",
+      "texto": "Editorial Acribia, S.a. edita Manejo apícola zootécnico: Segunda edición únicamente en tapa blanda dentro de este catálogo. El volumen tiene 184 páginas en castellano y figura publicado el 27 de noviembre de 2026. Carece de variantes digitales o en audio.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "edicion",
         "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
+        "numero_paginas",
         "idioma",
-        "formato_edicion"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a PROYECTOS PECUARIOS: Herramientas de sistemas para la planificación, gestión y evaluación de proyectos pecuarios, de Juan Bautista Climént Bonilla, comparte la perspectiva de gestión aplicada a la ganadería. La diferencia para quien lee está en la escala: Manejo apícola zootécnico: Segunda edición concentra 184 páginas en la práctica zootécnica de la apicultura, mientras que el otro título prioriza la planificación y evaluación de proyectos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788420013329"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a83d12932b2d5686",
-  "origen": "meta-web"
+  "fuente_hash": "4a77f32f9200ca2d",
+  "origen": "gemini-web"
 }

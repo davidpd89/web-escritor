@@ -1,40 +1,47 @@
 {
   "id": "isbn-9791399210415",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien escribe y busca un manual breve de Carmen Amoraga, de 109 páginas, sobre escribir con alma. No encaja igual con quien quiera leer una novela de la misma autora sin ponerse a trabajar sobre su propia escritura.",
+      "texto": "Manual para escribir con alma, de Carmen Amoraga, se anuncia como manual y como número 3 de Conceptos en Vincle Editorial. Quien busque una guía de escritura breve tiene aquí 109 páginas, frente a tratados extensos de técnica narrativa. La editorial lo incluye en ensayo, dato que matiza su carácter de manual.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 109 páginas se prestan a tenerlo abierto mientras se escribe y a volver a él en sesiones cortas. Es el formato disponible si se prefiere anotar al margen en papel.",
+      "texto": "Carmen Amoraga publica Manual para escribir con alma como número 3 de Conceptos en Vincle Editorial. Son 109 páginas en tapa blanda y en castellano, con fecha del 6 de abril de 2026 e ISBN 9791399210415. No figuran Kindle ni audiolibro para este manual breve, por lo que quien lo busque en Conceptos solo tiene ese impreso de 109 páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Basta con vivir (Áncora & Delfín), de Carmen Amoraga, porque comparten autoría. Se diferencia de En ese silencio, también de Carmen Amoraga, en que aquel se presenta como un thriller familiar y este como un manual para escribir.",
+      "texto": "Basta con vivir (Áncora & Delfín), de Carmen Amoraga, comparte autora con este manual. La diferencia está en el objeto: uno se anuncia como manual de escritura y el otro no lleva esa indicación en el título.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423352876",
-        "isbn-9788427055780"
+        "isbn-9788423352876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "39bf88a46c46a5cd",
+  "fuente_hash": "0752c0da7061a92a",
   "origen": "meta-web"
 }

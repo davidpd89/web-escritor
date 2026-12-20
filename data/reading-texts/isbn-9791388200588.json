@@ -1,34 +1,33 @@
 {
   "id": "isbn-9791388200588",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien colecciona Obra musical eme moragues: Vol. XIV + ígor stravinski de Eme Moragues y busca el volumen sobre ígor stravinski. No es para quien espera una biografía novelada, porque está catalogado en arte y diseño y tiene 60 páginas de obra musical.",
+      "texto": "Vol. XIV + ígor stravinski atrae a quien localiza por compositor dentro de Obra musical eme moragues y quiere a ígor stravinski. Eme Moragues firma la entrega XIV, en castellano y con fecha editorial 2026-10-01.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 60 páginas según la edición en castellano de El Séptimo Cielo. Ese acabado ligero facilita tenerlo a mano y archivarlo con los demás volúmenes de Eme Moragues.",
+      "texto": "60 páginas forman el Vol. XIV en tapa blanda de El Séptimo Cielo, identificado con el ISBN 9791388200588. Es el único formato registrado para ígor stravinski, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "titulo",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro del mismo catálogo coincide con Obra musical eme moragues: Vol. II + Franz Joseph haydn, de Eme Moragues y con Obra musical eme moragues: Vol. III + Johann Sebastian Bach, de Eme Moragues por autor y serie. Cambia el compositor tratado: aquí ígor stravinski, allí Franz Joseph haydn y Johann Sebastian Bach.",
+      "texto": "Obra musical eme moragues: Vol. II + Franz Joseph haydn comparte serie, pero dedica su volumen a Franz Joseph haydn. Obra musical eme moragues: Vol. IV + Georg Friedrich Händel también cambia el compositor del título.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo"
       ],
       "enlaces": [
@@ -42,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a0e10776b268ce6",
+  "fuente_hash": "6fb86cf07c4686fe",
   "origen": "meta-web"
 }

@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien lee libros de viajes y crónicas de territorio, como propone En la Patagonia. No encaja con quien busca novela romántica o manga, porque la editorial lo incluye en viajes.",
+      "texto": "256 páginas recorre Bruce Chatwin en En la Patagonia, libro de viajes publicado por Booket en 2022. La Patagonia es el territorio que ordena la lectura, por encima de cualquier trama. Quien busque literatura de viaje centrada en un lugar concreto tiene aquí ese foco.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, libro de bolsillo de Booket con 256 páginas en castellano. En la Patagonia en ese formato cabe en una bolsa de viaje y permite marcar páginas y llevarlo a mano para consultar durante desplazamientos.",
+      "texto": "Booket edita En la Patagonia en libro de bolsillo, registrado como tapa blanda, con 256 páginas. No consta Kindle ni tapa dura para este título de Bruce Chatwin. Es la edición de bolsillo de 2022.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
+        "titulo",
+        "autores",
         "editorial",
         "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El viejo expreso de la Patagonia (Best Seller | Ficción), de Paul Theroux, comparte territorio patagónico con En la Patagonia (Viajes). Una lección olvidada: Viajes por la historia de Europa, de Guillermo Altares, cambia ese territorio por Europa.",
+      "evidencias": [
         "titulo",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466361583",
+        "isbn-9788490668245"
       ]
     }
   ],

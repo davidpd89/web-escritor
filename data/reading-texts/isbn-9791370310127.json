@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La esposa perfecta (Serie Negra), de Luis Campo Vidal, encaja con quien busca misterio y thriller en una lectura breve de 224 páginas. No encaja con quien busca narrativa infantil o historias sin conflicto criminal.",
+      "texto": "Luis Campo Vidal firma La esposa perfecta (Serie Negra), un título breve de 224 páginas adscrito al misterio y al thriller. Conviene a quien busca una trama compacta dentro del sello Serie Negra de RBA Libros. Su extensión contenida facilita una lectura seguida sin el despliegue de novelas largas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La esposa perfecta (Serie Negra) está en Tapa blanda, edición de RBA Libros con 224 páginas. Ese formato pesa poco, entra en bolso y deja subrayar y doblar esquina sin miedo. Para lectura seguida de misterio en casa o en trayecto, la blanda resulta manejable.",
+      "texto": "RBA Libros comercializa La esposa perfecta (Serie Negra) únicamente en tapa blanda, con 224 páginas en castellano. La edición corresponde al ISBN 9791370310127 y figura con fecha de publicación del 2026-10-07. No incorpora alternativas en Kindle ni audiolibro en los formatos registrados.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "formato_edicion",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Alta tensión (Serie Negra), de Harlan Coben, este volumen comparte la adscripción a Serie Negra pero con una extensión menor de 224 páginas. Con Hipotermia (Serie Negra), de Arnaldur Indridason, coincide en el sello de suspense de RBA Libros, aunque cada entrega sostiene su propio foco de intriga.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410989931",
+        "isbn-9791370310585"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "47b706da7fe30349",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

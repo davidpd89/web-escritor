@@ -4,19 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que siguen series de fútbol y ocio, como propone Los Titanes del Fútbol, 6. El gol que entró por la ventana (LITERATURA INFANTIL - Narrativa infantil). No encaja con quien busca romance o misterio para adultos.",
+      "texto": "El título lo identifica como el n.º 6 de Los Titanes del Fútbol, de J. R. Barat, con un gol que entró por la ventana como centro del episodio. Sus 128 páginas lo sitúan en narrativa infantil de fútbol, no en un álbum breve.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, las 128 páginas resisten mejor el uso en mochila y el préstamo entre amigos; en Kindle se lleva entero en el móvil para viajes cortos. El título lo identifica como el n.º 6 por su propia numeración.",
+      "texto": "Anaya Infantil y Juvenil publica esta entrega en tapa dura de 128 páginas y también en Kindle. Quien sigue la serie en papel tiene aquí el sexto volumen impreso; el Kindle es la otra vía de lectura de este mismo título.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El robo de la Copa del Mundial. Un misterio futbolero (LITERATURA INFANTIL - Narrativa infantil), de Angela Cervantes, este volumen forma parte de una serie numerada de J. R. Barat. Ambos giran en torno al fútbol, pero aquí el episodio es el gol que entró por la ventana y allí el robo de la Copa del Mundial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788414360002"
       ]
     }
   ],

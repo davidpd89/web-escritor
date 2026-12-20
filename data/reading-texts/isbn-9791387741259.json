@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de las aventuras fantásticas y los conflictos relacionados con el tiempo. Sus 232 páginas ofrecen una lectura más extensa que un cuento breve y se ajustan menos a quienes prefieren historias estrictamente realistas.",
+      "texto": "Emilio Aragón lleva a Telmo Lobo a La aventura contra el tiempo dentro de Jóvenes lectores, y el título lo identifica como el n.º 3. Alfaguara lo incluye en fantasía, aventuras e infantil, con 232 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 232 páginas mediante una cubierta rígida, útil para conservar el ejemplar y soportar consultas frecuentes. La versión Kindle permite adaptar el tamaño de la letra y continuar la lectura fuera de casa sin transportar el volumen físico.",
+      "texto": "232 páginas suma Telmo Lobo 3 - La aventura contra el tiempo (Jóvenes lectores) en la edición de Alfaguara en tapa dura. Kindle aparece como formato alternativo para esta entrega de Emilio Aragón en castellano.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Telmo Lobo 4 - El desafío de los caballeros, de Emilio Aragón, sigue en numeración a Telmo Lobo 3 - La aventura contra el tiempo (Jóvenes lectores). El conflicto anunciado pasa del tiempo a los caballeros, manteniendo a Telmo Lobo como eje de la serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388277146"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "912b66328d878be9",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la obra de Bernardo Sánchez y Santiago Aguilar Alvear y busca un Ensayo sobre Rafael Azcona en la colección de Pepitas de calabaza. No encaja con quien espera una novela o un manual práctico, porque se mueve en arte y diseño y ensayo.",
+      "texto": "Rafael Azcona es el centro del ensayo de Bernardo Sánchez y Santiago Aguilar Alvear en Pepitas de calabaza. El subtítulo contrapone lo que no pudo ser con lo que fue de aquella manera, en 336 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 336 páginas resultan manejables para lectura continuada y para anotar referencias de cine. Solo figura Tapa blanda en formatos disponibles, por lo que no hay opción en tapa dura, Kindle o audiolibro para este Rafael Azcona. Lo que no pudo ser.",
+      "texto": "Pepitas de calabaza publica en castellano el ensayo número 134 sobre Rafael Azcona, firmado por Bernardo Sánchez y Santiago Aguilar Alvear. El ISBN 9788410476530 suma 336 páginas en tapa blanda, con fecha 2026-09-02. Tapa dura, Kindle y audiolibro quedan fuera de Rafael Azcona. Lo que no pudo ser: (y lo que fue de aquella manera): 134 (Ensayo).",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "titulo",
+        "autores",
+        "isbn13",
         "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El desencanto, 50 años, de Carlos F. Heredero, Santiago Aguilar Alvear y Felipe Cabrerizo, comparte a Santiago Aguilar Alvear entre sus autores. Bernardo Sánchez y Santiago Aguilar Alvear centran aquí el ensayo en Rafael Azcona.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788486877606"
       ]
     }
   ],

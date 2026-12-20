@@ -1,28 +1,44 @@
 {
   "id": "isbn-9791388349744",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a estudiantes universitarios, investigadores y profesionales interesados en el derecho constitucional desde una perspectiva académica. Su planteamiento de reflexión jurídica encaja menos con quienes buscan una introducción divulgativa al funcionamiento de las instituciones.",
+      "texto": "Pensado para juristas y estudiantes avanzados, Horizontes del Derecho Constitucional: Reflexiones Académicas y Contemporáneas reúne aportaciones de once autores, entre ellos Adrián Joaquín Miranda Camarena y Raúl Padilla Padilla. Centra su debate en el derecho constitucional con un enfoque académico y contemporáneo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 228 páginas de contenido académico sobre derecho constitucional. Su extensión permite utilizar el volumen tanto para una lectura completa como para consultas puntuales, con la posibilidad de incorporar anotaciones y marcar pasajes de interés jurídico.",
+      "texto": "Liberlibro.com A.c. publica Horizontes del Derecho Constitucional: Reflexiones Académicas y Contemporáneas en tapa blanda y castellano, con 228 páginas. La ficha no incluye formato digital ni alternativa en tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el formato de obra colectiva jurídica con Santo Toribio de Mogrovejo, un jurista en los altares: La aplicación práctica de la Escuela de Salamanca (monografico), de Jaime Camarero Arellano, José Julio López Labajos, Pablo Álvarez Grande, aunque se aleja del recorrido histórico-teológico para centrarse en el ámbito constitucional. También se aparta de Estudios Fiscales e Inteligencia Artificial (Derecho tributario y fiscal -México-), de Antonio Sánchez Sierra, por no limitarse a la fiscalidad ni a la inteligencia artificial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370650544",
+        "isbn-9791370597375"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec196434685ce089",
-  "origen": "chatgpt-web"
+  "fuente_hash": "887758acc41c5360",
+  "origen": "gemini-web"
 }

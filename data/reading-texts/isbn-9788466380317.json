@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La inteligencia y su relación con lo humano constituyen el asunto central de Artificial: La nueva inteligencia y el contorno de lo humano (Best Seller | Ficción). Mariano Sigman y Santiago Bilinkis firman una obra de divulgación científica para lectores adultos interesados en estas cuestiones, no para quienes buscan una novela de ciencia ficción o un manual técnico de programación.",
+      "texto": "La nueva inteligencia y sus implicaciones para lo humano constituyen el asunto de Artificial: La nueva inteligencia y el contorno de lo humano (Best Seller | Ficción). Mariano Sigman y Santiago Bilinkis firman una obra de divulgación científica para lectores adultos interesados en la inteligencia y su relación con las capacidades humanas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,13 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 232 páginas se publican en formato de bolsillo con tapa blanda, dentro del sello Penguin Bolsillo. Esta presentación de Artificial: La nueva inteligencia y el contorno de lo humano (Best Seller | Ficción) facilita llevar el libro en una bolsa y consultar sus contenidos sobre inteligencia sin cargar con una edición de gran formato.",
+      "texto": "Artificial: La nueva inteligencia y el contorno de lo humano (Best Seller | Ficción) tiene 232 páginas en formato de libro de bolsillo. Penguin Bolsillo publicó esta edición en castellano el 19 de febrero de 2026, con encuadernación de tapa blanda y autoría de Mariano Sigman y Santiago Bilinkis.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
         "edicion",
-        "editorial"
+        "formato_edicion",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida secreta de la mente: Nuestro cerebro cuando decidimos, sentimos y pensamos (Best Seller | No Ficción) comparte con Artificial: La nueva inteligencia y el contorno de lo humano (Best Seller | Ficción) el interés por comprender la inteligencia humana. Mariano Sigman centra el primer título en el cerebro, las decisiones y las emociones; junto a Santiago Bilinkis, amplía en Artificial la cuestión hacia la nueva inteligencia y su relación con lo humano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466374910"
       ]
     }
   ],

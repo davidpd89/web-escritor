@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "306 páginas de Javier Almendral combinan novela histórica y misterio para un lector adulto. Quien prefiera narrativa contemporánea sin componente histórico o lecturas muy breves tendrá que valorar esa extensión y ese cruce de géneros.",
+      "texto": "Javier Almendral combina novela histórica y misterio en 306 páginas. Quien busca intriga con componente histórico, y no solo contemporáneo, encuentra esa doble adscripción en La Tercera Esfera.",
       "evidencias": [
+        "titulo",
         "autores",
         "numero_paginas",
         "categorias"
@@ -13,10 +14,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 306 páginas, la tapa blanda resulta manejable para llevar y leer fuera de casa. Es el único formato disponible, sin alternativa en Kindle para leer en el móvil.",
+      "texto": "Universo de Letras publica 306 páginas en tapa blanda como único formato. La Tercera Esfera no consta en Kindle ni en audiolibro.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El anillo de Boabdil, de Antonio de Rosa, comparte la resonancia histórica del objeto nombrado en el título. La Tercera Esfera, de Javier Almendral, desplaza el enigma a una esfera y suma misterio a la novela histórica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399180701"
       ]
     }
   ],

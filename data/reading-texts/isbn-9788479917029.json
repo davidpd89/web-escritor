@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788479917029",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orienta a estudiantes, docentes y lectores de manuales y formación interesados en la relación entre deporte, educación y sociedad. Quien busque ficción o divulgación ligera puede encontrar densas sus 346 páginas. Lo firman Reyna Guadalupe Euán Ramírez, María del Pilar Jiménez Martínez, Carmen Peinado García y Francisco Soriano Nicolás.",
+      "texto": "Docentes, investigadores y profesionales vinculados a la actividad física encuentran aquí un compendio sobre deporte, educación y sociedad firmado por Reyna Guadalupe Euán Ramírez, María del Pilar Jiménez Martínez, Carmen Peinado García y Francisco Soriano Nicolás. Reúne perspectivas y desafíos contemporáneos en torno a esa intersección.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa blanda por Editorial Universitas, un formato funcional para subrayar, estudiar o consultar en clase. Sus 346 páginas piden un espacio de lectura estable más que el bolsillo. Carece de tapa dura, Kindle y audiolibro.",
+      "texto": "Editorial Universitas, S.l. edita este volumen en tapa blanda con 346 páginas, sin otras modalidades. Su extensión de trescientas cuarenta y seis páginas responde a una publicación colectiva en castellano.",
       "evidencias": [
+        "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Desafíos para el gestor deportivo: dirección y estructura de la actividad física y el deporte, orientado a la gestión organizativa, este libro prioriza el cruce educativo y social. Con Repensar la evaluación formativa y compartida en la era de la inteligencia artificial (Educación física y deporte en la escuela) comparte el marco escolar, aunque aquí el alcance es más amplio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387710606",
+        "isbn-9791387546786"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d0da16db5bbdb660",
+  "fuente_hash": "4b25a9e5c5fe75c1",
   "origen": "gemini-web"
 }

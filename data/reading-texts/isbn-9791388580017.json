@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía que buscan una novela en castellano de María Canto Rodríguez. Sus 220 páginas la sitúan como una lectura de extensión media, sin el compromiso de una saga larga. Quien no disfrute de la fantasía puede dejarla pasar.",
+      "texto": "Elyria pertenece a la fantasía y está firmada por María Canto Rodríguez. Su título presenta un nombre propio como referencia central de la obra, mientras que su clasificación editorial también la relaciona con la ciencia ficción, lo que permite situarla dentro de la narrativa especulativa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, así que la decisión es llevarse esa edición. Sus 220 páginas la hacen cómoda para leer en casa o fuera. La tapa blanda también facilita prestarla o guardarla en la estantería.",
+      "texto": "Las 220 páginas de Elyria se presentan en tapa blanda. Punto Rojo Libros publica esta obra de María Canto Rodríguez en castellano, con el ISBN 9791388580017 y fecha editorial del 28 de octubre de 2026.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las llaves de Vanaheim comparte con Elyria la utilización de un nombre propio de resonancia fantástica como referencia principal. Sköll introduce unas llaves vinculadas a Vanaheim, mientras que María Canto Rodríguez concentra el título de su obra en Elyria; ambas propuestas se sitúan en un entorno de lectura fantástica, aunque sus títulos anuncian elementos narrativos distintos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370607562"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "95fe614458881b0c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

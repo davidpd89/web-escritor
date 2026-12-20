@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia local y el estudio de la población a través de documentos históricos. Su atención al padrón de 1680 de la Isla de León lo diferencia de las obras que ofrecen una visión general de la historia.",
+      "texto": "El padrón de 1680 centra esta aproximación a los vecinos de la Isla de León firmada por don José Manuel Quijano Sánchez. Quien investiga población y sociedad local en ese año encuentra aquí el objeto concreto, dentro de Sucedió en la Isla de León.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 214 páginas y permite consultar el estudio en papel. Este soporte facilita marcar pasajes y añadir anotaciones durante una lectura centrada en la investigación histórica.",
+      "texto": "Quijano Sánchez, José Manuel publica Los vecinos de la Isla de León en tapa blanda, con 214 páginas. No figuran Kindle ni audiolibro entre los formatos disponibles para esta edición en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Paisajes monásticos: Estrategias patrimoniales y sociales en torno a la Abadía de Samos (siglos VIII-XIII) también reconstruye una comunidad del pasado, aunque se ocupa de la Abadía de Samos y no de un padrón. Frente a ese marco monástico, Los vecinos de la Isla de León se concentra en los vecinos registrados en 1680.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387790899"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ea5c3b5e7039e76f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

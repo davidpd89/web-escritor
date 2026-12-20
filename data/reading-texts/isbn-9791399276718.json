@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan del ensayo sobre libros y de la mirada de Coral Del Castillo Vivancos sobre la lectura. No encaja con quien busca una novela, porque La mirada de los libros: 100 (EXCORDE) se presenta como ensayo.",
+      "texto": "La mirada de los libros: 100 (EXCORDE) sitúa los libros como asunto del ensayo de Coral Del Castillo Vivancos. Quien busca ensayo sobre libros tiene aquí 186 páginas con esa mirada como foco declarado en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para las 186 páginas de La mirada de los libros: 100 (EXCORDE). Ese ejemplar se presta a la lectura por partes y a volver sobre los pasajes dedicados a los libros.",
+      "texto": "Alhulia reúne 186 páginas en tapa blanda para La mirada de los libros: 100 (EXCORDE), de Coral Del Castillo Vivancos, en castellano. Solo consta ese formato para este ensayo, sin alternativa en tapa dura, Kindle o audiolibro entre los disponibles. Quien lo elija se queda con ese ejemplar en tapa blanda de 186 páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas gallegas: Una mirada hacia la Galicia interior: 3 (vía postal), de María Ramos Salgado, comparte la palabra mirada, pero la dirige a la Galicia interior. Benito Arias Montano: En la escondida senda (Ensayo) centra su ensayo en Benito Arias Montano.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412848588",
+        "isbn-9791388127298"
       ]
     }
   ],

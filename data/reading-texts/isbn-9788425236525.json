@@ -1,28 +1,44 @@
 {
   "id": "isbn-9788425236525",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en desarrollar su capacidad de observación y explorar el dibujo y la pintura durante su tiempo libre. Su enfoque artístico responde a intereses distintos de quienes buscan una lectura de ficción o prefieren otras actividades creativas, como la cerámica.",
+      "texto": "Observar, dibujar y pintar son las actividades que articula Cómo Mirar, Dibujar Y Pintar, de Matthew Rice. La obra se orienta a lectores adultos interesados en aprender estas prácticas artísticas y relacionar la observación visual con el dibujo y la pintura.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar sus 160 páginas junto al material de dibujo y pintura sin depender de una pantalla. La edición Kindle facilita llevar el libro en un dispositivo electrónico y consultarlo fuera del espacio habitual de trabajo.",
+      "texto": "Cómo Mirar, Dibujar Y Pintar puede elegirse en tapa blanda o Kindle. La edición impresa de Editorial GG tiene 160 páginas en castellano; Kindle ofrece la alternativa digital para consultar el contenido de Matthew Rice sobre dibujo y pintura.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte en 15 minutos. Dibujo y color: Aprende a dibujar, colorear y sombrear en seis pasos o menos, de Jessica Smith, comparte con Cómo Mirar, Dibujar Y Pintar el interés por el aprendizaje del dibujo y el uso del color. Jessica Smith organiza su propuesta mediante ejercicios breves y pasos definidos; Matthew Rice reúne la observación, el dibujo y la pintura como actividades relacionadas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425236242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42e11eef3ee301fc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "659c4041dd48e111",
+  "origen": "copilot-web"
 }

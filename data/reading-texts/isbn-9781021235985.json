@@ -1,28 +1,30 @@
 {
   "id": "isbn-9781021235985",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oficio Parvo De Nuestra Señora: Puesto En Castellano, Ilustrado Con Notas, de Iglesia Católica, encaja con quien quiere el oficio parvo de Nuestra Señora en castellano con notas que lo ilustran. Con 138 páginas, es un volumen breve para la oración y la consulta. Quien busque una paráfrasis extensa o un tratado teológico encontrará aquí un texto más conciso.",
+      "texto": "Con notas se presenta Oficio Parvo De Nuestra Señora: Puesto En Castellano, Ilustrado Con Notas, de Iglesia Católica. Quien busca el oficio en castellano con ese acompañamiento encuentra aquí esa combinación concreta.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda y, con 138 páginas, es fácil de llevar y de usar en la lectura diaria. El papel permite consultar las notas junto al texto y retomar la oración donde se dejó. Para un libro de uso devocional, esta edición breve resulta práctica.",
+      "texto": "138 páginas bastan para Oficio Parvo De Nuestra Señora: Puesto En Castellano, Ilustrado Con Notas, pese a llevar notas. Legare Street Press lo sacó el 2023-07-18 en tapa blanda, atribuido a Iglesia Católica.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Oficio Parvo De Nuestra Señora: Puesto En Parafrasis Castellana..., también de Iglesia Católica, este volumen ofrece el oficio en castellano ilustrado con notas, mientras el otro lo ofrece en paráfrasis castellana. Comparten autoría y tema, pero uno apoya la lectura con notas y el otro reformula el texto. Quien quiera notas elegirá este título; quien quiera paráfrasis, el otro.",
+      "texto": "Oficio Parvo De Nuestra Señora: Puesto En Parafrasis Castellana... coincide en oficio y en Iglesia Católica como autora. La diferencia visible está en el subtítulo: paráfrasis castellana allí, ilustrado con notas aquí.",
       "evidencias": [
         "titulo",
         "autores",
@@ -35,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bf4227a5cb1d671",
+  "fuente_hash": "f9fdc02b7e4220f3",
   "origen": "meta-web"
 }

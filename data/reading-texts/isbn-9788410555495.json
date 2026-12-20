@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con primeros lectores atraídos por el espacio y con familias que quieren una introducción visual breve; El universo de Anne-Sophie Baumann se presenta con 22 páginas. No encaja con quien busca manual extenso de astronomía, porque su extensión y su inclusión en Infantil y juvenil lo limitan a primer contacto.",
+      "texto": "Anne-Sophie Baumann resume el cosmos en El universo con un enfoque de divulgación científica pensado para público infantil. Sus 22 páginas en castellano ofrecen una puerta de entrada breve antes de obras extensas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, El universo mantiene sus 22 páginas firmes para el pase de páginas con solapas o troqueles habituales en esta colección. Al estar solo en Tapa dura, queda protegido en mochila y estantería baja.",
+      "texto": "Con 22 páginas en tapa dura, la ficha de El universo de Anne-Sophie Baumann solo ofrece la edición Tapa dura · Ediciones SM sin alternativa digital ni en rústica. Está en castellano, figura con fecha de publicación 2026-10-15 y se identifica con el ISBN 9788410555495.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Curiosonautas. El universo y sus secretos, de Mar Gómez, este volumen se limita a 22 páginas frente a un desarrollo más amplio del tema. Con ¿A quién pertenece el universo?, de Anne Scheller, comparte el eje astronómico, pero opta por una formulación directa en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788412975499",
+        "isbn-9788491226000"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5ebbe6cf2434a59f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

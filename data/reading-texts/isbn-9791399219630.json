@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos en primera persona y quiere Escriviviendo, de Miren Garrastachu; la editorial lo incluye en biografías y memorias. No encaja con quien espere manual o ficción extensa, porque son 164 páginas centradas en experiencia personal.",
+      "texto": "Escriviviendo, de Miren Garrastachu, se incluye en biografías y memorias, con un título que fusiona escribir y viviendo. Son 164 páginas en castellano para quien busca un relato personal breve sin subtítulo explicativo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Escriviviendo reúne 164 páginas que se leen en pocas sentadas y se subrayan con facilidad. Al ser el único formato disponible, sirve para lectura directa y para guardar como recuerdo.",
+      "texto": "Editorial Agalir edita Escriviviendo solo en tapa blanda. La edición de Miren Garrastachu tiene 164 páginas y no consta en Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "autores",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Confesiones de un divorcio: 113 (Narrativas), de Na Hye-seok, concreta su materia en el divorcio, mientras que Escriviviendo no nombra un episodio concreto. Carta de amor a mi perro muerto, de Juan M. Pradas, adopta forma de carta a un perro, un destinatario que aquí no aparece en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370671952",
+        "isbn-9788419168979"
       ]
     }
   ],

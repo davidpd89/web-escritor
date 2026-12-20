@@ -1,30 +1,40 @@
 {
   "id": "isbn-9788418934636",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca conversaciones con grandes coleccionistas reunidas por Dani Levinas. Quien prefiera ficción o una lectura de arte sin entrevistas encontrará aquí otro tipo de libro, de 176 páginas.",
+      "texto": "Dani Levinas reúne conversaciones con grandes coleccionistas en Los guardianes del arte.: Conversaciones con grandes coleccionistas. (Libros de autor). Coleccionismo y arte centran esas conversaciones, dentro de Libros de autor.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de La Fábrica Editorial es en tapa blanda y suma 176 páginas de conversaciones con grandes coleccionistas, un grosor cómodo para leer por partes y volver a una entrevista concreta. Al no constar otra presentación entre los formatos disponibles, quien lo quiera para regalar o para consultar en papel tiene esta misma edición como referencia.",
+      "texto": "176 páginas componen el volumen de La Fábrica Editorial en tapa blanda. Tapa blanda es el formato de Los guardianes del arte.: Conversaciones con grandes coleccionistas. (Libros de autor).",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ruth Asawa.: Retrospectiva. (Libros de Autor.) comparte el marco de Libros de autor con las conversaciones de Dani Levinas. Ruth Asawa.: Retrospectiva. (Libros de Autor.) se centra en Ruth Asawa, mientras Dani Levinas conversa con grandes coleccionistas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387960100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e76d5df22296c055",
+  "fuente_hash": "0902cc80f87fc858",
   "origen": "meta-web"
 }

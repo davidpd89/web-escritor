@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Compendio De Mitologia Y De Las Metamorfosis De Ovidio: Con Un Extracto De La Historia Romana..., de Rafael Reinés, encaja con quien quiere un compendio de mitología y de las Metamorfosis de Ovidio. Con 326 páginas, sirve como lectura de referencia ordenada, no como novela mitológica.",
+      "texto": "Mitologia, las Metamorfosis de Ovidio y un extracto de historia romana se juntan en el compendio de Rafael Reinés. Compendio De Mitologia Y De Las Metamorfosis De Ovidio: Con Un Extracto De La Historia Romana... ordena esos tres materiales.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para un compendio de 326 páginas de consulta. La edición de Legare Street Press en castellano facilita buscar episodios y volver sobre ellos.",
+      "texto": "Rafael Reinés aparece en tapa blanda con ISBN 9781021245953, en la salida de Legare Street Press del 2023-07-18. El compendio suma 326 páginas en castellano entre mitologia, Ovidio e historia romana. No consta otro formato disponible.",
       "evidencias": [
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
+        "isbn13",
         "editorial",
-        "idioma"
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ensayo Politico Sobre el Reino de la Nueva-España se anuncia como ensayo político sobre un reino concreto. Compendio De Mitologia Y De Las Metamorfosis De Ovidio: Con Un Extracto De La Historia Romana... se mueve entre mitologia, Ovidio e historia romana.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781036876241"
       ]
     }
   ],

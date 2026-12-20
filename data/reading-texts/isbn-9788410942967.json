@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Zaragoza. Ciudad inmortal: Una biografía a lo largo de dos mil años de historia se orienta a lectores adultos interesados en la historia de Zaragoza y en su evolución a través de distintas épocas. Daniel Aquillué desarrolla este asunto en 354 páginas. No responde a la búsqueda de una novela de ficción ni a la de una guía turística centrada en organizar visitas.",
+      "texto": "Dos mil años de Zaragoza recorren Zaragoza. Ciudad inmortal: Una biografía a lo largo de dos mil años de historia, de Daniel Aquillué. Quien quiere seguir una sola ciudad durante ese arco temporal tiene aquí una biografía urbana, no la trayectoria de una persona.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 354 páginas de Zaragoza. Ciudad inmortal: Una biografía a lo largo de dos mil años de historia están disponibles en tapa blanda y Kindle. La edición física de La Esfera de los Libros permite consultar el volumen en papel y conservarlo en una biblioteca de historia. Kindle facilita transportar la obra completa sin añadir el peso del libro a los desplazamientos.",
+      "texto": "354 páginas en tapa blanda de La Esfera de los Libros tienen alternativa Kindle. Zaragoza. Ciudad inmortal: Una biografía a lo largo de dos mil años de historia no figura en audiolibro.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Madrid Capital del mundo: De cómo la villa castellana se convirtió en una ciudad de palacios (HISTORIA) cuenta cómo Madrid se hizo ciudad de palacios; Zaragoza. Ciudad inmortal: Una biografía a lo largo de dos mil años de historia biografía Zaragoza en dos mil años. Ambas miran una ciudad, con palacios en una y longevidad en la otra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410943919"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "70b9436e44d0de12",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

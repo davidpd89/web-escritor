@@ -4,32 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo que buscan un volumen de 200 páginas de Fernando Vallejo. Quien prefiera ficción o una lectura infantil encontrará aquí una propuesta distinta.",
-      "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Las bolas de Cavendish, de Fernando Vallejo, consta en tapa blanda y en Kindle, con 200 páginas en la edición de Alfaguara. La tapa blanda conviene para leer en papel, subrayar, prestarlo o guardarlo en la estantería. El Kindle conviene para llevarlo en el móvil y leer fuera de casa sin cargar el volumen, aunque con esa extensión el libro impreso ya es ligero.",
+      "texto": "Las bolas de Cavendish lleva el nombre Cavendish en el título de un ensayo de Fernando Vallejo. Alfaguara lo incluye en ciencia, ciencia ficción, ensayo, una combinación que marca su lectura.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda y Kindle son los dos formatos de Las bolas de Cavendish. La edición en tapa blanda de Alfaguara tiene 200 páginas en castellano.",
+      "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con El desbarrancadero (Ed. 25 Aniversario) / The Abyss (25th Anniversary Edition) por compartir autor, Fernando Vallejo. Se diferencia porque Las bolas de Cavendish se presenta como ensayo.",
+      "texto": "El desbarrancadero (Ed. 25 Aniversario) / The Abyss (25th Anniversary Edition) comparte autor, Fernando Vallejo, pero se presenta como edición de aniversario con título bilingüe. Las bolas de Cavendish se anuncia en cambio con Cavendish en el título y 200 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9786287880566"
@@ -38,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b3b608a8f7ddc69",
+  "fuente_hash": "93cbb53002e3fc1a",
   "origen": "meta-web"
 }

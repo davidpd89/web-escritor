@@ -1,32 +1,43 @@
 {
   "id": "isbn-9788448049355",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Calendario Lector Omnisciente 2027 (Calendarios y agendas) es un calendario de 28 páginas en tapa blanda de Libros Cúpula. No encaja con quien busca novela, porque la editorial lo sitúa en ocio y tiempo libre.",
+      "texto": "2027 es el año de Calendario Lector Omnisciente 2027 (Calendarios y agendas). Quien busque calendarios y agendas de tiempo libre con Lector Omnisciente en el título tiene aquí esa pieza, no una entrega narrativa.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Calendario Lector Omnisciente 2027 (Calendarios y agendas) solo está en tapa blanda, con 28 páginas de Libros Cúpula para colgar o dejar sobre la mesa. Ese formato facilita anotar y ver el año 2027 de un vistazo.",
+      "texto": "Libros Cúpula publica este calendario de 2027 en tapa blanda, con 28 páginas en castellano e ISBN 9788448049355. La fecha editorial registrada es 2026-09-16 y no consta otro formato para Calendario Lector Omnisciente 2027 (Calendarios y agendas).",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "edicion"
+        "titulo",
+        "formato_edicion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calendario el espacio 2027 (Calendarios y agendas), de Varios autores, comparte año y apartado de calendarios y agendas. Cambia el motivo anunciado, el espacio frente a Lector Omnisciente.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788448049348"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0435107abf05495d",
+  "fuente_hash": "9ab29ed87890bcec",
   "origen": "meta-web"
 }

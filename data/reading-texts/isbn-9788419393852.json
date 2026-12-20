@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corresponde a quien busca un cómic y novela gráfica de 224 páginas en tapa blanda de Cookie Kalkair. No corresponde a quien busca un libro de actividades infantiles o un manual de desarrollo personal.",
+      "texto": "Maravilloso, de Cookie Kalkair, se sitúa en el ámbito del cómic y la novela gráfica, con una clasificación que también lo relaciona con las biografías y memorias. Su propuesta se orienta a lectores adultos interesados en obras gráficas vinculadas a la narración de experiencias personales.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 224 páginas de Garbuix Books. Ese formato en tapa blanda hace cómoda la lectura seguida de cómic y novela gráfica y ocupa poco en estantería. Con 224 páginas, el peso queda repartido y se transporta sin volumen de tapa dura.",
+      "texto": "Garbuix Books publica Maravilloso en tapa blanda, con 224 páginas en castellano. Esta edición de Cookie Kalkair lleva el ISBN 9788419393852 y tiene como fecha de publicación el 23 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
+        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Eres mi madre?: Un drama comico / A Comic Drama, de Alison Bechdel, permite comparar Maravilloso con otra obra gráfica relacionada con experiencias personales. El título de Alison Bechdel identifica expresamente un drama cómico sobre la figura materna, mientras que Maravilloso, de Cookie Kalkair, se presenta como una obra gráfica vinculada también al ámbito biográfico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788418897481"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fb2a680215ee562c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

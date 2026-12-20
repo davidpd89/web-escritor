@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan poesía en castellano de Juan Cobos Wilkins en una lectura breve. Sus 80 páginas permiten leerlo en una o dos sentadas y volver a algunos poemas. Quien busque una novela o un libro extenso no encontrará aquí esa experiencia.",
+      "texto": "Esto es todo, de Juan Cobos Wilkins, es el poemario que Hiperión incluye en poesía, con fecha editorial 2026-11-16. Son 80 páginas en castellano, una extensión corta para leer poesía sin enfrentarse a un volumen extenso. El título, Esto es todo, no anuncia tema ni protagonista, así que la decisión pasa por autor y género. Quien busque narrativa o ensayo tiene aquí otra cosa: poesía firmada por Juan Cobos Wilkins.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar sus 80 páginas en el bolso o la mochila. Sirve tanto para una primera lectura como para regalar poesía sin un volumen pesado. La edición es de Hiperión.",
+      "texto": "Hiperión lo publica en tapa blanda con 80 páginas. No consta otra presentación entre los formatos disponibles para esta edición.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Bajo la condición de forajido, de Francisco Castaño, comparte vecindad en el catálogo poético. Frente a Esmaltes y camafeos, de Théophile Gautier, Esto es todo se presenta con autor contemporáneo y extensión de 80 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788490022818",
+        "isbn-9788490022979"
       ]
     }
   ],

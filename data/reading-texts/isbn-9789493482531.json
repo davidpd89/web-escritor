@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ocio y aficiones en formato breve de 84 páginas firmado por Isabelle Nicolle. No encaja con quien espera novela extensa, porque su extensión corta y su inclusión en infantil apuntan a una actividad breve y no a un relato largo.",
+      "texto": "Cozy Autumn propone una actividad breve de 84 páginas vinculada al imaginario otoñal. Isabelle Nicolle firma esta obra catalogada en Ocio y aficiones y con presencia en el tramo infantil según la editorial. Su extensión reducida encaja con sesiones cortas de entretenimiento.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda de Megastar Editorial, con 84 páginas. Ese formato fino se abre bien sobre la mesa y se guarda sin peso extra.",
+      "texto": "Megastar Editorial edita Cozy Autumn en Tapa blanda con 84 páginas, sin otras variantes. El registro corresponde al 2026-10-22 en castellano bajo Tapa blanda · Megastar Editorial.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
         "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cozy Moments, de Isabelle Nicolle mantiene la misma autora y el tono acogedor del título, pero cambia el anclaje estacional del otoño. Magicolor Junior, de Varios autores comparte la orientación lúdica y el público juvenil o infantil, aunque prescinde de la firma individual de Isabelle Nicolle.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789493482524",
+        "isbn-9789493482876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "be086a24b827aa8a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

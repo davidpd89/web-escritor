@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la colección Fantasy & Pulp Fiction y disfruta del terror con intriga, aquí con la firma de Luis Artigue Holgado. No encaja con quien evita hospitales y operaciones como escenario, porque el título sitúa la acción mientras operan el cerebro.",
+      "texto": "Luis Artigue Holgado titula su libro Mientras Me Operan El Cerebro, dentro de Fantasy & Pulp Fiction y con el número 2. La situación médica anunciada marca el punto de partida de una narración de 296 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en Tapa blanda, edición de Eolas Ediciones en castellano, con 296 páginas. Ese formato sostiene la lectura continua de novela y permite llevar las casi trescientas páginas en mochila.",
+      "texto": "Luis Artigue Holgado ocupa 296 páginas en la tapa blanda de Eolas Ediciones, dentro de Fantasy & Pulp Fiction y con el número 2. Mientras Me Operan El Cerebro se ofrece así en una sola encuadernación, sin versión alternativa registrada.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "idioma",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Días oscuros: 52 (Noches Negras), de Thomas Olde Heuvelt, anuncia oscuridad desde el título y pertenece a Noches Negras. Mientras Me Operan El Cerebro: 2 (Fantasy & Pulp Fiction) se sitúa en otra colección y parte de una operación cerebral.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387690397"
       ]
     }
   ],

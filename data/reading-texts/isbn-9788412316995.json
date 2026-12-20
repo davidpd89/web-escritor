@@ -1,41 +1,44 @@
 {
   "id": "isbn-9788412316995",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes de arquitectura, docentes y lectores interesados en la enseñanza de esta disciplina. Su planteamiento mediante conversaciones responde a intereses pedagógicos y profesionales, alejados de la lectura de ficción o del aprendizaje mediante ejercicios técnicos.",
+      "texto": "Blanca Lleó conversa con Antonio Juarez Chicote sobre educación, pedagogía y arquitectura en la ETSAM. El título lo identifica como el n.º 3 de Conversaciones con profesores, dentro de Cuadernos Cátedra Blanca.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Fisuras consta de 40 páginas con encuadernación grapada. Su extensión permite abordar el contenido en una sesión de estudio y conservar el cuaderno junto a otros materiales sobre educación y arquitectura.",
+      "texto": "Fisuras lo presenta grapado, con 40 páginas en castellano y fecha 2026-11-04. Aunque el formato disponible se clasifica como tapa blanda, la edición descrita para el ISBN 9788412316995 es la grapada. No aparecen Kindle ni audiolibro como alternativas.",
       "evidencias": [
         "editorial",
-        "numero_paginas",
         "edicion",
-        "titulo",
-        "formatos_disponibles"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Conversaciones con Emilio Tuñón: Educación, pedagía y arquitectura en la ETSAM: 2 (Conversaciones con profesores 2 (Cuadernos Cátedra Blanca)) comparte colección, temática y la participación de Antonio Juarez Chicote. La diferencia reside en el interlocutor, que en este volumen es Blanca Lleó.",
+      "texto": "Conversaciones con Emilio Tuñón: Educación, pedagía y arquitectura en la ETSAM: 2 (Conversaciones con profesores 2 (Cuadernos Cátedra Blanca)) comparte serie, escuela y formato de diálogo con Antonio Juarez Chicote. La diferencia está en la persona entrevistada y en el número: Emilio Tuñón en el 2 y Blanca Lleó en el 3.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788412316988"
+        "isbn-9788412316988",
+        "isbn-9791388247361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6164d11d58a3077",
-  "origen": "chatgpt-web"
+  "fuente_hash": "98007da84eddebf1",
+  "origen": "meta-web"
 }

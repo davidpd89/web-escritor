@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción en viñetas que quieren una novela gráfica de 144 páginas. L. Ángel Palomeque Lizano firma una obra breve frente a series largas. Quien busque novela solo en texto o fantasía infantil encontrará aquí otro formato y otro género.",
+      "texto": "Segmento corresponde a lectores adultos interesados en la ciencia ficción contada mediante cómic o novela gráfica. L. Ángel Palomeque Lizano firma una obra clasificada dentro de ambos ámbitos, con una extensión de 144 páginas. Su propuesta combina así una temática de ciencia ficción con el formato narrativo gráfico.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, ligera para sus 144 páginas y fácil de llevar en mochila. Conviene abrirlo con cuidado para ver bien las viñetas sin marcar el lomo. Para coleccionarlo en estantería, mejor no apretarlo entre tomos de tapa dura.",
+      "texto": "Segmento se presenta en tapa blanda, con 144 páginas. La editorial Novela Gráfica publicó esta edición de L. Ángel Palomeque Lizano en castellano en enero de 2025. Su ISBN es 9788410390645.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1984 (novela gráfica): Basado en la obra de George Orwell comparte con Segmento el formato de novela gráfica y su relación con la ciencia ficción. El título de George Orwell, Jean-Christophe Derrien y Rémi Torregrossa indica expresamente que está basado en una obra de George Orwell, mientras que Segmento está firmado por L. Ángel Palomeque Lizano. Ambos utilizan la narración gráfica, pero presentan títulos y autorías diferentes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411615327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4b9f0017c0781d10",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

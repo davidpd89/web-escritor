@@ -4,26 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un halcón bajo mi ventana / A Hawk Under My Window, de Lydia Cacho, encaja con lectores de novela histórica y narrativa contemporánea que siguen a Lydia Cacho. No encaja con quien busca un manual o un ensayo histórico, porque la editorial lo incluye en narrativa contemporánea, novela histórica.",
+      "texto": "Lydia Cacho presenta Un halcón bajo mi ventana / A Hawk Under My Window con título en castellano e inglés. Un halcón bajo una ventana es la imagen que identifica esta novela de Lydia Cacho.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un halcón bajo mi ventana / A Hawk Under My Window, de Lydia Cacho, consta solo en Tapa blanda en castellano, en edición de Lumen, con 384 páginas. Con esa extensión, la tapa blanda permite marcar páginas y llevarlo en bolsa sin funda rígida, y la edición del 2026-09-22 mantiene el texto íntegro en un solo volumen.",
+      "texto": "Lumen recoge 384 páginas en tapa blanda como único formato disponible. No consta Kindle ni audiolibro junto a esa edición de Lumen.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La tierra más salvaje (Narrativa), de Lauren Groff, comparte el marco Narrativa y una imagen de naturaleza en el título. Aquí esa imagen es un halcón bajo mi ventana y la autora es Lydia Cacho, no Lauren Groff.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "formato_edicion",
-        "idioma",
-        "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426434210",
+        "isbn-9788426425669"
       ]
     }
   ],

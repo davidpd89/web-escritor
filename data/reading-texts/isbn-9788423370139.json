@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que prefieran novelas breves, porque Ruth (Áncora & Delfín) tiene 192 páginas. No encaja con quien busque una novela histórica extensa o un libro de entretenimiento episódico, ya que su propuesta es una narración contenida de Adriana Riva.",
+      "texto": "Ruth (Áncora & Delfín) es una obra de narrativa contemporánea de Adriana Riva. El título se articula alrededor del nombre Ruth y pertenece a Áncora & Delfín, una identificación editorial que permite situarla dentro de esa línea de narrativa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ruth (Áncora & Delfín) solo se ofrece en tapa blanda, en la edición de Ediciones Destino en castellano. Con 192 páginas, es un volumen ligero para llevar en el bolso o la mochila y leer en pocos días, sin la rigidez de la tapa dura. La encuadernación blanda facilita abrirlo con una mano y doblar la cubierta hacia atrás en el transporte. Quien busque una edición para conservar o regalar con presencia en estantería encontrará aquí un formato práctico, no de colección.",
+      "texto": "Ruth (Áncora & Delfín) cuenta con 192 páginas en tapa blanda. Ediciones Destino publica esta edición de Adriana Riva en castellano, con fecha de junio de 2026 y dentro de Áncora & Delfín.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "edicion"
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desde el diván (Áncora & Delfín) permite comparar Ruth (Áncora & Delfín) con otra obra publicada bajo la misma identificación editorial. Irvin D. Yalom sitúa el diván como referencia de su título, mientras Adriana Riva presenta una narración contemporánea identificada con Ruth. La primera remite a un espacio concreto y la segunda a un nombre personal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423363438"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c2eec072e90b6cb7",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de desarrollo personal interesados en el efecto de los pequeños cambios que anuncia el subtítulo. Quien busque ficción o un manual técnico encontrará otro planteamiento en sus 271 páginas.",
+      "texto": "Ignacio N. Ayago Trigo presenta Monarca: El gran poder de los pequeños cambios como un libro sobre pequeños cambios. Tiene 271 páginas y lo edita Lulu.com.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, práctica para leer y marcar sus 271 páginas en papel. Es el formato físico disponible en esta edición.",
+      "texto": "Lulu.com registra Monarca: El gran poder de los pequeños cambios solo en tapa blanda. Esa presentación de Ignacio N. Ayago Trigo suma 271 páginas en castellano. La referencia 9781304431035 está fechada el 2024-04-23, sin Kindle consignado.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Psicotrading, la psicología del dinero también lleva la firma de Ignacio Nicolás Ayago Trigo, pero se centra en el dinero. Monarca: El gran poder de los pequeños cambios pone el acento en los pequeños cambios, no en el trading.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781304663580"
       ]
     }
   ],

@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca biografías de reinas en un pack de Cristina Morató que reúne Reinas malditas y Reinas de leyenda. No encaja con quien espera una novela, porque el título lo presenta como pack de dos obras.",
+      "texto": "Cristina Morató reúne en Pack Reinas inmortales dos títulos citados en el propio pack: Reinas malditas y Reinas de leyenda. Quien busca esos dos libros de reinas los tiene agrupados por Penguin Bolsillo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pack Reinas inmortales (Contiene: Reinas malditas | Reinas de leyenda) (Best Seller | Ficción), de Cristina Morató, solo consta en tapa blanda. Es un libro de bolsillo de Penguin Bolsillo, en castellano, que reúne Reinas malditas y Reinas de leyenda en un mismo pack para leer en papel. No consta Kindle ni tapa dura, de modo que la decisión no es entre soportes, sino si se quiere ese pack impreso para estantería o para llevar.",
+      "texto": "Penguin Bolsillo agrupa Reinas malditas y Reinas de leyenda en Pack Reinas inmortales, de Cristina Morató, con fecha 2025-04-10. Se cataloga como libro de bolsillo en tapa blanda, en castellano y con 40 páginas registradas. Su ISBN es 9788466381277 y no consta Kindle ni audiolibro.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "edicion",
+        "idioma",
+        "numero_paginas",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un burka por amor: La Emotive Historia De Una Espanola Atrapada En Afganistan (Best Seller | Ficción), de Reyes Monforte, narra según su título una historia en Afganistan. Pack Reinas inmortales, en cambio, agrupa Reinas malditas y Reinas de leyenda de Cristina Morató.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "edicion",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466363150"
       ]
     }
   ],

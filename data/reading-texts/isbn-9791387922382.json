@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vilhelm Hammershøi y Hans Kirk firman Un lugar en el mundo (Ilustrados), un volumen de 80 páginas con ilustraciones indicadas en el título. Quien busque una trama larga y continuada o un libro pensado para niños encontrará aquí una extensión y un formato distintos.",
+      "texto": "Vilhelm Hammershøi y Hans Kirk aparecen como autores de Un lugar en el mundo (Ilustrados), de 80 páginas. Quien busca relatos en una edición Ilustrados de Nórdica Libros tiene aquí esa combinación de nombres y formato.",
       "evidencias": [
         "autores",
         "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ochenta páginas en tapa dura se prestan a conservar el ejemplar ilustrado y a regalarlo. Kindle reduce ese mismo contenido al móvil o al lector electrónico para leer fuera de casa.",
+      "texto": "Nórdica Libros lo ofrece en tapa dura y en Kindle, con 80 páginas en la edición impresa. Quien quiera la edición Ilustrados en papel elige la tapa dura; el Kindle es la opción digital constatada.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
+        "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Otoños dorados, de Carlos Pardos, pone los otoños dorados como imagen del título. Un lugar en el mundo (Ilustrados), de Vilhelm Hammershøi y Hans Kirk, se diferencia por presentarse como Ilustrados, por sus 80 páginas y por buscar un lugar en el mundo. Nórdica Libros lo edita en tapa dura y en Kindle.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9791388386053"
       ]
     }
   ],

@@ -4,19 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una obra breve, de 154 páginas. No responde a quien busca literatura infantil ni a quien prefiere una novela de gran extensión.",
+      "texto": "154 páginas de narrativa contemporánea forman Si no fuera por ti, de Ignacio Lloret, en Ediciones Eunate. El título condicional, dirigido a un ti, y esa extensión breve distinguen la novela frente a narrativas contemporáneas más largas.",
       "evidencias": [
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 154 páginas se leen en un ejemplar ligero y manejable. En Kindle, Si no fuera por ti queda disponible en el móvil o en el lector electrónico para leer fuera de casa.",
+      "texto": "Ediciones Eunate publica Si no fuera por ti, de Ignacio Lloret, en Tapa blanda de 154 páginas y en Kindle, en castellano, el 11 de marzo de 2026. No hay audiolibro, así que esta narrativa contemporánea breve se elige entre impreso y Kindle.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hilo rojo de la felicidad nombra un hilo rojo y la felicidad, mientras Si no fuera por ti se formula como condición sobre un ti. Atentado (Narrativa (Circe)) nombra un atentado frente a esa frase condicional.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788477653288",
+        "isbn-9788419619921"
       ]
     }
   ],

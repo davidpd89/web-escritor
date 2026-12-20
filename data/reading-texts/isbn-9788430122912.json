@@ -1,30 +1,45 @@
 {
   "id": "isbn-9788430122912",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan de Dalyata y las homilías sobre Cristo sitúan el libro en religión y espiritualidad para adultos. Quien busque ficción, autoayuda práctica o una lectura ligera encontrará un texto de otro tono.",
+      "texto": "Las homilías de Juan de Dalyata se centran en la presencia de Cristo en la vida interior del creyente. Homilías: El Rostro de Cristo que habita en ti: 56 (Ichthys) reúne una propuesta de lectura religiosa articulada mediante homilías, con la espiritualidad cristiana como asunto principal. El título lo identifica con el número 56 de Ichthys.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Homilías: El Rostro de Cristo que habita en ti: 56 (Ichthys), de Juan de Dalyata, reúne 304 páginas en tapa blanda de Ediciones Sígueme. Ese formato permite subrayar, poner notas al margen y volver a una homilía concreta con marcadores, un uso distinto al de leerlo seguido en una pantalla.",
+      "texto": "Homilías: El Rostro de Cristo que habita en ti: 56 (Ichthys) se presenta en tapa blanda, con 304 páginas. Ediciones Sígueme publica esta edición en castellano, identificada con el ISBN 9788430122912. El volumen recoge las homilías de Juan de Dalyata.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La divinidad de Cristo (Mundo y cristianismo), de Brant Pitre, comparte con Homilías: El Rostro de Cristo que habita en ti: 56 (Ichthys) el interés por la figura de Cristo. La diferencia está en el planteamiento anunciado: Brant Pitre se centra en su divinidad, mientras que Juan de Dalyata aborda su presencia interior mediante homilías. El primero plantea una cuestión sobre la naturaleza de Cristo; el segundo adopta una forma de exposición religiosa vinculada a la predicación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413685601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1134a1b830d349d2",
-  "origen": "meta-web"
+  "fuente_hash": "2415e6d47318184f",
+  "origen": "copilot-web"
 }

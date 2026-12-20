@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mundo de Studio Ghibli (Series y Películas), de Carlton Books Limited, encaja con lectores juveniles interesados en arte y diseño y en el universo de Studio Ghibli. Quien busca una novela o un manual técnico puede no encontrar aquí esa lectura.",
+      "texto": "Studio Ghibli centra El mundo de Studio Ghibli (Series y Películas), guía juvenil de arte y diseño. Carlton Books Limited firma un recorrido de 128 páginas por ese mundo nombrado.",
       "evidencias": [
         "titulo",
+        "categorias",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 128 páginas se consultan con comodidad en casa y se prestan al regalo. Es el único formato disponible en esta edición de Minotauro.",
+      "texto": "Minotauro edita El mundo de Studio Ghibli (Series y Películas) en tapa dura. Son 128 páginas en castellano y no aparece otro formato en la lista.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ghiblipedia (Series y Películas), de Jake Cunningham y Michael Leader, comparte colección con El mundo de Studio Ghibli (Series y Películas). Cambia la autoría, Carlton Books Limited frente a Cunningham y Leader, y el planteamiento de mundo frente a Ghiblipedia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788445022405"
       ]
     }
   ],

@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las biografías históricas y en conocer facetas menos divulgadas de una figura del pasado. El enfoque personal que anuncia el título encaja menos con quien busca una panorámica general de la historia o una narración de ficción.",
+      "texto": "Santi García Lorca sitúa La cara más oculta de isaac peral: 2 (Colección solsticio) en torno a la figura de Isaac Peral dentro de la Colección solsticio. El título lo identifica como el n.º 2, con 144 páginas editadas por La Playa de los Libros.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 144 páginas en castellano, la edición en tapa blanda permite abordar una lectura biográfica de extensión contenida sin recurrir a un volumen largo. El título la identifica como el n.º 2 de Colección solsticio, un dato útil para quienes organizan sus ejemplares por colecciones editoriales.",
+      "texto": "La Playa de los Libros publica esta edición en castellano en tapa blanda, reunida en 144 páginas. No constan alternativas digitales ni en cartoné para el ISBN 9791399202861, fechado el 2026-12-15.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "idioma",
+        "formato_edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El catálogo lo aproxima a Federico García Lorca (Serie Mayor), de Ian Gibson: Federico García Lorca (Serie Mayor), de Ian Gibson. y a Los últimos días de García Lorca (Memorias y biografías), de Fernando Molina González: Los últimos días de García Lorca (Memorias y biografías), de Fernando Molina González. Frente a esos títulos centrados en Federico García Lorca, aquí el foco recae en Isaac Peral y en una extensión de 144 páginas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791370202644",
+        "isbn-9788491998815"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9f66be5e3da55325",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

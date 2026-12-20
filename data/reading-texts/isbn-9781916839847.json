@@ -1,42 +1,44 @@
 {
   "id": "isbn-9781916839847",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va dirigido a aficionados adultos a los estudios reunidos por Sergei Tkachenko en El Rey Salva El Día: Los Estudios Favoritos De Un Campeón Mundial. No encaja con quien busque una novela ni un texto de historia general.",
-      "evidencias": [
-        "autores",
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El Rey Salva El Día: Los Estudios Favoritos De Un Campeón Mundial, de Sergei Tkachenko, está en tapa blanda de Elk And Ruby y en Kindle, con 206 páginas. El papel conviene para dejarlo abierto junto al tablero, anotar variantes y volver a un estudio concreto con marcapáginas. El Kindle conviene para llevarlo a un club o de viaje y consultar los estudios en el móvil sin cargar el tomo.",
+      "texto": "Con el rey como pieza que salva el día, Sergei Tkachenko ordena sus estudios favoritos de campeón mundial para quien estudia finales y posiciones concretas. El Rey Salva El Día: Los Estudios Favoritos De Un Campeón Mundial suma 206 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Un Peón Salva El Día: Los Estudios Favoritos De Un Campeón Mundial, de Sergei Tkachenko, es el título paralelo centrado en otra pieza. La Dama Salva el Día: Los Estudios Favoritos De Un Campeón Mundial mantiene autor y subtítulo con un cambio en el encabezado.",
+      "modulo": "que_formato_elegir",
+      "texto": "Sergei Tkachenko firma El Rey Salva El Día: Los Estudios Favoritos De Un Campeón Mundial en la salida de Elk And Ruby del 2025-07-28, con 206 páginas en tapa blanda. La otra vía es Kindle, también en castellano; no consta tapa dura ni audiolibro para esta entrega del rey.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "autores",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un Peón Salva El Día: Los Estudios Favoritos De Un Campeón Mundial comparte autor y fórmula de estudios por pieza, pero desplaza el centro del rey al peón. Una Torre Salva El Día: Los Estudios Favoritos De Un Campeón Mundial hace lo mismo con la torre.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781916839854",
-        "isbn-9781916839762"
+        "isbn-9781916839762",
+        "isbn-9781916839816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd4beadcfc40fe52",
+  "fuente_hash": "76c80f5f0f0faf36",
   "origen": "meta-web"
 }

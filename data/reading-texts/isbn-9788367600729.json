@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños curiosos por los coches que disfrutan observando ilustraciones y escuchando relatos breves sobre cada vehículo. No encaja con lectores que busquen datos técnicos extensos, porque cada coche ocupa una página de historia junto a una ilustración a página completa.",
+      "texto": "Conrad K Butler plantea relatos breves y coloridas ilustraciones a lápiz sobre vehículos clásicos para niños que observan con calma cada modelo. Cada coche ocupa una página con su historia frente a una lámina a página completa, desde el Ford Mustang y el Volkswagen Escarabajo hasta el Jaguar E-Type o el DeLorean.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para sus 32 páginas y cómodo para hojearlo juntos, observar con calma y elegir favoritos. La estructura de doble página invita a detenerse en cada coche y a hacer preguntas antes de pasar al siguiente.",
+      "texto": "Treinta y dos páginas en tapa blanda reúne este tomo de Conrad K. Publishing Waw publicado en castellano. El diseño alterna relatos cortos y láminas completas a lo largo de 32 hojas.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Dónde está Matilda?: Un libro de busca y encuentra, de Roald Dahl: ¿Dónde está Matilda? comparte el foco infantil y el juego visual, aunque allí prima localizar elementos en escenas. Los estadios de fútbol más fascinantes del mundo: Fotografías, curiosidades y datos increibles (Tendencias y Aficiones), de Kevin Pettman: Desde el Maracaná de Brasil al Wembley de Londres, reúne terrenos de juego legendarios, desde campos clásicos a maravillas de alta tecnología, pero cambia los recintos deportivos por fichas de automóviles.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388277719",
+        "isbn-9791387775865"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c86d0c28457e7cfe",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

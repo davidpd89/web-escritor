@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "LAOZI aparece como autor de El libro del tao liberado, entre filosofía y religión y espiritualidad, con 312 páginas. Quien busque ficción actual o lectura infantil queda fuera de ese marco.",
+      "texto": "LAOZI aparece como autor de El libro del tao liberado, publicado por Clásicos Liberados en 312 páginas. El tao y el adjetivo liberado definen la presentación: un clásico de pensamiento en volumen extenso. Quien busque una edición breve debe contar con esas 312 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "LAOZI aparece como autor de El libro del tao liberado en Clásicos Liberados, en tapa dura y con 312 páginas. La encuadernación rígida favorece conservarlo junto a otros libros de filosofía y religión y espiritualidad y volver a él por partes. Para leerlo en el móvil durante un viaje o escucharlo no se registra una alternativa.",
+      "texto": "Clásicos Liberados publica El libro del tao liberado en tapa dura, con 312 páginas. LAOZI queda así en un volumen rígido y extenso, sin tapa blanda, Kindle o audiolibro entre los formatos disponibles. El nombre Clásicos Liberados refuerza la identificación de esta presentación.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro del Tao, de Lao-Tse, comparte el núcleo del título con El libro del tao liberado, de LAOZI. La diferencia para decidir está en liberado y en Clásicos Liberados, que identifican esta presentación de 312 páginas en tapa dura. Frente a Lao-Tse, aquí la firma recogida es LAOZI.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
         "editorial",
-        "categorias",
         "numero_paginas",
         "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788491057901"
       ]
     }
   ],

@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "CODA: Falso amanecer encaja con quienes buscan fantasía narrada mediante viñetas y prefieren volúmenes de extensión contenida. Sus 144 páginas ofrecen una alternativa a las lecturas gráficas más largas, pero su formato se aleja de las preferencias de quienes buscan fantasía escrita exclusivamente en prosa.",
+      "texto": "Simon Spurrier junto a Matías Bergara firma CODA: Falso amanecer para Moztros Producciones. Se clasifica en fantasía y cómic y novela gráfica, con fecha del 19 de noviembre de 2026 en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura presenta 144 páginas de cómic en castellano. La cubierta rígida protege el volumen durante las relecturas y facilita su conservación en una colección de novela gráfica, mientras que su extensión permite repartir la lectura en pocas sesiones.",
+      "texto": "144 páginas en castellano tiene Falso amanecer en la presentación de Moztros Producciones. Es tapa dura y no constan Kindle ni audiolibro entre sus formatos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Step by Bloody Step (Fantasía) comparte a Simon Spurrier y Matías Bergara, pero lleva otro título y la marca Fantasía. Coda, de Simon Spurrier, comparte el nombre Coda sin el subtítulo Falso amanecer de este volumen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411123204",
+        "isbn-9788418955877"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "870a26c29032d00e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,31 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para público infantil que sigue una serie, porque el título lo identifica como el n.º 1 de Juego de canastas. Sus 160 páginas lo alejan de quien busque un álbum muy breve o una novela juvenil larga.",
+      "texto": "Juego de canastas #1 identifica a La jugada de Bea como inicio de serie para público infantil. Andrea Rovira y Bea Gregores firman una historia de 160 páginas en Editorial Flamboyant.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se lee como inicio de serie: La jugada de Bea (Juego de canastas #1) abre el recorrido con Bea como referencia del título. Al tener 160 páginas en tapa blanda, se maneja como libro de lectura continuada, no como cuaderno de actividades.",
+      "texto": "Bea da título al volumen que abre Juego de canastas, así que la lectura empieza por este tomo. Sus 160 páginas permiten seguir la jugada anunciada sin entrar por un número posterior.",
       "evidencias": [
         "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Editorial Flamboyant, S.l. lo publica en tapa blanda con 160 páginas. No figura otra versión entre los formatos disponibles, por lo que esa es la edición a buscar.",
+      "evidencias": [
+        "edicion",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo hay tapa blanda para este inicio de serie infantil de 160 páginas, firmado por Andrea Rovira y Bea Gregores. Es un ejemplar manejable para llevar en la mochila y avanzar por sesiones cortas, aunque pedirá más cuidado si se presta o se guarda junto a los siguientes números.",
+      "modulo": "lecturas_afines",
+      "texto": "El pequeño triceratops (Monto y juego con dinosaurios), de Equipo Susaeta, también se presenta para montar y jugar. La jugada de Bea, en cambio, abre la serie Juego de canastas con una protagonista nombrada en el título.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias",
-        "autores",
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370342234"
       ]
     }
   ],

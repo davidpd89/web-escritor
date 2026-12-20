@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en robos célebres de grandes obras y en historia del arte. Quien busque ficción o un manual práctico encontrará otro enfoque, porque Ana Trigo firma un recorrido histórico de 352 páginas.",
+      "texto": "Ana Trigo recorre robos célebres de grandes obras en Ladrones de arte: Robos célebres de grandes obras. Quien busca historia del arte a través de robos concretos tiene ese enfoque, no una historia general del arte.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda facilita subrayar y volver a los casos en casa. El Kindle conviene para llevar las 352 páginas en desplazamientos y consultar un robo concreto sin cargar el volumen.",
+      "texto": "352 páginas suma el impreso de Editorial Ariel en tapa blanda. También consta en Kindle, segunda vía para el texto de Ana Trigo.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diez ermitas de Toledo, de Inés SÁNCHEZ GARCÍA, se limita a diez ermitas de Toledo, frente a los robos célebres de grandes obras de Ana Trigo. Los Gutiérrez y los León: Dos sagas familiares de escultores en la Málaga del S.XIX, de Francisco Jesús Flores Matute, sigue a dos sagas de escultores, mientras Ladrones de arte: Robos célebres de grandes obras sigue a ladrones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419887962",
+        "isbn-9791387950170"
       ]
     }
   ],

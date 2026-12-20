@@ -4,34 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Giuseppe Galeani firma Nom 56 donde la tierra arde como cómic y novela gráfica. Sus 128 páginas lo colocan en una lectura gráfica extensa, no en un álbum breve.",
+      "texto": "Nom 56 donde la tierra arde, de Giuseppe Galeani, se presenta como cómic y novela gráfica en Norma Editorial. Quien lee ese formato encuentra 128 páginas en tapa dura.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "128 páginas en tapa dura componen la edición de Norma Editorial. Salió en castellano el 5 de diciembre de 2012.",
+      "texto": "Norma Editorial lo publica en tapa dura, en castellano y con 128 páginas. Nom 56 donde la tierra arde no figura en tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "idioma",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Arrugas [Español], de Paco Roca, comparte el terreno gráfico con Nom 56 donde la tierra arde. La diferencia visible está en la autoría y en el título, que aquí incorpora el número 56 y la imagen de la tierra que arde.",
+      "texto": "Danubio rojo, de Óscar Ezquerra, comparte con Nom 56 donde la tierra arde el territorio del cómic en este catálogo. Cerrar sesión, de Bach, también es una obra gráfica breve en su presentación, mientras Giuseppe Galeani titula su libro con un lugar donde la tierra arde.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788496815391"
+        "isbn-9788416763962",
+        "isbn-9791399175837"
       ]
     }
   ],

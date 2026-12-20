@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788409921782",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca economía y empresa y manuales y formación aplicados a consulta, con El recorrido del SÍ: El sistema para que tu paciente entienda, acepte, y tu equipo ejecute sin sorpresas ni repeticiones de Luken de Arbeloa. No encaja si busca novela o biografía, porque consta de 296 páginas centradas en sistema de trabajo.",
+      "texto": "Un sistema de trabajo orientado a que el paciente entienda y acepte mientras el equipo ejecuta, firmado por Luken de Arbeloa. Con 296 páginas y enfoque de economía y manuales, encaja en profesionales que buscan un método operativo sin repeticiones.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El recorrido del SÍ: El sistema para que tu paciente entienda, acepte, y tu equipo ejecute sin sorpresas ni repeticiones está en tapa blanda, con 296 páginas para consultar, marcar y tener sobre la mesa de trabajo. Al ser formato físico de Luken de Arbeloa Rachadell, facilita el uso continuado en clínica.",
+      "texto": "Solo figura disponible en tapa blanda, con 296 páginas bajo el sello Luken de Arbeloa Rachadell. La ficha no contempla alternativa en Kindle ni en audiolibro, por lo que toda la obra se concentra en este volumen impreso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte terreno aplicado con El libro rojo de la venta consultiva: 100 claves para vender más y mejor, de Cosimo Chiesa, aunque El recorrido del SÍ: El sistema para que tu paciente entienda, acepte, y tu equipo ejecute sin sorpresas ni repeticiones ancla el método en la consulta y el equipo. A diferencia de #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, no es un compendio tributario colectivo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388080784"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3312430cd205f904",
-  "origen": "meta-web"
+  "fuente_hash": "bd3c495c720acf37",
+  "origen": "gemini-web"
 }

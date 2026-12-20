@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica y aventuras en 300 páginas, de Abdelaziz Báraka Sakin. No encaja con quien prefiera narrativa contemporánea sin componente histórico o una lectura de menos extensión.",
+      "texto": "Abdelaziz Báraka Sakin aparece vinculado a novela histórica y aventuras en Samahani: 54 (Narrativa). La clasificación editorial suma historia y narrativa contemporánea, una combinación útil para distinguirlo de una novela de época convencional. El número 54 forma parte del título y la obra alcanza 300 páginas.",
       "evidencias": [
         "autores",
         "categorias",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, suficiente para leer y transportar sus 300 páginas sin el peso de una cubierta rígida. Para regalo o conservación prolongada, esa es la única presentación disponible.",
+      "texto": "300 páginas alcanza Samahani: 54 (Narrativa) en tapa blanda de Armaenia Editorial, con fecha 2025-01-29. Es la única presentación disponible y está en castellano. El ISBN 9788418994661 identifica esa edición frente a posibles reediciones.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Laurus: 51 (Narrativa) comparte con Samahani: 54 (Narrativa) la numeración dentro de Narrativa. La diferencia visible está en los títulos: Laurus frente a Samahani, con los números 51 y 54 respectivamente.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418994746"
       ]
     }
   ],

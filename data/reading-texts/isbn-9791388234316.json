@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alcasser. Mi verdad encaja con quien busca biografías y memorias en castellano y quiere la versión en primera persona de Fernando García. Con 448 páginas pide una lectura sostenida, así que no encaja con quien prefiera relatos breves.",
+      "texto": "Fernando García firma Alcasser. Mi verdad dentro de Biografías y memorias, con 448 páginas. Mi verdad anuncia una versión personal sobre Alcasser, frente a La otra mitad de la receta: Historias entre huertas, almendros y un viejo cuaderno, del mismo autor y con huertas y almendros en el título. Npq Editores lo fecha el 2026-07-31, dato que sitúa esta edición concreta.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "fecha_publicacion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Npq Editores, publicada el 2026-07-31 en castellano. Sus 448 páginas invitan a leer por capítulos y a volver atrás para seguir el testimonio de Fernando García. Quien prefiera el papel para una lectura larga de biografías y memorias tiene ese formato como punto de partida.",
+      "texto": "448 páginas componen la edición de Npq Editores en tapa blanda. Alcasser. Mi verdad solo figura en ese formato entre los disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "fecha_publicacion",
-        "idioma",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La otra mitad de la receta: Historias entre huertas, almendros y un viejo cuaderno, también de Fernando García, comparte autor y cambia Alcasser por huertas y almendros. Los últimos días de García Lorca (Memorias y biografías), de Fernando Molina González, se acerca por memorias y biografías, con García Lorca como centro.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409912230",
+        "isbn-9791370202644"
       ]
     }
   ],

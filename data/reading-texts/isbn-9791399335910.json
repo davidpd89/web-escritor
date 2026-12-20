@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores que buscan una historia de misterio sin afrontar un volumen demasiado extenso. Con 212 páginas, encaja menos con quienes prefieren grandes sagas o narraciones que requieren un compromiso de lectura prolongado.",
+      "texto": "212 páginas de misterio firma Cormac Finch en El raíl roto. Quien busca una novela breve de misterio tiene aquí esa extensión y ese título como referencia.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Quien prefiera leer en papel dispone de una edición en tapa blanda de 212 páginas, adecuada para transportar y conservar como ejemplar físico. Kindle ofrece una alternativa para distribuir la lectura entre desplazamientos y ratos libres sin llevar el volumen impreso.",
+      "texto": "212 páginas suma el impreso de El raíl roto, encuadernado en tapa blanda. Kindle es la alternativa digital de Ediciones Rubeo / José Antonio Quesada Montilla, sin audiolibro entre los formatos disponibles. La edición de Cormac Finch está en castellano.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El aliento del íncubo pone un íncubo en el título, mientras El raíl roto pone un raíl, dos imágenes distintas dentro del misterio. Escarcha, de Jorge de Leonardo, se titula con una sola palabra climática frente al objeto roto de Cormac Finch.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399335903",
+        "isbn-9791388290855"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7b18abde938da0aa",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

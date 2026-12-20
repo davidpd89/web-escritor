@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788499595917",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el arte desde una perspectiva histórica y centrada en una figura concreta. Sus 256 páginas ofrecen una extensión adecuada para quien busca una lectura monográfica, frente a quienes prefieren una introducción general al diseño o una obra de ficción.",
+      "texto": "Juan de mesa 1583 1627 se centra en una figura concreta y en el periodo histórico delimitado por las fechas de su título. Ignacio Cano Rivero firma este volumen perteneciente al ámbito del arte y el diseño. Su planteamiento identifica tanto el nombre objeto de estudio como el marco cronológico de referencia.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 256 páginas en castellano. La cubierta flexible permite manejar el volumen durante sesiones de consulta, alternar la lectura con la toma de apuntes y conservarlo como parte de una biblioteca especializada en arte.",
+      "texto": "Juan de mesa 1583 1627 cuenta con 256 páginas en tapa blanda. Agencia Andaluza de Instituciones Cultur publica esta edición de Ignacio Cano Rivero en castellano, con fecha del 18 de noviembre de 2026. El volumen mantiene en su título las fechas que delimitan el estudio.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
         "idioma",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dibujo en Chile (1797-1991): Variaciones epistemológicas, aplicaciones profesionales comparte con Juan de mesa 1583 1627 el estudio de asuntos artísticos delimitados históricamente. Ignacio Villegas Vergara, Carlos Navarrete, Bárbara Camhi Jacard y Danilo Espinoza Guerra examinan el dibujo en Chile entre 1797 y 1991, mientras Ignacio Cano Rivero centra su obra en Juan de mesa y el periodo 1583-1627.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789560009234"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "477120e03affcc33",
-  "origen": "chatgpt-web"
+  "fuente_hash": "24f4f269dcbf487f",
+  "origen": "copilot-web"
 }

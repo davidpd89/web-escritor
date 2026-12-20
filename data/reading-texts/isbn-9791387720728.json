@@ -4,20 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pepa Holgado firma una novela de 364 páginas para quien busca narrativa contemporánea en castellano. Quien prefiera lecturas breves o busque otro género encontrará aquí una extensión media que exige continuidad.",
+      "texto": "Olas y huella nombran La huella de las olas, de Pepa Holgado, clasificado en novela histórica. Sus 364 páginas, fechadas el 2026-02-27 en Platero Editorial, marcan su extensión dentro de ese género.",
       "evidencias": [
+        "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "364 páginas en tapa blanda es la opción recogida para La huella de las olas. Ese formato facilita llevarlo en una bolsa y leerlo en casa sin el peso añadido de una cubierta rígida.",
+      "texto": "364 páginas en tapa blanda es el formato de La huella de las olas, de Pepa Holgado, en Platero Editorial. Fechado el 2026-02-27, no hay Kindle ni audiolibro para esta novela histórica.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Muñecas chinas (Grandes novelas), de Lisa See, se presenta en Grandes novelas. La huella de las olas, de Pepa Holgado, se clasifica como novela histórica; Todo es vida, de Soledad López, lleva un título distinto, Todo es vida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466681209",
+        "isbn-9791388058844"
       ]
     }
   ],

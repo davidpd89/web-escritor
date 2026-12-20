@@ -4,38 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y aventuras que también conceden importancia a la presentación visual de una obra literaria. La combinación de ficción fantástica e ilustraciones responde a intereses distintos de los de quien prefiere relatos estrictamente realistas.",
+      "texto": "Patricia A Mckillip firma Las bestias olvidadas de eld, fantasía de 224 páginas. El título pone el acento en unas bestias olvidadas y en eld como lugar nombrado. La colección es La otra fantasia.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La incorporación de ilustraciones distingue esta edición de la obra de Patricia A Mckillip. Duermevela Ediciones la publica en castellano en 2026, con 224 páginas y encuadernación en tapa dura.",
+      "texto": "Duermevela Ediciones presenta Las bestias olvidadas de eld, de Patricia A Mckillip, como edición ilustrada. La encuadernación es tapa dura dentro de La otra fantasia. Su fecha es el 23 de marzo de 2026 y suma 224 páginas en castellano. El ISBN que la distingue es 9791399052190.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
+        "edicion",
         "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura favorece la conservación de las 224 páginas de esta edición ilustrada. La presencia de imágenes convierte la presentación física en un aspecto relevante para quienes adquieren el libro como regalo o desean conservarlo después de la lectura.",
+      "texto": "Tapa dura figura como formato de esta edición ilustrada de 224 páginas. No constan Kindle ni audiolibro entre las opciones recogidas. El texto está en castellano según la ficha editorial.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las brujas de Lychford (Fantasía Breve) anuncia brujas y brevedad en su propio título. Cuentos inconclusos Ilustrada por A.Lee, J.Howe,T.Nasmith (revisada) (Biblioteca J. R. R. Tolkien) también se presenta ilustrada, pero como cuentos inconclusos.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399190267",
+        "isbn-9788445013625"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4722c042fab2df94",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

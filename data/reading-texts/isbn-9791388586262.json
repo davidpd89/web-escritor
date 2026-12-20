@@ -1,43 +1,42 @@
 {
   "id": "isbn-9791388586262",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita Atención al cliente con discapacidad en transporte de viajeros-COMT0007, de Miguel Ángel Cañedo Fernández, en Economía y empresa y Manuales y formación. No encaja con quien busca un manual general de atención al cliente sin foco en transporte de viajeros.",
+      "texto": "La atención a pasajeros con discapacidad es la especialidad profesional que desarrolla este manual. Identificado con el código COMT0007, interesa a trabajadores cuyas funciones incluyen el trato directo con estos clientes.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 80 páginas de Ediciones Playa Blanca hacen un cuaderno breve para repasar protocolos de atención. Con esa extensión, se lee y consulta rápido entre servicios y formaciones.",
+      "texto": "El manual COMT0007 cuenta con 80 páginas encuadernadas en tapa blanda. Miguel Ángel Cañedo Fernández firma esta publicación en castellano de Ediciones Playa Blanca, fechada en octubre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "autores",
         "editorial",
-        "edicion"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Transporte de viajeros con características especiales-TMVI0023, de Miguel Ángel Cañedo Fernández, comparte autor y ámbito de transporte de viajeros, pero se centra en características especiales más amplias que la atención a discapacidad. Gestión del transporte en la empresa-COML0005, de Miguel Ángel Cañedo Fernández, es del mismo autor y sector transporte, orientado a gestión empresarial frente al enfoque de atención directa de este título.",
+      "texto": "Protocolo de evacuación y primeros auxilios en autobuses-AFDP02 comparte con COMT0007 la atención profesional a pasajeros. AFDP02 estudia la asistencia durante evacuaciones y emergencias, mientras que COMT0007 centra su contenido en el servicio a personas con discapacidad.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388586309",
-        "isbn-9791388586415"
+        "isbn-9791388586132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c653c8c6e1eed40",
-  "origen": "meta-web"
+  "fuente_hash": "e4655647142d7216",
+  "origen": "chatgpt-web"
 }

@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que quieren una novela muy larga de Daniel Orbes. Son 652 páginas en castellano, para quien disfruta quedarse tiempo en un mismo mundo. No encaja con quien busque una lectura breve, infantil o para probar el género sin compromiso.",
+      "texto": "Tierra Corrompida pone una tierra dañada como escenario en el título de Daniel Orbes. Quien lee ficción especulativa sobre mundos alterados tiene en esa corrupción terrestre la señal principal.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Thelema lo publica en tapa blanda, lo que reduce peso frente a una tapa dura de 652 páginas. Aun así es un volumen grueso para bolso y para leer en la cama. Funciona mejor como libro de casa o de mochila amplia.",
+      "texto": "652 páginas alcanza la tapa blanda de Editorial Thelema. Es el único formato de Tierra Corrompida.",
       "evidencias": [
+        "numero_paginas",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De Ather a la Tierra - La Prueba, de Jesús del Barranco, también lleva Tierra en el título, como Tierra Corrompida. Daniel Orbes la califica de corrompida; Jesús del Barranco plantea un trayecto de Ather a la Tierra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409963577"
       ]
     }
   ],

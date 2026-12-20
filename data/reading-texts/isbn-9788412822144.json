@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de terror que buscan una novela de Sophie White de extensión media, 256 páginas. Donde yo termino: 37 pide aceptar ese género como centro de la lectura, no como un elemento secundario. Quien evite el terror o busque un tono ligero para antes de dormir no encontrará aquí su opción.",
+      "texto": "Terror es la clasificación principal de Donde yo termino: 37, de Sophie White, con la fantasía también señalada editorialmente. Sus 256 páginas lo sitúan en una extensión media para una novela de género. El número 37 del título lo identifica dentro de su serie editorial.",
       "evidencias": [
         "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, práctica para leer en casa, en el transporte o llevar en el bolso sin cargar un volumen rígido. La extensión de 256 páginas se maneja bien en ese formato flexible y permite doblar la cubierta al leer con una mano. Para conservarlo o regalarlo, conviene saber que la protección es menor que la de una tapa dura.",
+      "texto": "256 páginas componen Donde yo termino: 37 en tapa blanda de La biblioteca de Carfax. La edición en castellano lleva fecha 2025-02-03 y no consta en otro formato. El ISBN 9788412822144 corresponde a esta presentación de Sophie White.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Descarriada: 9 (Deméter) y Como aceite en sus huesos: 8 (Deméter) muestran numeración y colección en sus títulos. Donde yo termino: 37 lleva un número más alto, el 37, y formula su centro con una primera persona que termina. Esa diferencia de numeración ayuda a situar cada título sin confundirlos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399008609",
+        "isbn-9788412822151"
       ]
     }
   ],

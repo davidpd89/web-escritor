@@ -4,43 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ilustre fregona: 82 (Narrativa) lleva el número 82 en el título y la firma de Miguel de Cervantes Saavedra. Linkgua Ediciones lo publicó el 2004-01-01 en castellano, en una presentación breve de 64 páginas.",
+      "texto": "La ilustre fregona: 82 (Narrativa), de Miguel de Cervantes Saavedra, se orienta a lectores interesados en la narrativa clásica española en formato breve. La obra pertenece al ámbito de los clásicos y esta edición forma parte de la colección Narrativa de Linkgua Ediciones.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "editorial",
-        "fecha_publicacion",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "64 páginas en tapa blanda componen la presentación de Linkgua Ediciones, con ISBN 9788496428034. La ilustre fregona: 82 (Narrativa) queda en esa edición en castellano de 2004-01-01, sin Kindle ni audiolibro.",
+      "texto": "Las 64 páginas de La ilustre fregona: 82 (Narrativa) se presentan en tapa blanda, en una edición de Linkgua Ediciones. Publicada en 2004, esta versión en castellano lleva el número 82 de la colección Narrativa.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "isbn13",
-        "titulo",
-        "idioma",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Don Quijote de la Mancha: Puesto en castellano actual íntegra y fielmente por Andrés Trapiello (Contemporánea) comparte a Miguel de Cervantes en la autoría indicada y anuncia castellano actual. Las ratas (Contemporánea), de Miguel Delibes, cambia de autor manteniendo Contemporánea en el título.",
+      "texto": "Don Quijote de la Mancha: Puesto en castellano actual íntegra y fielmente por Andrés Trapiello (Contemporánea), de Andrés Trapiello y Miguel de Cervantes, comparte con La ilustre fregona: 82 (Narrativa) su vinculación con la narrativa cervantina. La diferencia está en la presentación: el primero anuncia una versión íntegra en castellano actual, mientras que La ilustre fregona: 82 (Narrativa) se ofrece en una edición breve de 64 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423355235",
-        "isbn-9788423357222"
+        "isbn-9788423355235"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c46f8d6c22df2460",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

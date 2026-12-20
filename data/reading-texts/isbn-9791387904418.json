@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sol y sombra y fiesta (Serie ENDEBATE): Apuntes para la teoría de otra gran novela, de Rodrigo Fresán, encaja con quien lee ensayo sobre novela y cultura contemporánea. Quien busque ficción narrativa o manual práctico encontrará otro tipo de texto.",
+      "texto": "La teoría de la novela es el asunto declarado de Sol y sombra y fiesta (Serie ENDEBATE): Apuntes para la teoría de otra gran novela, de Rodrigo Fresán. Su planteamiento ensayístico responde al interés por reflexionar sobre la creación literaria y el concepto de gran novela, a partir de unos apuntes teóricos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sol y sombra y fiesta (Serie ENDEBATE): Apuntes para la teoría de otra gran novela se ofrece en Tapa blanda de 168 páginas y en Kindle. La tapa blanda resulta cómoda para subrayar; el Kindle permite llevar las 168 páginas en el móvil y localizar fragmentos.",
+      "texto": "Sol y sombra y fiesta (Serie ENDEBATE): Apuntes para la teoría de otra gran novela cuenta con tapa blanda y Kindle. La edición impresa de Debate reúne 168 páginas en castellano y está identificada con el ISBN 9791387904418; Kindle constituye su formato de lectura digital.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro infinito (Serie ENDEBATE): Cómo David Foster Wallace asombró al mundo, de Antonio Lozano Sagrera, comparte con Sol y sombra y fiesta el interés por la literatura y su pertenencia a Serie ENDEBATE. Antonio Lozano Sagrera centra su obra en David Foster Wallace, mientras que Rodrigo Fresán plantea apuntes para una teoría de la gran novela.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388092107"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9d583b1d462a1ed2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

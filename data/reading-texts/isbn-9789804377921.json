@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con adultos interesados en escribir un libro como parte de su desarrollo personal y profesional. El planteamiento de Jonathan Somoza relaciona la autoría con la propia trayectoria, por lo que responde a una necesidad diferente de la formación exclusivamente literaria o gramatical.",
+      "texto": "Escribir un libro como palanca personal y profesional es el eje que anuncia Autoridad: El libro que aún no has escrito puede transformar tu historia personal y profesional. Jonathan Somoza lo desarrolla en 200 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite subrayar y añadir anotaciones manuscritas durante la lectura de sus 200 páginas. La edición Kindle facilita llevar el libro en un dispositivo móvil y recuperar los pasajes marcados mediante las herramientas de lectura digital.",
+      "texto": "Casa Editorial Panhouse ofrece tapa blanda y Kindle para las 200 páginas de Jonathan Somoza. La elección queda entre el ejemplar impreso de esa editorial y la edición digital Kindle.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprendiendo de los mejores 5: Tu desarrollo personal es tu destino también vincula crecimiento personal y trayectoria, aunque su título remite a aprender de otros. Autoridad, en cambio, pone el acento concreto en el libro aún no escrito.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413444819"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "600dd2003b0dac37",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

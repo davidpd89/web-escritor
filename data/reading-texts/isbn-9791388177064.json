@@ -1,26 +1,51 @@
 {
   "id": "isbn-9791388177064",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que quieren iniciarse en la psicología y comprender cómo se configura la personalidad. Su carácter introductorio responde menos a las necesidades de quienes buscan formación especializada o estudios clínicos en profundidad.",
+      "texto": "Una introducción breve a la psicología de la personalidad orienta este título hacia quienes buscan un mapa inicial de teorías y autores. Esther Grant reúne conceptos básicos sobre qué influye en la forma de ser, pensar y actuar. Quien necesite desarrollo clínico exhaustivo o casos prácticos profundos encontrará un recorrido más panorámico.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El pequeño libro de la Psicología de la Personalidad (The little book of Personality Psychology) repasa escuelas, pensadores y claves sobre la conducta humana. Su enfoque es divulgativo y sintético, pensado para situar los fundamentos antes de pasar a tratados especializados.",
+      "evidencias": [
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 128 páginas en un volumen de extensión reducida. La encuadernación rígida favorece su conservación para consultas posteriores y resulta adecuada como formato de regalo.",
+      "texto": "Tapa dura es el único formato disponible en esta edición de Reverte Management International, con 128 páginas. Publicada el 28 de octubre de 2026, concentra el contenido en un volumen compacto sin alternativa en Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pequeño libro de Criminología, de Rasha Barrage, comparte la misma estructura introductoria y breve de El pequeño libro de la Psicología de la Personalidad (The little book of Personality Psychology). Se separa de El diagnóstico psicoanalítico. Comprender la estructura de la personalidad en el proceso clínico: 288 (Biblioteca de Psicología), de Nancy McWilliams, por su vocación panorámica frente al detalle clínico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388177057",
+        "isbn-9788433032973"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58d64b78f7f3a070",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dac230c13a0e6f9e",
+  "origen": "gemini-web"
 }

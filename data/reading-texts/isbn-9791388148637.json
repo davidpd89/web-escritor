@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de historia interesados en analizar nueve relatos fundacionales de la ciudad de Ávila. Quien busque una novela o una lectura breve se alejará de este análisis de 374 páginas.",
+      "texto": "Ávila y sus nueve relatos fundacionales son el objeto de ¿Realidad o ficción?, de José Antonio Bernaldo de Quirós Mateo. Las 374 páginas en historia y ensayo permiten seguir el análisis relato a relato y contrastar realidad y ficción.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 374 páginas se prestan a una lectura de trabajo: subrayar, marcar pasajes y volver al análisis de los nueve relatos fundacionales de Ávila. El ejemplar en papel facilita comparar apartados sin cambiar de pantalla. Es el único formato disponible, sin tapa dura para archivo ni edición digital para buscar texto.",
+      "texto": "374 páginas en tapa blanda componen ¿Realidad o ficción?: Análisis de nueve relatos fundacionales de la ciudad de Ávila. Uno Editorial lo publica en castellano como único formato, con firma de José Antonio Bernaldo de Quirós Mateo.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aquí nunca pasó nada II: Cíudad Real entre líneas (IX a. C. Al XX d. C.): 21 (Ciudad Real Ensayo) comparte el examen de relatos e historia local. Este análisis se diferencia por ocuparse de nueve relatos fundacionales de la ciudad de Ávila.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387661809"
       ]
     }
   ],

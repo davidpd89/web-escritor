@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a lectores de literatura dramática interesados en propuestas teatrales vinculadas a Hamlet. Encaja menos con quienes buscan una novela convencional construida mediante capítulos narrativos.",
+      "texto": "Hamlet.01: 31 (MínimaTeatro) anuncia desde el título a Hamlet y su lugar como número 31 de MínimaTeatro. Sergi Belbel lo firma como pieza teatral de 98 páginas, publicada por Punto de Vista Editores. Esa brevedad lo distingue de una edición extensa de teatro clásico y lo acerca a una lectura dramática concentrada.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 98 páginas en tapa blanda permiten disponer de un ejemplar de extensión reducida para la lectura individual. La encuadernación flexible también facilita su manejo durante una lectura teatral compartida.",
+      "texto": "Punto de Vista Editores asigna el ISBN 9791387624347 a un ejemplar en castellano encuadernado en rústica. La salida del 24 de junio de 2026 reúne 98 páginas de Hamlet.01: 31 (MínimaTeatro). Tapa dura, Kindle y audiolibro no figuran como alternativas para este número de MínimaTeatro.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "isbn13",
+        "idioma",
         "formatos_disponibles",
-        "categorias"
+        "fecha_publicacion",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pared. Magari (Una cuestión moral): 32 (MínimaTeatro) comparte MínimaTeatro, pero plantea una cuestión moral frente a Hamlet. Una bofetada a tiempo: 29 (MínimaTeatro) pone una bofetada en el título, un arranque distinto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387624644",
+        "isbn-9791387624569"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "25484435c46ab697",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

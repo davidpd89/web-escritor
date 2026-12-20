@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo sobre economía y política que buscan un texto breve de Ivan Del Caz. No encaja con quien espera una novela o una guía práctica paso a paso, porque Territorio de Oportunidades se presenta como ensayo.",
+      "texto": "Ivan Del Caz plantea Territorio de Oportunidades desde el ensayo, con vínculos a economía y empresa y a política y actualidad. Uzanza Editorial lo publicó el 2025-03-01 en castellano. Sus 204 páginas delimitan una reflexión de extensión media sobre territorio y oportunidades.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura en la edición de Uzanza Editorial, así que la elección es entre leerlo en papel o no leerlo en otro formato de este catálogo. Sus 204 páginas de ensayo de Ivan Del Caz caben en una lectura seguida en casa y la cubierta rígida protege el lomo si se presta o se guarda en estantería. Para subrayar y volver a pasajes de economía y política, el papel permite marcar páginas sin depender de batería.",
+      "texto": "Uzanza Editorial lo edita en Tapa dura, con 204 páginas en castellano. Territorio de Oportunidades, de Ivan Del Caz, salió el 2025-03-01. No consta tapa blanda ni Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "categorias",
-        "autores"
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A toda máquina: China y la gran carrera por el futuro, de Dan Wang, sitúa su foco en China. Economía versus política: Peligros de las medidas que los economistas aconsejan a los políticos (ENSAYO) contrapone economía y política en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410424470",
+        "isbn-9788412818796"
       ]
     }
   ],

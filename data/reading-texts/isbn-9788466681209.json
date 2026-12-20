@@ -4,27 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una novela extensa de Lisa See, de 512 páginas, y ya conocen o quieren probar a la autora. Es una lectura para varias sesiones, no para quien necesite terminar un libro en pocos días. Quien prefiera relatos breves, literatura infantil o una novela corta puede elegir otro título del catálogo.",
+      "texto": "Muñecas chinas (Grandes novelas), de Lisa See, suma 512 páginas en Ediciones B para quien lee novela histórica larga. El título pone a las muñecas chinas en el centro y la colección Grandes novelas marca el tipo de edición narrativa.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ediciones B es en tapa blanda y suma 512 páginas, por lo que el volumen será grueso aunque la cubierta sea flexible. Esa flexibilidad ayuda a sostenerlo y a llevarlo en una bolsa amplia, pero no lo convierte en un libro de bolsillo ligero. No figuran Kindle ni audiolibro, así que quien quiera evitar el peso del papel no tiene alternativa digital aquí.",
+      "texto": "Ediciones B ofrece Muñecas chinas (Grandes novelas), de Lisa See, en tapa blanda de 512 páginas y también en Kindle. La novela sale en castellano el 2026-02-26, así que la elección es entre el impreso extenso y el digital.",
       "evidencias": [
         "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El círculo de mujeres de la doctora Tan (Best Seller | Ficción) comparte la autoría de Lisa See. Hijas del sol y la luna, también de Lisa See, sitúa a tres mujeres chinas en Los Ángeles a finales del siglo XIX.",
+      "texto": "El círculo de mujeres de la doctora Tan (Best Seller | Ficción), de Lisa See, comparte autora, pero centra a la doctora Tan frente a las muñecas chinas. Hijas del sol y la luna, también de Lisa See, narra tres mujeres chinas en Los Ángeles a finales del siglo XIX.",
       "evidencias": [
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788466361347",
@@ -34,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c9273cc01018d9c",
+  "fuente_hash": "66e439e72b7662ca",
   "origen": "meta-web"
 }

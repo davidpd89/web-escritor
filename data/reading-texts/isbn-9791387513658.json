@@ -1,28 +1,54 @@
 {
   "id": "isbn-9791387513658",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores que quieren conocer la expansión internacional de una empresa japonesa vinculada al entretenimiento. Su orientación hacia el liderazgo y la gestión encaja menos con quienes buscan guías para jugar o instrucciones sobre el funcionamiento de los videojuegos.",
+      "texto": "Super Nintendo: La empresa japonesa que conquistó el mundo a través del juego (Liderazgo y gestión) explica cómo Nintendo pasó de fabricar naipes a desarrollar videojuegos y consolas. Keza Macdonald examina sus decisiones empresariales a través de productos como Game Boy, Wii y Switch, junto con la filosofía de sus creadores.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 320 páginas en tapa blanda permiten mantener una copia física para consultar y anotar contenidos relacionados con la gestión empresarial. Kindle facilita la lectura durante desplazamientos y evita añadir otro volumen a la biblioteca profesional.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Nintendo constituye el eje de un análisis sobre creatividad empresarial, decisiones arriesgadas y planificación estratégica. Keza Macdonald combina testimonios de desarrolladores con su conocimiento directo de la compañía en Kioto. Los casos de Game Boy, Wii, Switch y franquicias como Pokémon permiten examinar cómo la filosofía de Nintendo influye en sus productos y en su posición dentro de la industria del videojuego.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Super Nintendo: La empresa japonesa que conquistó el mundo a través del juego (Liderazgo y gestión) se comercializa en tapa blanda y Kindle. Conecta publica la edición impresa en castellano, con 320 páginas y fecha editorial del 14 de enero de 2027.",
+      "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Innovación al estilo Microsoft (Liderazgo y gestión) y Super Nintendo: La empresa japonesa que conquistó el mundo a través del juego (Liderazgo y gestión) estudian la innovación mediante empresas concretas. Dean Carignan y Joann Garbin plantean una guía para aprender de los avances de Microsoft; Keza Macdonald reconstruye la trayectoria de Nintendo mediante entrevistas, videojuegos y decisiones estratégicas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387513719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3facacbdc9ad1037",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0ef6535a4c9b68b1",
+  "origen": "copilot-web"
 }

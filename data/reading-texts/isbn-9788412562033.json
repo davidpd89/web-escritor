@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela de misterio con componente de ciencia ficción, en 396 páginas de José Ramón Villaverde García. No encaja con quien quiere un ensayo, pese a que el título hable de tentaciones.",
+      "texto": "Tres tentaciones dan estructura nominal a la novela de José Ramón Villaverde García en Editorial Amarante. Su clasificación combina misterio y thriller con ciencia ficción en 396 páginas.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
+        "editorial",
         "categorias",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Amarante es en tapa blanda y es el único formato disponible para las 396 páginas de José Ramón Villaverde García. Es un volumen de novela para leer en casa o llevar en una mochila, con cubierta flexible que se dobla más que una tapa dura. Quien lea habitualmente en el móvil no tiene alternativa digital en esta ficha.",
+      "texto": "396 páginas en tapa blanda publica Editorial Amarante para Las tres tentaciones, de José Ramón Villaverde García. La edición en castellano está fechada en 2022.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Disolución (Ciencia Ficción) declara su género en el propio título. Las tres tentaciones, en cambio, anuncia un conflicto numerado en tres y combina misterio con ciencia ficción según su clasificación.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445021941"
       ]
     }
   ],

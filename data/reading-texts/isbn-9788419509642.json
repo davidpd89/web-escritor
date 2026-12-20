@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con cocineros y curiosos de la creación de sabor que quieren un volumen de referencia de Noma. No encaja con quien busque recetarios breves de pescado o pasta o colecciones de recetas de cine. La guía para crear sabor de Noma. (NeoPerson Cook), de René Redzepi, es un libro de cocina extenso.",
+      "texto": "La creación de sabor asociada a Noma es el asunto de La guía para crear sabor de Noma. (NeoPerson Cook), de René Redzepi. El libro pertenece al ámbito culinario y plantea desde su título un enfoque centrado en la elaboración del sabor, dentro de la colección NeoPerson Cook.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,21 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa dura, con 504 páginas de Neo Person en castellano, edición de 2026-10-23. La guía para crear sabor de Noma. (NeoPerson Cook), de René Redzepi, ocupa y pesa como libro de consulta, así que funciona mejor en encimera o estantería que en bolso. La encuadernación rígida resiste manchas y apertura frecuente.",
+      "texto": "Neo Person presenta La guía para crear sabor de Noma. (NeoPerson Cook) en tapa dura, con 504 páginas en castellano. La edición de René Redzepi, fechada el 23 de octubre de 2026, reúne su contenido culinario en un volumen de extensión considerable.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion",
         "idioma",
         "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cosas ricas: Recetas y rituales para compartir con la gente que quieres.(NeoPerson Cook), de Samin Nosrat y Aya Brackett, comparte con La guía para crear sabor de Noma. (NeoPerson Cook) la colección NeoPerson Cook y el interés por la preparación culinaria. Samin Nosrat y Aya Brackett destacan las recetas y los rituales para compartir comida; René Redzepi centra su propuesta en la creación de sabor vinculada a Noma.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419509567"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b57be6406a3d1494",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

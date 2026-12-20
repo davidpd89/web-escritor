@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee newsletters y disfruta de textos breves, directos y sin vocabulario académico. No encaja con quien espere una novela con trama continua o un ensayo con pretensiones intelectuales.",
+      "texto": "Marco Junca parte de correos dominicales enviados a poca gente y del fenómeno de las newsletters. Quien busca relatos sin vocabulario académico ni pretensiones intelectuales tiene 240 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Yo solo quería escribir algunos domingos, de Marco Junca, propone un relato personal sobre el camino que lo llevó a escribir. El origen está en un mensaje matinal de domingo enviado a un grupo reducido de lectores.",
+      "texto": "Marco Junca cuenta cómo ha llegado hasta aquí en lugar del texto que convence de que el libro cambiará una vida. La escritura nace de correos de domingo, sin pretensiones intelectuales.",
       "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 240 páginas aguantan bien la relectura y el regalo. En Kindle se lleva entero en el móvil y se adapta a la lectura por entregas, como los correos que originan el libro.",
+      "texto": "Editorial Espasa publica Yo solo quería escribir algunos domingos en tapa dura sin s/cub. (cartoné), 240 páginas, y en Kindle. La opción impresa es cartoné; la otra es digital.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historias para escuchar en el metro sugiere relatos ligados al trayecto en metro desde su título. Marco Junca parte de un correo de domingo por la mañana y del fenómeno de las newsletters.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409937288"
       ]
     }
   ],

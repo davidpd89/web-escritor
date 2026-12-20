@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Teatro interesados en la colección MínimaTeatro y en la dramaturgia de Itziar Pascual. No encaja con quien busca novela, pues Pared. Magari (Una cuestión moral): 32 (MínimaTeatro) es texto dramático de 136 páginas pensado para escena.",
+      "texto": "Pared. Magari (Una cuestión moral): 32 (MínimaTeatro), de Itziar Pascual, pertenece a la literatura dramática. El título reúne Pared y Magari bajo una referencia explícita a una cuestión moral. Su inclusión en MínimaTeatro permite situarlo dentro de una colección especializada en teatro.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 136 páginas de Punto de Vista Editores fáciles de llevar a ensayo, clase o biblioteca. Ese formato permite subrayar acotaciones y tener el texto a mano durante la lectura colectiva.",
+      "texto": "Pared. Magari (Una cuestión moral): 32 (MínimaTeatro) tiene 136 páginas en tapa blanda. Punto de Vista Editores publica esta obra de Itziar Pascual en castellano, con fecha editorial de 2026-09-30. El ISBN de la edición es 9791387624644.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mosaico de las termas / Dios Nijinsky: 28 (MínimaTeatro) comparte con Pared. Magari (Una cuestión moral): 32 (MínimaTeatro) la pertenencia a MínimaTeatro y una estructura titular que reúne denominaciones diferentes. La obra de Piotr Tomaszuk identifica El mosaico de las termas y Dios Nijinsky, mientras que Itziar Pascual presenta Pared y Magari con una referencia moral. Los títulos ocupan posiciones distintas dentro de la colección.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387624262"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3f0a4d8030f38f8e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

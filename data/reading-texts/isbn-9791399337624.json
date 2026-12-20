@@ -4,41 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Insolación, de Emilia Pardo Bazán, encaja con quien sigue a la autora y disfruta de novelas breves en castellano. No encaja con quien busque manual práctico o ensayo actual, porque es una obra de ficción de 180 páginas.",
+      "texto": "Quien siga el dilema íntimo de una viuda que cuestiona las normas de su entorno encuentra en Insolación una novela breve de Emilia Pardo Bazán. Asís Taboada acepta pasar una jornada en la feria de San Isidro junto a Diego Pacheco. El calor de Madrid y la presión social tensan su deseo de libertad.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Construye el conflicto alrededor de las vacilaciones de una protagonista que examina qué quiere por sí misma. El humor y la agudeza sostienen el choque entre el decoro de su círculo y la experiencia compartida en la calle.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura únicamente en Tapa blanda, la edición de Editorial Balduque S.l. en tapa blanda. Con 180 páginas se lee en dos tardes y cabe en cualquier bolso.",
+      "texto": "Editorial Balduque S.l. publica este título de 180 páginas en Tapa blanda, Tapa dura y Audiolibro, previsto para enero de 2027. Tapa dura y Tapa blanda conservan el mismo recuento de páginas en español, mientras Audiolibro traslada el texto a la escucha.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con La Tribuna (Clásicos), de Emilia Pardo Bazán comparte autora y un foco en mujeres trabajadoras y su voz propia. Con Los pazos de Ulloa: Edición con prólogo y notas, de Emilia Pardo Bazán coincide en autora y en escritura de época con conflictos familiares, pero cambia escenario y elenco.",
+      "texto": "Frente a Memorias de un solterón, de Emilia Pardo Bazán, articulada en torno a las notas de Mauro Pareja, Insolación concentra el pulso en la jornada madrileña de Asís Taboada. Con Los pazos de Ulloa: Edición con prólogo y notas, de Emilia Pardo Bazán, acota el marco a un episodio urbano.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399094633",
+        "isbn-9791399337679",
         "isbn-9788410909021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5c8dab44eee2e6f",
-  "origen": "meta-web"
+  "fuente_hash": "5e73719ee6a255f3",
+  "origen": "gemini-web"
 }

@@ -1,27 +1,41 @@
 {
   "id": "isbn-9791388377143",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a estudiantes y lectores adultos que necesitan adquirir conocimientos específicos sobre anatomía humana. Su atención a la morfología corporal y las extremidades lo distingue de los libros de divulgación general sobre salud y bienestar.",
+      "texto": "Cristina Verástegui Escolano y José Fernández Vivero firman Anatomía humana I: Morfología general y Miembros superior e inferior. Sus 410 páginas y el enfoque en morfología general y miembros lo sitúan en formación en anatomía.",
       "evidencias": [
+        "autores",
         "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite estudiar las 410 páginas sobre papel, realizar anotaciones y señalar contenidos anatómicos para repasarlos. La edición Kindle facilita transportar el manual en un dispositivo compatible y consultarlo durante los desplazamientos.",
+      "texto": "Aula Magna Proyecto Clave Mcgraw Hill ofrece tapa blanda y Kindle para Anatomía humana I: Morfología general y Miembros superior e inferior. La edición impresa suma 410 páginas; el Kindle es la alternativa digital del mismo manual.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Baropodometría clínica: Bases para una biomecánica integrada del control postural comparte el terreno corporal y clínico. Anatomía humana I: Morfología general y Miembros superior e inferior se centra, en cambio, en morfología general y en miembros superior e inferior.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388377167"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16dba49300fd2aca",
-  "origen": "chatgpt-web"
+  "fuente_hash": "766324e9f9368bac",
+  "origen": "meta-web"
 }

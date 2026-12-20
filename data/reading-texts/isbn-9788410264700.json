@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anarcoma.: Obra gráfica completa (El Vibora Comix), de Nazario, encaja con lectores adultos que siguen el cómic y la novela gráfica. Quien busque una novela de texto corrido no encontrará aquí esa forma, porque la obra se presenta como cómic y novela gráfica.",
+      "texto": "Nazario reúne aquí Anarcoma. como obra gráfica completa dentro de El Vibora Comix. Quien busca esa obra reunida en un solo volumen, y no entregas sueltas, tiene en esta edición el conjunto anunciado.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, así que la elección es esa edición de Ediciones la Cúpula. Sus 164 páginas en tapa dura se conservan como obra gráfica completa y se consultan con comodidad.",
+      "texto": "Ediciones la Cúpula edita Anarcoma. en tapa dura, con 164 páginas. No figura tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Balas perdidas. Sunshine & Roses Parte 5: Falsos amigos es una parte numerada de una serie, mientras que Anarcoma. se presenta como obra gráfica completa. Encuentros cercanos, de Anabel Colazo, ofrece otro título gráfico sin esa condición de obra completa de Nazario.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410264731",
+        "isbn-9788416400799"
       ]
     }
   ],

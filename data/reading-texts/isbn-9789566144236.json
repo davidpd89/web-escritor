@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio y thriller en una novela breve de Omar Rayo Kardos, de 126 páginas. Quien prefiera una trama extensa o narrativa sin suspense encontrará una propuesta más corta y concentrada.",
+      "texto": "Omar Rayo Kardos firma El mensaje en una extensión breve de 126 páginas. Esa medida concentra la lectura en un solo título de Imbuk Ediciones, sin continuidad de serie indicada en el nombre.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El mensaje, de Omar Rayo Kardos, viene solo en tapa blanda de Imbuk Ediciones, en castellano y con 126 páginas. Es un volumen breve y ligero para leer en el transporte, terminar en pocas sesiones, llevar en un bolso pequeño o prestar sin que ocupe mucho. La tapa blanda permite marcar páginas y volver a pasajes concretos en papel, aunque se marca antes que una cubierta rígida si se guarda apretado. Como no figura Kindle ni audiolibro entre los formatos disponibles, no encaja para quien solo lee en el móvil o escucha historias en trayectos.",
+      "texto": "Imbuk Ediciones publica El mensaje, de Omar Rayo Kardos, en tapa blanda desde el 2024-07-08. Esa presentación en castellano suma 126 páginas. Kindle y audiolibro quedan fuera de los formatos disponibles, así que la compra se limita a ese ejemplar impreso.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
         "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial",
+        "fecha_publicacion",
+        "idioma",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caso: El novato: Serie del inspector Paco López pone a un inspector en el propio título, mientras El mensaje no nombra protagonista ni serie. Bilbao. Fiebre y veneno (Novela) también sitúa su referencia en Bilbao, frente al título genérico de Omar Rayo Kardos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387673406",
+        "isbn-9791399322002"
       ]
     }
   ],

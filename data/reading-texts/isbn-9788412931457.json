@@ -4,20 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Brenda Peynado firma esta propuesta de ciencia ficción que la editorial enmarca también en ensayo, narrativa contemporánea y relatos. Quien busque una novela extensa de un solo género tradicional encontrará un planteamiento híbrido de 258 páginas.",
+      "texto": "Ciencia ficción es la etiqueta principal de Agente del tiempo, novela de 258 páginas escrita por Brenda Peynado y editada por Crononauta. La fecha de publicación 2026-10-08 marca un lanzamiento reciente dentro del catálogo en castellano.",
       "evidencias": [
-        "autores",
         "categorias",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entre tapa blanda y Kindle, sus 258 páginas en papel resultan manejables para llevar en el bolso o regalar. En digital se consulta en el móvil o en lector electrónico sin cargar peso.",
+      "texto": "Crononauta ofrece Agente del tiempo en tapa blanda y en Kindle, ambos ligados a las 258 páginas de la edición en castellano. La tapa blanda corresponde al ISBN 9788412931457 y Kindle aporta la vía electrónica sin edición en tapa dura.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cerca de La imitación de éxitos ya conocidos, de Malka Older, la obra de Brenda Peynado mantiene el foco especulativo de la ciencia ficción con un recorrido de 258 páginas. Respecto a Binti: Fuego sagrado, de Nnedi Okorafor, se diferencia por no figurar como continuación de serie en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788412571738",
+        "isbn-9788412661743"
       ]
     }
   ],

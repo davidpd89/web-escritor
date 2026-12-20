@@ -1,31 +1,43 @@
 {
   "id": "isbn-9791370633332",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corona por corona: 01 (Religión y Espiritualidad) se dirige a lectores adultos interesados en publicaciones religiosas y espirituales. María Gabriela López Silveira firma un libro de 90 páginas en castellano. Por su clasificación temática, no responde a la búsqueda de una novela de aventuras o de una lectura centrada en la ficción.",
+      "texto": "Corona por corona: 01 (Religión y Espiritualidad) reúne en 90 páginas la propuesta de María Gabriela López Silveira dentro de religión y espiritualidad. El título lo identifica como el n.º 01, dato útil si se busca empezar por esa entrega.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Corona por corona: 01 (Religión y Espiritualidad) se presenta en tapa blanda, con 90 páginas. La edición de Letrame S.l. ofrece una lectura en papel de extensión reducida, manejable para llevar en un bolso o consultar en distintos momentos. También permite conservar el ejemplar físicamente.",
+      "texto": "Letrame S.l. publica Corona por corona: 01 (Religión y Espiritualidad) en tapa blanda, con 90 páginas en castellano. No consta otra encuadernación en los formatos disponibles para esta edición de María Gabriela López Silveira.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respirar Salmos: Invitaciones para orar en tiempo de Cuaresma y Pascua (Materiales litúrgicos pastorales) comparte el terreno religioso, pero centra su título en orar con Salmos en Cuaresma y Pascua. Corona por corona: 01 (Religión y Espiritualidad), de María Gabriela López Silveira, se presenta como entrega 01 sin esa referencia litúrgica concreta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428575065"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c5639d8308a655e",
-  "origen": "copilot-web"
+  "fuente_hash": "55ad7e38665dc65e",
+  "origen": "meta-web"
 }

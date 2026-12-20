@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El campo se despierta se dirige a lectores de narrativa contemporánea interesados en obras breves relacionadas con el ámbito rural. Sus 80 páginas plantean una lectura de extensión reducida, distinta de una novela larga o de un manual práctico de actividades al aire libre.",
+      "texto": "El campo se despierta, de Víctor David López Díez, ocupa 80 páginas. Su brevedad y el título rural lo sitúan como una lectura narrativa corta vinculada al campo, distinta de una novela extensa de ambientación urbana.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El campo se despierta está disponible en tapa blanda, con 80 páginas y edición de Ore. Su extensión permite llevarlo en el bolso o la mochila y leerlo en varias sesiones cortas, sin el volumen físico de una novela extensa.",
+      "texto": "80 páginas definen El campo se despierta, de Víctor David López Díez, publicado por Ore en tapa blanda y en castellano el 2026-11-30. Es una edición breve en papel, acorde con una lectura narrativa corta y no con una novela de varios cientos de páginas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónicas del gato viajero (Narrativa) pone el foco en un gato viajero, mientras El campo se despierta anuncia desde el título un entorno campestre. La comparación sirve por la escala breve y narrativa, con protagonistas y escenarios diferentes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788426430601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2c5bd57c94b4d57a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

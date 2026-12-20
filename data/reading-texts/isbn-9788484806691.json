@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la pintura europea y su estudio desde una perspectiva histórica. Por su temática, encaja menos con quienes buscan aprender técnicas pictóricas mediante ejercicios prácticos.",
+      "texto": "Pintura europea es el eje de Las escalas de la pintura europea, firmado por Alexander Nagel. La ficha lo sitúa en ensayo, arte y diseño e historia, con interés para lectores habituados a la reflexión crítica sobre el medio pictórico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 200 páginas en castellano. Su encuadernación facilita el transporte y permite alternar la lectura continuada con las consultas puntuales sobre pintura.",
+      "texto": "Volumen de 200 páginas en tapa blanda y castellano, Las escalas de la pintura europea aparece editado por Museo del Prado con fecha 2026-10-21. El catálogo asocia este ejemplar al ISBN 9788484806691 y a las áreas de Ensayo y Arte y diseño. Queda fuera de la ficha cualquier alternativa en tapa dura, audiolibro o lectura electrónica.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
+        "formato_edicion",
         "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
         "idioma",
-        "titulo"
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rondas Del Prado (Cátedra Museo del Prado), de Antonio Muñoz Molina comparte el sello de Museo del Prado y la mirada sobre el patrimonio pictórico, aunque se apoya en la crónica y la escritura de Muñoz Molina. En contraste, 1966. El año del nacimiento del rock / 1966. The Year Rock Was Born, de Alberto Blanco desplaza el interés hacia la historia de la música popular y el formato bilingüe.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419008060",
+        "isbn-9786073842242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5ddb37e4e63ebd73",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

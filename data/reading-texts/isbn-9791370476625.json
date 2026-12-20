@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bizkaia (1526-2026). Foru-Testuak Euskaraz, de Andrés M. Urrutia Badiola, encaja con quien estudia o consulta textos forales de Bizkaia y su encuadre en Historia y Derecho. No encaja con quien busca novela o una introducción divulgativa breve.",
+      "texto": "Textos forales en euskera vinculados a cinco siglos de trayectoria jurídica e institucional dan forma a Bizkaia (1526-2026). Foru-Testuak Euskaraz, de Andrés M. Urrutia Badiola. Conviene a juristas, historiadores y estudiosos del derecho foral dispuestos a afrontar 616 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 616 páginas según la edición de Editorial Dykinson. Ese formato aligera el volumen para consulta y transporte, aunque acumula peso en mochila.",
+      "texto": "Seiscientas dieciséis páginas reúne la edición en tapa blanda de Editorial Dykinson, S.l., único formato indicado para este ISBN. El sello figura como Tapa blanda · Editorial Dykinson, S.l. en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se enlaza documentalmente con Fuero Nuevo de Vizcaya (1526), de Academia Vasca de Derecho, aunque Bizkaia (1526-2026). Foru-Testuak Euskaraz abarca el arco cronológico hasta 2026. Respecto a Extranjeros y derecho de extranjería en tiempos de las Comunidades de Castilla, de Amparo Rubio Martínez, István Szászdi León-Borja, cambia el ámbito territorial y el eje normativo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370474584",
+        "isbn-9788400115357"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9cd0d147d9c26ca3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio y narrativa contemporánea que buscan una novela de 384 páginas de Javier Melero. No es la opción para quien prefiera romance, fantasía o una lectura infantil o juvenil.",
+      "texto": "Crímenes decentes (Andanzas), de Javier Melero, combina misterio y narrativa contemporánea dentro de Andanzas. El adjetivo decentes aplicado a crímenes crea la tensión central del título. Tusquets Editores lo publica en castellano con 384 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "sinopsis_editorial",
-        "categorias"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Crímenes decentes (Andanzas) se lee en papel con sus 384 páginas en un volumen manejable para casa o transporte. En Kindle, el mismo título se lleva en el móvil o en un lector electrónico sin cargar el ejemplar impreso.",
+      "texto": "384 páginas en tapa blanda forman la edición de Tusquets Editores de Crímenes decentes (Andanzas). Kindle consta también para Javier Melero en castellano, con fecha del 8 de abril de 2026. Audiolibro y tapa dura no aparecen registrados.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cielo rojo sobre Glasgow (Serie Joseph Gunner 1) (Andanzas), de Alan Parks, se identifica como Serie Joseph Gunner 1 y sitúa Glasgow en el título. Crímenes decentes (Andanzas), de Javier Melero, no se presenta como inicio de serie.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411077958"
       ]
     }
   ],

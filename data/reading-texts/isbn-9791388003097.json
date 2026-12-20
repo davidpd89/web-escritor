@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic y novela gráfica interesados también en historia y en biografías y memorias. Con 88 páginas, no es la opción para quien busque una novela larga solo en texto.",
+      "texto": "Los 36 de la Madeleine, de Rafael Jiménez Sánchez y Alex Lozano Zamorano, se presenta como un cómic relacionado con la historia y las biografías. Su título identifica a un grupo de 36 y menciona la Madeleine, mientras su clasificación editorial lo vincula con el tratamiento gráfico de asuntos históricos.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los 36 de la Madeleine, de Rafael Jiménez Sánchez y Alex Lozano Zamorano, se ofrece en tapa dura de Cartem Cómics, en castellano y con 88 páginas. Al ser un cómic breve, la cubierta rígida ayuda a proteger el ejemplar al guardarlo en una estantería, transportarlo o releerlo. También es el formato a tener en cuenta si se compra para regalar a un lector interesado en historia.",
+      "texto": "Los 36 de la Madeleine cuenta con 88 páginas en tapa dura. Cartem Cómics publica esta edición en castellano, firmada por Rafael Jiménez Sánchez y Alex Lozano Zamorano, con fecha del 19 de marzo de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "idioma",
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Freddie Mercury: Una biografía (Random Cómics), de Alfonso Casas, comparte con Los 36 de la Madeleine el tratamiento gráfico de asuntos vinculados a personas reales. La primera obra anuncia una biografía individual de Freddie Mercury, mientras el título de Rafael Jiménez Sánchez y Alex Lozano Zamorano identifica a un grupo de 36 relacionado con la Madeleine.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417247188"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "de6c6d123faf1ef1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

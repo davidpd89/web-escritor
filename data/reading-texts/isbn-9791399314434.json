@@ -1,29 +1,48 @@
 {
   "id": "isbn-9791399314434",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orienta su lectura a personas interesadas en la escritura audiovisual y en el formato de guion cinematográfico firmado por Gerard Oms. No encaja con quien busca una novela convencional ni con lectores infantiles. Su brevedad lo hace manejable para una consulta puntual o un estudio de escena.",
+      "texto": "Molt Lluny: Guion cinematográfico: 24 (Espiral / Setenta Teclas), obra de Gerard Oms, presenta el texto de un guion cinematográfico dentro de la serie Espiral / Setenta Teclas. Cuenta con 112 páginas editadas por Ediciones Ocho y Medio en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 112 páginas publicadas por Ediciones Ocho y Medio en castellano. La encuadernación flexible facilita llevarlo en mochila para anotar escenas o repasarlo en clase. No se contemplan ediciones en tapa dura, Kindle ni audiolibro.",
+      "texto": "Ediciones Ocho y Medio SL edita Molt Lluny: Guion cinematográfico: 24 (Espiral / Setenta Teclas) en tapa blanda, formato único disponible para este guion de Gerard Oms, con 112 páginas en castellano. La ficha lo describe como Tapa blanda · Ediciones Ocho y Medio SL bajo el ISBN 9791399314434. La fecha de publicación editorial está fijada para el 2026-12-31.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En comparación con Casa en Flames: Guión cinematográfico: 80 (Espiral / Setenta Teclas), de Eduard Sola: Casa en Flames: Guión cinematográfico: 80 (Espiral / Setenta Teclas), de Eduard Sola., Molt Lluny: Guion cinematográfico: 24 (Espiral / Setenta Teclas) corresponde a otro número de la misma línea de guiones. También figura Tesis: Guión cinematográfico de la película, de Alejandro Amenábar, Mateo Gil: Tesis: Guión cinematográfico de la película, de Alejandro Amenábar, Mateo Gil., con un origen cinematográfico distinto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399200768",
+        "isbn-9791399200751"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e21e3dd5b62a254a",
+  "fuente_hash": "cf9220002cbabf38",
   "origen": "gemini-web"
 }

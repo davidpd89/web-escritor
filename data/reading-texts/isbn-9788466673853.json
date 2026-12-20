@@ -4,35 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las preguntas sobre la conciencia humana y los límites del conocimiento acerca de la muerte. Su planteamiento investigador y reflexivo responde a intereses distintos de los de quien busca una novela de ficción sobrenatural.",
+      "texto": "Interesados en conciencia, vida y muerte tienen en Mado Martínez una investigación de 256 páginas. Ediciones B la sitúa entre ensayo, religión y espiritualidad y psicología. El subtítulo anuncia un desafío a lo que sabemos de ambas cuestiones.",
       "evidencias": [
+        "autores",
         "titulo",
+        "numero_paginas",
+        "editorial",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la naturaleza de la conciencia y las preguntas que suscita el final de la existencia humana. Mado Martínez plantea estas cuestiones desde una perspectiva investigadora situada en el ámbito de la psicología, el ensayo y la espiritualidad.",
+      "texto": "Conciencia y más allá pregunta qué ocurre con la vida y la muerte desde una investigación firmada por Mado Martínez. El enfoque cruza ensayo y espiritualidad, según las materias de Ediciones B. No se presenta como manual clínico ni como novela.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne en 256 páginas una investigación centrada en la conciencia y la muerte. El formato impreso permite señalar argumentos, escribir observaciones en los márgenes y recuperar pasajes concretos durante una segunda lectura.",
+      "texto": "256 páginas en tapa blanda forman Conciencia y más allá en Ediciones B. El ISBN 9788466673853 identifica la edición en castellano de Mado Martínez. Su fecha editorial es 2026-09-03.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "isbn13",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "España macabra: La cultura de la muerte entre el Medievo y la Modernidad (OTROS TITULOS) también pone la muerte en el centro. Mado Martínez la aborda desde la conciencia y desde una investigación sobre vida y muerte.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399078879"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4badb40dad910ce7",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

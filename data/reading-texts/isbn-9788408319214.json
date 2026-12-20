@@ -1,30 +1,42 @@
 {
   "id": "isbn-9788408319214",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dublín de cerca 2027-2028 (Guías De cerca Lonely Planet), de Fionn Davenport, encaja con quien prepara una escapada a Dublín y quiere una guía en castellano. No encaja con quien busca novela o con quien no planea viajar a la ciudad.",
+      "texto": "Fionn Davenport firma Dublín de cerca 2027-2028 (Guías De cerca Lonely Planet), una guía centrada en Dublín. La colección Guías De cerca Lonely Planet y las fechas 2027-2028 del título marcan su uso para preparar esa ciudad.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en Tapa blanda. Con 168 páginas, la tapa blanda de Geoplaneta se lleva en mochila y se consulta en calle, a diferencia de un formato digital.",
+      "texto": "Dublín de cerca 2027-2028 (Guías De cerca Lonely Planet), de Fionn Davenport, tiene 168 páginas en tapa blanda de Geoplaneta. Es la guía en castellano de la colección Guías De cerca Lonely Planet, sin edición Kindle entre las opciones.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Berlín de cerca 7 (Guías De cerca Lonely Planet), de Andrea Schulte-Peevers, comparte colección y formato de guía urbana. La diferencia es la ciudad: Berlín frente a Dublín, y la autoría de Fionn Davenport en la guía de Dublín.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408269908"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ed0b014dad3c08f",
+  "fuente_hash": "64c02d6ba3348aec",
   "origen": "meta-web"
 }

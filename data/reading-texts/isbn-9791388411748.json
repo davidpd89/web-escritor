@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿A dónde carajo vamos? encaja con lectores interesados en el ensayo sobre política y actualidad. Sus 150 páginas ofrecen una extensión moderada para quienes buscan dedicar tiempo a la reflexión sobre asuntos públicos, frente a quienes prefieren historias de ficción.",
+      "texto": "Carlos Decker-Molina plantea ¿A dónde carajo vamos? como ensayo publicado por Editorial Adarve. La pregunta del título, con ese carajo incluido, marca el tono directo con el que se presenta el libro antes de abrir sus 150 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Adarve publica ¿A dónde carajo vamos? en tapa blanda y con 150 páginas. El formato permite transportar el ejemplar con facilidad, marcar pasajes y recuperar fragmentos durante posteriores sesiones de lectura.",
+      "texto": "Editorial Adarve imprime ¿A dónde carajo vamos? en un volumen de 150 páginas con cubierta blanda. Al no constar edición digital ni audio, el ensayo de Carlos Decker-Molina se lee en ese único ejemplar en castellano.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Decidimos: Cómo la ciudadanía guatemalteca defendió su elección concreta su asunto en la ciudadanía guatemalteca y su elección. ¿A dónde carajo vamos? deja su pregunta sin ese lugar ni esa elección en el título de Carlos Decker-Molina.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9798951861078"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cfd2f22b85d542e4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

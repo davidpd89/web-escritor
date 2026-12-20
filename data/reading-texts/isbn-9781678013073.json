@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en biografías y memorias, poder y política una historia personal vinculada al ocaso de una época; Isabel o Malva: Una Historia Personal o El Ocaso de una Época de María Luz Crevoisier se mueve en ese cruce en 274 páginas. No encaja con quien espere un ensayo actual sobre liderazgo o economía.",
+      "texto": "Isabel o Malva: Una Historia Personal o El Ocaso de una Época, de María Luz Crevoisier, une una historia personal con el ocaso de una época. Lulu.com la incluye entre biografías y memorias y poder y política.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda; las 274 páginas en tapa blanda de Lulu.com facilitan la lectura seguida y el transporte. Al ser una edición en tapa blanda, resulta manejable para anotaciones al margen.",
+      "texto": "274 páginas en tapa blanda forman la edición de Lulu.com de Isabel o Malva: Una Historia Personal o El Ocaso de una Época. María Luz Crevoisier se publica en castellano con fecha de 2022-02-24. El ISBN 9781678013073 corresponde a ese formato, sin Kindle ni audiolibro recogidos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Demasiado lejos (Hispánica), de Eduardo Sacheri, comparte el terreno narrativo en Hispánica, mientras María Luz Crevoisier anuncia Una Historia Personal o El Ocaso de una Época. Días de paredón y pan negro: Crónicas de sajará, de José Alemany Puig, se presenta como Crónicas de sajará, no como historia personal de Isabel o Malva.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420439792",
+        "isbn-9781471628092"
       ]
     }
   ],

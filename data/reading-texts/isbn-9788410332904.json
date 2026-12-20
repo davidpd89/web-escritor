@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles de fantasía en cómic, con una extensión corta de 64 páginas. El título lo identifica como el n.º 1, así que no es el punto de entrada para quien quiera una historia única y cerrada en un solo tomo largo.",
+      "texto": "Txikiberri acoge este cómic infantil de Lorenzo Montatore, identificado en el título como Los morfis 1. El huevo cósmico (Txikiberri). Quien empiece la serie debe hacerlo por este volumen numerado.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en una edición de 64 páginas para leer en papel. Es ligero para manos infantiles y para llevarlo de un sitio a otro, sin alternativa en Kindle o audiolibro.",
+      "texto": "64 páginas en tapa blanda forman Los morfis 1. El huevo cósmico (Txikiberri), de Lorenzo Montatore, en Astiberri Ediciones. Publicado el 12 de marzo de 2026 en castellano dentro de Txikiberri, no tiene alternativa en tapa dura ni en digital entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pin, Pan y Pun (Txikiberri) comparte colección con Los morfis 1. El huevo cósmico (Txikiberri), aunque cambia la autoría de AtOLOnia AtOLOnia a Lorenzo Montatore. La comparación sirve para seguir dentro de Txikiberri sin continuar la misma serie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410332911"
       ]
     }
   ],

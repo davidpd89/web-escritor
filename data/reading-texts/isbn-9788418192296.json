@@ -1,27 +1,47 @@
 {
   "id": "isbn-9788418192296",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Gaudí en la Catedral de Palma de David Barro López, Fernando Gómez de la Cuesta y lee arte y diseño sobre arquitectura concreta. No encaja con quien quiere narrativa de ficción o manual técnico general.",
+      "texto": "Gaudí en la Catedral de Palma centra su atención en la intervención arquitectónica vinculada a ese templo mallorquín. David Barro López y Fernando Gómez de la Cuesta firman este estudio breve de arte y diseño en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 120 páginas. Esa extensión breve permite consulta visual rápida y llevarlo en visita a la catedral.",
+      "texto": "Con 120 páginas y encuadernación en tapa blanda, Gaudí en la Catedral de Palma es la única opción impresa registrada para este estudio de David Barro López y Fernando Gómez de la Cuesta. Ajuntament de Palma publica la edición en castellano el 2026-11-02 bajo la referencia Tapa blanda · Ajuntament de Palma e ISBN 9788418192296.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Antoni Gaudí, vida y obra (Biografía), de Armand Puig, que abarca el recorrido vital del arquitecto, este título acota el enfoque a la Catedral de Palma. Respecto a ALDO ROSSI Y EL GRUPO 2C: Redes internacionales de la revista 2c Construcción (ARQUITECTURA), de Marísa García Vergara, David Mesa Cedillo, Antonio Pizza, se ciñe a un monumento concreto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387634728",
+        "isbn-9791387833732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c33f36f5950e641",
-  "origen": "meta-web"
+  "fuente_hash": "08e268fd16b553eb",
+  "origen": "gemini-web"
 }

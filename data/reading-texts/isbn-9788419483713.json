@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con adultos interesados en panadería y repostería tradicional y en cocina de autor. Forn Sant Francesc. Panadería y repostería tradicional (2) (Cocina de autor), de Joan Seguí Felipe, tiene 184 páginas y no encaja con quien busca recetas rápidas de diario sin horno.",
+      "texto": "Joan Seguí Felipe dedica 184 páginas a la panadería y la repostería tradicional de Forn Sant Francesc. Es el número 2 de Cocina de autor. Pan y repostería comparten volumen, no un solo tipo de receta dulce.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Forn Sant Francesc. Panadería y repostería tradicional (2) (Cocina de autor), de Joan Seguí Felipe, consta únicamente en tapa blanda. Sus 184 páginas se consultan en la cocina abriendo el libro por la receta elegida, aunque la cubierta flexible exige alejarlo de harina, agua y calor. No consta Kindle para seguir las recetas desde una tableta o el móvil.",
+      "texto": "Col&col Ediciones fechó el 2025-09-03 la salida en tapa blanda y castellano. Son 184 páginas con ISBN 9788419483713 dentro de Cocina de autor. No figuran Kindle, audiolibro ni tapa dura.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "isbn13",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bizcochos: Las joyas de Aliter Dulcia (Cocina de autor), de Isabel Pérez Sardiña, comparte colección con Forn Sant Francesc. Joan Seguí Felipe abarca panadería y repostería tradicional, no solo bizcochos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419483720"
       ]
     }
   ],

@@ -1,28 +1,46 @@
 {
   "id": "isbn-9788498756272",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien gestiona una empresa familiar y busca ordenar la relación entre familia y negocio. No encaja con quien busca un manual fiscal o una lectura de ficción, porque el foco está en transformar y hacer crecer esa empresa.",
+      "texto": "Inmaculada González Armero se dirige en el título a quien vive una empresa familiar y reconoce ese enredo entre familia y empresa. El recorrido anunciado va del enredo a la evolución, para ordenar, transformar y crecer. Sus 248 páginas sitúan la propuesta en una extensión media, no en un manual breve.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Del enredo a la evolución describe el recorrido que propone Érase una vez la empresa familiar. El corazón de la familia y la empresa es el lugar desde el que se plantea ese cambio.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 248 páginas de Inmaculada González Armero se pueden subrayar, prestar a un socio o dejar sobre la mesa de una reunión familiar. En Kindle cabe en el móvil para repasar antes de hablar de ordenar la empresa o de su evolución, sin llevar el ejemplar encima. Para regalar a alguien de la familia empresaria, el papel se entrega y se comenta mejor.",
+      "texto": "Gestión 2000 lo publica en tapa blanda con 248 páginas y también en Kindle. No consta tapa dura entre los formatos disponibles.",
       "evidencias": [
-        "autores",
-        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dirección estratégica. 24 casos prácticos reales de actualidad (Biblioteca de Gestión) aborda la empresa desde casos de dirección estratégica. Érase una vez la empresa familiar se centra en cambio en el vínculo entre familia y empresa.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433031921"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6027ef5e8eaae7ce",
+  "fuente_hash": "a6fb27d567ffa7a8",
   "origen": "meta-web"
 }

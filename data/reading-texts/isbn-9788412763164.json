@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños atraídos por dinosaurios y alienígenas en una aventura de fantasía breve, firmada por Andrea Castellani. Sus 48 páginas y la referencia a Ilustres ilustrados en el título apuntan a una lectura con peso visual, para compartir o releer. Quien busque una novela infantil larga por capítulos encontrará aquí un formato mucho más corto.",
+      "texto": "Dinosaurios y alienígenas se enfrentan ya desde el título de Andrea Castellani, una combinación pensada para público infantil. Ilustres ilustrados acoge esta propuesta de aventuras y fantasía en 48 páginas, extensión corta frente a una novela infantil por capítulos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Gribaudo Kids, en la edición en castellano publicada el 2024-03-13, protege mejor las 48 páginas de Dinosaurios contra alienígenas (Ilustres ilustrados), de Andrea Castellani, un libro infantil de fantasía y aventuras pensado para abrirse, hojearse y releerse en casa. En Kindle se lleva en pantalla para leer fuera, en un viaje o en una sala de espera, y permite cargar también otros cuentos sin ocupar espacio en la mochila. Para regalo y uso repetido en casa pesa más la tapa dura; para llevar varios títulos a la vez, la pantalla.",
+      "texto": "Gribaudo Kids lo edita en tapa dura y también en Kindle, sin audiolibro entre los formatos disponibles. La edición impresa de Dinosaurios contra alienígenas (Ilustres ilustrados) tiene 48 páginas en castellano y data del 2024-03-13.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La increíble historia de la pera gigante (Ilustres ilustrados) comparte colección con Dinosaurios contra alienígenas (Ilustres ilustrados). Jakob Martin Strid centra su historia en una pera gigante; Andrea Castellani enfrenta dinosaurios con alienígenas.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "categorias",
-        "idioma",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399073096"
       ]
     }
   ],

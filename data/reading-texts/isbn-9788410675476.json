@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La nanocelulosa es el asunto específico que trata La nanocelulosa: 175 (¿QUÉ SABEMOS DE?), de Jose Miguel González Domínguez. Su clasificación como divulgación científica la orienta hacia lectores interesados en conocer este material desde una perspectiva científica. Quien busque una obra de ficción o una guía de actividades prácticas encontrará un enfoque diferente.",
+      "texto": "Jose Miguel González Domínguez explica la nanocelulosa en La nanocelulosa: 175 (¿QUÉ SABEMOS DE?). El título lo identifica como el n.º 175 de ¿QUÉ SABEMOS DE?, una colección de divulgación por temas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 104 páginas, La nanocelulosa: 175 (¿QUÉ SABEMOS DE?) se presenta en tapa blanda, publicada por Los Libros de la Catarata. Su extensión permite abordar el tema en un volumen físico relativamente breve. El ejemplar en castellano puede utilizarse para consultar y volver a localizar conceptos durante la lectura.",
+      "texto": "Kindle y tapa blanda son las opciones para La nanocelulosa: 175 (¿QUÉ SABEMOS DE?), de Jose Miguel González Domínguez. Los Libros de la Catarata publica la edición impresa en castellano con 104 páginas y fecha editorial de 2026-02-17. El título lo identifica como el n.º 175 de ¿QUÉ SABEMOS DE?.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Epigenética: Anotaciones en el libro del genoma: 182 (¿QUÉ SABEMOS DE?) comparte colección, pero trata el genoma frente a la nanocelulosa de Jose Miguel González Domínguez. Las levaduras en los alimentos: Desde la fermentación a la revolución biotecnológica: 181 (Qué sabemos de) también es científica, aunque su objeto son las levaduras alimentarias.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410677111",
+        "isbn-9788410677401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d0a84e5c635ac6d",
-  "origen": "copilot-web"
+  "fuente_hash": "f45bf1fcd82b50a6",
+  "origen": "meta-web"
 }

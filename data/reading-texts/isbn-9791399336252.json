@@ -1,39 +1,45 @@
 {
   "id": "isbn-9791399336252",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida al profesorado que imparte formación sobre la atención en restaurantes y las operaciones posteriores al servicio. Su orientación docente la diferencia de los libros destinados al público general interesado en gastronomía o preparación de alimentos.",
+      "texto": "Docentes que imparten la UF0059 encuentran aquí la guía de Manuel Liberal García sobre servicio básico de alimentos y bebidas. El foco está en las tareas de postservicio en el restaurante, no en el trabajo de bar.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 103 páginas en tapa blanda permiten disponer de una guía impresa para preparar la enseñanza del servicio de restauración. El profesorado puede utilizar el ejemplar para señalar los apartados que quiera trabajar durante las clases y añadir anotaciones sobre las tareas posteriores al servicio.",
+      "texto": "Manuel Liberal García aparece en Liberial con cubierta blanda y 103 páginas para la guía docente de la UF0059. El ISBN 9791399336252 identifica esa edición en castellano, fechada el 2027-01-01. No hay una segunda encuadernación entre las opciones recogidas.",
       "evidencias": [
-        "numero_paginas",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "titulo",
+        "isbn13",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guía del docente UF0058. Uso de la dotación básica del restaurante y asistencia en el preservicio comparte autor y orientación pedagógica con esta obra. Aquella se ocupa del equipamiento y de la preparación previa, mientras que este volumen aborda la atención durante el servicio y las operaciones posteriores.",
+      "texto": "UF0059. Servicio básico de alimentos y bebidas y tareas de postservicio en el restaurante comparte unidad y tema con esta guía, pero sin el rótulo de guía del docente. Guía del docente UF0060. Aprovisionamiento y almacenaje de alimentos y bebidas en el bar mantiene el destinatario docente y cambia el escenario al bar.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399336238"
+        "isbn-9791399336245",
+        "isbn-9791399336276",
+        "isbn-9791399336269"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f954e40c95edf051",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bf71ef087404a884",
+  "origen": "meta-web"
 }

@@ -4,22 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca autoayuda breve en castellano de Gloria Quezada: Mi mundo raro tiene 126 páginas y es edición de Palibrio de 8 de julio de 2021. Sirve para leer por ratos sin comprometerse con una novela larga. No encaja con quien espera ficción extensa, lectura infantil o un manual paso a paso.",
+      "texto": "Gloria Quezada firma Mi mundo raro, clasificado en relatos por Palibrio. Son 126 páginas en castellano, una extensión breve para leer por piezas. El mundo raro del título da el tono nominal de la colección.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
         "titulo",
-        "numero_paginas",
+        "categorias",
         "editorial",
-        "fecha_publicacion"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee en papel y se presta con facilidad. En Kindle, sus 126 páginas se llevan en el móvil o en un lector para ratos cortos.",
+      "texto": "Mi mundo raro, de Gloria Quezada, se publica en tapa blanda y en Kindle con Palibrio. El tomo impreso suma 126 páginas en castellano y data del 2021-07-08. Al ser un volumen breve de relatos, la alternativa es entre ese impreso corto y la edición digital.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Recuerdos Del Alma: Poemas, Cuentos Cortos Del Alma, Del Corazón Y Buen Humor combina poemas y cuentos cortos frente a los relatos de Gloria Quezada. Arpegios de mar y fuego, de Susana Gómez Lages, cambia el mundo raro por mar y fuego.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781506537863",
+        "isbn-9781291489927"
       ]
     }
   ],

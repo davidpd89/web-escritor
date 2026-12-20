@@ -1,44 +1,45 @@
 {
   "id": "isbn-9782315026388",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guerras secretas en Ucrania, de Jacques Baud, encaja con quien busca un libro de poder y política sobre el conflicto en Ucrania. Quien prefiera una novela o una lectura alejada de la política internacional encontrará aquí otro tipo de libro.",
+      "texto": "Ucrania y las guerras secretas centran Guerras secretas en Ucrania, de Jacques Baud, dentro de poder y política. Max Milo Editions lo fecha el 2025-06-03 y lo presenta en castellano con 354 páginas. El adjetivo secretas distingue su ángulo sobre Ucrania en el propio título.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Guerras secretas en Ucrania, de Jacques Baud, ofrece sus 354 páginas en un ejemplar manejable para una lectura con calma. En Kindle, ese mismo texto se lleva entero en el móvil y permite retomar la lectura en trayectos.",
+      "texto": "Max Milo Editions ofrece Guerras secretas en Ucrania en tapa blanda y en Kindle. La edición en papel suma 354 páginas.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Operación Z, de Jacques Baud, comparte autor y el interés por el conflicto en Ucrania, con otro enfoque y otra extensión. El arte de la guerra rusa: Cómo Occidente llevó a Ucrania al fracaso, de Jacques Baud, mantiene la misma autoría y el mismo terreno, con otra pregunta central.",
+      "texto": "Paz en Ucrania, de Jacques Baud, comparte Ucrania en el título con Guerras secretas en Ucrania. Paz frente a guerras secretas marca la oposición de planteamiento entre ambos títulos del mismo autor.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9782315023097",
-        "isbn-9782315013135"
+        "isbn-9782315028528"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f38e1f27201a071f",
+  "fuente_hash": "d71181e26a707566",
   "origen": "meta-web"
 }

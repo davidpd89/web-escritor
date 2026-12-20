@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en un libro de 216 páginas de Jessica Gómez. No encaja con quien busque historia, ensayo o una obra infantil, porque Locas furiosas y desmemoriadas: 63 se clasifica como narrativa contemporánea.",
+      "texto": "Locas furiosas y desmemoriadas: 63, de Jessica Gómez, pertenece a la narrativa contemporánea. El título reúne referencias a la furia y la pérdida de memoria, elementos que definen su presentación temática sin identificar una época histórica ni un escenario concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Locas furiosas y desmemoriadas: 63, de Jessica Gómez, solo está en tapa blanda, en la edición de Pez de Plata de 216 páginas. Con esa extensión, el ejemplar en papel resulta ligero para leerlo seguido, llevarlo en el bolso o prestarlo sin que ocupe como una novela larga. No hay opción en pantalla para quien prefiera leer en el móvil.",
+      "texto": "Locas furiosas y desmemoriadas: 63 se publica en tapa blanda, con 216 páginas en castellano. Pez de Plata edita este volumen de Jessica Gómez, identificado con el ISBN 9791399282122; el título incorpora la numeración 63.",
       "evidencias": [
         "titulo",
-        "autores",
         "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
         "editorial",
-        "numero_paginas"
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ana no (NARRATIVA) comparte con Locas furiosas y desmemoriadas: 63 su ubicación en la narrativa contemporánea y el uso de referencias personales en el título. Agustín Gómez Arcos identifica expresamente a Ana y una negación, mientras Jessica Gómez presenta una denominación plural asociada a la furia y la desmemoria.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788494035357"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8b933cc0b159a78d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

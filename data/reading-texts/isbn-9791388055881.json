@@ -4,26 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de Novela histórica en Cómic y novela gráfica que siguen series largas, Rakugo: Historias de vida y muerte, vol. 5 de Haruko Kumota continúa la historia. El título lo identifica como el n.º 5; no es punto de entrada si no se conocen los volúmenes previos.",
+      "texto": "Historias de vida y muerte dan subtítulo a Rakugo: Historias de vida y muerte, vol. 5, y el título lo identifica como el vol. 5. Haruko Kumota firma este cómic de Milky Way Ediciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "formato_edicion"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rakugo: Historias de vida y muerte, vol. 5 de Haruko Kumota está en Tapa blanda con 376 páginas, el más extenso de este lote de Milky Way Ediciones. Ese grosor se nota en estantería y da margen para lectura por entregas. La edición es en castellano y salió el 2026-08-27.",
+      "texto": "376 páginas suma el tomo de Milky Way Ediciones en tapa blanda. Es el formato disponible para este vol. 5 de Haruko Kumota.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La boda de las luciérnagas, vol.11 también es un volumen numerado, aunque su título anuncia una boda. Los misterios de la residencia kaika vol. 4 cambia las historias de vida y muerte por misterios en una residencia.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "formato_edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388495182",
+        "isbn-9791388495106"
       ]
     }
   ],

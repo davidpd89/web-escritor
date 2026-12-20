@@ -1,30 +1,47 @@
 {
   "id": "isbn-9791370273910",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien forma parte de servicios de limpieza y quiere un módulo específico sobre superficies acristaladas; no encaja con quien busca novela, poesía o cocina. SSC_A_3104_04. Realización de operaciones de limpieza de superficies acristaladas. SSC_C_003_3B, de Elsa Rubio Duce, tiene 106 páginas y se encuadra en Economía y empresa.",
+      "texto": "Superficies acristaladas son el único objeto de SSC_A_3104_04 dentro de SSC_C_003_3B, frente a mobiliario, suelos o alfombras de otros códigos. Elsa Rubio Duce dedica 106 páginas a esas operaciones de limpieza. IC Editorial lo publica en castellano el 2026-09-21.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda sus 106 páginas se dejan consultar con guantes y marcar con post-its en el carro de limpieza; en Kindle pesa poco y se lleva en el móvil para consultas rápidas. Ambos recogen la misma edición de IC Editorial en castellano.",
+      "texto": "SSC_A_3104_04. Realización de operaciones de limpieza de superficies acristaladas. SSC_C_003_3B puede elegirse en tapa blanda o Kindle de IC Editorial. El impreso de Elsa Rubio Duce suma 106 páginas en castellano y data de 2026-09-21. El ISBN 9791370273910 identifica la tapa blanda.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "SSC_A_3104_02. Realización de operaciones de limpieza de mobiliario y de objetos trata otra superficie dentro de la limpieza profesional. SSC_A_3104_04. Realización de operaciones de limpieza de superficies acristaladas. SSC_C_003_3B se concentra en superficies acristaladas, no en mobiliario ni objetos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370273897"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8fd3010f7e74189",
+  "fuente_hash": "0f17c803730719fe",
   "origen": "meta-web"
 }

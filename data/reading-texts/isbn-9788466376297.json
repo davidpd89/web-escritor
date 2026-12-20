@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien lee ensayo sobre arte y se pregunta ¿El arte a la deriva?, en un texto de Marie-Claire Uberquoi de 208 páginas. La edición de Penguin Bolsillo se mueve entre ensayo y arte, no como manual de técnicas para practicar. Quien busque instrucciones paso a paso o una novela encontrará otro tipo de lectura.",
+      "texto": "Marie-Claire Uberquoi plantea ¿El arte a la deriva? (Best Seller | Ficción) como ensayo sobre arte en 208 páginas. La pregunta del título marca el enfoque frente a una historia general del arte.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa blanda, como libro de bolsillo en castellano de Penguin Bolsillo del 2024-09-19. Sus 208 páginas de Marie-Claire Uberquoi sobre si el arte va a la deriva se transportan en el bolso, se subrayan y se consultan en ratos cortos con la cubierta flexible. No consta Kindle ni tapa dura, así que quien lea ensayo en el móvil o busque un objeto rígido para regalar no tiene esa opción aquí.",
+      "texto": "¿El arte a la deriva? (Best Seller | Ficción), de Marie-Claire Uberquoi, sale en Penguin Bolsillo como libro de bolsillo. Tiene 208 páginas, ISBN 9788466376297 y fecha 2024-09-19. Kindle y audiolibro no aparecen entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "sinopsis_editorial",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un viaje aventurado. Notas de arte (2020-2022) (Contemporánea | Ensayo), de José Francisco Yvars, también mira el arte desde notas fechadas. ¿El arte a la deriva? (Best Seller | Ficción), de Marie-Claire Uberquoi, parte de una pregunta general sobre su rumbo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466377980"
       ]
     }
   ],

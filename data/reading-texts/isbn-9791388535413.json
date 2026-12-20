@@ -1,39 +1,41 @@
 {
   "id": "isbn-9791388535413",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita aprender o repasar representación gráfica mediante la aplicación práctica con AutoCAD. No encaja con quien busca dibujo artístico o teoría general, porque Representación gráfica. Aplicación práctica con AutoCAD, de María Desamparados Hernáiz Pérez, está planteado como manual de aplicación práctica.",
+      "texto": "AutoCAD aplicado a representación gráfica delimita el manual de María Desamparados Hernáiz Pérez. Quien necesita aplicación práctica de dibujo técnico con AutoCAD tiene ese programa como centro.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para tenerlo abierto junto al ordenador mientras se trabaja en AutoCAD. Sus 112 páginas permiten consultarlo por partes sin cargar con un manual extenso.",
+      "texto": "AutoCAD centra Representación gráfica, de María Desamparados Hernáiz Pérez, en Palmito Books. La edición en tapa blanda suma 112 páginas en castellano. Lleva fecha editorial 2026-11-05.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Manual práctico de programación Ladder. Subtítulo: Control combinacional, secuencial y analógico con problemas resueltos., de María Desamparados Hernáiz Pérez, comparte autora y carácter práctico, aunque trata programación Ladder y no representación gráfica. Casos prácticos resueltos mediante GRAFCET: Lógica y Seguridad en la Automatización Industrial, de María Desamparados Hernáiz Pérez, también es de la misma autora y de resolución de casos, pero se centra en GRAFCET y seguridad en automatización.",
+      "texto": "Manual práctico de programación Ladder. Subtítulo: Control combinacional, secuencial y analógico con problemas resueltos. trata programación Ladder. Representación gráfica. Aplicación práctica con AutoCAD se ocupa en cambio de dibujo con AutoCAD.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388608025",
         "isbn-9791388535406"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9080ce4ba0fb77bf",
+  "fuente_hash": "e08a088f2c51ea84",
   "origen": "meta-web"
 }

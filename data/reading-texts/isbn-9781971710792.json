@@ -4,34 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ficción breve interesados en el suspense y las respuestas emocionales ante situaciones adversas. Su estructura de relatos se aparta de las preferencias de quienes buscan una novela extensa con un conflicto desarrollado de principio a fin.",
+      "texto": "Relatos breves de misterio, suspenso y drama humano componen las 176 páginas de E. P. Lemaster. Quien busca historias cortas sobre resiliencia en la penumbra encuentra aquí ese conjunto.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina relatos de misterio y suspense con situaciones dramáticas centradas en la experiencia humana. La capacidad de afrontar circunstancias difíciles constituye el vínculo temático entre las historias, más allá de los elementos de incertidumbre propios del género.",
+      "texto": "Luciérnagas en la guarida usa la luz tenue como imagen de quienes mantuvieron su chispa íntima. La ficción rescata vivencia humana cuando las circunstancias rebasan a los personajes.",
       "evidencias": [
         "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 176 páginas en tapa blanda permiten distribuir la lectura en sesiones dedicadas a distintos relatos. El formato Kindle ofrece esa misma posibilidad desde un dispositivo electrónico, con ajuste del tamaño de letra para leer durante desplazamientos o descansos.",
+      "texto": "Editorial Musa publica Luciérnagas en la guarida: Relatos breves de misterio, suspenso y drama humano en tapa blanda con 176 páginas. Kindle es la otra opción registrada.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El guardián de Chamberí: Relatos de terror y misterio reúne relatos de varios autores, entre ellos Christa Stahl. Luciérnagas en la guarida es obra de E. P. Lemaster y suma drama humano al misterio.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387643645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "23ce0fa31ccde906",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

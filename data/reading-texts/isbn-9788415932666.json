@@ -4,18 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en Avengers y en un estuche con Poder En La Tierra y Poder Absoluto. Quien busque una novela independiente o lectura infantil encontrará otro planteamiento.",
+      "texto": "Avengers protagoniza el estuche de M. F. Soto, que reúne Poder En La Tierra y Poder Absoluto. Quien sigue a esos personajes y busca los dos títulos juntos encuentra el pack en un solo volumen de 458 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda para un conjunto de 458 páginas. Por extensión, se presta más a leerlo en casa que a llevarlo a diario.",
+      "texto": "458 páginas reúne el Estuche Avengers: Poder En La Tierra + Poder Absoluto (PACK), de M. F. Soto, en Dolmen Editorial desde el 2024-12-05. Poder En La Tierra y Poder Absoluto vienen juntos en tapa blanda y en castellano, sin otro formato para el estuche.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "GERMINAL: Diseño de Guerrilla, de Felipe Ibáñez, se anuncia desde el diseño, lejos del pack de Avengers. Moda y política: Las apariencias del poder: 1078 (Mayor), de Ana Velasco Molpeceres, trata poder desde la moda y la política, mientras Poder En La Tierra y Poder Absoluto nombran el poder dentro del estuche.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419555588",
+        "isbn-9788410674998"
       ]
     }
   ],

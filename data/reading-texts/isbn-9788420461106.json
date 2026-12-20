@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea de Pablo Simonetti en una lectura breve de 200 páginas. Quien espere una novela juvenil, o un ensayo, encontrará otro género y otro enfoque.",
+      "texto": "Pablo Simonetti firma Los hombres que no fui (Hispánica) dentro de la narrativa contemporánea de Alfaguara. Su extensión de 200 páginas marca una lectura breve centrada en el título y en esa colección.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, la edición de Alfaguara de Los hombres que no fui (Hispánica). Con 200 páginas, es un volumen manejable para leer en casa o fuera, y cabe con facilidad en una bolsa o una mochila. Su extensión permite terminarlo en pocas sesiones de lectura, sin el compromiso de un libro extenso de narrativa contemporánea.",
+      "texto": "Alfaguara fechó esta presentación el 2022-04-13, en tapa blanda y con 200 páginas en castellano. Corresponde al ISBN 9788420461106 de Los hombres que no fui (Hispánica), sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
+        "idioma",
+        "isbn13",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amado amo (Hispánica), de Rosa Montero, comparte la marca Hispánica en el título. Frente a ese volumen, Los hombres que no fui (Hispánica) se distingue por la autoría de Pablo Simonetti.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias",
-        "formato_edicion"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387975548"
       ]
     }
   ],

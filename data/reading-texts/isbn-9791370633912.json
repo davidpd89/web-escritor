@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a quienes siguen el rally Dakar, el periodismo deportivo o los relatos de experiencia real escritos por Mario Galán. Quienes busquen ficción pura o un manual de mecánica no hallarán ese enfoque. Sus 362 páginas exigen tiempo y continuidad.",
+      "texto": "Centrado en la mirada de un periodista sobre el Dakar, C'est Le Dakar: Historias de un periodista en la carrera más dura del mundo, de Mario Galán, encaja con lectores atraídos por el relato testimonial y el deporte. Sus 362 páginas en castellano ofrecen una aproximación centrada en la experiencia de cobertura. No es una guía de mecánica ni un compendio estadístico de resultados.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 362 páginas equilibran volumen y portabilidad para leer viajes o tardes sin el peso del cartoné. Sirve como lectura de fondo o regalo para aficionados al motor; no consta en tapa dura, Kindle ni audiolibro.",
+      "texto": "Impresa en tapa blanda por Letrame Grupo Editorial, la edición de C'est Le Dakar: Historias de un periodista en la carrera más dura del mundo cuenta con 362 páginas. El catálogo recoge únicamente este formato en castellano. Quien necesite edición electrónica cuenta solo con la versión impresa listada.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "edicion",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Mi vida es el fútbol / Soccer Is My Life, de Raúl Orvañanos, C'est Le Dakar: Historias de un periodista en la carrera más dura del mundo se aproxima al testimonio ligado a la comunicación deportiva. Frente a Genios del mundial 2026 / The Geniuses of the 2026 World Cup, de Alberto Lati, el foco recae en la vivencia de una prueba concreta más que en un torneo global. La diferencia principal para quien lee está en el carácter de carrera de resistencia frente a disciplinas de calendario regular.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073870467",
+        "isbn-9786073868129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "74bc52734f85b1e5",
+  "fuente_hash": "b20fbd36bb99825a",
   "origen": "gemini-web"
 }

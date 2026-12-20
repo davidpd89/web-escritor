@@ -1,31 +1,44 @@
 {
   "id": "isbn-9780310184164",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en trabajar su relación con Dios desde la dimensión emocional de la espiritualidad cristiana. Su planteamiento como guía de estudio responde a una búsqueda de formación religiosa, más que al interés por una narración biográfica o una lectura de psicología secular.",
+      "texto": "Peter Scazzero centra esta guía de estudio en la espiritualidad emocionalmente sana y en la relación con Dios. La edición ampliada incluye acceso a videos y se presenta también con el título en inglés Emotionally Healthy Spirituality. Zondervan lo sitúa en religión y espiritualidad.",
       "evidencias": [
+        "autores",
         "titulo",
+        "editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 146 páginas en castellano y permite consultar el contenido durante las sesiones de estudio. El acceso a vídeos anunciado en el título complementa el trabajo con el ejemplar físico.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El discipulado se orienta aquí hacia Dios, según el subtítulo completo de Peter Scazzero. Manual, guía de estudio y acceso a videos son las tres piezas que anuncia la edición ampliada. El paréntesis Emotionally Healthy Spirituality acompaña al título en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "146 páginas en tapa blanda componen la edición ampliada de Zondervan en castellano, fechada el 2026-09-01. Incluye la guía de estudio con acceso a videos de Peter Scazzero. Tapa blanda es el formato disponible.",
+      "evidencias": [
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y planteamiento formativo con Manual de Relaciones Emocionalmente Sanas, Edición ampliada, Guía de estudio con acceso a videos: Discipulado que cambia profundamente tu relación con los demás. Ambos vinculan el discipulado con la salud emocional, aunque este volumen se centra en la relación con Dios y el otro aborda los vínculos interpersonales.",
+      "texto": "Manual de Relaciones Emocionalmente Sanas, Edición ampliada, Guía de estudio con acceso a videos: Discipulado que cambia profundamente tu relación con los demás comparte estructura de manual con videos. Aquel se orienta a los demás y este, a la relación con Dios.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3592e2aa835af54",
-  "origen": "chatgpt-web"
+  "fuente_hash": "994ede28ec908ec4",
+  "origen": "meta-web"
 }

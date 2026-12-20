@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción y romance que se acercan a Conectada al peligro: El proyecto Krahiv 5.0, de Micol Masoni. Quien busque no ficción o una historia sin ese componente especulativo encontrará una novela de 296 páginas.",
+      "texto": "Micol Masoni combina romance y ciencia ficción en Conectada al peligro: El proyecto Krahiv 5.0. El subtítulo con proyecto y numeración 5.0 marca el componente especulativo junto al peligro anunciado.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Conectada al peligro: El proyecto Krahiv 5.0, de Micol Masoni, se ofrece en tapa blanda y en Kindle, con 296 páginas en la edición de Editorial Letra Minúscula. La tapa blanda permite leerla en papel, marcar el avance y prestarla al terminar. El Kindle la lleva en el móvil o el lector electrónico y resulta práctico si se lee en trayectos o se alterna con otros libros.",
+      "texto": "Conectada al peligro: El proyecto Krahiv 5.0 suma 296 páginas en tapa blanda y también tiene Kindle. Editorial Letra Minúscula publicó la obra de Micol Masoni en castellano el 2025-09-25, con esas dos vías para la misma novela de romance y ciencia ficción.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónicas de Sophixia, de Hesperia Moreno, comparte un nombre propio inventado en el título, Sophixia frente a Krahiv. Principe Azaar: Me Enamore de Una Terricola, de Daniela Melessi, explicita el enamoramiento de una terrícola, un planteamiento romántico más directo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409952557",
+        "isbn-9798223384946"
       ]
     }
   ],

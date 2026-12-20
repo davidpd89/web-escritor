@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de historia interesados en París y en el Hotel Lutetia, de refugio literario a centro de poder alemán, según el subtítulo de Jane Rogoyska. Sus 384 páginas piden atención a nombres y fechas. No encaja con quien busque una novela o historia antigua.",
+      "texto": "La trayectoria del Hotel Lutetia en Hotel Exilio: El Hotel Lutetia, de refugio literario a centro de poder alemán en París interesa a lectores de historia centrados en la transformación de un espacio en París. Jane Rogoyska desarrolla el relato en 384 páginas bajo el sello Salamandra, con fecha del 2026-09-23. El contraste entre refugio literario y centro de poder alemán marca el hilo documental de la obra.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa blanda, con 384 páginas para lectura en papel. Ese formato pide un sitio tranquilo para seguir nombres y fechas.",
+      "texto": "Tapa blanda es el único formato recogido para la edición de Salamandra en castellano. El volumen suma 384 páginas en encuadernación tapa blanda. Tampoco constan ediciones paralelas en soporte electrónico o sonoro.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En comparación con Recuerdos de un soldado: Las memorias del militar alemán que cambió la forma de hacer la guerra: 23 (Malentendido), de Heinz Guderian, aquí el foco no es la memoria militar en campaña sino un edificio de París. Frente a La monarquía y Barcelona: Las visitas reales de Fernando VII a Alfonso XIII (Política y Sociedad en la Historia de España), de María Ángeles Pérez Samper, se separa del seguimiento dinástico en España para centrarse en un hotel concreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425921445",
+        "isbn-9791387799618"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "03d33a4838721a3b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

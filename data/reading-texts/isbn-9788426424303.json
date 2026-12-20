@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que prefieren los relatos y las aventuras en formato de cuentos. Sus 664 páginas reúnen muchos textos, así que no encaja con quien busque una sola novela con un único hilo argumental.",
+      "texto": "Wyoming reúne relatos de Annie Proulx en un volumen extenso, pensado para leer piezas separadas y no una sola trama continuada. Su extensión de 664 páginas marca la diferencia frente a un libro breve de cuentos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 664 páginas se prestan a leer un relato cada vez y retomar el libro sin prisa. En Kindle se lleva entero en el móvil y facilita buscar un cuento concreto dentro del volumen.",
+      "texto": "664 páginas en tapa blanda es la opción impresa de Wyoming en Lumen, publicada en 2022. También hay Kindle, así que la decisión es entre ese volumen grueso de relatos de Annie Proulx y la versión digital. No consta tapa dura ni audiolibro entre los formatos.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colección particular: Prólogo de Ignacio Echevarría (Narrativa) comparte con Wyoming la lectura por piezas breves reunidas en un volumen. Días de fantasmas (Narrativa), de Jeanette Winterson, ofrece otra opción de narrativa breve, mientras Annie Proulx concentra aquí 664 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426429902",
+        "isbn-9788426426307"
       ]
     }
   ],

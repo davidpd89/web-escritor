@@ -4,56 +4,63 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la poesía de Federico García Lorca, tanto en verso como en prosa, y en el estudio de su producción literaria. Encaja menos con quienes buscan una antología introductoria reducida a poemas independientes o una obra exclusivamente narrativa.",
+      "texto": "Poeta en Nueva York | Sonetos corresponde al tercer volumen de la Biblioteca Federico García Lorca y de su Poesía completa. Reúne poemarios, composiciones sueltas y conferencias del autor, por lo que permite abordar distintas formas de su escritura dentro de una misma colección.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura que combina creación poética y reflexión literaria mediante poemarios, sonetos, poemas en prosa y conferencias. La presencia de prólogos permite alternar la lectura directa de las composiciones con el acercamiento crítico a la producción del autor.",
+      "texto": "Poeta en Nueva York | Sonetos combina la creación poética de Federico García Lorca con reflexiones sobre literatura y cultura expresadas en conferencias. El volumen incorpora Tierra y luna, Diván de Tamarit y el Llanto por Ignacio Sánchez Mejías, además de textos dedicados a la ciudad, la poesía y la tradición taurina española.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial de Penguin Bolsillo ocupa el tercer lugar de la Biblioteca Federico García Lorca y de su recopilación poética. Presenta encuadernación en tapa dura e incorpora prólogos y trabajo editorial de Miguel García-Posada, además de textos poéticos y conferencias.",
+      "texto": "La edición especial de Penguin Bolsillo incorpora el trabajo editorial y los prólogos de Miguel García-Posada. Forma parte de Ediciones Conmemorativas, está publicada en castellano y lleva el ISBN 9788466397636. Su fecha editorial es el 18 de enero de 2027.",
       "evidencias": [
         "titulo",
         "editorial",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una presentación física apropiada para conservar el volumen junto al resto de la colección y volver sobre composiciones concretas. Kindle facilita la lectura por sesiones y el ajuste tipográfico, aunque la presentación impresa permite apreciar la disposición de los versos sin modificar el tamaño de letra.",
+      "texto": "Poeta en Nueva York | Sonetos figura en tapa dura y Kindle. La edición impresa de Penguin Bolsillo contiene 80 páginas y pertenece a Poesía completa 3; Kindle ofrece la alternativa electrónica para este volumen de Federico García Lorca.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Llanto por Ignacio Sánchez Mejías: (edición glosada): 47 (el paseo central) permite abordar por separado una composición incluida en este volumen. Los árboles se han ido (ed. especial con ilustración) (ILUSTRADOS) ofrece una selección poética ilustrada del mismo autor, frente al planteamiento recopilatorio y crítico de esta edición.",
+      "texto": "Sonetos del amor oscuro y Diván del Tamarit (Best Seller | Ediciones Conmemorativas) concentra su contenido en dos obras de Federico García Lorca. Poeta en Nueva York | Sonetos tiene un alcance distinto: reúne materiales poéticos como Diván de Tamarit y Sonetos junto a conferencias y otros textos, dentro de la Biblioteca Federico García Lorca.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788419188632",
-        "isbn-9791388306570"
+        "isbn-9788466396943"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4c8ab09777e17079",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

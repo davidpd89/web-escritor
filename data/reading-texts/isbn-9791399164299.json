@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a quien busca en Artes de naufragar: 13 (Narrativa), de César Rodríguez de Sepúlveda, relatos breves en castellano. No encaja tanto con quien espera una novela de largo recorrido, porque son 220 páginas de piezas cortas.",
+      "texto": "Artes de naufragar: 13 (Narrativa), de César Rodríguez de Sepúlveda, se clasifica en relatos. El naufragio del título da la imagen que ordena la lectura de César Rodríguez de Sepúlveda.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 220 páginas de Mahalta Ediciones. Ese formato permite leer un relato suelto y retomar después sin depender de batería ni de aplicación.",
+      "texto": "Mahalta Ediciones publica Artes de naufragar en tapa blanda, con 220 páginas. César Rodríguez de Sepúlveda firma un volumen clasificado en Relatos, con el número 13 y la mención Narrativa en el título. Está en castellano, fechado el 2026-12-01, con ISBN 9791399164299.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una gallega llamada Isolina y otros relatos, de Susan Alix Delgado, nombra a Isolina y anuncia otros relatos frente al naufragar de César Rodríguez de Sepúlveda. Otoños dorados, de Carlos Pardos, cambia la imagen a los otoños.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388386053",
+        "isbn-9788419232816"
       ]
     }
   ],

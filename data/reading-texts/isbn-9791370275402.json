@@ -1,39 +1,46 @@
 {
   "id": "isbn-9791370275402",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de administración y profesionales encargados de mantener actualizada la documentación jurídica de una empresa. Su enfoque resulta menos adecuado para quienes buscan estudiar la resolución de litigios, pues se centra en localizar normas, comprobar su vigencia y distribuir información entre departamentos.",
+      "texto": "La normativa empresarial y el seguimiento de boletines oficiales centran este manual de 94 páginas escrito por Rebeca García Haro. Publicado por IC Editorial el 2026-11-18, responde a quien necesita localizar fuentes jurídicas, gestionar archivos y detectar cambios legales en la empresa. Sus dos unidades priorizan el procedimiento documental frente al comentario doctrinal extenso.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 94 páginas organizadas en unidades formativas. Su extensión permite utilizarla como material de estudio y consulta durante las tareas administrativas. El soporte físico facilita marcar los apartados dedicados a boletines oficiales y herramientas de búsqueda jurídica.",
-      "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte con Delitos contra el patrimonio y el orden público: 01 (Derecho) la aplicación práctica de conocimientos jurídicos al trabajo profesional. El manual de Juan Antonio Castellanos Ramírez se orienta a la intervención policial, mientras que el de Rebeca García Haro desarrolla procedimientos administrativos para mantener actualizada la información normativa empresarial.",
+      "modulo": "que_formato_elegir",
+      "texto": "La encuadernación en tapa blanda de IC Editorial presenta ADG_A_0647_02. Actualización jurídica de la empresa. ADG_C_004_5B en 94 páginas en castellano. Su ISBN 9791370275402 corresponde a una entrega compacta de dos unidades. No se listan ediciones electrónicas ni de audio.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a ADG_A_0647_01. Estudio y análisis de las administraciones públicas. ADG_C_004_5B, de Rebeca García Haro, comparte autoría, codificación y vocación de módulo práctico. El contraste está en el objeto de consulta: este detalla boletines y actualización jurídica empresarial, mientras el otro examina las administraciones públicas.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370633738"
+        "isbn-9791370275433"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f0f3106e3d6810a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "388856bd6b0bfc22",
+  "origen": "gemini-web"
 }

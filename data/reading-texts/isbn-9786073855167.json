@@ -4,26 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de romance que acepten una novela larga de 532 páginas de Zeliri. Quien busque una lectura breve o romance adulto puede encontrarlo demasiado extenso.",
+      "texto": "Perfecto caos / A Perfect Chaos pertenece al romance juvenil y está firmado por Zeliri. Sus 532 páginas ofrecen una lectura extensa dentro de ese género, publicada en castellano por Montena.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "autores"
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda en la edición de Montena, y eso ayuda con un libro de 532 páginas de Zeliri que ya es grueso sin añadir cubierta rígida. Aun así, por extensión se maneja mejor en casa, en la cama o en trayectos largos que de pie en el transporte. No consta opción en pantalla entre los formatos citados para aliviar el peso.",
+      "texto": "Montena publica Perfecto caos / A Perfect Chaos en tapa blanda, con 532 páginas. Esta edición en castellano lleva el ISBN 9786073855167 y tiene como fecha de publicación 2025-06-03.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "autores"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Perfecto caos (Amores Caóticos 2) (Wattpad) es la comparación más directa para Perfecto caos / A Perfect Chaos: ambos son romances juveniles de Zeliri publicados por Montena. El primero identifica en su título la serie Amores Caóticos y el número 2, mientras que el segundo utiliza el título bilingüe y cuenta con 532 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387724566"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "91fdf3dca338a2fd",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

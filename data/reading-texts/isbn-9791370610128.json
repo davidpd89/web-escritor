@@ -1,30 +1,45 @@
 {
   "id": "isbn-9791370610128",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con juristas y profesionales interesados en el acceso a la justicia y la brecha digital en la vejez. No encaja con quien busca ficción o manuales de otra rama, porque Acceso a la justicia e integración digital de las personas mayores (Estudios), de Ana Isabel Blanco García, es un título de 375 páginas incluido en derecho.",
+      "texto": "El acceso de las personas mayores a la justicia en un entorno digital es el asunto de Acceso a la justicia e integración digital de las personas mayores (Estudios). Ana Isabel Blanco García sitúa la integración tecnológica de este grupo de población en relación con el ejercicio de derechos y el funcionamiento de la justicia.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Acceso a la justicia e integración digital de las personas mayores (Estudios) con 375 páginas se presta al estudio continuo y al subrayado. El registro de los formatos disponibles recoge únicamente Tapa blanda, en edición de Aranzadi.",
+      "texto": "Acceso a la justicia e integración digital de las personas mayores (Estudios) tiene 375 páginas en tapa blanda. Aranzadi publica el volumen en castellano, identificado mediante el ISBN 9791370610128 y con fecha editorial del 28 de septiembre de 2026.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mayores, ancianos y discapacidad: una doble mirada civil y procesal de los derechos de las personas vulnerables (Estudios) comparte con Acceso a la justicia e integración digital de las personas mayores (Estudios) el interés por las garantías jurídicas de las personas mayores. Paula Maria Diaz Pita e Inmaculada Vivas T amplían el análisis a la discapacidad, los apoyos y los internamientos no voluntarios; Ana Isabel Blanco García delimita su estudio a la integración digital y su relación con la justicia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410295186"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7e0831721104d76",
-  "origen": "meta-web"
+  "fuente_hash": "33bd4334cf879c4b",
+  "origen": "copilot-web"
 }

@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arrowsmith (Contemporánea | Narrativa), de Sinclair Lewis, encaja con lectores de narrativa contemporánea que disfrutan de novelas extensas y de personajes con trayectoria larga. Sus 672 páginas piden una lectura pausada, por capítulos. Quien busque una novela breve de Sinclair Lewis no encontrará aquí ese formato.",
+      "texto": "Sinclair Lewis firma Arrowsmith dentro de Contemporánea | Narrativa, en una presentación de Penguin Bolsillo de 672 páginas. La editorial lo sitúa en historia y narrativa contemporánea, un perfil de novela extensa frente a lecturas breves de la misma colección.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y en Kindle, con 672 páginas en la edición de Penguin Bolsillo. La tapa blanda conviene para leer en casa con calma, mientras Kindle permite llevar las 672 páginas en el móvil sin cargar el volumen. La elección depende de si se prefiere el papel o la lectura digital.",
+      "texto": "Penguin Bolsillo ofrece Arrowsmith (Contemporánea | Narrativa) en tapa blanda y en Kindle, publicado el 2022-07-21. El impreso es un libro de bolsillo de 672 páginas en castellano, mientras Kindle recoge la misma obra de Sinclair Lewis en formato digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "edicion"
+        "titulo",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Babbitt (Contemporánea | Narrativa), también de Sinclair Lewis, comparte autor y colección con Arrowsmith. Agua viva (Contemporánea | Narrativa), de Clarice Lispector, mantiene la colección y cambia de autoría.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466361675",
+        "isbn-9788466381703"
       ]
     }
   ],

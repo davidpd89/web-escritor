@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lucrecia y aquellas mujeres nuestras, de Celia Rodríguez, encaja con quien busca biografías y memorias en castellano centradas en vidas de mujeres. Sus 126 páginas no encajan con quien busca una biografía extensa o una novela.",
+      "texto": "Lucrecia y aquellas mujeres nuestras, de Celia Rodríguez, se sitúa en el ámbito de las biografías y memorias. El título pone el foco en Lucrecia y en otras mujeres, mientras que su clasificación editorial lo vincula a la escritura sobre vidas y recuerdos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para la lectura continuada. Sus 126 páginas lo hacen fácil de llevar y de terminar en pocos días.",
+      "texto": "Las 126 páginas de Lucrecia y aquellas mujeres nuestras se publican en tapa blanda, dentro de la edición de Ediciones CON M de Mujer. El volumen está escrito en castellano y constituye la presentación impresa recogida para la obra de Celia Rodríguez.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "LA PICULINA: Isabel Daza Cordero. Una mujer adelantada a su tiempo., de José Espinosa Daza, comparte con Lucrecia y aquellas mujeres nuestras el interés por figuras femeninas. La primera identifica expresamente a Isabel Daza Cordero y la caracteriza desde el título; la obra de Celia Rodríguez reúne en su denominación a Lucrecia y a otras mujeres.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412963632"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6937e2244fed9a97",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

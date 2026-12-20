@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Maria Callas centra esta biografía de Jerome Charyn, pensada para quien lee vidas de artistas. Quien prefiera ficción o un manual de música encontrará otro tipo de lectura, porque aquí manda el recorrido biográfico.",
+      "texto": "La vida de Maria Callas es el centro de Maria Callas: Callas (Biografía), de Jerome Charyn. Su planteamiento biográfico sitúa a Maria Callas como figura principal y relaciona su trayectoria personal con el ámbito artístico. La obra pertenece a la colección identificada como Biografía.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 360 páginas en tapa blanda, se transporta bien para leer por tramos fuera de casa. Como regalo resulta más ligero que un volumen ilustrado de tapa dura y se guarda sin ocupar demasiado.",
+      "texto": "Maria Callas: Callas (Biografía) tiene 360 páginas y se publica en tapa blanda. Circe Ediciones firma esta edición en castellano de la obra de Jerome Charyn. El volumen está identificado con el ISBN 9788477653264.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antoni Gaudí, vida y obra (Biografía), de Armand Puig, comparte con Maria Callas: Callas (Biografía) el enfoque biográfico sobre una figura vinculada al arte. La diferencia está en sus protagonistas: Jerome Charyn centra su libro en Maria Callas, mientras que Armand Puig aborda la vida y la obra de Antoni Gaudí. Ambos títulos permiten aproximarse a una trayectoria individual desde el ámbito artístico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387833732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1a875b970061cb5e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

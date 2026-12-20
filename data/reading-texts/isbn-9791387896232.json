@@ -1,32 +1,40 @@
 {
   "id": "isbn-9791387896232",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Euclides de Alejandría y los libros V-IX marcan una lectura de estudio para quien trabaja historia de la ciencia y matemáticas. Quien busque divulgación ligera o narrativa contemporánea encontrará un texto de otro tipo.",
+      "texto": "Euclides de Alejandría firma Elementos V-IX, el tramo que el título delimita entre V y IX. Quien estudia esa parte concreta en castellano tiene aquí 240 páginas publicadas por Gredos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "idioma",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "240 páginas en tapa dura resisten bien la consulta repetida y el trabajo con notas al lado. Para transportarlo a diario resulta más pesado que un cuaderno, así que rinde en escritorio o biblioteca.",
+      "texto": "Elementos V-IX, de Euclides de Alejandría, consta en Gredos con ISBN 9791387896232 y fecha editorial de 4 de marzo de 2026. Son 240 páginas en castellano y en tapa dura, sin otra encuadernación registrada.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Elementos X-XIII, también de Euclides de Alejandría, continúa la secuencia que este volumen abre con V-IX. La diferencia está en los libros incluidos: Elementos V-IX cubre una parte anterior frente a X-XIII.",
+      "texto": "Elementos X-XIII, de Euclides de Alejandría, continúa la numeración que Elementos V-IX deja en el libro IX. Ambos comparten autor y título principal, pero este volumen cubre V-IX y el afín cubre X-XIII.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791387896249"
@@ -35,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c9b598125c82a36",
+  "fuente_hash": "cc99f9f51f35d8ba",
   "origen": "meta-web"
 }

@@ -4,18 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "131 momentos de amor y alguna despedida ordenan la lectura de Ha Tae-wan en 288 páginas. Quien busque una trama seguida o un análisis argumentado no hallará ese tipo de continuidad.",
+      "texto": "Ha Tae-wan reúne Siempre fuiste tú: 131 momentos de amor y alguna despedida (GRANDES ÉXITOS DE ASIA). Los 131 momentos de amor y alguna despedida marcan una lectura por piezas breves.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda o Kindle: el papel acompaña la lectura pausada de piezas sueltas y el regalo. Kindle facilita retomar un momento concreto en el móvil entre trayectos.",
+      "texto": "Tapa blanda de 288 páginas o Kindle: Neko Books anuncia ambas opciones para Siempre fuiste tú: 131 momentos de amor y alguna despedida (GRANDES ÉXITOS DE ASIA), ISBN 9788410427297. La impresa contiene los 131 momentos con esa paginación; no consta audiolibro.",
       "evidencias": [
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "titulo",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor y dolor en el Cancionero de Petrarca: 269 (Los Cuatro Vientos), de Francisco Martínez Cuadrado, une amor y dolor en el Cancionero de Petrarca. Siempre fuiste tú: 131 momentos de amor y alguna despedida (GRANDES ÉXITOS DE ASIA) ordena el amor en 131 momentos y alguna despedida.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387939700"
       ]
     }
   ],

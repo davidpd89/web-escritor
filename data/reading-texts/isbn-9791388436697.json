@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectoras y lectores infantiles y con familias que buscan aventuras cortas de Cristina Mena en La casita esdrújula. Sus 40 páginas permiten una lectura completa en una sesión y repetirla otro día sin cansancio. No encaja con quien prefiera capítulos largos, una novela juvenil o una historia pensada para adultos.",
+      "texto": "Tres huellas sitúa a Cristina Mena dentro de La casita esdrújula, una colección infantil de Babidi-bú. Sus 40 páginas apuntan a una lectura corta para niños, con aventuras, familia y crianza y autoayuda entre los temas editoriales.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Babidi-bú en tapa dura reúne 40 páginas en castellano. Protege el ejemplar en lecturas repetidas y lo hace apto para regalar o dejar en una biblioteca infantil. Al ser rígida, se conserva mejor en la estantería que una cubierta flexible del mismo tamaño.",
+      "texto": "Babidi-bú edita Tres huellas: 0 (La casita esdrújula), de Cristina Mena, solo en tapa dura. Son 40 páginas en castellano, con fecha editorial de 2026-11-09, sin versión en tapa blanda ni en Kindle para comparar.",
       "evidencias": [
         "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El peo escapón - El pipí miedoso: 0 (La casita esdrújula) comparte colección con Tres huellas: 0 (La casita esdrújula), aunque lo firma Vanessa Márquez Martínez. Frente a ese título centrado en el pipí, Cristina Mena titula su cuento desde tres huellas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388436802"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd548c39fac8e6fc",
+  "fuente_hash": "40f338f28989d737",
   "origen": "meta-web"
 }

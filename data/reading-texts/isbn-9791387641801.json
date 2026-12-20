@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Toni, de Rumena Bužarovska, combina su clasificación dentro del humor con la narrativa contemporánea indicada por la editorial. Sus 256 páginas encajan con quien busca ficción literaria asociada a un registro humorístico. Por su clasificación, se aleja de los manuales prácticos, los libros de chistes infantiles y la divulgación.",
+      "texto": "Rumena Bužarovska titula Toni, a secas, su obra de narrativa contemporánea publicada por Impedimenta. Esa brevedad del título contrasta con las 256 páginas del volumen en castellano. La fecha editorial asignada es 2026-05-11.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Toni se publica en tapa blanda y reúne 256 páginas, una extensión intermedia para una obra de narrativa contemporánea. La edición de Impedimenta está en castellano y permite una lectura íntegra en papel, tanto en casa como durante desplazamientos. Su cubierta flexible facilita guardarlo en una mochila o bolso.",
+      "texto": "Impedimenta edita Toni en tapa blanda y en castellano. Son 256 páginas en el único formato disponible.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Física de la tristeza, de Gueorgui Gospodínov, anuncia la tristeza ya en el título. Toni, en cambio, se limita a un nombre propio, Toni, como reclamo principal de Rumena Bužarovska.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "sinopsis_editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387641634"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8aaaac946016e4a1",
-  "origen": "copilot-web"
+  "fuente_hash": "0249cbb0df7a3bb6",
+  "origen": "meta-web"
 }

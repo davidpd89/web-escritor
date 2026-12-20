@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El pintor de iconos (Histórica) encaja con lectores que prefieren acercarse al pasado mediante la ficción histórica. Su planteamiento novelístico lo diferencia de las lecturas destinadas a consultar datos históricos o estudiar acontecimientos mediante manuales especializados.",
+      "texto": "Joaquín Alonso Vigil firma El pintor de iconos (Histórica) dentro de la novela histórica, con un pintor de iconos como centro anunciado en el título. Son 400 páginas, una extensión para seguir una trama de época sin pasar a un volumen breve.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 400 páginas de la obra en castellano. Para una novela de esta extensión, la encuadernación flexible permite reducir el volumen de las cubiertas frente a una edición equivalente con encuadernación rígida.",
+      "texto": "Ediciones Pàmies publica El pintor de iconos (Histórica) en tapa blanda, con 400 páginas en castellano. No consta Kindle ni audiolibro entre los formatos disponibles para esta edición.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arde Malta (Histórica), de José Manuel Sala Martí, comparte el paréntesis Histórica y el planteamiento de época, mientras El pintor de iconos (Histórica) pone el foco en un oficio concreto. Babilonia (Histórica), de Robert Fabbri, remite en cambio a una ciudad antigua nombrada en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387787929",
+        "isbn-9791387787882"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1d119f84f00b1b6f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

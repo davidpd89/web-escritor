@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a los intereses de lectores que buscan aventuras desarrolladas dentro de la ficción histórica. Su planteamiento narrativo se diferencia del de los ensayos historiográficos destinados a estudiar acontecimientos del pasado mediante documentación y análisis.",
+      "texto": "Pagalungan da nombre a Héroes de Pagalungan (Narrativas Históricas), de Mireia Giménez Higón, dentro de una colección de narrativas históricas. Su encaje está en la novela histórica con componente de aventuras.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una edición física de 312 páginas con cubiertas rígidas, adecuada para conservar en la biblioteca personal o regalar. Kindle permite leer la novela desde dispositivos compatibles y ajustar el tamaño de la letra durante la lectura.",
+      "texto": "312 páginas en tapa dura componen la edición impresa, y también hay Kindle. Son las dos opciones disponibles para Héroes de Pagalungan (Narrativas Históricas).",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La presa de Sharpe: Batalla de Copenhague 1807 (Narrativas Históricas), de Bernard Cornwell, comparte colección con Mireia Giménez Higón. Bernard Cornwell anuncia una batalla fechada en 1807, mientras Héroes de Pagalungan (Narrativas Históricas) se presenta desde Pagalungan.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788435063715"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bcd31ffd5184613f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para lectores interesados en textos escénicos y en el cruce entre creación y arte y diseño. Quien busque una novela extensa o un desarrollo narrativo lineal encontrará aquí 112 páginas de otro registro. Lola Blasco Mena firma esta edición en castellano.",
+      "texto": "Lola Blasco Mena publica Los días lentos: 36 (Textos en escena) como teatro de 112 páginas. El título lo identifica como el n.º 36 de Textos en escena.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda publicada por Generalitat Valenciana, un formato práctico para consulta, ensayo de mesa o regalo sencillo. Con 112 páginas, cabe sin esfuerzo en una mochila o bolso. No dispone de tapa dura, Kindle ni audiolibro.",
+      "texto": "Los días lentos: 36 (Textos en escena) se encuaderna en tapa blanda con 112 páginas en Generalitat Valenciana. Su ISBN es 9788448272036 y la fecha recogida, 2026-12-28. Lola Blasco Mena no suma otra presentación para esta pieza.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
         "editorial",
-        "numero_paginas"
+        "isbn13",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fes-me un lloc: 31 (Textos en escena), de Isabel Martí Piera, comparte colección Textos en escena con número anterior. El narciso en su opinión, de Guillén de Castro, es teatro fuera de esa numeración.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788448271992",
+        "isbn-9788448271916"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "97c6ddc29d3b51fd",
-  "origen": "gemini-web"
+  "fuente_hash": "a8bbbbee7a597023",
+  "origen": "meta-web"
 }

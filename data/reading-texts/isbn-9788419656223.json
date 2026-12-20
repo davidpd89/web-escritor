@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de desarrollo personal y espiritualidad interesados en el miedo como tema central. Quien busque una novela o un manual técnico encontrará un planteamiento distinto, en 192 páginas de Ana Amelia De La Lastra San Román.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Donde muere el miedo, de Ana Amelia De La Lastra San Román, se presenta en tapa blanda en la edición de Kepler. Con 192 páginas, tiene tamaño suficiente para leer por apartados, marcar frases y retomarlo en casa o llevarlo en el bolso sin que resulte voluminoso. No aparece una opción en pantalla entre los formatos disponibles, así que encaja con quien quiere papel en castellano.",
+      "texto": "Ana Amelia De La Lastra San Román titula su libro Donde muere el miedo. Kepler lo publica con 192 páginas, entre biografías y memorias, desarrollo personal y religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Kepler presenta Donde muere el miedo en tapa blanda. La edición suma 192 páginas en castellano.",
+      "evidencias": [
+        "titulo",
+        "editorial",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atrévete a vivir: Un viaje espiritual para renacer sin miedo (Primera persona) nombra el miedo y el renacer espiritual. Donde muere el miedo condensa ese asunto en la desaparición del miedo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788403527140"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c00842b58ee6a111",
+  "fuente_hash": "37d579aafba9940a",
   "origen": "meta-web"
 }

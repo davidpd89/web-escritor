@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público juvenil que se acerca a Homero en cómic, con Odisea (cómic) en solo 64 páginas. La lectura es por escenas y sirve como primer contacto con la historia. No encaja con quien busque el texto extenso, sin dibujo y con más detalle.",
+      "texto": "Homero en 64 páginas de cómic es la propuesta de Odisea (cómic) para público juvenil. Austral Editorial lo sitúa entre fantasía, aventuras y cómic y novela gráfica, con extensión breve frente a ODISEA Liberada (edición portátil). Quien quiera acercarse a Homero en viñetas tiene aquí una entrega corta y juvenil.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda es una lectura breve de 64 páginas, cómoda para llevar y prestar. En Kindle se guarda en el móvil y se lee en pantalla en cualquier rato. El papel facilita ver cada página completa sin ampliar.",
+      "texto": "Austral Editorial ofrece Odisea (cómic) en tapa blanda y Kindle. El impreso tiene 64 páginas en castellano.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La Odisea ilustrada (Novela gráfica), con Homero entre sus autores, por el formato gráfico. Odisea (cómic) tiene 64 páginas, está firmado por Homero y se dirige a público juvenil. La diferencia práctica está en extensión y en planteamiento editorial.",
+      "texto": "La Odisea ilustrada (Novela gráfica), de Carmen Estrada, Miguel Brieva y Homero, también adapta la Odisea a novela gráfica. Odisea (cómic) se distingue por sus 64 páginas y la firma de Homero.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "numero_paginas",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788413411491",
@@ -38,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e917ac371a7eedec",
+  "fuente_hash": "b298fa8b5d5fa6e3",
   "origen": "meta-web"
 }

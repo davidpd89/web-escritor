@@ -4,19 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que quieren un texto de autoayuda centrado en el giro personal que sugiere su título, Ahora me toca a mí, de Aureliana Carrera González. No es para quien busca ficción o un manual técnico, porque la editorial lo incluye en autoayuda y desarrollo personal.",
+      "texto": "Ahora me toca a mí pone el turno propio en primer plano ya desde el título de Aureliana Carrera González. Son 236 páginas en castellano, con fecha editorial 2026-11-22. Quien se reconozca en esa frase, la de pasar a ocuparse de una misma o de uno mismo, encuentra aquí una lectura de extensión media.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle. La tapa blanda, con 236 páginas, sirve para subrayar y prestar; el Kindle permite llevarlo entero en el móvil y retomar la lectura en cualquier hueco.",
+      "texto": "Aureliana Carrera González lo ofrece en tapa blanda y Kindle, con 236 páginas impresas. No figura audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amigos mejores: Construye amistades sanas, suelta las que no lo son y cura las heridas del pasado (GROU) se centra en las amistades. Ahora me toca a mí no delimita su tema a la amistad en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419501820"
       ]
     }
   ],

@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de terror que prefieren una extensión contenida, de 160 páginas. Quien evite el género o busque una novela extensa no encontrará aquí esa experiencia.",
+      "texto": "S. L. Coney publica Espacios salvajes: 7 (Deméter) dentro del terror. El título lo identifica como el n.º 7 de Deméter, dato clave para quien ordena la colección.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Espacios salvajes: 7 (Deméter) se ofrece solo en tapa blanda, en la edición de La biblioteca de Carfax. Con 160 páginas, se transporta sin peso añadido y se presta a leerlo en una o dos sesiones. Para conservarlo junto a otros volúmenes de Deméter, la cubierta es flexible, no rígida.",
+      "texto": "Espacios salvajes: 7 (Deméter) tiene 160 páginas en la edición de La biblioteca de Carfax. Su fecha de publicación es 2024-10-14 y el texto está en castellano. La tapa blanda es la única presentación disponible.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Como aceite en sus huesos: 8 (Deméter), de Kaaron Warren, es la entrega siguiente por numeración dentro de Deméter. Espacios salvajes: 7 (Deméter) cambia de autoría, con S. L. Coney frente a Kaaron Warren.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412822151"
       ]
     }
   ],

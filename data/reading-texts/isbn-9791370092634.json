@@ -4,29 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tierras Rojas (Runas), de Joe Abercrombie, encaja con quien busca fantasía y aventuras en una novela larga. Sus 640 páginas piden tiempo y constancia, y quien prefiera lecturas breves encontrará aquí otra propuesta.",
+      "texto": "Tierras Rojas (Runas), de Joe Abercrombie, suma 640 páginas dentro de la colección Runas. Alianza Editorial lo incluye en aventuras, fantasía y relatos. Esa triple adscripción editorial y su extensión lo separan de una novela breve.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 640 páginas quedan en una edición resistente para una lectura larga y para conservar. En Kindle se lleva entero en el móvil sin cargar con el volumen físico.",
+      "texto": "Alianza Editorial registra tapa dura, tapa blanda y Kindle para Tierras Rojas (Runas). El ejemplar descrito es el de tapa dura, con 640 páginas. No consta audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
+        "titulo",
+        "edicion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La voz de las espadas (Runas), de Joe Abercrombie, comparte autor, sello Runas y fantasía de aventuras. Antes de que los cuelguen (Runas), de Joe Abercrombie, sigue en ese mismo mundo narrativo del autor, con otra entrega de la serie.",
+      "texto": "La voz de las espadas (Runas), de Joe Abercrombie, comparte autor y colección Runas con Tierras Rojas (Runas). Antes de que los cuelguen (Runas) también pertenece a esa línea de Alianza Editorial. La diferencia visible está en los títulos: espadas frente a Tierras Rojas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9791370094218",
@@ -36,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "048bb6cd7b187d50",
+  "fuente_hash": "9cab66dc721ceb0b",
   "origen": "meta-web"
 }

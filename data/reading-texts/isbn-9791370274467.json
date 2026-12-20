@@ -1,31 +1,43 @@
 {
   "id": "isbn-9791370274467",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cursa el módulo COM_A_3005_04. Atención de reclamaciones. COM_C_002_3B y necesita el manual de Natalia López Ligero de IC Editorial. No encaja con quien busca novela o divulgación general, porque es un texto de Economía y empresa de 96 páginas centrado en reclamaciones.",
+      "texto": "Atención de reclamaciones es la fase que trabaja COM_A_3005_04, de Natalia López Ligero, en COM_C_002_3B. Quien cursa esa formación lo necesita para reclamaciones, no para el proceso de venta. IC Editorial lo incluye en manuales y formación y economía y empresa.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 96 páginas de IC Editorial se subrayan y se llevan a clase sin depender de batería; en Kindle, el mismo contenido de COM_A_3005_04. Atención de reclamaciones. COM_C_002_3B cabe entero en el móvil para consulta rápida.",
+      "texto": "96 páginas en tapa blanda, además de Kindle, forman COM_A_3005_04 de IC Editorial. La autora es Natalia López Ligero y la fecha, 2026-10-19. Es la unidad más breve entre las citadas de COM_C_002_3B por su paginación.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "COM_A_3005_02. Proceso de venta o prestación del servicio. COM_C_002_3B, de Natalia López Ligero, comparte serie COM_C_002_3B con COM_A_3005_04. Atención de reclamaciones. COM_C_002_3B. Venta o prestación frente a reclamaciones separa ambas unidades.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370274252"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3bdd8ab625d7acf1",
+  "fuente_hash": "5b6e2b09e89da758",
   "origen": "meta-web"
 }

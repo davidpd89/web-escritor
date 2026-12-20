@@ -1,30 +1,44 @@
 {
   "id": "isbn-9791399345902",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el surrealismo y en la figura de Juan Batlle Planas desde la perspectiva artística. Su temática responde a intereses relacionados con la historia del arte, frente a quienes buscan una novela o un manual de técnicas pictóricas.",
+      "texto": "María Torres, Juan Batlle Planas y Marcelo Pacheco firman un volumen sobre Batlle Planas y el Surrealismo Energético. Sus 556 páginas lo sitúan como obra extensa de arte para adultos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 556 páginas en castellano. Por su extensión y encuadernación, resulta más apropiada para la consulta en casa, la conservación en una biblioteca de arte o el regalo que para llevarla durante desplazamientos cotidianos.",
+      "texto": "Kbb edita Batlle Planas: Surrealismo Energético en tapa dura, en castellano y con 556 páginas. No constan tapa blanda, Kindle ni audiolibro entre los formatos disponibles. Es un volumen extenso en tapa dura, firmado por María Torres, Juan Batlle Planas y Marcelo Pacheco.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arganzuela: Atocha Delicias Legazpi se centra por su título en Atocha, Delicias y Legazpi. Batlle Planas: Surrealismo Energético se centra en Juan Batlle Planas y su Surrealismo Energético.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788415801788"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8365f27610142d8b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2f6a4d8e8ac2fd19",
+  "origen": "meta-web"
 }

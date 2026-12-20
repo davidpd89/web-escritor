@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fantasía y aventuras en cómic ocupan 160 páginas para público juvenil, con un orbe oscuro en el título. Quien prefiera novela solo en texto o historias sin elementos fantásticos no encajará igual.",
+      "texto": "Jesús del Viso y Salva del Viso cuentan Roger rojas y el secreto del orbe oscuro como cómic juvenil de fantasía y aventuras. Roger rojas y el orbe oscuro dan el protagonista y el objeto del secreto en 160 páginas.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "160 páginas en tapa dura de Serendipia Editorial dan un álbum de cómic juvenil con cubierta resistente para relecturas y préstamos. Su extensión queda entre el cuadernillo breve y la novela gráfica voluminosa, así que abulta pero no pesa como un tomo de texto. Es el único formato disponible, sin opción de pantalla.",
+      "texto": "Roger rojas y el secreto del orbe oscuro, de Jesús del Viso y Salva del Viso, salió el 2026-06-10 en Serendipia Editorial solo en tapa dura. El cómic suma 160 páginas en castellano. No aparece Kindle entre los formatos disponibles, así que Roger rojas se lee en ese único volumen en tapa dura.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
         "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Kiyoshi, el exorcista 1 (Shônen), de Shoichi Usui, también presenta protagonista y oficio fantástico en el título, con numeración de serie. Albus cambia el mundo vol.2, de Akihisa Maki y Miki Yatsubo, se diferencia por ser un segundo volumen y por centrarse en Albus.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387962029",
+        "isbn-9791388055683"
       ]
     }
   ],

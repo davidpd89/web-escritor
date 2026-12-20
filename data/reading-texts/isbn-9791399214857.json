@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se ajusta a lectores de ficción romántica que prefieren obras breves o disponen de poco tiempo para leer. Sus 112 páginas ofrecen una extensión menor que la habitual en las novelas románticas de varios centenares de páginas.",
+      "texto": "Esperanza es la palabra que Michel Pérez Tolosa coloca en el centro de su romance En honor a la esperanza. Con 112 páginas, es una novela romántica corta, de las que se leen sin enfrentarse a un volumen extenso. Editorial Anade S.l la publica en castellano dentro del romance.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 112 páginas. Su extensión reducida facilita transportar el volumen físico durante desplazamientos y dedicarle sesiones de lectura relativamente cortas.",
+      "texto": "Editorial Anade S.l publica 112 páginas en tapa blanda. No constan Kindle ni audiolibro para En honor a la esperanza.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dulce Pasion Gitana: Una Visión del Amor también pone el amor en el subtítulo, pero lo califica de pasión gitana. En honor a la esperanza, en cambio, coloca la esperanza en primer plano ya desde el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781387441631"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4bf605dab76e646c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

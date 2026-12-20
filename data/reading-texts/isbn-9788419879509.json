@@ -4,19 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pan de ajo se presenta como novela gráfica juvenil de Sabela Prendes, y el título lo identifica como el n.º 1. Quien busque una novela solo en texto o una historia cerrada en un tomo único debe tener en cuenta esa numeración.",
+      "texto": "Pan de ajo: 1 (Novela gráfica) coloca a Sabela Prendes en el cómic juvenil con 200 páginas, una extensión ya de novela gráfica completa. El título lo identifica como el n.º 1, dato decisivo si se busca empezar por el principio y no entrar en una serie avanzada. Les Editorial lo publica en castellano el 25 de marzo de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "200 páginas en tapa blanda forman un tomo flexible para leer y llevar sin el peso de una edición rígida. Para coleccionarlo junto a entregas siguientes, esa encuadernación pide más cuidado.",
+      "texto": "200 páginas en tapa blanda componen Pan de ajo: 1 (Novela gráfica), de Sabela Prendes, en Les Editorial. No hay Kindle ni audiolibro entre los formatos disponibles, así que la lectura juvenil en viñetas queda en ese volumen impreso en castellano. Su publicación editorial es el 25 de marzo de 2026.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aristóteles, de Alecos Papadatos, también figura entre las lecturas afines en formato gráfico, pero su título remite a Aristóteles. Pan de ajo: 1 (Novela gráfica) se separa por ese objeto cotidiano, el pan de ajo, y por su numeración inicial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388003332"
       ]
     }
   ],

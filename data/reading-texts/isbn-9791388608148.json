@@ -1,28 +1,39 @@
 {
   "id": "isbn-9791388608148",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a profesionales y estudiantes interesados en incorporar la inteligencia artificial al ámbito policial. Su enfoque metodológico resulta menos pertinente para quienes buscan una introducción general a esta tecnología sin vinculación con una actividad profesional concreta.",
+      "texto": "La función policial es el terreno de Modelo IA-POL: metodología para la integración de la inteligencia artificial en la función policial, de Jesús Martínez Chamorro. Su subtítulo anuncia una metodología, no una panorámica general sobre inteligencia artificial.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 96 páginas y permite consultar la metodología en un volumen físico de extensión reducida. Facilita el subrayado, la incorporación de anotaciones y su utilización como material de consulta durante sesiones formativas.",
+      "texto": "Palmito Books lo publica en tapa blanda con 96 páginas. Es un volumen breve para una metodología completa de integración en la función policial.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "categorias"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inteligencia artificial aplicada a la gestión administrativa: recursos didácticos para FP. también aplica la inteligencia artificial a un ámbito profesional concreto, pero el suyo es la gestión administrativa y la FP. Modelo IA-POL se limita a la función policial y se presenta como metodología de integración.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388402326"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a62868655e46828",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2eda5bd9fc079753",
+  "origen": "meta-web"
 }

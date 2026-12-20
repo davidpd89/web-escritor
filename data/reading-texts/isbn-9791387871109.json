@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores adultos de novela histórica interesados en Herodes El Grande (Best Seller | Ficción). Con 592 páginas y la firma de José Luis Corral y Antonio Piñero, no encaja con quien busque una lectura corta o ajena al pasado y a la religión.",
+      "texto": "José Luis Corral y Antonio Piñero firman Herodes El Grande (Best Seller | Ficción), con Herodes como figura central del título. Son 592 páginas de novela histórica en Penguin Bolsillo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Penguin Bolsillo reúne las 592 páginas en libro de bolsillo para leer en papel. En Kindle se evita cargar ese volumen y se puede retomar la lectura en el móvil.",
+      "texto": "Herodes El Grande (Best Seller | Ficción) alcanza 592 páginas en tapa blanda de Penguin Bolsillo y también figura en Kindle. José Luis Corral y Antonio Piñero firman la edición fechada el 2026-03-26. Entre bolsillo impreso y Kindle se reparten las opciones citadas.",
       "evidencias": [
-        "editorial",
-        "edicion",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Matar al rey (Best Seller | Ficción), de José Luis Corral, comparte autor y colección, pero centra el título en matar al rey. Te he llamado por tu nombre (Saga Jesús de Nazaret 1) (Best Seller | Ficción) se identifica como inicio de saga, algo que no hace Herodes El Grande (Best Seller | Ficción).",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788413145570",
+        "isbn-9788466379625"
       ]
     }
   ],

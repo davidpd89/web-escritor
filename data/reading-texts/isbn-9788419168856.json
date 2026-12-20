@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yoko Kondo presenta La barca de cinco colores (Manga) para quien lee cómic y novela gráfica con interés por arte y diseño. Quien busque narrativa solo en texto o un álbum infantil encontrará un formato distinto.",
+      "texto": "Yoko Kondo firma La barca de cinco colores (Manga), una obra en formato manga de 208 páginas. Quien busca lectura gráfica breve, sin una serie numerada en el título, encuentra aquí un volumen cerrado de Gallo Nero Ediciones.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Yoko Kondo firma La barca de cinco colores (Manga) en tapa blanda de Gallo Nero Ediciones, con 208 páginas. El volumen flexible se abre y se transporta con facilidad para leer viñetas en papel, mientras que quien prefiera pantalla tendrá que contar con que los formatos disponibles se limitan a esa edición física.",
+      "texto": "208 páginas componen el volumen de Gallo Nero Ediciones en tapa blanda. Ese es el único formato recogido para La barca de cinco colores (Manga), sin alternativa en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Beethoven: el manga: 0, de Jun Matsuura, comparte con La barca de cinco colores (Manga) el formato manga, aunque su título anuncia un número 0. BECK (edición kanzenban) 17 (Shônen), de Harold Sakuishi, se diferencia por llegar al 17, frente al volumen sin numeración de Yoko Kondo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788416763443",
+        "isbn-9788410305922"
       ]
     }
   ],

@@ -4,27 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hojas de hierba encaja con lectores interesados en la poesía de Walt Whitman y en la lectura pausada de textos poéticos. Sus 352 páginas ofrecen una extensión considerable para quienes buscan un volumen de poesía, frente a quienes prefieren una novela con una trama definida.",
+      "texto": "Walt Whitman firma Hojas de hierba en una edición en castellano de Austral Editorial fechada el 2026-10-14. Sus 352 páginas se inscriben en poesía con el respaldo del catálogo de la editorial.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Austral Editorial resulta adecuada para conservar el volumen en una biblioteca personal o entregarlo como regalo. Sus 352 páginas permiten distribuir la lectura en distintas sesiones y regresar a los poemas sin necesidad de seguir una lectura consecutiva.",
+      "texto": "Tapa dura es el único formato de Hojas de hierba en el catálogo, en una edición de 352 páginas en castellano. El sello Austral Editorial registra esta ficha con ISBN 9788467083859 y fecha de publicación 2026-10-14, sin versión en tapa blanda, Kindle ni audiolibro. En el apartado de poesía de Walt Whitman, la decisión se reduce a elegir o no este volumen físico.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de canadá: 6 (Eidos), de Walt Whitman mantiene la voz del mismo autor respecto a Hojas de hierba, pero adopta el registro de diario y viaje. Antología poética (Austral Poesía), de Alfonsina Storni reúne otra selección de versos dentro del mismo sello con una trayectoria poética diferente.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788494425288",
+        "isbn-9788467058925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f72c45cae4b7db0a",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

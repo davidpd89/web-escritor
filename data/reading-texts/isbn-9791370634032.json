@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Retorno, de Ramón Cano, se dirige a lectores interesados en la autoayuda y el desarrollo personal. Sus 294 páginas lo sitúan entre las lecturas de cierta extensión dentro de este ámbito. No responde a la búsqueda de una novela de aventuras, fantasía o misterio.",
+      "texto": "Ramón Cano titula Retorno un libro de desarrollo personal de 294 páginas. La palabra retorno resume el asunto para quien busca autoayuda organizada en torno a volver, según el título de esta edición de Letrame.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Retorno está disponible en tapa blanda, con 294 páginas en castellano. Esta edición física de Letrame Grupo Editorial permite consultar y retomar pasajes sin depender de un dispositivo electrónico. Es una opción de lectura en papel para quien prefiere manejar un volumen de extensión media.",
+      "texto": "Retorno, de Ramón Cano, sale en tapa blanda con Letrame Grupo Editorial y suma 294 páginas en castellano. Su fecha de publicación es el 15 de diciembre de 2026 y los formatos disponibles no añaden tapa dura, Kindle ni audiolibro a esa edición impresa.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "edicion",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "edicion"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ahora que eres sin forma, de Helen Hamilton, se sitúa cerca de Retorno por el lenguaje de transformación personal de ambos títulos. Ramón Cano usa una sola palabra, retorno, mientras que Helen Hamilton formula el cambio como ser sin forma.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388225321"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a17a42f9992d578",
-  "origen": "copilot-web"
+  "fuente_hash": "d47fb05ce66d6c64",
+  "origen": "meta-web"
 }

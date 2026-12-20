@@ -4,32 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Silentium, de Oscar Sign, reúne filosofía, poesía y ensayo en 226 páginas en castellano. Encaja con quien busca reflexión breve editada por Oscar Sign en tapa dura el 27 de noviembre de 2026. Quien espera novela narrativa extensa no lo encontrará aquí.",
+      "texto": "Silentium, de Oscar Sign, se sitúa entre la poesía, el ensayo y la filosofía. Su clasificación reúne esas formas de escritura, por lo que interesa a lectores que buscan una obra vinculada tanto a la expresión poética como a la reflexión filosófica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 226 páginas de Oscar Sign aguantan mejor el subrayado y el regalo. En Kindle, el mismo contenido en castellano se lleva entero en el móvil para lectura intermitente.",
+      "texto": "Silentium puede adquirirse en tapa dura o Kindle. La edición física de Oscar Sign tiene 226 páginas en castellano y está identificada con el ISBN 9791399338423; Kindle constituye la alternativa digital de esta misma obra.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "editorial",
-        "formato_edicion",
-        "idioma"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En las esquinas del firmamento: ¿Qué universos aún no hemos explorado? ¿Cómo no sentir que subsiste un misterio siempre más grande que todo lo pensado y todo lo percibido?: 4 (ARS NOVA) comparte con Silentium su vinculación con la reflexión filosófica. Carlos Blanco plantea preguntas explícitas sobre el conocimiento y el misterio, mientras Oscar Sign presenta una obra titulada Silentium, clasificada también como poesía y ensayo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788418536939"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "264ec2731cc1322c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

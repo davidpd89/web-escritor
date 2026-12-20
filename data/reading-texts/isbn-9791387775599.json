@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rosalía: Un icono del pop mundial (Tendencias y Aficiones), de Adrian Besley, encaja con lectores de biografías y memorias interesados en el pop actual y en arte y diseño. No encaja con quien busca ficción o manual práctico, porque la obra se presenta como relato biográfico.",
+      "texto": "Rosalía es el centro de Rosalía: Un icono del pop mundial (Tendencias y Aficiones), de Adrian Besley. Quien siga su figura pública encuentra un retrato biográfico, no una novela.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,11 +13,23 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura y Kindle, con 256 páginas en tapa dura. La tapa dura sirve para regalo y estantería y aguanta la relectura; en Kindle se consulta y se transporta sin peso.",
+      "texto": "Oberon lo edita en tapa dura con 256 páginas y también en Kindle. El impreso es el volumen en tapa dura de esa extensión.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El precio de ser Ignacio Sánchez Mejías, de Fernando Olalla Carabias, centra su título en el coste de ser Ignacio Sánchez Mejías. Rosalía: Un icono del pop mundial (Tendencias y Aficiones), de Adrian Besley, centra el suyo en Rosalía como icono del pop. Uno mira a una figura del toreo por su nombre propio y el otro a una cantante por su alcance mundial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399315370"
       ]
     }
   ],

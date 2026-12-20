@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para familias que buscan una lectura ilustrada de 32 páginas sobre carreras, con texto en castellano de Richard Bass. No encaja si buscas capítulos largos o novela, porque es un álbum de extensión corta pensado para lectura compartida.",
+      "texto": "Taz Turbo protagoniza una mañana a las carreras en el libro de Richard Bass. Con 32 páginas de RBG Publishing, se dirige al público infantil que sigue a un personaje nombrado en el título.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 32 páginas de RBG Publishing funcionan bien para manos pequeñas y para dejar en la estantería infantil. En Kindle se lleva en el móvil para viajes y lecturas rápidas fuera de casa, manteniendo el mismo contenido.",
+      "texto": "32 páginas tiene RBG Publishing en tapa blanda para Taz Turbo y la Mañana a las Carreras. También consta en Kindle, única alternativa digital a ese impreso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
+        "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Billy, el monstruo comecalcetines / Billy, the Sock-Eating Monster, de Arely Oliva, comparte protagonista infantil nombrado en el título. Difiere en el personaje y el conflicto sugerido: un monstruo comecalcetines frente a Taz Turbo y las carreras.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073865128"
       ]
     }
   ],

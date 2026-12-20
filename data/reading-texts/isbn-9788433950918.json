@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las cosas que llevaban los hombres que lucharon (Compactos) de Tim O'Brien encaja con quien busca relatos de 272 páginas incluidos por Editorial Anagrama en historia, narrativa contemporánea y aventuras. No encaja con quien evita narraciones centradas en hombres que lucharon.",
+      "texto": "Los hombres que participaron en combates y los objetos que llevaban constituyen la referencia central de Las cosas que llevaban los hombres que lucharon (Compactos), de Tim O'Brien. La obra pertenece al género de relatos y se vincula editorialmente con la historia, la narrativa contemporánea y las aventuras.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda dentro de la edición de Editorial Anagrama, con 272 páginas. Ese formato permite llevar Las cosas que llevaban los hombres que lucharon (Compactos) como libro de bolsillo y subrayar los relatos.",
+      "texto": "Las cosas que llevaban los hombres que lucharon (Compactos) se publica en tapa blanda, con 272 páginas. Editorial Anagrama presenta esta edición en castellano dentro de Compactos, con fecha del 16 de septiembre de 2026 e ISBN 9788433950918.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos autobiográficos: Volumen I (Narrativas hispánicas), de Álvaro Pombo, comparte con Las cosas que llevaban los hombres que lucharon el formato de relatos y una vinculación con experiencias humanas. Álvaro Pombo identifica expresamente sus cuentos como autobiográficos, mientras que Tim O'Brien centra el título de su obra en hombres que lucharon y en los objetos asociados a su experiencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788433947840"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ef431d6a64f6294d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

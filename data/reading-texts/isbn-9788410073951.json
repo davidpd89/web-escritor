@@ -4,34 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la poesía contemporánea y en el contraste entre distintas tradiciones literarias. Quienes prefieran una historia continua, con personajes y una trama definida, encontrarán aquí una propuesta diferente: una selección colectiva de poesía andaluza y marroquí.",
+      "texto": "Rafael Ballesteros, Juana Castro, Tahar Ben Jelloun y Ana Rossetti figuran entre las voces de Almenara. Quien busca poesía andaluza y marroquí contemporánea reunida en antología tiene ambos territorios en el subtítulo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La lectura propone un acercamiento colectivo a la creación poética contemporánea de ámbito andaluz y marroquí. La presencia de autores como Luis García Montero, Tahar Ben Jelloun y Ana Rossetti permite alternar distintas voces literarias dentro de un mismo volumen.",
+      "texto": "Antología contemporánea de la poesía andaluza y marroquí define el tipo de lectura de Almenara. Colección Azul Poéticas y el n.º 2 sitúan el volumen de Valparaíso Ediciones como entrega numerada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 302 páginas de poesía. El formato físico facilita una lectura discontinua, la incorporación de marcas entre poemas y la recuperación de textos concretos durante sucesivas consultas.",
+      "texto": "Valparaíso Ediciones reunió Almenara en 302 páginas en tapa blanda, como n.º 2 de Colección Azul Poéticas. El ISBN 9788410073951 está fechado el 2024-10-28 y corresponde a la antología en castellano de poesía andaluza y marroquí. No consta tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología personal (Poesía), de Luis García Montero, recoge a un solo autor presente también en Almenara. Almenara amplía el foco a poesía andaluza y marroquí con muchas voces, frente a la antología personal de Luis García Montero.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788437508535"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d1fbfeeb1482da29",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

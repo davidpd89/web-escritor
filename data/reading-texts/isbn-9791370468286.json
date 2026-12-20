@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción interesados en relatos que exploran los límites del tiempo desde una perspectiva fantástica. Sus 152 páginas ofrecen una lectura de extensión reducida, frente a las preferencias de quienes buscan obras largas de este género.",
+      "texto": "Alhacén acompaña los viajes que María Luisa Calvo Padilla presenta como relato fantástico en las fronteras del tiempo. Con 152 páginas y clasificación de ciencia ficción, es una lectura breve para quien busca desplazamiento temporal con un compañero nombrado en el título.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Grupo Editorial Círculo Rojo contiene 152 páginas en castellano. Su extensión permite abordar el relato de ciencia ficción durante un fin de semana o repartirlo entre varios trayectos en transporte público. El formato físico también permite marcar pasajes y volver a ellos durante la lectura sin depender de un dispositivo electrónico.",
+      "texto": "Grupo Editorial Círculo Rojo edita El misterio de mis viajes con Alhacén en tapa blanda, con 152 páginas. No figuran Kindle ni audiolibro entre sus formatos.",
       "evidencias": [
         "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Camino de Espejos, de Juan José Fernández-Santiago, sugiere un trayecto como eje del título. María Luisa Calvo Padilla precisa viajes con Alhacén y fronteras del tiempo, un anclaje más concreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370609481"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b688dda978b6eb5e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

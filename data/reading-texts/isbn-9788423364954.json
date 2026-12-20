@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee ensayo en castellano y acepta un volumen largo, de 560 páginas, de Jaume Cabré. No encaja con quien busque ficción narrativa o una lectura corta para intercalar entre novelas.",
+      "texto": "Jaume Cabré reúne aquí tres piezas ensayísticas en Áncora & Delfín, una propuesta para quien sigue su obra fuera de la novela. Tres ensayos (Áncora & Delfín) se sitúa también junto a biografías y memorias según Ediciones Destino.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "idioma"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, el libro se maneja mejor para subrayar y llevar de un sitio a otro, aunque sus 560 páginas pesan en la bolsa. En Kindle, esa extensión se lee en el móvil o en un lector sin cargar el volumen completo.",
+      "texto": "560 páginas componen el volumen de Ediciones Destino en tapa blanda. Kindle es la otra vía de lectura para Tres ensayos (Áncora & Delfín), sin audiolibro entre los formatos recogidos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprendiendo a vivir: 13 (Biblioteca Clarice Lispector), de Clarice Lispector, comparte con Jaume Cabré el terreno de la escritura reflexiva breve. Frente a esa recopilación, Tres ensayos (Áncora & Delfín) se organiza en tres textos extensos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410415836"
       ]
     }
   ],

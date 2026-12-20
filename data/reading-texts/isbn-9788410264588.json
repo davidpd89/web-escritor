@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hideshi Hino firma un cómic de terror de 212 páginas para quien lee novela gráfica inquietante. Quien busque una historia infantil o sin elementos de terror encontrará una propuesta opuesta.",
+      "texto": "El niño gusano, de Hideshi Hino, combina el terror con la narración gráfica. El título presenta una figura infantil asociada a un gusano, una imagen corporal que define su identidad dentro del género. Su planteamiento corresponde a lectores interesados en el terror contado mediante imágenes y secuencias gráficas.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El niño gusano, de Hideshi Hino, suma 212 páginas en tapa blanda, único formato disponible. En papel se aprecian las viñetas a página completa y se puede volver atrás para revisar una escena de terror sin ampliar la pantalla. Quien lea cómic en tableta no tendrá esa alternativa en esta edición.",
+      "texto": "Ediciones la Cúpula publica El niño gusano en tapa blanda, con 212 páginas. La edición en castellano de Hideshi Hino lleva el ISBN 9788410264588. El volumen corresponde a una obra de cómic y novela gráfica publicada el 2026-06-11.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carne desgarrada, de Taro Bonten, comparte con El niño gusano, de Hideshi Hino, el uso de imágenes corporales perturbadoras como referencia central del título. La diferencia está en el elemento anunciado: Carne desgarrada destaca una lesión física, mientras que El niño gusano relaciona una figura infantil con un animal. La obra de Hideshi Hino pertenece al terror gráfico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387995416"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ad285c19f0984231",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

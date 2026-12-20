@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio y ciencia ficción interesados en experimentar con la narrativa interactiva. Sus 488 páginas ofrecen una lectura extensa, menos adecuada para quienes prefieren relatos breves o novelas de estructura convencional.",
+      "texto": "El Bucle (Edición premium y ampliada): Novela interactiva (Voces de hoy) plantea una lectura de ficción interactiva vinculada al misterio y la ciencia ficción. Ramón Merino Collado firma una obra cuyo formato narrativo se identifica expresamente como novela interactiva, un rasgo que la distingue de las novelas de desarrollo lineal.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición premium y ampliada en tapa dura tiene 488 páginas y resulta apropiada para conservar el volumen físico o regalarlo. El formato Kindle permite leer la obra en dispositivos compatibles sin transportar un libro de esa extensión.",
+      "texto": "El Bucle (Edición premium y ampliada): Novela interactiva (Voces de hoy) ofrece tapa dura y Kindle. La edición física de Temas de Hoy tiene 488 páginas y se presenta como premium y ampliada; Kindle figura como alternativa digital del título de Ramón Merino Collado.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuanto vemos o parecemos: Julia Z 1 (Runas) permite comparar El Bucle (Edición premium y ampliada): Novela interactiva (Voces de hoy) con otra propuesta de ficción vinculada a la ciencia ficción. Ken Liu identifica su obra mediante Julia Z y una numeración de serie, mientras Ramón Merino Collado destaca el carácter interactivo y la edición ampliada de la suya.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370091965"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9cb973038e392ace",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

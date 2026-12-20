@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de los misterios disparatados y las situaciones cómicas con elementos inquietantes. La ambientación en un cementerio y la desaparición de un cadáver pueden incomodar a quienes prefieren historias alejadas de la muerte y los sustos.",
+      "texto": "Manuela vive en un cementerio porque su padre es sepulturero, base de la novela infantil de Miguel Rojo. El misterio arranca cuando desaparecen una tarta de manzana, una manta, una cuerda y el cadáver de la señora Virtudes, con guiños de humor y sustos moderados.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 104 páginas durante las relecturas y resulta adecuada para conservar el libro en una biblioteca infantil. Kindle permite ajustar la letra y llevar la historia en un dispositivo electrónico sin añadir peso a la mochila.",
+      "texto": "Anaya Infantil y Juvenil edita Levísima (LITERATURA INFANTIL - Premio Ciudad de Málaga) en tapa dura con 104 páginas y en Kindle. La edición impresa en castellano mantiene un formato corto de 104 páginas.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "formato_edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hay que salvar a Carmelo (LITERATURA INFANTIL - Premio Ciudad de Málaga), de Agustín Sánchez Aguilar comparte el sello de literatura infantil premiada en Málaga, aunque gira en torno a un rescate distinto del enigma funerario de Miguel Rojo. Los Titanes del Fútbol. El misterio del vestuario prohibido: Libro 7 (LITERATURA INFANTIL - Narrativa infantil), de J. R. Barat también mezcla misterio e infancia, pero traslada la intriga al deporte escolar.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788469888889",
+        "isbn-9791388346101"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8564d009c0d9c984",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

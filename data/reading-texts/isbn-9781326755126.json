@@ -1,32 +1,44 @@
 {
   "id": "isbn-9781326755126",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Introducción a la Criminología para policías.: La decisión de deliquir desde la perspectiva de la moralidad. encaja con lectores adultos en formación policial interesados en criminología, en la obra de Santiago Pérez Otero y Juan Rafael Parejo Rubio. El título lo dirige a policías, por lo que no es una lectura general de ficción.",
+      "texto": "Policías es el destinatario nombrado en Introducción a la Criminología para policías. Santiago Pérez Otero y Juan Rafael Parejo Rubio plantean la decisión de deliquir desde la perspectiva de la moralidad en 90 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Introducción a la Criminología para policías.: La decisión de deliquir desde la perspectiva de la moralidad., de Santiago Pérez Otero y Juan Rafael Parejo Rubio, solo consta en la edición de Lulu.com en tapa blanda, de 90 páginas, publicada el 2024-12-24. Es un manual breve en papel para estudiar, subrayar y llevar a clase o al trabajo sin cargar un tomo grande.",
+      "texto": "Introducción a la Criminología para policías., de Santiago Pérez Otero y Juan Rafael Parejo Rubio, salió el 2024-12-24 en Lulu.com. El manual suma 90 páginas en tapa blanda y en castellano, con ISBN 9781326755126, una extensión introductoria acorde con su título. La única presentación recogida es esa encuadernación blanda.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
         "fecha_publicacion",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desafíos de la seguridad y la criminología en la era global (monografico) comparte el campo de la criminología. Introducción a la Criminología para policías. se diferencia por su carácter introductorio y por dirigirse expresamente a policías.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370117085"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "98db16908b0c16bf",
+  "fuente_hash": "ce10e417d1c38a85",
   "origen": "meta-web"
 }

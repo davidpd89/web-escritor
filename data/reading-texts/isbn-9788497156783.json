@@ -1,33 +1,45 @@
 {
   "id": "isbn-9788497156783",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cuerpo y la sangre del Señor: 2 (Biblioteca medieval), de Pascasio Radberto, se orienta a lectores interesados en la doctrina cristiana y los textos religiosos medievales. Sus 376 páginas permiten abordar una materia teológica concreta. No responde a la búsqueda de una novela ambientada en la Edad Media ni de una guía práctica de espiritualidad cotidiana.",
+      "texto": "Biblioteca medieval acoge este texto de Pascasio Radberto sobre el cuerpo y la sangre del Señor. El título lo identifica como el n.º 2, así que conviene situarlo junto a otros volúmenes de la colección. Editorial Ciudad Nueva lo clasifica en religión y espiritualidad, con referencias a la Edad Media.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El cuerpo y la sangre del Señor: 2 (Biblioteca medieval) puede leerse en tapa blanda o en Kindle. La edición física de Editorial Ciudad Nueva reúne 376 páginas y permite mantener el volumen como libro de consulta; Kindle facilita llevar la lectura en un dispositivo compatible. Ambos formatos ofrecen dos maneras de acceder a esta obra religiosa en castellano.",
+      "texto": "376 páginas forman el ejemplar en tapa blanda de Editorial Ciudad Nueva. Kindle ofrece la alternativa digital para El cuerpo y la sangre del Señor: 2 (Biblioteca medieval), de Pascasio Radberto. Ambas opciones están en castellano y la publicación se fecha el 17 de febrero de 2026.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
         "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El sacramento del altar: 3 (Biblioteca Medieval), de Guillaume de Saint-Thierry, comparte colección y materia sacramental, con el altar como centro frente al cuerpo y la sangre del Señor. El Espíritu Santo: 11 (Biblioteca de Patrística), de Cirilo, Santo, Obispo de Jerusalén, cambia de colección y de tema.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788497157094",
+        "isbn-9788497156943"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bed991dcb186427d",
-  "origen": "copilot-web"
+  "fuente_hash": "5ae952ead82fd390",
+  "origen": "meta-web"
 }

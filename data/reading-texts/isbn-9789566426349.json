@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca un ensayo breve de 154 páginas sobre cine vinculado a arte y diseño. No encaja con quien espera una guía práctica de economía o un manual técnico, por su planteamiento ensayístico.",
+      "texto": "Cine y guerra se cruzan ya en el título Cine-máquinas de guerra, de Sonia Rangel, clasificado como ensayo y arte y diseño. Con 154 páginas, es una lectura breve para seguir ese cruce sin enfrentarse a un tratado extenso sobre cine.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Cine-máquinas de guerra de Sonia Rangel es un volumen ligero de 154 páginas fácil de llevar a clase o a la biblioteca. En Kindle ocupa poco y permite consultar sus referencias de ensayo y arte y diseño en el móvil.",
+      "texto": "Sonia Rangel puede leerse en tapa blanda de Ediciones Metales Pesados o en Kindle, ambas vías para Cine-máquinas de guerra. El impreso en castellano tiene 154 páginas y fecha del 2026-08-01, dentro de ensayo y arte y diseño. La decisión es papel blando frente a pantalla, porque no hay audiolibro para este ensayo sobre cine y guerra.",
+      "evidencias": [
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La pantalla erógena, de Cloe Masotta Lijtmaer, también mira la pantalla desde el ensayo. Cine-máquinas de guerra desplaza ese foco hacia la guerra, mientras el título afín lo anuncia desde lo erógeno.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789566426400"
       ]
     }
   ],

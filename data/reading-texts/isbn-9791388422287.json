@@ -4,31 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en la ciencia ficción que combina aventuras, resistencia frente al poder y conflictos medioambientales. La dimensión filosófica y la amenaza de destrucción planetaria lo alejan de las historias centradas exclusivamente en el romance.",
+      "texto": "Tras El tercer planeta, Murasaki e Hipatia vuelven junto al Taita Querubín, Juahi y Alqahtani. Su misión reúne piezas del Cristal de Poder, con Nariño, Colombia, como territorio clave de la aventura juvenil.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El despertar combina ciencia ficción ecológica con una búsqueda de alcance planetario. La tecnología como instrumento de dominación introduce cuestiones sobre la libertad individual, mientras que la ambientación en Nariño, Colombia, incorpora la tradición ancestral al conflicto. La historia continúa los acontecimientos de El tercer planeta.",
+      "texto": "El Consejo de los Híbridos controla a la humanidad mediante tecnología y control de la conciencia. Ciencia, memoria ancestral y naturaleza se cruzan con una presencia intergaláctica atraída por el cristal.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 242 páginas en un volumen de extensión moderada, adecuado para alternar la lectura doméstica con los desplazamientos. Kindle permite llevar la obra completa en un dispositivo electrónico y ajustar el tamaño de letra.",
+      "texto": "242 páginas tiene El despertar en tapa blanda de Universo de Letras. Kindle ofrece la alternativa digital a esa misma novela.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Proyecto Hail Mary (edición deluxe) se presenta como obra de Andy Weir, lejos del arraigo latinoamericano y de Nariño, Colombia. De la Tierra a la Luna | Julio Verne | Colección Maestros del Fantástico mira a la Luna, mientras El despertar busca fragmentos del Cristal de Poder en la Tierra.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410466876",
+        "isbn-9788411490801"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e6bb915a9fa40b12",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

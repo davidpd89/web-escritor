@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan combinar el misterio y las relaciones sentimentales dentro de una narración gráfica. Se aleja de las preferencias de quienes buscan exclusivamente una historia romántica sin elementos de intriga.",
+      "texto": "PRIEST firma Entre líneas 03: 3, título que lo identifica como el n.º 3, dentro de una propuesta vinculada a romance y a misterio y thriller. Quien sigue Entre líneas necesita ubicar ese tercer volumen antes de continuar la serie. La autoría única de PRIEST también lo distingue de entregas firmadas por equipos de varios nombres.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 404 páginas en castellano. La cubierta flexible permite reducir el peso frente a una encuadernación rígida de extensión equivalente, especialmente para quienes transportan sus lecturas.",
+      "texto": "Norma Editorial reúne Entre líneas 03: 3 en tapa blanda con 404 páginas. No figura tapa dura ni edición en Kindle o audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las tres estrellas de la calamidad 3, de PRIEST, comparte autoría y un número 3 visible en el título. Entre líneas 03: 3 se diferencia por el nombre de su serie, Entre líneas, frente a Las tres estrellas de la calamidad 3.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467978391"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "740e5bf4f6a07e62",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

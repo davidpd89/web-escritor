@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una novela de Marcela Serrano de 328 páginas. Quien busque poesía, aunque la edición la relaciona también con ese término, debe tener en cuenta que el título se presenta dentro de Hispánica.",
+      "texto": "Marcela Serrano firma El albergue de las mujeres tristes en la colección Hispánica de Alfaguara. Su título centra la lectura en un albergue y en mujeres tristes, dentro de la narrativa contemporánea.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "titulo"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa blanda de Alfaguara para esta edición. Con 328 páginas, es un formato manejable para leer fuera de casa y para guardar sin el peso de una encuadernación rígida.",
+      "texto": "Alfaguara recuperó El albergue de las mujeres tristes el 2024-09-05 para su 60.º aniversario, en la colección Hispánica. Marcela Serrano suma 328 páginas en tapa blanda y en castellano, sin Kindle ni audiolibro listados.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amado amo (Hispánica), de Rosa Montero, comparte colección Hispánica con El albergue de las mujeres tristes. Bariloche (Hispánica), de Andrés Neuman, pone un lugar en el título, mientras Marcela Serrano pone un albergue y sus mujeres.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387975548",
+        "isbn-9788420403663"
       ]
     }
   ],

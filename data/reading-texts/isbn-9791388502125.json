@@ -1,28 +1,41 @@
 {
   "id": "isbn-9791388502125",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a estudiantes y profesionales interesados en robótica, simulación y control del movimiento de manipuladores. Su especialización en el modelo KUKA AGILUS delimita el público frente a quienes buscan una introducción general a la robótica o una lectura científica de carácter recreativo.",
+      "texto": "Raúl Cuadros Tardío y Andrea Martín Parra encabezan Simulación y control cinemático de un robot manipulador KUKA AGILUS, entre ocho autores. Son 168 páginas de manuales y formación centradas en ese robot manipulador KUKA AGILUS.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 168 páginas dedicadas a la simulación y la cinemática del KUKA AGILUS. El formato impreso permite mantener el manual abierto junto al ordenador durante sesiones de estudio, incorporar anotaciones y señalar los contenidos técnicos que requieran consultas posteriores.",
+      "texto": "Palmito Books, S.l. publica Simulación y control cinemático de un robot manipulador KUKA AGILUS en tapa blanda, con 168 páginas. No figura en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tópicos selectos de oncología I comparte carácter técnico y colectivo con Simulación y control cinemático de un robot manipulador KUKA AGILUS, pero trata de oncología. Este libro se diferencia por ocuparse de la simulación y el control cinemático de un robot manipulador KUKA AGILUS.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388349973"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db2fb9fcb0cd6121",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0a653e7eaae5dc76",
+  "origen": "meta-web"
 }

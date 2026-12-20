@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores que disfrutan de las historias románticas combinadas con elementos de ciencia ficción y prefieren dedicar tiempo a una lectura extensa. Sus 689 páginas pueden alejar a quienes buscan una novela breve o un romance estrictamente realista.",
+      "texto": "El Cambio: Libro I: Amor (Egia) combina romance y ciencia ficción, con el amor como elemento destacado en el título. K. Betancourt presenta una obra extensa vinculada a Egia; la denominación Libro I identifica este volumen como el inicio numerado de una propuesta narrativa.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 689 páginas en un ejemplar físico para leer en casa o conservar en la biblioteca. Kindle facilita la lectura durante desplazamientos y permite continuarla desde un dispositivo compatible sin transportar el volumen.",
+      "texto": "El Cambio: Libro I: Amor (Egia) se ofrece en tapa blanda y Kindle. La edición impresa de Cristina Morales Sánchez reúne 689 páginas en castellano y lleva el ISBN 9788409949236; Kindle permite adquirir el mismo título en formato digital.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Principe Azaar: Me Enamore de Una Terricola comparte con El Cambio: Libro I: Amor (Egia) la combinación de romance y elementos asociados a la ciencia ficción. Daniela Melessi plantea desde el título una relación amorosa entre un príncipe y una terrícola, mientras K. Betancourt presenta el amor como eje de una obra titulada El Cambio y vinculada a Egia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9798223384946"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9ad0cc51effad11c",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

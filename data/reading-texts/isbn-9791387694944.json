@@ -1,31 +1,46 @@
 {
   "id": "isbn-9791387694944",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La transformación de una escena vinculada al canto es el asunto que plantea Cantar sin permiso: Una escena en transformación, de Toni Castarnado. Sus 416 páginas y su clasificación editorial como ensayo lo sitúan entre las lecturas de no ficción para adultos. No responde a quien busca una novela de ficción con una trama narrativa.",
+      "texto": "Cantar sin permiso: Una escena en transformación, de Toni Castarnado, se clasifica en Ensayo y Arte y diseño en Sílex Ediciones. Sus 416 páginas indican un desarrollo extenso sobre esa escena en transformación, publicado el 2026-02-11.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 416 páginas, Cantar sin permiso: Una escena en transformación se presenta en tapa blanda, publicada por Sílex Ediciones. Es una edición física de extensión considerable, más apropiada para una lectura continuada en papel que para quien necesita llevar un volumen especialmente breve. El texto está publicado en castellano.",
+      "texto": "416 páginas en tapa blanda de Sílex Ediciones, ISBN 9791387694944, forman Cantar sin permiso: Una escena en transformación, de Toni Castarnado. No consta Kindle ni audiolibro para esta edición en castellano.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
+        "isbn13",
+        "titulo",
+        "autores",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historias de la escena, de José Luis González Subías, también nombra la escena en su título. Cantar sin permiso: Una escena en transformación precisa cantar sin permiso y una transformación, frente a las historias del otro título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388302435"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a260623f52c6c5fe",
-  "origen": "copilot-web"
+  "fuente_hash": "3b8e7b8acad73cb7",
+  "origen": "meta-web"
 }

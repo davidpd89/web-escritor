@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías y memorias y desarrollo personal que quieren el testimonio en primera persona de Demelza Gómez Tocino. No encaja con quien busca ficción o ensayo técnico, porque Mientras encajan las piezas se encuadra en autoayuda y relato vital.",
+      "texto": "Mientras encajan las piezas, de Demelza Gómez Tocino, se sitúa entre el desarrollo personal y las biografías y memorias. El título utiliza la imagen de unas piezas que van encontrando su lugar, vinculada a un proceso de reorganización personal. Su clasificación editorial incluye expresamente la autoayuda.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle. La tapa blanda de 145 páginas de Universo 33 sirve para subrayar y prestar; el Kindle permite llevar esas 145 páginas en el móvil y ajustar letra.",
+      "texto": "Mientras encajan las piezas ofrece tapa blanda y Kindle. La edición impresa de Universo 33 contiene 145 páginas y está publicada en castellano. Kindle constituye la alternativa digital para esta obra de Demelza Gómez Tocino.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Del barro a la luz comparte con Mientras encajan las piezas el uso de imágenes de transformación personal en sus títulos. Raquel Zafra plantea un paso del barro a la luz, mientras que Demelza Gómez Tocino utiliza la idea de piezas que encuentran su posición. Cómo aprender a querer (me) introduce una referencia más explícita al aprendizaje del afecto hacia uno mismo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388424373",
+        "isbn-9791399224870"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6d735e14d7046f28",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

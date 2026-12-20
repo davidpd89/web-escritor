@@ -4,19 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos que prefieren los relatos a una novela extensa. Con 168 páginas, Benjamín Labatut ofrece una lectura breve en extensión; no encaja con quien busque un ensayo o un libro infantil.",
+      "texto": "168 páginas de relatos en Narrativas hispánicas forman La Antártica empieza aquí (Narrativas hispánicas), de Benjamín Labatut. Editorial Anagrama lo sitúa en relatos, con la Antártica como lugar nombrado desde el título para quien busca cuento breve en esa colección.",
       "evidencias": [
-        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "titulo",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 168 páginas forman un volumen ligero para llevar y releer por partes. La opción Kindle concentra el mismo contenido en el móvil o el lector electrónico, sin cargar con el ejemplar impreso.",
+      "texto": "Editorial Anagrama ofrece La Antártica empieza aquí (Narrativas hispánicas), de Benjamín Labatut, en Tapa blanda de 168 páginas y en Kindle, en castellano. Publicado el 11 de marzo de 2026, no consta en audiolibro este volumen de relatos.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos autobiográficos: Volumen I (Narrativas hispánicas) comparte Narrativas hispánicas y se declara autobiográfico, frente a La Antártica empieza aquí (Narrativas hispánicas). Doce cuentos de posguerra (Panorama de narrativas) cuenta doce cuentos de posguerra, no un comienzo en la Antártica.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433947840",
+        "isbn-9788433949929"
       ]
     }
   ],

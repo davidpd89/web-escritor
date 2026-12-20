@@ -1,31 +1,44 @@
 {
   "id": "isbn-9789560116888",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos y profesionales interesados en psicología y bienestar, con autoría de Lucio Rehbein y Diego Manríquez. No encaja con quien busca autoayuda breve, porque Estudios de Psicología. 25 años de contribuciones al desarrollo y bienestar de las personas tiene 450 páginas.",
+      "texto": "25 años de contribuciones articulan Estudios de Psicología. 25 años de contribuciones al desarrollo y bienestar de las personas, de Lucio Rehbein y Diego Manríquez. Es un volumen de estudios de psicología, con 450 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de RIL Editores es la única opción para consultar por secciones un volumen de psicología de 450 páginas. En mesa de estudio se pueden marcar capítulos y volver a los estudios de Lucio Rehbein y Diego Manríquez sin depender de una pantalla. Para transportarlo a diario resulta grueso y no consta edición en Kindle.",
+      "texto": "Lucio Rehbein y Diego Manríquez firman Estudios de Psicología. 25 años de contribuciones al desarrollo y bienestar de las personas, editado por RIL Editores el 2025-03-05 en castellano. La presentación registrada es tapa blanda de 450 páginas, con ISBN 9789560116888. Kindle, tapa dura y audiolibro no aparecen entre sus formatos.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "titulo",
         "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "formatos_disponibles",
         "numero_paginas",
-        "categorias",
-        "autores"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las huellas del apego: Cómo promover el bienestar y la seguridad emocional en la infancia y la adolescencia (Manuales prácticos), de María Josefa Lafuente Benaches, María José Cantero López, comparte psicología y bienestar. Estudios de Psicología recoge 25 años de contribuciones; el título afín se centra en apego, infancia y adolescencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788436851816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "95d07800ddfb33a5",
+  "fuente_hash": "a04dbc4871e88e8c",
   "origen": "meta-web"
 }

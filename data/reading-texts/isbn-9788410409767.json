@@ -1,31 +1,46 @@
 {
   "id": "isbn-9788410409767",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cálculo aplicado a la empresa y los negocios, de Alfonso Herrero de Egaña Espinosa de los Monteros, Mariano Matilla García, Alberto Muñoz Cabanes, encaja con quien estudia cálculo para aplicarlo a la empresa y los negocios. Sus 672 páginas indican un manual de trabajo continuado, no una lectura breve. Quien busca narrativa o divulgación general encontrará aquí otro tipo de libro.",
+      "texto": "Cálculo aplicado a la empresa y los negocios se centra en el uso del cálculo matemático dentro de la actividad empresarial. Su orientación formativa interesa a estudiantes de economía y empresa que necesitan trabajar con herramientas matemáticas. Alfonso Herrero de Egaña Espinosa de los Monteros, Mariano Matilla García y Alberto Muñoz Cabanes firman este manual especializado.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, la edición de Editorial Sanz y Torres. Sus 672 páginas piden un uso de mesa, con papel y calculadora al lado, más que una lectura de bolsillo. No hay otra edición para comparar en este libro.",
+      "texto": "Cálculo aplicado a la empresa y los negocios tiene 672 páginas en tapa blanda. Editorial Sanz y Torres publica esta edición en castellano, con el ISBN 9788410409767. El volumen impreso reúne el contenido formativo firmado por Alfonso Herrero de Egaña Espinosa de los Monteros, Mariano Matilla García y Alberto Muñoz Cabanes.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "MATEMÁTICAS APLICADAS A LA ECONOMÍA Y LA EMPRESA: Ejemplos y ejercicios resueltos de álgebra y cálculo (Libros profesionales de empresa), de Angeles Camara Sanchez, comparte con Cálculo aplicado a la empresa y los negocios la aplicación de herramientas matemáticas al ámbito empresarial. La diferencia está en el contenido anunciado: Angeles Camara Sanchez incluye ejemplos y ejercicios resueltos de álgebra y cálculo, mientras que el manual de Editorial Sanz y Torres se centra específicamente en el cálculo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411922715"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f5392a8fe6c6169d",
-  "origen": "meta-web"
+  "fuente_hash": "359a2a8ba0c6f4bf",
+  "origen": "copilot-web"
 }

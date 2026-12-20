@@ -4,34 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue temas de poder y política y quiere entender la lógica del gobierno desde el enfoque de ensayo. No encaja con quien busca ficción o manual práctico, porque el libro se presenta como Biblioteca de Ensayo / Serie mayor.",
+      "texto": "Quienes analizan incentivos de poder y supervivencia política cuentan con El Manual Del Dictador: Por qué la mala conducta es casi siempre buena política: 124 (Biblioteca de Ensayo / Serie mayor), de 368 páginas. Bruce Bueno de Mesquita y Alastair Smith plantean un ensayo denso sobre mecanismos de gobierno. Encaja mejor con lectores habituados a la teoría política que con crónicas periodísticas.",
       "evidencias": [
-        "categorias",
-        "titulo"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda por qué la mala conducta es casi siempre buena política, según plantea su propio título. Lo hace desde el análisis de poder y política que recoge Ediciones Siruela, en formato de ensayo de 368 páginas.",
+      "texto": "La argumentación gira en torno a por qué ciertas conductas políticas persisten en sistemas de poder, inscrita en la Serie mayor de Biblioteca de Ensayo. Ediciones Siruela publica el volumen en castellano el 2026-09-22. Combina el registro de ensayo con las etiquetas de política y actualidad.",
       "evidencias": [
         "titulo",
-        "categorias",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 368 páginas, sirve para lectura continuada y anotaciones. En Kindle, el mismo texto de Bruce Bueno de Mesquita y Alastair Smith se lleva entero en el móvil y permite búsquedas rápidas.",
+      "texto": "Tapa blanda y Kindle son las dos modalidades registradas para El Manual Del Dictador: Por qué la mala conducta es casi siempre buena política: 124 (Biblioteca de Ensayo / Serie mayor). La edición impresa de Ediciones Siruela reúne 368 páginas bajo el ISBN 9788418859786. Kindle aporta el acceso digital equivalente sin alterar la extensión del texto base.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Cuba no existe: Historia crítica de la Revolución (ENSAYO), de José Antonio García Simón, no se centra en un episodio revolucionario concreto ni en su revisión historiográfica. Con La actualidad de Marx, de César Ruiz Sanjuán, Clara Ramas San Miguel, comparte el terreno del ensayo político, pero evita la exégesis centrada en la tradición marxista.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399182019",
+        "isbn-9788446058366"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "169b502e3bad6b1f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

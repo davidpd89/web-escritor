@@ -1,28 +1,41 @@
 {
   "id": "isbn-9791388349645",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el bienestar y el desarrollo humano desde una perspectiva fundamentada en evidencias. Su planteamiento colectivo y sus 394 páginas lo alejan de las lecturas recreativas y de la ficción narrativa.",
+      "texto": "Calidad de vida, bienestar y desarrollo humano se abordan desde perspectivas contemporáneas basadas en evidencias, con Adrian Alvarez Macias entre sus autores. Es una obra colectiva de 394 páginas sobre esos tres conceptos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda resulta manejable para consultar y estudiar sus 394 páginas. El soporte físico permite incorporar anotaciones personales, señalar pasajes y utilizar marcadores durante las consultas posteriores.",
+      "texto": "394 páginas en tapa blanda reúnen Calidad de vida, bienestar y desarrollo humano: Perspectivas contemporáneas basadas en evidencias. Liberlibro.com A.c. consta como editorial de esta obra colectiva con Adrian Alvarez Macias entre los autores. No figura Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Horizontes del Derecho Constitucional: Reflexiones Académicas y Contemporáneas comparte el formato colectivo y académico, pero su objeto es el Derecho Constitucional. Aquí el eje es calidad de vida, bienestar y desarrollo humano.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388349744"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3ae12c5e6ce2966",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ef28b7adab3cc9dc",
+  "origen": "meta-web"
 }

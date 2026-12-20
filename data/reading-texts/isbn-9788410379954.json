@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410379954",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El segundo nacimiento. Amor. Sabiduría. Verdad, de Omraam Mikhaël Aïvanhov, encaja con quien busca lectura pausada sobre amor, sabiduría y verdad y no encaja con quien espera trama novelada de aventuras por su tono reflexivo y sus 218 páginas.",
+      "texto": "El segundo nacimiento. Amor. Sabiduría. Verdad ordena su propuesta espiritual en torno a amor, sabiduría y verdad. Omraam Mikhaël Aïvanhov la desarrolla en 218 páginas, lejos de una trama novelesca.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,22 +14,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo en Tapa blanda, con 218 páginas en edición de Prosveta. La tapa blanda de 218 páginas permite llevarlo en bolso, releer capítulos sueltos y subrayar sin peso extra.",
+      "texto": "El segundo nacimiento. Amor. Sabiduría. Verdad, de Omraam Mikhaël Aïvanhov, lleva el ISBN 9788410379954. Prosveta lo edita el 2026-11-10 en castellano, dentro de Religión y espiritualidad. Son 218 páginas impresas en tapa blanda, sin alternativa Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "isbn13",
+        "editorial",
+        "fecha_publicacion",
+        "categorias",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Pensamientos cotidianos 2027, de Omraam Mikhaël Aïvanhov, que propone textos diarios, El segundo nacimiento. Amor. Sabiduría. Verdad desarrolla en 218 páginas un único hilo con el mismo autor y mirada espiritual pero con lectura continua frente a fragmentada.",
+      "texto": "Pensamientos cotidianos 2027 comparte firma, Omraam Mikhaël Aïvanhov, con El segundo nacimiento. Amor. Sabiduría. Verdad. Aquel se anuncia como pensamientos cotidianos; este, como segundo nacimiento ligado a amor, sabiduría y verdad.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
         "autores",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410379947"
@@ -38,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86984e01dddbfb6e",
+  "fuente_hash": "6ad59689491b1b94",
   "origen": "meta-web"
 }

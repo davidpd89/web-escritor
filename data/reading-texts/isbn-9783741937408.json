@@ -1,32 +1,36 @@
 {
   "id": "isbn-9783741937408",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en arte y diseño y, en concreto, en la pintura rusa que anuncia el título Russian painting (PINTURA). Sus 480 páginas indican un volumen extenso para consultar por partes. Quien busque una introducción breve o una novela encontrará aquí un libro de arte de gran extensión.",
+      "texto": "Russian painting (PINTURA) dedica 480 páginas a la pintura rusa en la versión de Daniel Kiecol para Konemann. Atiende a quien compara escuelas pictóricas por país dentro de PINTURA.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en una edición de Konemann de 480 páginas. Con ese grosor, el papel se presta más a la consulta en mesa que a llevarlo a diario en un bolso pequeño. La tapa blanda aligera el conjunto frente a una encuadernación rígida de igual extensión.",
+      "texto": "Russian painting (PINTURA), de Daniel Kiecol, consta en tapa blanda de Konemann con 480 páginas en castellano. Su publicación editorial es del 17 de marzo de 2026, dentro de arte y diseño. Frente a otros títulos de PINTURA en tapa dura, este se ofrece solo en esa encuadernación flexible.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con American painting (PINTURA), también de Daniel Kiecol, porque ambos títulos forman parte de una misma línea sobre pintura por países. La diferencia está en el ámbito: uno se ocupa de la pintura rusa y el otro de la americana, según sus títulos. Max Liebermann (LOS GRANDES MAESTROS DEL ARTE), del mismo autor, se centra en un solo artista.",
+      "texto": "American painting (PINTURA), de Daniel Kiecol, es el espejo geográfico más directo de Russian painting (PINTURA). Max Liebermann (LOS GRANDES MAESTROS DEL ARTE), también de Daniel Kiecol, reduce el campo a un solo pintor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9783741937040",
@@ -36,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a18c8ff73859941",
+  "fuente_hash": "f368ad3862824c78",
   "origen": "meta-web"
 }

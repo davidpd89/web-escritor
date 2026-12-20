@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes del MÁSTER que necesitan base en morfología general y con quien prepara lingüística con enfoque académico. No encaja con quien busca divulgación ligera o ejercicios de lengua para secundaria, porque es un manual universitario de Uned.",
+      "texto": "Quienes cursan estudios avanzados de morfología cuentan con Manual de morfología general (MÁSTER), un volumen de 203 páginas editado por Uned. Paolo Roseano estructura esta obra como material de formación centrada en la morfología general.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "editorial",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 203 páginas de Uned pensadas para estudio del MÁSTER, con margen para notas y para llevar a tutorías. Ese tamaño de Manual de morfología general (MÁSTER) de Paolo Roseano permite trabajar capítulos completos sin el peso de un tratado y sin necesitar otro formato.",
+      "texto": "La tirada disponible de Manual de morfología general (MÁSTER) se limita a Tapa blanda en castellano, con 203 páginas bajo el sello Uned. No cuenta con edición Kindle ni con formato de audiolibro en la ficha.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
         "titulo",
+        "formatos_disponibles",
+        "idioma",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Anatomía humana I: Morfología general y Miembros superior e inferior, de Cristina Verástegui Escolano, José Fernández Vivero, la obra de Paolo Roseano deja fuera la anatomía corporal para centrarse en la morfología general. Tampoco coincide con Anónimos y lingüística forense: Manual esencial para la identificación de la autoría, de Mireia Hernández Esteban, ya que no orienta el temario hacia la identificación forense de autoría.",
+      "evidencias": [
+        "afines_catalogo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388377143",
+        "isbn-9791388084164"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f764f45a3f2aab4f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

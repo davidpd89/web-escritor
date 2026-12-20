@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los torneos del destino: El ópalo de fuego, de Juanma Giménez Cabello, se orienta al público juvenil que busca fantasía y aventuras. Sus 416 páginas plantean una lectura de cierta extensión dentro de esos géneros; quien prefiera narrativa realista o libros breves encontrará aquí una propuesta distinta.",
+      "texto": "Los torneos del destino: El ópalo de fuego, de Juanma Giménez Cabello, se clasifica en Fantasía, Juvenil, Aventuras y Narrativa juvenil. La editorial lo incluye en aventuras, fantasía y novela juvenil, con 416 páginas. Torneos y ópalo de fuego anuncian el conflicto fantástico para público juvenil.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 416 páginas, Los torneos del destino: El ópalo de fuego permite elegir entre tapa blanda y Kindle. El papel ofrece un ejemplar físico para conservar o regalar, mientras que Kindle permite llevar la misma obra en un dispositivo de lectura o en el móvil, sin cargar con el volumen impreso.",
+      "texto": "Editorial Letra Minúscula ofrece tapa blanda de 416 páginas y también Kindle. La fecha registrada es 2026-01-27.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adria y la esfera en el espejo (La trilogía de las esferas) comparte un objeto fantástico en el título, la esfera frente al ópalo. Criaturas imposibles: Gran fenómeno internacional: 1 (La isla del tiempo) pone las criaturas en primer plano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781953540522",
+        "isbn-9788408286974"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "af94924f9727f303",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

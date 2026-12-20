@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nicolas Sarkozy firma Diario de un prisionero, un título que orienta la lectura hacia un diario personal. Quien busque ficción debe tener en cuenta esa presentación y sus 176 páginas.",
+      "texto": "Diario de un prisionero, de Nicolas Sarkozy, se sitúa en el ámbito de las memorias personales relacionadas con la política. El título anuncia una experiencia de prisión presentada en forma de diario. La combinación de biografía y actualidad política define el interés principal de esta obra publicada por Contraluz.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle son las dos vías disponibles para sus 176 páginas. El papel sirve para leerlo en ejemplar físico; Kindle permite llevarlo en un dispositivo o en el móvil.",
+      "texto": "Contraluz ofrece Diario de un prisionero en tapa blanda y Kindle. La edición impresa de Nicolas Sarkozy tiene 176 páginas en castellano y corresponde al ISBN 9791387810634. Kindle constituye la alternativa digital al volumen publicado en tapa blanda.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El traidor: El diario secreto del hijo del Mayo, el rey del narcotráfico (Ocio, entretenimiento y viajes), de Anabel Hernández, comparte con Diario de un prisionero el recurso al diario y la relación con experiencias vinculadas al ámbito penal. La diferencia está en la perspectiva anunciada: Anabel Hernández presenta el diario secreto del hijo del Mayo, mientras que Nicolas Sarkozy firma personalmente Diario de un prisionero.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425370779"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ec86e9a97bb759c",
-  "origen": "meta-web"
+  "fuente_hash": "d90de988342852b6",
+  "origen": "copilot-web"
 }

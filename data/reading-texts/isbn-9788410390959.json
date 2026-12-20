@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Buena gente encaja con quien quiere leer a Isaac Sánchez en cómic y novela gráfica, en un volumen cerrado de 112 páginas y en castellano. No encaja con quien busque una novela solo en texto, una obra infantil o una lectura larga para varios días.",
+      "texto": "Isaac Sánchez firma Buena gente para Novela Grafica, incluido en cómic y novela gráfica. Quien busque ese lenguaje gráfico en castellano encuentra una obra breve de 112 páginas. La fecha editorial es 2025-04-03.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "idioma",
         "numero_paginas",
-        "sinopsis_editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Novela Grafica es en tapa dura, útil si se va a releer, prestar o guardar en la estantería junto a otros cómics. Sus 112 páginas no hacen un tomo pesado, pero la cubierta rígida protege mejor las esquinas y el lomo que una tapa blanda.",
+      "texto": "Novela Grafica edita Buena gente solo en tapa dura, sin Kindle entre los formatos disponibles. Isaac Sánchez suma 112 páginas en castellano en esa edición del 2025-04-03. La elección queda en ese único impreso.",
       "evidencias": [
         "editorial",
+        "titulo",
         "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A calzón quitado (La Volátil), de Agustina Guerrero, permite comparar Buena gente dentro del cómic. Isaac Sánchez se presenta en Novela Grafica, mientras que aquel título lleva el rótulo La Volátil.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788426403377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7c5f905eb8f8709",
+  "fuente_hash": "08478e08d7e0973d",
   "origen": "meta-web"
 }

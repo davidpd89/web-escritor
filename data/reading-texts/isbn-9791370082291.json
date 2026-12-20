@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un ensayo breve de filosofía política, como anuncia Filosofía política de un ignorante inquieto, de Juan M Blanco. Con 96 páginas, no encaja con quien busque un tratado extenso o ficción.",
+      "texto": "Juan M Blanco escribe Filosofía política de un ignorante inquieto, clasificado en Ensayo, Filosofía y Política y actualidad. Grupo Editorial Círculo Rojo lo fecha el 2025-03-05 y suma 96 páginas. Es una entrada breve a la filosofía política, no un manual extenso.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Filosofía política de un ignorante inquieto, de Juan M Blanco, se ofrece en tapa blanda de Grupo Editorial Círculo Rojo. Sus 96 páginas de ensayo se leen y subrayan bien en papel y el volumen cabe en un bolso para retomarlo en trayectos cortos. Si se busca consultar en el móvil, buscar términos en pantalla o llevar varios ensayos a la vez, ese uso no está cubierto por los formatos disponibles.",
+      "texto": "96 páginas en tapa blanda, con ISBN 9791370082291, forman la edición de Grupo Editorial Círculo Rojo fechada el 2025-03-05. No figuran Kindle ni tapa dura para Filosofía política de un ignorante inquieto. El impreso es la única opción registrada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "isbn13",
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo funciona la propaganda: 16 (meta·polis), de Jason Stanley, comparte el terreno político. Juan M Blanco titula su libro Filosofía política de un ignorante inquieto; Jason Stanley se centra en cómo funciona la propaganda.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399152142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f31f1edecade2517",
+  "fuente_hash": "ac443eee687312c6",
   "origen": "meta-web"
 }

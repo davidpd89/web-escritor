@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de romance que buscan Emma, de Jane Austen, en una edición de 560 páginas. Quien prefiera un libro breve o una historia infantil encontrará aquí una extensión mayor y un público distinto.",
+      "texto": "Emma pertenece a la narrativa romántica de Jane Austen y se clasifica como lectura para adultos. La edición de Ediciones Mi-lla presenta la obra en un volumen de 560 páginas, una extensión que permite distinguirla de otras publicaciones de la autora dentro del catálogo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor un ejemplar de 560 páginas de Emma, pensado para conservar, releer y regalar en papel. Kindle aligera el transporte y permite llevar Emma en el móvil o en lector electrónico sin cargar el volumen de Ediciones Mi-lla. Si se va a leer en casa, manda el papel; si se lee en trayectos, manda la pantalla.",
+      "texto": "Emma puede elegirse en tapa dura o Kindle. La versión impresa de Ediciones Mi-lla SL contiene 560 páginas en castellano, mientras que Kindle constituye la alternativa de lectura electrónica de la obra de Jane Austen.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial"
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Abadía de Northanger, de Jane Austen, comparte autora y época literaria con Emma. Se diferencia en el foco del título: una nombra a Emma y la otra sitúa la atención en una abadía.",
+      "texto": "Estuche Jane Austen: Sentido y sensibilidad · Orgullo y prejuicio · Emma (Biblioteca Jane Austen) incluye Emma junto a otras obras de Jane Austen. La diferencia es el alcance de la publicación: el estuche agrupa varios títulos, mientras que la edición de Ediciones Mi-lla está dedicada exclusivamente a Emma y contiene 560 páginas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788491057345",
-        "isbn-9781387889938"
+        "isbn-9788491055174",
+        "isbn-9788408305200"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6a542a23fd03e330",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

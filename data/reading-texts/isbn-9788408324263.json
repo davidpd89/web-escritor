@@ -4,17 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cocina en casa y busca recetas tradicionales sencillas y sabrosas para la mesa de cada día. Encaja menos con quien prefiere cocina de autor, técnicas complejas o repertorios de otras tradiciones.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "contenido_y_uso",
-      "texto": "Cocina de siempre para disfrutar hoy reúne recetas tradicionales adaptadas a la mesa de hoy, pensadas para disfrutar en casa. Marcos Serén firma platos sencillos y sabrosos que conectan con la cocina de toda la vida.",
+      "texto": "Recetas tradicionales adaptadas por Marcos Serén a la mesa de hoy marcan el perfil de Cocina de siempre para disfrutar hoy. Platos sencillos para hacer en casa definen su propuesta, sin planteamiento de cocina profesional.",
       "evidencias": [
         "titulo",
         "autores",
@@ -22,11 +12,37 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 240 páginas resultan manejables para consultar en la cocina y tener el libro a mano mientras se cocina. En Kindle se lleva entero en el móvil y permite consultar las recetas fuera de casa.",
+      "modulo": "contenido_y_uso",
+      "texto": "240 páginas recogen recetas de toda la vida versionadas por Marcos Serén, identificado como @chefmspin.recetas. El uso previsto es cocinar en casa platos tradicionales con una presentación actual.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Marcos Serén suma 240 páginas de recetas tradicionales adaptadas, en rústica con solapas de Zenith. Zenith también lo ofrece en Kindle, de modo que el mismo recetario de Cocina de siempre para disfrutar hoy existe impreso y digital. No consta audiolibro.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "formatos_disponibles",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "España a mi manera: Comer, beber y cocinar (Grandes chefs) también versiona recetas tradicionales españolas, aunque suma historias y lugares de José Andrés. Cocina de siempre para disfrutar hoy se centra en adaptar esos platos de siempre a la mesa doméstica actual.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408329473"
       ]
     }
   ],

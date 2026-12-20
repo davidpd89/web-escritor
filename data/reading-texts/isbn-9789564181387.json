@@ -4,22 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prefiere relatos y una lectura breve, de 116 páginas, firmada por Gilberto Aranguren Peraza y publicada por Letra Clara. Quien busque una novela larga y continuada encontrará piezas cortas en lugar de una sola trama. También encaja con quien lee a ratos y quiere cerrar una pieza en cada sesión.",
+      "texto": "Gilberto Aranguren Peraza reúne relatos en Un ojo en la luciérnaga, volumen de 116 páginas editado por Letra Clara el 2024-09-13. La lectura avanza por piezas cortas en castellano, con la luciérnaga como imagen que da título al conjunto.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "autores",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Letra Clara lo publica solo en tapa blanda, sin otro formato entre los disponibles. Con 116 páginas, es un volumen muy ligero para leer por relatos sueltos y llevar en cualquier bolso. Su cubierta flexible, en un ejemplar tan fino, se dobla con facilidad si no va protegido.",
+      "texto": "Letra Clara editó Un ojo en la luciérnaga el 2024-09-13 en tapa blanda y en castellano. Gilberto Aranguren Peraza suma 116 páginas de relatos, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos del averno, de Enmanuel Van Frieden, comparte la forma breve con Un ojo en la luciérnaga. Su título apunta al averno, mientras Gilberto Aranguren Peraza apunta a una luciérnaga.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410907812"
       ]
     }
   ],

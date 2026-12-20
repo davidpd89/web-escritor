@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la narrativa romántica juvenil que prefieren dedicar varias sesiones a una misma novela. Sus 352 páginas ofrecen una extensión superior a la de una lectura breve, mientras que su orientación sentimental resulta menos afín a quienes buscan historias ajenas al romance.",
+      "texto": "Fair Catch: Un pase al corazón: 2 (Novela) pertenece al romance y utiliza una referencia deportiva en su título. Kandi Steiner firma esta novela, cuyo título la identifica como el n.º 2 y relaciona el lenguaje del deporte con una historia sentimental.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de bolsillo reúne 352 páginas en castellano. Su presentación favorece el transporte en bolsos y mochilas, por lo que permite alternar la lectura doméstica con los desplazamientos sin recurrir a un dispositivo electrónico.",
+      "texto": "Fair Catch: Un pase al corazón: 2 (Novela) se presenta en una edición de bolsillo de 352 páginas y tapa blanda. Booket publica el libro de Kandi Steiner en castellano, con fecha de junio de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "edicion",
         "numero_paginas",
+        "formato_edicion",
+        "fecha_publicacion",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una carta de amor imposible: Libro reversible (Ficción) comparte con Fair Catch: Un pase al corazón: 2 (Novela) el interés por las relaciones sentimentales. Kandi Steiner presenta la primera como un libro reversible centrado nominalmente en una carta de amor, mientras la segunda utiliza una referencia deportiva y lleva una numeración en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408318743"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7cf37712ccda0c3f",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -4,25 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con familias que esperan un bebé o crían en los primeros años y necesitan respuestas claras a las dudas desde el embarazo. No encaja con quien busque un relato sobre maternidad o paternidad, porque se trata de una guía práctica escrita por una pediatra.",
+      "texto": "Las familias que buscan respuestas desde el embarazo y los primeros años de crianza tienen en Preparados, listos, ¡llegó el bebé!, de Laura Álvarez (La pediatra Laura), una guía práctica de 272 páginas. Editorial Espasa la publica en castellano el 28 de octubre de 2026.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 272 páginas sirven para consultar en casa y marcar las dudas más frecuentes de los primeros años. En Kindle se lleva entero en el móvil, útil para repasar una respuesta durante el embarazo o en una visita.",
+      "texto": "Editorial Espasa ofrece Preparados, listos, ¡llegó el bebé! en rústica con solapas (tapa blanda) de 272 páginas y en versión Kindle. La edición en papel suma solapas en la cubierta, mientras que la digital permite consultar el mismo contenido en pantalla.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En paralelo a EMBARAZO Y CRIANZA CON SENTIDO COMÚN: Los 1.000 primeros días de tu bebé, desde la gestación hasta los dos años: 2 (Bienvivir), de Armando Bastida y otros autores, este libro también arranca en el embarazo, pero firmado en solitario por Laura Álvarez (La pediatra Laura). Si buscas un enfoque centrado en imprevistos médicos o en el descanso, Urgencias pediátricas en casa: La guía del pediatra de urgencia para padres tranquilos y preparados, de Simón Arriojas Silva, y Cómo ayudar a tu hijo con los problemas de sueño: Una guía práctica para padres, de Rachel Hiller, Michael Gradisar, acotan esos temas específicos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789564242200",
+        "isbn-9791387662448",
+        "isbn-9788418246975"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9664bf049eb023a6",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

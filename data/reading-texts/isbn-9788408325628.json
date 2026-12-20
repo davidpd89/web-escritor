@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una propuesta de autoayuda centrada en tener fe en sí mismo, con la firma de Curro Cañete. No encaja con quien espera ficción o un manual técnico, porque El poder de confiar en ti: Aprende a tener fe en ti y conseguirás lo que quieras (Vivir Mejor) se encuadra en Desarrollo personal.",
+      "texto": "Curro Cañete plantea en El poder de confiar en ti: Aprende a tener fe en ti y conseguirás lo que quieras (Vivir Mejor) un volumen de 256 páginas centrado en la autoconfianza. Encaja con lectores que sigan la línea Vivir Mejor publicada por Booket.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, en Libro de bolsillo de Booket con 256 páginas. Ese formato ligero se lleva en el bolso, permite subrayar y funciona bien como ejemplar de uso diario y para regalo sencillo.",
+      "texto": "Booket publica El poder de confiar en ti: Aprende a tener fe en ti y conseguirás lo que quieras (Vivir Mejor) en tapa blanda como libro de bolsillo de 256 páginas. Es el único formato disponible en la ficha, sin edición Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "edicion",
+        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mantiene la firma y el marco de Vivir Mejor de Ahora te toca ser feliz: Disfruta del presente y haz que llegue todo lo bueno (Vivir Mejor), de Curro Cañete. Frente a Es manipulación y no lo sabes: Desactiva las trampas emocionales en todos los ámbitos de tu vida (Vivir Mejor), de Claudia Nicolasa, pone el acento en la confianza propia más que en las dinámicas de manipulación.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408331643",
+        "isbn-9788408325673"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d20bf7a190739b8e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

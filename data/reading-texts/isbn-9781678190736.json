@@ -1,29 +1,42 @@
 {
   "id": "isbn-9781678190736",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere estudiar el sonido en las vanguardias artísticas del siglo XX, con el apoyo de un curso online. Jorge Alberto Gómez Aponte firma un libro de 62 páginas, breve y centrado en un tema concreto de arte y diseño. Quien busque una historia general del arte encontrará aquí un enfoque más acotado.",
+      "texto": "Jorge Alberto Gómez Aponte une libro y curso online sobre el sonido en las vanguardias artísticas del siglo XX. Interesa a quien estudia arte y sonido de ese siglo con apoyo formativo añadido.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para consultar junto al curso online. Sus 62 páginas permiten una lectura rápida y volver a los apartados que interesan. Para estudiar, la tapa blanda facilita subrayar y tomar notas al margen.",
+      "texto": "Lulu.com publica El sonido en las vanguardias artísticas del siglo XX: Libro + curso online en tapa blanda, con 62 páginas. El componente que lo distingue es el curso online anunciado en el título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Composición profesional de bandas sonoras: Primera edición se centra en componer bandas sonoras, mientras que Jorge Alberto Gómez Aponte estudia el sonido en las vanguardias del siglo XX. Cartografías de la educación artística cambia el sonido por la educación artística como objeto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789563573374",
+        "isbn-9791370605346"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3d9a31268bd9775",
+  "fuente_hash": "2d6a8e9a2674245a",
   "origen": "meta-web"
 }

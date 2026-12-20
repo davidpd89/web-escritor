@@ -4,22 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca humor en un libro de Santiago Ambao de 236 páginas publicado por Editorial Calla Canalla. Quien espere narrativa contemporánea sin ese componente debe tener en cuenta la clasificación de humor. Tampoco es una lectura breve de pocas páginas, sino un volumen de extensión media.",
+      "texto": "Santiago Ambao plantea La trilogía de los milagros como humor en 236 páginas, publicado por Editorial Calla Canalla el 2024-09-11. El propio título anuncia una trilogía de milagros, una estructura en tres partes que ordena la lectura en castellano.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
         "numero_paginas",
+        "categorias",
         "editorial",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Calla Canalla es solo en tapa blanda, sin otro formato disponible. Con 236 páginas, es un volumen fácil de transportar, prestar y leer fuera de casa. Para regalarlo o conservarlo, la cubierta flexible se marca más que una rígida.",
+      "texto": "Editorial Calla Canalla publicó La trilogía de los milagros el 2024-09-11 en tapa blanda y en castellano. Santiago Ambao suma 236 páginas impresas de humor, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma",
+        "numero_paginas",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los asquerosos, de Santiago Lorenzo, comparte tono humorístico contemporáneo con Santiago Ambao. Los millones, de Santiago Lorenzo, pone el dinero en el título, mientras La trilogía de los milagros pone los milagros.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388154744",
+        "isbn-9791388154966"
       ]
     }
   ],

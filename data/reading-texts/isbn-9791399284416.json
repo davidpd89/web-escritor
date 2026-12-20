@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trazarte, de Stherly-Neilla Idely, encaja con lectores que buscan poesía breve en castellano. No encaja con quien espera novela o relato largo, porque consta de 50 páginas y la editorial la incluye en poesía.",
+      "texto": "Stherly-Neilla Idely reúne en Trazarte una propuesta poética breve, pensada para quien busca composiciones cortas en castellano. El volumen de Editorial Letra Eterna S.l se queda en 50 páginas, un recorrido compacto frente a antologías extensas. Conviene a lectores que prefieren piezas concisas de poesía publicada el 2026-11-20.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "categorias",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda y en Kindle, con 50 páginas en edición de Editorial Letra Eterna S.l. La tapa blanda funciona para anotar versos y regalar; en Kindle cabe entero en el móvil y facilita la relectura.",
+      "texto": "Trazarte figura en Tapa blanda y Kindle dentro de las opciones de Editorial Letra Eterna S.l. La edición física en castellano suma 50 páginas y se identifica con el ISBN 9791399284416. Quien busque el texto digital cuenta con la variante Kindle junto al ejemplar impreso.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Entre versos, acrósticos y rimas, de Martí Balaguer Albiac comparte con Trazarte el cultivo del verso en español, aunque el título de Martí Balaguer Albiac explicita recursos formales como acrósticos y rimas. A solas, de María Jesús Martínez Ramos apunta a una intimidad más recogida desde su enunciado, frente al planteamiento de Stherly-Neilla Idely. Ambos contrastes ayudan a situar el registro de Trazarte dentro del catálogo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "idioma",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410907539",
+        "isbn-9788410907997"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6ceebce7858d6bcc",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

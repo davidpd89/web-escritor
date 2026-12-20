@@ -1,31 +1,44 @@
 {
   "id": "isbn-9791370650384",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que trabajan con compraventa de cosechas y necesitan entender su encaje entre el Derecho civil y la Ley de la Cadena Alimentaria; La compraventa de cosechas: entre el Derecho civil y la Ley de la Cadena Alimentaria (monografico), de Federico Arnau Moya, con 316 páginas, es un monográfico técnico. No encaja con quien busca narrativa o una guía breve de consumo.",
+      "texto": "La compraventa de cosechas entre el Derecho civil y la Ley de la Cadena Alimentaria es el objeto de Federico Arnau Moya. Quien trabaje ese cruce jurídico agrario tiene aquí una monografía específica.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, en edición de Colex con 316 páginas. Ese formato permite subrayar, llevarlo a clase o al despacho y consultar la norma con notas al margen.",
+      "texto": "316 páginas en castellano componen La compraventa de cosechas: entre el Derecho civil y la Ley de la Cadena Alimentaria (monografico), de Federico Arnau Moya, en tapa blanda de Colex. Su ISBN es 9791370650384, la fecha editorial es 2026-10-08 y no figura Kindle ni audiolibro entre los formatos disponibles. Es una monografía jurídica impresa sobre cosechas, sin alternativa digital recogida para consultarla en pantalla.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "isbn13",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casos prácticos de Derecho Tributario: COLECCIÓN «TRANSFERENCIA DE CONOCIMIENTO» (monografico) trabaja casos tributarios. La compraventa de cosechas: entre el Derecho civil y la Ley de la Cadena Alimentaria (monografico) se limita a cosechas y cadena alimentaria.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370650445"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8d372cd173bdf32",
+  "fuente_hash": "dcdb6003bbacbbff",
   "origen": "meta-web"
 }

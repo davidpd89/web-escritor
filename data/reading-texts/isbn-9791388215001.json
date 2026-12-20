@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeños combatientes (GEBARA), de Raquel Robles, encaja con lectores de narrativa contemporánea interesados en la historia. Sus 204 páginas permiten una lectura seguida con calma. No encaja con quien busque un libro infantil de aventuras ligeras.",
+      "texto": "Pequeños combatientes (GEBARA), de Raquel Robles, se presenta como narrativa contemporánea con una referencia explícita a combatientes en su título. La palabra «pequeños» introduce una distinción de escala o edad, aunque no identifica por sí sola a los protagonistas. La obra pertenece a la colección GEBARA de Txalaparta.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 204 páginas. Ese formato resulta cómodo para leer en casa o llevarlo de viaje. También funciona como regalo para lectores de narrativa contemporánea.",
+      "texto": "Pequeños combatientes (GEBARA) cuenta con una edición de 204 páginas en tapa blanda. Txalaparta publica el libro de Raquel Robles en castellano, con fecha editorial de mayo de 2026. Esta presentación corresponde al volumen de la colección GEBARA.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El ocaso (GEBARA), de Osamu Dazai, comparte con Pequeños combatientes (GEBARA) su pertenencia a la colección GEBARA. Ambos títulos sugieren situaciones de dificultad o conflicto, aunque desde imágenes distintas: Osamu Dazai utiliza la idea del ocaso, mientras que Raquel Robles recurre a la figura de los pequeños combatientes. La relación temática procede de esas formulaciones, no de una trama común identificada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388215155"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "38749479c4e365ca",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

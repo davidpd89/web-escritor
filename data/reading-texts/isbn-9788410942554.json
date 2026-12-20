@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788410942554",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue el baloncesto europeo y quiere relatos de 25 Euroligas contados por quienes las conquistaron. Sergio Vegas y Natxo Mendaza firman un libro de deporte, no una novela, así que no encaja con quien busca ficción.",
+      "texto": "Sergio Vegas y Natxo Mendaza reúnen Historias inolvidables de 25 Euroligas, contadas por quienes las conquistaron. El atractivo concreto está en esas 25 Euroligas y en la voz de sus protagonistas, a lo largo de 346 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 346 páginas en castellano. Es el formato para leerlo en papel y llevarlo a ratos, sin opción de Kindle ni de audiolibro entre los formatos disponibles.",
+      "texto": "346 páginas en tapa blanda reúnen Historias inolvidables de 25 Euroligas: Contadas en exclusiva por quienes las conquistaron (DEPORTES), de Sergio Vegas y Natxo Mendaza. La Esfera de los Libros lo ofrece solo en ese impreso en castellano, sin Kindle ni audiolibro entre los formatos disponibles. La fecha editorial es el 25 de marzo de 2026.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Big Data y análisis avanzado en baloncesto: 15 (Innovación, investigación y deporte), de Sergio José Ibáñez Godoy y Sebastián Feu Molina, también trata el baloncesto, desde el análisis de datos. Historias inolvidables de 25 Euroligas, en cambio, se apoya en relatos de quienes conquistaron esas Euroligas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788491273417"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "75f93a33b361c9ee",
+  "fuente_hash": "1e8e80304f8ad233",
   "origen": "meta-web"
 }

@@ -1,27 +1,40 @@
 {
   "id": "isbn-9791370605346",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere componer bandas sonoras con criterio profesional y está dispuesto a trabajar sobre 450 páginas de oficio. No encaja con quien busca una lectura ligera sobre música o una introducción breve, porque Composición profesional de bandas sonoras: Primera edición, de Jorge Granda Rodríguez, plantea el tema como una práctica de trabajo.",
+      "texto": "Bandas sonoras y composición profesional definen Composición profesional de bandas sonoras: Primera edición, de Jorge Granda Rodríguez. El subtítulo Primera edición marca esta versión del manual.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato cómodo para subrayar, consultar y volver a pasajes concretos durante el trabajo. Con 450 páginas, se maneja mejor en mesa que como lectura de bolsillo, y aguanta el uso repetido de estudio.",
+      "texto": "450 páginas en tapa blanda contienen Composición profesional de bandas sonoras: Primera edición, de Jorge Granda Rodríguez, en Grupo Editorial Círculo Rojo. Es el único formato disponible para esta Primera edición, sin Kindle entre las opciones para el manual de bandas sonoras.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apuntes de diseño de interiores: Principios básicos de escalas, espacios, colores y más comparte el enfoque práctico y formativo, pero aplicado a interiores. Composición profesional de bandas sonoras: Primera edición se limita a componer bandas sonoras en clave profesional.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789587713718"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f360b3b5b5071e9",
+  "fuente_hash": "96291d40b21c4dc3",
   "origen": "meta-web"
 }

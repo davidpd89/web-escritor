@@ -1,35 +1,43 @@
 {
   "id": "isbn-9788409762361",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Capitales de cine (Fuera de coleccion) reúne el interés por las ciudades y el cine en una publicación vinculada a los viajes y las artes. Sus 186 páginas se orientan a lectores adultos que buscan contenidos culturales relacionados con esos ámbitos. No es una elección centrada en la narrativa de ficción ni en el aprendizaje técnico de una disciplina artística.",
+      "texto": "Pepe Alfaro, Paco Collado, Pablo Perez Rubio, Ada Salas y Pedro Triguero Lizana firman Capitales de cine. Quien busca capitales ligadas al cine tiene cinco firmas en un mismo volumen.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Capitales de cine (Fuera de coleccion) cuenta con una edición en tapa dura de 186 páginas publicada por Notorious Ediciones. La encuadernación rígida resulta práctica para conservar el volumen en una biblioteca y utilizarlo como libro de consulta cultural. También es una opción de regalo físico para alguien interesado en las relaciones entre cine y ciudades.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Capitales de cine cruza ciudades capitales y cine con cinco firmas: Pepe Alfaro, Paco Collado, Pablo Perez Rubio, Ada Salas y Pedro Triguero Lizana. Notorious Ediciones lo marca Fuera de coleccion, entre viajes y arte y diseño.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Capitales de cine (Fuera de coleccion) comparte la autoría de Ada Salas con Arqueologías: 1765 (La Cruz del Sur). La primera obra reúne a Pepe Alfaro, Paco Collado, Pablo Perez Rubio, Ada Salas y Pedro Triguero Lizana alrededor de un título relacionado con el cine y las ciudades; la segunda aparece firmada únicamente por Ada Salas. La diferencia comprobable está en la autoría colectiva frente a la individual y en sus respectivos temas anunciados.",
+      "modulo": "que_formato_elegir",
+      "texto": "Notorious Ediciones lo publica en tapa dura con 186 páginas en castellano, sin Kindle ni audiolibro. Ese volumen reúne a Pepe Alfaro, Paco Collado, Pablo Perez Rubio, Ada Salas y Pedro Triguero Lizana.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arqueologías: 1765 (La Cruz del Sur), de Ada Salas, lleva solo su firma. Capitales de cine suma a Ada Salas con Pepe Alfaro, Paco Collado, Pablo Perez Rubio y Pedro Triguero Lizana.",
+      "evidencias": [
         "afines_catalogo",
-        "categorias"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788418935619"
@@ -38,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "39a665e5266bbdef",
-  "origen": "copilot-web"
+  "fuente_hash": "73402f4b6ad05e53",
+  "origen": "meta-web"
 }

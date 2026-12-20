@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historia Universal De La Iglesia Católica, 1..., de René François Rohrbacher, encaja con quien busca una historia extensa de la Iglesia Católica en castellano. Sus 796 páginas piden una lectura pausada, así que no encaja con quien busque una introducción breve.",
+      "texto": "René François Rohrbacher abre con Historia Universal De La Iglesia Católica, 1... una historia de alcance universal sobre la Iglesia Católica. El título lo identifica como el n.º 1, así que no se presenta como tomo único cerrado. La editorial lo ubica entre historia y religión y espiritualidad, en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para un volumen de 796 páginas de consulta y lectura en casa. La edición de Legare Street Press en castellano se presta a subrayar y volver sobre los pasajes.",
+      "texto": "796 páginas en tapa blanda, en castellano, forman el tomo 1 publicado por Legare Street Press el 2023-07-18. Su ISBN es 9781021255587 y no figura otro formato disponible. La extensión corresponde a esa primera parte de la historia universal.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo",
         "editorial",
-        "idioma"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas Importantes Del Papa Clemente Xiv (ganganeli)... se presenta como cartas del Papa Clemente Xiv. Historia Universal De La Iglesia Católica, 1... propone en cambio una historia universal, con un alcance mucho más amplio que un epistolario concreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021230171"
       ]
     }
   ],

@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Latitud cero (Poesía) encaja con lectores interesados en la expresión literaria mediante el verso. Sus 84 páginas permiten abordar una obra poética de extensión reducida, distinta de las lecturas centradas en una trama novelesca.",
+      "texto": "Latitud cero (Poesía), de F. Javier Cárdenas García, es un libro de poesía en castellano. Sus 84 páginas sitúan la obra entre los volúmenes poéticos breves, con una extensión concreta para quien busca leer poesía sin abordar una recopilación extensa.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Latitud cero (Poesía) se comercializa en tapa blanda, con 84 páginas en castellano editadas por Editorial Pre-Textos. Su extensión reducida facilita llevar el poemario durante los desplazamientos y alternar sesiones breves de lectura con relecturas. El soporte impreso permite señalar versos, anotar interpretaciones en los márgenes y marcar composiciones para recuperarlas posteriormente.",
+      "texto": "Latitud cero (Poesía) se publica en tapa blanda, con 84 páginas y el sello de Editorial Pre-Textos. La edición está escrita en castellano y tiene como fecha de publicación el 2026-09-02.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial",
-        "categorias"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Latitud cero (Poesía) puede ponerse junto a Antología personal (Poesía), de Luis García Montero, por su pertenencia a la poesía en castellano. La diferencia identificable está en la presentación: el libro de F. Javier Cárdenas García es un volumen de 84 páginas, mientras que el título de Luis García Montero se presenta expresamente como una antología personal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "idioma",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788437508535"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "014323b4f967f458",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

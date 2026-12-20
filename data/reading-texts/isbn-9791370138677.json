@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jill Thompson presenta a Wonder woman como la verdadera amazona en novela gráfica juvenil. Quien busque cómic de fantasía tiene 144 páginas; quien prefiera solo texto encontrará narrativa dibujada.",
+      "texto": "Jill Thompson firma Wonder woman. La verdadera amazona, volumen en castellano de Panini DC fechado el 2026-01-22. La verdadera amazona del título coloca a Wonder woman en el centro, sin otro personaje nombrado en la cubierta editorial. Son 144 páginas en tapa dura, extensión de historia gráfica cerrada frente a entregas seriadas más cortas. El ISBN 9791370138677 identifica esta presentación concreta de Jill Thompson.",
       "evidencias": [
         "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Jill Thompson firma un tomo de 144 páginas en Tapa dura de Panini DC, dentro del cómic y la novela gráfica con componente de fantasía y público juvenil. Ese acabado rígido aguanta mejor el préstamo entre lectores, la estantería compartida y el uso como regalo que una cubierta flexible. Sin edición digital disponible, el dibujo se lee en papel a página completa, sin opción de ampliar detalles en pantalla ni llevarlo en el teléfono.",
+      "texto": "Panini DC identifica la tirada como Tapa dura · Panini DC, ISBN 9791370138677, fechada el 2026-01-22. Wonder woman. La verdadera amazona, de Jill Thompson, se presenta en castellano con 144 páginas. La encuadernación en tapa dura es la única registrada, sin Kindle ni audiolibro entre los formatos. Quien quiera a Jill Thompson en pantalla no encontrará esa vía en esta edición de Panini DC.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "categorias"
+        "edicion",
+        "isbn13",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "idioma",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Batman/santa claus. Silent knight returns, de Jeff Parker, Lukas Ketner y Michele Bandini, comparte el terreno del cómic de superhéroes. Wonder woman. La verdadera amazona pone a la amazona en el título, frente al encuentro de Batman con santa claus.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370582074"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "663063b248af92bb",
+  "fuente_hash": "0775295775dee3d0",
   "origen": "meta-web"
 }

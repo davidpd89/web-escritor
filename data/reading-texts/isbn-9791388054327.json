@@ -4,23 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que prefieren los volúmenes de extensión reducida y disfrutan de la lectura pausada. Sus 52 páginas ofrecen una alternativa a quienes desean leer poesía sin abordar una recopilación extensa, pero no a quienes buscan una novela.",
+      "texto": "La dimensión conocida (Poesía), de Diego Rodríguez Reis, es una obra poética cuyo título plantea una reflexión sobre aquello que se conoce o se percibe como familiar. Su propuesta pertenece a la poesía y presenta una extensión de 52 páginas, con la noción de dimensión como referencia central.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 52 páginas. Su extensión reducida favorece el transporte del ejemplar y permite alternar la lectura completa con la relectura de pasajes concretos.",
+      "texto": "La dimensión conocida (Poesía) tiene una edición de 52 páginas en tapa blanda, publicada en castellano por Editorial Pre-Textos. El volumen de Diego Rodríguez Reis reúne esta obra poética en una extensión breve y corresponde a la publicación de julio de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arqueologías: 1765 (La Cruz del Sur), de Ada Salas, comparte con La dimensión conocida (Poesía), de Diego Rodríguez Reis, el uso de conceptos relacionados con el conocimiento y la exploración. La diferencia está en la imagen central: Ada Salas recurre a la arqueología, asociada a la búsqueda de vestigios, mientras que Diego Rodríguez Reis plantea la existencia de una dimensión conocida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418935619"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4d204abc51d332ed",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público juvenil que lea cómic y novela gráfica con interés por arte y diseño. Las 120 páginas de Catherine Meurisse plantean una lectura gráfica breve, distinta de una novela en prosa. Quien busque un texto extenso o sin viñetas encontrará una propuesta diferente.",
+      "texto": "120 páginas de cómic firman el recorrido de La joven y el mar, de Catherine Meurisse, publicado por El Chico Amarillo en 2022. Quien busque novela gráfica breve, con el mar como eje del título, tiene aquí una lectura visual cerrada en ese extensión. También se clasifica junto a arte y diseño.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace manejable un tomo de 120 páginas para leer y transportar sin rigidez. En papel se pueden seguir las viñetas con calma y volver a una página anterior en segundos. Para público juvenil, ese formato ligero facilita llevarlo en la mochila junto a otros libros.",
-      "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La comparación directa es Le pont des arts: El puente de las artes: 40, también de Catherine Meurisse. Ambas se sitúan en cómic y novela gráfica, pero este volumen se dirige a público juvenil y suma 120 páginas. El cambio de título marca otra obra, no una entrega numerada de la anterior.",
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda es el único formato de La joven y el mar en El Chico Amarillo. Son 120 páginas en castellano para un cómic de Catherine Meurisse, sin Kindle ni tapa dura que comparar. La compra se reduce a esa edición de 2022.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Humana, demasiado humana comparte autora, Catherine Meurisse, y el terreno del cómic con La joven y el mar. Le pont des arts: El puente de las artes: 40 también lleva su firma, aunque su título remite a las artes y no al mar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418668319"
+        "isbn-9788418668319",
+        "isbn-9788419581327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d92e3bdeeb17ef6b",
+  "fuente_hash": "5b52e292279a2ef3",
   "origen": "meta-web"
 }

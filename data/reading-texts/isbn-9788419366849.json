@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores jóvenes que conocen el universo Cuphead y buscan aventuras con humor. Cuphead 1 - Lío en la feria (Jóvenes lectores), de Ron Bates, funciona como inicio de serie; no encaja si buscas novela sin referencia a videojuego.",
+      "texto": "Cuphead y un lío en la feria abren la serie Jóvenes lectores con Ron Bates como autor. El título lo identifica como el n.º 1, el punto de entrada antes de seguir con el siguiente volumen.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, con 272 páginas de Alfaguara que resisten el uso infantil y el préstamo. Ese formato facilita la lectura a dos manos y que el libro aguante en la mochila del cole.",
+      "texto": "Alfaguara publica Cuphead 1 - Lío en la feria (Jóvenes lectores) solo en tapa dura. El volumen alcanza 272 páginas, una extensión larga para un cómic infantil.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuphead 2 - Una montaña de problemas (Jóvenes lectores), de Ron Bates, continúa directamente a este primer volumen. Cambia el escenario del conflicto: una montaña de problemas allí, el lío en la feria aquí.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419366863"
       ]
     }
   ],

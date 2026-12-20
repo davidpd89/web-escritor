@@ -1,39 +1,45 @@
 {
   "id": "isbn-9791399315387",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El precio de ser Joselito se orienta hacia lectores con intereses artísticos y culturales. Su adscripción al ámbito del arte lo sitúa fuera de las lecturas centradas específicamente en la fantasía o la ficción romántica.",
+      "texto": "Fernando Olalla Carabias firma un título breve de 134 páginas vinculado al seguimiento de figuras históricas del toreo en el ámbito de las artes y el tiempo libre. El enfoque resulta más específico que un recorrido general de técnicas pictóricas, centrado en el nombre propio que da título a la obra.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 134 páginas de la obra en un volumen de extensión reducida. Permite llevar el libro durante los desplazamientos y conservarlo como ejemplar físico en una biblioteca personal.",
+      "texto": "Mix Anthopos publica este volumen únicamente en Tapa blanda, en castellano y con fecha 2026-11-03. Reúne 134 páginas bajo el ISBN 9791399315387, con una encuadernación ligera frente a ediciones de cubierta rígida.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion",
+        "numero_paginas",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su comparación más directa es con El precio de ser Manolete, también de Fernando Olalla Carabias. Ambas obras comparten autoría y una construcción semejante del título, aunque cada una sitúa en primer plano una figura diferente.",
+      "texto": "Comparte autoría y planteamiento nominal con El precio de ser Ignacio Sánchez Mejías y El precio de ser Manolete, pero cambia el personaje central y su trayectoria. A diferencia de Acuarela Silvestre: Motivos naturales paso a paso, no propone un tutorial de dibujo o pintura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399315394"
+        "isbn-9791399315370",
+        "isbn-9791399315394",
+        "isbn-9788425236679"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "beff83c756084d73",
-  "origen": "chatgpt-web"
+  "fuente_hash": "59205264dd54bfb4",
+  "origen": "gemini-web"
 }

@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788409901265",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novena completa a la Virgen de la Medalla Milagrosa y siguen el enfoque de Sr. Oscar Fajá Sánchez. Resulta útil para quien dedica tiempo diario a la oración mariana y quiere un itinerario de fe en 147 páginas. No encaja con quien busca novela, poesía o ensayo laico, porque Novena a la Virgen de la Medalla Milagrosa: Camino de Fe y Vida Nueva propone devoción y camino espiritual.",
+      "texto": "Sr. Oscar Fajá Sánchez escribe una Novena a la Virgen de la Medalla Milagrosa dentro de Camino de Fe y Vida Nueva. Quien busca esa devoción concreta tiene 147 páginas dedicadas a la novena.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Novena a la Virgen de la Medalla Milagrosa: Camino de Fe y Vida Nueva ofrece 147 páginas manejables para subrayar y llevar a la capilla. El único formato disponible es Tapa blanda, en edición Tapa blanda · Camino de Fe y Vida Nueva del 2026-09-05, que facilita el uso diario sin depender de pantalla.",
+      "texto": "Camino de Fe y Vida Nueva publica la novena en tapa blanda con 147 páginas. Es el único formato disponible para Novena a la Virgen de la Medalla Milagrosa: Camino de Fe y Vida Nueva.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "fecha_publicacion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando la herida se transforma en camino habla de una herida que se hace camino, sin nombrar una novena ni a la Virgen de la Medalla Milagrosa. El camino de la consciencia: Plenitud y vida más allá de la muerte (Desarrollo personal) plantea plenitud más allá de la muerte, un enfoque distinto de la devoción mariana del título de Sr. Oscar Fajá Sánchez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370475833",
+        "isbn-9788410988873"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb2826a8f02881ba",
+  "fuente_hash": "9b9d92134a5e52b7",
   "origen": "meta-web"
 }

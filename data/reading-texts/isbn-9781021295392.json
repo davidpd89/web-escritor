@@ -1,28 +1,54 @@
 {
   "id": "isbn-9781021295392",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de religión y espiritualidad que buscan consuelo a partir de las Sagradas Escrituras y de escritos de santos. No encaja con quien busca ficción o un manual práctico actual.",
+      "texto": "Pusilánimes es el destinatario nombrado por Ludovico Blosio en este Consuelo sacado de las Sagradas Escrituras. Quien busca consuelo en lo que dexaron escrito los Santos tiene aquí esa selección.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Sagradas Escrituras y lo que dexaron escrito los Santos son las dos fuentes declaradas por Ludovico Blosio para consolar a pusilánimes. El título conserva dexaron, con ortografía antigua, y anuncia una selección devocional, no un tratado sistemático. Catalogada en Religión y espiritualidad, la obra se extiende 272 páginas en castellano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Legare Street Press en Tapa blanda reúne 272 páginas tomadas de las Sagradas Escrituras y de escritos de santos. Es un grosor intermedio: se sostiene bien para leer en casa y permite volver a un pasaje de consuelo sin buscar en un volumen enorme. Quien lo quiera para consulta frecuente deberá cuidar el lomo al abrirlo siempre por el mismo sitio.",
+      "texto": "Ludovico Blosio reúne 272 páginas en tapa blanda de Legare Street Press para Consuelo De Pusilánimes, publicada el 2023-07-18 en castellano. El ISBN 9781021295392 distingue esta edición impresa. Kindle y audiolibro no aparecen entre los formatos disponibles para el texto devocional.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
         "editorial",
-        "titulo"
+        "titulo",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Reglas Y Observaciones Para Entender Las Santas Escrituras Especialmente El Libro Del Apocalipsis Escrito Por San Juan... enseña a entender las Santas Escrituras y el Apocalipsis. Consuelo De Pusilánimes las usa, junto a los Santos, para consolar.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021312570"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "328e5426d58c965e",
+  "fuente_hash": "a2fa520c95be7cb2",
   "origen": "meta-web"
 }

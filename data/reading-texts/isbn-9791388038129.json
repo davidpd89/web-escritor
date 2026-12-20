@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791388038129",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busque información de psicología y divulgación científica sobre el funcionamiento diario del cerebro encaja en 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor, de Jesús C. Guillén. Queda fuera de lo que pide quien prefiera ficción o manuales clínicos especializados. La obra reúne 272 páginas.",
+      "texto": "Jesús C. Guillén organiza 272 páginas en torno a la rutina diaria para pensar, sentir y vivir mejor. Combina divulgación sobre el cerebro con pautas prácticas de desarrollo personal editadas por Vergara.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kindle y tapa blanda permiten elegir entre movilidad o estantería en 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor, de Vergara. Sus 272 páginas en edición impresa resultan cómodas para anotar ideas, y en e-reader se consultan en cualquier trayecto.",
+      "texto": "Kindle y tapa blanda conviven en esta propuesta de Vergara fechada el 2026-09-23. El volumen físico cuenta con 272 páginas en castellano, sin edición en tapa dura ni audiolibro en el catálogo.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cerebro activo, vida feliz: Transforma tu cuerpo y tu mente y vive mejor (Portátiles), de Wendy Suzuki, Billie Fitzpatrick: Cerebro activo, vida feliz: Transforma tu cuerpo y tu mente y vive mejor (Portátiles), de Wendy Suzuki, Billie Fitzpatrick, mantiene el foco cerebral con otras autoras y formato portátil. Con Neurohábitos edición ampliada: Por qué tu cerebro repite lo mismo y cómo cambiarlo (Autoconocimiento), de Nicole Vignola: Neurohábitos edición ampliada: Por qué tu cerebro repite lo mismo y cómo cambiarlo (Autoconocimiento), de Nicole Vignola comparte el interés por los hábitos, pero cambia el enfoque hacia la repetición.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788449345692",
+        "isbn-9788411193702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ffd45b97beca144",
+  "fuente_hash": "980f8e860a44d082",
   "origen": "gemini-web"
 }

@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Minero, de Trolerotutos y Hardy, pertenece al ámbito del ocio y el tiempo libre. Con 16 páginas, responde a quien busca una publicación muy breve relacionada con esa temática. Por extensión y clasificación, se diferencia de una novela larga o de un manual de formación técnica, y no conviene confundirlo con una obra extensa sobre minería.",
+      "texto": "Minero, de Trolerotutos y Hardy, ocupa solo 16 páginas. Su brevedad y su inclusión infantil y juvenil lo colocan como lectura muy corta para ese público.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Minero se publica en tapa blanda y tiene 16 páginas. Su extensión reducida permite transportarlo y consultarlo sin cargar con un volumen grande. La edición física figura bajo el sello Cupula, de modo que la elección se centra en una publicación breve en papel.",
+      "texto": "Ediciones la Cúpula lo presenta en tapa blanda, en castellano. Son 16 páginas para Minero, sin Kindle ni audiolibro entre los formatos citados.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
+        "idioma",
         "numero_paginas",
-        "edicion",
-        "sinopsis_editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores) propone casos para descifrar, un planteamiento de juego lector distinto. Minero se queda en 16 páginas de Trolerotutos y Hardy, frente a esos 101 casos anunciados en el título afín.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419982919"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7832ff2cda7857ee",
-  "origen": "copilot-web"
+  "fuente_hash": "bb69ab1dbd921183",
+  "origen": "meta-web"
 }

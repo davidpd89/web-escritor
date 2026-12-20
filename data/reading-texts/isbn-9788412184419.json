@@ -1,28 +1,41 @@
 {
   "id": "isbn-9788412184419",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con personas adultas que preparan el certificado de profesionalidad UF0120 sobre administración de alimentos y tratamientos en el domicilio. No encaja con quien busque una lectura general sobre crianza, porque es un manual de formación ligado al módulo MF0249-2.",
+      "texto": "UF0120 marca el contenido: administración de alimentos y tratamientos a personas dependientes en el domicilio. María Dolores Salmerón Salmerón lo firma dentro de Certificados de profesionalidad, en 412 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para estudiar y consultar durante la formación. Sus 412 páginas permiten trabajar el módulo con detalle y llevar el manual a clase o al domicilio.",
+      "texto": "Administración de alimentos y tratamientos a personas dependientes en el domicilio (UF0120): MF0249-2 - UF0120: 4 (Certificados de profesionalidad), de María Dolores Salmerón Salmerón, se edita con Leopoldo Nemesio Pascual (e-lena Design Editores) solo en tapa blanda. Son 412 páginas en castellano de la UF0120. No hay otro formato para este manual de Certificados de profesionalidad.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mejora de las capacidades físicas y primeros auxilios para las personas dependientes en el domicilio (UF0121): UF0121 - MF0249_2 - Libro 3: 9 (Certificados de profesionalidad), de María Dolores Salmerón Salmerón, comparte domicilio y personas dependientes. La diferencia es la unidad: UF0121 frente a UF0120, centrada en alimentos y tratamientos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399321203"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "68e4457d99b0ca8f",
+  "fuente_hash": "04419af15d4f1b22",
   "origen": "meta-web"
 }

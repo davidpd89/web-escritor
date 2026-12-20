@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de poesía que buscan un volumen de extensión reducida. Sus 56 páginas permiten alternar la lectura con otras obras, frente a quienes prefieren dedicar ese tiempo a una novela extensa.",
+      "texto": "Entonces y ahora: 40 (Cálamo poesía) reúne a Carlos Pujol en 56 páginas de Menoscuarto Ediciones. El número 40 de Cálamo poesía y el contraste temporal del título lo sitúan para quien sigue esa colección poética breve.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 56 páginas en castellano. Su reducido grosor facilita llevar el poemario durante los desplazamientos y conservarlo a mano para volver sobre determinados textos.",
+      "texto": "Menoscuarto Ediciones publica Entonces y ahora: 40 (Cálamo poesía), de Carlos Pujol, en tapa blanda con 56 páginas. Es un poemario impreso corto dentro de Cálamo poesía, en un único formato de papel.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La taberna de Shiduri: 39 (Cálamo poesía), de Santiago Elso Torralba, precede en número a Entonces y ahora: 40 (Cálamo poesía). Carlos Pujol titula desde el tiempo y Santiago Elso Torralba desde una taberna nombrada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419964434"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e91e777d9391d8bb",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

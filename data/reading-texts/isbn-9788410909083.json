@@ -1,31 +1,34 @@
 {
   "id": "isbn-9788410909083",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a estudiantes y lectores interesados en adquirir conocimientos técnicos sobre las bases biológicas de la enfermedad mental y su relación con la psicofarmacología. Su enfoque formativo se distancia de los libros de autoayuda centrados en consejos cotidianos para el bienestar emocional.",
+      "texto": "Neurobiología y psicofarmacología aplicadas a la enfermedad mental forman el eje del manual de Roberth Loor Marquínes y Dianna Loor Arroba. Quien estudia esos fundamentos en Editorial Letra Minúscula encuentra un texto de 214 páginas centrado en esa relación.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite trabajar sobre las 214 páginas mediante anotaciones manuscritas y subrayados durante el estudio. Kindle facilita la consulta del contenido desde dispositivos compatibles y reduce la necesidad de transportar material impreso.",
+      "texto": "214 páginas en tapa blanda componen la edición impresa de Editorial Letra Minúscula. Kindle figura como segunda opción para Fundamentos de neurobiología y principios de psicofarmacología aplicados a la enfermedad mental.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su comparación más directa es Fundamentos de neurobiología y principios de psicofarmacología aplicados a la enfermedad mental: 300 preguntas y respuestas, de Roberth Loor Marquínes. Ambos abordan la misma materia, pero el segundo adopta una estructura explícita de preguntas y respuestas que permite orientar la lectura hacia el repaso.",
+      "texto": "Fundamentos de neurobiología y principios de psicofarmacología aplicados a la enfermedad mental: 300 preguntas y respuestas comparte materia y a Roberth Loor Marquínes, pero organiza el contenido como preguntas y respuestas. Aquí, en cambio, Dianna Loor Arroba co-firma un desarrollo de fundamentos sin ese formato interrogativo en el título.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788410909090"
@@ -34,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2021a00f90947f79",
-  "origen": "chatgpt-web"
+  "fuente_hash": "216a51de002c08dc",
+  "origen": "meta-web"
 }

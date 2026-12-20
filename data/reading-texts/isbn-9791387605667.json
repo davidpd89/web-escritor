@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Thomas Harding sigue una casa de Berlín y cinco familias durante cien años, en 448 páginas. Quien busque una historia general breve encontrará aquí un recorrido largo a través de un lugar concreto.",
+      "texto": "La casa del lago- 2026: Berlín. Una casa. Cinco familias. Cien años de historia (Ensayo), de Thomas Harding, se centra en la historia de una vivienda de Berlín a través de distintas familias. El título identifica cinco familias y un periodo de cien años como ejes del recorrido histórico. Su planteamiento relaciona un lugar concreto con el paso del tiempo y las experiencias de sus habitantes.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Thomas Harding recorre Berlín, una casa y cinco familias en 448 páginas en tapa blanda de Galaxia Gutenberg, manejable para leer en papel y marcar el paso de una familia a otra. Al ser un tomo grueso, en la mochila se nota; en casa permite volver atrás sin depender de una pantalla.",
+      "texto": "La casa del lago- 2026: Berlín. Una casa. Cinco familias. Cien años de historia (Ensayo) tiene 448 páginas en tapa blanda. Galaxia Gutenberg publica esta edición de Thomas Harding en castellano. El ISBN 9791387605667 identifica el volumen dedicado a la historia de la casa de Berlín.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Breve historia del mundo contemporáneo- 2026: Desde 1776 hasta hoy (Ensayo), de Juan Pablo Fusi Aizpurúa, comparte con La casa del lago- 2026: Berlín. Una casa. Cinco familias. Cien años de historia (Ensayo) el interés por explicar procesos históricos a lo largo del tiempo. Juan Pablo Fusi Aizpurúa plantea un recorrido general por la historia contemporánea, mientras que Thomas Harding utiliza una casa de Berlín y las experiencias de cinco familias para delimitar su estudio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387605445"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2e058d5ad9b67755",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

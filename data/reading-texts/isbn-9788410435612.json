@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una narración de misterio y tensión de Alessandro Robecchi, con una lectura de 240 páginas. No encaja con quien busca un libro infantil o una guía práctica, porque se trata de una novela.",
+      "texto": "Las verdades rotas, de Alessandro Robecchi, se sitúa en el ámbito del misterio y el thriller, con un título que introduce la idea de una verdad fragmentada. Su clasificación editorial como narrativa contemporánea añade una orientación literaria a esta propuesta de intriga.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción recogida es la tapa blanda, cómoda para leer Las verdades rotas: 44 (Narrativa) fuera de casa y para llevarla en el bolso o la mochila. Con 240 páginas, es un volumen de extensión media que se presta a la lectura continuada.",
+      "texto": "Altamarea Ediciones publica Las verdades rotas: 44 (Narrativa) en tapa blanda, con 240 páginas en castellano. La edición de Alessandro Robecchi pertenece a la colección Narrativa, lleva el número 44 y está identificada con el ISBN 9788410435612.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La variante Lüneburg: 45 (Narrativa), de Paolo Maurensig, comparte con Las verdades rotas: 44 (Narrativa) su pertenencia a la colección Narrativa y una formulación titular que sugiere un elemento por interpretar. La diferencia está en ese elemento: Alessandro Robecchi sitúa la verdad en el centro de su título, mientras Paolo Maurensig introduce una variante asociada a Lüneburg.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410435605"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7d8c2eea006163d3",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

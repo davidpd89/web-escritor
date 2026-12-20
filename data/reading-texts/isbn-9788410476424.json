@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un narco y un nazi se cruzan en el título de David López Canales y Christian Bergmann, en 288 páginas. Quien busque ficción o una lectura ajena a la violencia y la política no encontrará ese refugio.",
+      "texto": "David López Canales y Christian Bergmann firman un volumen de NoFicción titulado El narco y el nazi: 90 (NoFicción). Quien lee historia y política actual desde casos nombrados en portada encuentra esos dos perfiles enfrentados ya en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El narco y el nazi, de David López Canales y Christian Bergmann, ocupa 288 páginas en Tapa blanda de Pepitas de calabaza, medida para sesiones largas con lápiz cerca y marcas en nombres o fechas. Solo figura el ejemplar físico, sin búsqueda en pantalla; quien necesite consultar un dato al instante tendrá que volver por sus notas.",
+      "texto": "Pepitas de calabaza edita 288 páginas en tapa blanda, sin Kindle ni audiolibro consignados. El narco y el nazi: 90 (NoFicción) se ofrece así solo en impreso.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cártel de Sinaloa / The Sinaloa Cartel, de Diego Enrique Osorno, comparte el territorio del narco que anuncia el primer término del título. El narco y el nazi: 90 (NoFicción) añade el segundo perfil, el nazi, y lleva dos autores.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798890986672"
       ]
     }
   ],

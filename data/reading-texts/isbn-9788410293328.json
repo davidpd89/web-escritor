@@ -4,66 +4,59 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encontrar las palabras para expresar una idea es la cuestión que plantea La palabra exacta: ¿Alguna vez has querido expresar algo y no has sabido cómo? Edición limitada a precio especial (Colección Especial). Miguel Ángel Velasco aborda esta inquietud en una obra de 352 páginas clasificada como guía de referencia.",
+      "texto": "Encontrar las palabras adecuadas para expresar una idea o una experiencia es el interés central de sus lectores. Miguel Ángel Velasco plantea la dificultad de comunicar aquello que se desea expresar.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "La palabra exacta: ¿Alguna vez has querido expresar algo y no has sabido cómo? Edición limitada a precio especial (Colección Especial) y Diccionario Báisco de Sinónimos, Antónimos y Parónimos: 13 comparten el interés por las palabras y sus relaciones. El libro de Miguel Ángel Velasco parte de la dificultad para expresarse; el de Michel Zoezis identifica en su título tres relaciones léxicas concretas.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788466231275"
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publica esta entrega bajo el sello Libro de bolsillo · Booket, con fecha del 2025-01-02 y 352 páginas. Se presenta como Edición limitada a precio especial (Colección Especial) en tapa blanda.",
+      "texto": "La Colección Especial de Booket incorpora este título de Miguel Ángel Velasco como edición limitada a precio especial. Publicada en 2025, mantiene el castellano como idioma del texto y pertenece a la línea editorial de libros de bolsillo. Su identificación comercial específica permite distinguirla de otras presentaciones de la obra.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "edicion",
         "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "titulo"
+        "idioma",
+        "edicion"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El enfoque gira en torno a resolver dudas de expresión en español mediante una obra de referencia breve y manejable. Sus 352 páginas reúnen criterios de consulta alineados con guías y referencia.",
+      "texto": "La relación entre el lenguaje y la capacidad de expresar lo que se piensa constituye su tema central. Su enfoque editorial combina la consulta lingüística con el ensayo y la autoayuda.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El formato disponible es Tapa blanda, pensado para consulta frecuente sobre la mesa o en desplazamientos. Sus 352 páginas en formato de bolsillo resultan fáciles de transportar sin requerir pantalla.",
+      "texto": "Las 352 páginas del libro de Miguel Ángel Velasco se reúnen en un volumen de bolsillo con encuadernación flexible. La tapa blanda es el único formato comercializado para esta presentación de Booket, por lo que la extensión indicada corresponde íntegramente a la versión impresa.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "autores",
+        "edicion",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diccionario Báisco de Sinónimos, Antónimos y Parónimos: 13 comparte el interés por la elección precisa del vocabulario. Mientras este organiza su materia alrededor de las relaciones entre palabras, Miguel Ángel Velasco parte de la dificultad de expresar aquello que se quiere comunicar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466231275"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: repite otro bloque",
-    "temas_y_enfoque: repite otro bloque",
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: esta_edicion, que_formato_elegir, temas_y_enfoque"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "e1141c00e819e236",
-  "origen": "copilot-web"
+  "origen": "chatgpt-web"
 }

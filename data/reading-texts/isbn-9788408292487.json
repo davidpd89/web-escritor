@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La serpiente y las alas de la noche (Edición Deluxe): 1 abre, según su título, la secuencia de Carissa Broadbent en fantasía y romance. Quien busque fantasía sin romance o un tomo autoconclusivo breve no encaja.",
+      "texto": "Carissa Broadbent abre con La serpiente y las alas de la noche (Edición Deluxe): 1 una secuencia de fantasía y romance. El título lo identifica como el n.º 1, dato clave antes de seguir con los volúmenes posteriores.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Quinientas setenta y seis páginas en tapa dura Deluxe favorecen colección y regalo. No consta edición de bolsillo en los formatos disponibles de esta ficha.",
+      "texto": "Editorial Planeta presenta esta Edición Deluxe en tapa dura. Son 576 páginas en castellano, sin otro formato recogido para La serpiente y las alas de la noche (Edición Deluxe): 1.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las cenizas y el rey maldito (Edición Deluxe): 2, de Carissa Broadbent, continúa la numeración tras este primer volumen. Alas de ónix (Empíreo 3) Edición coleccionista enriquecida y limitada, de Rebecca Yarros, pertenece en cambio a Empíreo y a otra autora.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408303633",
+        "isbn-9788408323594",
+        "isbn-9788408310129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e950b8d3a5533d22",
+  "fuente_hash": "b78fefa920c7a024",
   "origen": "meta-web"
 }

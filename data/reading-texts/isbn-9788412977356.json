@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos atraídos por una espía como centro del título, en La espía rusa de Ana María López Expósito. Tiene 300 páginas, extensión de novela para leer en varias sesiones. No es la elección para quien busque un libro ilustrado de arte o una lectura infantil.",
+      "texto": "Ana María López Expósito titula La espía rusa una novela de 300 páginas incluida en arte y diseño por Diwan Mayrit. El espionaje anunciado en el título marca el conflicto para quien busca misterio con una espía como centro. Su extensión la sitúa como lectura de novela, no de relato breve.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Diwan Mayrit. Sus 300 páginas resultan manejables para llevar y retomar sin el peso de una tapa dura. No hay opción en Kindle ni en audiolibro entre los formatos disponibles.",
+      "texto": "300 páginas en tapa blanda tiene la edición de Diwan Mayrit de La espía rusa. Apareció en castellano el 9 de marzo de 2026. Los formatos disponibles recogen únicamente esa tapa blanda, sin versión Kindle.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El espía de Gibraltar (Novela histórica) comparte el espionaje como eje, aunque su título lo ancla a Gibraltar. Lienzo de sangre: Las doce llaves, 3 (Novela) se diferencia porque el título lo identifica como el n.º 3 de Las doce llaves.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408306108",
+        "isbn-9788425374425"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "97daa2f25b57910a",
+  "fuente_hash": "e5d5275c688a387f",
   "origen": "meta-web"
 }

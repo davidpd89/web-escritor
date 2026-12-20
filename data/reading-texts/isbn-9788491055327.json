@@ -4,21 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La gaviota, de Cecilia Böhl de Faber, encaja con quien busca narrativa en una novela de 400 páginas y acepta leerla en varias sesiones. No encaja con quien quiere una obra breve para dos tardes ni con quien busca ciencia ficción o fantasía. Su extensión pide más constancia que un libro de bolsillo fino.",
+      "texto": "Cecilia Böhl de Faber firma La gaviota dentro de Penguin Clásicos, donde la editorial la sitúa entre clásicos, historia y narrativa contemporánea. Sus 400 páginas piden una lectura adulta y sostenida, distinta de una novela breve de colección. El título, La gaviota, no anuncia saga ni continuación numerada.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lleva como libro de bolsillo pese a sus 400 páginas. En Kindle se lee en el móvil o en lector electrónico sin cargar el volumen.",
+      "texto": "Penguin Clásicos ofrece La gaviota en libro de bolsillo en tapa blanda y en Kindle. Cecilia Böhl de Faber ocupa 400 páginas en el impreso en castellano, fechado el 2022-02-24. El ISBN 9788491055327 identifica esa edición en papel.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "edicion",
         "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Doña Perfecta: edición de un catedrático de la Universidad Complutense de Madrid, de Benito Pérez Galdós, también es un clásico español, pero destaca su edición de un catedrático de la Universidad Complutense de Madrid. Crimen y castigo: Ediciones icónicas, de Fiódor M. Dostoievski, pone crimen y castigo en el título frente a La gaviota de Cecilia Böhl de Faber.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491057314",
+        "isbn-9788491050131"
       ]
     }
   ],

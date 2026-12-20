@@ -4,30 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un libro de cartón de 10 páginas de Susaeta Ediciones con personaje de fantasía para manos pequeñas. Susaeta - Unicornia (Amigos de fieltro) no encaja con quien espera historia con capítulos o lectura autónoma larga.",
+      "texto": "Unicornia aporta un personaje con nombre propio a Susaeta - Unicornia (Amigos de fieltro), pensado para público infantil. Susaeta Ediciones lo publicó en castellano el 13 de febrero de 2026 y lo clasifica en infantil. Sus 10 páginas lo mantienen en el terreno del álbum breve de cartón.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "sinopsis_editorial",
         "categorias",
-        "autores"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa explorando con los dedos los amigos de fieltro que menciona el título Susaeta - Unicornia (Amigos de fieltro) en cada una de sus 10 páginas de cartón. La edición en libro de cartón de Susaeta Ediciones está pensada para mirar, tocar y nombrar en compañía de un adulto.",
+      "texto": "Pasar la mano por el fieltro de Unicornia en cada avance, y no solo al abrir el libro, es el uso que anuncia Amigos de fieltro. Son 10 páginas de cartón para repetir ese contacto sin que el recorrido se alargue. Al volver al principio, Unicornia se reconoce también por ese tacto ya conocido.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, el libro de cartón de 10 páginas conserva mejor el fieltro y resiste el uso repetido. Como solo figura Tapa dura, no hay opción en otros soportes para este título.",
+      "texto": "Bajo 9788410849341, Susaeta - Unicornia (Amigos de fieltro) consta en Tapa dura como Libro de cartón · Susaeta Ediciones. Reúne 10 páginas en castellano con fecha del 13 de febrero de 2026. No aparece otra presentación registrada para ese código.",
       "evidencias": [
+        "isbn13",
+        "titulo",
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - Dino (Amigos de fieltro) comparte Amigos de fieltro con Susaeta - Unicornia, aunque su personaje es Dino. Bienvenido al bosque, de Susaeta Ediciones, plantea una visita al bosque sin personaje de fieltro en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410849334",
+        "isbn-9791370341732"
       ]
     }
   ],

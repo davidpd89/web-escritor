@@ -1,29 +1,49 @@
 {
   "id": "isbn-9788408225652",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara su estancia en Ámsterdam y quiere rutas detalladas, experiencias y consejos de expertos en un solo volumen. No encaja con quien busca una novela o una lectura de ficción, porque se trata de una guía de ciudad de Catherine Le Nevez, Barbara Woolsey y Kate Morgan.",
+      "texto": "Ámsterdam es el destino único de Catherine Le Nevez, Barbara Woolsey y Kate Morgan. Quien visita la ciudad dispone de rutas, mapas y consejos de expertos en Guías de Ciudad Lonely Planet.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Ciudad a ciudad, esta guía concentra experiencias y rutas detalladas en Ámsterdam. El número 8 del título marca esta entrega de Guías de Ciudad Lonely Planet.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 320 páginas resultan manejables para llevar la guía durante el viaje y consultar rutas y mapas sobre la marcha. Es la única opción recogida, así que la elección es entre llevarla en papel o no llevarla.",
+      "texto": "320 páginas en tapa blanda edita Geoplaneta con ISBN 9788408225652, fechado el 2023-04-12. El impreso en castellano de Ámsterdam 8 es la única presentación registrada, sin versión Kindle.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "idioma",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Países Bajos 2: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) abarca todo el país. Ámsterdam 8 se diferencia por limitarse a la ciudad dentro de Guías de Ciudad Lonely Planet.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408289630"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ba84306e94a0118",
+  "fuente_hash": "8487c909c6df050b",
   "origen": "meta-web"
 }

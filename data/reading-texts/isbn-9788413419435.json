@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La guerra de Audrey (novela gráfica), de Salva Rubio y Loreto Aroca, encaja con lectores juveniles de cómic y biografías. No es la elección para quien prefiera una novela larga sin dibujo.",
+      "texto": "La guerra de Audrey (novela gráfica), de Salva Rubio y Loreto Aroca, une a Audrey y la guerra en formato de novela gráfica. Austral Editorial lo clasifica también en Biografías y memorias, con 144 páginas fechadas el 2026-02-11.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, en la edición de Austral Editorial de 144 páginas. Es la presentación más ligera para llevar La guerra de Audrey (novela gráfica) en la mochila y leerla fuera de casa, a cambio de una cubierta menos rígida que la de una edición en tapa dura para conservar.",
+      "texto": "144 páginas en tapa blanda de Austral Editorial, ISBN 9788413419435, componen La guerra de Audrey (novela gráfica). No se anuncia tapa dura ni Kindle para la edición en castellano de Salva Rubio y Loreto Aroca.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "titulo"
+        "isbn13",
+        "titulo",
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tiene como referencia cercana La guerra de Audrey: 1 (Novela gráfica), de Salva Rubio y Loreto Aroca, con los mismos autores. Esta edición se presenta en tapa blanda y con 144 páginas.",
+      "texto": "La bibliotecaria de Auschwitz (novela gráfica), de Antonio Iturbe, Salva Rubio y Loreto Aroca, comparte novela gráfica y a Salva Rubio y Loreto Aroca. La guerra de Audrey (novela gráfica) pone a Audrey en el título, frente a la bibliotecaria de Auschwitz del otro.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788411618007"
+        "isbn-9788411618007",
+        "isbn-9788408298717"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fbe6472cf6beaa56",
+  "fuente_hash": "36a5188306a07606",
   "origen": "meta-web"
 }

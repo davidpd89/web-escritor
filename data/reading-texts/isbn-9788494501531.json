@@ -1,44 +1,45 @@
 {
   "id": "isbn-9788494501531",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de ensayo interesados en el tema que anuncia el título, los hijos como nuevos tiranos, en 240 páginas. No encaja con quien busque una guía práctica de crianza paso a paso.",
+      "texto": "Los hijos, los nuevos tiranos, de Bienvenido Córcoles Polo, se orienta a lectores interesados en las relaciones familiares y en los conflictos de autoridad entre padres e hijos. Su clasificación combina Familia y crianza, Ensayo y Derecho, mientras que el título plantea expresamente la idea de los hijos como figuras dominantes dentro de esas relaciones.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace manejable un ensayo de 240 páginas de Bienvenido Córcoles Polo para leer, subrayar y llevar fuera de casa sin exceso de peso. Es un formato adecuado si se va a leer en sesiones cortas y a volver sobre pasajes marcados. Para conservarlo como ejemplar de referencia durante años, la cubierta blanda necesitará más cuidado que una rígida.",
-      "evidencias": [
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Los males de la España descontrolada (ENSAYO Y BIOGRAFIAS), de Bienvenido Córcoles Polo, así que quien ya lo haya leído reconocerá la firma y el terreno del ensayo. Se diferencia porque Los hijos, los nuevos tiranos, en 240 páginas, pone el foco en los hijos y no en el panorama que anuncia el otro título. También se distingue de Los Consejos de Ministros en España (s. XVIII) (SIN COLECCION), del mismo autor, por no remitir a una institución histórica concreta.",
+      "texto": "Los hijos, los nuevos tiranos cuenta con 240 páginas en tapa blanda, bajo el sello Entrelíneas Editores. Bienvenido Córcoles Polo firma esta edición en castellano, cuya publicación corresponde a mayo de 2016.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bullying y convivencia escolar: Guía práctica para docentes y padres comparte con Los hijos, los nuevos tiranos el interés por los conflictos relacionados con menores y adultos responsables de su educación. Ana Martínez Casado centra su guía en el acoso y la convivencia escolar, mientras que Bienvenido Córcoles Polo plantea las relaciones de autoridad familiar desde la figura de los hijos. La diferencia está entre un problema delimitado al entorno escolar y otro formulado desde la dinámica familiar.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412474817",
-        "isbn-9788412262568"
+        "isbn-9791388084492"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9336abd145189596",
-  "origen": "meta-web"
+  "fuente_hash": "ccd7f788ee5b614b",
+  "origen": "copilot-web"
 }

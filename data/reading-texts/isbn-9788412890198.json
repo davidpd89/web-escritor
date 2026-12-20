@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca narrativa contemporánea breve en castellano. Tu madre leía novelas del oeste (Entre líneas), de Marisol Julve, con 104 páginas de Los Libros del Gato Negro, propone una lectura contenida; no encaja si se quiere poesía extensa o guía técnica.",
+      "texto": "Marisol Julve titula Tu madre leía novelas del oeste (Entre líneas) una narrativa contemporánea de 104 páginas. Las novelas del oeste que leía tu madre son el recuerdo que el título pone en marcha.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda. Las 104 páginas de la edición de Los Libros del Gato Negro de 2026-11-09 se leen de una sentada y se prestan bien como regalo corto.",
+      "texto": "104 páginas en tapa blanda forman Tu madre leía novelas del oeste (Entre líneas), de Marisol Julve. Los Libros del Gato Negro lo publica en castellano el 2026-11-09 dentro de Entre líneas. No aparece tapa dura, Kindle ni audiolibro junto a ese impreso breve.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
+        "sinopsis_editorial",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hay un gato, de Sara Riveiro Capeáns, comparte el título breve y doméstico con Tu madre leía novelas del oeste (Entre líneas). Marisol Julve parte de una madre que leía novelas del oeste y de la colección Entre líneas; Sara Riveiro Capeáns parte de la presencia de un gato. Ambos títulos anuncian una escena cotidiana como punto de arranque.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412941210"
       ]
     }
   ],

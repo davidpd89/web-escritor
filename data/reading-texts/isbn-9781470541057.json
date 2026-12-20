@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles interesados en la fantasía y en historias de extensión reducida. Sus 46 páginas permiten plantear sesiones cortas de lectura, frente a las novelas fantásticas extensas que buscan lectores más experimentados.",
+      "texto": "Compton es el gran reino que presenta Jessica James-Lewis en 46 páginas. Esa brevedad y el reino del título lo colocan como lectura infantil de fantasía.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un ejemplar de 46 páginas manejable para la lectura infantil compartida. La edición Kindle permite acceder al libro desde un dispositivo compatible y prescindir del ejemplar físico durante los desplazamientos.",
+      "texto": "Xlibris Us publica en castellano las 46 páginas en tapa blanda de El Gran Reino De Compton, con fecha 2026-10-25 e ISBN 9781470541057. Jessica James-Lewis también está en Kindle, de modo que la elección queda entre ese impreso breve de 46 páginas y la versión Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "fecha_publicacion",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El príncipe alquimista, de Antonio Madrid Vicente, comparte el imaginario de realeza con El Gran Reino De Compton. Jessica James-Lewis pone el foco en el reino de Compton; Madrid Vicente, en un príncipe alquimista.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399332407"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ea555f44d577f4b5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

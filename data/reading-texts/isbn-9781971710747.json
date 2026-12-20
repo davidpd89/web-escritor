@@ -1,28 +1,43 @@
 {
   "id": "isbn-9781971710747",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere montar su primer negocio importando productos a México y necesita entender proveedores, costos, aduanas y logística. Encaja con lectores de economía y empresa que buscan una guía paso a paso; no es una lectura de fiscalidad general ni de transformación digital.",
+      "texto": "Importar productos a México desde cero, con proveedores, costos, aduanas y logística paso a paso, es la guía de Álvaro Sotomayor. Quien empieza un negocio internacional de importación tiene esos pasos nombrados.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda y en Kindle. La edición en tapa blanda de 162 páginas sirve para subrayar y consultar los pasos de importación; en Kindle se lleva completo en el móvil para revisar costes y trámites fuera de casa.",
+      "texto": "Tu primer negocio internacional, de Álvaro Sotomayor, se ofrece en tapa blanda y en Kindle desde Editorial Musa. La tapa blanda citada tiene 162 páginas y el ISBN 9781971710747 identifica esa edición en castellano. El contenido anunciado, importar a México con proveedores, costos, aduanas y logística, es el mismo título en ambos soportes de la ficha.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Abc Del Comercio Exterior Y Aduanas: Guía práctica de importación, exportación, despacho aduanero, legislación mexicana e Incoterms, de Carlos Ernesto Padilla Chavez, comparte importación y aduanas en México. Álvaro Sotomayor se dirige a un primer negocio; Carlos Ernesto Padilla Chavez añade exportación e Incoterms.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781971710563"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f89082ed1e35587a",
+  "fuente_hash": "697c4b94f56bd16c",
   "origen": "meta-web"
 }

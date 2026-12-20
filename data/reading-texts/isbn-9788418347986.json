@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que disfrutan de las historias contadas mediante imágenes y texto. Sus 264 páginas permiten una lectura gráfica de cierta extensión, alejada de las preferencias de quienes buscan relatos breves o novelas exclusivamente en prosa.",
+      "texto": "Guillermo Corral y Laura Pérez firman El iglú como cómic y novela gráfica. El iglú del título funciona como imagen central anunciada para quien busca narrativa gráfica contemporánea.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 264 páginas de la edición impresa y facilita su conservación para sucesivas lecturas. El formato Kindle permite llevar la obra en un dispositivo compatible sin cargar con el volumen físico, aunque el tamaño de la pantalla condiciona la visualización de las viñetas.",
+      "texto": "Salamandra ofrece El iglú en tapa dura, con 264 páginas, y también en Kindle. La elección queda entre el volumen impreso de tapa dura y la edición Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Consumida, de Alison Bechdel, se anuncia con una sola firma. El iglú reúne a Guillermo Corral y Laura Pérez, de modo que la autoría compartida marca una diferencia frente a Consumida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419940865"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bdb60a2aac7aea9b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

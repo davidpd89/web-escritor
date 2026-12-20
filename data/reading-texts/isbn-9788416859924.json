@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan narrativa contemporánea en una novela corta, de 208 páginas, firmada por Ana Viladomiu. La edición de Roca Bolsillo, en libro de bolsillo, apunta a una lectura centrada en el presente y en relaciones cercanas, como sugiere el título La última vecina. No encaja con quien busque una novela extensa, una historia de época o un relato de otro género.",
+      "texto": "Ana Viladomiu titula su novela La última vecina, una figura vecinal como punto de partida. Con 208 páginas, queda como narrativa contemporánea breve frente a novelas de mayor extensión.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La versión en tapa blanda es la edición en libro de bolsillo de Roca Bolsillo, con 208 páginas, de La última vecina, de Ana Viladomiu. La versión Kindle ofrece el mismo texto de 208 páginas para leer en el móvil o en el lector, sin el ejemplar físico. La elección queda entre el papel de bolsillo y la lectura en pantalla, porque la extensión y el contenido son los mismos.",
+      "texto": "Roca Bolsillo presenta La última vecina, de Ana Viladomiu, como libro de bolsillo en castellano, con 208 páginas y fecha editorial del 21 de mayo de 2026. Junto a la tapa blanda de Roca Bolsillo existe Kindle, así que Ana Viladomiu se puede leer en papel o en digital. El audiolibro no forma parte de los formatos de esta novela de narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agua viva (Contemporánea | Narrativa), de Clarice Lispector, comparte el marco de narrativa contemporánea. La última vecina se distingue por Ana Viladomiu y por la vecina del título como centro nominal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466381703"
       ]
     }
   ],

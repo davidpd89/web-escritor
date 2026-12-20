@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El misterio de la pintora rebelde, de Chiara Montani, encaja con lectores de novela histórica interesados en los misterios y en historias relacionadas con la pintura. Sus 368 páginas plantean una lectura de extensión media. Quien busque un ensayo sobre técnicas artísticas o una biografía documental encontrará un enfoque distinto al de esta novela.",
+      "texto": "Una pintora rebelde y un misterio dan título a la novela de Chiara Montani, El misterio de la pintora rebelde. Istoría la fecha el 2026-09-02 dentro de un marco histórico. Quien busque intriga alrededor de una pintora, con ese componente de época, encuentra aquí esa combinación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El misterio de la pintora rebelde tiene 368 páginas y puede leerse en tapa dura o Kindle. La edición física de Istoría permite conservarlo en una biblioteca o regalar un ejemplar encuadernado; Kindle facilita llevar la novela en un lector electrónico o dispositivo compatible sin ocupar espacio físico.",
+      "texto": "368 páginas tiene el volumen de Istoría en tapa dura. También consta en Kindle, así que hay impreso en tapa dura o versión Kindle.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aquitania: Edición limitada a precio especial (Colección Especial), de Eva García Sáenz de Urturi, se acerca por el marco histórico que sugiere Aquitania. El aliento de las llamas, de Ángela Banzas, nombra las llamas, mientras Chiara Montani nombra a una pintora rebelde y un misterio.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491298021",
+        "isbn-9788408326649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e30624742f9eacb6",
-  "origen": "copilot-web"
+  "fuente_hash": "529c2a5d70ae1ff2",
+  "origen": "meta-web"
 }

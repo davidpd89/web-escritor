@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A. D. Bell sitúa La encuadernadora de Oxford (NEFELIBATA) entre novela histórica y misterio, con una encuadernadora como figura central. Quien busque thriller contemporáneo o una novela corta encontrará 448 páginas de otro tipo.",
+      "texto": "Oxford y una encuadernadora dan título a la novela de A. D. Bell, de 448 páginas, entre novela histórica y misterio. El oficio del libro y el enigma marcan el punto de partida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "448 páginas solo constan en tapa blanda, más ligeras que en tapa dura para este grosor. Sin Kindle, conviene planear la lectura en papel.",
+      "texto": "Duomo Ediciones presenta La encuadernadora de Oxford (NEFELIBATA) en tapa blanda, con 448 páginas. Esa es la única opción recogida en formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jane Austen y el incómodo incidente en Scargrave Manor (NEFELIBATA), de Stephanie Barron, comparte colección NEFELIBATA y misterio de época, con Jane Austen como figura nombrada. Los malos muertos: 572 (Nuevos Tiempos / Policiaca), de Elisabeth Anglarill, se sitúa en clave policiaca.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387574833",
+        "isbn-9791388032035"
       ]
     }
   ],

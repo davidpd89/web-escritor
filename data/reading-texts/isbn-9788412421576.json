@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corregidora, de Gayl Jones, encaja con quien busca narrativa contemporánea en castellano y dispone de 216 páginas para una lectura centrada en una sola obra. Quien prefiere relatos breves o libros de otro registro puede encontrarlo demasiado concentrado en su propuesta narrativa.",
+      "texto": "Gayl Jones firma Corregidora, narrativa contemporánea publicada por Editorial Contraseña el 2023-11-15. Sus 216 páginas en castellano se presentan bajo un título de una sola palabra. Esa brevedad titular contrasta con la extensión media de la novela.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Corregidora se lee con comodidad en casa y fuera de ella, con sus 216 páginas en un volumen manejable. Al ser el único formato disponible, la elección se reduce a ese ejemplar en papel de Editorial Contraseña.",
+      "texto": "Editorial Contraseña publica Corregidora en tapa blanda y en castellano. La edición alcanza 216 páginas, sin Kindle recogido.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bestias (SIN COLECCION), de Joyce Carol Oates, comparte con Corregidora un título principal de una sola palabra. Corregidora, de Gayl Jones, aparece en Editorial Contraseña dentro de narrativa contemporánea y con 216 páginas. Bestias añade en cambio la marca SIN COLECCION junto a su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788412421538"
       ]
     }
   ],

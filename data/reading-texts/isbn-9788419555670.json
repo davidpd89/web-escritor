@@ -1,34 +1,37 @@
 {
   "id": "isbn-9788419555670",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes se interesan por el arte y diseño, el ensayo y la historia encontrarán en EXPERIMENTA 105: Diseñar para lo cotidiano, eliminando el ruido una lectura de Marcelo Ghio centrada en lo cotidiano. No encaja con quien busca ficción narrativa ni manuales prácticos paso a paso.",
+      "texto": "Diseñar para lo cotidiano, eliminando el ruido es el planteamiento de Marcelo Ghio en EXPERIMENTA 105, dentro de arte y diseño. Quien sigue el diseño aplicado a lo cotidiano tiene aquí 144 páginas centradas en eliminar el ruido, según anuncia el propio título.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Experimenta publica este volumen de 144 páginas únicamente en tapa blanda, un formato ligero que resulta cómodo para leer fuera de casa o consultar con frecuencia. No cuenta con edición en tapa dura, Kindle ni audiolibro.",
+      "texto": "Experimenta presenta EXPERIMENTA 105: Diseñar para lo cotidiano, eliminando el ruido en tapa blanda, con 144 páginas en castellano. Marcelo Ghio firma un volumen de arte y diseño recogido únicamente en ese formato.",
       "evidencias": [
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con EXPERIMENTA 104: Reimaginar el diseño en tiempos de desgaste, también de Marcelo Ghio, aunque cambia el foco hacia lo cotidiano frente a los tiempos de desgaste. Frente a 100 historias breves sobre diseño, de Cristóbal Páez, que se apoya en relatos breves, aquí predomina una mirada de ensayo e historia sobre el diseño.",
+      "texto": "EXPERIMENTA 104: Reimaginar el diseño en tiempos de desgaste, también de Marcelo Ghio, precede en numeración y habla de desgaste, no de eliminar el ruido. 100 historias breves sobre diseño, de Cristóbal Páez, opta por historias breves frente al enfoque en lo cotidiano.",
       "evidencias": [
-        "autores",
-        "titulo",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788419555625",
@@ -38,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fbefecfd4c2fdc42",
-  "origen": "gemini-web"
+  "fuente_hash": "79a27a9a8e2166e7",
+  "origen": "meta-web"
 }

@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788445016077",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere ver la faceta de artista e ilustrador tratada por Wayne G. Hammond y Christina Scull. No encaja con quien busque una novela o una lectura narrativa de aventuras.",
+      "texto": "Tolkien como artista e ilustrador es el objeto anunciado en el título, dentro de Biblioteca J R R Tolkien. Wayne G Hammond y Christina Scull firman este volumen de Minotauro sobre su faceta gráfica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Minotauro protege sus 208 páginas y favorece conservarlo como libro de consulta sobre arte y diseño. Es más adecuado para mesa y estantería que para llevarlo a diario. La rigidez ayuda a abrirlo y mantenerlo como pieza de biblioteca.",
+      "texto": "208 páginas en tapa dura componen la edición de Minotauro del 2024-02-07, firmada por Wayne G Hammond y Christina Scull. Está en castellano y es el único formato disponible citado.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "categorias"
+        "fecha_publicacion",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Superman, la creación de un superhéroe: 44 (Biblioteca No Ficción), de David Hernando, también mira a la creación gráfica, pero centrada en Superman. Este volumen se concentra en Tolkien como artista e ilustrador, con Wayne G Hammond y Christina Scull como autores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788445012130"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7afb3f2989eec630",
+  "fuente_hash": "6fbc0005aba20ca9",
   "origen": "meta-web"
 }

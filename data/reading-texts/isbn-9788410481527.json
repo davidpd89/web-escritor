@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que acepten una obra de 384 páginas de Ellen Marie Wiseman. Quien busque una lectura breve o ambientada solo en el presente encontrará un perfil distinto.",
+      "texto": "Ellen Marie Wiseman firma Las mentiras que nos contaron (Narrativa histórica), una novela extensa de 384 páginas. Sirve a quien prefiere ficción ambientada en el pasado antes que crónica pura. Libros de Seda edita el volumen en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las mentiras que nos contaron (Narrativa histórica), de Ellen Marie Wiseman, se presenta en tapa blanda en la edición de Libros de Seda. Sus 384 páginas piden varias sesiones y un marcador a mano, aunque el formato flexible facilita leer en el sofá, en la cama o llevarlo en una bolsa amplia. Quien prefiera pantalla debe tener en cuenta que el formato disponible es el impreso en castellano.",
+      "texto": "Tapa blanda define la única edición registrada de Las mentiras que nos contaron (Narrativa histórica). Consta de 384 páginas publicadas por Libros de Seda el 2026-09-14 con ISBN 9788410481527.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La edad dorada, de Jane Smiley: La edad dorada, de Jane Smiley., este título mantiene el registro de novela con 384 páginas. Con Historia de dos almas. Cruces (NEFELIBATA), de Alex Landragin: Historia de dos almas. se diferencia por el tratamiento narrativo de la memoria y el tiempo.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388042256",
+        "isbn-9788410249967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "51c49bbf103a0e77",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee biografías y memorias con trasfondo familiar, por la edición de La Pepita Editorial en castellano. Retazos II: Y la culpa de todo... la tuvo el Marqués, de María Odette Canivell Arzú, con 70 páginas, resulta muy breve; no encaja con quien espere novela extensa o historia académica.",
+      "texto": "El Marqués carga con la culpa en el título de Retazos II: Y la culpa de todo... la tuvo el Marqués, de María Odette Canivell Arzú. Es un volumen breve, de 70 páginas, situado entre las memorias, lo familiar y lo histórico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda sus 70 páginas se leen de una sentada y se regalan fácil. En Kindle, también listado, ocupa poco espacio y se lleva entero en el móvil para consulta rápida.",
+      "texto": "Kindle figura junto al impreso en tapa blanda de La Pepita Editorial para Retazos II: Y la culpa de todo... la tuvo el Marqués. No consta una versión en tapa dura entre las opciones registradas de María Odette Canivell Arzú.",
       "evidencias": [
         "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La historia de Hans Zimmermann, de María Odette Canivell Arzú, comparte autora, pero pone a Hans Zimmermann en el centro del título. Cuidado con quien duermes: Una historia real de confianza, dinero y traición, de Fornax, anuncia confianza, dinero y traición, asuntos que Retazos II no nombra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789929835085",
+        "isbn-9791399298284"
       ]
     }
   ],

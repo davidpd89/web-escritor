@@ -1,28 +1,43 @@
 {
   "id": "isbn-9786316627391",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes de psicología y lectores familiarizados con el pensamiento psicoanalítico que desean profundizar en una obra concreta. Su planteamiento especializado se aleja de los libros de desarrollo personal centrados en consejos cotidianos.",
+      "texto": "D. W. Winnicott y las exploraciones psicoanalíticas contemporáneas reúnen a Jani Santamaría Linares, Lesley Caldwell, Angela Joyce y otros firmantes. Son 240 páginas de psicología centradas en esa obra.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite trabajar sobre las 240 páginas con anotaciones manuscritas y marcas de lectura. Kindle facilita la consulta desde dispositivos compatibles y permite ajustar el tamaño de letra durante las sesiones de estudio.",
+      "texto": "Jani Santamaría Linares, Lesley Caldwell, Angela Joyce, Max Hernández y otros firmantes aparecen con Ediciones Biebel en tapa blanda y Kindle. Exploraciones psicoanalíticas contemporáneas en la obra de D. W. Winnicott suma 240 páginas impresas en castellano. Kindle reproduce ese estudio psicoanalítico sin el volumen de 240 páginas.",
       "evidencias": [
+        "autores",
+        "editorial",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casos clínicos desde las terapias contextuales (Psicología) comparte el campo psicológico desde casos clínicos y terapias contextuales. Exploraciones psicoanalíticas contemporáneas en la obra de D. W. Winnicott se organiza en cambio alrededor de un autor y del psicoanálisis.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788436849967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f29777a73d1a399e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "83845c90792bbcef",
+  "origen": "meta-web"
 }

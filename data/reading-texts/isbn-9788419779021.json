@@ -1,43 +1,52 @@
 {
   "id": "isbn-9788419779021",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores que quieren una Biblia de estudio Matthew Henry en castellano con comentarios y uso continuado. Quien busca una lectura breve o de narrativa encontrará que sus 2240 páginas en tapa blanda de Clie apuntan a consulta y estudio prolongado.",
+      "texto": "Quienes consultan comentarios bíblicos con apoyo tipográfico encuentran en Biblia de estudio Matthew Henry Legado cristiano, Leathersoft, Interior a dos colores (con Índice) Comfort Print una obra de consulta extensa. José María de Rus Martínez figura al frente de esta edición de Clie pensada para estudio sostenido.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formato_edicion",
+        "autores",
         "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El estudio bíblico con apoyo visual a dos colores vertebra Biblia de estudio Matthew Henry Legado cristiano, Leathersoft, Interior a dos colores (con Índice) Comfort Print. Incorpora índice en el propio título para localizar pasajes y notas sin recorrer a ciegas sus 2240 páginas.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en edición Leathersoft con interior a dos colores y con índice. Con 2240 páginas, esa cubierta flexible facilita abrirla en mesa de estudio y transportarla frente a una tapa dura más rígida.",
+      "texto": "Dos mil doscientas cuarenta páginas figuran en la tapa blanda de Clie para esta referencia Leathersoft con interior a dos colores y Comfort Print. Es la única opción listada en esta ficha, sin variante Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro del catálogo se compara directamente con Biblia de estudio Matthew Henry Legado cristiano, Leathersoft, Interior a dos colores, (Sin índice) Comfort Print, que es la misma obra base pero sin índice. También con Biblia de estudio Matthew Henry Legado cristiano, Tapa dura, Interior a dos colores, Comfort Print, que cambia la encuadernación a tapa dura y mantiene interior a dos colores.",
+      "texto": "Frente a Biblia de estudio Matthew Henry Legado cristiano, Tapa dura, Interior a dos colores, con Índice, Comfort Print, de José María de Rus Martínez, esta ficha corresponde a la presentación Leathersoft con índice. Con Santa Biblia RVR 1960 letra grande tamaño manual, Símil piel Blanca (Boda, Quinceañera) / Spanish Bible RVR 1960 Handy Size Large Print White Leathersoft, de Reina Valera Revisada 1960, comparte el acabado de imitación de piel, pero aquí pesa el aparato de estudio de 2240 páginas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "numero_paginas",
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788419779014",
-        "isbn-9788419779113"
+        "isbn-9788419779120",
+        "isbn-9798890989581"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c1a898ea708db3d4",
-  "origen": "meta-web"
+  "fuente_hash": "350fbc8ce259c712",
+  "origen": "gemini-web"
 }

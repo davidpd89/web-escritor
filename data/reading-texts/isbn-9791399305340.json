@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con quienes leen poesía en castellano y buscan textos breves para leer sin prisa. Queda lejos de quienes esperan una trama narrativa, investigación histórica o manuales prácticos.",
+      "texto": "Pies y sal componen la imagen que da título al poemario de Nino Pérez Calero. Se incluye en poesía y ocupa 104 páginas, una extensión breve para leer poemas en castellano. No se presenta como novela ni como ensayo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -15,16 +15,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa blanda, sus 104 páginas forman un volumen ligero y fácil de transportar en un bolso o mochila. No cuenta con edición Kindle ni audiolibro en los formatos registrados.",
+      "texto": "Gerardo Martin Rodriguez Puerta Granada lo edita en tapa blanda con 104 páginas. La fecha editorial es diciembre de 2026 y el idioma, castellano. En tus pies llevas la sal no figura en Kindle ni en audiolibro.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "fecha_publicacion",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Flores del destino comparte el terreno poético, pero sustituye la sal y los pies por flores y destino. Amor y filosofía introduce dos conceptos explícitos, amor y filosofía, que no aparecen en el título de Nino Pérez Calero.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399305371",
+        "isbn-9781387112449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f51052dc07e2e0d8",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

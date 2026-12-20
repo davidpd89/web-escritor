@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Acelerador uno, de María Serna Aguirre, encaja con quien lee poesía en castellano y busca un libro breve. Con 92 páginas, no es una antología extensa ni un ensayo sobre poesía; quien busque narrativa quedará fuera.",
+      "texto": "Acelerador uno presenta composiciones poéticas de María Serna Aguirre en un volumen breve de 92 páginas. Salió al mercado el 2026-10-05 bajo el sello La Consentida Editorial, con un título que remite a una primera entrega o numeración inicial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda dentro de los formatos disponibles, con 92 páginas. Ese volumen se lleva fácil en bolso y se lee en ratos cortos, sin peso de tapa dura ni versión digital en esta edición.",
+      "texto": "Reúne 92 páginas en Tapa blanda bajo el sello La Consentida Editorial, en castellano. Esta encuadernación figura como la única vía disponible en el catálogo para el ISBN 9788410212763. No se registran versiones en audiolibro ni en lector electrónico.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a A solas, de María Jesús Martínez Ramos, Acelerador uno parte de una denominación de arranque que lo separa de un recogimiento enunciado desde la soledad. Con Acaso el grito, de María Barceló Chico, comparte la brevedad propia del poemario, pero cada título marca un punto de partida distinto en su formulación.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410907539",
+        "isbn-9791399121735"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e272c4ebd496c404",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

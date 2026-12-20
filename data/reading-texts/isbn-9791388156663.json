@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la narrativa contemporánea que prefieren obras de extensión contenida. Sus 215 páginas permiten abordar la lectura sin el compromiso de tiempo que supone una novela de gran extensión.",
+      "texto": "Tobi Chanfreut titula Dos vueltas de noria una obra de narrativa contemporánea de 215 páginas. La imagen de la noria y las dos vueltas marca el planteamiento sin anunciar una biografía.",
       "evidencias": [
+        "autores",
+        "titulo",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda presenta las 215 páginas en un volumen de cubierta flexible. Su extensión contenida permite llevar la obra durante desplazamientos y repartir la lectura entre sesiones relativamente breves.",
+      "texto": "Jot Down Books edita Dos vueltas de noria en tapa blanda. El volumen tiene 215 páginas y no aparece en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ahora y en la hora (Hispánica), de Héctor Abad Faciolince, comparte un título breve y temporal con Dos vueltas de noria. Tobi Chanfreut usa la noria como imagen central, mientras Héctor Abad Faciolince nombra la hora y la colección Hispánica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410496316"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "df4f1060d1a0bfca",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

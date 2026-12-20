@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren trabajar el bienestar psicológico y buscan una guía de divulgación con 304 páginas, como Tu guía emocional: El camino para tu bienestar psicológico (Divulgación) de Beatriz Valderrama. No encaja con quien busca novela o biografía ajena.",
+      "texto": "El bienestar psicológico y la dimensión emocional son los asuntos de Tu guía emocional: El camino para tu bienestar psicológico (Divulgación). Beatriz Valderrama firma esta obra situada entre el desarrollo personal y la psicología. Su presentación como guía identifica una orientación divulgativa relacionada con el bienestar emocional.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 304 páginas que permiten tener a mano ejercicios y esquemas y transportarlo sin dificultad. Es el formato previsto por Esic Editorial para esta edición.",
+      "texto": "Tu guía emocional: El camino para tu bienestar psicológico (Divulgación) tiene 304 páginas en tapa blanda. Esic Editorial publica esta edición en castellano de Beatriz Valderrama, identificada mediante el ISBN 9788411922913. El volumen pertenece a la línea Divulgación.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abecedario emocional (Serendipity): 252, de Leila Nomen Martín, comparte con Tu guía emocional: El camino para tu bienestar psicológico (Divulgación) el interés por las emociones. Leila Nomen Martín utiliza la estructura de un abecedario como referencia del título; Beatriz Valderrama presenta una guía orientada al bienestar psicológico. La comparación distingue una organización alfabética de un planteamiento centrado en el bienestar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788433039699",
+        "isbn-9788409915750"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "21614b7ef55068ba",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

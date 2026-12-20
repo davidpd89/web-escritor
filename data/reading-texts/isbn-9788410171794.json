@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que prefieren un libro breve, de 184 páginas, de Valentín Roma. Quien busque fantasía, misterio o una novela histórica extensa encontrará aquí una propuesta distinta, sin esos marcos de género.",
+      "texto": "Valentín Roma publica Los trillizos: 219 (Largo recorrido) dentro de la narrativa contemporánea. Son 184 páginas en Editorial Periférica, una extensión de novela breve.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "autores"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los trillizos: 219 (Largo recorrido), de Valentín Roma, se ofrece en tapa blanda de Editorial Periférica, en castellano y con 184 páginas. Ese grosor contenido hace el ejemplar cómodo para llevar a diario, subrayar o anotar en papel y guardar junto a otros títulos de Largo recorrido sin ocupar el espacio de una novela extensa. Para regalar, conviene a quien prefiere leer en papel y terminar un libro breve en pocas sesiones.",
+      "texto": "Editorial Periférica edita Los trillizos: 219 (Largo recorrido) en tapa blanda. El volumen tiene 184 páginas y no figura en Kindle ni en audiolibro.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
-        "idioma",
+        "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corazón de siete leguas: 213 (Largo recorrido), de Katharina Winkler, comparte la colección Largo recorrido con Los trillizos: 219 (Largo recorrido). Niño parabólico: 215 (Largo recorrido), de Constantino Molina, también pertenece a esa misma serie editorial.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410171657",
+        "isbn-9788410171633"
       ]
     }
   ],

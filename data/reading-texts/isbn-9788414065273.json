@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que lee álbumes ilustrados con humor y aguanta una historia más larga que un álbum breve, porque Eloise (Álbumes ilustrados), de Kay Thompson, tiene 65 páginas. Esa extensión da para una lectura en casa con pausas o para repartirla en dos ratos. Quien busque un cuento muy corto para antes de dormir puede encontrarlo largo.",
+      "texto": "Eloise (Álbumes ilustrados), de Kay Thompson, está pensado para lectoras y lectores infantiles que siguen una historia breve apoyada en imágenes. Sus 65 páginas y el tono humorístico de Eloise marcan una lectura corta, centrada en su protagonista.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege un álbum ilustrado de 65 páginas de Kay Thompson pensado para releerse en casa. La cubierta rígida aguanta mejor el paso de manos y mantiene el ejemplar de pie en la estantería infantil. Al no ser un álbum de pocas páginas, esa protección ayuda si se abre a menudo por la misma zona.",
+      "texto": "Editorial Luis Vives (edelvives) lo edita en tapa dura con 65 páginas. Esa presentación en álbum ilustrado es la única disponible para Eloise.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores",
         "titulo",
-        "categorias"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cata la suricata. ¡Esta soy yo! Vol.1: ¡ESTA SOY YO! (Álbumes ilustrados) comparte colección de álbumes ilustrados con Eloise. La diferencia visible es la numeración Vol.1 de Cata la suricata frente al título sin volumen de Kay Thompson.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788484707004"
       ]
     }
   ],

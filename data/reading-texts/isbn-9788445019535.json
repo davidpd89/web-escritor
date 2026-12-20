@@ -4,31 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen sagas de fantasía y quieren continuar un viaje épico con criaturas distintas de las habituales. No encaja con quien empiece por aquí sin conocer la historia anterior, porque el título lo identifica como el n.º 02/04 y continúa el viaje de Ryun, Tinajan, Bijiong y Keigan.",
+      "texto": "El título lo identifica como el n.º 02/04 de El pájaro que bebe lágrimas, así que pide haber leído la entrega anterior. Ryun, Tinajan, Bijiong y Keigan llegan a un templo guiados por una antigua profecía.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El libro de Lee Young-do propone una aventura épica en un mundo poblado por seres de la tradición coreana. El grupo protagonista reúne a un naga, un lekon, un dokebi y un humano. Su camino los lleva hasta un templo señalado por una profecía antigua.",
-      "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con rústica con solapas y 488 páginas, este segundo volumen de cuatro pide sitio en la estantería y sesiones largas en casa. En Kindle, ese mismo volumen cabe entero en el móvil sin el peso del papel. Para quien siga la serie, el formato digital facilita retomar la lectura donde quedó y llevar el siguiente tomo sin cargar con dos libros gruesos.",
+      "modulo": "encaje_documentado",
+      "texto": "Ryun es naga, Tinajan es lekon, Bijiong es dokebi y Keigan es humano: ese cuarteto llega a un templo tras seguir una profecía antigua. Lee Young-do construye el grupo desde la mitología coreana, y el título El sueño del lekon señala a Tinajan dentro del conjunto.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Minotauro lo publica en rústica con solapas, con 488 páginas, y también en Kindle. No consta audiolibro, de modo que la alternativa al impreso es solo la lectura digital.",
+      "evidencias": [
+        "editorial",
         "edicion",
-        "editorial"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Señores del Olimpo reinventa la mitología griega con dioses, monstruos y hombres en guerra. Frente a ese fondo griego, El sueño del lekon usa criaturas de la mitología coreana y un grupo formado por Ryun, Tinajan, Bijiong y Keigan.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788445019672"
       ]
     }
   ],

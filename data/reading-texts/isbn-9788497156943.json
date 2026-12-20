@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788497156943",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca El Espíritu Santo: 11 (Biblioteca de Patrística) de Cirilo, Santo, Obispo de Jerusalén y lectura de religión y espiritualidad centrada en patrística. No encaja con quien busca novela, fantasía o un ensayo de psicología contemporánea.",
+      "texto": "Estudiosos de la tradición cristiana primitiva hallan en El Espíritu Santo: 11 (Biblioteca de Patrística) un texto de Cirilo, Santo, Obispo de Jerusalén integrado en una colección especializada. Editorial Ciudad Nueva lo ofrece en castellano con 112 páginas, pensado para quien lee fuentes patrísticas numeradas. El título lo identifica como el n.º 11 dentro de su serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda; sus 112 páginas se leen en ratos cortos y se subrayan con comodidad. El Espíritu Santo: 11 (Biblioteca de Patrística) queda así en papel para consulta y biblioteca personal.",
+      "texto": "Editorial Ciudad Nueva edita este volumen de 112 páginas en tapa blanda con fecha 2026-10-19. No consta alternativa en tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Sermones [BPa. 139] (Biblioteca de patrística), de León I, Papa, Santo: Sermones [BPa., este tomo reúne la voz de Cirilo, Santo, Obispo de Jerusalén en torno al Espíritu Santo con una extensión de 112 páginas. En contraste con El alma, el espíritu y el sentido: Las mutaciones del lenguaje en la espiritualidad occidental: 5 (BIBLIOTECA DEL CRISTIANISMO), de Pere Sánchez Ferré: El alma, el espíritu y el sentido: Las mutaciones del lenguaje en la espiritualidad occidental: 5 (BIBLIOTECA DEL CRISTIANISMO), de Pere Sánchez Ferré., conserva el foco directo en la patrística.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788497156882",
+        "isbn-9791388308109"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3a1b58c32083132",
-  "origen": "meta-web"
+  "fuente_hash": "e1d8d19fbfde6e42",
+  "origen": "gemini-web"
 }

@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Di su nombre, de Francisco Goldman, pertenece a la narrativa contemporánea y cuenta con 400 páginas. Su clasificación encaja con quien busca ficción literaria contemporánea y una lectura de cierta extensión, más que con quien prefiere obras breves o relatos clasificados como fantasía.",
+      "texto": "Di su nombre, de Francisco Goldman, se presenta como narrativa contemporánea y no como novela de género cerrado. Sus 400 páginas en castellano piden una lectura sostenida, más cercana a quien busca extensión que a quien quiere un título breve. Almadia Aljosan S.r.l.u. firma la edición fechada el 2026-01-29.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 400 páginas pueden leerse en tapa blanda o Kindle. La edición física de Di su nombre, publicada por Almadia Aljosan S.r.l.u., permite conservar el volumen en papel; Kindle facilita llevar el texto completo en un lector electrónico o dispositivo compatible sin transportar el libro.",
+      "texto": "Tapa blanda y Kindle son las dos vías para Di su nombre en Almadia Aljosan S.r.l.u. El impreso de referencia tiene 400 páginas, cifra que ayuda a valorar el volumen físico frente a la versión Kindle. No figura tapa dura ni audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El fin del verano, de Natalia Trigo, y Las vidas de Elena, de María Fasce, acompañan a Di su nombre en el catálogo afín. Frente a esos títulos con estación o nombre propio, el de Francisco Goldman se formula como una orden breve.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399109764",
+        "isbn-9791399109726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8dc7180db8725215",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

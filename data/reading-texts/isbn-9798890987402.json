@@ -1,29 +1,44 @@
 {
   "id": "isbn-9798890987402",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a profesionales y lectores interesados en la relación entre la eficiencia de las cadenas empresariales y la competitividad de las organizaciones. Su temática económica responde a inquietudes sobre el funcionamiento de las empresas, más que a la búsqueda de ficción o de contenidos sobre finanzas personales.",
+      "texto": "La eficiencia de las cadenas empresariales es el eje de Cadenas eficientes, empresas invencibles / Efficient Chains, Unbeatable Companies. Antonio Arranz relaciona en el título la mejora de las cadenas con la fortaleza de las empresas, dentro de una obra clasificada en economía y empresa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 234 páginas dedicadas a una cuestión de gestión empresarial. Es un formato que permite alternar la lectura continuada con sesiones de estudio, incorporar anotaciones en los márgenes y consultar nuevamente los pasajes relacionados con la eficiencia organizativa.",
+      "texto": "Cadenas eficientes, empresas invencibles / Efficient Chains, Unbeatable Companies se presenta en tapa blanda, con 234 páginas. PRH Grupo Editorial publica esta edición de Antonio Arranz en castellano, con el ISBN 9798890987402.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "AFIRE: Las empresas crecen con estrategia. Las culturas crecen con fuego., de Janan Knust, comparte con Cadenas eficientes, empresas invencibles / Efficient Chains, Unbeatable Companies el interés por los factores que fortalecen a las empresas. Janan Knust relaciona el crecimiento empresarial con la estrategia y la cultura, mientras que Antonio Arranz sitúa la eficiencia de las cadenas en el centro de su planteamiento.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789689743361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a17c123de5b02d85",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1ec3f9a38ccc095e",
+  "origen": "copilot-web"
 }

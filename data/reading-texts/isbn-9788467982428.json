@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee cómic y novela gráfica de Terror y Ciencia ficción y sigue la serie de James Tynion, Jordie Bellaire y Fernando Blanco. El título lo identifica como el n.º 3, así que no es el punto de entrada para quien busque una historia cerrada desde el principio.",
+      "texto": "W0rldtr33 03. Input: 3 continúa una numeración que el título marca como 03. James Tynion, Jordie Bellaire y Fernando Blanco firman un cómic de terror y ciencia ficción de 148 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, en la edición de Norma Editorial en castellano. Sus 148 páginas forman un tomo manejable para leer en casa o llevar en la mochila, sin opción de Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "W0rldtr33 03. Input: 3 llega en tapa blanda el 20 de marzo de 2026, en Norma Editorial y castellano. James Tynion, Jordie Bellaire y Fernando Blanco firman 148 páginas. Tapa dura, Kindle y audiolibro no acompañan a este 03.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cadáveres exquisitos 03: 3 comparte el 03 con W0rldtr33 03. Input: 3 y también a Jordie Bellaire entre los nombres citados. James Tynion Iv encabeza Cadáveres exquisitos 03: 3; aquí firman James Tynion, Jordie Bellaire y Fernando Blanco.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467982923"
       ]
     }
   ],

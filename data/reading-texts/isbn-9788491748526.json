@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectoras de romance en formato manga que siguen series Josei y quieren una entrega corta. Tokyo Girls nº 04/09: 4 (Manga Josei), de Akiko Higashimura, tiene 152 páginas y forma parte de una serie numerada; no encaja con quien busca novela en prosa o una historia autoconclusiva sin continuidad.",
+      "texto": "Akiko Higashimura continúa Tokyo Girls en el título identificado como el n.º 4: Tokyo Girls nº 04/09: 4 (Manga Josei). Su lugar en la serie es el dato clave antes de empezar este tomo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en Tapa blanda, con 152 páginas en la edición de Planeta Cómic. Ese volumen se lee en una sentada y se guarda fácil en colección junto a los demás números de la serie.",
+      "texto": "152 páginas en tapa blanda componen la edición de Planeta Cómic. No consta otra presentación en castellano para este volumen.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tokyo Girls nº 03/09: 3 (Manga Josei) precede a este tomo en la misma serie, y Tokyo Girls II nº 06: 6 (Manga Josei) se sitúa más adelante según su numeración. Princess Jellyfish nº 02/09: 2 (Manga Josei) comparte autora, pero pertenece a otra serie.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387780357",
+        "isbn-9788491748519",
+        "isbn-9788411610797"
       ]
     }
   ],

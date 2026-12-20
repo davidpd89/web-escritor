@@ -1,39 +1,60 @@
 {
   "id": "isbn-9788425235931",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere convertir habilidades creativas en un negocio, el planteamiento que anuncia Martina Flor en el título. No encaja con quien busca solo técnica artística sin parte empresarial.",
+      "texto": "¡Hazlo!: Una historia sobre cómo convertir tus habilidades creativas en un negocio y triunfar haciendo lo que te gusta, de Martina Flor, se dirige a perfiles creativos que cruzan negocio y diseño. Combina economía y empresa con arte y diseño en 176 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda se consulta bien sobre la mesa de trabajo y se pueden marcar ideas en sus 176 páginas. En Kindle se lleva en el móvil para revisar notas fuera del estudio.",
-      "evidencias": [
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Martina Flor plantea un recorrido centrado en cómo transformar habilidades creativas en un negocio sostenible y rentabilizar el trabajo propio. El enfoque cruza economía y empresa con arte y diseño, con el respaldo de Editorial GG en 176 páginas. Su edición en castellano, identificada como Tapa blanda · Editorial GG con fecha del 2025-05-12 e ISBN 9788425235931, condensa ese planteamiento en un volumen breve.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "categorias",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "edicion",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda y Kindle son los dos formatos disponibles para ¡Hazlo!: Una historia sobre cómo convertir tus habilidades creativas en un negocio y triunfar haciendo lo que te gusta. La edición impresa de Editorial GG reúne 176 páginas bajo el ISBN 9788425235931.",
+      "evidencias": [
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es La transformación creativa: Una guía de viaje para aprender a vivir de tu pasión creativa, de Ío Bru, por unir creatividad y sustento. Aquí la propuesta se formula como historia de negocio y firma Martina Flor.",
+      "texto": "La transformación creativa: Una guía de viaje para aprender a vivir de tu pasión creativa, de Ío Bru comparte el enfoque de carrera creativa, mientras Cómo crear y consolidar tu propia marca de joyería, de Jose Luis Fettolini baja a un oficio concreto. Martina Flor plantea un recorrido de 176 páginas en Editorial GG centrado en transformar habilidades creativas en negocio.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "editorial"
       ],
       "enlaces": [
+        "isbn-9788410650534",
         "isbn-9788425234163"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b60ccab3fac70f33",
-  "origen": "meta-web"
+  "fuente_hash": "dcef1624de116228",
+  "origen": "gemini-web"
 }

@@ -1,29 +1,51 @@
 {
   "id": "isbn-9791387597122",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Japón, sus templos, santuarios, mitos y espíritus, como anuncia el título de Michiko Barbieri. No encaja con quien busque una guía práctica de rutas o una novela ambientada en Japón.",
+      "texto": "Michiko Barbieri relata un año entre templos, santuarios, mitos, espíritus y criaturas mágicas de Japón. Quien busque ese Japón sagrado, y no una guía de rutas, tiene aquí 256 páginas. La colección es La muchacha de dos cabezas.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Templos y santuarios conviven con mitos, espíritus y otras criaturas mágicas. El arco temporal anunciado es un año de viaje por Japón. Errata naturae lo acoge en La muchacha de dos cabezas.",
       "evidencias": [
         "titulo",
-        "autores"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En el Japón sagrado: Un año de viaje entre templos, santuarios, mitos, espíritus y otras criaturas mágicas (La muchacha de dos cabezas), de Michiko Barbieri, consta solo en tapa blanda. La edición de Errata naturae tiene 256 páginas, un tamaño que cabe en una bolsa de viaje y permite subrayar nombres de templos o santuarios. Quien lo lea durante un desplazamiento cargará con el ejemplar físico, porque ese es el formato disponible.",
+      "texto": "Errata naturae edita En el Japón sagrado en tapa blanda. No figuran Kindle ni audiolibro entre los formatos recogidos. Son 256 páginas en castellano, con fecha del 23 de marzo de 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Japón 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) ofrece rutas y mapas del mismo país. Un Geek en Japón (Edición De bolsillo) (LIBROS TECNICOS) anuncia en cambio una mirada geek y edición de bolsillo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408285885",
+        "isbn-9788467939552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4303006817348430",
+  "fuente_hash": "d5602d84ad9c1c6a",
   "origen": "meta-web"
 }

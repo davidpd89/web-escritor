@@ -4,53 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "528 páginas hacen de La Fiesta del Chivo (edición especial conmemorativa) (Contemporánea | Narrativa) una novela histórica extensa de Mario Vargas Llosa. Quien busque una lectura larga tiene aquí ese volumen.",
+      "texto": "Mario Vargas Llosa y La Fiesta del Chivo marcan la elección de quien busque esta novela en su edición especial conmemorativa. Contemporánea | Narrativa es la colección indicada en el título. Penguin Bolsillo publica el volumen de 528 páginas.",
       "evidencias": [
-        "numero_paginas",
+        "autores",
         "titulo",
-        "categorias",
-        "autores"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo firma en 2025 La Fiesta del Chivo (edición especial conmemorativa) (Contemporánea | Narrativa). La mención conmemorativa forma parte del título y la separa de una presentación ordinaria. Son 528 páginas en tapa dura y en castellano.",
+      "texto": "Edición especial conmemorativa distingue este ejemplar de La Fiesta del Chivo publicado por Penguin Bolsillo. Contemporánea | Narrativa acompaña al título como colección. La fecha editorial consta en 2025-11-12 y la extensión es de 528 páginas.",
       "evidencias": [
+        "titulo",
         "editorial",
         "fecha_publicacion",
-        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "528 páginas en castellano tiene el volumen en tapa dura de Penguin Bolsillo. Kindle figura también entre los formatos disponibles para La Fiesta del Chivo. El ISBN del ejemplar impreso es 9788466382694.",
+      "evidencias": [
         "numero_paginas",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "idioma"
+        "editorial",
+        "titulo",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tiempos recios (Contemporánea | Narrativa), de Mario Vargas Llosa, comparte colección con La Fiesta del Chivo (edición especial conmemorativa) (Contemporánea | Narrativa). Cinco Esquinas (Contemporánea | Narrativa) mantiene autor y colección, con un título de lugar urbano.",
+      "texto": "Tiempos recios (Contemporánea | Narrativa) comparte autor, Mario Vargas Llosa, y colección, pero es otra novela. Cinco Esquinas (Contemporánea | Narrativa) mantiene esa misma colección frente a la edición especial conmemorativa de La Fiesta del Chivo.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788466360470",
         "isbn-9788466343121"
       ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar la edición conmemorativa de 528 páginas en una biblioteca personal o entregarla como regalo. Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de letra sin transportar el volumen físico.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
-      ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "fa6752dd0547e10b",
   "origen": "meta-web"

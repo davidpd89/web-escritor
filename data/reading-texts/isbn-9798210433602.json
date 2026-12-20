@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea atraídos por un título que une música nocturna y un hereje. Sus 202 páginas lo hacen más abordable que una novela extensa de Roberto Méndez Martínez.",
+      "texto": "Roberto Méndez Martínez une música nocturna y un hereje en el título Música nocturna para un hereje. Blurb lo publica en 202 páginas, con fecha 2024-08-23. Esa pareja de motivos, música de noche y herejía, define el interés concreto sin anunciar serie ni colección numerada.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Música nocturna para un hereje, de Roberto Méndez Martínez, consta solo en tapa blanda de Blurb, con 202 páginas. Es un volumen manejable para llevar fuera de casa, leer en un banco y prestarlo después. Sin formato digital, quien lea en el móvil o necesite ajustar la letra tendrá que pasar al papel.",
+      "texto": "Blurb lo edita en tapa blanda, con 202 páginas en castellano. Música nocturna para un hereje, de Roberto Méndez Martínez, data del 2024-08-23 en esa presentación. No constan Kindle, tapa dura ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diarios para Stefan Zweig, de José Prats Sariol, se presenta como diarios dirigidos a Stefan Zweig. Bajos fondos: 15 (centellas), de Can Xue, lleva número de colección, mientras Música nocturna para un hereje no lo muestra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798211470088",
+        "isbn-9788419550231"
       ]
     }
   ],

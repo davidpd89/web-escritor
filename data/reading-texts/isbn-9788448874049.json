@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "David Domínguez da las buenas noches a los coches en 24 páginas de cuentos infantiles, pensado para el momento de ir a dormir. Su brevedad permite leerlo entero cada noche y repetirlo sin que se haga largo. Quien busque un cuento extenso o sin coches encontrará una propuesta muy breve y temática.",
+      "texto": "¡Buenas noches, coches! (Cuentos infantiles) es un cuento infantil que relaciona los coches con el momento de dar las buenas noches. David Domínguez firma una obra de lectura infantil cuyo título reúne una temática de vehículos y una referencia al descanso nocturno.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Beascoa edita en castellano 24 páginas de David Domínguez en tapa dura o Kindle, dentro de los cuentos infantiles. La tapa dura aguanta el uso diario antes de dormir, las manos que pasan las hojas y las relecturas seguidas sin que la cubierta se doble. En Kindle, ¡Buenas noches, coches! (Cuentos infantiles) viaja en pantalla para una noche fuera de casa, aunque se pierde el gesto de pasar la página en papel.",
+      "texto": "¡Buenas noches, coches! (Cuentos infantiles) se publica en tapa dura y Kindle. La edición impresa de Beascoa tiene 24 páginas en castellano y está fechada el 18 de junio de 2026. Kindle ofrece la alternativa digital del cuento de David Domínguez.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cangrejo que vino a cenar (La ovejita que vino a cenar) (Cuentos infantiles) comparte con ¡Buenas noches, coches! (Cuentos infantiles) el formato de cuento infantil y una situación cotidiana vinculada al final del día. Steve Smallman utiliza la llegada de un cangrejo a cenar como punto de partida, mientras David Domínguez relaciona los coches con las buenas noches. Los protagonistas anunciados son animales en uno y vehículos en el otro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788448873028"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "30e6fee5d5151670",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

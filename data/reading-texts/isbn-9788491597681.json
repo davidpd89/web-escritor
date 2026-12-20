@@ -1,31 +1,36 @@
 {
   "id": "isbn-9788491597681",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes universitarios, investigadores y lectores interesados en la teoría gramatical y la morfología. Su enfoque especializado encaja menos con quienes buscan aprender ortografía, resolver dudas de escritura cotidiana o iniciarse en la gramática básica.",
+      "texto": "El debate sobre la autonomía de la morfología dentro de la gramática define Las relaciones de la morfología en la gramática: 19 (Lingüística). José Luis Mendívil Giró, Ventura Salazar García, Maria Rosa Lloret Romañach, Susana Rodríguez Rosique, María Tadea Díaz Hormigo y María Martínez-Atienza de Dios reúnen en 186 páginas aportaciones de distintos modelos teóricos.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 186 páginas de contenido especializado en un volumen manejable para el estudio universitario. El soporte impreso facilita las anotaciones, el subrayado de argumentos teóricos y la consulta alterna de las distintas contribuciones.",
-      "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por los estudios gramaticales con Teoría gramatical y canon en la Bolivia del siglo XIX: 61 (Editum Signos), de María Martínez-Atienza de Dios, quien también participa en esta monografía colectiva. La diferencia reside en el objeto de estudio: la reflexión sobre la morfología frente al análisis de la tradición gramatical en un contexto histórico y geográfico determinado.",
+      "modulo": "que_formato_elegir",
+      "texto": "UJA Editorial edita este volumen de 186 páginas en Tapa blanda como única opción disponible. La publicación del 2026-10-26 en castellano lleva el ISBN 9788491597681 sin ediciones paralelas en tapa dura ni soporte electrónico.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Teoría gramatical y canon en la Bolivia del siglo XIX: 61 (Editum Signos), de María Martínez-Atienza de Dios, coincide en el estudio gramatical y en la presencia de María Martínez-Atienza de Dios, pero adopta un formato colectivo centrado en la morfología. A diferencia de ese título, no delimita su examen a un canon decimonónico concreto.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388376023"
@@ -34,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c9e943557cfdc6a3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b751a33664184086",
+  "origen": "gemini-web"
 }

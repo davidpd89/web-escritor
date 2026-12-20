@@ -4,20 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de historia que acepten una obra de 628 páginas de Miguel Angel Del Arco Blanco. No encaja con quien busque una introducción corta o una novela histórica.",
+      "texto": "Miguel Angel Del Arco Blanco titula Bajo la tierra, tras la historia un volumen incluido en historia por Comares. La imagen de bajo la tierra orienta el enfoque histórico nombrado.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Editorial Comares, algo importante con 628 páginas. El volumen será pesado para la mochila y conviene no forzarlo al abrirlo, para no dañar el lomo. Se presta más a lectura en mesa, con notas al lado, que a llevarlo a diario.",
+      "texto": "628 páginas en tapa blanda publica Comares para Bajo la tierra, tras la historia. Miguel Angel Del Arco Blanco firma un volumen fechado el 2026-10-21 en castellano. No consta Kindle ni tapa dura pese a esa extensión.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     }
   ],

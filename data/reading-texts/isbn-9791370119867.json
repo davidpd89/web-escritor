@@ -1,29 +1,42 @@
 {
   "id": "isbn-9791370119867",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de Derecho, profesionales jurídicos y lectores interesados en la organización territorial de España. Su atención a las asimetrías autonómicas y los mecanismos de cooperación institucional responde a intereses especializados, alejados de la lectura recreativa o de la actualidad política generalista.",
+      "texto": "José Joaquín Jiménez Vacas analiza el modelo asimétrico del Estado de las Autonomías en España y su régimen de cooperación. Colex lo publica como monografico jurídico sobre co-gobernanza. El asunto es institucional: autonomías, cooperación y asimetría dentro de España.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La monografía se presenta en tapa blanda y concentra su estudio jurídico en 170 páginas. El formato físico facilita incorporar anotaciones marginales, señalar argumentos sobre la cooperación autonómica y recuperar pasajes concretos durante el estudio de la organización territorial del Estado.",
+      "texto": "Colex edita el ensayo en tapa blanda dentro de monografico. El volumen tiene 170 páginas en castellano.",
       "evidencias": [
+        "editorial",
+        "edicion",
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La ciberviolencia de género y el derecho (monografico) comparte la etiqueta monografico y el terreno jurídico. Ensayo sobre el modelo «asimétrico» del Estado de las Autonomías en España: La configuración de un régimen de cooperación, bajo el nuevo marco de «co-gobernanza» (monografico) se centra en la organización autonómica.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370116453"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f2834ed935235bf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "012ecf4b6d3f6542",
+  "origen": "meta-web"
 }

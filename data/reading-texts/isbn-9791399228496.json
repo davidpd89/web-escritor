@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y prefiere un libro corto para leer en pocos días. No encaja con quien busque una novela familiar extensa, porque El libro de familia, de Víctor Alarcón, tiene 124 páginas y la editorial lo incluye en poesía.",
+      "texto": "La familia da nombre a El libro de familia, poemario de Víctor Alarcón publicado por Editorial Ultramarina C&d. Con 124 páginas en castellano, el título orienta la lectura hacia ese ámbito familiar antes que hacia un tema abstracto o un lugar concreto.",
       "evidencias": [
         "titulo",
+        "categorias",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevarlo en el bolso o la mochila y leerlo fuera de casa. Con 124 páginas, se lee y se relee sin que resulte un volumen pesado.",
+      "texto": "Ultramarina C & D encuaderna en tapa blanda las 124 páginas de El libro de familia. No aparece versión digital entre los formatos disponibles, así que el poemario de Víctor Alarcón queda ligado a ese ejemplar impreso fechado el 2026-11-01.",
       "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cancionero: 28 remite a canciones desde el título, frente a la familia que nombra El libro de familia. Bazar de estados fallidos: 13 (México Ultramarino) sitúa su imagen en un bazar y en estados fallidos, lejos del ámbito familiar de Víctor Alarcón.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399056761",
+        "isbn-9788412861679"
       ]
     }
   ],

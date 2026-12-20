@@ -4,33 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil atraído por los dinosaurios y los libros sonoros de extensión breve, con 11 páginas. Queda lejos de lectores que buscan desarrollo narrativo largo o lectura en solitario avanzada.",
+      "texto": "Dinosaurios peligrosos y sonidos para oír palabras marcan este National geographic kids de PI Kids. Está pensado para público infantil que escucha mientras mira un libro de 11 páginas.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se utiliza activando sus 30 botones para oír palabras y sonidos vinculados a dinosaurios peligrosos. El soporte de tapa dura de 11 páginas facilita la manipulación repetida durante sesiones cortas.",
+      "texto": "Con 30 botones se oyen palabras y sonidos vinculados a los dinosaurios peligrosos. El uso combina pulsar botones y recorrer las 11 páginas del libro sonoro.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 11 páginas resisten mejor el manejo frecuente de manos pequeñas y el uso compartido. Es un formato pensado para la interacción física con los botones antes que para lectura en pantalla.",
+      "texto": "PI Kids lo edita en tapa dura, con 11 páginas y formato Apple sound book. No consta otro formato para este título de National Geographic.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "National geographic kids - tesoro de cuentos con sonidos - libro con 39 botones de sonidos y cuentos de animales de todo el mundo - PI kids también usa botones, 39 frente a 30. La diferencia está en el contenido: cuentos de animales frente a dinosaurios peligrosos con palabras y sonidos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798384604792"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "06cc9c52418707c3",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

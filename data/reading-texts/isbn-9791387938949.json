@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miura: Morir en el campo: 07 (Cromos) se dirige a lectores adultos interesados en publicaciones relacionadas con el ocio y en títulos de extensión breve. Toni Padilla firma esta obra de 104 páginas, incluida en la colección Cromos. No encaja con quien busque un estudio extenso o una novela de gran recorrido narrativo.",
+      "texto": "Miura: Morir en el campo: 07 (Cromos), de Toni Padilla, condensa su perfil en 104 páginas dentro de Cromos. El 07 lo coloca en una serie de retratos numerados, y Morir en el campo marca el ángulo concreto de este volumen breve en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Miura: Morir en el campo: 07 (Cromos) se publica en tapa blanda y tiene 104 páginas. Esta edición de Altamarea Ediciones ofrece un volumen relativamente corto y fácil de transportar. Su extensión permite incorporarlo a una colección física sin ocupar el espacio de una obra de varios centenares de páginas.",
+      "texto": "Altamarea Ediciones edita Miura: Morir en el campo: 07 (Cromos) en tapa blanda, con 104 páginas en castellano. Toni Padilla firma ese único impreso entre los formatos disponibles, sin Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cruyff: El holandés volador: 03 (Cromos), de Davide Steccanella, comparte colección Cromos y formato de perfil numerado. Cambia el protagonista y el número, 03 frente a 07, y el subtítulo, El holandés volador frente a Morir en el campo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410435957"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8f703551d28e0fe3",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

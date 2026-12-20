@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A: 555, de Carla Suhr, es un libro de poesía de 80 páginas publicado por Valparaíso Ediciones, para quien lee poemas sueltos y vuelve a ellos sin seguir una trama. Quien busque personajes, capítulos encadenados o una historia larga encontrará una propuesta breve y fragmentaria, no narrativa continuada.",
+      "texto": "Carla Suhr firma A: 555, un título mínimo con una letra y el número 555. Quien busque poesía de Valparaíso Ediciones encuentra aquí esa propuesta numerada.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Valparaíso Ediciones lo presenta en tapa blanda con 80 páginas, formato ligero para leer poemas sueltos en casa, llevarlo en el bolso o regalar poesía en papel sin un volumen grueso. No hay tapa dura ni pantalla entre las opciones, así que la decisión es usarlo como poemario breve de consulta y relectura.",
+      "texto": "Carla Suhr reúne A: 555 en 80 páginas en tapa blanda. Valparaíso Ediciones ofrece solo esa edición en castellano de su poesía numerada.",
       "evidencias": [
-        "editorial",
+        "autores",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Madrid, línea 6: 549, de Pilar Bravo de Lallana, comparte con A: 555 el cierre numérico alto, 549 frente a 555. La diferencia está en el arranque: Madrid y una línea 6 frente a la sola letra A de Carla Suhr.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388007293"
       ]
     }
   ],

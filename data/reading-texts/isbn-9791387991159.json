@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Clara Valverde Gefaell firma un texto reflexivo de 164 páginas con interés psicológico. Quien busque ficción o consejos rápidos en formato de lista encontrará otro tipo de lectura.",
+      "texto": "Clara Valverde Gefaell publica Desenterrar las palabras: 188 (Más Madera) en Icaria Editorial. Quien siga la colección Más Madera encuentra aquí su número 188, en 164 páginas.",
       "evidencias": [
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "164 páginas en tapa blanda de Icaria Editorial permiten subrayar Desenterrar las palabras: 188 (Más Madera) y volver sobre pasajes en papel. Su tamaño contenido ayuda a llevarlo a una lectura fuera de casa. No hay opción digital entre los formatos disponibles.",
+      "texto": "164 páginas en tapa blanda, ISBN 9791387991159, definen la edición de Icaria Editorial de Desenterrar las palabras: 188 (Más Madera). No se anuncia Kindle ni audiolibro para el número 188 de Más Madera en castellano.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
+        "isbn13",
         "editorial",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ecología de las palabras: El placer de la conversación (Caja Verde), de Anna Lisa Tota, también coloca las palabras en el título. Desenterrar las palabras: 188 (Más Madera) las vincula a desenterrar, frente al placer de la conversación que anuncia el otro.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425453793"
       ]
     }
   ],

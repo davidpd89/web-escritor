@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores curiosos que disfrutan de las preguntas y los asuntos relacionados con la reflexión filosófica y personal. El planteamiento anunciado de 1000 preguntas resulta menos próximo a quienes buscan una narración continua o una novela con personajes.",
+      "texto": "Articulado en torno a 1000 preguntas para mentes inquietas, Atlas y Cronos: 1000 preguntas para mentes inquietas sirve a quien busca pasatiempos de consulta con base histórica. Abel Segura reparte el contenido en 286 páginas pensadas para lecturas fragmentadas.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar las 286 páginas en papel, señalar preguntas y escribir anotaciones junto al texto. La edición Kindle facilita llevar el libro en un dispositivo electrónico y dedicar pequeños intervalos de lectura a su contenido.",
+      "texto": "Alterna entre Tapa blanda y Kindle para sus 286 páginas, de modo que Atlas y Cronos: 1000 preguntas para mentes inquietas permite elegir entre edición impresa y digital. El sello Tu Voz en Mi Pluma fechó la publicación en 2026-10-15.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Historia de los juegos de rol en España, de Millán Mozota Holgueras coincide en el cruce entre ocio y repaso histórico, aunque aquí manda el formato de preguntas. A diferencia de 100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, no se ciñe a la crónica de un club sino a un cuestionario amplio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399068948",
+        "isbn-9788418735479"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e3e80ac8b8efbcf4",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

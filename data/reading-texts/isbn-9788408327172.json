@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien sigue a Diego Guerrero y quiere leer su mirada sobre cocina desde el ensayo. Bajar el soufflé: Esto no es un libro de cocina, es el libro de un cocinero (Ensayo), con 200 páginas y encuadre en ensayo y cocina, no encaja con quien busca un recetario al uso paso a paso.",
+      "texto": "Bajar el soufflé: Esto no es un libro de cocina, es el libro de un cocinero (Ensayo), de Diego Guerrero, se plantea como una obra sobre la figura del cocinero. El propio subtítulo distingue su enfoque del de un libro de cocina convencional. Su clasificación combina ensayo y gastronomía.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en Tapa blanda y Kindle. La tapa blanda de Planeta Gastro, de 200 páginas, queda bien en cocina y para regalo; el Kindle deja consultar Bajar el soufflé: Esto no es un libro de cocina, es el libro de un cocinero (Ensayo) con una mano mientras se trabaja.",
+      "texto": "Bajar el soufflé: Esto no es un libro de cocina, es el libro de un cocinero (Ensayo) puede adquirirse en tapa blanda o Kindle. Planeta Gastro publica la edición impresa de 200 páginas en castellano. Kindle ofrece la alternativa digital para esta obra de Diego Guerrero.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
         "titulo",
-        "formato_edicion"
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De Lentejas y caviar: Apuntes sobre las tensiones en la gastronomía contemporánea comparte con Bajar el soufflé: Esto no es un libro de cocina, es el libro de un cocinero (Ensayo) una aproximación reflexiva a la gastronomía. Jorge Guitián anuncia un análisis de las tensiones gastronómicas contemporáneas, mientras que Diego Guerrero sitúa al cocinero en el centro de su planteamiento. Ambos se presentan como lecturas sobre cocina más allá del recetario.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419483812"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8ff751ff5978a6e3",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

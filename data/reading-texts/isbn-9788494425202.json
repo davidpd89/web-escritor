@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diarios: 1 (Eidos), de Ralph Waldo Emerson, se orienta a lectores adultos interesados en la escritura personal y la filosofía. Sus 280 páginas permiten abordar una lectura reflexiva de extensión media. No responde a quien busca una novela de ficción con una trama convencional ni a un público infantil.",
+      "texto": "Los diarios de Ralph Waldo Emerson ofrecen una vía de lectura vinculada a la escritura personal y al pensamiento filosófico. Diarios: 1 (Eidos) se sitúa en el ámbito de las memorias y la filosofía, con una forma de escritura identificada expresamente como diario.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Diarios: 1 (Eidos) se publica en tapa blanda, con 280 páginas en castellano. La edición de Ápeiron Ediciones ofrece un volumen físico que permite marcar pasajes, consultar fragmentos y retomar la lectura en distintas sesiones. Por su extensión, admite tanto una lectura continuada como una consulta pausada de sus páginas.",
+      "texto": "Diarios: 1 (Eidos), de Ralph Waldo Emerson, cuenta con una edición en tapa blanda de 280 páginas. Ápeiron Ediciones publica este volumen en castellano, dentro de la colección Eidos identificada en el título. La encuadernación corresponde a la edición impresa de estos diarios.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pensamiento vivido y Diarios: 1 (Eidos) relacionan la escritura personal con el pensamiento filosófico. El libro de Georg Lukács presenta esa relación desde la idea de pensamiento vivido, mientras que el de Ralph Waldo Emerson adopta la forma de diarios. Jünger-Schmitt: Correspondencia (1930-1983): 48 ofrece otra estructura de escritura personal: el intercambio epistolar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419188823",
+        "isbn-9791399184501"
       ]
     }
   ],

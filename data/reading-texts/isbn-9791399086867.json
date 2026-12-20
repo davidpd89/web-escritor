@@ -1,30 +1,44 @@
 {
   "id": "isbn-9791399086867",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el cómic desde la perspectiva artística y del diseño, especialmente si conocen Alpha flight y días del futuro pasado. Responde a intereses distintos de los de quien busca exclusivamente una novela de ficción.",
+      "texto": "Ferran Delgado reúne en Pack plot 2.0 3: Alpha flight y días del futuro pasado dos referencias nombradas en el título, Alpha flight y días del futuro pasado. Unrated Comics lo clasifica en arte y diseño, dato que orienta a quien busca ese enfoque concreto.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 190 páginas en castellano. Su extensión permite alternar sesiones de lectura con consultas puntuales y conservar el ejemplar junto a otros libros dedicados al arte del cómic.",
+      "texto": "190 páginas en tapa blanda componen el volumen de Ferran Delgado editado por Unrated Comics. Está en castellano, lleva el ISBN 9791399086867 y su fecha editorial es 14 de diciembre de 2026, sin Kindle ni audiolibro entre los formatos citados.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "autores",
+        "editorial",
         "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apocalipsis cine, de Peter Szendy, comparte vecindad temática por el interés en imagen y relato, aunque su título apunta al cine. Pack plot 2.0 3: Alpha flight y días del futuro pasado se centra en Alpha flight y días del futuro pasado, nombres ausentes en aquel.",
+      "evidencias": [
         "titulo",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789566439059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07b6a60e1da5f29b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "108eb03deb21e21b",
+  "origen": "meta-web"
 }

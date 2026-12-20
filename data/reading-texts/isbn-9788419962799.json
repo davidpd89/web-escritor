@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con padres y educadores que buscan una guía para no criar a un pequeño rey tirano, de Juan Bautista Fernández Álvarez-Robles. Quien busque un relato de ficción o un libro para niños encontrará aquí otro tipo de libro.",
+      "texto": "Padres y educadores encuentran en Su Majestad no recoge el cuarto. Guía para no criar a un pequeño rey tirano (Padres y educadores) pautas sobre límites y convivencia en casa. Juan Bautista Fernández Álvarez-Robles articula el texto en 208 páginas enfocadas en la crianza cotidiana.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Ediciones Toromítico presenta la guía en 208 páginas, un formato cómodo para consultarla en casa y marcar los apartados que interesan. Kindle ofrece el mismo texto de Juan Bautista Fernández Álvarez-Robles para llevarlo en el móvil y consultarlo cuando surge una situación con los niños. Para subrayar y volver a los capítulos, la tapa blanda resulta más práctica; para tenerla siempre a mano, Kindle gana.",
+      "texto": "Ediciones Toromítico publica 208 páginas en castellano con encuadernación en rústica el 13 de octubre de 2026. En el catálogo convive con la edición Kindle, sin cambios de extensión declarados entre ambas opciones.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
         "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi cerebro con rabieta: La neurobiología detrás de una rabieta infantil (Guías para padres y madres), de Aroa Borrás Barrachina y Rafael Benito Moraga, comparte el enfoque práctico en crianza pero pone el acento en la base neurobiológica. Adolescencia feliz: Guía para padres y educadores inquietos, de Sr Ángel Crespo, desplaza el foco hacia otra etapa evolutiva.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409909629",
+        "isbn-9788436851854"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3c5852abcbc717a8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

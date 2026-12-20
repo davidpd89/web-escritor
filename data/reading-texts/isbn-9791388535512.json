@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388535512",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Comunicación efectiva en salud: Guía práctica para el personal sanitario., de Hanan El Founti Akhayad, Namira Sbai Boumara y Amina Mohamed Mohamed, encaja con quien trabaja en salud y quiere pautas prácticas de comunicación. No encaja con quien busque una lectura general sobre salud sin aplicación profesional.",
+      "texto": "La comunicación efectiva dentro de la atención sanitaria es la competencia que aborda Comunicación efectiva en salud: Guía práctica para el personal sanitario. Hanan El Founti Akhayad, Namira Sbai Boumara y Amina Mohamed Mohamed presentan una guía cuyo destinatario profesional aparece expresamente identificado: el personal sanitario.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda. Con 32 páginas, se consulta con rapidez y se lleva con facilidad en el turno de trabajo.",
+      "texto": "Palmito Books edita Comunicación efectiva en salud: Guía práctica para el personal sanitario. en tapa blanda, con 32 páginas. La publicación está escrita en castellano y lleva fecha del 23 de octubre de 2026, con una extensión breve para su materia de formación sanitaria.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Brecha digital en el acceso al sistema sanitario. Un problema de salud comunitaria., de Cintia Irene Nieva Rodríguez, comparte con Comunicación efectiva en salud: Guía práctica para el personal sanitario. el interés por la relación entre las personas y los servicios de salud. La primera identifica una barrera digital de acceso; la obra de Hanan El Founti Akhayad, Namira Sbai Boumara y Amina Mohamed Mohamed se concentra en la comunicación del personal sanitario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388294877"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2026811af556f35f",
-  "origen": "meta-web"
+  "fuente_hash": "9decbc10b2f9d44f",
+  "origen": "copilot-web"
 }

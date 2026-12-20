@@ -4,19 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de la poesía en libros breves y concentrados. No encaja con quien busque una novela ni un relato con trama continuada, porque es un poemario.",
+      "texto": "Redry - David Galán publica La trayectoria del Big Bang dentro de ESPASAesPOESÍA. Es poesía en un volumen de 136 páginas, con el Big Bang como imagen del título.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 136 páginas se leen en sesiones cortas y se prestan a volver a poemas concretos. En Kindle se lleva entero en el móvil para leerlo en cualquier momento.",
+      "texto": "Editorial Espasa lo ofrece en tapa blanda y en Kindle. El impreso tiene 136 páginas; Kindle queda como opción digital de La trayectoria del Big Bang.",
       "evidencias": [
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mientras duela (ESPASAesPOESÍA), de Defreds, comparte colección con La trayectoria del Big Bang. La diferencia visible está en el título: dolor en un caso y trayectoria del Big Bang en el otro.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467081671"
       ]
     }
   ],

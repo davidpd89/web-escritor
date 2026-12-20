@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "432 páginas de biografías y memorias firma Arundhati Roy en Mi refugio y mi tormenta / Mother Mary Comes to Me, editado por Alfaguara. Encaja con quien lee vidas reales y busca a la autora fuera de la novela; quien espere ficción o una lectura breve de una tarde encontrará un relato extenso en primera persona editorial.",
+      "texto": "Arundhati Roy protagoniza Mi refugio y mi tormenta / Mother Mary Comes to Me dentro de biografías y memorias. Quien siga su obra encuentra aquí un texto de 432 páginas centrado en su propia trayectoria.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
-        "autores",
         "titulo",
-        "editorial"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Alfaguara publica Mi refugio y mi tormenta / Mother Mary Comes to Me en tapa blanda con 432 páginas, único formato disponible. La cubierta blanda aligera un tomo grueso de memorias para leer en casa o en viajes largos; llevarlo a diario exige bolso amplio y no hay Kindle para aligerarlo en el móvil.",
+      "texto": "Alfaguara edita Mi refugio y mi tormenta / Mother Mary Comes to Me con encuadernación en tapa blanda. Son 432 páginas en castellano.",
       "evidencias": [
-        "editorial",
         "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El viaje de mi padre (Hispánica), de Julio Llamazares, pone el foco familiar en el padre, mientras Mi refugio y mi tormenta / Mother Mary Comes to Me lo desplaza hacia Mary en el título inglés. Correr el tupido velo (Hispánica), de Pilar Donoso, comparte el marco memorialístico, pero su título no nombra a ningún familiar.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420455570",
+        "isbn-9788420479279"
       ]
     }
   ],

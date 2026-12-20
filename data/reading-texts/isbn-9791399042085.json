@@ -4,23 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic que buscan terror y fantasía, y el título lo identifica como el n.º 1. No encaja con quien prefiera una historia cerrada en un solo tomo o evite el terror gráfico.",
+      "texto": "Urotsukidoji 1 es un cómic de terror y fantasía de Toshio Maeda, con el número 1 incorporado al título. Esa identificación permite reconocer el volumen dentro de los títulos Urotsukidoji, mientras que la combinación de terror y fantasía lo sitúa en una narrativa gráfica orientada al público adulto.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 320 páginas, un tomo extenso para leer en casa o llevar en una mochila. La cubierta flexible facilita abrirlo y pasar páginas durante una lectura seguida.",
+      "texto": "Urotsukidoji 1 cuenta con 320 páginas en tapa blanda. Sekai Editorial publica esta edición en castellano de la obra de Toshio Maeda, fechada en diciembre de 2025. El volumen corresponde a una publicación de cómic y novela gráfica, identificada con el número 1 en el título.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Urotsukidoji 2 es la comparación más directa con Urotsukidoji 1 porque ambos títulos pertenecen a la misma obra de Toshio Maeda. El primero lleva el número 2 y el segundo el 1, lo que permite distinguirlos dentro de Urotsukidoji. Para el lector, la diferencia comprobable es la identificación de cada volumen, sin atribuirles acontecimientos ni una continuidad argumental concreta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399179606"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "13044f41d022970a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

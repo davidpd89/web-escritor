@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la cocina y en la cultura y el oficio de la forja del cuchillo japonés. Quien busque un recetario al uso encontrará en cambio una guía de 256 páginas de Helen Symonds y Tom Saunders.",
+      "texto": "Helen Symonds y Tom Saunders explican la cultura y el oficio de la forja en Anatomía del cuchillo japonés: La guía de la cultura y el oficio de la forja (CONOCIMIENTO). Sus 256 páginas interesan a quien mira el cuchillo japonés más allá de la cocina.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta edición es en tapa dura, con 256 páginas, un formato resistente para consultar y guardar en la cocina o en una estantería. Es el único formato disponible de Cinco Tintas en castellano.",
+      "texto": "Cinco Tintas edita Anatomía del cuchillo japonés: La guía de la cultura y el oficio de la forja (CONOCIMIENTO) en tapa dura. La edición en castellano suma 256 páginas, sin otro formato disponible.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atlas mundial del café: Exploración, análisis y disfrute del café, del grano a la elaboración (GASTRONOMIA), de James Hoffmann, comparte el formato de guía extensa, pero sobre café. Angelita: Huerta, vinos, cocina y cócteles (GASTRONOMIA), de David Villalón y Mario Villalón, se centra en huerta, vinos y cócteles.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387934293",
+        "isbn-9791387934064",
+        "isbn-9788419043559"
       ]
     }
   ],

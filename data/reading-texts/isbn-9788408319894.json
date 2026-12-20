@@ -4,32 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica y romance con trasfondo histórico, narrado en extensión larga. Quien no quiera 656 páginas de historia y narrativa contemporánea puede preferir una novela más breve.",
+      "texto": "Novela histórica y Romance encuadran Las tres heridas, de Paloma Sánchez-Garnica, también incluida en narrativa contemporánea. Sus 656 páginas en castellano y en libro de bolsillo de Booket piden una lectura larga dentro de ese marco histórico.",
       "evidencias": [
         "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es Libro de bolsillo · Booket en castellano, con 656 páginas. Es la versión en tapa blanda de Las tres heridas: Edición limitada a precio especial (Colección Especial) de Paloma Sánchez-Garnica dentro de la Colección Especial.",
+      "texto": "Colección Especial acoge esta tirada limitada a precio especial de Las tres heridas. Booket la presenta como libro de bolsillo de 656 páginas en castellano, con esa identificación de colección en el propio título.",
       "evidencias": [
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
         "titulo",
-        "autores",
-        "idioma"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 656 páginas piden lectura en casa y marcapáginas a mano por su peso. Al ser el único formato recogido, es la opción para tenerlo en papel de bolsillo y subrayar con calma.",
+      "texto": "Booket ofrece Las tres heridas en tapa blanda como libro de bolsillo de 656 páginas. No figuran Kindle ni audiolibro entre los formatos disponibles de Paloma Sánchez-Garnica en esta edición.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estuche Trilogía Berlín: Incluye Últimos días en Berlín + Victoria + La sospecha de Sofía (Novela) agrupa tres novelas de Paloma Sánchez-Garnica en un estuche. Las tres heridas, en cambio, se presenta como título suelto en edición limitada a precio especial de Colección Especial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408319757",
+        "isbn-9788408327509"
       ]
     }
   ],

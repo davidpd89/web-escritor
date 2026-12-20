@@ -1,30 +1,32 @@
 {
   "id": "isbn-9791387521424",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca un acercamiento visual al retrato en la pintura de Charo Crego encuentra aquí un punto de partida breve; no encaja con lectores que pidan narrativa de ficción ni tratados técnicos exhaustivos. Sus 176 páginas editadas por Abada Editores se leen en pocas sesiones.",
+      "texto": "El rostro como geografía pictórica es el enfoque de Charo Crego en El rostro: Una geografía pictórica (Historia del arte). La editorial lo incluye en historia y arte y diseño, con 176 páginas dedicadas a esa lectura del rostro.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El rostro: Una geografía pictórica (Historia del arte) figura en el catálogo únicamente en tapa blanda, con 176 páginas de Abada Editores. Es un formato ligero para consulta y transporte diario, aunque quien busque edición en tapa dura, Kindle o audiolibro no dispone de esas opciones.",
+      "texto": "Abada Editores publica El rostro: Una geografía pictórica (Historia del arte), de Charo Crego, en tapa blanda con 176 páginas en castellano. Es el único formato que figura entre los formatos disponibles para esta edición.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3cc0f72a570f57e",
-  "origen": "gemini-web"
+  "fuente_hash": "2e6cc725dad0c106",
+  "origen": "meta-web"
 }

@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere conocer la vida de Tesla a través de un relato biográfico extenso, con 464 páginas para seguir su trayectoria con detalle. No encaja con quien busca una introducción breve o un libro centrado solo en inventos sueltos.",
+      "texto": "La vida de Tesla es el tema central de Tesla: El hombre que vivía en el futuro (Libros Singulares (LS)), de Margaret Cheney. Se trata de una biografía que toma como protagonista a una figura vinculada al futuro por el propio título. Su enfoque biográfico permite acercarse a Tesla a través de una obra centrada en su trayectoria personal.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 464 páginas piden una lectura en casa, con tiempo para avanzar por capítulos. En Kindle se lleva entero en el móvil y aligera el peso de una biografía tan extensa.",
+      "texto": "Alianza Editorial ofrece Tesla: El hombre que vivía en el futuro (Libros Singulares (LS)) en tapa blanda y Kindle. La edición impresa tiene 464 páginas, está publicada en castellano y pertenece a Libros Singulares (LS). Su ISBN es 9791370092061.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo la sombra del Vesubio: Vida de Plinio: 120 (Biblioteca de Ensayo / Serie mayor), de Daisy Dunn, comparte con Tesla: El hombre que vivía en el futuro (Libros Singulares (LS)), de Margaret Cheney, el enfoque centrado en una vida individual. La diferencia está en el protagonista: Daisy Dunn se ocupa de Plinio, mientras que Margaret Cheney dedica su biografía a Tesla, presentado en relación con el futuro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418708459"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fcdc18abb7f1b7a1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

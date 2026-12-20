@@ -4,19 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Auschwitz aparece en el título de Renee Salt y Kate Thompson, dentro de biografías y memorias e historia. Quien evite relatos ligados a ese lugar o busque ficción histórica puede no encontrar aquí su lectura.",
+      "texto": "Renee Salt y Kate Thompson firman Una promesa en Auschwitz para Newton Compton Editores. El libro se mueve entre el ensayo y la novela histórica, con Auschwitz como lugar central del título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "320 páginas en tapa dura aguantan mejor la conservación y el regalo. En Kindle, el mismo contenido se lleva en el móvil o en un lector sin cargar el volumen.",
+      "texto": "320 páginas en tapa dura forman la edición impresa de Una promesa en Auschwitz en Newton Compton Editores. Kindle figura como alternativa digital para el libro de Renee Salt y Kate Thompson. La tapa dura en castellano se fecha el 1 de junio de 2026.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El niño del establo de Auschwitz, de Henry Oster y Dexter Ford, comparte Auschwitz como escenario central. Una promesa en Auschwitz se organiza en torno a una promesa, frente al niño del establo de ese título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467083491"
       ]
     }
   ],

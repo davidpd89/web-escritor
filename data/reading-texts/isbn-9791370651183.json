@@ -1,29 +1,42 @@
 {
   "id": "isbn-9791370651183",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a contribuyentes y profesionales que necesitan interpretar comunicaciones tributarias y determinar cómo responder ante ellas. Su alcance es procedimental, por lo que responde menos a quienes buscan una introducción general a los impuestos o a la teoría del derecho tributario.",
+      "texto": "Contribuyentes y profesionales que reciben notificaciones de Hacienda aprenden a interpretarlas y atenderlas. Se distinguen las de papel y las electrónicas, sus efectos y defectos, ante liquidaciones, apremios y embargos.",
       "evidencias": [
         "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Colex en tapa blanda consta de 160 páginas. El soporte físico permite incorporar anotaciones y consultar apartados concretos mientras se revisan notificaciones tributarias, especialmente cuando interesa distinguir sus efectos o identificar posibles defectos.",
+      "texto": "160 páginas en tapa blanda tratan notificaciones en papel y electrónicas, liquidaciones, apremios y embargos. Colex lo edita en castellano con fecha 2026-10-27. Departamento de Documentación Iberley se dirige a contribuyentes y profesionales.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Por qué me puede sancionar Hacienda? Paso a paso: Guía para conocer las infracciones tributarias, sus consecuencias y las vías de defensa parte de la infracción cometida. Aquí el punto de partida es la notificación recibida y cómo actuar ante sus defectos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370650568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57088ffad8a5b3e5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3502877387414e04",
+  "origen": "meta-web"
 }

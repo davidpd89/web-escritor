@@ -4,19 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan ciencia ficción en una novela de 356 páginas firmada por Vincent WarTen. No es la elección para quien quiere no ficción o una lectura muy breve.",
+      "texto": "Mimi, de Vincent WarTen, es el título breve de una obra que la editorial incluye en ciencia ficción. Quien busca ese género en una novela de extensión media tiene aquí la propuesta.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato manejable para leer sus 356 páginas en casa o fuera. Al ser una sola edición impresa, la decisión es simplemente si se quiere el libro en papel.",
+      "texto": "356 páginas en tapa blanda de Caligrama forman la edición en castellano de Mimi. No consta otro formato disponible.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónicas de Gaia, de Robert García, anuncia crónicas y el nombre Gaia, frente al título de una sola palabra Mimi, de Vincent WarTen. De Ather a la Tierra - La Prueba, de Jesús del Barranco, plantea un trayecto hasta la Tierra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388292170",
+        "isbn-9788409963577"
       ]
     }
   ],

@@ -1,29 +1,46 @@
 {
   "id": "isbn-9781953170620",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de religión y espiritualidad interesados en el pensamiento de Alfonso Gálvez a través del estudio de Juan Andrés Jorge García-Reyes. No encaja con quien busca ficción o manual breve, porque son 370 páginas de teología en tapa blanda.",
+      "texto": "La concepción teológica del amor en el pensamiento de Alfonso Gálvez es el objeto de estudio de esta obra de Juan Andrés Jorge García-Reyes. Su enfoque corresponde a lectores adultos interesados en la formación teológica y en el análisis de las ideas religiosas de un pensador concreto, dentro del ámbito de la religión y la espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 370 páginas se llevan con facilidad para subrayado y lectura de estudio prolongada. Al estar solo en ese formato de Shoreless Lake Press, no hay alternativa en tapa dura o digital en esta ficha.",
+      "texto": "Teología del Amor en el pensamiento de Alfonso Gálvez se publica en tapa blanda, con 370 páginas en castellano. Shoreless Lake Press edita el estudio de Juan Andrés Jorge García-Reyes con fecha del 15 de octubre de 2026 y el ISBN 9781953170620.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "editorial",
+        "autores",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adoptados para adoptar: Hacia una teología bíblica y pastoral de la adopción, de Sofía Noemy Quintanilla Ramírez, comparte con Teología del Amor en el pensamiento de Alfonso Gálvez el estudio de cuestiones teológicas. El primero delimita su análisis a la adopción desde perspectivas bíblicas y pastorales; Juan Andrés Jorge García-Reyes concentra el suyo en el amor según el pensamiento de Alfonso Gálvez.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387625535"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94b84376c537a2ed",
-  "origen": "meta-web"
+  "fuente_hash": "eadcbf9094c92f9e",
+  "origen": "copilot-web"
 }

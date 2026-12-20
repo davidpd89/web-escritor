@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788410167612",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca De la jubilación clásica a la construcción de un nuevo espacio del ciclo vital: Premio Tesis Doctoral AEDTSS 2025: 55 (Estudios Laborales), de Matthieu Chabannes, dentro de derecho. No encaja con quien quiere ficción, porque la editorial lo incluye en derecho y consta de 415 páginas de estudio.",
+      "texto": "La transformación de la jubilación como etapa del ciclo vital es el asunto central de este trabajo de Matthieu Chabannes. Su enfoque jurídico y laboral, dentro de la colección Estudios Laborales, responde al interés por estudiar la jubilación más allá de su concepción clásica, desde una perspectiva académica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda con 415 páginas, un volumen pensado para subrayar y consultar en mesa. Esa extensión en tapa blanda permite llevarlo a clase o despacho sin el peso de una edición de mayor formato.",
+      "texto": "Ediciones Cinca publica este volumen de 415 páginas en tapa blanda y en castellano. La obra figura como número 55 de Estudios Laborales y lleva en el título la referencia al Premio Tesis Doctoral AEDTSS 2025. La edición tiene fecha de publicación del 31 de julio de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "idioma",
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho Del Trabajo Y De La Seguridad Social. Dogmática, Reflexión Y Práctica: Edición adaptada a los Estudios Oficiales de Derecho del Espacio Europeo de Educación Superior: 54 (Estudios Laborales) comparte el ámbito jurídico-laboral con el estudio de Matthieu Chabannes. Mientras aquel presenta un enfoque general del derecho laboral y la Seguridad Social, este concentra su objeto en la transformación de la jubilación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410167902"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7be3e9279b8b4020",
-  "origen": "meta-web"
+  "fuente_hash": "e3143d68c0974f0a",
+  "origen": "copilot-web"
 }

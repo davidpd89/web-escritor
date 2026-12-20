@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388084881",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el derecho penal y en cómo se tratan las anomalías y alteraciones psíquicas. Quien busque una novela o una lectura divulgativa general se encontrará con un enfoque jurídico especializado de María José Palazón Pagán.",
+      "texto": "El tratamiento jurídico-penal de las anomalías y alteraciones psíquicas constituye la materia de Tratamiento penal de las anomalías y alteraciones psíquicas. María José Palazón Pagán aborda una cuestión situada entre el derecho penal y la psicología, con un enfoque especializado en las consecuencias jurídicas de estas alteraciones.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en una edición de J.m. Bosch Editor de 318 páginas. Ese formato resulta manejable para consultarlo y subrayarlo durante el estudio o el trabajo.",
+      "texto": "Tratamiento penal de las anomalías y alteraciones psíquicas se presenta en tapa blanda y tiene 318 páginas. J.m. Bosch Editor publica esta edición en castellano, con fecha del 16 de junio de 2026.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho invisible: Conductas lesivas de dudosa tipificación penal, de Sagrario Cidoncha Montero, comparte con Tratamiento penal de las anomalías y alteraciones psíquicas el examen de cuestiones específicas del derecho penal. La diferencia está en el problema jurídico: María José Palazón Pagán estudia el tratamiento de las alteraciones psíquicas, mientras que Sagrario Cidoncha Montero se centra en conductas lesivas cuya tipificación penal plantea dudas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388409424"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3cce99c10b25a0a",
-  "origen": "meta-web"
+  "fuente_hash": "dfc52c21965969c6",
+  "origen": "copilot-web"
 }

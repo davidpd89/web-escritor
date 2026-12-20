@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791370631413",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La continuidad de la conciencia: 01 (Religión y Espiritualidad), de Manuel Jesús Rodríguez, se sitúa en el terreno de la reflexión espiritual. Sus 184 páginas se orientan a lectores interesados en la conciencia desde ese ámbito, más que en una explicación científica o clínica. Quien busque un manual de neurociencia o una novela de ficción encontrará un enfoque diferente.",
+      "texto": "Manuel Jesús Rodríguez abre con La continuidad de la conciencia: 01 (Religión y Espiritualidad) una línea de reflexión centrada en la conciencia y la espiritualidad. El título lo identifica como el n.º 01 en un recorrido de 184 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 184 páginas de La continuidad de la conciencia: 01 (Religión y Espiritualidad) están disponibles en tapa blanda. Este formato permite consultar el texto sobre papel, señalar pasajes y conservar anotaciones durante la lectura. Su extensión corresponde a un volumen físico relativamente breve dentro de las obras de reflexión espiritual.",
+      "texto": "Letrame S.l. publica esta entrega en tapa blanda con 184 páginas y fecha editorial del 2026-10-12. No se listan otros formatos en el catálogo para el volumen de Manuel Jesús Rodríguez.",
       "evidencias": [
-        "titulo",
+        "edicion",
+        "formato_edicion",
         "numero_paginas",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Después de Los Domingos: Cuatro estudios sobre cine, psicología y cristianismo (Fuera de Colección), que cruza medios audiovisuales y análisis cultural, este libro concentra su eje en la continuidad de la conciencia. Con Jesús desde el corazón (Espiritualidad) coincide en el ámbito devocional y espiritual, aunque arranca como apertura numerada 01.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788431341633",
+        "isbn-9791370202156"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3dfe93fe31669857",
-  "origen": "copilot-web"
+  "fuente_hash": "b5229e6050d266c0",
+  "origen": "gemini-web"
 }

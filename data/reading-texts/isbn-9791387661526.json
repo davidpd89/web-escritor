@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ricardo Belo de Morais firma un volumen breve de 64 páginas dentro de Clásicos de la literatura portuguesa. Interesa a quien lea cómic y poesía en formato corto; no encaja con quien espere una novela extensa en prosa.",
+      "texto": "Mensaje: 1 abre la referencia a Clásicos de la literatura portuguesa desde el cómic y la novela gráfica, con Ricardo Belo de Morais. También se clasifica en poesía, una doble adscripción que define su lectura. Son 64 páginas, extensión breve para ese cruce entre clásico portugués y viñeta.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "64 páginas en tapa dura forman un volumen manejable para leer de una sentada y guardar en estantería. No consta alternativa digital, así que el uso queda ligado al ejemplar impreso.",
+      "texto": "64 páginas en tapa dura forman Mensaje: 1 (Clásicos de la literatura portuguesa), de Ricardo Belo de Morais, en la edición en castellano de Levoir Serendipia fechada el 2026-05-07. El ISBN 9791387661526 corresponde a ese único formato disponible. No hay tapa blanda, Kindle ni audiolibro para este volumen de cómic y novela gráfica.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las Flores del Mal, de Charles Baudelaire, acerca otro clásico poético al lector de Mensaje. Ricardo Belo de Morais trabaja desde la literatura portuguesa; Baudelaire queda identificado por sus flores del mal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781387887804"
       ]
     }
   ],

@@ -1,47 +1,44 @@
 {
   "id": "isbn-9791388200182",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue El pop-rock de los 60' - Capítulo IX, de Daniel Muneta, y prefiere aproximaciones por entregas de arte y diseño a los 60'. No encaja si necesita un único libro que cubra toda la historia del pop-rock, porque el título lo identifica como el n.º IX y consta de 104 páginas.",
+      "texto": "Capítulo IX ocupa la novena posición en la serie de Daniel Muneta sobre el pop-rock de los 60'. Su lectura se apoya en los capítulos que lo preceden dentro del recorrido. Es una entrega de continuidad para quien sigue la numeración.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo como Tapa blanda, con 104 páginas en la edición de El Séptimo Cielo. Ese acabado compacto se lleva con facilidad y permite reunir varios capítulos de Daniel Muneta sin mucho volumen.",
+      "texto": "104 páginas forman este Capítulo IX publicado por El Séptimo Cielo. Está disponible en tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
         "editorial",
-        "edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El pop-rock de los 60' - Capítulo I, de Daniel Muneta, mantiene autoría de Daniel Muneta y formato tapa blanda, pero cada uno cubre un capítulo distinto. Con El pop-rock de los 60' - Capítulo V, de Daniel Muneta, coincide en ser parte de la misma serie por entregas, con extensión contenida, y se diferencia en el número de capítulo.",
+      "texto": "El pop-rock de los 60' - Capítulo VI queda antes en la misma serie de Daniel Muneta. Este volumen avanza tres posiciones respecto a aquel en el recorrido por el pop-rock de los 60'. La diferencia se limita a su lugar numerado entre capítulos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "formato_edicion"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388200106",
         "isbn-9791388200113",
         "isbn-9791388200120",
         "isbn-9791388200137",
-        "isbn-9791388200144"
+        "isbn-9791388200144",
+        "isbn-9791388200151"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94a588181ae1dd5f",
+  "fuente_hash": "e789d11d4c9ed90d",
   "origen": "meta-web"
 }

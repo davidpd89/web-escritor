@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "M. L. Balbuena firma Lágrimas de demonio: 1, incluido en misterio, narrativa contemporánea y terror, con 444 páginas. Quien evite el terror o busque una novela corta encontrará extensión y género en contra.",
+      "texto": "M. L. Balbuena abre Lágrimas de demonio: 1, clasificado en terror y misterio. El título lo identifica como el n.º 1.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "444 páginas en tapa blanda de Ediciones Amaniel se doblan mejor para leer en transporte que un tomo rígido. A cambio, una novela tan larga sufre más en la cubierta si se relee o se presta.",
+      "texto": "444 páginas en tapa blanda forman la edición de Ediciones Amaniel de 2026-01-01. No hay Kindle ni audiolibro.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El guardián de Chamberí: Relatos de terror y misterio comparte terror y misterio, pero reúne relatos y sitúa Chamberí en el título. Días oscuros: 52 (Noches Negras) lleva otro número de colección, el 52.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387690397",
+        "isbn-9791387643645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6db5e31858e6c8f5",
+  "fuente_hash": "567c2695f76b54ab",
   "origen": "meta-web"
 }

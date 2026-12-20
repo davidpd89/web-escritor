@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que buscan un volumen breve, de 60 páginas, de Girardi Santiago. Quien espere narrativa, ensayo o un poemario extenso encontrará aquí una propuesta corta.",
+      "texto": "Girardi Santiago firma Aunque Pasen Mil Ańos, un volumen de poesía de 60 páginas. Quien busca un poemario breve en castellano encuentra aquí esa extensión concreta, sin una trama narrativa que seguir.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aunque Pasen Mil Ańos, de Girardi Santiago, solo está en tapa blanda en Lulu Press, con 60 páginas de poesía. Es un volumen muy breve y ligero para llevar encima, abrirlo por un poema suelto y releerlo sin dedicarle una sesión larga. Como regalo ocupa poco y se envuelve fácil, aunque la cubierta flexible pide un sobre rígido si se manda por correo.",
+      "texto": "60 páginas en tapa blanda forman la única opción de Aunque Pasen Mil Ańos, publicado por Lulu Press el 2025-07-20. El ISBN 9781300027539 identifica esa edición en castellano de Girardi Santiago. No figura Kindle ni audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Murallas De Viento, de Myrna Liz Santiago, comparte apellido en la autoría y brevedad poética con Aunque Pasen Mil Ańos. Frente a ese título, el de Girardi Santiago se presenta como obra individual de 60 páginas, no como antología.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781716175541"
       ]
     }
   ],

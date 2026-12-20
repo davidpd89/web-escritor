@@ -1,27 +1,50 @@
 {
   "id": "isbn-9788418801938",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere mirar qué parte de sí aparece cuando aparece otra persona, sea pareja, hijo, hermana, amigo o socio. No encaja con quien busque que el libro diga si una persona es compatible o si un vínculo está destinado a permanecer, porque Silvia Neira propone otra mirada.",
+      "texto": "Pareja, hijo, hermana, amigo o socio sirven a Silvia Neira para mirar vínculos sin veredicto de compatibilidad. La comparación de cartas natales muestra qué despierta cada persona en la otra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Comparar cartas natales sirve a Silvia Neira para observar qué parte de cada persona aparece cuando aparece la otra, ya sea pareja, hijo, hermana, amigo o socio. La sinastría explora lo que acerca, enfrenta y atrae a ambos, y también lo que ayuda a cambiar a cada uno. No dictamina compatibilidad ni si el vínculo permanecerá, sino qué viene a mostrar mientras está en la vida de quien consulta.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato adecuado para sus 274 páginas y para una lectura pausada. Permite subrayar y volver a los pasajes sobre cada tipo de vínculo cuando se relea.",
+      "texto": "274 páginas en tapa blanda de Editorial Kier España desarrollan la comparación de cartas natales de Silvia Neira. Sinastría consta solo en ese impreso, sin Kindle ni audiolibro consignados.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mapa de lo invisible: Descubre tus habilidades psíquicas y aprende a conectar con el otro lado (Aprender hoy) pregunta por lo que hay más allá de lo visible. Sinastría se queda en cartas natales comparadas entre dos personas concretas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388279584"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61fd03739eb93373",
+  "fuente_hash": "e2c6149b68c5a5d7",
   "origen": "meta-web"
 }

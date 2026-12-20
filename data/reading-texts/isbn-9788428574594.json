@@ -1,46 +1,46 @@
 {
   "id": "isbn-9788428574594",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien quiere el texto del Nuevo Testamento en castellano en una edición manejable para lectura diaria. Nuevo Testamento: Edición popular, de Equipo San Pablo, consta de 672 páginas y no encaja con quien busque narrativa de ficción o ensayo literario.",
+      "texto": "Equipo San Pablo ofrece el Nuevo Testamento en edición popular, sin el Ciclo B ni la letra grande del Evangelio 2027. Son 672 páginas en castellano, fechadas el 2026-09-14, para leer el texto completo en un solo volumen.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "afines_catalogo",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda. Con 672 páginas, la edición de Editorial San Pablo en tapa blanda permite llevarlo en la mochila y subrayar, frente a un formato más rígido.",
+      "texto": "Nuevo Testamento: Edición popular ocupa 672 páginas en tapa blanda de Editorial San Pablo. Equipo San Pablo lo presenta en castellano el 2026-09-14 y esa encuadernación es la única entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Evangelio 2027 Letra grande: Ciclo B. Con comentarios y discursos del Papa León XIV a los tiempos litúrgicos (Evangelios y Misales), Nuevo Testamento: Edición popular comparte autoría de Equipo San Pablo y ámbito de religión y espiritualidad, pero ofrece el conjunto del Nuevo Testamento y no solo evangelios de un ciclo litúrgico. Respecto a Nuevo Testamento Ilustrado para Niños: Recuerdo de mi Primera Comunión, coincide en contenido base y difiere en destinatario y presentación, pues este es edición popular en tapa blanda.",
+      "texto": "Evangelio 2027 Letra grande: Ciclo B. Con comentarios y discursos del Papa León XIV a los tiempos litúrgicos (Evangelios y Misales) se limita al Ciclo B con comentarios. Nuevo Testamento: Edición popular abarca el Nuevo Testamento en edición popular.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias",
-        "formato_edicion"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788428575577",
-        "isbn-9788428574259"
+        "isbn-9788428575577"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2961188ba384aa9f",
+  "fuente_hash": "9cac5d5766417047",
   "origen": "meta-web"
 }

@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores atraídos por el humor, la ilustración y los cruces entre cómic, arte y reflexión filosófica. Quien busque narrativa tradicional sin viñetas o un tratado técnico no encontrará aquí su formato.",
+      "texto": "Guillermo Saavedra firma Jesulito Jesulín como cómic y novela gráfica. Humor, filosofía y arte y diseño acompañan esa clasificación principal. Quien busca lectura dibujada con humor tiene aquí esa combinación declarada.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "formato_edicion"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible únicamente en tapa blanda con 240 páginas, un formato manejable para hojear y conservar en biblioteca. No dispone de edición Kindle ni audiolibro para llevar en el móvil o escuchar.",
+      "texto": "240 páginas en tapa blanda forman Jesulito Jesulín, publicado por Cómic en castellano. Es el único formato registrado para esta novela gráfica. Fecha editorial 2026-11-13 e isbn13 9791399267709 identifican la presentación.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Humana, demasiado humana, de Catherine Meurisse, formula su título como una cualidad repetida. Jesulito Jesulín, de Guillermo Saavedra, formula el suyo con dos nombres propios encadenados.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419581327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bb8730925a864780",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

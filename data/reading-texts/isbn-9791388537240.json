@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores infantiles que se acercan a contenidos de crecimiento personal mediante libros breves. Sus 36 páginas también permiten plantear sesiones de lectura acompañada, frente a quienes buscan novelas largas o contenidos especializados para adultos.",
+      "texto": "TITANES sitúa a Yosy Blanco García en un álbum infantil de 36 páginas publicado por Babidi-bú. Su extensión breve y la inclusión editorial en autoayuda lo acercan a una lectura acompañada sobre la voz que nombra el título.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 36 páginas y resulta adecuada para conservar el ejemplar durante sucesivas lecturas. La cubierta rígida aporta protección frente al manejo frecuente y permite utilizar el libro tanto en casa como en sesiones de lectura compartida.",
+      "texto": "TITANES, de Yosy Blanco García, se publica en tapa dura en Babidi-bu Libros, en castellano, con fecha editorial 2026-12-07. Son 36 páginas para un título que la editorial incluye en autoayuda y el catálogo en Infantil y juvenil. Kindle y audiolibro no están entre los formatos disponibles, así que la elección se reduce a esa edición impresa breve.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manuel, el veraz: 0 (DIEZ SURICATOS), de Alfredo García Gregorio, comparte el formato breve infantil y un personaje central nombrado en el título. Frente a Manuel, el veraz, el libro de Yosy Blanco García se organiza alrededor de una voz dentro de TITANES.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388050688"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "12049f693e1ece8e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "739de667e78141fa",
+  "origen": "meta-web"
 }

@@ -1,29 +1,39 @@
 {
   "id": "isbn-9781996864241",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores de economía y empresa que trabajan en gestión y buscan un enfoque con el Principio SYLVATICA. El Principio SYLVATICA para Gerentes, de Antonio Garrido Caballero, no encaja con quien busque ficción, memorias personales o manuales de otra disciplina.",
+      "texto": "Gerentes es el destinatario nombrado en El Principio SYLVATICA para Gerentes, de Antonio Garrido Caballero. El título presenta SYLVATICA como principio, sin subtítulo que lo desarrolle.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta solo en tapa blanda de Antonio Garrido Caballero y suma 296 páginas, extensión que permite desarrollar casos de gerencia sin convertirse en volumen pesado. La tapa blanda facilita anotar al margen y llevarlo a reuniones.",
+      "texto": "Antonio Garrido Caballero edita 296 páginas en tapa blanda de El Principio SYLVATICA para Gerentes. No consta otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cadenas eficientes, empresas invencibles / Efficient Chains, Unbeatable Companies, de Antonio Arranz, pone el acento en cadenas y empresas. El Principio SYLVATICA para Gerentes se dirige nominalmente a gerentes y a un principio concreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798890987402"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f393de35dd2e86e2",
+  "fuente_hash": "7e2f1f33c029ad78",
   "origen": "meta-web"
 }

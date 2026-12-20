@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hilos invisibles: Mercedes en Granada se dirige a lectores interesados en la narrativa contemporánea en castellano. Sus 244 páginas encajan con quienes prefieren obras de extensión intermedia frente a lecturas muy breves o novelas de gran longitud.",
+      "texto": "Mercedes en Granada sitúa Hilos invisibles: Mercedes en Granada, de Marisa Amigo. Se incluye en narrativa contemporánea y tiene 244 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "idioma",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 244 páginas y permite alternar la lectura en casa con los desplazamientos habituales. El soporte físico facilita marcar pasajes y conservar el ejemplar en una biblioteca personal.",
+      "texto": "244 páginas en tapa blanda componen Hilos invisibles: Mercedes en Granada en Aliar 2015 Ediciones. Marisa Amigo queda en castellano y con la tapa blanda como formato disponible.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las ciudades invisibles: 3 (Biblioteca Italo Calvino) comparte el adjetivo invisibles con Hilos invisibles: Mercedes en Granada. Uno anuncia ciudades y el otro a Mercedes en Granada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419553065"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d204258a37ced6c6",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

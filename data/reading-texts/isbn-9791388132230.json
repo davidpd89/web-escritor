@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lydia Corry y Jodie Lancet-Grant presentan criaturas mágicas en un libro infantil de solo 40 páginas. Quien busque una novela larga para leer por capítulos encontrará aquí un álbum breve para compartir.",
+      "texto": "Lydia Corry y Jodie Lancet-Grant presentan a los doctores de criaturas mágicas como protagonistas titulares. Con 40 páginas e infantil como clasificación, queda entre los libros breves para niños del lote.",
       "evidencias": [
-        "autores",
         "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "40 páginas en tapa dura resisten mejor el uso repetido y el regalo a lectoras y lectores pequeños. El formato impreso es el único disponible, adecuado para mirar las páginas en compañía.",
+      "texto": "Nubeocho lo saca en tapa dura con 40 páginas y sin Kindle ni audiolibro citados. La brevedad de 40 páginas define esta edición de Nubeocho.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Emma Spark 1, la veterinaria de las criaturas mágicas: El dragón atronador (Fantasy), de Abi Elphinstone, también une cuidado animal y criaturas mágicas. Aquí son doctores en plural y no una veterinaria llamada Emma Spark.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412978285"
       ]
     }
   ],

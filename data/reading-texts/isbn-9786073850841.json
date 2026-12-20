@@ -1,44 +1,41 @@
 {
   "id": "isbn-9786073850841",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en poder y política que buscan un libro sobre Gertz Manero. No encaja con quien prefiere ficción o lecturas cortas, porque J. Jesús Lemus firma una obra de 368 páginas.",
+      "texto": "Gertz Manero da nombre a Gertz Manero. El fiscal imperial / Gertz Manero. The Imperial Prosecutor, de J. Jesús Lemus. El subtítulo lo presenta como fiscal imperial, así que el retrato gira alrededor de esa figura.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición en castellano de Penguin Random House Grupo Editorial, con 368 páginas de J. Jesús Lemus. Es un tomo ya grueso para leer por partes: la cubierta flexible ayuda a abrirlo y transportarlo, pero ocupará más que un libro de bolsillo breve. Encaja mejor para lectura en casa o en desplazamientos con bolso, marcando páginas sobre poder y política.",
+      "texto": "Penguin Random House Grupo Editorial publica Gertz Manero. El fiscal imperial / Gertz Manero. The Imperial Prosecutor en tapa blanda, con 368 páginas. Ese es el único formato registrado para la edición del 2026-04-21.",
       "evidencias": [
-        "formatos_disponibles",
-        "sinopsis_editorial",
+        "titulo",
         "editorial",
         "numero_paginas",
-        "autores",
-        "categorias"
+        "formatos_disponibles",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con García Luna. El licenciado. La historia delictiva que más ha dolido al país / García Luna. The Graduate: La historia delictiva que más ha dolido al país, del mismo J. Jesús Lemus. Ambos miran al poder y la política, pero cada título pone en el centro a una persona distinta.",
+      "texto": "Huachicol fiscal: la madre de todas las estafas / Fiscal Huachicol: The Biggest Rip-Off, de Raúl Olmos, pone el foco en una estafa fiscal. Gertz Manero. El fiscal imperial / Gertz Manero. The Imperial Prosecutor, de J. Jesús Lemus, lo pone en Gertz Manero como fiscal imperial.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786073855013"
+        "isbn-9786073872164"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fadf64f37cb5b2c",
+  "fuente_hash": "fdef930b977d9bbc",
   "origen": "meta-web"
 }

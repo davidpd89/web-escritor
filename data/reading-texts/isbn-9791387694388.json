@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esther Alegre Carvajal dedica 698 páginas a las damas de la Casa de Mendoza, entre vidas y biografías. Quien busque una lectura ligera y breve tiene aquí justo lo contrario en extensión.",
+      "texto": "Casa de Mendoza es el eje de Damas de la Casa de Mendoza: Vidas y biografías, de Esther Alegre Carvajal. Sus 698 páginas indican un estudio histórico amplio centrado en esas vidas.",
       "evidencias": [
+        "titulo",
         "autores",
         "numero_paginas",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "698 páginas en tapa blanda de Sílex Ediciones ya pesan como tomo de consulta, así que conviene leer Damas de la Casa de Mendoza: Vidas y biografías apoyado y por sesiones. No hay Kindle para reducir ese volumen en un viaje ni audiolibro para escucharlo. La cubierta flexible ayuda a abrirlo sin la rigidez de una tapa dura de ese grosor.",
+      "texto": "Sílex Ediciones edita Damas de la Casa de Mendoza: Vidas y biografías, de Esther Alegre Carvajal, en castellano y en tapa blanda. Son 698 páginas, una extensión considerable para un libro incluido en historia y en biografías y memorias, con salida editorial el 2026-06-03. No figura Kindle ni tapa dura entre los formatos disponibles, así que ese volumen grueso solo consta en encuadernación blanda. Para distinguirlo de otras ediciones sirve el ISBN 9791387694388, asociado a Sílex Ediciones.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "titulo"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "categorias",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vidas de los emperadores de Bizancio (Letras Universales), de Miguel Pselo, comparte el enfoque en vidas con Damas de la Casa de Mendoza: Vidas y biografías. Esther Alegre Carvajal se centra en las damas de la Casa de Mendoza, frente a los emperadores de Bizancio de Miguel Pselo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788437649979"
       ]
     }
   ],

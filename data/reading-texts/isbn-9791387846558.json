@@ -4,26 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea y novela histórica que afrontan novelas largas de 672 páginas. No encaja con quien busca ensayo o lectura breve, porque Amargo, amargo (Literaturas) es una novela extensa en tapa blanda.",
+      "texto": "Amargo, amargo (Literaturas) desarrolla una historia familiar protagonizada por cuatro generaciones de mujeres, desde la Silesia de finales de los años veinte hasta la actualidad. Joanna Bator articula la novela mediante las vidas de Berta, Barbara, Violetta y Kalina, atravesadas por la guerra, el desarraigo y los secretos heredados.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Kalina reconstruye la historia de sus antepasadas en Amargo, amargo (Literaturas), una novela que combina investigación familiar y memoria histórica. El relato parte de Berta y la antigua Pensión Glück, continúa con Barbara y Violetta y relaciona sus experiencias con la Segunda Guerra Mundial, la ausencia paterna y las decisiones que condicionan a las generaciones posteriores.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda. Sus 672 páginas en tapa blanda hacen más llevadero el volumen en mano y en mochila que una edición rígida. Es un formato que permite avanzar por una narración larga sin el peso extra de la tapa dura.",
+      "texto": "Alfaguara ofrece Amargo, amargo (Literaturas) en tapa blanda y Kindle. La edición impresa de la novela de Joanna Bator tiene 672 páginas en castellano, mientras que Kindle permite acceder al mismo título en formato digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La bicicleta robada comparte con Amargo, amargo (Literaturas) una estructura narrativa impulsada por la reconstrucción de acontecimientos familiares del pasado. En la novela de Ming-Yi Wu, un escritor investiga la desaparición de su padre siguiendo el rastro de una bicicleta; en la de Joanna Bator, Kalina recompone las vidas de Berta, Barbara y Violetta para comprender los silencios de su familia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399130829"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ecdf67a55b844487",
-  "origen": "meta-web"
+  "fuente_hash": "0bb3d566c061f249",
+  "origen": "copilot-web"
 }

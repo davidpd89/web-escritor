@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía que buscan aventuras en una novela de 436 páginas. Quien prefiera fantasía breve o una historia sin componente de aventura encontrará aquí otra propuesta en Que todo ocurra, de Salvador Terceño.",
+      "texto": "Salvador Terceño publica Que todo ocurra con Platero Editorial el 30 de abril de 2026, en castellano y con 436 páginas. Ese volumen pide compromiso con una historia larga, no una lectura breve de una sentada. El título, sin nombre de protagonista ni lugar, deja el peso en lo que ocurra dentro de esas 436 páginas.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas",
+        "autores",
         "titulo",
-        "autores"
+        "editorial",
+        "sinopsis_editorial",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en edición de Platero Editorial. Con 436 páginas, ese formato conviene para la lectura en casa y para conservar el volumen completo sin recurrir a otro soporte.",
+      "texto": "Platero Editorial concentra Que todo ocurra en tapa blanda, con 436 páginas en castellano. Kindle y audiolibro no aparecen entre las opciones, así que la decisión se reduce a aceptar esa edición impresa de Salvador Terceño. Su fecha, 30 de abril de 2026, corresponde a esa presentación concreta.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "idioma",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acero y magia 1 - El aprendiz de Argéntea, de Carlos Rubio Palao, anuncia en su título un aprendiz y un número de serie, mientras Que todo ocurra no marca ese orden. Academia Unicornio. La invitación de Sophia: Novela remite a una academia concreta, un marco distinto al título abierto de Salvador Terceño.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408314745",
+        "isbn-9791387517175"
       ]
     }
   ],

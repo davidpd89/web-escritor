@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la reflexión filosófica sobre el suicidio desde la voz de Giacomo Casanova. No encaja con quien busque ayuda, orientación práctica o un ensayo de psicología actual.",
+      "texto": "El suicidio como cuestión filosófica es el asunto de Sobre el suicidio (Ensayo), de Giacomo Casanova. La obra pertenece al ensayo y la filosofía, con un tema centrado en la decisión de poner fin a la propia vida. Su planteamiento temático corresponde a una reflexión sobre esa cuestión.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,35 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 208 páginas se leen en sesiones pausadas y se prestan a anotar al margen. El formato resulta adecuado para una lectura reflexiva, sin la rigidez de una edición de consulta.",
+      "texto": "Athenaica Ediciones publica Sobre el suicidio (Ensayo) en tapa blanda, con 208 páginas en castellano. Esta edición de Giacomo Casanova lleva el ISBN 9788419874788 y está fechada el 2026-04-22. El formato disponible corresponde a la encuadernación de tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Autonomía y libertad: La persona más allá de la autonomía radical (Astrolabio Filosofía), de Ángel Rodríguez Luño, comparte con Sobre el suicidio (Ensayo) el interés por cuestiones filosóficas relacionadas con las decisiones personales. La diferencia está en el problema anunciado: Ángel Rodríguez Luño examina la autonomía y la libertad, mientras que Giacomo Casanova centra su obra en el suicidio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431341596"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a0d1667fd46efcf0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

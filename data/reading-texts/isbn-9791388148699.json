@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Supernova encaja con lectores de narrativa contemporánea abiertos a la incorporación de elementos fantásticos. Su combinación de géneros se distancia de las preferencias de quienes buscan una ficción estrictamente realista.",
+      "texto": "Supernova, de Alejandro Sánchez Granados, se sitúa en la narrativa contemporánea con elementos de fantasía. Su clasificación combina ambas vertientes, por lo que se orienta a lectores adultos interesados en una obra narrativa que reúne esos registros.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 222 páginas, adecuada para quienes prefieren leer en papel y conservar sus ejemplares. La versión Kindle permite ajustar el tamaño de letra y continuar la lectura desde dispositivos compatibles.",
+      "texto": "Supernova puede adquirirse en tapa blanda o Kindle. La edición impresa de Uno Editorial tiene 222 páginas en castellano y lleva el ISBN 9791388148699; Kindle ofrece la alternativa digital de la obra de Alejandro Sánchez Granados.",
       "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ahora el viento es más oscuro, de Osiris Madera, y Supernova, de Alejandro Sánchez Granados, pertenecen al ámbito de la narrativa. La primera anuncia desde su título una referencia al viento y la oscuridad, mientras que Supernova introduce una referencia astronómica y combina narrativa contemporánea con fantasía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781105061615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3d0cd771b7ccc5b1",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

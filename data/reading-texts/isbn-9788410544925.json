@@ -1,41 +1,42 @@
 {
   "id": "isbn-9788410544925",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales y estudiantes de laboratorio clínico que necesitan diagnóstico de neoplasias mieloproliferativas crónicas. No encaja con lector general sin base sanitaria, porque Neoplasias mieloproliferativas crónicas: diagnóstico desde el laboratorio clínico de Isabel Nieto Chacón y otros autores es un manual técnico de 50 páginas.",
+      "texto": "El diagnóstico de las neoplasias mieloproliferativas crónicas desde el laboratorio clínico es el contenido de esta publicación especializada. Neoplasias mieloproliferativas crónicas: diagnóstico desde el laboratorio clínico se orienta a profesionales y estudiantes del ámbito sanitario interesados en el diagnóstico de estas enfermedades mediante técnicas de laboratorio.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta únicamente en Tapa blanda. Con 50 páginas, ese formato funciona como cuaderno de referencia rápida para tener a mano en el puesto de trabajo y hacer anotaciones.",
+      "texto": "Las 50 páginas de Neoplasias mieloproliferativas crónicas: diagnóstico desde el laboratorio clínico se presentan en tapa blanda. Monsalvez2007 publica esta edición técnica en castellano, identificada con el ISBN 9788410544925.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Autoinmunidad: Mecanismos, Fisiopatología y Autoanticuerpos en la práctica clínica, de Alicia Hita Ruiz, Cristina Guirao Blázquez, Sara Requena López y otros, comparte equipo autoral y enfoque de laboratorio, pero cambia autoinmunidad por neoplasias mieloproliferativas crónicas. Frente a Genética clínica del cáncer hereditario, de Mireia García López, Carlos Jiménez González y otros, coincide en cáncer y práctica clínica, aunque este título acota a diagnóstico de un grupo concreto desde el laboratorio.",
+      "texto": "Genética clínica del cáncer hereditario comparte con Neoplasias mieloproliferativas crónicas: diagnóstico desde el laboratorio clínico el interés por el estudio clínico de enfermedades relacionadas con procesos neoplásicos. La primera se centra en la genética del cáncer hereditario; la segunda delimita su contenido al diagnóstico de neoplasias mieloproliferativas crónicas desde el laboratorio clínico.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410545007",
         "isbn-9788410544956"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "13687673c9403743",
-  "origen": "meta-web"
+  "fuente_hash": "5b3dd2df6cbdfaf0",
+  "origen": "copilot-web"
 }

@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores infantiles que prefieren las aventuras fantásticas contadas mediante viñetas. La presencia de una superheroína unicornio y el conflicto anunciado en el título lo alejan de quienes buscan relatos realistas o novelas narradas únicamente en prosa.",
+      "texto": "Super Princesa Unicornio protagoniza esta novela gráfica infantil de Mike Hartigan, identificada por el título como el 2. Ataque Tóxico nombra el conflicto de esta entrega en castellano.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 192 páginas en castellano y permite leer la historia en su presentación de novela gráfica. Es una opción física para consultar las viñetas y volver a ellas sin depender de un dispositivo electrónico.",
+      "texto": "Mike Hartigan entrega Ataque Tóxico en tapa blanda con 192 páginas, como novela gráfica de Super Princesa Unicornio. No constan Kindle ni audiolibro entre los formatos registrados para esta segunda entrega.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "titulo",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Super Princesa Unicornio nº 02 presenta a la misma superheroína en la segunda entrega de su serie de novelas gráficas. Dinosaurios Al Atardecer (Novela Gráfica) / Dinosaurs Before Dark (Graphic Novel) (Magic Tree House Novela Gráfica), de Mary Pope Osborne, cambia la superheroína por dinosaurios.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387918125",
+        "isbn-9798890989642"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f2e6f447521a7da7",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

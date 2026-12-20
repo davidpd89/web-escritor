@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Unicornia 7 - Un palacio de hielo: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia), de Ana Punset, encaja con lectores infantiles que disfrutan de la fantasía y las aventuras en el universo Unicornia. Quien empiece aquí puede notar que forma parte de una serie numerada.",
+      "texto": "Un palacio de hielo da escenario a la fantasía infantil de Ana Punset. Unicornia 7 - Un palacio de hielo: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) suma aventuras en Universo Unicornia.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,14 +13,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Unicornia 7 - Un palacio de hielo: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia), de Ana Punset, solo está en tapa blanda de Montena, en castellano y con 128 páginas. El formato ligero facilita que el libro se lea en casa, se lleve en la mochila y se guarde junto a los demás volúmenes. Quien busque tapa dura o lectura digital no encontrará esas opciones para este título.",
+      "texto": "El volumen 7 salió con Montena el 2023-11-23 en tapa blanda y 128 páginas. La purpurina en la cubierta forma parte del título y el ISBN es 9788419650733, sin otros formatos disponibles.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "numero_paginas"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Unicornia 5 - Un campamento en las nubes: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) comparte purpurina y Universo Unicornia. Se diferencia por el campamento en las nubes frente al palacio de hielo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419421418"
       ]
     }
   ],

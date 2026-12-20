@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por el arte y el diseño vinculados al barrio, en un volumen de Anteno de 162 páginas. Quien busque una biografía al uso o una novela encontrará un planteamiento distinto.",
+      "texto": "Desde el barrio: 7, de Anteno, entra en arte y diseño según Ediciones Fatcap. El título lo identifica como el n.º 7, con el barrio como palabra central frente a otros títulos de la serie. Sus 162 páginas sitúan la extensión de esta entrega fechada el 2025-09-11.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Desde el barrio: 7 se hojea como un volumen de consulta: 162 páginas para abrir por una parte, mirar con calma y volver más tarde. El papel de Ediciones Fatcap favorece dejarlo a mano en casa o en un estudio. Para quien lo quiera como objeto de colección junto a otros libros de arte y diseño, el formato físico es el que se conserva y se muestra.",
+      "texto": "Ediciones Fatcap firma la tapa blanda de 162 páginas de Desde el barrio: 7, de Anteno. El ISBN 9788494901362 y la fecha 2025-09-11 corresponden a esa edición en castellano. Arte y diseño es la materia editorial de este impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
         "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "isbn13",
+        "fecha_publicacion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desde los bloques: 1, de Zoan, repite la fórmula Desde y un número en el título, como Desde el barrio: 7. Desde las alturas: 3, de Monge, cambia el barrio por las alturas y el n.º 7 por el n.º 3.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412070125",
+        "isbn-9788412070187"
       ]
     }
   ],

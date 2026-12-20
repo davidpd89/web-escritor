@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños que disfrutan coloreando personajes relacionados con las aventuras espaciales. Su planteamiento como libro para pintar responde a una actividad creativa, más que a la búsqueda de una historia para leer.",
+      "texto": "Enric Gisbert plantea Astropicio y los gnomos del espacio: El libro para pintar como una obra de 60 páginas orientada al ocio y las aficiones en el ámbito infantil y juvenil. Su enfoque de libro para pintar lo sitúa dentro de las propuestas participativas autoeditadas en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite trabajar directamente sobre las páginas durante las sesiones de coloreado. Sus 60 páginas forman un cuaderno que puede transportarse junto con los materiales de pintura.",
+      "texto": "Cubierta flexible en tapa blanda define la única opción disponible de Astropicio y los gnomos del espacio: El libro para pintar, con 60 páginas y el sello Autoeditado. No figuran ediciones digitales ni alternativas en audiolibro.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Astropicio y los gnomos del espacio: El libro para pintar, de 60 páginas, se vincula directamente con Astropicio y los gnomos del espacio, de Enric Gisbert. A diferencia de Esta gata es Mía: Manual de cuidados gatunos, de Pedro Zuazua, se plantea como un libro para pintar autoeditado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409962112",
+        "isbn-9791388217272"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ff05850881f0a5db",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

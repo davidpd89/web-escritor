@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que todavía prefiere lecturas breves, de 48 páginas, y con quien busque un título único de Morganne de Cadier. La edición de Editorial Kókinos lo sitúa en infantil, con mención también a autoayuda. No encaja con quien quiera muchos cuentos reunidos, un libro de juegos o una historia larga por capítulos.",
+      "texto": "Morganne de Cadier firma Indomable como una propuesta infantil que la editorial vincula con la autoayuda. Publicada por Editorial Kókinos el 2026-10-21 en castellano, se dirige a lectores iniciales que buscan mensajes breves.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
         "editorial",
+        "fecha_publicacion",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, en la edición de Editorial Kókinos. Para 48 páginas, la cubierta rígida ayuda a que aguante relecturas, manos pequeñas y guardarlo de pie sin deformarse. A cambio, ocupa y pesa más que una edición flexible al llevarlo de viaje, y esa alternativa no figura.",
+      "texto": "Indomable cuenta con 48 páginas en una edición de Editorial Kókinos encuadernada en tapa dura. Dentro del catálogo figura únicamente con Tapa dura, sin alternativa digital ni sonora.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a De mayor quiero ser... feliz: Autoestima (Mis primeros hábitos positivos. Libro de cartón) (Pequeñas manitas), de Anna Morató García, Indomable mantiene el foco en el crecimiento personal pero adopta 48 páginas en tapa dura. Con Agua que baña (Elementos de la Naturaleza), de Patricia Strauch, Mauro Zoladz, comparte la brevedad de álbum, aunque se centra en el ámbito de la autoayuda más que en el entorno natural.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387686550",
+        "isbn-9788448862411"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9d47fefe9e6f4e8f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

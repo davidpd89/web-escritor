@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Arcade classics round 4 y en los videojuegos arcade. No encaja con quien busca una novela o un relato de ficción, porque el título y la editorial Dolmen Games lo sitúan en ese ámbito de ocio.",
+      "texto": "Arcade classics round 4, de Enrique Segura Alcalde, suma 368 páginas sobre clásicos arcade. El título lo identifica como la cuarta entrega, dato útil para quien sigue la serie de Dolmen Games.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa dura de Dolmen Games, con 368 páginas, así que la decisión es si se quiere un tomo grueso para consultar y guardar en estantería. Ese grosor lo hace menos cómodo para llevar a diario o leer en transporte que un libro ligero. A cambio, encaja mejor como ejemplar de colección o regalo para quien sigue Arcade classics round 4 en papel.",
+      "texto": "Arcade classics round 4, de Enrique Segura Alcalde, salió en tapa dura de Dolmen Games el 2025-07-10. El tomo suma 368 páginas en castellano y no tiene otra presentación entre los formatos disponibles.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cinco duros: La historia del videojuego en españa para todos (Vol. 2, 1987-1989), de Diego Vargas, ordena su recorrido por años concretos. Arcade classics round 4 se organiza en cambio como cuarta ronda dedicada a clásicos arcade.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410390560",
+        "isbn-9788410031463",
+        "isbn-9791387689865"
       ]
     }
   ],

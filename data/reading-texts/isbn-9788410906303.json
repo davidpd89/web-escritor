@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Romance y narrativa contemporánea que siguen historias centradas en un vínculo amoroso extenso, como propone Rosaura, amor púrpura: Cuando la noche está más oscura, es cuando empieza a clarear de Reynalldo Rey, con 510 páginas. No encaja con quien busca relato breve o ensayo, porque es una novela larga en ese género.",
+      "texto": "Reynalldo Rey firma una novela de romance de 510 páginas titulada Rosaura, amor púrpura: Cuando la noche está más oscura, es cuando empieza a clarear. Su extensión la sitúa entre las lecturas largas del género, no entre las novelas breves.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura, Tapa blanda y Kindle, con 510 páginas. En Tapa dura de Editorial Letra Minúscula aguanta mejor la relectura y el regalo; en Kindle las 510 páginas se llevan completas en el móvil y en Tapa blanda pesa menos para lectura diaria.",
+      "texto": "Editorial Letra Minúscula ofrece tapa dura, tapa blanda y Kindle para las 510 páginas de Rosaura, amor púrpura. La edición descrita es la de tapa dura; las otras dos opciones constan también como formatos disponibles.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No siempre llueve en París, de Isabel Plantinet, pone el acento del título en París, mientras Rosaura, amor púrpura se presenta con el subtítulo Cuando la noche está más oscura, es cuando empieza a clarear. Todo lo que sé del amor me lo has enseñado tú, de Bea Ramírez, formula el amor como aprendizaje dirigido a otra persona.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410908185",
+        "isbn-9788410908802"
       ]
     }
   ],

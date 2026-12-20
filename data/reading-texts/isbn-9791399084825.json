@@ -1,29 +1,48 @@
 {
   "id": "isbn-9791399084825",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en arte y diseño, en un volumen de Gorilas titulado Desde la ciudad de la niebla: 9. Quien busque una novela al uso encontrará una obra situada en ese ámbito artístico.",
+      "texto": "Ciudad de la niebla y el número 9 identifican Desde la ciudad de la niebla: 9, de Gorilas, en Ediciones Fatcap. Quien sigue esa serie numerada encuentra aquí la entrega 9, de 180 páginas, vinculada a arte y diseño y también a biografías y memorias. La edición en castellano lleva fecha 2025-11-13.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Ediciones Fatcap, con 180 páginas vinculadas al arte y diseño. Ese formato facilita hojearlo y transportarlo sin el peso de un libro de arte en tapa dura. Quien quiera verlo en pantalla con zoom no encontrará edición digital entre los formatos disponibles.",
+      "texto": "180 páginas en tapa blanda forman Desde la ciudad de la niebla: 9, de Gorilas, en Ediciones Fatcap. La edición en castellano lleva fecha 2025-11-13. Solo consta ese impreso entre los formatos disponibles, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desde el barrio: 7 comparte el arranque Desde y la numeración, pero cambia la ciudad de la niebla por el barrio y el 9 por el 7. Desde los bloques: 1 se identifica como el n.º 1 y sitúa el origen en los bloques.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494901362",
+        "isbn-9788412070187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d904b354bec64fb",
+  "fuente_hash": "956bb84cba9d617b",
   "origen": "meta-web"
 }

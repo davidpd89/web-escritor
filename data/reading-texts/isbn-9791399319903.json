@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca biografías y memorias vinculadas también al arte y diseño, en un volumen breve de 158 páginas. Quien prefiera ficción o una lectura infantil o juvenil encontrará aquí otro tipo de propuesta, centrada en El Kraus desconocido de Octavio Kraus.",
+      "texto": "Octavio Kraus firma El Kraus desconocido, un acercamiento biográfico centrado en Kraus. El adjetivo del título marca la promesa de lectura: conocer una faceta menos visible de esa figura. Encaja con quien busca un retrato personal antes que una obra de ficción.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato manejable para sus 158 páginas y cómodo para leer en casa o llevar en una bolsa. No hay otra opción entre los formatos disponibles, así que la elección pasa por aceptar esa edición en papel de Isis Hathor Publishing.",
+      "texto": "158 páginas tiene El Kraus desconocido en la edición en castellano de Isis Hathor Publishing. El único formato disponible para este título es la tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antoni Gaudí, vida y obra (Biografía) comparte la estructura de vida y obra dedicada a una figura concreta. En este caso el foco es Kraus y el título subraya su faceta desconocida.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387833732"
       ]
     }
   ],

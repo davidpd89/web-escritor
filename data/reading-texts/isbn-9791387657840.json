@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mario Abril firma Cuando todo acaba, una narración de 222 páginas para lectores adultos que siguen una historia hasta su cierre. El título anuncia un final como eje, frente a libros organizados por piezas sueltas. Quien busque versos, una obra para representar o un cuento breve para niños encontrará otro planteamiento.",
+      "texto": "Mario Abril titula su novela Cuando todo acaba, con el final convertido en la idea central de la cubierta. Azur Grupo Editorial la clasifica en narrativa contemporánea y la edición también la relaciona con autoayuda e historia. Esa triple adscripción la separa de una novela contemporánea sin componente histórico ni de autoayuda.",
       "evidencias": [
         "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Azur Editorial publica Cuando todo acaba en tapa blanda, con 222 páginas que se llevan en mochila o bolso para leer a diario. El papel permite marcar el punto de lectura y prestar el ejemplar sin depender de una cuenta digital. No hay Kindle ni tapa dura entre los formatos disponibles.",
+      "texto": "Azur Editorial presenta Cuando todo acaba en castellano, en tapa blanda y con 222 páginas. La salida está fechada el 2026-02-10, lleva el ISBN 9791387657840 y corresponde a la novela de Mario Abril. No se lista Kindle ni audiolibro, por lo que no hay versión digital entre las opciones registradas.",
       "evidencias": [
-        "editorial",
+        "edicion",
         "titulo",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida al final (Panorama de narrativas), de Bernhard Schlink, comparte con Cuando todo acaba la idea de cierre expresada en el título. Afterwork, de Laia Castel, desplaza el foco hacia el tiempo posterior al trabajo, frente al final general que nombra Mario Abril.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433949356",
+        "isbn-9788467081282"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bbc822bd4b3605ad",
+  "fuente_hash": "10c0af10dce0644d",
   "origen": "meta-web"
 }

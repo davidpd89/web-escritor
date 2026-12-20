@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se necesita monstruo: (urgente), de Alice Piaggio, encaja con lectores pequeños que disfrutan de la fantasía y de los libros breves para leer acompañados. Sus 44 páginas lo hacen manejable para sesiones cortas. Quien busque una novela larga o una lectura autónoma extensa encontrará aquí otra propuesta.",
+      "texto": "Alice Piaggio busca un monstruo con urgencia en Se necesita monstruo: (urgente), entre fantasía e infantil y juvenil. El paréntesis (urgente) forma parte del título y marca el tono de la búsqueda. Son 44 páginas de Zahorí Books.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 44 páginas quedan protegidas para la lectura repetida y el uso en casa o en el aula. En Kindle, el mismo libro se lleva entero en el móvil o en el lector para leer fuera de casa. La elección depende de si se prefiere el objeto físico o la portabilidad.",
+      "texto": "Zahorí Books presenta Se necesita monstruo: (urgente) en tapa dura y también en Kindle. La edición impresa tiene 44 páginas y el isbn13 9788419889706. Ambas opciones corresponden a la versión en castellano del 13 de mayo de 2026.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Billy, el monstruo comecalcetines / Billy, the Sock-Eating Monster, de Arely Oliva, también pone un monstruo en el título. Alice Piaggio anuncia que se necesita monstruo, mientras Arely Oliva presenta a Billy, el monstruo comecalcetines.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073865128"
       ]
     }
   ],

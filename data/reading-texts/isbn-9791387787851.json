@@ -4,24 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bourbon Runaway: 1 (Phoebe) encaja con lectores que buscan ficción romántica de extensión media. Sus 336 páginas se ajustan menos a quienes prefieren relatos breves o buscan una lectura centrada en otros géneros.",
+      "texto": "Phoebe y el n.º 1 del título marcan el punto de entrada de Bourbon Runaway: 1 (Phoebe), de Walker Rose. Es romance de 336 páginas publicado por Ediciones Pàmies. La fecha registrada, 2026-06-29, lo sitúa después de otras salidas de abril de 2026 del catálogo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 336 páginas en un formato adecuado para la lectura cotidiana fuera de casa. La cubierta flexible facilita su transporte frente a una encuadernación rígida de extensión equivalente.",
+      "texto": "9791387787851 es el ISBN de la salida de Ediciones Pàmies fechada el 2026-06-29. Bourbon Runaway: 1 (Phoebe) consta en tapa blanda, en castellano y con 336 páginas. Kindle y audiolibro no acompañan a Walker Rose en esta referencia.",
       "evidencias": [
+        "isbn13",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "36 días en Londres (Phoebe), de Louise Bay, sitúa su romance en Londres según el título, frente al Bourbon de Walker Rose. Bourbon Lullaby: 1 (Phoebe) mantiene autora, Bourbon y Phoebe.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387787585",
+        "isbn-9791388504327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a17c4d5d65f09aac",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

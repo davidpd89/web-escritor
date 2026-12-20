@@ -4,31 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance contemporáneo que disfrutan de las relaciones entre rivales, los cambios de vida y los entornos rurales. Quienes busquen una historia sentimental ambientada en la ciudad encontrarán aquí un conflicto centrado en la competencia agrícola y las diferencias entre tradición y modernidad.",
+      "texto": "Cultivar pistachos en la Toscana frente a un productor de aceite de oliva define el choque romántico de En mi Era Pistacho: Juliette's version, de Emily Collins. Conviene a quien disfrute de la comedia romántica de rivalidad vecinal con referencias pop como Taylor Swift. Si se busca drama intimista sin componente de competición local, el planteamiento tira más hacia el contraste ligero.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una comedia romántica en la que la competencia profesional alimenta la tensión sentimental. El contraste entre el respeto por las tradiciones agrícolas y la voluntad de introducir cambios condiciona la relación entre Juliette y Orso, enfrentados también por sus intereses comerciales.",
+      "texto": "La pugna entre aceitunas y pistachos vertebra esta propuesta de romance en la que Juliette deja París y choca con Orso. El conflicto mezcla orgullo, deseo y un concurso local como detonante de la trama.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 400 páginas de la novela en un ejemplar físico para leer en casa o regalar. La edición Kindle facilita la lectura durante desplazamientos y permite ajustar el tamaño de la letra sin transportar el volumen impreso.",
+      "texto": "Harpercollins ofrece esta novela en tapa blanda, con 400 páginas en castellano y fecha del 2026-11-04, además de contar con edición Kindle. La elección entre ambas depende de si se prefiere el ejemplar impreso de 400 páginas o la lectura digital.",
       "evidencias": [
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Apartamento 3B (Ficción), de Carolina Moura, que gira en torno a secretos y segundas oportunidades, aquí el motor es la rivalidad abierta en un entorno rural. Frente a 9 de noviembre (Bestseller), de Colleen Hoover, el tono se apoya menos en el melodrama de largo recorrido y más en el tira y afloja cotidiano.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408328100",
+        "isbn-9788425375415"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7875eced96ef3ccb",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

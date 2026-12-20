@@ -4,35 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan historias románticas de ambientación oscura, marcadas por las heridas emocionales y la búsqueda de esperanza. Se distancia del romance ligero y de quienes prefieren evitar historias relacionadas con la muerte y el sufrimiento psicológico.",
+      "texto": "Harlow Sanctum recibe a quienes buscan una segunda oportunidad y a quienes no les queda ninguna. K. M. Moronova lo presenta como refugio para almas rotas, lejos de una idea convencional de terapia.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El pack reúne novelas románticas ambientadas en un refugio donde coinciden personas que atraviesan situaciones de sufrimiento emocional. Las relaciones afectivas conviven con secretos del lugar y elementos vinculados a la persistencia de los recuerdos después de la muerte.",
+      "texto": "Harlow Sanctum funciona como refugio para almas rotas donde dolor, amor y esperanza se cruzan con secretos que persisten tras la muerte. El pack de K. M. Moronova reúne El tejido de nuestras almas y Balada de fantasmas y esperanza dentro de esa serie oscura y romántica.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El pack en tapa blanda suma 664 páginas y reúne El tejido de nuestras almas y Balada de fantasmas y esperanza. Esta presentación permite disponer de ambas historias en formato físico y continuar la lectura dentro del mismo universo narrativo.",
+      "texto": "664 páginas en tapa blanda de RBA Libros agrupan los dos títulos del Pack Harlow Sanctum en un solo volumen. No consta edición separada en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Losing Hope: Buscando la redención sigue a Holder, obsesionado por la niñita que no pudo salvar del peligro. Pack Harlow Sanctum: El tejido de nuestras almas y Balada de fantasmas y esperanza concentra el romance en un refugio con secretos que sobreviven a la muerte.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410391796"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "42bc53e396624c3a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

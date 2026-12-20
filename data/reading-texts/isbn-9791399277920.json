@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791399277920",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en religión y espiritualidad que prefieren un libro breve, de 124 páginas. No encaja con quien busque narrativa de ficción o un tratado extenso.",
+      "texto": "Matilde Cuevas plantea ¿Qué tal nos va? dentro de religión y espiritualidad. La pregunta del título marca un examen dirigido a un nosotros, no un tratado con tema doctrinal nombrado.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¿Qué tal nos va?, de Matilde Cuevas, está en tapa blanda con Logos Ediciones. Sus 124 páginas dan un ejemplar ligero para llevar a un grupo de lectura o leer en trayectos cortos. Como no figura edición digital, quien quiera subrayar ideas de religión y espiritualidad lo hará directamente sobre el papel.",
+      "texto": "Matilde Cuevas publica ¿Qué tal nos va? con Logos Ediciones en tapa blanda. Son 124 páginas, con fecha editorial 2026-10-19. No hay edición en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Esperanza para la familia comparte el ámbito de religión y espiritualidad y pone el foco en la familia. ¿Qué tal nos va? se distingue por formularse como pregunta colectiva sin nombrar a la familia.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399277913"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6ad6e97ea72cce7",
+  "fuente_hash": "d0ff22c4568533a6",
   "origen": "meta-web"
 }

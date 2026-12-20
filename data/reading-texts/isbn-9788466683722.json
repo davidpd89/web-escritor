@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novela de romance con peso de la familia en la trama, firmada por Silvia Montemurro. No encaja con quien busque una novela centrada solo en la aventura o en un conflicto histórico.",
+      "texto": "Silvia Montemurro sitúa El secreto de Villa Carlotta (Ediciones B) entre el romance y la novela histórica, con Villa Carlotta como lugar nombrado. El secreto ligado a esa villa da el eje a una lectura de 336 páginas publicada por Ediciones B. La editorial lo incluye además en narrativa contemporánea y familia y crianza.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda de Ediciones B, un formato cómodo para leer sus 336 páginas seguidas o a ratos. Esa edición resulta práctica para llevarlo en el bolso y para prestarlo después de leerlo.",
+      "texto": "336 páginas en tapa blanda ofrece Ediciones B para El secreto de Villa Carlotta (Ediciones B), y los formatos disponibles añaden Kindle. La novela de Silvia Montemurro queda así en impreso o en pantalla, con fecha editorial del 28 de mayo de 2026. No hay una tercera vía entre los formatos recogidos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tormenta en la villa de las telas (La villa de las telas 5) (Éxitos), de Anne Jacobs, también gira nominalmente en torno a una villa y forma parte de una serie numerada. Silvia Montemurro presenta Villa Carlotta sin número de serie en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788401027512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6972274c37c96aec",
+  "fuente_hash": "c3913000c5a914e5",
   "origen": "meta-web"
 }

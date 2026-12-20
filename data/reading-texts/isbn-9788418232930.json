@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a niñas y niños desde los 6 años que busquen un relato corto de 40 páginas de Patricia Toral sobre huertos, árboles y protección ambiental. Queda lejos de quienes prefieran tramas extensas o propuestas pensadas para público adulto.",
+      "texto": "A partir de los 6 años, El último níspero de invierno introduce el cuidado de la biodiversidad mediante un conflicto cercano: la tala de un árbol de la plaza para construir una piscina. Pepino y Clavelina muestran las consecuencias para los animales, los insectos y las plantas, y participan en la recuperación del entorno mediante un esqueje.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa dura de La Maleta Ediciones, con 40 páginas. Aguanta mejor el manejo infantil y la lectura compartida o de regalo, sin versión en tapa blanda, Kindle ni audiolibro.",
+      "texto": "La Maleta Ediciones publica El último níspero de invierno en tapa dura, con 40 páginas en castellano. Esta edición del cuento de Patricia Toral está identificada por el ISBN 9788418232930 y tiene fecha de publicación del 2026-11-02.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El relato de La vaca Marina comparte con El último níspero de invierno la presencia de seres vivos y sus entornos naturales en una historia infantil. Doña Asenet Chirino Campos sitúa a Marina, un pequeño molusco, en el fondo del mar; Patricia Toral desarrolla un conflicto terrestre relacionado con un huerto, la tala de un árbol y la recuperación de la vegetación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409940288"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "199cb58eb4a8edb2",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

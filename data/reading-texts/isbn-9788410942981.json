@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la política española y quiere leer un ensayo de Elisa Beni sobre poder y política. Quien busque ficción o un manual práctico no encontrará aquí ni trama novelada ni instrucciones.",
+      "texto": "El deterioro de la democracia es el tema de Cómo matan (a mordiscos) nuestra democracia (ENSAYO), de Elisa Beni. La obra pertenece al ensayo político y utiliza la expresión a mordiscos para presentar ese deterioro como un proceso. Su orientación se centra en cuestiones de poder y política.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 424 páginas resultan manejables para leer por capítulos y subrayar. En Kindle se lleva entero en el móvil y facilita buscar un pasaje concreto dentro de un ensayo extenso.",
+      "texto": "La Esfera de los Libros ofrece Cómo matan (a mordiscos) nuestra democracia (ENSAYO) en tapa blanda y Kindle. La edición impresa de Elisa Beni consta de 424 páginas en castellano y lleva el ISBN 9788410942981. Kindle constituye la alternativa digital a este ensayo político.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Patocracia: Cómo destruir un país en ocho años (ENSAYO), de Lucía Etxebarria, comparte con Cómo matan (a mordiscos) nuestra democracia (ENSAYO) el análisis crítico del deterioro político. La diferencia está en la formulación del problema: Lucía Etxebarria plantea la destrucción de un país durante ocho años, mientras que Elisa Beni centra su reflexión en el desgaste progresivo de la democracia. Ambos títulos presentan ese deterioro como asunto principal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410942769"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "684321b433c97ba7",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

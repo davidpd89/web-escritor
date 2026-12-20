@@ -1,29 +1,47 @@
 {
   "id": "isbn-9789564078007",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de derecho interesados en la penalidad a partir del Infierno de Dante, en un texto breve y muy acotado. Quien busque un tratado amplio o una lectura sobre Dante como obra literaria encontrará aquí otro planteamiento.",
+      "texto": "La penalidad Del Infierno De Dante, de Ortolan, Joseph, L.E., interesa a lectores que estudian el derecho desde su relación con las representaciones literarias del castigo. El título vincula expresamente la penalidad con el Infierno De Dante, lo que delimita una reflexión jurídica sobre esa referencia literaria.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato fácil de llevar y de leer de una sentada. Sus 96 páginas hacen que sirva para una lectura concentrada, sin la estructura de un manual extenso.",
+      "texto": "Ediciones Olejnik presenta La penalidad Del Infierno De Dante en tapa blanda, con 96 páginas y formato Bunko. La edición está publicada en castellano y lleva el ISBN 9789564078007. El volumen de Ortolan, Joseph, L.E. corresponde a la publicación del 11 de junio de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Verdad( Procesal) Ha Muerto, de Franco Arrieta Cano, comparte con La penalidad Del Infierno De Dante el interés por examinar conceptos jurídicos mediante títulos que plantean afirmaciones sobre ellos. La diferencia está en el objeto: Franco Arrieta Cano se centra en la verdad procesal, mientras que Ortolan, Joseph, L.E. relaciona la penalidad con el Infierno De Dante.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789564078038"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7afe7e40c5712236",
-  "origen": "meta-web"
+  "fuente_hash": "5639f915f0005fd5",
+  "origen": "copilot-web"
 }

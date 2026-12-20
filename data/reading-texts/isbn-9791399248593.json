@@ -4,31 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Misterio y thriller en castellano con Los que rezan en la oscuridad de Manuel Jesús Soriano Pinzón. No encaja con quien quiere relatos breves para jóvenes lectores, porque son 452 páginas de narrativa.",
+      "texto": "Los que rezan en la oscuridad, de Manuel Jesús Soriano Pinzón, pertenece al misterio y thriller. Su título relaciona la oración con la oscuridad y plantea una referencia temática de carácter inquietante, dentro de una narración de 452 páginas publicada por Editorial Niebla.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los que rezan en la oscuridad de Manuel Jesús Soriano Pinzón está en Tapa blanda, con 452 páginas en castellano editado por Editorial Niebla. Con ese volumen, el papel sostiene mejor la lectura continuada de Misterio y thriller y facilita volver atrás para revisar pistas.",
+      "texto": "Las 452 páginas de Los que rezan en la oscuridad se presentan en tapa blanda. Editorial Niebla publica esta obra de Manuel Jesús Soriano Pinzón en castellano, con fecha del 16 de octubre de 2026 y el ISBN 9791399248593.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando el pasado te alcanza, de Manuel Salado Perez, comparte con Los que rezan en la oscuridad una formulación del título que sugiere una situación inquietante. El primero introduce el pasado como origen de una amenaza o conflicto; Manuel Jesús Soriano Pinzón utiliza la oración y la oscuridad como referencias centrales de una obra clasificada como misterio y thriller.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9780244728427"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e8251baae9535094",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

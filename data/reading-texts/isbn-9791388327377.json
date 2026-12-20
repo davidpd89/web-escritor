@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La voz que me alumbra: Antología poética: 62, de Maritza Cino Alvear, encaja con lectores adultos de poesía que prefieren recorrer la obra de una sola autora en un volumen. Sus 142 páginas permiten leer poemas sueltos o seguir la antología en orden. Quien busque narrativa continuada, diálogo y trama encontrará otro planteamiento.",
+      "texto": "La voz que me alumbra se anuncia como Antología poética: 62, de Maritza Cino Alvear. Esa condición de antología y sus 142 páginas definen una lectura de selección, no un solo poemario unitario.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 142 páginas. En papel se puede abrir por un poema concreto, marcar favoritos y volver a ellos sin buscar en una pantalla. No hay alternativa de Kindle entre los formatos disponibles para llevarlo en el móvil.",
+      "texto": "142 páginas en tapa blanda forman La voz que me alumbra: Antología poética: 62, de Maritza Cino Alvear. Averso Poesía lo publica en castellano con fecha editorial 2026-08-12, dentro de poesía. Solo consta ese formato impreso para esta antología numerada como 62, sin opción Kindle.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antologia Poetica-Machado, de Antonio Machado, comparte la forma de antología poética. La voz que me alumbra: Antología poética: 62, de Maritza Cino Alvear, se distingue por su título en primera persona y su numeración 62.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788476401552",
+        "isbn-9788477894421"
       ]
     }
   ],

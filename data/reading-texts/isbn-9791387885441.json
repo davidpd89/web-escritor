@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un tomo de romance con humor en cómic, firmado por Aki Akimoto. El título lo identifica como el n.º 1, así que quien empieza aquí lo hace por el primer número de Mechanical Marie. No encaja con quien busque un tomo suelto al margen de una serie, porque forma parte de una numeración que continúa.",
+      "texto": "Mechanical Marie núm. 01: 1, de Aki Akimoto, pertenece al cómic juvenil con elementos de romance y humor. El título lo identifica como el n.º 01 de Mechanical Marie, una referencia para localizar el comienzo numerado de la obra. Su clasificación combina narración gráfica, relaciones románticas y humor.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,35 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 160 páginas, una extensión corta para una lectura ligera. Ese formato resulta práctico para llevar el tomo en el bolso y para coleccionar la serie sin ocupar mucho espacio.",
+      "texto": "Mechanical Marie núm. 01: 1 se publica en tapa blanda, con 160 páginas en castellano. Devir firma esta edición de Aki Akimoto, fechada el 2026-04-22. El ISBN 9791387885441 corresponde a esta presentación impresa.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mechanical Marie núm. 02: 2, de Aki Akimoto, comparte con Mechanical Marie núm. 01: 1 la serie Mechanical Marie y su formato de narración gráfica. La diferencia está en la numeración: el título del primero lo identifica como el n.º 02, mientras que Mechanical Marie núm. 01: 1 lleva el n.º 01. La comparación permite distinguir las entregas numeradas de la obra de Aki Akimoto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387885786"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "448732a2d42f075c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

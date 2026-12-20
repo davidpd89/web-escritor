@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio y thriller que quieren una novela larga, 444 páginas de Arantxa Rufo, para seguir una investigación o un enigma durante varios días. Quien busque romance como eje, una historia breve para una tarde o un final rápido tendrá aquí una extensión que pide constancia.",
+      "texto": "Las tres muertes de Sarah Colbert, de Arantxa Rufo, anuncia tres muertes de una misma persona en un misterio y thriller de 444 páginas. Duomo Ediciones lo publica en castellano para quien busca una intriga extensa centrada en Sarah Colbert.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "autores"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Duomo Ediciones es en tapa blanda, flexible para manejar 444 páginas sin la rigidez de una cubierta dura. A cambio, hay que contar con el peso y el grosor en la bolsa, y con que las esquinas se doblen si se lee mucho fuera de casa.",
+      "texto": "Arantxa Rufo publica Las tres muertes de Sarah Colbert en Duomo Ediciones únicamente en tapa blanda, dentro de misterio y thriller. Son 444 páginas en castellano sobre las tres muertes anunciadas en el título, con fecha de publicación editorial de 2026-07-06 y sin Kindle ni audiolibro disponibles.",
       "evidencias": [
+        "autores",
+        "titulo",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de la camarera (NEFELIBATA), de Nita Prose, anuncia un secreto ligado a una camarera. Las tres muertes de Sarah Colbert, de Arantxa Rufo, anuncia en cambio tres muertes de una misma persona.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410346123"
       ]
     }
   ],

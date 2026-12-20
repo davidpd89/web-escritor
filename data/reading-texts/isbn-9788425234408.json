@@ -1,28 +1,54 @@
 {
   "id": "isbn-9788425234408",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Teoría del color con acuarela: Una exploración del círculo cromático y las mezclas de color a través de proyectos florales (SIN COLECCION), de Manushree Mishra, encaja con quien pinta acuarela y quiere trabajar el color con motivos florales. No encaja con quien busque una novela ni un manual de dibujo general, porque su tema es el círculo cromático y las mezclas de color.",
+      "texto": "Manushree Mishra explora el círculo cromático y las mezclas de color a través de proyectos florales. Con 128 páginas, Teoría del color con acuarela sirve a quien pinta flores y quiere ordenar mezclas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Manushree Mishra trabaja el círculo cromático y las mezclas de color mediante proyectos florales en acuarela. Teoría del color con acuarela se clasifica en Arte y diseño y une explicación cromática con práctica floral.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en una edición de 128 páginas que se maneja bien sobre la mesa de trabajo. Ese formato sirve para consultar los proyectos florales mientras se pinta y para llevarlo a clase o al taller.",
+      "texto": "128 páginas en tapa blanda de Editorial GG forman Teoría del color con acuarela, único formato disponible para Manushree Mishra. La edición en castellano lleva ISBN 9788425234408, marca SIN COLECCION y fecha 2023-06-05. No consta Kindle ni tapa dura para sus proyectos florales.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acuarela Silvestre: Motivos naturales paso a paso, de Jenny Boidol, avanza por motivos naturales paso a paso. Manushree Mishra, en cambio, ordena el aprendizaje por círculo cromático y mezclas con proyectos florales.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425236679"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a13e042cc5e8310b",
+  "fuente_hash": "ea8fc9cd7cd57e8a",
   "origen": "meta-web"
 }

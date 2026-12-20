@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Material inflamable, de Rosa Ramirez Mazaheri, se queda en 144 páginas de ficción actual, una medida para quien quiere una lectura completa sin comprometerse con una novela larga. No encaja con quien busque relato de época, saga extensa o un libro para acompañar durante semanas; aquí la decisión es por brevedad y presente.",
+      "texto": "Rosa Ramirez Mazaheri publica una narrativa contemporánea breve, de 144 páginas. Quien busca una novela corta actual, frente a volúmenes extensos, puede situar Material inflamable en esa extensión.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "144 páginas en Tapa blanda de Almadia Aljosan S.r.l.u. se leen en una tarde larga o en dos trayectos, y el ejemplar cabe en un bolso sin doblarse como un folleto. Al no figurar formato digital, quien lea solo en móvil o tableta tendrá que pasar al papel y asumir llevarlo encima.",
+      "texto": "Almadia Aljosan S.r.l.u. edita 144 páginas en tapa blanda como único formato. La ficha no incluye versión Kindle ni audiolibro para Material inflamable.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Di su nombre, de Francisco Goldman, sirve como contraste dentro de la narrativa contemporánea breve. El animal sobre la piedra, de Daniela Tarazona y Guillermo Quijas-Corzo López, comparte cercanía catalográfica, aunque Material inflamable se presenta con una sola autora, Rosa Ramirez Mazaheri.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399109771",
+        "isbn-9791399183115"
       ]
     }
   ],

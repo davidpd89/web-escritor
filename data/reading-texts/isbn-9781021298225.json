@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere novelas y leyendas de Gertrudis Gómez de Avellaneda Y Arteaga en una colección completa. Con 440 páginas, es una lectura extensa; no conviene a quien busque un solo relato breve.",
+      "texto": "Novelas y leyendas se reúnen como colección completa en Obras Literarias De La Señora Doña Gertrudis Gomez De Avellaneda, Coleccion Completa: Novelas Y Leyendas... Quien quiere leer a Gertrudis Gómez de Avellaneda Y Arteaga en conjunto, y no una sola novela suelta, encuentra aquí ese alcance.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en edición de Legare Street Press. Sus 440 páginas hacen de este volumen una opción para leer en casa, con varias novelas y leyendas en un mismo ejemplar.",
+      "texto": "440 páginas alcanza este volumen en tapa blanda de Legare Street Press. No hay Kindle ni audiolibro entre los formatos disponibles para Obras Literarias De La Señora Doña Gertrudis Gomez De Avellaneda, Coleccion Completa: Novelas Y Leyendas...",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alborada: Novela Original propone una novela original única, frente a la colección completa de novelas y leyendas de Gertrudis Gómez de Avellaneda Y Arteaga. Aura, ó, las violetas; Emma; Lo irreparable reúne tres títulos en su portada, con otro reparto de piezas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021175953",
+        "isbn-9781021259585"
       ]
     }
   ],

@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La casa y el jardín de Maisy, de Lucy Cousins, pertenece a la literatura infantil y presenta una extensión editorial de 3 páginas. Su título sitúa la atención en una casa y un jardín, dos espacios reconocibles para los lectores pequeños. Por su brevedad, no responde a quienes buscan una narración infantil extensa o una colección de cuentos.",
+      "texto": "Maisy, su casa y su jardín ocupan el título de Lucy Cousins, con solo 3 páginas en Combel Editorial. La editorial lo incluye en infantil, y esa extensión lo aleja de un cuento con relato desarrollado. La fecha editorial es el 2 de febrero de 2026, en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "fecha_publicacion",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 3 páginas y encuadernación en tapa dura, La casa y el jardín de Maisy es un libro físico de extensión muy breve. La edición de Combel Editorial permite manipular y consultar sus páginas directamente, algo relevante en una obra destinada al público infantil. El formato también permite guardarlo y volver a utilizarlo en lecturas compartidas.",
+      "texto": "Combel Editorial publica La casa y el jardín de Maisy, de Lucy Cousins, en tapa dura con 3 páginas. Es una edición en castellano con fecha editorial del 2 de febrero de 2026. Tapa blanda, Kindle y audiolibro quedan fuera de los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diez ardillitas anuncia diez ardillitas, una cantidad y unos animales concretos. La casa y el jardín de Maisy se limita a la casa y el jardín de Maisy en 3 páginas, sin conteo de ardillitas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788411583534"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5c8052b84d0bfbc5",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

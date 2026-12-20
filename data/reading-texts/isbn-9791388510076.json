@@ -1,28 +1,44 @@
 {
   "id": "isbn-9791388510076",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales, estudiantes de derecho y lectores interesados en los límites jurídicos de la planificación tributaria. Su enfoque especializado se aleja de las lecturas destinadas exclusivamente a gestionar las finanzas personales cotidianas.",
+      "texto": "Óscar Juan Hernández López examina Ingeniería fiscal: límites entre planificación, elusión y evasión tributaria. Quien trabaja derecho tributario tiene los tres conceptos delimitados ya en el título.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 288 páginas y permite trabajar directamente sobre el texto impreso. Resulta práctica para subrayar conceptos tributarios, incorporar anotaciones y consultar pasajes concretos durante el estudio.",
+      "texto": "Ingeniería fiscal: límites entre planificación, elusión y evasión tributaria, de Óscar Juan Hernández López, reúne 288 páginas en tapa blanda. Atelier Libros asigna a esta edición en castellano el ISBN 9791388510076, con fecha 2026-09-18. Esa presentación es la única disponible, sin tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El procedimiento de recaudación tributaria. Paso a paso: Aspectos clave del proceso de recaudación fiscal: fases, normativa, embargos y afectados comparte el ámbito tributario y fiscal. Ingeniería fiscal: límites entre planificación, elusión y evasión tributaria se diferencia al centrarse en límites entre planificación, elusión y evasión.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370116217"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5a373405a18fdc2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0e48e1dc4b26aee6",
+  "origen": "meta-web"
 }

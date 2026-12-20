@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que ya sostienen una historia de 288 páginas ambientada en un bosque. No encaja con niños muy pequeños que necesitan cuentos cortos o libros de preguntas y respuestas.",
+      "texto": "El misterio asociado al bosque de Wildoak sitúa El secreto del bosque de Wildoak (Los pequeños salvajes) entre las lecturas infantiles relacionadas con la naturaleza. C. C. Harrington firma esta obra de la colección Los pequeños salvajes, cuyo título presenta un secreto ligado a un entorno forestal.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El secreto del bosque de Wildoak (Los pequeños salvajes) se dobla y se guarda mejor en la mochila escolar o de viaje que un tomo rígido. Sus 288 páginas ya forman un volumen con cuerpo, así que conviene proteger las esquinas si va junto a cuadernos. Para leer en casa, la cubierta flexible permite apoyarlo y pasar páginas con comodidad.",
+      "texto": "Errata naturae publica El secreto del bosque de Wildoak (Los pequeños salvajes) en un volumen de 288 páginas, encuadernado en tapa blanda. La edición de C. C. Harrington está escrita en castellano y tiene como fecha editorial el 28 de septiembre de 2026.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Líneas fantasma (Los pequeños salvajes), de Katya Balen, comparte con El secreto del bosque de Wildoak (Los pequeños salvajes), de C. C. Harrington, su pertenencia a Los pequeños salvajes. La diferencia identificable está en el asunto anunciado por cada título: uno alude a líneas fantasma y el otro presenta un secreto situado en el bosque de Wildoak.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387597306"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "be739fd41fd536b3",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

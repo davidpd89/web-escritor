@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en conocer la historia a través de la memoria personal y los testimonios de una época. El periodo comprendido entre 1937 y 1945 y sus 528 páginas responden a un interés por la lectura autobiográfica extensa, frente a quienes buscan una introducción histórica breve.",
+      "texto": "Las memorias de Syra Alonso Brufau abarcan el periodo 1937-1945 y se presentan como un testimonio personal vinculado a la historia. El mar tenía un amargo sabor a lágrimas: Memorias (1937-1945) (Oeste [divulgación & ensayo]) se centra en una experiencia autobiográfica delimitada por esos años, en lugar de ofrecer una historia general del periodo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las memorias de Syra Alonso Brufau en un volumen de 528 páginas. Su encuadernación flexible facilita la lectura en distintas sesiones y permite utilizar marcadores para localizar pasajes correspondientes al periodo 1937-1945.",
+      "texto": "Alvarellos Editora publica El mar tenía un amargo sabor a lágrimas: Memorias (1937-1945) (Oeste [divulgación & ensayo]) en tapa blanda, con 528 páginas. Esta edición en castellano pertenece a la colección Oeste [divulgación & ensayo] y tiene el ISBN 9788418567988.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo la sombra del Vesubio: Vida de Plinio: 120 (Biblioteca de Ensayo / Serie mayor) comparte con las memorias de Syra Alonso Brufau el interés por una vida individual y su contexto histórico. La diferencia está en el enfoque: El mar tenía un amargo sabor a lágrimas: Memorias (1937-1945) (Oeste [divulgación & ensayo]) se presenta como memoria personal, mientras que el libro de Daisy Dunn se identifica como una obra sobre la vida de Plinio.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "titulo"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418708459"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "487eb87e7107d9b4",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con familias que quieren leer cuentos cortos sobre la vida familiar, con momentos felices y otros más difíciles. Quien busque una novela infantil larga o una historia sin presencia de adultos no lo encontrará aquí.",
+      "texto": "Zoe y Alfred protagonizan cuentos para familias felices... a ratos, de Pablo Macias y Belén Gaudes. Las 72 páginas de Cuentos infantiles reúnen relatos breves para público infantil.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 72 páginas resisten la lectura repetida y el uso en casa; en Kindle se lleva entero en el móvil para leer fuera. La edición en papel funciona mejor para compartir el cuento en voz alta.",
+      "texto": "Beascoa publica 72 páginas en tapa dura, con alternativa Kindle. Zoe y Alfred: Cuentos para familias felices... a ratos (Cuentos infantiles) mantiene así dos soportes para los mismos cuentos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¡Estoy muy enfadado!: Cuentos para gestionar frustraciones (Emociones, valores y hábitos), de Begoña Ibarrola y Blanca Millán, centra sus cuentos en la frustración. Pablo Macias y Belén Gaudes ponen el foco en Zoe y Alfred y en familias felices... a ratos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788448854027"
       ]
     }
   ],

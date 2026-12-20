@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788429333015",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ministerio religioso es el eje de Cumple tu ministerio (EL POZO DE SIQUEM), de Ricardo Blazquez Perez. Su temática encaja con lectores adultos interesados en la práctica religiosa y la espiritualidad. Quien busque una novela de ficción o una historia centrada en relaciones personales encontrará aquí un enfoque distinto.",
+      "texto": "El ejercicio del ministerio religioso es el asunto de Cumple tu ministerio (EL POZO DE SIQUEM), de Ricardo Blazquez Perez. Su planteamiento se orienta a lectores adultos interesados en la dimensión espiritual del ministerio y en las publicaciones de EL POZO DE SIQUEM.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 248 páginas de Cumple tu ministerio (EL POZO DE SIQUEM) están disponibles en tapa blanda. Es una edición física en castellano publicada por Editorial SAL Terrae, que permite consultar y marcar pasajes durante la lectura. Su extensión facilita distribuir la lectura en varias sesiones sin depender de un dispositivo electrónico.",
+      "texto": "Cumple tu ministerio (EL POZO DE SIQUEM) se publica en tapa blanda, con 248 páginas. Editorial SAL Terrae firma esta edición en castellano de Ricardo Blazquez Perez, fechada el 23 de febrero de 2026 e integrada en EL POZO DE SIQUEM.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "editorial",
+        "autores",
+        "fecha_publicacion",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contar a Jesús (EL POZO DE SIQUEM): Lectura orante de 24 textos del evangelio: 503 (El Pozo de Siquén) comparte con Cumple tu ministerio (EL POZO DE SIQUEM) la colección y el ámbito religioso. Dolores Aleixandre propone una lectura orante de textos evangélicos, mientras que Ricardo Blazquez Perez centra su título en el cumplimiento del ministerio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788429333107"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "324246ef1efe453e",
+  "fuente_hash": "3c5859a6e3fe1359",
   "origen": "copilot-web"
 }

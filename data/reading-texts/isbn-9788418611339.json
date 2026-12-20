@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien lee poesía en castellano y quiere la voz de José Ángel Castillo Vicente en Oficio de poeta. No es una novela ni un ensayo argumentativo, sino un libro incluido por la editorial en poesía.",
+      "texto": "José Ángel Castillo Vicente titula su libro Oficio de poeta, con el oficio como eje visible. Quien busca poesía de José Ángel Castillo Vicente tiene aquí ese volumen de La Rosa de Papel.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 134 páginas de extensión breve que se presta a la lectura pausada y al préstamo. Ese formato de La Rosa de Papel resulta cómodo para llevar y para anotar versos.",
+      "texto": "134 páginas en tapa blanda componen Oficio de poeta, de José Ángel Castillo Vicente, en La Rosa de Papel. La edición en castellano lleva fecha 2026-10-01 y no suma Kindle ni audiolibro a los formatos disponibles. Se reconoce por el ISBN 9788418611339.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Almendro Amargo, de Ángel Guinda, pone un árbol y un sabor en el título, mientras Bitácora de un instante, de Miguel Ángel Guinea Cabrera, sugiere un registro de un momento. Oficio de poeta, de José Ángel Castillo Vicente, se aparta de ambas imágenes al nombrar directamente el oficio de poeta. Los tres títulos se presentan sin subtítulo que acote un tema.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399002584",
+        "isbn-9791387650452"
       ]
     }
   ],

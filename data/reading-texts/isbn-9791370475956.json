@@ -1,28 +1,45 @@
 {
   "id": "isbn-9791370475956",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja en derecho ambiental y quiere conocer los fundamentos del principio de precaución y su proyección en el ordenamiento jurídico. Quien busque una introducción divulgativa al medio ambiente o un manual de otra rama del derecho no encontrará aquí ese enfoque.",
+      "texto": "Estudio jurídico de 316 páginas firmado por Yaraí Toledo Barrios, con atención expresa a Cuba. El principio de precaución ambiental: Fundamentos y proyección en el ordenamiento jurídico (Incluye amplia referencia a la proyección del principio en Cuba) sirve a quien busca fundamentos normativos y proyección comparada.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 316 páginas permiten seguir un desarrollo amplio, incluida la referencia a la proyección del principio en Cuba. Esa edición de Editorial Dykinson sirve para la consulta prolongada durante el estudio o la investigación.",
+      "texto": "Exclusivamente en tapa blanda figura El principio de precaución ambiental: Fundamentos y proyección en el ordenamiento jurídico (Incluye amplia referencia a la proyección del principio en Cuba), con 316 páginas. Editorial Dykinson, S.l. edita el volumen en castellano con fecha 2026-10-28.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La dimensión performativa del razonamiento jurídico, de Pablo Raúl Bonorino Ramírez, coincide en el tratamiento doctrinal del derecho, mientras que Compendio de Derecho de Familia, de Carlos Lasarte Álvarez, Juan C. de Peralta, responde a una rama distinta. La obra de Yaraí Toledo Barrios se singulariza por centrarse en el principio de precaución ambiental y su proyección en Cuba.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370475826",
+        "isbn-9791370475901"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94577d46377182e7",
-  "origen": "meta-web"
+  "fuente_hash": "0474e804f05dcb5a",
+  "origen": "gemini-web"
 }

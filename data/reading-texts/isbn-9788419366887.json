@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca romance de Adriana Criado en una novela de 456 páginas. El título lo identifica como el n.º 1, así que no encaja igual si se quiere una historia cerrada sin continuidad.",
+      "texto": "Mala fama / Bad Reputation: 1 (Sin límites) abre con el n.º 1 la presencia de Adriana Criado en Sin límites. Alfaguara lo publica con 456 páginas, fechado el 2023-04-13. El título bilingüe y ese número lo sitúan antes de los volúmenes 2 y 3 citados como afines.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, formato cómodo para una lectura seguida de 456 páginas y para llevar en el bolso. Al no figurar Kindle, la lectura queda ligada al ejemplar físico.",
+      "texto": "456 páginas en tapa blanda tiene Mala fama / Bad Reputation: 1 (Sin límites) en Alfaguara. Kindle es el otro formato citado, sin audiolibro. Adriana Criado y la fecha 2023-04-13 identifican esta entrega.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Espíritu salvaje comparte autora, Adriana Criado, y el terreno del romance. Pobre diabla (Trilogía Cliché 2) (Sin límites) también es de Adriana Criado, pero su título lo sitúa en otra trilogía, mientras que Mala fama / Bad Reputation: 1 (Sin límites) abre su propia serie.",
+      "texto": "Pobre diabla (Trilogía Cliché 2) (Sin límites), de Adriana Criado, comparte colección Sin límites con Mala fama. La numeración cambia: Mala fama lleva 1 y Pobre diabla se presenta como Trilogía Cliché 2.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388001369",
         "isbn-9788419507068"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa1dc843bbe756da",
+  "fuente_hash": "852d81b06ca99435",
   "origen": "meta-web"
 }

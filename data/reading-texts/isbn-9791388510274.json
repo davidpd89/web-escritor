@@ -1,28 +1,43 @@
 {
   "id": "isbn-9791388510274",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la justicia juvenil y en las reformas pendientes de ese ámbito. Con 504 páginas, es un libro de fondo para leer con calma y consultar por temas. No encaja con quien busque una lectura breve o una introducción divulgativa corta.",
+      "texto": "Sergi Cardenal Montraveta y Silvia Fernández Bautista examinan retos y reformas pendientes de la justicia juvenil. Su lector jurídico busca ese debate concreto, no un manual general de derecho penal.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Retos y reformas pendientes de la justicia juvenil se maneja bien como libro de trabajo y de consulta. Sus 504 páginas piden un lugar estable de lectura y marcapáginas para volver a los capítulos. No hay otros formatos en la oferta recogida para este título.",
+      "texto": "Sergi Cardenal Montraveta y Silvia Fernández Bautista ocupan 504 páginas en tapa blanda en castellano de Atelier Libros S.a., con fecha 2026-10-26. Retos y reformas pendientes de la justicia juvenil, incluido en derecho, queda en ese único volumen impreso, ISBN 9791388510274, sin Kindle ni tapa dura.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "titulo",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Justicia digital inclusiva comparte la palabra justicia, pero su eje es lo digital y lo inclusivo. Sergi Cardenal Montraveta y Silvia Fernández Bautista se centran en reformas pendientes de la justicia juvenil.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388250743"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "adcac4feb7586a3b",
+  "fuente_hash": "3e5faf7ed12a31a7",
   "origen": "meta-web"
 }

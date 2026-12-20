@@ -4,35 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeñas manitas y libro juguete sitúan esta pequeña biblioteca de Bluey en la primera infancia, en libro de cartón de Beascoa. Quien busque una única historia seguida encontrará un conjunto breve para sacar, mirar y guardar.",
+      "texto": "Pequeña biblioteca define este libro juguete de Bluey dentro de Pequeñas manitas, publicado por Beascoa el 18 de abril de 2024. Cuenta con 48 páginas en castellano y se diferencia de un cuento único por su planteamiento de pequeña biblioteca.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Sacar y guardar los libritos de la pequeña biblioteca forma parte del juego, además de mirar sus páginas de cartón. Se nombran imágenes de Bluey y se deja que el niño o la niña elija cuál abrir y cuál devolver a su sitio.",
+      "texto": "Como pequeña biblioteca se usa Pequeña biblioteca, presentado como libro juguete de Pequeñas manitas y no como historia única. Su edición en libro de cartón suma 48 páginas, dato que marca su extensión frente a un álbum breve.",
       "evidencias": [
         "titulo",
-        "edicion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "48 páginas en libro de cartón, en tapa dura, reúnen el conjunto de la pequeña biblioteca en un solo bloque manejable. Es el único formato disponible de Beascoa, resistente para uso diario y para guardar los libritos juntos.",
+      "texto": "Libro de cartón es la presentación de Beascoa para Pequeña biblioteca, registrada también en tapa dura. Con 48 páginas y un único formato disponible, no hay Kindle para este libro juguete de Pequeñas manitas.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "editorial",
-        "titulo"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bluey. Libro juguete - Bluey y sus amigos. Pequeña biblioteca (edición en español) (Pequeñas manitas) comparte formato de pequeña biblioteca. Esta versión se presenta sin el añadido de sus amigos en el título.",
+      "texto": "Bluey. Libro juguete - Bluey y sus amigos. Pequeña biblioteca (Pequeñas manitas) comparte pequeña biblioteca y añade a los amigos en el título. Bluey. Libro juguete - ¿Dónde está Bluey?: Busca y encuentra (Pequeños curiosos) se orienta en cambio a buscar y encontrar.",
       "evidencias": [
         "afines_catalogo",
         "titulo"
@@ -48,6 +51,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c0598589b00b4cb",
+  "fuente_hash": "2db3265b5f80d671",
   "origen": "meta-web"
 }

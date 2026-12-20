@@ -4,23 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de novela histórica que buscan aventuras ambientadas en las Indias, con la traición y la venganza como motivos narrativos. Encaja menos con quienes prefieren una reconstrucción histórica de carácter documental frente a una obra de ficción.",
+      "texto": "Castilla, las Indias, traición y venganza marcan el conflicto de Desterrados de castilla: Aventura, traición y venganza en las Indias, de Antonio Ortega Castro. Son 342 páginas de aventura histórica con misterio, sin que el título lo presente como parte de una serie.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 342 páginas en una edición física que permite alternar sesiones de lectura. El formato Kindle facilita llevar la novela en un dispositivo electrónico y ajustar el tamaño de la letra.",
+      "texto": "Antonio Ortega Castro sitúa Desterrados de castilla: Aventura, traición y venganza en las Indias en tapa blanda y Kindle con Editorial Letra Minúscula. El impreso histórico de traición y venganza en las Indias suma 342 páginas en castellano. Kindle traslada esas 342 páginas de Antonio Ortega Castro a pantalla, sin el volumen blando de Editorial Letra Minúscula. La fecha editorial de esa edición es 2026-10-16.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dragut. Turgut Reis comparte el interés por un personaje histórico y el conflicto en época pasada, mientras que Desterrados de castilla: Aventura, traición y venganza en las Indias sitúa su eje en el desplazamiento a las Indias. Sangre de herejes acerca el foco a la persecución religiosa, frente a la traición y la venganza anunciadas aquí.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388445361",
+        "isbn-9788409958795"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "316dce09f13a3a67",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

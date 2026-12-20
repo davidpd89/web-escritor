@@ -1,27 +1,41 @@
 {
   "id": "isbn-9788411923026",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a docentes, educadores y lectores interesados en la psicología emocional durante la adolescencia. Su orientación hacia el ámbito escolar lo aleja de los libros de autoayuda centrados en el crecimiento personal del adulto.",
+      "texto": "Esther Pagán Castaño, Paula Andrea Nieto-Alemán, Abel Monfort Bedoya y María Guijarro García estudian el factor emocional en la toma de decisiones. El texto vincula inteligencia emocional, entorno familiar y educativo, adaptación escolar y rendimiento académico en educación secundaria.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 108 páginas en un volumen manejable para la consulta académica. El soporte físico permite subrayar conceptos y añadir anotaciones durante el estudio.",
+      "texto": "Esic Editorial publica este estudio de caso en tapa blanda con 108 páginas. No aparece Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Programa de Inteligencia Emocional para Adolescentes con Problemas de Conducta (PIECA): 92 (Educación) se dirige a adolescentes con problemas de conducta. El factor emocional en la toma de decisiones: Un estudio de caso se centra en cambio en reconocer, comprender y regular emociones y en la toma de decisiones.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370550301"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "76c76eb1b165c55f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9d01c7ce9bc37883",
+  "origen": "meta-web"
 }

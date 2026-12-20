@@ -1,26 +1,57 @@
 {
   "id": "isbn-9781506538716",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja o estudia el marketing turístico en hoteles y necesita un plan aplicado a Tampico, Mex. No encaja con quien busque una guía de viaje o una novela.",
+      "texto": "Hoteles de Tampico, Mex. son el destinatario concreto de este plan de marketing turístico de 128 páginas. Palibrio lo publica para lectores de economía y empresa interesados en ese sector hotelero.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Marketing turístico aplicado a hoteles de Tampico, Mex. define el enfoque completo. Palibrio lo sitúa en economía, con tres autores vinculados por el tratamiento Dr. en sus nombres.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "categorias",
         "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 128 páginas se consultan y se anotan con facilidad; en Kindle se lleva entero en el móvil. La tapa blanda conviene para trabajar con el plan, el Kindle para consultarlo en desplazamientos.",
+      "texto": "Palibrio publicó Plan de Marketing Turístico en Hoteles de Tampico, Mex. en tapa blanda de 128 páginas, con ISBN 9781506538716, y también en Kindle. La edición impresa en castellano es de septiembre de 2021 y se clasifica en economía y empresa. No figuran tapa dura ni audiolibro para este plan centrado en hoteles de Tampico.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cálculo aplicado a la empresa y los negocios aborda cálculo empresarial, no hoteles de Tampico. Proyectos de investigación 2026 gestion Empresarial: Retos y estrategias para un entorno en transformación comparte a Dra. Nora Hilda González Durán, pero amplía el foco a proyectos de investigación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781506557076",
+        "isbn-9788410409767"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c702e95ca159ff2a",
+  "fuente_hash": "4391d8b367a13eb6",
   "origen": "meta-web"
 }

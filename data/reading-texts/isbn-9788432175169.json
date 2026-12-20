@@ -1,39 +1,50 @@
 {
   "id": "isbn-9788432175169",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido tanto a lectores interesados en la espiritualidad cristiana como a quienes se han distanciado de la fe y desean reconsiderar el significado de la felicidad. No responde a la búsqueda de un programa de autoayuda organizado en instrucciones para alcanzar objetivos personales.",
+      "texto": "Para quien ha dejado de creer en ella: así delimita Adrien Candiard su recorrido por la Biblia en Cuando llega la felicidad. Es una propuesta breve para adultos alejados de la Biblia que vuelven a sus historias y proverbios.",
       "evidencias": [
         "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Historias y proverbios bíblicos sostienen unas reflexiones breves ya ofrecidas en el diario Avvenire. Adrien Candiard trata la alegría cotidiana, el perdón y las falsas seguridades sin convertir la Biblia en método de diez lecciones.",
+      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 92 páginas, la edición en tapa blanda permite abordar el conjunto de reflexiones en pocas sesiones y marcar los pasajes que susciten interés. Kindle facilita la lectura de textos breves en el móvil o en un lector electrónico.",
+      "texto": "Ediciones Rialp ofrece Cuando llega la felicidad: Un viaje por la Biblia para quien ha dejado de creer en ella (Religión. Fuera de Colección) en tapa blanda y Kindle. El impreso tiene 92 páginas.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fanatismo: Cuando la religión enferma (Bolsillo) comparte autor y temática religiosa con este libro. Adrien Candiard aborda allí el fanatismo religioso, mientras que aquí examina la felicidad, el perdón y la alegría cotidiana mediante reflexiones sobre textos bíblicos.",
+      "texto": "Esperanza para náufragos: Manual de usuarios para el siglo XXI comparte autor, pero plantea un manual para el siglo XXI frente al recorrido por la Biblia. Fanatismo: Cuando la religión enferma desplaza el foco hacia el fanatismo, lejos del itinerario bíblico de este libro.",
       "evidencias": [
+        "titulo",
         "autores",
-        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788432169373",
         "isbn-9788432165306"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90fcd4cf0126802a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "51abecafef40df46",
+  "origen": "meta-web"
 }

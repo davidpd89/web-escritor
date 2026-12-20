@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791388202971",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que desean acercarse a la fe católica mediante conversaciones de planteamiento sencillo. Sus 124 páginas permiten abordar el tema sin afrontar un tratado extenso, por lo que responde mejor a una primera aproximación religiosa que a una búsqueda de formación teológica especializada.",
+      "texto": "Las preguntas sobre la fe católica se tratan mediante conversaciones sencillas en Dime por qué, de Carlos García Tejedor. Su planteamiento introductorio y su clasificación editorial juvenil lo sitúan entre las lecturas religiosas destinadas a jóvenes que comienzan a explorar cuestiones de doctrina y creencias católicas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa blanda, el volumen contiene 124 páginas en castellano. Su extensión facilita alternar la lectura individual con sesiones de conversación sobre cuestiones religiosas, mientras que el formato físico permite señalar aquellos pasajes que susciten preguntas o requieran una segunda lectura.",
+      "texto": "Editorial Cuadranta publica Dime por qué en tapa blanda, con 124 páginas en castellano. La edición lleva el ISBN 9791388202971 y tiene fecha de publicación editorial del 10 de julio de 2026.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprende a manejar la Biblia: Para disfrutar y asombrarse con la lectura de la Sagrada Escritura (Nueva Evangelización), de Óscar García Aguado, también tiene una finalidad introductoria dentro de la formación católica. Su objeto es aprender a manejar la Biblia, mientras Dime por qué, de Carlos García Tejedor, organiza el acercamiento a la fe católica mediante conversaciones sencillas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788497156899"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a59d7a7f95bfbd02",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e1de26d09acc1e19",
+  "origen": "copilot-web"
 }

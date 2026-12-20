@@ -4,9 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en castellano basada en hechos reales, firmada por A. Elle, de 216 páginas. No encaja con quien quiere poesía, terror o un manual técnico, porque el subtítulo lo sitúa en novela.",
+      "texto": "Contigo en mí se presenta como una novela basada en hechos reales, dentro de Una habitación propia. A. Elle firma una historia de 216 páginas donde ese aviso de hechos reales condiciona cómo se lee la ficción.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
         "numero_paginas"
@@ -14,12 +13,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda en los formatos disponibles, edición de Talón de Aquiles con 216 páginas. Esa tapa blanda equilibra lectura continuada y transporte, sin versión en tapa dura, Kindle o audiolibro recogida aquí.",
+      "texto": "Contigo en mí: Una novela basada en hechos reales (Una habitación propia), de A. Elle, tiene 216 páginas en tapa blanda de Talón de Aquiles. Está en castellano y su publicación editorial es 2026-08-10. No aparece en Kindle ni en audiolibro entre los formatos disponibles, por lo que la colección Una habitación propia se lee aquí en papel.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antes de saber volver (Una habitación propia), de Isabel María Barredo Clavijo, comparte colección con Contigo en mí. La diferencia visible está en el subtítulo de A. Elle, que anuncia hechos reales, frente a un título centrado en volver.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388519260"
       ]
     }
   ],

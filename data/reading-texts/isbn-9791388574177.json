@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige especialmente a quienes acompañan a una persona que experimenta cambios en su memoria y buscan abordar esa experiencia mediante la literatura. Su planteamiento narrativo responde a una necesidad distinta de la consulta de un manual clínico especializado.",
+      "texto": "El acompañamiento de una persona cuya memoria está cambiando es el asunto que identifica Ella es don Quijote: Una historia para quienes acompañan a alguien cuya memoria está cambiando. Vera Devis plantea desde el título una lectura vinculada a esa experiencia personal y familiar, con una referencia literaria explícita a don Quijote.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 152 páginas en un volumen que puede transportarse durante los desplazamientos cotidianos. Su temática permite alternar momentos de lectura individual con conversaciones sobre el acompañamiento a personas cuya memoria cambia.",
+      "texto": "Ella es don Quijote: Una historia para quienes acompañan a alguien cuya memoria está cambiando se publica en tapa blanda, con 152 páginas. Olé Libros presenta esta edición de Vera Devis en castellano, identificada con el ISBN 9791388574177.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La bestia guanche y la bella de París (Tallo de palabras) comparte con Ella es don Quijote: Una historia para quienes acompañan a alguien cuya memoria está cambiando el uso de referencias literarias reconocibles en sus títulos. Ernesto J. Rodríguez Abad remite a una bestia guanche y a una bella de París, mientras que Vera Devis vincula la figura de don Quijote con el acompañamiento de alguien que experimenta cambios en su memoria.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399307108"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b798e4c69379b90d",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

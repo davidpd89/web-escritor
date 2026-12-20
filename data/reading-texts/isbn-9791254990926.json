@@ -1,40 +1,48 @@
 {
   "id": "isbn-9791254990926",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien usa cualquier IA y quiere aprender a escribir prompts eficaces con técnicas de prompting y metaprompts. Escribir prompts eficaces para Dummies, de Bonaventura Di Bello, tiene 272 páginas y un enfoque práctico. Quien no use herramientas de IA o busque una obra de ficción no encontrará aquí lo que busca.",
+      "texto": "Quien ya usa una IA y quiere formular mejor sus peticiones encuentra aquí técnicas de prompting adaptadas a cualquier IA. Bonaventura Di Bello pone el acento en generar prompts eficaces utilizando los metaprompts.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Escribir prompts eficaces para Dummies reúne técnicas de prompting pensadas para cualquier IA, no para una herramienta única. El uso de metaprompts aparece como vía para construir prompts eficaces.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para consultar las 272 páginas junto al ordenador o en el móvil. Sirve para subrayar, marcar técnicas y volver a los ejemplos de prompting. No hay edición en tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Bonaventura Di Bello concentra en 272 páginas las técnicas de prompting y los metaprompts de Escribir prompts eficaces para Dummies. Hoepli Ediciones lo publica en castellano en tapa blanda, con fecha de 2026-07-02, y esa es la presentación recogida.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "ChatGPT para Dummies, de Bonaventura Di Bello, comparte autor y colección con Escribir prompts eficaces para Dummies. El primero se centra en ChatGPT, mientras que el segundo aborda técnicas de prompting adaptadas a cualquier IA y el uso de metaprompts. Quien ya use ChatGPT y quiera ampliar a otras herramientas encontrará en el segundo el paso siguiente.",
+      "texto": "IA generativa para Dummies, de Bonaventura Di Bello, comparte la colección por el nombre, pero este libro se estrecha hasta la escritura de prompts. Frente a ese planteamiento general, aquí mandan las técnicas de prompting y los metaprompts.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791254990124"
+        "isbn-9791254990346"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2003e38904c3946",
+  "fuente_hash": "32036f28b7e55cfd",
   "origen": "meta-web"
 }

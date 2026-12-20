@@ -1,27 +1,45 @@
 {
   "id": "isbn-9781964040400",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en religión y espiritualidad y en el fin de los tiempos que anuncia su título, en un volumen de 300 páginas. También encaja con quien busque una historia planteada desde ese marco religioso. No encaja con quien quiera una novela ajena a temas religiosos o una lectura de divulgación neutral.",
+      "texto": "El fin de los tiempos constituye el asunto central de LOS ÚLTIMOS: Una Historia Del Fin de Los Tiempos, de David di Marco y Lo de Davi. La obra combina una temática vinculada a la religión y la espiritualidad con una clasificación editorial que también la relaciona con la ciencia ficción.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, para leer en papel sus 300 páginas con un tomo flexible. Ese formato facilita llevarlo, anotarlo y subrayar pasajes para volver a ellos. Es la opción disponible para quien lo quiera en papel y no en pantalla.",
+      "texto": "LOS ÚLTIMOS: Una Historia Del Fin de Los Tiempos tiene 300 páginas y se presenta en tapa blanda. ZOE Distributions LLC publica esta edición en castellano el 17 de septiembre de 2026, con el ISBN 9781964040400.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conciencia y más allá: Una investigación que desafía lo que sabemos de la vida y la muerte (No ficción), de Mado Martínez, comparte con LOS ÚLTIMOS el interés por cuestiones relacionadas con la muerte y sus implicaciones. Mado Martínez plantea una investigación sobre la vida y la muerte, mientras que David di Marco y Lo de Davi sitúan su obra en una historia sobre el fin de los tiempos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466673853"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8cb5bbfc96a3068",
-  "origen": "meta-web"
+  "fuente_hash": "29dbea01ac03db57",
+  "origen": "copilot-web"
 }

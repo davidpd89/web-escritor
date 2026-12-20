@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee fantasía y ciencia ficción y quiere una novela cerrada en apariencia por su título, sin número de serie, de 266 páginas de A. Pilar Martínez Ruiz. El secreto de la diosa y las estrellas oscuras apunta a una diosa y a estrellas oscuras, así que pide gusto por lo imaginario. No encaja con quien busque realismo cotidiano o una historia sin ese componente fantástico.",
+      "texto": "A. Pilar Martínez Ruiz firma El secreto de la diosa y las estrellas oscuras, con una diosa y unas estrellas oscuras como eje del título. Sus 266 páginas sitúan la lectura en una extensión media dentro de Fantasía y Ciencia ficción.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Avant Editorial publica El secreto de la diosa y las estrellas oscuras, de A. Pilar Martínez Ruiz, en tapa blanda y en castellano, con 266 páginas. Ese grosor intermedio se sostiene bien para leer en papel en casa o en transporte, cabe en un bolso y no exige el cuidado de una cubierta rígida al abrirlo. Quien prefiera leer en pantalla o escuchar debe tener en cuenta que el formato ofrecido para esta edición es el físico en tapa blanda.",
+      "texto": "Avant Editorial publica El secreto de la diosa y las estrellas oscuras en tapa blanda, con 266 páginas. No consta otro formato entre los disponibles para esta edición de 2026-07-28.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "autores",
+        "editorial",
         "formatos_disponibles",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mascota, de Akwaeke Emezi, comparte vecindad de catálogo con El secreto de la diosa y las estrellas oscuras, aunque su título apunta a un animal y no a una diosa. Naturalezas muertas con minerales: 8 (Ucronía), de Lola Robles, se diferencia por anunciar una ucronía y un número de serie en el propio título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412571745",
+        "isbn-9791399004656"
       ]
     }
   ],

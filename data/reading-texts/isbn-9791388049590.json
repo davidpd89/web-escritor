@@ -4,25 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El alma de la alfalfa: Historias y poemas, de Rafael Raya Rasero, encaja con lectores que disfrutan de la poesía y de los relatos breves en sesiones cortas. Sus 208 páginas permiten alternar un poema y una historia sin seguir un orden estricto, mientras que quien busque una novela con trama continuada no encontrará aquí ese desarrollo.",
+      "texto": "El alma de la alfalfa: Historias y poemas, de Rafael Raya Rasero, reúne 208 páginas donde conviven relatos breves y verso. Editorial Samarcanda lo publica en castellano y en tapa blanda.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "edicion",
+        "formato_edicion",
+        "idioma",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato cómodo para leer en casa o llevarlo en el bolso. Sus 208 páginas permiten avanzar por historias y poemas sin necesidad de sesiones largas.",
+      "texto": "Editorial Samarcanda edita El alma de la alfalfa: Historias y poemas en tapa blanda con 208 páginas, ISBN 9791388049590 y mención Tapa blanda · Editorial Samarcanda. Quien busque lectura en tapa dura, e-book o audiolibro no dispone de alternativa distinta en el catálogo.",
       "evidencias": [
+        "edicion",
+        "editorial",
+        "formato_edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13",
+        "numero_paginas",
+        "titulo"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eaaa97f144092436",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

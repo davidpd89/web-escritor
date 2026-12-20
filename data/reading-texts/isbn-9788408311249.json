@@ -1,31 +1,55 @@
 {
   "id": "isbn-9788408311249",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ashley Harrell reúne rutas a pie, mapas y lugares para una escapada en 184 páginas de viajes. Quien busque una guía de país entero o lectura narrativa encontrará un alcance más concreto.",
+      "texto": "Quienes planifican una escapada corta a Las Vegas encuentran en este título de Ashley Harrell una base con rutas a pie y mapas. La publicación de Geoplaneta, de enero de 2026, está pensada para organizar recorridos puntuales por la ciudad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Rutas a pie, mapas y selección de lugares marcan el enfoque de Las Vegas de Cerca 2: Todo lo imprescindible para una escapada: rutas a pie, mapas y los mejores lugares (Guías De cerca Lonely Planet). El texto se ciñe a la planificación práctica de una estancia breve en el destino.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ashley Harrell reúne rutas a pie, mapas y lugares en 184 páginas en tapa blanda de Geoplaneta. Consultarla durante el viaje, llevarla en mochila y marcar páginas al preparar una escapada resulta práctico en papel. Para revisar mapas en casa, abrirla sobre una mesa facilita comparar rutas sin depender de pantalla.",
+      "texto": "Geoplaneta edita en tapa blanda esta guía de 184 páginas en castellano para Las Vegas de Cerca 2: Todo lo imprescindible para una escapada: rutas a pie, mapas y los mejores lugares (Guías De cerca Lonely Planet). La ficha recoge la edición fechada el 2026-01-08 bajo el ISBN 9788408311249, sin versión en tapa dura, Kindle ni audiolibro. Quien busque una referencia impresa de bolsillo para consultar rutas a pie y mapas cuenta con esa única opción.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cancún y la Riviera Maya De cerca 2 (Guías De cerca Lonely Planet), de Ray Bartlett, Ashley Harrell, John Hecht comparte el formato de guía breve y la firma de Ashley Harrell, pero traslada el foco de Las Vegas a la costa mexicana. Con Costa Rica 9 (Guías de País Lonely Planet), la diferencia está en la escala: aquí manda una escapada urbana frente a un recorrido de país.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408214489",
+        "isbn-9788408254287"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c6a4bafddb06b04",
-  "origen": "meta-web"
+  "fuente_hash": "c1b8ab9877f9c5c8",
+  "origen": "gemini-web"
 }

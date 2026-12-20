@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ancel, de Shira Baudelaire, encaja con quien busca una lectura breve en castellano dentro de la narrativa contemporánea. Sus 130 páginas lo hacen abordable para quien dispone de poco tiempo, mientras que quien prefiera tramas extensas o de otro género lo encontrará corto.",
+      "texto": "Ancel, de Shira Baudelaire, se presenta como una obra de narrativa contemporánea vinculada editorialmente al ámbito de la familia y la crianza. Su título se concentra en un único nombre propio, Ancel, mientras que su clasificación la sitúa en el terreno de las relaciones y experiencias contemporáneas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ancel, de Shira Baudelaire, se ofrece en tapa blanda, una opción cómoda para leer en casa o llevar en el bolso. Sus 130 páginas hacen que el ejemplar resulte ligero y manejable para una lectura seguida.",
+      "texto": "Ancel cuenta con una edición de 130 páginas en tapa blanda y en castellano. La publicación está fechada el 13 de diciembre de 2021 y la ficha editorial identifica el volumen con el ISBN 9789564049311.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La casa donde cada uno quería a su manera: Por qué a veces queremos mucho a alguien y aun así lo dejamos solo comparte con Ancel una posible lectura centrada en el ámbito familiar. La diferencia comprobable está en el planteamiento de sus títulos: el libro de Nacor Camps Saldaña formula una pregunta sobre el afecto y la soledad, mientras que Shira Baudelaire identifica su obra mediante el nombre Ancel.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399232196"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0d1e52e155266909",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,41 +1,44 @@
 {
   "id": "isbn-9781021264350",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan un tratado del arte de la alchimia, presentado por George Storkey con la imagen del palacio del rey. No encaja con quien espera química moderna o una novela de aventuras.",
+      "texto": "Alchimia y Chrysopoeya nombran el tratado de George Storkey, El Mayor Thesoro Tratado Del Arte De La Alchimia, Ò Chrysopoeya, Que Ofrece La Entrada Abierta, Al Cerrado Palacio Del Rey. Busca lector interesado en ese vocabulario alquímico y en la imagen del cerrado palacio del rey. Las 352 páginas dan un desarrollo amplio a ese arte, en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda suma 352 páginas del tratado del arte de la alchimia de George Storkey, publicado por Legare Street Press. Conviene para lectura seguida en casa, marcando pasajes y volviendo a ellos cuando se compara una parte con otra. Para llevarlo a diario resulta menos ligero que un ensayo breve sobre el mismo tema.",
+      "texto": "George Storkey suma 352 páginas en tapa blanda bajo Legare Street Press. La publicación editorial consta el 2023-07-18.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
         "autores",
-        "editorial"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Ceremonial Manual De Todo Lo Perteneciente Al Santo Sacrificio De La Misa Rezada Y Cantada...... porque ambos tienen forma de tratado o manual antiguo. Se diferencia porque este trata la alchimia y aquel la misa.",
+      "texto": "Catecismo De Los Pp. Ripalda Y Astete, 1... es doctrina catequética de Jerónimo de Ripalda, alejada del arte de la Alchimia y la Chrysopoeya de George Storkey. Catecismo Histórico O Compendio De La Historia Sagrada Y De La Doctrina Cristiana ...... también se mueve en historia sagrada y doctrina cristiana. Frente a ambos catecismos, Storkey se reconoce por el cerrado palacio del rey de su título.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021255303"
+        "isbn-9781021294982",
+        "isbn-9781021294067"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a621c1cd620432f2",
+  "fuente_hash": "d61b1b518a7d47ad",
   "origen": "meta-web"
 }

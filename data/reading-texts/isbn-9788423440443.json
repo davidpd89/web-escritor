@@ -1,30 +1,40 @@
 {
   "id": "isbn-9788423440443",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fiscalidad aplicada a trabajo, vivienda, herencias e inversiones centra Ahorra impuestos en todo: Trabajo, vivienda, herencias e inversiones, de Andrés Millán. No encaja con quien busca relato literario ni con un manual académico ajeno a esas operaciones concretas.",
+      "texto": "Trabajo, vivienda, herencias e inversiones son los cuatro frentes de Ahorra impuestos en todo. Andrés Millán los reúne en un mismo título de Deusto.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle son las opciones de Ahorra impuestos en todo: Trabajo, vivienda, herencias e inversiones. Con 232 páginas de Deusto, la edición impresa resulta cómoda para subrayar y revisar normas, mientras que el formato digital permite consultar apartados desde el móvil o el lector.",
+      "texto": "Deusto publica 232 páginas en tapa blanda. También hay Kindle para Ahorra impuestos en todo.",
       "evidencias": [
-        "titulo",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fiscalidad de las criptomonedas: Monedas virtuales e impuestos: claves fiscales básicas para el inversor particular se limita a monedas virtuales. Ahorra impuestos en todo amplía el foco a trabajo, vivienda, herencias e inversiones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370650865"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1eb54713ceaf3e1c",
-  "origen": "gemini-web"
+  "fuente_hash": "82a7117ea6428574",
+  "origen": "meta-web"
 }

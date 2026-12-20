@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marcos Augusto firma Te hice dios con un recorrido breve de 168 páginas pensado para quienes buscan narrativa contemporánea reciente. Quienes prefieran sagas extensas o géneros alejados de la ficción actual encontrarán aquí una propuesta más acotada.",
+      "texto": "Marcos Augusto firma Te hice dios como narrativa contemporánea de 168 páginas. Quien busca una novela contemporánea corta tiene aquí esa extensión en la edición de Random House. El título pone el acento en convertir a alguien en dios, sin serie indicada.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda facilita llevar las 168 páginas en el bolso o en la mochila desde su publicación en junio de 2026. Kindle permite leer el mismo texto en pantalla sin sumar volumen físico.",
+      "texto": "168 páginas en tapa blanda, en castellano, publica Random House para Te hice dios, de Marcos Augusto, con fecha de publicación 2026-06-04. También hay Kindle para esta narrativa contemporánea breve, frente a la edición impresa en tapa blanda. No hay tapa dura ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aunque caminen por el valle de la muerte, de Álvaro Colomer, comparte el registro de narrativa contemporánea en español. Te hice dios se diferencia por su título centrado en hacer dios a alguien y por la firma de Marcos Augusto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788439732150"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a872e2b5fe92faa0",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

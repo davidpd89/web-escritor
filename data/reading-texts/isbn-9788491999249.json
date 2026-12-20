@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Infografías del nazismo se dirige a lectores interesados en la historia política que prefieren aproximarse al pasado mediante recursos visuales. Su enfoque infográfico encaja menos con quienes buscan una novela histórica o una biografía centrada en una trayectoria individual.",
+      "texto": "Historia, poder y política enmarcan Infografías del nazismo, de Nicolas Guillerat y Marie Moutier. Las infografías anuncian una presentación visual del nazismo, no solo texto seguido. Editorial Crítica lo publica en castellano con 176 páginas.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar las infografías en papel y recorrer las 176 páginas sin depender de una pantalla. Kindle facilita el transporte y la consulta digital, aunque una pantalla pequeña puede dificultar la lectura de los detalles gráficos.",
+      "texto": "176 páginas componen Infografías del nazismo en tapa blanda de Editorial Crítica. También consta en Kindle.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La segunda guerra mundial: Mito y realidad. Con una introducción crítica trata la segunda guerra mundial desde el título. Infografías del nazismo, en cambio, anuncia infografías como forma de abordar el nazismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9785010150815"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a284cea7278b77e9",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

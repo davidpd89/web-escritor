@@ -4,23 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se ajusta a lectores de narrativa contemporánea interesados en la guerra como asunto literario. Su adscripción narrativa responde a una búsqueda distinta de la de quienes desean consultar un estudio histórico o un manual sobre conflictos militares.",
+      "texto": "De las guerras sabíamos muy poco anuncia una narrativa contemporánea marcada por las guerras. Santiago Sanchís Mullor firma una novela de 292 páginas con ese desconocimiento en el título.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 292 páginas para distribuir la lectura en varias sesiones. Permite utilizar un marcapáginas, señalar pasajes y retomar el texto sin depender de un dispositivo electrónico.",
+      "texto": "292 páginas en tapa blanda forman De las guerras sabíamos muy poco, de Santiago Sanchís Mullor. Novela figura como editorial de la edición en castellano, con fecha del 1 de diciembre de 2026. No se recoge Kindle ni audiolibro, así que esa narrativa contemporánea se lee en el impreso.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las deudas del chamán, de Boris Gorjón, comparte un título de carga heredada con De las guerras sabíamos muy poco. Gorjón nombra a un chamán y sus deudas; Santiago Sanchís Mullor nombra las guerras y lo poco que se sabía de ellas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789709614619"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6c68e2c851271990",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

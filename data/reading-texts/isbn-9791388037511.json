@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere cocinar en casa sin preparaciones complicadas, con las propuestas de Arturo Carrasco. Quien busque repostería elaborada o técnica profesional encontrará aquí otro tipo de cocina, más cercana al tiempo libre.",
+      "texto": "Arturo Carrasco plantea Cocinar sin cocinar como libro de cocina de 204 páginas. La paradoja del título marca su propuesta: cocinar sin cocinar, no un recetario general sin ese límite.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, un formato práctico para tener sus 204 páginas a mano en la cocina. Al ser la única opción disponible, la elección se reduce a ese ejemplar físico de Cocinar sin cocinar.",
+      "texto": "Cocinar sin cocinar, de Arturo Carrasco, sale con Samarcanda en tapa blanda y 204 páginas en castellano. No hay Kindle ni audiolibro entre los formatos disponibles para este libro de cocina de 204 páginas. Quien lo consulte debe hacerlo en ese único volumen impreso de Samarcanda.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Libro de cocina Delicias Chisporroteantes, de Albert Molina, anuncia delicias chisporroteantes, frente al sin cocinar de Arturo Carrasco. 5 ingredientes, 15 minutos: Recetas con un máximo de 5 ingredientes y en 15 minutos pone el límite en ingredientes y tiempo; Cocinar sin cocinar lo pone en no cocinar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781835007464",
+        "isbn-9791388145087"
       ]
     }
   ],

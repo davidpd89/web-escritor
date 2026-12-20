@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un mundo feliz: Ediciones icónicas encaja con lectores interesados en los clásicos de ciencia ficción y en recuperar obras de Aldous Huxley. Su edición de 264 páginas responde a quienes buscan una novela de extensión moderada, frente a quienes prefieren lecturas contemporáneas ajenas a la ciencia ficción.",
+      "texto": "Aldous Huxley firma Un mundo feliz: Ediciones icónicas, clasificado en clásicos, narrativa contemporánea y ciencia ficción por Penguin Clásicos. Sus 264 páginas forman una novela única dentro de Ediciones icónicas, sin numeración de serie en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 264 páginas tiene formato de bolsillo, pensado para facilitar su transporte. Resulta práctica para leer durante desplazamientos y ocupa menos espacio que una edición de gran tamaño.",
+      "texto": "264 páginas en libro de bolsillo forman Un mundo feliz: Ediciones icónicas, de Aldous Huxley, en Penguin Clásicos. La edición en castellano del 12 de marzo de 2026 se limita a tapa blanda entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1984: Ediciones icónicas, de George Orwell, comparte colección con Un mundo feliz: Ediciones icónicas. También Fahrenheit 451: ediciones icónicas, de Ray Bradbury, permite contrastar tres distopías clásicas con autores distintos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491056836",
+        "isbn-9788491058151"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2b8a836528d98da8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

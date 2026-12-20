@@ -1,31 +1,46 @@
 {
   "id": "isbn-9788412901337",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Japón y la crónica de viaje definen Crónica japonesa: 1 (Meridianos), de Nicolas Bouvier. Quien busque una guía práctica de direcciones o una novela ambientada allí encontrará un registro viajero distinto.",
+      "texto": "Japón es el territorio central de Crónica japonesa: 1 (Meridianos), de Nicolas Bouvier. Su clasificación como literatura de viajes y el término crónica del título apuntan a una aproximación narrativa al país. El título lo identifica con el número 1 de Meridianos, una colección vinculada a los viajes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nicolas Bouvier firma Crónica japonesa: 1 (Meridianos) en tapa blanda de La Línea del Horizonte Ediciones, con 240 páginas. Se lleva en mochila para leer la crónica de viajes por etapas y anotar lugares al margen, un uso físico que sustituye a llevarlo en el móvil.",
+      "texto": "Crónica japonesa: 1 (Meridianos) se publica en tapa blanda y tiene 240 páginas. La Línea del Horizonte Ediciones firma esta edición en castellano de la obra de Nicolas Bouvier. El volumen lleva el ISBN 9788412901337.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Japón inexplorado: 2 (Meridianos), de Isabella Bird, comparte con Crónica japonesa: 1 (Meridianos) el escenario japonés y la pertenencia a Meridianos. La diferencia está en la perspectiva anunciada: Isabella Bird pone el acento en el Japón inexplorado, mientras que Nicolas Bouvier presenta una crónica japonesa. Los títulos los identifican con los números 2 y 1, respectivamente, dentro de la misma colección.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399142532"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15f800c5a9148bc4",
-  "origen": "meta-web"
+  "fuente_hash": "c0b7fb733233d39c",
+  "origen": "copilot-web"
 }

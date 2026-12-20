@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes busquen biografías y memorias o humor centrados en la figura de Roberto Alifano con El humor de Borges: 103 (Los Cuatro Vientos) tienen aquí una lectura contenida de 236 páginas. No encaja con quien espere ficción extensa ni tratados técnicos ajenos al retrato literario. Su publicación figura el 2026-09-21 en castellano.",
+      "texto": "El humor de Borges es el asunto de El humor de Borges: 103 (Los Cuatro Vientos), de Roberto Alifano. La obra se orienta a lectores adultos interesados en la dimensión humorística de una figura literaria, desde un enfoque vinculado a las biografías, las memorias y el ensayo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato disponible para El humor de Borges: 103 (Los Cuatro Vientos), con 236 páginas en castellano. Resulta manejable para leer en casa o en trayectos cortos y se presta a subrayar anotaciones sin el peso de una edición de gran formato.",
+      "texto": "El humor de Borges: 103 (Los Cuatro Vientos) se presenta en tapa blanda, con 236 páginas en castellano. Editorial Renacimiento publica esta edición de Roberto Alifano, identificada con el ISBN 9791388381294 y perteneciente a Los Cuatro Vientos.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No me da la vida: Crónica de un arquitecto en prácticas, de Danicollaterale, comparte con El humor de Borges: 103 (Los Cuatro Vientos) el interés por relacionar el humor con experiencias personales o profesionales. La primera adopta la forma de crónica sobre un arquitecto en prácticas; Roberto Alifano centra su obra en el humor de Borges desde una perspectiva biográfica y ensayística.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419981059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ee0461deb5142b08",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

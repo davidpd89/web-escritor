@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de historia interesados en el transporte marítimo balear, del motovelero al superferry según anuncia el título. Quien busque ficción encontrará un recorrido histórico de 294 páginas.",
+      "texto": "Los interesados en la historia marítima balear encontrarán un estudio centrado en la evolución de sus embarcaciones modernas. El arco histórico comprende el paso del motovelero al superferry, dos tipos de buques que delimitan el recorrido temático del libro.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Transporte Marítimo Balear Moderno: Del Motovelero al Superferry, de Antonio Amatller Tudurí, se vende en tapa blanda en la edición de Bubok Publishing en castellano. Sus 294 páginas se consultan mejor en papel, volviendo atrás para seguir la evolución del motovelero al superferry. No consta edición digital para llevar esa consulta en el móvil ni tapa dura para un uso más intensivo.",
+      "texto": "El estudio histórico de Antonio Amatller Tudurí comprende 294 páginas en un volumen de tapa blanda. Su extensión corresponde al recorrido por la navegación marítima balear moderna, desde el motovelero hasta el superferry. Bubok Publishing publicó esta edición en castellano el 16 de octubre de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
+        "categorias",
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "124 zarzuelas montañesas en la cueva del olvido: Escritas entre 1853 y 1958 comparte con el trabajo de Antonio Amatller Tudurí el interés por una parcela histórica delimitada geográfica y temáticamente. El primero estudia el repertorio de zarzuelas montañesas durante un periodo concreto, mientras que el segundo centra su atención en la navegación comercial balear.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399183030"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5108109e1caa3d05",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

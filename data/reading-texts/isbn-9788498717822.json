@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oriana, una jirafa, da título a este libro infantil de Sabela Gil Gil en la colección O. Quien busque juegos de princesas o actividades para rellenar encontrará una propuesta narrativa distinta.",
+      "texto": "Oriana, la jirafa del título, protagoniza el libro infantil de Sabela Gil Gil en la colección O. OQO Editora lo publica con 36 páginas, una extensión breve para ese álbum de protagonista animal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La jirafa Oriana (colección O), de Sabela Gil Gil, se queda en 36 páginas en tapa dura de OQO Editora. Es un tamaño cómodo para lectura compartida breve, con pausas para mirar y comentar sin que la sesión se alargue. La tapa dura ayuda si va a estar al alcance infantil y se va a sacar de la estantería a menudo.",
+      "texto": "OQO Editora publica La jirafa Oriana (colección O), de Sabela Gil Gil, en tapa dura con 36 páginas. La edición en castellano es del 1 de marzo de 2026 y no suma tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aletas y burbujas (Prelectores), de Mercè Galí, se presenta para prelectores y anuncia aletas y burbujas. La jirafa Oriana (colección O) se diferencia por centrarse en una jirafa con nombre propio, Oriana.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413434254"
       ]
     }
   ],

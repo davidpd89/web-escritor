@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que se acercan a Jorge Luis Borges desde la colección Cuando los Grandes Eran Pequeños / When The Greatest Were Little. Tiene 40 páginas, así que no encaja con quien busca una biografía extensa ni una obra escrita por Jorge Luis Borges.",
+      "texto": "Jorge Luis Borges aparece aquí desde la infancia, dentro de Cuando los Grandes Eran Pequeños / When The Greatest Were Little. Georgina Lázaro firma un álbum breve de 40 páginas pensado para primeros lectores que se acercan a una figura literaria.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,20 +14,21 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y suma 40 páginas. Es un ejemplar breve para leer de una sentada o por partes con un lector infantil, sin el peso de un volumen de consulta.",
+      "texto": "Jorge Luis Borges ocupa 40 páginas en la única presentación disponible, encuadernada en rústica. No hay versión en Kindle ni en audiolibro para este título de Georgina Lázaro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Federico Garcia Lorca (Cuando los Grandes Eran Pequeños / When The Greatest Were Little) y con Gabriel García Márquez (Cuando los Grandes Eran Pequeños / When The Greatest Were Little), ambos de Georgina Lázaro. Comparten colección y autoría; cambia la figura que da título a cada libro.",
+      "texto": "Federico Garcia Lorca (Cuando los Grandes Eran Pequeños / When The Greatest Were Little) comparte serie y autora, Georgina Lázaro, pero cambia al protagonista. Gabriel García Márquez (Cuando los Grandes Eran Pequeños / When The Greatest Were Little) mantiene ese mismo planteamiento infantil centrado en la niñez de otro escritor.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9786073946889",
@@ -37,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2927966db1af53b0",
+  "fuente_hash": "0dea3334bffaa4ef",
   "origen": "meta-web"
 }

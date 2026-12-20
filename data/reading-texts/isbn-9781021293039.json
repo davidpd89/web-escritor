@@ -4,21 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en novelas vinculadas a la economía política, como anuncia el título de Harriet Martineau. No encaja con quien busca una historia sin ese componente económico y político.",
+      "texto": "Economía política es el asunto de Novelas De Miss Harriet Martineau Sobre Economía Política; Volume 1. Quien quiere leer novelas de Harriet Martineau sobre ese tema tiene aquí el Volume 1.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 362 páginas que reúnen las novelas sobre economía política de Harriet Martineau en un único volumen. Ese tamaño pide lectura en sillón o mesa más que llevarlo a diario en un bolso pequeño. A cambio, en papel es fácil retroceder unas páginas cuando un argumento económico se retoma más adelante.",
+      "texto": "362 páginas reúne el Volume 1 en tapa blanda de Legare Street Press. Figura solo en ese formato.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "titulo",
-        "autores"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La hija de la española (Narrativa) anuncia una hija y una española, sin economía política en el título. Novelas De Miss Harriet Martineau Sobre Economía Política; Volume 1 declara en cambio ese tema económico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788426406941"
       ]
     }
   ],

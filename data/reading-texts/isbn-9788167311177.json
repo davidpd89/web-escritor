@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Uncle Tom’s Cabin or Life among the Lowly Spanish Versión(Edition1) de Harriet Beecher Stowe encaja con quien busca clásicos en castellano dentro de narrativa contemporánea. Quien prefiera lecturas breves actuales no encajará con sus 522 páginas de novela decimonónica.",
+      "texto": "Uncle Tom’s Cabin or Life among the Lowly Spanish Versión(Edition1), de Harriet Beecher Stowe, pertenece a la narrativa clásica publicada en español. El título conserva la denominación original de la obra y añade la referencia a una versión española. Su clasificación entre los clásicos orienta la lectura hacia una obra literaria de esa tradición.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Uncle Tom’s Cabin or Life among the Lowly Spanish Versión(Edition1) está disponible en Tapa blanda y, con 522 páginas, ofrece un bloque manejable para lectura prolongada y anotaciones. Ese soporte facilita llevarlo en mochila y retomarlo sin depender de cargadores.",
+      "texto": "Uncle Tom’s Cabin or Life among the Lowly Spanish Versión(Edition1) reúne 522 páginas en tapa blanda. Bookwise India publica esta edición en castellano, identificada con el ISBN 9788167311177. El volumen de Harriet Beecher Stowe aparece bajo la denominación Edition1.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rebelión en la granja - Animal Farm: Texto paralelo bilingüe - Bilingual edition: Inglés - Español / English - Spanish: 16 (Ediciones Bilingües), de George Orwell, comparte con Uncle Tom’s Cabin or Life among the Lowly Spanish Versión(Edition1) su pertenencia a la narrativa clásica y su relación editorial con distintas lenguas. La diferencia está en la presentación: Rebelión en la granja anuncia un texto paralelo bilingüe, mientras que la obra de Harriet Beecher Stowe se identifica como versión española.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781836471745"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "463906376880684b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

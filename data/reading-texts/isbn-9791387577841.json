@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jose María Rodríguez Nuñez firma una narrativa contemporánea de 198 páginas titulada Peonías e hibiscos. Quien busque género fantástico o una novela muy extensa encontrará una propuesta breve y actual en su planteamiento editorial.",
+      "texto": "Peonías e hibiscos, de Jose María Rodríguez Nuñez, se incluye en narrativa contemporánea según Ediciones del Genal. Quien busca relatos con flores en el título tiene aquí 198 páginas de Jose María Rodríguez Nuñez.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Peonías e hibiscos, de Jose María Rodríguez Nuñez, consta solo en tapa blanda con 198 páginas de narrativa contemporánea. Esa extensión contenida se transporta sin el peso de una novela larga y se presta a leerla en pocas sesiones, aunque no consta opción digital para llevarla en el móvil.",
+      "texto": "198 páginas en tapa blanda componen Peonías e hibiscos, de Jose María Rodríguez Nuñez, fechado el 2026-05-13 en Ediciones del Genal. El libro de relatos en castellano no suma Kindle ni tapa dura a esa encuadernación flexible.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología del microrrelato hispánico del siglo XXI en cuatro lenguas: 7 (Fractales), de Xaquín Núñez Sabarís, reúne microrrelato hispánico en cuatro lenguas. Peonías e hibiscos es obra de Jose María Rodríguez Nuñez en Ediciones del Genal, no una antología en cuatro lenguas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413204307"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60f8be71b7d09afe",
+  "fuente_hash": "ee6543aa4bbbf364",
   "origen": "meta-web"
 }

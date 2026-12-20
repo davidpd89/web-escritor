@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que quieren una historia dibujada de Richard Sala con humor negro y divertimentos diabólicos, en 128 páginas. Su sitio está en el cómic y el humor visual, así que no encaja con quien busca novela solo de texto o un manual práctico.",
+      "texto": "Richard Sala reúne en Los espantajos: Y otros diabólicos divertimentos un cómic clasificado también en humor. Sus 128 páginas indican una recopilación con varias piezas, como anuncia el subtítulo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, que es la edición de Es Pop Ediciones con 128 páginas. Ese cartoné protege mejor el dibujo y la doble página y queda bien como regalo y en estantería, frente a una lectura solo en pantalla.",
+      "texto": "Richard Sala publica Los espantajos: Y otros diabólicos divertimentos en tapa dura de Es Pop Ediciones, en castellano. Son 128 páginas con fecha 2026-10-21, sin tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
+        "autores",
+        "titulo",
         "formatos_disponibles",
-        "formato_edicion",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómic Moztruos 1: Un amigo muy espacial comparte el terreno del cómic, pero su título anuncia un amigo espacial y un número inicial. Los espantajos: Y otros diabólicos divertimentos, de Richard Sala, agrupa en cambio espantajos y otros divertimentos diabólicos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410558618"
       ]
     }
   ],

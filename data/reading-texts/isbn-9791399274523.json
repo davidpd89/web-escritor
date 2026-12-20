@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una lectura breve de ficción en español con un enfoque de misterio o fantasía, más que con quienes exigen una novela extensa o un tramo de edad infantil acotado. El volumen reúne 192 páginas publicadas por Shiro Libros en noviembre de 2026. Quien prefiera sagas largas o tramas con un desarrollo extenso puede notar su extensión contenida.",
+      "texto": "La combinación de fantasía y misterio define el tipo de lectura al que se vincula Bestias extrañas, de Yan Ge. Su clasificación temática reúne elementos fantásticos y de intriga, por lo que se sitúa entre las obras narrativas para adultos interesados en esa combinación de géneros.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura disponible en tapa blanda, con 192 páginas editadas por Shiro Libros. Es una opción ligera y manejable para llevar en mochila o leer en trayectos cortos. No contempla edición en tapa dura ni lectura en Kindle o audiolibro dentro de este catálogo.",
+      "texto": "Bestias extrañas tiene 192 páginas y se presenta en tapa blanda. Shiro Libros publica esta edición de Yan Ge en castellano, con fecha del 11 de noviembre de 2026 y el ISBN 9791399274523.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El detective que tenía mariposas en el estómago (Midian), de Alfredo Álamo Marzo, permite comparar el componente de misterio con el de Bestias extrañas, de Yan Ge. El primer título sitúa la figura de un detective en el centro de su planteamiento, mientras Bestias extrañas combina la fantasía con el misterio y utiliza las bestias como referencia central de su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788494756542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4da705e8664425d5",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

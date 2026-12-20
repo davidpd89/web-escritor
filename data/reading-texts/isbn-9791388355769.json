@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector juvenil que sigue Cómic y novela gráfica con Ciencia ficción y Humor. The Amazing Digital Circus 01, de Sakura, tiene 200 páginas, así que no encaja con quien busca novela sin imágenes o ensayo largo.",
+      "texto": "El título lo identifica como el n.º 01, por lo que constituye un punto de entrada a The Amazing Digital Circus 01. Su público es juvenil, especialmente lectores de narrativa gráfica interesados en la combinación de ciencia ficción y humor.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "The Amazing Digital Circus 01, de Sakura, solo está en Tapa blanda. Con 200 páginas y edición de Editorial Ivrea en castellano, es un tomo de cómic manejable para coleccionar, transportar y releer viñetas.",
+      "texto": "Editorial Ivrea reúne las 200 páginas de este volumen de Sakura en una publicación en tapa blanda. Aunque conserva el título inglés The Amazing Digital Circus 01, el contenido de esta edición está en castellano.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "numero_paginas",
         "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
+        "titulo",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "The amazing digital circus vol.02 comparte el universo virtual de The Amazing Digital Circus 01 y presenta a una persona atrapada en el avatar de Pomni. Ambos títulos pertenecen al mismo universo narrativo, pero su numeración distingue los respectivos volúmenes dentro del circo digital.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388487927"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7a92fcb39b26ba5e",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

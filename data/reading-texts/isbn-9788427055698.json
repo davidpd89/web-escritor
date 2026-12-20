@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que siguen a Míriam Bonastre Tur y buscan fantasía de aventuras en viñetas, con Marionetta (Tomo 1): Por la autora de Hooky (MatchStories) de 336 páginas. No encaja con quien quiere novela sin imágenes o texto ensayístico, porque es cómic y novela gráfica en tapa blanda pensado para lectura visual.",
+      "texto": "Hooky sirve de referencia en Marionetta (Tomo 1): Por la autora de Hooky (MatchStories), de Míriam Bonastre Tur. Es el Tomo 1 y se sitúa en fantasía juvenil dentro del cómic y la novela gráfica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 336 páginas que piden lectura visual tranquila y conservación de páginas a color. Ese formato de Ediciones Martínez Roca funciona bien para colección y préstamo entre lectores de la saga.",
+      "texto": "336 páginas en tapa blanda forman Marionetta (Tomo 1): Por la autora de Hooky (MatchStories). Ediciones Martínez Roca no añade Kindle ni tapa dura entre los formatos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Angel Sanctuary núm. 02 de 10: 2 llega a una entrega intermedia de Kaori Yuki, mientras Marionetta (Tomo 1): Por la autora de Hooky (MatchStories) empieza en el Tomo 1. Míriam Bonastre Tur se presenta además por Hooky, un dato que no aparece en aquel título afín.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387885687"
       ]
     }
   ],

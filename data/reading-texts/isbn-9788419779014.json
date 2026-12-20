@@ -1,40 +1,51 @@
 {
   "id": "isbn-9788419779014",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Biblia de estudio Matthew Henry Legado cristiano, Leathersoft, Interior a dos colores, (Sin índice) Comfort Print de José María de Rus Martínez para trabajo personal en religión y espiritualidad. No encaja con quien necesita índice integrado o lectura de ficción.",
+      "texto": "Quienes prefieren una edición Leathersoft sin índice de Biblia de estudio Matthew Henry Legado cristiano, Leathersoft, Interior a dos colores, (Sin índice) Comfort Print se apoyan en esta variante. José María de Rus Martínez firma el volumen publicado por Clie.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El recorrido por textos bíblicos con interior a dos colores y Comfort Print sostiene Biblia de estudio Matthew Henry Legado cristiano, Leathersoft, Interior a dos colores, (Sin índice) Comfort Print. La ausencia de índice en el título obliga a localizar las secciones por el propio cuerpo de 2240 páginas.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda, con 2240 páginas en un bloque único pensado para mesa de estudio. Biblia de estudio Matthew Henry Legado cristiano, Leathersoft, Interior a dos colores, (Sin índice) Comfort Print prioriza la continuidad del texto sin índice.",
+      "texto": "Tapa blanda con 2240 páginas es la única ficha disponible para esta edición Leathersoft de Clie, sin alternativa en Kindle ni audiolibro. El detalle de «(Sin índice)» en el título distingue su consulta frente a otras variantes de la misma serie.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Biblia de estudio Matthew Henry Legado cristiano, Leathersoft, Interior a dos colores (con Índice) Comfort Print, de José María de Rus Martínez, coincide en autor y acabado Leathersoft y se distingue por incluir o no índice. Respecto a Biblia de estudio Matthew Henry Legado cristiano, Tapa dura, Interior a dos colores, con Índice, Comfort Print, de José María de Rus Martínez, comparte proyecto editorial pero varía en tipo de encuadernación.",
+      "texto": "Frente a Biblia de estudio Matthew Henry Legado cristiano, Tapa dura, Interior a dos colores, con Índice, Comfort Print, de José María de Rus Martínez, esta versión prescinde de índice en el encabezamiento y usa acabado Leathersoft. Con Biblia Católica Biblia de Jerusalén Latinoamericana símil piel rosada / Spanish Catholic Jerusalem Bible, Pink Leathersoft, de Biblia de Jerusalén, coincide en el guiño a la piel sintética, pero mantiene el enfoque de estudio de Clie.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788419779021",
-        "isbn-9788419779120"
+        "isbn-9788419779120",
+        "isbn-9798890989536"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1263da9ff0f4b4f",
-  "origen": "meta-web"
+  "fuente_hash": "2c4110332d911e01",
+  "origen": "gemini-web"
 }

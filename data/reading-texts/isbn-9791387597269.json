@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en relatos de vida situados en 1900 y en la mirada de Pauline de Pange. No encaja con quien busque una novela de ficción contemporánea ni una lectura infantil, por su planteamiento memorialístico y sus 208 páginas.",
+      "texto": "Pauline de Pange escribe Así viví 1900 (El Pasaje de los Panoramas) en primera persona, con 208 páginas de biografías y memorias. El año 1900 ordena el relato de vida y El Pasaje de los Panoramas lo sitúa en esa colección de Errata naturae. Quien busque memoria personal fechada en 1900 tiene aquí ese marco concreto.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, en la edición de Errata naturae. Con 208 páginas resulta manejable para leer en casa o llevar en el bolso, aunque esa cubierta exige más cuidado si se presta o se guarda entre otros libros.",
+      "texto": "Así viví 1900 (El Pasaje de los Panoramas), de Pauline de Pange, sale con Errata naturae en tapa blanda. Tiene 208 páginas en castellano, fechadas el 13 de abril de 2026, sin Kindle. El impreso es la única opción recogida para estas memorias.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo el puente Mirabeau (El Pasaje de los Panoramas), de Madeleine Bourdouxhe, comparte colección y cambia el año 1900 por el puente Mirabeau. Ahora y en la hora (Hispánica), de Héctor Abad Faciolince, desplaza el tiempo hacia el ahora del título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387597283",
+        "isbn-9788410496316"
       ]
     }
   ],

@@ -1,41 +1,44 @@
 {
   "id": "isbn-9798897690213",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Soñando con la Navidad: Un Devocional de Adviento, de Eddie Estep, encaja con lectores que quieren seguir el Adviento con una lectura devocional en castellano. Sus 114 páginas permiten una lectura breve y continuada; no encaja con quien busque una novela navideña o un libro de actividades para niños.",
+      "texto": "Soñando con la Navidad: Un Devocional de Adviento, de Eddie Estep, está concebido para la lectura devocional durante el Adviento. Su contenido se vincula a la preparación espiritual de la Navidad, con un planteamiento religioso centrado en ese periodo del calendario cristiano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 114 páginas resultan cómodas para la lectura diaria durante el Adviento y para regalar. En Kindle se lleva entero en el móvil y permite seguir el devocional fuera de casa.",
+      "texto": "Soñando con la Navidad: Un Devocional de Adviento puede elegirse en tapa blanda o Kindle. Foundry Publishing ofrece la edición impresa de Eddie Estep con 114 páginas en castellano, mientras que Kindle constituye la alternativa digital para leer este devocional navideño, publicado en julio de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, de Clara Duarte, comparte con Soñando con la Navidad: Un Devocional de Adviento el carácter devocional cristiano en español. La diferencia está en el tiempo litúrgico: el libro de Clara Duarte propone 40 días de silencio, mientras el de Eddie Estep se centra en el Adviento y la Navidad.",
+      "texto": "Esperanza de Todos: Un Devocional de Adviento, de David Gilmour, comparte con Soñando con la Navidad: Un Devocional de Adviento el formato devocional y su vinculación con el Adviento. La diferencia está en el tema destacado por cada título: David Gilmour pone el acento en la esperanza colectiva, mientras que Eddie Estep relaciona el Adviento con la expectativa de la Navidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798190512571"
+        "isbn-9781563449970"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f22dfb6b4f61630",
-  "origen": "meta-web"
+  "fuente_hash": "fc89efd7d5fce30a",
+  "origen": "copilot-web"
 }

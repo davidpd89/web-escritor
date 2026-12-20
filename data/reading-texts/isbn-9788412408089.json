@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Finales IN esperados: 1, de Christian G. Huete, encaja con quien busca narrativa contemporánea en castellano en una lectura de extensión media. Quien busque un ensayo o un libro de historia encontrará aquí ficción, aunque la editorial lo relacione también con historia.",
+      "texto": "Finales IN esperados: 1 (LC Ediciones - Lectura Masiva) pertenece a la narrativa contemporánea de Christian G. Huete, con una vinculación adicional a la historia en su clasificación editorial. El título lo identifica como el n.º 1 de LC Ediciones - Lectura Masiva y plantea los finales inesperados como referencia de la obra.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Finales IN esperados: 1, de Christian G. Huete, solo está disponible en tapa blanda, en una edición de 236 páginas en castellano. Esa extensión lo hace cómodo para leer en casa o llevarlo en la bolsa sin que ocupe como un libro largo. Al no haber edición digital en los formatos disponibles, quien quiera leerlo lo hará en papel.",
+      "texto": "Las 236 páginas de Finales IN esperados: 1 (LC Ediciones - Lectura Masiva) están encuadernadas en tapa blanda. Editorial Amarante publicó esta edición en castellano el 2021-08-01, con ISBN 9788412408089. El volumen mantiene en su título la referencia a LC Ediciones - Lectura Masiva.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A veinte años, Luz: 582 (Nuevos Tiempos) comparte con Finales IN esperados: 1 (LC Ediciones - Lectura Masiva) su pertenencia a la narrativa contemporánea vinculada también a asuntos históricos. El título de Elsa Osorio introduce una distancia temporal y a Luz, mientras que el de Christian G. Huete destaca los finales inesperados y su pertenencia a LC Ediciones - Lectura Masiva.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388032738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6fb2bf860bafdc51",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

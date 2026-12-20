@@ -1,31 +1,45 @@
 {
   "id": "isbn-9788410043862",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los coches del periodo 1970-2000 centran Nuevos clásicos y Youngtimers: Los coches más deseados de una generación (1970-2000), de Larry Edsall, pensado para aficionados al motor y al ocio especializado. Quien busque novela, ensayo filosófico o manuales ajenos a la automoción no encontrará su terreno. Reúne 240 páginas en castellano con fecha 2026-09-21.",
+      "texto": "Los automóviles clásicos y youngtimers del periodo 1970-2000 son el objeto de Nuevos clásicos y Youngtimers: Los coches más deseados de una generación (1970-2000). Larry Edsall presenta una obra para adultos interesados en la historia reciente del automóvil y en los modelos que marcaron las preferencias de una generación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "fecha_publicacion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el formato disponible para Nuevos clásicos y Youngtimers: Los coches más deseados de una generación (1970-2000), de modo que sus 240 páginas resisten consultas repetidas. Es la opción más sólida para regalar o dejar abierta sobre una mesa de consulta.",
+      "texto": "Nuevos clásicos y Youngtimers: Los coches más deseados de una generación (1970-2000) se publica en tapa dura, con 240 páginas en castellano. Editorial Base presenta esta edición de Larry Edsall, identificada con el ISBN 9788410043862.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "BMW Motorrad. Leyenda sobre dos ruedas, de Christopher P. Baker, comparte con Nuevos clásicos y Youngtimers: Los coches más deseados de una generación (1970-2000) el interés por los vehículos y su trayectoria cultural. Christopher P. Baker se centra en las motocicletas BMW Motorrad; Larry Edsall estudia los automóviles clásicos y youngtimers asociados al periodo 1970-2000.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410043930"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2bef68e40d7b7c8",
-  "origen": "gemini-web"
+  "fuente_hash": "23028c06c139554c",
+  "origen": "copilot-web"
 }

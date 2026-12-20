@@ -1,29 +1,52 @@
 {
   "id": "isbn-9791388375019",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en neofolk, música industrial y neoclásica underground desde la mirada cultural. Trovadores del apocalipsis: Voces del neofolk, música industrial y neoclásica underground: 16 (APOLO), de Troy Southgate, Alberto Pugilato, Sebastián Fabricius, con 136 páginas, se ubica en Arte y diseño. No encaja con quien busca manual de instrumentos o historia general de la música pop.",
+      "texto": "Neofolk, música industrial y neoclásica underground centran Trovadores del apocalipsis: Voces del neofolk, música industrial y neoclásica underground: 16 (APOLO), firmado por Troy Southgate, Alberto Pugilato y Sebastián Fabricius. El enfoque se dirige a quienes siguen escenas musicales minoritarias y su cruce con el ensayo y la historia.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Voces del neofolk, música industrial y neoclásica underground articulan el recorrido de este número 16 de APOLO, con 136 páginas. Editorial Eas lo sitúa entre arte y diseño, ensayo e historia en castellano.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es Tapa blanda, con 136 páginas que se llevan fácil a conciertos, tiendas y archivo personal. Para Trovadores del apocalipsis: Voces del neofolk, música industrial y neoclásica underground: 16 (APOLO) ese soporte permite subrayar nombres y escenas. No constan en los datos formatos en tapa dura, Kindle o audiolibro para elegir.",
+      "texto": "Tapa blanda · Editorial Eas es la única edición registrada para este título de 136 páginas, publicado el 2026-10-07. El catálogo no incluye versión en tapa dura ni formato electrónico.",
+      "evidencias": [
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "All You Need Is Hate: Ruido, subversión y terrorismo cultural en la música industrial, de Daniel Sedcontra acota el estudio a la música industrial, mientras Trovadores del apocalipsis: Voces del neofolk, música industrial y neoclásica underground: 16 (APOLO) reúne tres corrientes. 1966. El año del nacimiento del rock / 1966. The Year Rock Was Born, de Alberto Blanco adopta un corte anual centrado en el rock.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073842242",
+        "isbn-9788410045538"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f592a0fab780dfe3",
-  "origen": "meta-web"
+  "fuente_hash": "ccd222c0ff4fe2ea",
+  "origen": "gemini-web"
 }

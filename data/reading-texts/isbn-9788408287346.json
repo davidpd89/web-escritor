@@ -4,19 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca biografías y memorias en una lectura de 304 páginas. Quien prefiera ficción o una obra breve encontrará aquí un planteamiento distinto, ligado al tiempo libre.",
+      "texto": "Sara Gutiérrez Alcaraz firma Campeonas (No Ficción), en Editorial Planeta, con 304 páginas. El título en femenino plural y la marca No Ficción orientan sobre sus protagonistas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor sus 304 páginas si se va a releer o regalar. El formato Kindle facilita llevarlo en el móvil y leerlo fuera de casa.",
+      "texto": "Tapa dura · Editorial Planeta es la presentación impresa de Campeonas (No Ficción), de Sara Gutiérrez Alcaraz, con 304 páginas. Salió en castellano el 2024-05-29, lleva el ISBN 9788408287346 y se adscribe a biografías y memorias y a ocio y tiempo libre. Junto a ese volumen consta Kindle, sin tapa blanda ni audiolibro registrados.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "edicion",
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Por miedo a decepcionar: Una historia de superación, fútbol y vida (No Ficción), de Robin Le Normand, comparte la marca No Ficción y el terreno deportivo del fútbol. Campeonas (No Ficción), de Sara Gutiérrez Alcaraz, se anuncia en plural femenino, no desde una sola historia de superación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408318811"
       ]
     }
   ],

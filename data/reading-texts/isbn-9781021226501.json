@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cartas Fisico-quimicas..., de Giuseppe Compagnoni, encaja con quien disfruta de la ciencia expuesta en forma de cartas y quiere seguir razonamientos físico-químicos de otra época. Sus 418 páginas dan para una lectura por entregas, carta a carta. No encaja con quien busque un manual de laboratorio ni fórmulas de aplicación inmediata.",
+      "texto": "Giuseppe Compagnoni expone la materia fisico-quimica en cartas, de modo que el avance depende de esa sucesión epistolar y no de capítulos de manual. Sus 418 páginas en castellano, publicadas por Legare Street Press, dan espacio a una serie amplia y sostenida. Responde a quien acepta leer ciencia en forma de correspondencia extensa.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato adecuado para una obra de 418 páginas que se lee por cartas. Se presta a marcar pasajes y a volver a una carta concreta sin depender de una pantalla. Quien la lea por interés histórico la tendrá como volumen de lectura prolongada.",
+      "texto": "418 páginas en tapa blanda reúnen Cartas Fisico-quimicas... de Giuseppe Compagnoni en la edición en castellano de Legare Street Press, fechada el 2023-07-18. Es el único formato disponible, así que la serie de cartas se lee completa en ese impreso.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fuerza Y Materia, Estudios Populares De Historia Y Filosofia Naturales comparte el terreno de la filosofía natural. Cartas Fisico-quimicas... se distingue por presentar lo fisico-quimico en cartas de Giuseppe Compagnoni.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021282835"
       ]
     }
   ],

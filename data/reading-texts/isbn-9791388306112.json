@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 46 páginas, El jardín de las medusas (Edición Verano), de Paola Vitale, encaja con lectores infantiles y familias que buscan divulgación científica breve; no resulta adecuado para quien espere una novela extensa o un manual técnico. La mención de edición de verano en el título acota su temporada de lectura.",
+      "texto": "Las medusas son el tema de El jardín de las medusas (Edición Verano), de Paola Vitale, una publicación de divulgación científica para público infantil. Su enfoque se centra en estos animales marinos y permite aproximarse a ellos desde una lectura relacionada con las ciencias naturales.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa dura, un acabado resistente para 46 páginas pensadas para consulta repetida o regalo infantil. No cuenta con edición en tapa blanda económica ni con formatos Kindle o audiolibro.",
+      "texto": "Nórdica Libros publica El jardín de las medusas (Edición Verano) en tapa dura, con una extensión de 46 páginas. Esta edición en castellano de Paola Vitale está identificada con el ISBN 9791388306112 y tiene fecha de publicación editorial 2026-07-13.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cefalópodos que cambian de color (Smithsonian®: Informational Text), de Dona Herweck Rice, comparte con El jardín de las medusas (Edición Verano) el interés por los animales marinos desde una perspectiva científica. La diferencia está en el objeto de estudio: Paola Vitale se centra en las medusas, mientras Dona Herweck Rice trata los cefalópodos y su capacidad para cambiar de color.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781087644516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "78caecd6ae1c2b9a",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

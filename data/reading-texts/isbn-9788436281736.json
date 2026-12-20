@@ -1,29 +1,46 @@
 {
   "id": "isbn-9788436281736",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y lectores adultos de ingeniería y arquitectura que necesiten una introducción al conocimiento de los materiales y a sus aplicaciones. No encaja con quien busque divulgación ligera ni con quien busque una novela, porque es un texto de estudio de 720 páginas firmado por José Ramón Gil Bercero, Segundo Barroso Herrero y Ana María Camacho López.",
+      "texto": "Conocer los materiales y sus aplicaciones en ingeniería y arquitectura es el objetivo de Introducción al conocimiento de los materiales y a sus aplicaciones (INGENIERÍA Y ARQUITECTURA). José Ramón Gil Bercero, Segundo Barroso Herrero y Ana María Camacho López firman un manual de formación técnica centrado en esa materia, vinculada al estudio científico de los materiales.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para un libro de consulta de 720 páginas que se abre con frecuencia. Esa edición de Uned permite llevarlo a clase o tenerlo a mano en el lugar de estudio.",
+      "texto": "Las 720 páginas de Introducción al conocimiento de los materiales y a sus aplicaciones (INGENIERÍA Y ARQUITECTURA) se presentan en tapa blanda. Uned publica esta edición en castellano, identificada con el ISBN 9788436281736 y fechada editorialmente el 2026-06-30.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Introducción a los compuestos de coordinación y organometálicos (GRADO) comparte con Introducción al conocimiento de los materiales y a sus aplicaciones (INGENIERÍA Y ARQUITECTURA) su orientación hacia el estudio científico de la materia. Antonio José López Peinado, María Elena Pérez Mayoral y María Luisa Rojas Cervantes se centran en compuestos químicos concretos, mientras que José Ramón Gil Bercero, Segundo Barroso Herrero y Ana María Camacho López abordan los materiales y sus aplicaciones técnicas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788436249651"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c95edd1870386663",
-  "origen": "meta-web"
+  "fuente_hash": "2bf9dc15545413a5",
+  "origen": "copilot-web"
 }

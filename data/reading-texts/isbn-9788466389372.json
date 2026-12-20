@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que aceptan una novela de 464 páginas de Bonnie Garmus. Quien busque una lectura breve o poesía encontrará aquí una extensión mayor.",
+      "texto": "Bonnie Garmus pone la química en el título de Lecciones de química (Best Seller | Ficción), clasificada por Penguin Bolsillo en familia y crianza, historia y narrativa contemporánea. Sus 464 páginas forman una novela única, sin indicación de serie.",
       "evidencias": [
+        "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Penguin Bolsillo concentra 464 páginas en libro de bolsillo. En Kindle, Lecciones de química (Best Seller | Ficción) evita cargar ese volumen y se lee en el móvil.",
+      "texto": "Lecciones de química (Best Seller | Ficción), de Bonnie Garmus, se ofrece en Penguin Bolsillo como libro de bolsillo y también en Kindle. El ejemplar impreso en castellano suma 464 páginas en tapa blanda y lleva fecha de publicación 2026-03-12. Entre ambas opciones cambia la encuadernación de bolsillo frente a la lectura digital de la misma novela.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ay, William (Best Seller | Ficción), de Elizabeth Strout, comparte colección con Lecciones de química (Best Seller | Ficción). Dientes blancos (Best Seller | Ficción), de Zadie Smith, ofrece otro contraste dentro de la misma línea de Penguin Bolsillo.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466364133",
+        "isbn-9788466377201"
       ]
     }
   ],

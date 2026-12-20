@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles que comienzan a familiarizarse con los libros físicos mediante la manipulación de sus páginas. Su presentación en cartón y sus 42 páginas responden a un uso diferente del que buscan quienes prefieren novelas infantiles extensas.",
+      "texto": "¡Puaj! (Infantil), escrito por Julie Massy, se dirige a lectores de Infantil y juvenil que buscan una lectura breve de 42 páginas. La ficha lo registra en castellano bajo el sello Tramuntana Editorial, con publicación fechada el 2026-10-19 y ISBN 9791387884208.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de ¡Puaj! (Infantil) está fabricada en cartón y tiene 42 páginas. Este soporte facilita el paso de las páginas durante la lectura compartida y resiste mejor la manipulación frecuente que el papel convencional.",
+      "texto": "Tapa dura es el único formato registrado para ¡Puaj! (Infantil), presentado como libro de cartón. Sus 42 páginas salen bajo Tramuntana Editorial.",
+      "evidencias": [
+        "formatos_disponibles",
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Entre las obras próximas, A dormir (Abrazalibro), de Susaeta Ediciones comparte la brevedad de la lectura inicial, aunque ¡Puaj! (Infantil) reúne 42 páginas con firma de Julie Massy. A diferencia de Agua (Todo lo que me rodea), de Cécile Roumiguière, su título se apoya en una interjección de rechazo antes que en un elemento natural.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
+        "autores",
+        "afines_catalogo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791370340629",
+        "isbn-9791399153347"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ca6e0888cbac0914",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

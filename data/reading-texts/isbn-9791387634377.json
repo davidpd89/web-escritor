@@ -1,28 +1,43 @@
 {
   "id": "isbn-9791387634377",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro se dirige a lectores con interés por la arquitectura y sus textos especializados. Su temática pertenece al ámbito artístico y arquitectónico, frente a las publicaciones centradas en decoración doméstica o bricolaje.",
+      "texto": "La casa de don giovanni, precedida de la Carta Papalina, es el objeto que Josep Quetglas estudia en la colección ARQUITECTURA. Quien lee teoría e historia de la arquitectura tiene aquí ese caso concreto.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta las 288 páginas en un volumen de cubiertas flexibles. Este formato permite incorporar anotaciones personales durante la lectura y consultar el texto junto con otras publicaciones de arquitectura.",
+      "texto": "La casa de don giovanni: Precedida de la Carta Papalina (ARQUITECTURA) ocupa 288 páginas en tapa blanda en Ediciones Asimetricas,s.l. Josep Quetglas es el autor de esa edición del 23 de noviembre de 2026, ISBN 9791387634377, sin Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ALDO ROSSI Y EL GRUPO 2C: Redes internacionales de la revista 2c Construcción (ARQUITECTURA) comparte colección y terreno arquitectónico, centrado en una revista y sus redes. Josep Quetglas se concentra en una casa, la de don giovanni, y en la Carta Papalina.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387634728"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8160f3e213165eef",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e19ead817fb215c6",
+  "origen": "meta-web"
 }

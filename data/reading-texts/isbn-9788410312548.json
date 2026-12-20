@@ -1,34 +1,35 @@
 {
   "id": "isbn-9788410312548",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales sanitarios que necesitan orientación sobre vejiga hiperactiva en formato breve. No encaja con quien busca narrativa o divulgación general, porque es un manual técnico de 50 páginas.",
+      "texto": "La atención a pacientes con vejiga hiperactiva es el asunto específico que desarrolla este manual sanitario. La atención a los pacientes con vejiga hiperactiva, firmado por Ángeles Roca Font, Alicia Martín Martínez y otros autores, se centra en una condición clínica concreta y en la atención que reciben quienes la padecen.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda grapada, con 50 páginas, es ligero para consulta en consulta o para llevar a sesiones clínicas. Al constar solo tapa blanda en formatos disponibles, no hay versión Kindle ni audiolibro para este título.",
+      "texto": "El volumen de 50 páginas de La atención a los pacientes con vejiga hiperactiva se presenta en una edición grapada de Sanidad y Ediciones SL. Está publicado en castellano y fechado el 19 de noviembre de 2026; el catálogo comercial identifica su formato como tapa blanda.",
       "evidencias": [
-        "formato_edicion",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Criterios de derivación y manejo integral del paciente con STUI, de Antonio Alcántara Montero y otros, comparte autoría y enfoque urológico de manejo y derivación, pero este volumen se centra específicamente en vejiga hiperactiva. Ambos son manuales breves para profesionales, no narrativa.",
+      "texto": "Criterios de derivación y manejo integral del paciente con STUI comparte con La atención a los pacientes con vejiga hiperactiva el enfoque asistencial sobre problemas urinarios. El primero se ocupa de la derivación y el manejo integral de pacientes con STUI, mientras el segundo delimita su asunto a la vejiga hiperactiva. Antonio Alcántara Montero figura entre los autores de ambos trabajos.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788416831852"
@@ -37,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7ee13f4b0b9914f",
-  "origen": "meta-web"
+  "fuente_hash": "ab525b0c4d0f4e4c",
+  "origen": "copilot-web"
 }

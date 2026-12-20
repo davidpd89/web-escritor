@@ -1,31 +1,56 @@
 {
   "id": "isbn-9788409909087",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano Economía y Lactancia: El coste económico de no amamantar de Juan Antonio Quesada Torres y Rocío Martín-Gil Parra, dentro de Economía y empresa. No encaja con quien espera manual de lactancia centrado solo en técnica. Son 165 páginas de lectura breve y directa.",
+      "texto": "Quienes analizan el impacto económico de las decisiones sanitarias y familiares hallan en Juan Antonio Quesada Torres y Rocío Martín-Gil Parra un estudio específico. El título delimita el foco en el coste económico de no amamantar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Economía y Lactancia: El coste económico de no amamantar examina el impacto financiero asociado a la ausencia de lactancia desde la perspectiva de Juan Antonio Quesada Torres y Rocío Martín-Gil Parra. El catálogo de Economía y empresa lo cruza con familia y crianza y ciencia, un enfoque que conecta cifras económicas con prácticas de cuidado. Quien busque un análisis cuantitativo acotado al fenómeno encontrará un tratamiento técnico antes que una guía de crianza.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hay Tapa blanda y Kindle entre los formatos disponibles de Economía y Lactancia: El coste económico de no amamantar, con 165 páginas. La tapa blanda de Juan Antonio Quesada Torres sirve para consultar y prestar; en Kindle se lleva entero en el móvil y permite búsquedas.",
+      "texto": "Juan Antonio Quesada Torres publica este título de 165 páginas en castellano con dos opciones en el catálogo: tapa blanda y Kindle. La ficha, con ISBN 9788409909087 y fecha 2026-09-17, no contempla audiolibro ni tapa dura. La tapa blanda responde a la edición impresa referenciada por el sello, mientras que Kindle ofrece la vía electrónica del mismo lanzamiento.",
+      "evidencias": [
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Análisis de la rentabilidad en los establecimientos hoteleros-ADGD08 comparte el tratamiento aplicado de variables económicas a un ámbito acotado. Se distingue de Cálculo aplicado a la empresa y los negocios por centrarse en un fenómeno sociosanitario concreto y no en herramientas generales de gestión empresarial.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388586446",
+        "isbn-9788410409767"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "669af0c4fcc009a9",
-  "origen": "meta-web"
+  "fuente_hash": "f31f1709e426ba7e",
+  "origen": "gemini-web"
 }

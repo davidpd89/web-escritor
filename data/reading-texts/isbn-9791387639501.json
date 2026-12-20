@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "bell hooks firma un ensayo de 172 páginas para lectores adultos interesados en política y actualidad. Quien busque una novela o una lectura infantil encontrará otro tipo de libro en Tipos duros (Serie General Universitaria).",
+      "texto": "Tipos duros, de bell hooks, se publica en Serie General Universitaria como ensayo vinculado a política y actualidad. Las 172 páginas de Bellaterra Edicions marcan una extensión media para ese planteamiento ensayístico.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "titulo"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "172 páginas en tapa blanda se transportan y se subrayan sin el peso de un volumen mayor. Bellaterra Edicions ofrece esta edición como único formato disponible.",
+      "texto": "bell hooks llega en tapa blanda de Bellaterra Edicions con Tipos duros (Serie General Universitaria). La edición en castellano suma 172 páginas y se ofrece en ese formato impreso.",
       "evidencias": [
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Feminismos enemigos: TERFs, policías y jefas contra la liberación (Serie General Universitaria), de Sophie Lewis, comparte colección con Tipos duros. El libro de bell hooks se diferencia porque su título concentra la atención en los tipos duros.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387639624"
       ]
     }
   ],

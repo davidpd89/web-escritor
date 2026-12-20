@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antonio Praena reúne poesía bajo el título Mística para excluidos: 14 (Vuelta de Tuerca). Quien espere un tratado religioso o una novela sobre exclusión encontrará un libro de poemas de 240 páginas.",
+      "texto": "Antonio Praena publica Mística para excluidos: 14 (Vuelta de Tuerca) en Olé Libros, clasificado como Poesía. El número de Vuelta de Tuerca y los términos mística y excluidos marcan el eje del poemario.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mística para excluidos: 14 (Vuelta de Tuerca), de Antonio Praena, alcanza 240 páginas en tapa blanda de Olé Libros. Es un poemario extenso para leer por tandas en papel, con separadores y relecturas marcadas a mano. No figura Kindle ni audiolibro, así que no se puede llevar entero en el móvil ni escuchar.",
+      "texto": "Olé Libros reúne 240 páginas en tapa blanda, con fecha 2026-01-26, para Mística para excluidos: 14 (Vuelta de Tuerca). Antonio Praena consta solo en tapa blanda entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Campos de Castilla (Letras Hispánicas), de Antonio Machado, comparte poesía en español con otro Antonio como autor. Mística para excluidos: 14 (Vuelta de Tuerca) es de Antonio Praena y nombra la mística y a los excluidos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788437608662"
       ]
     }
   ],

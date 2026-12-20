@@ -1,33 +1,36 @@
 {
   "id": "isbn-9791388200458",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien empieza la colección Obra musical eme moragues: Vol. I + ludwig van Beethoven de Eme Moragues y busca una aproximación breve a Beethoven. No encaja si se busca ficción o manual técnico extenso, porque el libro se encuadra en arte y diseño.",
+      "texto": "ludwig van Beethoven abre Obra musical eme moragues en el Vol. I de Eme Moragues, clasificado en Arte y diseño. Quien empieza la colección por el principio tiene aquí la primera entrega, publicada por El Séptimo Cielo el 2026-10-01. Su valor dentro del conjunto es posicional: marca el arranque numerado.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 66 páginas lo hacen ligero para llevar y consultar entre ensayos. Al figurar solo Tapa blanda, es el formato previsto por El Séptimo Cielo para este volumen.",
+      "texto": "66 páginas en tapa blanda edita El Séptimo Cielo para el Vol. I. La ficha solo recoge ese formato en castellano.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "titulo"
+        "titulo",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tiene continuidad con Obra musical eme moragues: Vol. II + Franz Joseph haydn y Obra musical eme moragues: Vol. III + Johann Sebastian Bach, también de Eme Moragues. Comparten serie y planteamiento por compositor, y cambian en el protagonista musical: aquí ludwig van Beethoven frente a Haydn y Bach.",
+      "texto": "Obra musical eme moragues: Vol. IX + Johann Strauss continúa la idea de un nombre por volumen. Este arranque se distingue por ser el Vol. I y por llevar a ludwig van Beethoven en el título.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388200526",
@@ -40,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b9cbd78b695b9a5",
+  "fuente_hash": "7f9a83f62ff6726e",
   "origen": "meta-web"
 }

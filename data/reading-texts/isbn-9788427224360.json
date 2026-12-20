@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue la serie Peques de Anh Do y quiere el volumen centrado en perros. Ninja Kid 8 - ¡Ninjas perrunos! (Peques) mantiene 192 páginas de aventuras y humor. No encaja con quien busca la serie de la chica lobo.",
+      "texto": "Ninja Kid 8 - ¡Ninjas perrunos! (Peques) continúa la serie infantil de Anh Do con una entrega identificada por su temática de ninjas perrunos. El título lo identifica como el n.º 8 y mantiene el marco de aventuras, humor y fantasía asociado a Ninja Kid.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura las 192 páginas aguantan relectura y mochila. En Kindle se lleva toda la saga sin ocupar sitio. Son los formatos que aparecen.",
+      "texto": "Los formatos de Ninja Kid 8 - ¡Ninjas perrunos! (Peques) son tapa dura y Kindle. Molino publicó la versión impresa en castellano, con 192 páginas y encuadernación rígida, el 23 de junio de 2022. Kindle corresponde a la opción digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ninja Kid 6 - Ninjas gigantes (Peques) comparte con Ninja Kid 8 - ¡Ninjas perrunos! (Peques) las aventuras ninja de Anh Do y una temática específica para cada entrega. El primero anuncia ninjas gigantes, mientras que el segundo introduce la referencia a los perros; los títulos los identifican como los números 6 y 8 de la serie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427223509"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "79a1df118e04333f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

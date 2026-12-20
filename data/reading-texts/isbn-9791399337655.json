@@ -4,40 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La malcasada encaja con lectores interesados en recuperar la narrativa clásica de Carmen de Burgos y abordar títulos vinculados al matrimonio. Sus 252 páginas ofrecen una extensión intermedia frente a las preferencias de quienes buscan relatos muy breves.",
+      "texto": "Almería ejerce de tribunal cotidiano en La malcasada, dirigida a lectores interesados en conflictos matrimoniales y vigilancia vecinal. Carmen de Burgos sigue el pulso de Dolores frente a su familia y al entorno de Antonio a lo largo de 252 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Separarse de Antonio convierte la vida privada de Dolores en asunto público, sostenida por diálogos y presiones cruzadas. En Almería, el entorno familiar y los amigos del marido intervienen en cada paso de la ruptura.",
+      "evidencias": [
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La malcasada se presenta en tapa blanda con 252 páginas. El ejemplar en papel permite incorporar anotaciones y separadores durante la lectura, además de conservar la obra junto a otros clásicos de la biblioteca personal.",
+      "texto": "Tapa blanda · Editorial Balduque S.l. reúne 252 páginas en castellano. Solo figura esta presentación impresa en el catálogo.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La malcasada: 2 (Las olvidadas) permite comparar otra presentación del mismo título de Carmen de Burgos. La rampa: Mujeres en busca de independencia ofrece una alternativa de la misma autora cuyo título desplaza el interés matrimonial hacia la autonomía femenina.",
+      "texto": "La rampa: Mujeres en busca de independencia, de Carmen de Burgos desplaza el conflicto a Madrid y a la economía salarial de dos amigas, con idéntico recuento de páginas. A la sombra de las muchachas en flor (En busca del tiempo perdido 2) (Literaturas), de Marcel Proust amplía la escala hacia un ciclo largo de memoria y mundanidad.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399165517",
-        "isbn-9791399337686"
+        "isbn-9791399337686",
+        "isbn-9788410299290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f296bb8a25f572e9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "889e366809b439e5",
+  "origen": "gemini-web"
 }

@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuadra con quien busca teatro en castellano y quiere leer Ahorcados, de Miguel Ávila Cabezas, incluido por la editorial en arte y diseño. No cuadra con quien espera narrativa contemporánea extensa, novela histórica o un manual técnico, porque el texto es dramático y breve.",
+      "texto": "Quienes siguen la dramaturgia de Miguel Ávila Cabezas disponen en Ahorcados de un volumen de 190 páginas editado por Alhulia S.l Artes Graficas. La doble presencia de teatro y artes gráficas en su ficha apunta a un interés tanto textual como visual en torno a la obra.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "idioma",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda entre los formatos disponibles, con 190 páginas en la edición de Alhulia S.l Artes Graficas. Para Ahorcados, de Miguel Ávila Cabezas, ese soporte facilita el ensayo, las marcas de escena y la lectura en voz alta sin depender de pantalla.",
+      "texto": "Alhulia S.l Artes Graficas publica Ahorcados en tapa blanda con 190 páginas en castellano, fechada el 2026-11-01. La catalogación reúne la edición bajo un único soporte impreso sin variantes electrónicas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
         "titulo",
+        "formato_edicion",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Teatro escogido, Ahorcados reúne una pieza de Miguel Ávila Cabezas en 190 páginas frente a una selección de textos de José Moreno Arenas. Frente a Entremeses: Edición y guía de lectura de Jacobo Sanz Hermida (Clásica), prescinde del aparato de guía clásica asociado a Miguel de Cervantes.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "formato_edicion"
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399276732",
+        "isbn-9788467028461"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c8c7d4ac8bb1996a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

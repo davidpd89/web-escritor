@@ -1,28 +1,47 @@
 {
   "id": "isbn-9788427151277",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carlo Acutis centra Meditaciones y notas (TESTIMONIOS): De los ejercicios espirituales de Carlo Acutis: 26, con 412 páginas de espiritualidad. Quien busque una biografía breve o lectura infantil tendrá un volumen mucho más denso.",
+      "texto": "Antonia Salzano Acutis y Gijovanni Emidio Palaia reúnen meditaciones y notas ligadas a Carlo Acutis. Quien busca textos procedentes de sus ejercicios espirituales tiene aquí ese material, presentado en TESTIMONIOS.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Antonia Salzano Acutis y Gijovanni Emidio Palaia firman unas meditaciones acompañadas de notas, no un relato biográfico continuo. El material se vincula a los ejercicios espirituales de Carlo Acutis y aparece como 26 en TESTIMONIOS. Esa forma de notas marca el tipo de lectura: fragmentos para detenerse, frente a un ensayo seguido.",
+      "evidencias": [
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "412 páginas piden una tapa blanda que se pueda apoyar y retomar por partes en casa. Ediciones Mensajero la ofrece como único formato disponible.",
+      "texto": "412 páginas en tapa blanda forman la edición de Ediciones Mensajero de Meditaciones y notas (TESTIMONIOS). No consta Kindle ni audiolibro para este volumen sobre Carlo Acutis. La extensión lo aleja de un cuadernillo devocional breve y lo acerca a una recopilación amplia.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Meditación cristiana?: El método contemplativo de la oración de Franz Jalics y los Ejercicios espirituales ignacianos: 497 (El Pozo de Siquén) también gira en torno a ejercicios espirituales. Aquí el centro es Carlo Acutis; allí, el método de Franz Jalics.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788429332964"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "732d8792e6142e80",
+  "fuente_hash": "ea800ad64ee814e9",
   "origen": "meta-web"
 }

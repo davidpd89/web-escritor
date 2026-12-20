@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para quien aguanta lecturas largas, El clan del oso cavernario: Edición actualizada y revisada reúne 560 páginas de novela histórica y aventuras. Quien prefiera relatos breves o ficción urbana actual pasará de largo.",
+      "texto": "El clan del oso cavernario sitúa el interés en un grupo prehistórico nombrado desde el título. Jean Marie Auel combina novela histórica y aventuras en una edición actualizada y revisada.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda de Embolsillo concentra 560 páginas en un formato económico para leer durante semanas. Quien busque escuchar en audio o leer en pantalla no dispone de esas opciones aquí.",
+      "texto": "Embolsillo presenta 560 páginas en tapa blanda, única opción entre los formatos disponibles. El clan del oso cavernario: Edición actualizada y revisada se ofrece así en ese volumen impreso de Jean Marie Auel.",
       "evidencias": [
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La tierra de las cuevas pintadas: Edición actualizada y revisada: 6 (Los Hijos de la Tierra) prolonga el universo de Jean Marie Auel hasta el volumen 6. Aquí el foco nominal es el clan, allí las cuevas pintadas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388136054"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0af4f00abc0265fb",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

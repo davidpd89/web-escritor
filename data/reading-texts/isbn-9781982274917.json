@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una lectura breve de biografías y memorias de Pedro León, en 64 páginas y en castellano, en la edición de Balboa Press. La extensión permite leer El vaquero y el leon, de Pedro León, en una sola sesión y hacerse una primera idea del autor. No encaja con quien busque un libro extenso, un estudio histórico o una novela larga.",
+      "texto": "Con 64 páginas, El vaquero y el leon de Pedro León se lee como una memoria breve. Su clasificación en biografías y memorias lo sitúa en un relato de vida, no en una novela extensa.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 64 páginas se leen de una sentada y se llevan en cualquier bolsa; en Kindle se lee entero en el móvil. La tapa blanda conviene para regalarlo, el Kindle para leerlo sin esperar.",
+      "texto": "Balboa Press reparte El vaquero y el leon entre tapa dura, tapa blanda y Kindle, así que aquí sí hay elección entre dos encuadernaciones impresas y el archivo digital. La referencia 9781982274917, fechada el 2021-09-27, describe la tapa blanda en castellano con 64 páginas de Pedro León. Esa extensión breve, dentro de biografías y memorias, es la del impreso descrito; la tapa dura y el Kindle quedan como alternativas de presentación.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "fecha_publicacion",
+        "edicion",
+        "numero_paginas",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Historias extraordinarias de la exploracion espacial (Divulgación Científica), de Pedro León, este libro se centra en el relato biográfico, no en la divulgación científica. Frente a ese título, comparte autor, pero cambia el tema y la extensión.",
+      "texto": "Historias extraordinarias de la exploracion espacial (Divulgación Científica), también de Pedro León, cambia la memoria por la exploración espacial. Vida De San Ignacio De Loyola, de Pedro De Ribadeneira, comparte el interés biográfico pero pone el foco en San Ignacio De Loyola.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9791387941161"
+        "isbn-9791387941161",
+        "isbn-9781021221711"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45dd3a88deb4d1f6",
+  "fuente_hash": "429a90bb1f6411c1",
   "origen": "meta-web"
 }

@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yo es Otro, de Frank Alejandro Cuesta, encaja con quien busca poesía en un volumen breve de 76 páginas. No encaja con quien espera una novela o un ensayo extenso, porque su extensión y su inclusión en poesía marcan otra lectura.",
+      "texto": "Frank Alejandro Cuesta plantea Yo es Otro como libro de poesía publicado el 2024-03-18. Sus 76 páginas concentran esa identidad desdoblada que anuncia el título, en un volumen poético breve y no en una antología extensa.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Yo es Otro, de Frank Alejandro Cuesta, se vende en tapa blanda en la edición de Bluebird Editions, publicada el 2024-03-18. Con 76 páginas de poesía, el ejemplar cabe en un bolso pequeño y se lee entero en una o dos sentadas, sin el peso de una antología gruesa. Es la opción en papel para quien quiere marcar poemas y volver a ellos a mano.",
+      "texto": "Bluebird Editions publica Yo es Otro en tapa blanda, sin Kindle ni audiolibro recogidos. Son 76 páginas en castellano en esa presentación del 2024-03-18, la única opción citada para este poemario.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poses, de Norge Luis Labrada, comparte brevedad titular con Yo es Otro, pero desplaza el foco desde la identidad hacia las poses. Frank Alejandro Cuesta formula un yo que es otro en 76 páginas de poesía; Norge Luis Labrada deja el centro en esa única palabra, Poses.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781951409340"
       ]
     }
   ],

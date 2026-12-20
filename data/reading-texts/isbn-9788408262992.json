@@ -4,24 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio en una novela extensa de 480 páginas de Jota Linares, con tiempo para sostener la tensión durante muchas sesiones. El título, El último verano antes de todo (Autores Españoles e Iberoamericanos), sitúa el verano como marco reconocible. No encaja con quien quiere una lectura breve, un relato cerrado en una tarde o una historia sin componente de misterio.",
+      "texto": "Jota Linares firma una novela de 480 páginas incluida en misterio. El último verano antes de todo (Autores Españoles e Iberoamericanos) pide una lectura larga, no un relato breve de intriga.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Editorial Planeta conserva mejor un volumen de 480 páginas de Jota Linares y encaja si se va a guardar, prestar o regalar sin que la cubierta se marque con el uso. En Kindle, esa misma novela de misterio se lee en el móvil o en un lector sin cargar el peso de un libro grueso en viajes o trayectos. Si la lectura será sobre todo en casa, compensa el papel; si será a ratos fuera, compensa la pantalla.",
+      "texto": "Editorial Planeta lo publica en tapa dura y también en Kindle. La edición impresa suma 480 páginas; el Kindle es la alternativa digital a ese volumen.",
       "evidencias": [
         "editorial",
-        "edicion",
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando el viento hable: Finalista Premio Planeta 2025 (Autores Españoles e Iberoamericanos), de Ángela Banzas, comparte colección con El último verano antes de todo (Autores Españoles e Iberoamericanos). Difieren en autoría y en que el libro de Jota Linares figura en misterio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408311638"
       ]
     }
   ],

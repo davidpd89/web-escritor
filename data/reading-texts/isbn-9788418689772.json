@@ -1,29 +1,52 @@
 {
   "id": "isbn-9788418689772",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la pintura y el patrimonio artístico local. Su atención a José María Fernández y Santiago Téllez Loriguillo responde a un interés por figuras concretas del ámbito antequerano, más que por el aprendizaje de técnicas pictóricas.",
+      "texto": "Quienes siguen la pintura vinculada a Antequera y el trabajo de Fundación Unicaja y Excelentísimo Ayuntamiento de Antequera tienen aquí un catálogo breve. La obra reúne referencias a José María Fernández y Santiago Téllez Loriguillo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 130 páginas en castellano, una extensión manejable para la lectura y la consulta puntual. El formato facilita su transporte y permite incorporarlo a una colección personal de publicaciones sobre arte y patrimonio local.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El foco recae en la producción pictórica antequerana bajo el sello de Servicio de Publicaciones Fundación Unicaja. El planteamiento es documental y local, centrado en los nombres y la tradición del título.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "titulo",
-        "categorias"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Servicio de Publicaciones Fundación Unicaja edita José María Fernández y Santiago Téllez Loriguillo. Pinceles antequeranos en tapa blanda con 130 páginas. No figura alternativa digital ni en tapa dura en los formatos disponibles.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Arquitectura de Madrid. Siglo XXI coincide en el enfoque territorial sobre patrimonio, pero cambia la disciplina de la pintura al urbanismo. Respecto a Cantate et Exsultate. La música y el paisaje sonoro de las cofradías sevillanas en la Edad Moderna: 92 (Historia. Monografías), deja atrás el paisaje sonoro cofrade para centrarse en pinceles locales.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788478128778",
+        "isbn-9788477985631"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7811dc4fe82f6e16",
-  "origen": "chatgpt-web"
+  "fuente_hash": "377dcba7ac698ba7",
+  "origen": "gemini-web"
 }

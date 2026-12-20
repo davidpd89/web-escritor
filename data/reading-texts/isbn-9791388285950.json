@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es una novela juvenil de narrativa contemporánea, de 216 páginas, escrita por Carmen Cortada. Encaja con quien busca ficción actual para público joven y no con quien espera un libro infantil o una novela de género como terror o ciencia ficción.",
+      "texto": "Ojalá algún día te encuentres: 79 (Cum Sideris Narrativa), de Carmen Cortada, encaja con público juvenil que sigue narrativa contemporánea de extensión contenida. El sello Olé Libros sitúa el título en el número 79 de Cum Sideris Narrativa, con 216 páginas.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en Tapa blanda, práctica para transportar sus 216 páginas y leer en trayectos. Al ser cubierta flexible, pide algo más de cuidado si se va a prestar o guardar en la mochila a diario.",
+      "texto": "Tapa blanda es el único formato disponible para Ojalá algún día te encuentres: 79 (Cum Sideris Narrativa), publicado por Olé Libros con 216 páginas. No figura edición en Kindle ni en audiolibro en los datos de esta ficha.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Donde aún late el verano: Cuando el amor deja de esconderse: 2 (Un amor de verano), de Tatiana C.R. comparte el registro juvenil de serie numerada, aunque Ojalá algún día te encuentres: 79 (Cum Sideris Narrativa) pertenece a Olé Libros y suma 216 páginas. Con Las deudas del chamán, de Boris Gorjón se aparta por no figurar como entrega numerada de colección.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409928682",
+        "isbn-9789709614619"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f7298e26eceb58ed",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

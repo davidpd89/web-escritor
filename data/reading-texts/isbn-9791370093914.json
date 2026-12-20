@@ -4,38 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a Martin Heidegger en un texto corto, ¿Qué es metafísica? (El libro de bolsillo - Filosofía), de 88 páginas. No encaja con quien busca una obra extensa del autor o un repaso general de filosofía, porque se concentra en la metafísica.",
+      "texto": "Pensado para quienes buscan el texto de la lección inaugural que Martin Heidegger pronunció en la Universidad de Friburgo en 1929. Examina el problema de la nada y su vínculo con el ser a partir de la angustia, con la traducción de Helena Cortés y Arturo Leyte.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Alianza Editorial publica este volumen en español con fecha del 2027-02-11 y código 9791370093914. Integra la conferencia inicial de 1929, su anexo posterior de 1943 y la apertura redactada en 1949.",
+      "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Somete a examen los alcances de la ciencia y de la lógica clásica ante la cuestión del ser. Recorre el giro de ese planteamiento a través de tres piezas reunidas en el tomo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, un formato que protege bien un volumen breve de 88 páginas pensado para subrayar y releer. Al no haber Kindle en esta edición, la lectura queda ligada al ejemplar en papel.",
+      "texto": "En el catálogo figura únicamente la edición de tapa dura de Alianza Editorial, con 88 páginas. El registro de esta ficha no incorpora alternativas digitales ni de audio para ¿Qué es metafísica? (El libro de bolsillo - Filosofía).",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El ser y el tiempo (Filosofía), también de Martin Heidegger, este título plantea directamente qué es la metafísica en 88 páginas. Se diferencia de Correspondencia 1922-1976, de Hans Georg Gadamer, Martin Heidegger, porque aquel reúne cartas y este es un texto filosófico de un solo autor.",
+      "texto": "Frente a El ser y el tiempo (Filosofía), de Martin Heidegger, este tomo concentra una intervención breve y dos textos complementarios sobre la nada. Con Discurso del método: Obra principal de Descartes sobre la filosofía racionalista del conocimiento. (No Ficción), de René Descartes, comparte peso fundacional en la historia del pensamiento, aunque aquí manda la lección inaugural.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425455278",
-        "isbn-9788437508351"
+        "isbn-9788437508351",
+        "isbn-9791388115882"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9be3a48216b0b478",
-  "origen": "meta-web"
+  "fuente_hash": "062bf4a274d4335b",
+  "origen": "gemini-web"
 }

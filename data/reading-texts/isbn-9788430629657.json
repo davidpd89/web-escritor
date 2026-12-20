@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan desarrollar un pensamiento autónomo y gestionar la saturación mental. Shigehiko Toyama propone dejar reposar las ideas, reconsiderar los problemas y seleccionar qué información conservar, con un planteamiento distinto al de los métodos orientados a incrementar la productividad inmediata.",
+      "texto": "Pensar con autonomía frente a la saturación informativa es el eje de El arte de organizar los pensamientos: Sabiduría pausada para un mundo acelerado. Shigehiko Toyama propone ejercicios como dejar madurar las ideas o el olvido selectivo para quienes buscan criterio propio sin depender de impulsos externos.",
       "evidencias": [
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Taurus consta de 256 páginas en tapa blanda. El formato físico permite anotar reflexiones junto a los pasajes dedicados a la autonomía intelectual, marcar las prácticas propuestas y recuperar fragmentos concretos cuando se retoma un problema después de haberlo dejado reposar.",
+      "texto": "El volumen de 256 páginas en rústica de Taurus es la única edición disponible de El arte de organizar los pensamientos: Sabiduría pausada para un mundo acelerado. Reúne en castellano un ensayo breve y pausado, fechado el 18 de febrero de 2027 en el catálogo.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Seijaku: El arte japonés de cultivar la calma en un mundo caótico (Inspiración), de Miki Fujito coincide en tratar la serenidad cotidiana, aunque Shigehiko Toyama opta por prácticas de reflexión sin apoyo ilustrado. Frente a A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio, de Frédéric Lenoir, este volumen centra el desarrollo en el criterio propio y el olvido selectivo.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788403526990",
+        "isbn-9788423440887"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1e29eb18310f47ca",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

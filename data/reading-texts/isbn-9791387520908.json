@@ -1,31 +1,46 @@
 {
   "id": "isbn-9791387520908",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Chema Lorite y Yolanda Cabrera firman Ganatiempos. El placer de pensar, el gusto de jugar, 152 páginas de ocio y aficiones centradas en pensar y jugar, no en seguir una trama. Encaja con quien quiere abrir el libro a ratos, resolver o entretenerse en mesa y cerrarlo sin perder el hilo de personajes. Quien busque novela, ensayo teórico o historia con principio y final encontrará una propuesta de tiempo libre, no de lectura continua.",
+      "texto": "Chema Lorite y Yolanda Cabrera firman Ganatiempos. El placer de pensar, el gusto de jugar, de 152 páginas. Larousse lo incluye en tiempo libre. Pensar y jugar son las dos actividades que anuncia el subtítulo.",
       "evidencias": [
         "autores",
         "titulo",
         "numero_paginas",
-        "categorias",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "152 páginas en tapa blanda de Larousse hacen de Ganatiempos. El placer de pensar, el gusto de jugar un libro de mesa: se abre, se apoya y se deja a mano para volver a un reto. El papel ayuda si se escribe, se marca o se comparte con otra persona sentada enfrente. Sin Kindle, no funciona como pasatiempo discreto en el móvil durante una espera.",
+      "texto": "152 páginas en castellano componen la única edición registrada de Larousse, en tapa blanda y con ISBN 9791387520908. Corresponde a Ganatiempos. El placer de pensar, el gusto de jugar, de Chema Lorite y Yolanda Cabrera. No constan Kindle, audiolibro ni tapa dura, con publicación editorial el 14 de mayo de 2026.",
       "evidencias": [
         "numero_paginas",
+        "idioma",
         "formatos_disponibles",
         "editorial",
+        "isbn13",
+        "titulo",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crochet inspiración Susimiu: Todo lo que me hubiera gustado saber cuando empecé a tejer, de Laura Carmona, comparte el ocio manual y creativo. Ganatiempos. El placer de pensar, el gusto de jugar se orienta en cambio a pensar y jugar.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388145025"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a6031bf3ea2264c",
+  "fuente_hash": "2fee69665424b15b",
   "origen": "meta-web"
 }

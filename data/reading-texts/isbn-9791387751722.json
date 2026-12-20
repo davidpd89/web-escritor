@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El gaviero y sus mares: Antología poética sobre el mar: 167 (Anaquel de Poesía), de Juan Ruiz de Torres, encaja con quien busca poesía en castellano centrada en el mar. Con 168 páginas de antología poética, pide lectura fragmentada y no funciona como novela con trama seguida ni como libro de otro género.",
+      "texto": "El mar es el tema que articula El gaviero y sus mares: Antología poética sobre el mar: 167 (Anaquel de Poesía), de Juan Ruiz de Torres. Su planteamiento como antología reúne la poesía en torno a un motivo concreto, identificado también mediante la figura del gaviero.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 168 páginas en edición de Cuadernos del Laberinto. Ese soporte permite anotar, transportar y prestar el ejemplar, y su tamaño de antología facilita la lectura por poemas sueltos.",
+      "texto": "Cuadernos del Laberinto presenta El gaviero y sus mares: Antología poética sobre el mar: 167 (Anaquel de Poesía) en tapa blanda, con 168 páginas. La edición está publicada en castellano y lleva fecha del 26 de octubre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A todo lo que pase y se borre y se pierda: Antología poética ilustrada por Francisco Uceda (Fuera de colección), de Julia Uceda y Francisco Uceda, comparte con El gaviero y sus mares: Antología poética sobre el mar: 167 (Anaquel de Poesía) la estructura de antología. La primera incorpora una dimensión ilustrada, mientras que Juan Ruiz de Torres organiza su propuesta alrededor del mar y la integra en Anaquel de Poesía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419132666"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6e89841220a775f6",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

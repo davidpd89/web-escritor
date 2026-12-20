@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busque narrativa contemporánea breve y quiera un volumen corto de Lola Vivas: Flow: 71 (Tierras de la Nieve Roja) tiene 128 páginas. La edición de Tres Hermanas de 2025-05-16 permite leerlo en poco tiempo frente a una novela larga. No encaja con quien prefiera más extensión o un libro de otro género.",
+      "texto": "Lola Vivas publica Flow dentro de Tierras de la Nieve Roja, donde el título lo identifica como el n.º 71. Quien lee relatos y sigue esa colección tiene aquí esa entrega de 128 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Tres Hermanas, suficiente para un volumen de 128 páginas fácil de transportar en bolso o mochila. Es lectura en papel, sin opción de pantalla en esta edición. No hay Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "128 páginas en tapa blanda forman Flow: 71 (Tierras de la Nieve Roja), de Lola Vivas, en Tres Hermanas. Salió el 2025-05-16 en castellano. El número 71 de Tierras de la Nieve Roja identifica ese tomo impreso concreto.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frances Farmer no murió en Seattle: 74 (Tierras de la Nieve Roja), de Ovidio Parades, comparte colección con Flow: 71 (Tierras de la Nieve Roja). Cambian autor y número, de Lola Vivas en el 71 a Ovidio Parades en el 74.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419243669"
       ]
     }
   ],

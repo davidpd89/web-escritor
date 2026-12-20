@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de historia interesados en 1862 y en el momento en que Lee toma el mando. Quien busque un panorama de siglos encontrará un episodio concreto tratado en 156 páginas.",
+      "texto": "El episodio de 1862 en el que Lee toma el mando constituye el asunto de Los siete días,1862: Lee toma el mando. José Antonio Lopez Fernandez centra esta obra histórica en un periodo y un cambio de mando identificados expresamente en el título. Su planteamiento corresponde al estudio de un acontecimiento histórico delimitado.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en HRM Ediciones, con 156 páginas centradas en 1862 y en que Lee toma el mando. Ese tamaño se maneja bien para leer, anotar fechas y volver a un pasaje concreto sin cargar una historia general voluminosa. Al ser papel flexible, se lleva a clase o a un grupo de lectura y se consulta hojeando, aunque la cubierta se dobla si viaja suelto.",
+      "texto": "Los siete días,1862: Lee toma el mando. tiene 156 páginas en tapa blanda. HRM Ediciones publica esta obra de José Antonio Lopez Fernandez en castellano, con el ISBN 9791388291029. La edición está fechada el 2026-10-07 y se dedica al episodio histórico identificado en su título.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "titulo"
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Palo y San Antón: Historia y entorno comparte con Los siete días,1862: Lee toma el mando. el estudio de asuntos históricos delimitados. José Antonio Barberá Fernández centra su obra en la historia y el entorno de El Palo y San Antón; José Antonio Lopez Fernandez identifica un episodio de 1862 relacionado con Lee. La comparación distingue una aproximación territorial de otra centrada en un acontecimiento y un cambio de mando.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388099410"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8fb7ecb716583b59",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

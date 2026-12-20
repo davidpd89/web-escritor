@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788491926061",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el estudio del español, especialmente en su gramática y su vocabulario. Por su naturaleza ensayística, responde mejor a intereses lingüísticos que a la búsqueda de una lectura de ficción o entretenimiento narrativo.",
+      "texto": "Gramática y léxico del español articulan En torno a la gramatica y el lexico del español, firmado por Monika Lisowska. Está pensado para quienes estudian o consultan formación lingüística sobre el castellano en un volumen de 266 páginas.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 266 páginas en castellano. Su extensión permite distribuir el estudio de la materia en varias sesiones y utilizar el ejemplar físico para incorporar anotaciones durante la lectura.",
+      "texto": "Editorial Vervuert, S.l edita En torno a la gramatica y el lexico del español en tapa blanda, con 266 páginas en castellano. Todo el contenido de esta ficha se concentra en ese único formato impreso.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Antes de la pantalla. El sustrato cultural de los marcos tecnológicos en la universidad intercultural, de Erasmo Miranda Bojórquez: Antes de la pantalla. y Caminos todavía inciertos. Por una arte/educación inclusiva, de Ana Mae Barbosa: Caminos todavía inciertos., este libro se sitúa en el entorno formativo del catálogo. Se separa de ambos por centrarse de forma expresa en la gramática y el léxico del español.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388670039",
+        "isbn-9791370474751"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b27d46ffdb67a62f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1659b4528fb539ad",
+  "origen": "gemini-web"
 }

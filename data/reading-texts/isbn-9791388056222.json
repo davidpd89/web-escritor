@@ -4,30 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la novela rural, la caza y la conexión con la naturaleza. Quien busque una trama actual de ciudad encontrará un mundo marginal marcado por la desigualdad y la pobreza.",
+      "texto": "Juan Lobón sostiene una voz en primera persona marcada por la caza, la pobreza y la conciencia de pertenecer a un mundo marginal que se extingue. Quienes busquen una novela de Luis Berenguer centrada en el habla popular y el entorno rural encontrarán aquí un retrato directo.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Es la primera novela de Luis Berenguer, publicada en 1967 e inspirada en un cazador que conoció personalmente. Retrata el habla popular y un universo en transformación a través de Juan Lobón.",
-      "evidencias": [
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Puede leerse en tapa blanda o en Kindle, con 384 páginas en la edición citada. La tapa blanda conviene para conservarla y releerla; el Kindle permite llevarla de viaje y ajustar la lectura en pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "Estrenada en 1967 y distinguida con el Premio de la Crítica, El mundo de Juan Lobón: 377 supuso el debut narrativo de Luis Berenguer y un referente de prosa ligada al campo. Su planteamiento gira en torno a un cazador tomado de la realidad y a las carencias de su medio.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Libros del Asteroide publica El mundo de Juan Lobón: 377 en tapa blanda con 384 páginas y también figura en Kindle. La edición impresa en castellano lleva fecha del 26 de octubre de 2026.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida nueva de Pedrito de Andía comparte con El mundo de Juan Lobón: 377 el peso de una voz narrativa ligada a una etapa concreta, aunque aquel se sitúa en un verano decisivo y este en el oficio de caza y desigualdad de Luis Berenguer. Frente a El baile: 178 (Narrativa), centrada en vínculos familiares y crítica social, aquí manda el paisaje rural.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467083354",
+        "isbn-9788419877918"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6e6ef7f611e5ebf1",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

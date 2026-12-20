@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan misterio y thriller en novela de extensión media y quieren una historia centrada en el diálogo con un asesino. No encaja con quien evita tramas de crimen o prefiere infantil, histórica o romántica. Conversaciones con tu asesino, de María José Fernández Gómez, consta de 210 páginas.",
+      "texto": "Conversaciones con tu asesino anuncia un cara a cara verbal con un asesino ya desde el título. María José Fernández Gómez lo escribe en clave de misterio y thriller, con 210 páginas. Bubok Publishing lo clasifica en misterio.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda dentro de los formatos disponibles, lo que facilita subrayar pistas y llevar sus 210 páginas en bolso. La edición de Bubok Publishing en castellano se presta a préstamo y relectura. Al no haber Kindle ni audiolibro listados, la lectura es en papel.",
+      "texto": "Bubok Publishing lo deja en tapa blanda de 210 páginas como único formato. Esa presentación define la edición de Conversaciones con tu asesino.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Asesino del Hilo Rojo, de Anna M. Darren, identifica al asesino por el hilo rojo. No sé quién eres, de María Gómez, plantea en cambio una identidad desconocida.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409944859",
+        "isbn-9788491295983"
       ]
     }
   ],

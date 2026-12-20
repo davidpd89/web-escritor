@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que prefieren dedicar varias sesiones a una misma obra de ficción. Sus 512 páginas se ajustan menos a quienes buscan una narración breve o una exposición documental de acontecimientos históricos.",
+      "texto": "Sendero de estrellas (Novela histórica) pertenece a la ficción ambientada en el pasado. Renato Marta firma una novela de 512 páginas cuyo título utiliza la imagen de un sendero de estrellas, dentro de una propuesta narrativa identificada expresamente como histórica.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 512 páginas de la novela en un único volumen. Su extensión favorece una lectura repartida en varias jornadas, con la posibilidad de utilizar un marcapáginas para retomar la narración.",
+      "texto": "Sendero de estrellas (Novela histórica) tiene una edición de 512 páginas con encuadernación en tapa blanda. Ediciones Maeva publica la obra de Renato Marta en castellano, con fecha del 26 de agosto de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Prueba del destino (Novela histórica) comparte con Sendero de estrellas (Novela histórica) su identificación expresa como ficción histórica. Metzenthin Melanie utiliza el destino como referencia central del título, mientras que Renato Marta recurre a la imagen de un sendero de estrellas. 1898-El padre ausente introduce una fecha y una relación familiar concretas, elementos que permiten distinguir su planteamiento del título de Sendero de estrellas (Novela histórica).",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9780107202651",
+        "isbn-9791387643850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "368ab72961f98a19",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

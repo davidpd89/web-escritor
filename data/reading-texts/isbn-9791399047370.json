@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sidoro Villa Costales firma una novela de misterio de 138 páginas, breve para el género. Quien busque un thriller extenso o una saga larga encontrará una lectura corta y cerrada en extensión.",
+      "texto": "Sidoro Villa Costales presenta La infusión: Novela (LITERATURA) como novela breve de narrativa contemporánea. Su extensión corta marca la lectura frente a novelas más largas de Impronta.",
       "evidencias": [
         "autores",
-        "numero_paginas",
-        "categorias",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sidoro Villa Costales firma La infusión: Novela (LITERATURA) en tapa blanda de Impronta, con 138 páginas en castellano. Una novela de misterio tan breve cabe en un bolso, se termina en pocas sesiones y no exige lector electrónico para avanzar en trayectos cortos. Los formatos disponibles se quedan en tapa blanda, así que quien prefiera ajustar letra y leer en pantalla no tendrá esa opción con este título.",
+      "texto": "138 páginas dejan La infusión: Novela (LITERATURA), de Sidoro Villa Costales, como una novela corta en tapa blanda de Impronta, en castellano y dentro de narrativa contemporánea. Su publicación editorial consta el 2026-02-12, con ISBN 9791399047370 para esa edición. Kindle y audiolibro no figuran, por lo que la lectura queda ligada al ejemplar impreso.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "categorias",
         "formatos_disponibles",
-        "idioma"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Angel negro (FICCIÓN), de Manuel Gago, se sitúa cerca de La infusión: Novela (LITERATURA) como ficción con etiqueta de colección en el título. Aquí la etiqueta es LITERATURA y el autor es Sidoro Villa Costales, con una novela de 138 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788417302276"
       ]
     }
   ],

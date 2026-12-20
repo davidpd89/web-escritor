@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de ensayo con inclinación por el estudio literario en torno a Manuel Álvarez Ortega, y resulta poco adecuada para quienes buscan ficción narrativa o lectura ligera. Enrique Rodrigues-Moura y Guillermo Aguirre Martínez reúnen 268 páginas en castellano bajo Fundación Devenir, Poesía y Ensayo.",
+      "texto": "La preclara sombra de Manuel Álvarez Ortega: 37 interesa a lectores que buscan un ensayo centrado en Manuel Álvarez Ortega. Enrique Rodrigues-Moura y Guillermo Aguirre Martínez firman esta obra publicada por Fundación Devenir, Poesía y Ensayo. El título identifica el volumen con el número 37.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en Tapa blanda, su extensión de 268 páginas facilita anotar pasajes y transportarla en mochila o cartera. Quienes prefieran tapa dura, versión Kindle o escucha en audiolibro no cuentan con esos formatos.",
+      "texto": "El volumen de 268 páginas de La preclara sombra de Manuel Álvarez Ortega: 37 se presenta en tapa blanda. Su ISBN es 9788418993442, correspondiente a la publicación fechada el 2026-09-04. La edición está escrita en castellano.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manuel Álvarez Ortega: Recepción y nuevas lecturas: Al otro lado de la escena: 34, de Blas Sánchez Dueñas, comparte con La preclara sombra de Manuel Álvarez Ortega: 37 su atención a Manuel Álvarez Ortega. El primero anuncia un estudio de la recepción y las nuevas lecturas de su obra, mientras que Enrique Rodrigues-Moura y Guillermo Aguirre Martínez presentan su ensayo bajo la imagen de una sombra preclara.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418993329"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cc3f2019096e883b",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

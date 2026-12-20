@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pájaros, pajaritos, pajarracos: Episodios, de Paco Martín, conecta con quienes disfrutan de las memorias cruzadas con el arte y el diseño en un volumen de 292 páginas. No es la mejor elección para quien espere una biografía cronológica exhaustiva o un tratado técnico sin componente memorialístico.",
+      "texto": "Pájaros, pajaritos, pajarracos: Episodios, de Paco Martín, se presenta como una obra de episodios vinculada a las memorias y al ámbito artístico. La sucesión de términos del título introduce distintas denominaciones de aves, mientras que su clasificación editorial relaciona el contenido con biografías, memorias, arte y diseño.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle conviven en Pájaros, pajaritos, pajarracos: Episodios, de modo que el lector puede elegir entre el ejemplar impreso de Editorial Mágica Narrativa o la lectura en pantalla. El formato físico de 292 páginas resulta más cómodo para regalar o anotar, mientras que el digital facilita llevarlo en el móvil; no figura audiolibro.",
+      "texto": "Editorial Mágica Narrativa ofrece Pájaros, pajaritos, pajarracos: Episodios en tapa blanda y Kindle. La edición impresa de Paco Martín contiene 292 páginas en castellano, mientras que Kindle constituye la alternativa digital de esta publicación.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ARTURO BALTAR: El caminante que deshoja paisajes, de Marifé Santiago Bolaños, comparte con Pájaros, pajaritos, pajarracos: Episodios el interés por la expresión artística y las referencias biográficas. La diferencia está en la presentación: Marifé Santiago Bolaños identifica a ARTURO BALTAR como figura central, mientras que Paco Martín anuncia una sucesión de episodios bajo un título construido con distintas denominaciones de aves.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788494706295"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "115e2c156d3d0160",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

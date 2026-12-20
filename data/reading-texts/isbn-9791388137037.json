@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Narrativa contemporánea de corto aliento define En mi cuarto, de Guillaume Dustan, dirigida a lectores adultos abiertos a ficciones breves y actuales. Quienes prefieran sagas extensas, manuales o divulgación no encontrarán aquí su registro.",
+      "texto": "En mi cuarto, de Guillaume Dustan, es narrativa contemporánea de 128 páginas publicada por Reservoir Books. El cuarto del título concentra el espacio anunciado, y la extensión breve separa este volumen de una novela larga de la misma clasificación.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda reúne las 128 páginas de esta edición de Reservoir Books. Su brevedad favorece leerlo de una sentada o llevarlo encima, sin disponibilidad en formato electrónico ni audiolibro.",
+      "texto": "Reservoir Books lo edita en tapa blanda, con ISBN 9791388137037 y fecha 2026-07-28. Son 128 páginas en castellano de Guillaume Dustan, sin Kindle ni audiolibro en la relación de formatos.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Outline, de Michèle Fischels, contrasta por su título en inglés con En mi cuarto, de Guillaume Dustan. En mi cuarto se presenta como narrativa contemporánea de 128 páginas en Reservoir Books.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
         "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387740207"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "17662438c418588c",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

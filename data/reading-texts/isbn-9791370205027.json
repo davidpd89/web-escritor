@@ -4,19 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por la historia de los mártires cristianos bajo el dominio omeya. No encaja con quien busque una novela histórica ambientada en esa época sin enfoque histórico.",
+      "texto": "Córdoba bajo el dominio omeya y sus mártires cristianos son el eje de Historia de los mozarabes en cordoba: Mártires cristianos bajo el dominio omeya. Rafael Sánchez Saus firma este estudio histórico publicado por Almuzara.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, un formato cómodo para leer sus 184 páginas de principio a fin. Esa edición también sirve para consultar datos concretos sin cargar con un volumen pesado.",
+      "texto": "184 páginas tiene el ejemplar de Almuzara en tapa blanda. No consta otro formato entre los disponibles para esta obra de Rafael Sánchez Saus.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Córdoba y los santos mártires (Arte y patrimonio) comparte ciudad y mártires, aunque su título añade el enfoque de arte y patrimonio. Vírgenes de Córdoba (Arte y patrimonio) mantiene Córdoba como centro y desplaza el tema hacia las Vírgenes.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370204426",
+        "isbn-9791370201357"
       ]
     }
   ],

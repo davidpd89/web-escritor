@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea interesados en Marlen Haushofer. No encaja con quien busca poesía o ensayo, porque Un puñado de vida se incluye en narrativa contemporánea y tiene 184 páginas.",
+      "texto": "Marlen Haushofer titula Un puñado de vida una novela de 184 páginas publicada por Editorial Contraseña el 2024-11-19. Quien busca una obra breve de esta autora, con una imagen de vida medida a puñados, tiene aquí esa propuesta concreta.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un puñado de vida, de Marlen Haushofer, está solo en tapa blanda, en Editorial Contraseña, con 184 páginas en castellano. Ese único formato obliga a leer en papel, pero su extensión contenida lo hace práctico para casa y transporte, y para guardarlo junto a Nosotros matamos a Stella, de la misma autora.",
+      "texto": "Un puñado de vida, de Marlen Haushofer, salió el 2024-11-19 en Editorial Contraseña con 184 páginas en tapa blanda. Es una novela breve en castellano y no consta en Kindle ni en audiolibro, por lo que solo cabe ese ejemplar impreso.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
+        "fecha_publicacion",
         "editorial",
         "numero_paginas",
-        "idioma",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nosotros matamos a Stella, de Marlen Haushofer, comparte autora y editorial en el catálogo afín, pero su título formula una confesión colectiva. Corregidora, de Gayl Jones, se titula con un solo nombre, mientras Un puñado de vida usa una imagen de cantidad sobre la vida.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412421583",
+        "isbn-9788412421576"
       ]
     }
   ],

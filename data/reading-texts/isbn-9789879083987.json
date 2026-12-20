@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien estudia Psicopatologia de Guillermo R Saba y necesita un manual en castellano de 506 páginas. No es lectura breve de autoayuda, porque la edición es de Salerno en tapa blanda y se incluye en ciencia dentro de Psicología.",
+      "texto": "Guillermo R Saba titula Psicopatologia un volumen de 506 páginas publicado por Salerno. Su extensión y el tema único del título lo diferencian de un texto breve de divulgación.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, formato que para 506 páginas permite subrayar y transportarlo a clase. Al ser una edición de Salerno en tapa blanda, es más práctico para consulta continuada que para vitrina.",
+      "texto": "506 páginas en tapa blanda componen Psicopatologia, de Guillermo R Saba, en Salerno. La edición en castellano lleva fecha 2026-10-01 y no incluye Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estructuras basales y multiplicidad del self en la salud y la psicopatología: 13 (Pensamiento Relacional), de Francesc Sainz Bermejo, acota la psicopatología al self. Psicopatologia, de Guillermo R Saba, mantiene el término general sin ese subtítulo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412991338"
       ]
     }
   ],

@@ -4,45 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dobby protagoniza este Pocket Potters infantil de J.K. Rowling, identificado en el título con el 7. Sus 32 páginas lo sitúan como una lectura breve dentro del universo de Harry Potter.",
+      "texto": "Dobby protagoniza esta entrega infantil de Pocket Potters, vinculada al universo de Harry Potter. El título la identifica con el número 7 y sus 32 páginas presentan una extensión breve dentro de la colección de J.K. Rowling.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pocket Potters - Dobby: 7 (Harry Potter), de J.K. Rowling, es un volumen infantil breve de 32 páginas publicado por Salamandra el 2026-09-03. Va en tapa dura y castellano, como único formato disponible, frente a las novelas extensas de Harry Potter.",
+      "texto": "Las 32 páginas de Pocket Potters - Dobby: 7 (Harry Potter) están encuadernadas en tapa dura. Salamandra publica esta edición en castellano con fecha editorial de 2026-09-03, manteniendo la denominación Pocket Potters y el nombre de Dobby en el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "numero_paginas",
+        "edicion",
         "editorial",
-        "fecha_publicacion",
-        "formato_edicion",
         "idioma",
+        "fecha_publicacion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pocket Potters - Hagrid: 6 (Harry Potter) comparte serie y autora, pero centra el volumen en Hagrid en lugar de Dobby. Harry Potter y el legado maldito (Harry Potter 8): Partes uno y dos amplía el foco más allá de un solo personaje.",
+      "texto": "Pocket Potters - Hagrid: 6 (Harry Potter) pertenece a la misma colección que Pocket Potters - Dobby: 7 (Harry Potter), ambas obras de J.K. Rowling. Cada título se centra en un personaje diferente: Hagrid en el volumen identificado con el número 6 y Dobby en el identificado con el 7.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788419868862",
-        "isbn-9788466393621"
+        "isbn-9788419868442",
+        "isbn-9788419868459",
+        "isbn-9788419868602",
+        "isbn-9788419868596"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5c61e4780c72b840",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

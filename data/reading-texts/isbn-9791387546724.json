@@ -1,29 +1,42 @@
 {
   "id": "isbn-9791387546724",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien enseña matemática y busca cómo plantearla de modo competencial. Encaja con lectores de Manuales y formación interesados en didáctica. No encaja con quien busca ejercicios resueltos o una introducción general a la matemática.",
+      "texto": "Enseñar matemáticas mediante un enfoque competencial es el asunto central de Estamos en problemas.: El desafío de enseñar matemática de modo competencial (Archivos de Didáctica). José Villella sitúa el interés del libro en la didáctica matemática y en el desafío de orientar su enseñanza hacia las competencias.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Con 199 páginas, es un volumen manejable para subrayar y llevar a clase. Estamos en problemas.: El desafío de enseñar matemática de modo competencial (Archivos de Didáctica) se presta al uso continuado en tapa blanda.",
+      "texto": "Miño y Dávila presenta Estamos en problemas.: El desafío de enseñar matemática de modo competencial (Archivos de Didáctica) en un volumen de 199 páginas, encuadernado en tapa blanda. La edición está escrita en castellano y tiene como fecha editorial el 29 de septiembre de 2026.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Investigaciones en Didáctica de la Matemática: Homenaje a Moisés Coriat es la comparación más directa por su atención a la enseñanza de las matemáticas. La diferencia está en el planteamiento anunciado: el libro de Luis Rico Romero y otros reúne investigaciones y un homenaje académico, mientras que Estamos en problemas.: El desafío de enseñar matemática de modo competencial (Archivos de Didáctica), de José Villella, delimita su asunto al enfoque competencial de la enseñanza.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788490454367"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "edd1cd3deec3d613",
-  "origen": "meta-web"
+  "fuente_hash": "00bd7dbb9ca93e32",
+  "origen": "copilot-web"
 }

@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el color desde una perspectiva histórica y vinculada al arte y al diseño. Sus 448 páginas corresponden a una lectura extensa de carácter ensayístico, más próxima a la historia cultural que a las necesidades de quien busca ejercicios prácticos de pintura o dibujo.",
+      "texto": "La historia del color es el centro de Las vidas Secretas Del Color, de Kassia St. Clair. La obra se orienta a lectores adultos interesados en las relaciones entre los colores, la historia y el arte, desde una perspectiva que combina el estudio histórico con el diseño.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece un volumen de 448 páginas con una encuadernación rígida, apropiada para conservarlo, regalarlo o consultarlo repetidamente. Kindle permite llevar una obra de esta extensión en un dispositivo electrónico y ajustar el tamaño del texto durante la lectura.",
+      "texto": "Las vidas Secretas Del Color puede elegirse en tapa dura o Kindle. La edición impresa de Editorial GG tiene 448 páginas en castellano; Kindle ofrece la alternativa digital para leer la obra de Kassia St. Clair.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Codex Vestigio: El tatuaje: memoria, identidad y poder a través de la historia, de Daniel Aranda, comparte con Las vidas Secretas Del Color el interés por la dimensión histórica de las expresiones visuales. El primero examina el tatuaje desde la memoria, la identidad y el poder; Kassia St. Clair toma los colores como objeto de estudio histórico y artístico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409902088"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5b3f351a4a296998",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores infantiles y a familias que buscan una lectura breve susceptible de compartirse entre generaciones. Su presentación como historia para todas las edades y sus 40 páginas la alejan de las preferencias de quienes buscan obras extensas para lectores adultos.",
+      "texto": "Teresa: Historia para todas las edades (WOOOBOOKS) propone un relato corto de Katia Campos sin acotar una franja etaria cerrada. Suma 40 páginas editadas por Babidi-bú el 2026-10-19.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 40 páginas en castellano. La encuadernación aporta resistencia para el uso familiar y las consultas repetidas, mientras que su extensión permite compartir la lectura entre adultos y niños en sesiones relativamente cortas.",
+      "texto": "Únicamente aparece en Tapa dura la edición de Babidi-bu Libros para Teresa: Historia para todas las edades (WOOOBOOKS). Son 40 páginas en castellano con fecha 2026-10-19.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
+        "titulo",
         "numero_paginas",
         "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El deseo de Dios, el pétalo invisible y otros cuentos divino (WOOOBOOKS), de José Antonio Illán Albert coincide en el sello WOOOBOOKS, mientras que Teresa: Historia para todas las edades (WOOOBOOKS) concentra su extensión en 40 páginas. Con Lumo y los colores (LA MIRADA DE DANIEL), de Francisco Puebla Campos difiere en la colección y en la autoría de Katia Campos.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388436895",
+        "isbn-9791388436758"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aebf24e6baf88b18",
-  "origen": "chatgpt-web"
+  "fuente_hash": "19fd5a36d65d8f09",
+  "origen": "gemini-web"
 }

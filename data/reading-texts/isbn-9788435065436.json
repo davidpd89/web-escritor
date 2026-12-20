@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica interesados en el material del anillo del nibelungo. No encaja con quien busque un ensayo sobre la leyenda, porque la editorial lo presenta dentro de las narrativas históricas.",
+      "texto": "El anillo del nibelungo (Narrativas Históricas), de Enrique García Revilla, pertenece a la novela histórica y toma el anillo del nibelungo como referencia central. La obra forma parte de Narrativas Históricas, una colección vinculada a la ficción de ambientación histórica. Su título introduce un elemento asociado a la tradición legendaria.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, la edición de Editora y Distribuidora Hispano Americana convierte sus 336 páginas en un volumen sólido para guardar, releer y regalar. En Kindle, ese mismo texto de Enrique García Revilla se lleva entero en el móvil y resulta más cómodo para leer fuera de casa o en viajes. Quien prefiera el papel elegirá la tapa dura; quien priorice llevarlo siempre encima encontrará en Kindle la opción práctica.",
+      "texto": "El anillo del nibelungo (Narrativas Históricas) se ofrece en tapa dura y Kindle. La edición impresa de Editora y Distribuidora Hispano Americana tiene 336 páginas en castellano y corresponde al ISBN 9788435065436. Kindle constituye la alternativa digital a esta edición de Enrique García Revilla.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amazonas: Las reinas guereras (Narrativas Históricas), de Javier Pellicer, comparte con El anillo del nibelungo (Narrativas Históricas) la colección y el interés por figuras vinculadas a tradiciones legendarias. La diferencia está en el motivo anunciado: Javier Pellicer centra su título en las amazonas y sus reinas guerreras, mientras que Enrique García Revilla destaca el anillo del nibelungo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788435065429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a028935f119caf36",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

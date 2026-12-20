@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gálata moribundo (Un pájaro de niebla), de Ekaitz Ruiz de Vergara Olmos, es poesía en 52 páginas. Encaja en ratos cortos y relecturas de poemas sueltos. Quien busque personajes, diálogos y una trama que avance capítulo a capítulo debe elegir narrativa.",
+      "texto": "Un pájaro de niebla acoge Gálata moribundo, el poemario de Ekaitz Ruiz de Vergara Olmos publicado por Ya Lo Dijo Casimiro Parker. Sus 52 páginas concentran la lectura en un título breve, fechado el 2 de marzo de 2026. La referencia al gálata moribundo marca el tono nominal del conjunto desde la cubierta.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ya Lo Dijo Casimiro Parker lo edita en tapa blanda, con solo 52 páginas. Cabe en un bolsillo amplio de abrigo o en un bolso pequeño y se presta bien como regalo breve. En papel, además, se puede abrir por cualquier poema sin depender de una pantalla.",
+      "texto": "52 páginas en castellano y cubierta blanda: así se presenta Gálata moribundo (Un pájaro de niebla) en Ya Lo Dijo Casimiro Parker. No hay Kindle ni tapa dura entre los formatos disponibles para esta edición de Ekaitz Ruiz de Vergara Olmos. Su ISBN es 9791387766269.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo que siguió sirviendo (Un pájaro de niebla), de Eduardo López Feoli, comparte colección con Gálata moribundo. La diferencia inicial está en la imagen del título: un gálata moribundo frente a algo que siguió sirviendo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387766337"
       ]
     }
   ],

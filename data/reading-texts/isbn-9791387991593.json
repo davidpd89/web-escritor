@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fidel al bate: Un legado crítico, de Rafael Hernández, encaja con lectores adultos de historia y política y actualidad que quieren un análisis extenso de un legado. Sus 362 páginas exigen varias sesiones y atención a los argumentos. Quien busque una lectura breve, una biografía ligera o ficción encontrará otro tipo de libro.",
+      "texto": "El legado político de Fidel es el centro de Fidel al bate: Un legado crítico, de Rafael Hernández. Su planteamiento interesa a lectores que buscan una aproximación crítica a una figura política desde la historia y el análisis del poder, más que un recorrido general por un periodo histórico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, con 362 páginas, en la edición de El Viejo Topo. Es un volumen grueso, más cómodo para leer en casa y subrayar que para llevar a diario en un bolso pequeño. No hay opción de Kindle entre los formatos disponibles para aligerar la lectura en pantalla.",
+      "texto": "Fidel al bate: Un legado crítico se publica en tapa blanda, con 362 páginas en castellano. El Viejo Topo edita este volumen de Rafael Hernández, dedicado al legado crítico de Fidel. La encuadernación corresponde a una edición impresa de historia y política.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adolfo Suárez: La opción más difícil (Biografías) y Fidel al bate: Un legado crítico comparten el interés por examinar figuras vinculadas al poder político. Juan Francisco Fuentes centra su obra en Adolfo Suárez, mientras que Rafael Hernández sitúa el legado de Fidel en el centro de su análisis. La comparación permite distinguir entre el enfoque biográfico del primer título y la perspectiva crítica anunciada por el segundo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788430628537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "80f612da7e8d8389",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

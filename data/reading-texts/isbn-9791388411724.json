@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Misterio y thriller que siguen un caso con inspector en El inspector Amundsen en Lillehammer de Tatiana Galofre; menos con quien no quiera investigación criminal breve. Su edición de Editorial Adarve condensa la trama en 134 páginas en castellano.",
+      "texto": "El inspector Amundsen llega a Lillehammer en el título de Tatiana Galofre, incluido por Editorial Adarve en misterio y narrativa contemporánea. Sus 134 páginas lo sitúan como novela de misterio breve, con inspector y lugar nombrados desde la portada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "editorial",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, El inspector Amundsen en Lillehammer ofrece 134 páginas fáciles de llevar y de leer de una sentada. La edición de Editorial Adarve del 2026-11-01 mantiene el volumen ligero para el uso diario.",
+      "texto": "Editorial Adarve encuaderna en tapa blanda las 134 páginas de El inspector Amundsen en Lillehammer. No aparece Kindle ni audiolibro entre los formatos disponibles para el misterio de Tatiana Galofre.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
         "editorial",
-        "fecha_publicacion"
+        "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caso: El novato: Serie del inspector Paco López comparte la figura del inspector, pero lo presenta como novato y en serie. MalaEspera (Saga Inspector Ander Crespo 3) también nombra a un inspector y se identifica con el 3, frente a Amundsen en Lillehammer.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399322002",
+        "isbn-9791387512996"
       ]
     }
   ],

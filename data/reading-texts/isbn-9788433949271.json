@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan un acercamiento breve a una figura real entre el ensayo y la biografía encuentran aquí una propuesta concisa. Con 104 páginas firmadas por Andrés Barba y publicadas por Editorial Anagrama, encaja menos con lectores que esperan un tratado extenso o una crónica novelada de gran metraje.",
+      "texto": "Edward H. Gibson es el centro de Podría comer piedras: Vida y crucifixión de Edward H. Gibson, de Andrés Barba. En 104 páginas de ensayo y filosofía, se concentra en una vida singular, no en un recorrido general por una época.",
       "evidencias": [
+        "titulo",
         "autores",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible en tapa blanda facilita llevar estas 104 páginas en mochila o bolso sin apenas peso. Resulta práctica para una lectura seguida en trayectos cortos o para anotar márgenes con comodidad.",
+      "texto": "Editorial Anagrama publica las 104 páginas en tapa blanda y en Kindle. Podría comer piedras no tiene audiolibro, así que la lectura de Andrés Barba queda en papel o pantalla.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Curso de filosofía: De Sócrates a Foucault (Argumentos), de Dardo Scavino, recorre un arco amplio de nombres. Podría comer piedras se estrecha sobre Edward H. Gibson, frente a Averroes y los grandes sabios de Cordoba (Montaigne), de Alberto Monterroso, centrado en Averroes y Cordoba.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433949370",
+        "isbn-9791387811389"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e435c64841e2b3d",
-  "origen": "gemini-web"
+  "fuente_hash": "c8450c0bfbfadbaf",
+  "origen": "meta-web"
 }

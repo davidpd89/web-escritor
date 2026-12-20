@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías y memorias y de política y actualidad que quieren crónica directa sobre Ucrania, contada por Andréi Kurkov. No es para quien busca ficción o manual académico alejado del testimonio personal.",
+      "texto": "Andréi Kurkov escribe Ucrania: Los años bajo el fuego (Crónica y Periodismo) en 248 páginas de Debate. Quien quiere seguir Ucrania desde la crónica, y no desde una novela, tiene ese marco periodístico en el propio título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ucrania: Los años bajo el fuego (Crónica y Periodismo) está disponible en Tapa blanda de Debate, con 248 páginas. Ese volumen se lleva y subraya con facilidad y ocupa poco en la estantería.",
+      "texto": "Ucrania: Los años bajo el fuego (Crónica y Periodismo), de Andréi Kurkov, sale en Debate el 2027-02-18 con 248 páginas. La crónica se recoge solo en tapa blanda y castellano, sin Kindle ni audiolibro para seguir esos años bajo el fuego.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Salirse del tablero: Crónica de una generación que creyó cambiar la política y el periodismo (y acabó rota) (No ficción), de Sergio Gregori, también es crónica política y periodística. Andréi Kurkov la sitúa en Ucrania y en años bajo el fuego, no en una generación política española.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466684279"
       ]
     }
   ],

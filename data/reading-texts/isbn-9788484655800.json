@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ciencia ficción breve, de 188 páginas, firmada por Jose Maria de Teresa Nogueras. El título sitúa la acción en 2037, así que no encaja con quien busca una historia ambientada en el presente.",
+      "texto": "Jose Maria de Teresa Nogueras sitúa 2037 Paraíso neuronal: 92 (Sueños de tinta) en ciencia ficción, publicado por Mira Editores el 2021-11-02. El año 2037 del título marca el horizonte temporal y el 92 lo vincula a Sueños de tinta. Sus 188 páginas forman una novela breve de ese género.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "autores",
-        "titulo"
+        "titulo",
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Mira Editores, de 2021-11-02, es en tapa blanda y suma 188 páginas en castellano. Al tratarse de una novela de ciencia ficción breve de Jose Maria de Teresa Nogueras, el ejemplar en papel resulta ligero para leer en desplazamientos, llevar en una mochila pequeña o terminar en pocas sesiones. La contrapartida es la conservación: si va a circular entre varios lectores o guardarse como regalo, la tapa blanda exige más cuidado que unas cubiertas rígidas.",
+      "texto": "Mira Editores publica 2037 Paraíso neuronal: 92 (Sueños de tinta) en tapa blanda y en castellano. La edición de Jose Maria de Teresa Nogueras suma 188 páginas, con fecha 2021-11-02. No consta Kindle ni audiolibro para este volumen de Sueños de tinta.",
       "evidencias": [
         "editorial",
-        "fecha_publicacion",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "idioma",
-        "categorias",
+        "autores",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blackout Europa, de José María Palazón Molina, anuncia Europa en su título frente al paraíso neuronal de Jose Maria de Teresa Nogueras. Cadáver exquisito (Mapa de las lenguas) (Hispánica), de Agustina Bazterrica, cambia de autor y de colección.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409741489",
+        "isbn-9788420433424"
       ]
     }
   ],

@@ -4,50 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tomar gaudi como inspiración nombra Cuaderno inspiracion gaudi, firmado por Varios autores. Boncahier lo incluye en Ocio y tiempo libre y Ocio y aficiones, con publicación editorial 2026-10-01. Tiene 144 páginas en tapa blanda e idioma es. Su ISBN es 9788417350963.",
+      "texto": "Cuaderno inspiracion gaudi se relaciona con el interés por la obra artística de gaudi dentro de las actividades de ocio. Boncahier presenta este título de Varios autores como un cuaderno de inspiración, con una referencia artística concreta que lo distingue de otros cuadernos dedicados a movimientos estéticos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Boncahier publica Cuaderno inspiracion gaudi en tapa blanda, con 144 páginas en castellano. La edición está atribuida a Varios autores y tiene fecha de publicación 2026-10-01. Esta presentación corresponde al cuaderno de temática artística incluido en la oferta de ocio de la editorial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuaderno frida khalo es una alternativa cercana a Cuaderno inspiracion gaudi porque ambos toman como referencia a una figura artística concreta. El primero identifica a frida khalo como tema, mientras que el segundo utiliza la inspiración en gaudi como elemento diferenciador. Los dos pertenecen a la oferta de cuadernos de Boncahier y figuran bajo la autoría de Varios autores.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "categorias",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Cuaderno frida khalo también es un cuaderno con nombre propio, pero frida khalo frente a gaudi, y este tiene 144 páginas. Cuaderno arte abstracto se refiere al arte abstracto. Cuaderno cubismo nombra cubismo en lugar de inspiracion gaudi.",
-      "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788417350987",
-        "isbn-9788417350994",
         "isbn-9788417350956"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuaderno inspiracion gaudi sale en tapa blanda con Boncahier. Son 144 páginas en castellano y no consta otro formato.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma"
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "25894d526d4a5a5d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

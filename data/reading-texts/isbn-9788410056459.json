@@ -4,33 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Rubí Sanz Gamo y en volúmenes de homenaje vinculados a congresos, seminarios y exposiciones. No encaja con quien busque una biografía novelada o una lectura de divulgación sin contexto académico.",
+      "texto": "Rubí Sanz Gamo centra este volumen conmemorativo pensado para quienes siguen la historiografía y los homenajes académicos editados por el Instituto de Estudios Albacetenses. Juan Manuel Abascal Palazón y Pascual Clemente López reúnen un trabajo dentro de la Serie III - Congresos, seminarios, exposiciones y homenajes.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la memoria de Rubí Sanz Gamo desde el formato de homenaje que indica su serie, con Juan Manuel Abascal Palazón y Pascual Clemente López como autores. El enfoque es conmemorativo e histórico, apoyado en un volumen de 273 páginas.",
+      "texto": "La memoria de Rubí Sanz Gamo articula este tomo desde una perspectiva histórica y biográfica publicada en castellano. El volumen se integra en la Serie III - Congresos, seminarios, exposiciones y homenajes y figura catalogado por el Instituto de Estudios Albacetenses en biografías y memorias e historia.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, suficiente para consultar sus 273 páginas y guardarlo junto a otros volúmenes de la serie. Para un uso frecuente de consulta, conviene proteger el lomo y las cubiertas flexibles.",
+      "texto": "273 páginas reúne la única edición disponible de este título, impresa en tapa blanda por Instituto de Estudios Albacetenses. El ejemplar corresponde a la publicación fechada el 2026-10-30 bajo el ISBN 9788410056459.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arte de perder: Alfonso Osorio, una biografía en transición (Política y Sociedad en la Historia de España), de Adrián Magaldi Fernández comparte el eje biográfico e histórico, aunque se centra en la trayectoria política de Alfonso Osorio en la España contemporánea. Frente a El pensador José Clavijo y fajardo.: Una vida por descubrir: 4 (Paradigmas), de Víctor Manuel Bello Jiménez, Alfonso Navas Sánchez, este homenaje responde a la línea institucional del Instituto de Estudios Albacetenses.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425919374",
+        "isbn-9791399112955"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e17dde695bacbf78",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles interesados en la fantasía con elementos de terror. Sus 336 páginas requieren cierta autonomía lectora, y la presencia del terror puede resultar menos adecuada para quienes prefieren historias sin componentes inquietantes.",
+      "texto": "Un cielo lleno de dragones: 1 (Hojalatinos), de Tiffany (Infantil) McDaniel, pertenece a la fantasía infantil con elementos de terror. El título lo identifica como el n.º 1 de Hojalatinos y sus 336 páginas corresponden a una narración fantástica protagonizada temáticamente por los dragones.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Hoja de Lata ofrece 336 páginas de fantasía infantil con elementos de terror. Su extensión permite plantear la lectura como una actividad diaria, tanto de forma autónoma como compartida en familia. La flexibilidad de las cubiertas facilita transportar el volumen entre casa y el colegio, aunque conviene protegerlas del desgaste dentro de la mochila.",
+      "texto": "Hoja de Lata publica Un cielo lleno de dragones: 1 (Hojalatinos) en tapa blanda, con 336 páginas. Esta edición en castellano de Tiffany (Infantil) McDaniel lleva fecha de publicación del 25 de mayo de 2026 y pertenece a Hojalatinos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los dragones de Nalsara 6. El poder de Tenebrosa comparte con Un cielo lleno de dragones: 1 (Hojalatinos) la presencia de dragones en una narración fantástica. El título de Marie-Hélène Delval y Pierre Oertel identifica una sexta entrega y destaca el poder de Tenebrosa, mientras que el de Tiffany (Infantil) McDaniel señala el n.º 1 de Hojalatinos y se relaciona también con el terror infantil.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387744144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "86ea84185a532ee3",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

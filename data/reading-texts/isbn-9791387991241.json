@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Posmocapitalismo: El asalto a la razón desarrolla en 342 páginas un ensayo de Adrián Zelaia Ulibarri sobre poder y política. Pide lectura seguida y atención a un argumento, no consumo rápido de titulares. Quien busque ficción o actualidad breve encontrará un desarrollo más largo.",
+      "texto": "Posmocapitalismo: El asalto a la razón, de Adrián Zelaia Ulibarri, plantea su tema desde el propio subtítulo: el asalto a la razón. Son 342 páginas de ensayo sobre poder y política, según la clasificación editorial.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Adrián Zelaia Ulibarri se lee en tapa blanda, con 342 páginas para subrayar y anotar márgenes. Ese formato se transporta mejor que un volumen rígido de ensayo político. En casa, queda como libro de consulta y relectura por capítulos.",
+      "texto": "El Viejo Topo edita Posmocapitalismo: El asalto a la razón solo en tapa blanda. Adrián Zelaia Ulibarri firma un volumen en castellano de 342 páginas, sin edición en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
         "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Capitalismo extractivo: Cómo las materias primas y el amiguismo impulsan la economía global, de Laleh Khalili, comparte el capitalismo como objeto, pero lo aborda desde materias primas y amiguismo. Posmocapitalismo: El asalto a la razón desplaza el foco hacia la razón, como indica su subtítulo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410424647"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0d0e035bff3f48b",
+  "fuente_hash": "f1cf9930f3cd39a2",
   "origen": "meta-web"
 }

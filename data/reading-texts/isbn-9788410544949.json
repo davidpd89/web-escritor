@@ -1,44 +1,41 @@
 {
   "id": "isbn-9788410544949",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales de laboratorio clínico que necesitan bioestadística aplicada. No encaja con quien busca narrativa o divulgación general, porque es un manual de 50 páginas de Monsalvez2007 S.l.",
+      "texto": "La formación en bioestadística aplicada a las ciencias sanitarias constituye el ámbito de lectura de este manual. Su especialización corresponde al entorno del laboratorio clínico y al tratamiento estadístico de datos en ese contexto.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, en edición Tapa blanda · Monsalvez2007 S.l., con 50 páginas. Es Bioestadística aplicada al laboratorio clínico, de Monsalvez2007. Con esa extensión funciona como cuaderno de consulta junto al puesto de trabajo, fácil de guardar en cajón y de abrir para revisar una fórmula.",
+      "texto": "Monsalvez2007 publica Bioestadística aplicada al laboratorio clínico en un volumen de 50 páginas. El formato comercializado es la tapa blanda y el contenido está escrito en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
+        "editorial",
         "titulo",
-        "editorial"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En el catálogo comparte equipo autoral y enfoque con ISO 15189:2022 en la práctica: manual para el facultativo de laboratorio hospitalario y con Casos Clínicos de Microbiología e Inmunología, del microorganismo a la respuesta inmunitaria, Parte I. Este título aborda bioestadística, mientras los afines tratan norma de calidad y casos microbiológicos.",
+      "texto": "ISO 15189:2022 en la práctica: manual para el facultativo de laboratorio hospitalario comparte el ámbito profesional del laboratorio, pero centra su contenido en una norma específica. Casos Clínicos de Microbiología e Inmunología, del microorganismo a la respuesta inmunitaria, Parte I adopta una perspectiva basada en casos clínicos, frente al enfoque estadístico de este manual.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410544765",
-        "isbn-9788410545014"
+        "isbn-9788410545014",
+        "isbn-9788410544765"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b90869a2fbcc6d6",
-  "origen": "meta-web"
+  "fuente_hash": "5eb00728e209cbaa",
+  "origen": "chatgpt-web"
 }

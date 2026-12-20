@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía interesados en la trayectoria de una revista, Veneno, entre 1983 y 2019, a través de las 232 páginas reunidas por Luis Marigómez. Quien busque una novela o un poemario de un solo momento encontrará aquí un recorrido editorial y poético de varias décadas.",
+      "texto": "Luis Marigómez reúne en este volumen composiciones poéticas vinculadas al periodo 1983-2019. Conecta con lectores interesados en caligramas y en la producción de Publicaciones Universidad de León.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "categorias",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato adecuado para leer sus 232 páginas en sesiones cortas y volver a los poemas. Se presta a la lectura pausada y a la consulta, más que a la lectura continua de una sola sentada.",
+      "texto": "Tapa blanda · Publicaciones Universidad de León concentra las 232 páginas de Veneno: revista de poesía (1983-2019): 12 (Caligramas). Es la única presentación registrada para este ISBN en el catálogo, con fecha editorial de julio de 2026.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "titulo",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La belleza de lo que no hay, de Luis Marigómez parte del mismo autor, pero adopta el ensayo filosófico sobre lo inexistente en lugar de la forma poética. Antología final: 282, de Varios autores reúne voces colectivas frente al recorrido monográfico de este número.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388299353",
+        "isbn-9788412931075"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "57985eac69c76c37",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

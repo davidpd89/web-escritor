@@ -4,32 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere entender por qué el periodo entre 1492 y 1681 se llama Siglo de Oro español, desde la literatura y la pintura hasta la política. No encaja con quien busca una novela o una biografía centrada en un solo autor.",
+      "texto": "Entre 1492 y 1681, este volumen de Mariano Fazio Fernández sitúa a lectores interesados en el cruce entre política, decadencia y creación artística del Siglo de Oro. Sirve a quien busca un panorama histórico y ensayístico articulado en torno a figuras como Garcilaso, Cervantes, Lope y Pedro Calderón de la Barca.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Explica por qué el intervalo que va del cierre de la Reconquista y el hallazgo del Nuevo Mundo hasta la muerte de Pedro Calderón de la Barca recibe el nombre de Siglo de Oro. Combina el repaso de la hegemonía y la posterior decadencia política con el florecimiento de Garcilaso, Cervantes, Lope o Teresa de Jesús y de pintores como El Greco y Velázquez.",
+      "texto": "El recorrido temporal delimitado por el final de la Reconquista y la muerte de Pedro Calderón de la Barca examina el contraste entre potencia militar y decadencia. A esa lectura histórica suma el auge literario y pictórico, con referencias a El Greco, Velázquez, Zurbarán y Murillo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en una edición de 208 páginas de Ediciones Rialp. Ese formato facilita subrayar y llevarlo en la mochila para clase o lectura de consulta.",
+      "texto": "Con 208 páginas, la encuadernación en rústica de Ediciones Rialp reúne este estudio en español publicado el 2026-11-03. Es la única opción registrada en el catálogo para El Siglo de Oro español: De Garcilaso a Calderón (Libros sobre libros).",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El alma cristiana de Hispanoamérica: Iglesia y Estado en los siglos XVI y XIX, de Mariano Fazio Fernández, comparte autor y marco cronológico inicial, pero desplaza el foco hacia el vínculo institucional entre Iglesia y Estado. Con Nostalgia del papel, de Mercedes Cabrera, coincide en el interés por la historia española, aunque aquella se centra en prensa y política desde comienzos del siglo XX.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789566214182",
+        "isbn-9791387605858"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "298a8e5c9636154c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

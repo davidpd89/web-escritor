@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en el misterio y en las formas narrativas breves. La combinación de relatos y ensayo se aparta de las preferencias de quienes buscan exclusivamente una novela de argumento continuo.",
+      "texto": "Maries Ayala sitúa Más allá de la puerta giratoria / Beyond the Revolving Door al otro lado de esa puerta que nombra el título bilingüe. Son 176 páginas entre terror y ciencia ficción. La brevedad y esa doble adscripción definen el tipo de lectura anunciada.",
       "evidencias": [
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda y las 176 páginas hacen de esta edición una opción manejable para llevar fuera de casa. Su extensión permite repartir la lectura en sesiones breves sin transportar un volumen demasiado grande.",
+      "texto": "176 páginas en tapa blanda componen el libro de Maries Ayala fechado el 2027-04-20. Más allá de la puerta giratoria / Beyond the Revolving Door se presenta así en castellano, con título bilingüe. Kindle y tapa dura no figuran entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo que no veo en el bosque (Runas) comparte un umbral inquietante, bosque frente a puerta giratoria. Isabel del Río titula desde lo no visto; Maries Ayala, desde lo que hay más allá.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370092757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f395ade224746791",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

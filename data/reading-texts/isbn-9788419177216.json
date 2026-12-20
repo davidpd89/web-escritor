@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que siguen el cómic y el humor y quieren continuar una serie con el volumen 5. El título lo identifica como el n.º 5, así que no encaja con quien busca empezar desde el principio sin conocer los anteriores.",
+      "texto": "Tatsuki Nohda firma Los inventos de peace electronics 5, cómic juvenil donde el humor acompaña a los inventos del título. El título lo identifica como el n.º 5 de peace electronics. Mangaline lo publica para quien sigue esa serie numerada.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato habitual para leer cómic en papel. Sus 752 páginas piden leerlo en casa más que llevarlo siempre encima.",
+      "texto": "Mangaline Ediciones publica este volumen en tapa blanda. Reúne 752 páginas, una extensión muy superior a la de un tomo breve.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Akane banashi, vol. 11 y Akane banashi, vol. 12 también pertenecen a una serie numerada de cómic, con Yuki Suenaga y Takamasa Moue. Los inventos de peace electronics 5, de Tatsuki Nohda, se distingue por centrar el título en inventos y en peace electronics. Cambian autoría, serie y objeto que da nombre a cada entrega.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388055935",
+        "isbn-9791388495113"
       ]
     }
   ],

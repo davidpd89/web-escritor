@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El misterio es el eje de El sótano, de Roberto Leal, una novela de 344 páginas publicada por Editorial Espasa. Su clasificación orienta la lectura hacia el público adulto que busca ficción de intriga; encaja menos con quien prefiera una historia romántica o una obra centrada en la divulgación.",
+      "texto": "El sótano, de Roberto Leal, pertenece a la narrativa de misterio y utiliza un espacio cerrado como referencia central de su título. La obra tiene 344 páginas y está clasificada editorialmente dentro del misterio.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El sótano ofrece tres formas de lectura o escucha: tapa blanda, Kindle y audiolibro. Sus 344 páginas pueden leerse en papel mediante la edición de Editorial Espasa, llevarse en un dispositivo digital o sustituirse por la narración en audio para quienes prefieran escuchar la historia durante sus desplazamientos.",
+      "texto": "Las 344 páginas de El sótano corresponden a la edición en tapa blanda de Editorial Espasa. La obra de Roberto Leal también figura en Kindle y audiolibro, con opciones de lectura digital y escucha además del volumen impreso en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El sótano, de Julio Verdú Baeza, comparte título con El sótano, de Roberto Leal, y ambos figuran entre las lecturas relacionadas con el misterio. La diferencia inmediata para quien los busca es la autoría: Roberto Leal firma la edición de Editorial Espasa de 344 páginas, mientras que Julio Verdú Baeza aparece como autor de la otra obra homónima.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409958979"
       ]
     }
   ],

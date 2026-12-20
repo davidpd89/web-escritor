@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien ya empezó Cuphead y quiere seguir la serie de jóvenes lectores con humor y aventura. Cuphead 2 - Una montaña de problemas (Jóvenes lectores), de Ron Bates, el título lo identifica como el n.º 2 y se entiende mejor tras el primero; no encaja si buscas inicio independiente.",
+      "texto": "Una montaña de problemas es el conflicto que anuncia este segundo Cuphead de Ron Bates. Al ser el n.º 2 de Jóvenes lectores, presupone el volumen de la feria para seguir la serie en orden.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 304 páginas de la edición de Alfaguara, publicada el 2023-02-09, aguantan mejor el uso de jóvenes lectores que alternan aventuras y humor. Al estar disponible solo en tapa dura, se guarda entero, se presta sin desgaste y ocupa su sitio en la estantería de la saga Cuphead 2 - Una montaña de problemas (Jóvenes lectores).",
+      "texto": "304 páginas en tapa dura componen la edición de Alfaguara de Cuphead 2 - Una montaña de problemas (Jóvenes lectores). Es la única encuadernación disponible de este segundo volumen.",
       "evidencias": [
-        "formato_edicion",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "fecha_publicacion",
-        "categorias",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuphead 1 - Lío en la feria (Jóvenes lectores), de Ron Bates, es el inicio que precede a este tomo. Frente al lío en la feria del primero, Cuphead 2 plantea una montaña de problemas en 304 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419366849"
       ]
     }
   ],

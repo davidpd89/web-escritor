@@ -1,38 +1,45 @@
 {
   "id": "isbn-9788467084832",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La cabaña se dirige a lectores adultos interesados en la ficción que plantea preguntas sobre Dios y la relación personal con lo divino. Wm. Paul Young utiliza la posibilidad de recibir una carta de Dios como punto de partida narrativo. No responde a la búsqueda de una exposición doctrinal o de un manual de práctica religiosa.",
+      "texto": "Dios enviando una carta y la pregunta de acudir a su encuentro abren La cabaña de Wm. Paul Young. Editorial Espasa la incluye en novela contemporánea pese a su eje religioso.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Una carta atribuida a Dios pone en marcha la pregunta central sobre acudir a ese encuentro. Wm. Paul Young firma una novela presentada con ventas superiores a 30 millones de ejemplares.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La cabaña cuenta con una edición de 272 páginas en tapa blanda con solapas de Editorial Espasa, que permite leer y conservar el ejemplar en papel. Kindle ofrece la lectura digital de la obra de Wm. Paul Young en un dispositivo compatible. La diferencia práctica está entre manejar un libro físico y llevarlo en formato electrónico.",
+      "texto": "Rústica con solapas de 272 páginas, Kindle y audiolibro son las opciones de Editorial Espasa, en castellano y con fecha editorial 2026-10-21. El impreso corresponde a esa presentación en tapa blanda de La cabaña, de Wm. Paul Young. No consta tapa dura entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "edicion",
+        "formatos_disponibles",
         "editorial",
-        "autores",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El retorno a la cabaña comparte con La cabaña la autoría de Wm. Paul Young y el interés por la relación con lo divino. El primero aborda expresamente el dolor, el duelo y el perdón, mientras que La cabaña parte de una posible invitación de Dios a un encuentro. Ambos utilizan la ficción para tratar cuestiones espirituales desde situaciones personales.",
+      "texto": "El retorno a la cabaña continúa el vínculo con lo divino desde el dolor, el duelo y la dificultad de perdonar. La cabaña, en cambio, parte de una carta de Dios y de la decisión de acudir a ese encuentro.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467084696"
@@ -41,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2dd8ca117634f89",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5a419c82de1ee2eb",
+  "origen": "meta-web"
 }

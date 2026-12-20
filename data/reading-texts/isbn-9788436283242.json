@@ -1,30 +1,45 @@
 {
   "id": "isbn-9788436283242",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien cursa Estadística aplicada con inteligencia artificial (CIENCIAS SOCIALES Y JURÍDICAS) de Alfonso García Pérez dentro de Manuales y formación. No sirve a quien busca un tratado extenso, porque consta de 73 páginas y es material de apoyo de Uned.",
+      "texto": "Alfonso García Pérez combina estadística aplicada con inteligencia artificial en CIENCIAS SOCIALES Y JURÍDICAS. La adscripción a Uned apunta a un uso formativo universitario de esa combinación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 73 páginas, se lee de una sentada y se anota con facilidad en seminario. Al ser el único formato disponible, funciona como cuaderno de trabajo que cabe en cualquier carpeta.",
+      "texto": "73 páginas tiene Estadística aplicada con inteligencia artificial (CIENCIAS SOCIALES Y JURÍDICAS) en su edición de Uned. Alfonso García Pérez se ofrece solo en tapa blanda en castellano, con fecha 2026-10-01 y sin alternativa Kindle o audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "titulo",
+        "editorial",
+        "autores",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Estadística aplicada a las ciencias sociales. Ejercicios resueltos. (COLECCIÓN TEMÁTICA), la diferencia está en la inteligencia artificial que añade Alfonso García Pérez. Inteligencia Artificial aplicada al comercio, de Beatriz Coronado García, traslada esa aplicación al comercio y no a la estadística.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788436282733",
+        "isbn-9788410360808"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59bb1beced88cdcf",
+  "fuente_hash": "ac5b9bc903adb233",
   "origen": "meta-web"
 }

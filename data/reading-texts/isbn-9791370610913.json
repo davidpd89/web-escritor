@@ -1,30 +1,47 @@
 {
   "id": "isbn-9791370610913",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a investigadores universitarios, responsables de transferencia tecnológica y profesionales interesados en proteger los resultados de la actividad investigadora. Su enfoque jurídico y aplicado se aleja de los intereses de quienes buscan aprender metodología científica o conocer descubrimientos académicos.",
+      "texto": "Gestores de transferencia y equipos universitarios consultan Guía básica para la protección y transferencia de los resultados de investigación generados en las universidades (Estudios) para formalizar el paso al sector productivo. Carlos Alberto Gomez Otero reúne pautas jurídicas de protección y valorización en 176 páginas.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aranzadi publica esta guía en tapa blanda, con 176 páginas en castellano. Su extensión permite manejarla durante reuniones de trabajo o sesiones de formación, además de utilizar el ejemplar físico para señalar cuestiones jurídicas relacionadas con la transferencia de conocimiento.",
+      "texto": "Bajo el sello Aranzadi, Guía básica para la protección y transferencia de los resultados de investigación generados en las universidades (Estudios) reúne 176 páginas en castellano y encuadernación de tapa blanda. Su ficha con fecha 2026-12-28 y ISBN 9791370610913 carece de variante digital o rústica alternativa. Es una edición breve pensada para quienes trabajan el formato impreso de tapa blanda.",
       "evidencias": [
+        "titulo",
         "editorial",
-        "formatos_disponibles",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
+        "formato_edicion",
         "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mientras Derecho, justicia y sostenibilidad económica (Estudios) agrupa trabajos sobre eficiencia procesal, concursal y empresarial, esta obra se enfoca en la transferencia de resultados universitarios. Frente a La implantación de la Mediación en España, su objeto operativo es la protección y formalización tecnológica.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370610616",
+        "isbn-9791388243035"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "98eed5067282f9f9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3eb4255474badaa8",
+  "origen": "gemini-web"
 }

@@ -1,31 +1,40 @@
 {
   "id": "isbn-9788412997231",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de arte interesados en las expresiones del duelo colombiano que anuncia el título. Quien busque una novela o un ensayo extenso encontrará un volumen breve de 72 páginas.",
+      "texto": "Erika diettes y el duelo colombiano son el foco de Erika diettes - expresiones del duelo colombiano. Virginia de la Cruz Lichet lo aborda desde las expresiones visuales de ese duelo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Erika diettes - expresiones del duelo colombiano, de Virginia de la Cruz Lichet, viene solo en tapa blanda de Uzanza Editorial, un formato coherente con sus 72 páginas. Se hojea en una sentada, se lleva a una exposición o a clase sin peso apreciable y se guarda junto a otros libros de arte y diseño. Como regalo funciona para quien sigue temas artísticos y prefiere un volumen breve antes que un catálogo grueso de consulta.",
+      "texto": "72 páginas en tapa blanda publica Uzanza Editorial. No consta otro formato para Erika diettes - expresiones del duelo colombiano.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "numero_paginas",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las puertas del duelo en el Puerto Rico contemporáneo: arte, comunidad, cuerpo y memoria (Otra Escena) comparte duelo y arte con Erika diettes - expresiones del duelo colombiano. Lydia Platón Lázaro lo sitúa en Puerto Rico contemporáneo; Virginia de la Cruz Lichet, en el duelo colombiano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9798350744170"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78b0b4f713c3e218",
+  "fuente_hash": "0fc25d8ce59347ad",
   "origen": "meta-web"
 }

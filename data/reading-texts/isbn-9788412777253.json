@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788412777253",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes y lectores interesados en la formación sobre inferencia estadística. Su especialización temática lo diferencia de las lecturas de divulgación científica general o de entretenimiento.",
+      "texto": "José Carlos Martínez Ávila participa en este manual junto a Javier Ibáñez Puerta. También firma Miguel Ángel Ibáñez Ruiz un texto centrado, según su título, en inferencia estadística.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física en tapa blanda contiene 130 páginas dedicadas a la inferencia estadística. Su formato permite realizar anotaciones manuscritas, señalar pasajes y consultar el contenido durante sesiones de estudio sin utilizar dispositivos electrónicos.",
+      "texto": "ISBN 9788412777253 corresponde a Inferencia estadística en tapa blanda. El volumen suma 130 páginas en castellano, sin alternativa en Kindle. Su fecha editorial registrada es 2026-11-23.",
       "evidencias": [
+        "isbn13",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "AGA_A_3051_03. Instalación de pequeñas infraestructuras de protección de cultivos. AGA_C_001_3B, de Miguel Ángel Maya Álvarez, trata de infraestructuras de cultivos frente a la inferencia estadística. AGA_A_3051_04. Siembra y trasplante de plantas. AGA_C_001_3B, del mismo Miguel Ángel Maya Álvarez, se centra en siembra y trasplante.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370273637",
+        "isbn-9791370274085"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ecf7179f174e882f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "39c1e0996fdaeda5",
+  "origen": "meta-web"
 }

@@ -1,27 +1,43 @@
 {
   "id": "isbn-9788425368387",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una guía completa de calistenia y street workout para entrenar en la calle. Quien prefiera rutinas de gimnasio con máquinas o una lectura narrativa encontrará otro planteamiento en La calle es tu gimnasio: Guía completa de calistenia y street workout (Vida activa y deporte).",
+      "texto": "Calistenia y street workout son la materia de La calle es tu gimnasio, de Yerai Alonso y Sergio Catalán. Vida activa y deporte marca la colección de esta guía completa, orientada a entrenar con el entorno de la calle como referencia.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 160 páginas se consultan en papel antes o después de entrenar. En Kindle, la guía de Yerai Alonso y Sergio Catalán se lleva en el móvil o en un lector sin cargar con el ejemplar.",
+      "texto": "Grijalbo publica La calle es tu gimnasio en tapa blanda y en Kindle, sin audiolibro entre los formatos disponibles. El impreso reúne 160 páginas en castellano y corresponde al 2024-03-19.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "autores"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estiramientos 50+: In Programa De Ejercicios Para Incrementar La Flexibilidad, Evitar Lesions Y Disfrutar De Una Vida Activa (Vida activa y deporte) comparte colección con La calle es tu gimnasio. Dr. Karl Knopf se dirige a mayores de 50 años y a la flexibilidad; Yerai Alonso y Sergio Catalán se centran en calistenia y street workout.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416895496"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c72f138666db9ab9",
+  "fuente_hash": "9e5dcfa48d516169",
   "origen": "meta-web"
 }

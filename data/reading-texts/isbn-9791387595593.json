@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan novela histórica en castellano, como la que propone Mariana Guarinoni en La pintora del Papa (HISTÓRICA). Quien prefiera narrativa actual encontrará otra propuesta en el catálogo.",
+      "texto": "La pintora del Papa (HISTÓRICA), de Mariana Guarinoni, se sitúa en la novela histórica y anuncia una protagonista vinculada con la pintura y la figura del Papa. Esta combinación de creación artística y entorno religioso constituye el rasgo que la distingue dentro de la ficción de ambientación histórica.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 288 páginas se leen cómodas en papel y se prestan a la lectura pausada. En Kindle, el texto de Mariana Guarinoni se lleva entero en el móvil para leer fuera de casa.",
+      "texto": "Stefano Books ofrece La pintora del Papa (HISTÓRICA) en tapa blanda y Kindle. La edición impresa tiene 288 páginas en castellano, lleva el ISBN 9791387595593 y permite distinguir el volumen físico de la alternativa digital de esta novela de Mariana Guarinoni.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
         "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La señora Dickens (HISTÓRICA), de Emily Howes, comparte con La pintora del Papa (HISTÓRICA) el interés por una figura femenina definida mediante su relación con un personaje reconocido. La diferencia está en esa relación: Mariana Guarinoni presenta a una pintora vinculada al Papa, mientras Emily Howes identifica a su protagonista mediante el apellido Dickens.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387595616"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c8dfb1d357b5da80",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,43 +1,45 @@
 {
   "id": "isbn-9788412593693",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "U-Boot Solitario: Librojuego en solitario está dirigido a quienes buscan una actividad individual en formato librojuego, con una temática vinculada a la historia. Por su planteamiento, se diferencia de una novela convencional destinada únicamente a seguir una narración de principio a fin.",
+      "texto": "U-Boot Solitario, de Mike Lambo, es un librojuego en solitario de 50 páginas editado por Draco Ideas en grapado. Quien busca una partida en solitario en un cuaderno breve en castellano, clasificado en Ocio y aficiones, tiene aquí esa propuesta concreta.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "U-Boot Solitario: Librojuego en solitario se ofrece en una edición física grapada de 50 páginas, publicada por Draco Ideas. Su extensión permite manejar el librojuego como un cuaderno compacto, sin necesidad de transportar un volumen de gran tamaño.",
+      "texto": "Draco Ideas lo presenta grapado, con 50 páginas en castellano, y los formatos disponibles indican tapa blanda. Es una edición corta de Mike Lambo, sin Kindle ni audiolibro en esa lista.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Patrulla en Vietnam: Librojuego en solitario es la comparación más directa con U-Boot Solitario: Librojuego en solitario: ambos están firmados por Mike Lambo y se presentan como librojuegos individuales. La diferencia explícita está en sus títulos y ambientaciones sugeridas: uno remite a Vietnam y el otro a un U-Boot; este último cuenta con 50 páginas.",
+      "texto": "Patrulla en Vietnam: Librojuego en solitario, también de Mike Lambo, comparte formato de librojuego en solitario y cambia U-Boot por Vietnam. Aprende a jugar a rol: con Traveller: 20 se orienta a aprender rol con Traveller, no a una partida en solitario cerrada.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399228717"
+        "isbn-9791399228717",
+        "isbn-9788412890778"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28239351be3831dd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "933020601e8fb985",
+  "origen": "meta-web"
 }

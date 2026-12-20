@@ -1,30 +1,56 @@
 {
   "id": "isbn-9781304201713",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una guía en castellano de Electra Díaz Ortiz sobre magia blanca, rituales y técnicas para atraer amor o prosperidad. No encaja con quien espera novela romántica o de fantasía al uso, aunque la editorial mencione esos estantes, porque el foco es religión y espiritualidad.",
+      "texto": "Electra Díaz Ortiz se dirige a quien busque secretos y técnicas de brujas y nigromantes para atraer Amor, Prosperidad y Dinero. Magia Blanca y Rituales suma 155 páginas en castellano de Lulu.com. Su clasificación en religión y espiritualidad lo separa de una novela de fantasía, aunque la editorial también lo asocie a ese ámbito.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Brujas y nigromantes aportan los secretos y técnicas que recopila esta guía de magia blanca. Amor, Prosperidad y Dinero aparecen como fines, junto a subir la vibración y superar dificultades. Electra Díaz Ortiz firma así un manual de rituales, no un relato.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda son 155 páginas manejables para consultar rituales con el libro abierto. Al aparecer solo tapa blanda entre los formatos disponibles, no hay edición Kindle para búsquedas rápidas ni audiolibro para escucha.",
+      "texto": "Electra Díaz Ortiz publicó Magia Blanca y Rituales solo en tapa blanda de Lulu.com, con 155 páginas en castellano e ISBN 9781304201713. La edición de agosto de 2021 reúne secretos y técnicas de brujas y nigromantes para atraer Amor, Prosperidad y Dinero. No constan Kindle, tapa dura ni audiolibro entre sus formatos.",
       "evidencias": [
+        "autores",
         "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Magia Blanca y Hechizos: Descubre el poder de la magia aplicando los rituales y hechizos más efectivos. Una Guía mas completa de los secretos de los ... Consigue Amor, Prosperidad, Dinero y Salud añade Salud a los fines compartidos. Exu meia noite, el espiritu patron de los brujos quimbanda - hechizos y rituales de magia negra cambia la magia blanca por magia negra quimbanda.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781365284281",
+        "isbn-9781105774287"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab6dc5242935efe8",
+  "fuente_hash": "71f699c19d9ec040",
   "origen": "meta-web"
 }

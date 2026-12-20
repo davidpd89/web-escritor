@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y busca un libro breve de Rosa Alice Branco. Sus 62 páginas se leen en una sentada y dejan poco margen para quien prefiera narración larga o prosa continuada.",
+      "texto": "Ganado del Señor ocupa el 5 de El sueño de Europa y lleva la firma de Rosa Alice Branco. Difácil lo incluye en poesía, en castellano y con 62 páginas. Quien siga El sueño de Europa encuentra aquí su quinta entrega numerada.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "editorial",
         "categorias",
-        "idioma"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Editorial Difácil para Ganado del Señor: 5 (El sueño de Europa), de Rosa Alice Branco. Son 62 páginas en castellano, así que cabe en un bolsillo y se lee entero en una tarde sin dividir la lectura. La edición es de 2026-10-22, por lo que quien busque Kindle o audiolibro deberá esperar a otra edición.",
+      "texto": "62 páginas en tapa blanda forman Ganado del Señor: 5 (El sueño de Europa). Difácil limita los formatos disponibles a esa tapa blanda. La edición en castellano de Rosa Alice Branco se fecha el 2026-10-22.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formato_edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La otra mitad del sueño me pertenece: Antología poética: 1308 comparte el sueño como palabra central con El sueño de Europa. Alicia Gallienne se presenta como antología poética; Rosa Alice Branco publica Ganado del Señor como número 5 de su colección.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387745387"
       ]
     }
   ],

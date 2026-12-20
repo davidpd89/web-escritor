@@ -1,28 +1,45 @@
 {
   "id": "isbn-9791387955335",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores aficionados al ciclismo que quieran conocer historias del Tour de Francia a través de sus héroes, villanos y mitos de pelotón. No encaja con quien busque una guía de entrenamiento o una crónica de una sola edición.",
+      "texto": "Jon Rivas recorre el tour de Francia a través de héroes, villanos y mitos de pelotón. Breve historia del tour de Francia; relatos de héroes, villanos y mitos de pelotón (Ciclismo) suma 360 páginas de relatos ciclistas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, cómoda para leer en casa o llevar de viaje durante una etapa. Sus 360 páginas permiten avanzar por relatos sueltos sin necesidad de seguir un orden estricto.",
+      "texto": "Libros de Ruta fecha el 23 de junio de 2026 el ISBN 9791387955335, impreso en castellano y en rústica. El volumen de Jon Rivas alcanza 360 páginas dedicadas al tour de Francia. No se ofrece para este identificador una versión en tapa dura, Kindle o audiolibro.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma",
         "formatos_disponibles",
+        "autores",
         "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El gran teatro del fútbol: Héroes y villanos del deporte que explica nuestro mundo comparte héroes y villanos, pero cambia el pelotón por el fútbol. Álbum de cromos: Héroes y mitos del deporte mundial en tiempos sin wikipedia abre el foco al deporte mundial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788413843858",
+        "isbn-9788412297386"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de7e963a91e5ade9",
+  "fuente_hash": "7ded7c4de6c6a5b4",
   "origen": "meta-web"
 }

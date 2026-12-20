@@ -4,31 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee novela histórica y narrativa contemporánea en castellano y busca una lectura larga. Sus 536 páginas piden un lector acostumbrado a novelas extensas; quien prefiera relatos breves o lectura juvenil no encontrará aquí ese formato.",
+      "texto": "Al calor de tu nombre, de Selena Millares, se clasifica en novela histórica y aparece en Éxitos. El título centra la historia en un nombre propio evocado por su calor. Sus 536 páginas exigen una lectura larga dentro de ese género.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Al calor de tu nombre (Éxitos), de Selena Millares, solo está disponible en tapa blanda, de Plaza & Janés. Sus 536 páginas de novela histórica piden un volumen cómodo para leer por capítulos en casa; la tapa blanda se sujeta con una mano y se marca sin miedo. La edición es en castellano, así que quien busque Kindle o audiolibro tendrá que elegir otro título del catálogo.",
+      "texto": "Plaza & Janés fecha su edición en castellano el 2026-05-07, con ISBN 9788401037740. Hay tapa blanda, Kindle y audiolibro, tres formatos para la misma novela. La elección queda entre impreso, digital y escucha.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eabbc0071753619f",
+  "fuente_hash": "967252692a6f53d9",
   "origen": "meta-web"
 }

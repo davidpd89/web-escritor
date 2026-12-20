@@ -4,34 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con quienes buscan comedia romántica contemporánea, enredos laborales y protagonistas adultas tras un divorcio; queda lejos de lectores de fantasía épica, terror o ensayo histórico. ¿De verdad vas a salir con él?: Una comedia romántica, divertida y entrañable de la autora superventas del New York Times gira en torno a siete citas elegidas por los hijos de Anna.",
+      "texto": "Anna Appleby afronta un divorcio, cría a dos hijos y convive con un gato en la comedia de Sophie Cousens. Su columna en una revista depende de contar siete encuentros escogidos por esos hijos, sin recurrir a aplicaciones.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Plantea una comedia romántica centrada en la presión laboral y el regreso al terreno afectivo sin recurrir a aplicaciones de citas. Sophie Cousens equilibra el humor de las citas fallidas con la rivalidad en la revista donde trabaja Anna.",
+      "texto": "Siete citas decididas por sus hijos sostienen la columna que Anna debe salvar en su revista. Camareros, el cartero y un famoso con el que fantaseaba aparecen entre encuentros disparatados y sentimientos imprevistos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 384 páginas resultan cómodas para una lectura ágil en cualquier lugar. Si se prioriza portabilidad en viaje o lectura nocturna con luz integrada, Kindle permite llevarla en el móvil o e-reader.",
+      "texto": "Chic publica ¿De verdad vas a salir con él? en tapa blanda con 384 páginas. Kindle consta también entre los formatos de Sophie Cousens.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aliada del villano (Romantasy) comparte comedia romántica, pero la traslada a un mundo de fantasía con dinámica grumpy x sunshine. Sophie Cousens mantiene a Anna Appleby en su revista, con dos hijos y siete citas sin aplicaciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387739645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8a54a0147aaa9ee0",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

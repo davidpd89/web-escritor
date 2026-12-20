@@ -1,28 +1,44 @@
 {
   "id": "isbn-9781021230393",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una obra religiosa sobre la venida del Mesías en gloria y magestad. El título lo identifica como Volume 1 y suma 316 páginas; quien prefiera un devocionario breve quedará fuera.",
+      "texto": "Volume 1 abre La Venida Del Mesías En Gloria Y Magestad, Volume 1... de Juan Josafat Ben-Ezra y Libreria Parmentier. Quien busca el arranque de esa obra sobre la venida del Mesías debe empezar por este volumen numerado.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 316 páginas para leer por partes y anotar. Ese formato facilita la consulta, aunque conviene guardarlo junto al resto de volúmenes si se sigue la serie.",
+      "texto": "316 páginas componen La Venida Del Mesías En Gloria Y Magestad, Volume 1... de Juan Josafat Ben-Ezra y Libreria Parmentier. Es la entrega Volume 1 de Legare Street Press, fechada el 2023-07-18 y con ISBN 9781021230393. Figura en Tapa blanda en castellano, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia De La Reformacion Del Siglo Decimosecsto, Volume 1..., de Jean Henri Merle d'Aubigné, también es un Volume 1, pero su asunto es la Reformacion. La Venida Del Mesías En Gloria Y Magestad, Volume 1... se centra en el Mesías y lo firman Juan Josafat Ben-Ezra y Libreria Parmentier.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021192660"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ceb539147f229a59",
+  "fuente_hash": "9043a54bef1aff6f",
   "origen": "meta-web"
 }

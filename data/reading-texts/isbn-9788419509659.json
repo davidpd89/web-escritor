@@ -1,27 +1,49 @@
 {
   "id": "isbn-9788419509659",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a aficionados al cine de terror interesados en el diseño de criaturas, el maquillaje y los efectos especiales. Su contenido documental y fotográfico responde a una curiosidad distinta de la que lleva a buscar una novela de miedo o una colección de relatos sobrenaturales.",
+      "texto": "Howard Berger y Marshall Julius recorren criaturas de Halloween, Aullidos, La mosca, Gremlins, Alien, Star Wars y Eduardo Manostijeras. También entran The Walking Dead y Stranger Things.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Relatos en primera persona de creadores se combinan con cientos de fotografías, muchas inéditas. Artistas, actores, escritores, directores y magos de efectos especiales cuentan cómo nacieron esos monstruos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 320 páginas con abundante material fotográfico y testimonios de profesionales del cine. Su encuadernación favorece la conservación del contenido visual y la consulta repetida de las imágenes, además de permitir una lectura por sesiones.",
+      "texto": "Howard Berger y Marshall Julius reúnen relatos de creadores y cientos de fotografías en 320 páginas en tapa dura de Neo Person. Creando monstruos: Cómo nacieron las criaturas más icónicas del cine. (NeoPerson Club) no consta en Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
+        "editorial",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Godzilla. La guía oficial del rey de los monstruos (NO FICCIÓN) se limita al universo de Godzilla y sus batallas. Creando monstruos: Cómo nacieron las criaturas más icónicas del cine. (NeoPerson Club) abarca fantasmas, bestias y demonios de Hollywood con fotografías de rodajes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791259578532"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba15cb979564f7f2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ec0cd74780da1bd5",
+  "origen": "meta-web"
 }

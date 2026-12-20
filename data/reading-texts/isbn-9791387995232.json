@@ -4,19 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro sobre ilustradores firmado por Guillem Medina y Nuria Simon. Sus 304 páginas lo alejan de una consulta breve o de una lectura infantil centrada en una historia.",
+      "texto": "Guillem Medina y Nuria Simon firman Nuestros ilustradores favoritos, centrado en ilustradores según su título. Su clasificación en ensayo y arte y diseño lo sitúa como lectura sobre ilustración.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, con 304 páginas. Ese formato conviene para conservarlo y consultarlo en casa; no consta una opción en tapa blanda, Kindle o audiolibro entre los formatos disponibles.",
+      "texto": "304 páginas en tapa dura de Diabolo Ediciones reúnen Nuestros ilustradores favoritos, de Guillem Medina y Nuria Simon. La edición en castellano se publicó el 27 de marzo de 2026. Tapa dura es la encuadernación disponible, sin Kindle en la lista de formatos.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conan el barbaro en el comic, el cine y la television se centra en Conan el barbaro, frente al repaso de ilustradores de Guillem Medina y Nuria Simon. Manga + anime. Una mirada transdisciplinar (Arte) acota su tema al manga y al anime.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387995317",
+        "isbn-9788410404038"
       ]
     }
   ],

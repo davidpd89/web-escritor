@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El romance juvenil es el principal punto de entrada a Todos los te quiero que escribimos en la nieve, de Marie Baviera. Sus 352 páginas y su clasificación como narrativa juvenil lo sitúan entre las lecturas de ficción sentimental para adolescentes. Encaja menos con quien busca aventuras de acción o relatos sin componente romántico.",
+      "texto": "Marie Baviera escribe para público juvenil una historia de romance ligada a la nieve, según su título. Sus 352 páginas dan extensión de novela juvenil completa, no de relato breve.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Todos los te quiero que escribimos en la nieve está disponible en tapa blanda y Kindle. La edición física de Roca Infantil tiene 352 páginas y permite conservar el libro en papel. La versión Kindle facilita llevar la lectura en un dispositivo electrónico sin cargar con el volumen impreso.",
+      "texto": "Roca Infantil edita Todos los te quiero que escribimos en la nieve en tapa blanda de 352 páginas y en Kindle. Esas son las dos presentaciones indicadas para Marie Baviera.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual de ghosting para principiantes (Ficción crossover), de Clara Duarte, pone el foco en el ghosting. Todos los te quiero que escribimos en la nieve, de Marie Baviera, lo pone en unos te quiero escritos en la nieve.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788427255692"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1cdf462d15df5775",
-  "origen": "copilot-web"
+  "fuente_hash": "17feec219be6cbf6",
+  "origen": "meta-web"
 }

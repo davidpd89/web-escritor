@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791399311549",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la arquitectura religiosa y su dimensión espiritual. Su atención a un templo concreto lo aleja de quienes buscan una introducción general al arte o una lectura de ficción.",
+      "texto": "El Templo de la Sagrada Familia es el objeto de estudio de Cuerpo y Alma del Templo de la Sagrada Familia. Enrique Solana de Quesada presenta una obra situada en el ámbito del arte y el diseño, cuyo título incorpora también una dimensión espiritual del templo. El interés se concentra en un edificio religioso concreto.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial Ópera Prima S.l. contiene 282 páginas en castellano y permite alternar la lectura continuada con consultas puntuales. Por su temática artística y religiosa, el ejemplar físico puede utilizarse para preparar una visita al Templo de la Sagrada Familia, marcar pasajes de interés y retomarlos después. La encuadernación flexible favorece el transporte frente a una cubierta rígida.",
+      "texto": "Cuerpo y Alma del Templo de la Sagrada Familia tiene 282 páginas en tapa blanda. Editorial Ópera Prima S.l. publica esta edición en castellano, fechada el 20 de noviembre de 2026. El volumen está dedicado al templo que figura en su título.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La sagrada familia de Barcelona. Cuando las piedras gritan y Cuerpo y Alma del Templo de la Sagrada Familia comparten un objeto concreto: la Sagrada Familia. Rodolfo Puigdollers presenta el edificio mediante la imagen de unas piedras que gritan, mientras Enrique Solana de Quesada lo identifica desde la relación entre cuerpo y alma. Ambos títulos vinculan el templo con una lectura que va más allá de su denominación arquitectónica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788491657736"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2ae0c564e06ff6e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f209d1e704668410",
+  "origen": "copilot-web"
 }

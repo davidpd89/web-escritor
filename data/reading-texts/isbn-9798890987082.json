@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El caballo de oro / The Golden Horse, de Juan David Morgan, encaja con lectores adultos a los que les gustan la novela histórica y las aventuras. No encaja con quien busque un relato contemporáneo breve ni con quien prefiera la no ficción, porque la editorial lo sitúa en novela histórica y consta de 498 páginas.",
+      "texto": "El caballo de oro / The Golden Horse, de Juan David Morgan, pertenece a la novela histórica y las aventuras. Su título bilingüe introduce un caballo de oro como referencia central, mientras que la clasificación editorial también vincula la obra con la narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 498 páginas, y conviene a quien lea en sesiones largas o quiera llevar un volumen extenso sin el peso de una edición cartoné. Solo figura ese formato, sin tapa dura, Kindle ni audiolibro.",
+      "texto": "Las 498 páginas de El caballo de oro / The Golden Horse corresponden a una edición en tapa blanda de PRH Grupo Editorial. El volumen de Juan David Morgan está publicado en castellano y lleva el ISBN 9798890987082.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aléxandros III: El Confín del Mundo / Aléxandros III: The Ends of the Earth, de Valerio Massimo Manfredi, comparte con El caballo de oro / The Golden Horse su vinculación con la narrativa histórica de aventuras y la presentación bilingüe del título. La diferencia identificable está en el referente anunciado: Valerio Massimo Manfredi sitúa el confín del mundo como horizonte de su relato, mientras que Juan David Morgan destaca un caballo de oro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786287897090",
+        "isbn-9786287897106"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "933100fbcf40efa7",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

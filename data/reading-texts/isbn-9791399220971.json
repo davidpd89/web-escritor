@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Del Cuartel Viejo al banquillo encaja con lectores interesados en las biografías y las memorias vinculadas al ocio. Se dirige a quienes prefieren la literatura biográfica frente a las historias de ficción o los manuales prácticos.",
+      "texto": "Del Cuartel Viejo al banquillo, de Paco Tarí, se sitúa en el ámbito de las biografías y memorias vinculadas al tiempo libre. Su título relaciona el Cuartel Viejo con el banquillo, mientras que su clasificación editorial lo presenta como una obra de carácter biográfico.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite leer sus 256 páginas en un volumen manejable. Su encuadernación facilita el transporte y resulta funcional para alternar la lectura en casa con los desplazamientos.",
+      "texto": "Las 256 páginas de Del Cuartel Viejo al banquillo se presentan en tapa blanda. Editorial Mágica Narrativa publica esta obra de Paco Tarí en castellano, con fecha editorial de 2026-10-01. La edición está identificada mediante el ISBN 9791399220971.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La escapada; el tour, el ciclista y yo (Ciclismo) y Del Cuartel Viejo al banquillo se sitúan en el ámbito de las lecturas biográficas y las aficiones deportivas. La primera identifica expresamente el ciclismo y el Tour en su título, mientras que la obra de Paco Tarí utiliza el banquillo como referencia central. Sus títulos apuntan a ámbitos deportivos diferentes, aunque el contenido concreto de Del Cuartel Viejo al banquillo queda definido principalmente por su carácter biográfico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387955182"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "60ba4283e87541d2",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

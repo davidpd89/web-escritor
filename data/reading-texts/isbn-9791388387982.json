@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La montaña rusa se ajusta a lectores interesados en el análisis político, el poder y la economía. Sus 560 páginas corresponden a una lectura extensa de no ficción, alejada de quienes buscan una introducción breve o una historia novelada.",
+      "texto": "560 páginas convierten La montaña rusa de Mario Marcel en un ensayo de largo recorrido, clasificado también en poder y política, economía y empresa y política y actualidad. Debate lo sitúa así lejos del ensayo breve de intervención inmediata.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kindle permite llevar las 560 páginas de La montaña rusa en un dispositivo electrónico sin transportar el volumen físico. La tapa blanda ofrece una alternativa para quienes prefieren estudiar cuestiones políticas y económicas sobre papel, con anotaciones y marcadores.",
+      "texto": "Debate da a elegir entre tapa blanda y Kindle para un texto de 560 páginas fechado el 1 de noviembre de 2026. En papel es un volumen grueso de Mario Marcel; en Kindle se mantiene el mismo contenido en castellano sin audiolibro asociado.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escapar del capitalismo: Una intervención (Ensayo), de Clara E. Mattei, nombra el capitalismo en el título; La montaña rusa usa esa imagen sin nombrar un sistema. A toda máquina: China y la gran carrera por el futuro, de Dan Wang, se acota a China, frente al título sin país de Mario Marcel.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410424470",
+        "isbn-9791399229981"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fd438b0058845474",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

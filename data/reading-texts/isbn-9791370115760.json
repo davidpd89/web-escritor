@@ -1,39 +1,53 @@
 {
   "id": "isbn-9791370115760",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien consulta la Ley de Bases de Régimen Local y la Ley Reguladora de Haciendas Locales en un texto legal básico de 228 páginas de S.L. Editorial Colex. Sirve para quien trabaja con administración local y necesita concordancias e índices analíticos a mano. No encaja con quien busca derecho civil o mercantil, ni con quien espera un comentario explicativo en lugar del texto legal.",
+      "texto": "Régimen Local y Haciendas Locales son las dos materias reunidas en este código de Colex. Incluye la Ley de Bases de Régimen Local y la Ley Reguladora de Haciendas Locales en 228 páginas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Ley de Bases de Régimen Local y Ley Reguladora de Haciendas Locales conviven en este Código de Bases de Régimen Local y de Haciendas Locales de S.L. Editorial Colex. El volumen, de 228 páginas y fechado el 2025-01-01, añade concordancias e índices analíticos a ambas leyes locales. Esa reunión permite pasar del régimen local a las haciendas locales sin cambiar de libro, dentro de texto legal basico.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda para consultar concordancias e índices analíticos en papel. Es un formato de trabajo, útil para tenerlo abierto junto a otros textos.",
+      "texto": "Código de Bases de Régimen Local y de Haciendas Locales, de S.L. Editorial Colex, está fechado el 2025-01-01 y lleva ISBN 9791370115760. Reúne 228 páginas en tapa blanda y en castellano dentro de texto legal basico, con la Ley de Bases de Régimen Local y la Ley Reguladora de Haciendas Locales en el mismo volumen. Su título no anuncia encuadernación en espiral, de modo que se maneja como un libro blando ordinario y no como un ejemplar pensado para quedar abierto en plano.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "isbn13",
+        "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Constitución Española y Ley Orgánica del Tribunal Constitucional: Contiene concordancias, modificaciones resaltadas e índices analíticos (texto legal basico), de S.L. Editorial Colex. Se diferencia por centrarse en régimen local y haciendas locales.",
+      "texto": "Código de comercio y Leyes Mercantiles: Concordancias, modificaciones resaltadas, índices analíticos y legislación complementaria (texto legal basico) comparte concordancias e índices analíticos. El código de Régimen Local y de Haciendas Locales se diferencia por su materia local frente a la mercantil.",
       "evidencias": [
         "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370115425"
+        "isbn-9791370115876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2690e14ff943a512",
+  "fuente_hash": "1b0307926fb6042c",
   "origen": "meta-web"
 }

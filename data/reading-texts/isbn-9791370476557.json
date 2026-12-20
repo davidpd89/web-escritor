@@ -1,26 +1,44 @@
 {
   "id": "isbn-9791370476557",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores con formación sanitaria que quieren actualizarse en procedimientos quirúrgicos oncológicos de cirugía general y del aparato digestivo. Quien no tenga esa base o busque una lectura divulgativa sobre el cáncer encontrará un texto demasiado especializado.",
+      "texto": "Especialistas y estudiantes avanzados de cirugía general y aparato digestivo que buscan actualizaciones sobre procedimientos oncológicos tienen en este libro una referencia directa. Publicado por Editorial Dykinson con 308 páginas, se centra en la práctica clínica del ámbito digestivo y oncológico. Quienes busquen desarrollo narrativo o divulgación general no encontrarán ese registro aquí.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite manejar sus 308 páginas como obra de consulta en el estudio o en el entorno profesional. Es un formato manejable para un libro de actualización que se consulta por temas, no de principio a fin en una sola lectura.",
+      "texto": "La encuadernación en tapa blanda de Editorial Dykinson, S.l. reúne 308 páginas en castellano como única opción registrada en el catálogo. Al no contar con edición electrónica ni audio en esta ficha, la consulta de sus actualizaciones quirúrgicas depende del ejemplar impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fisiología del aparato digestivo (Textos Universitarios), de Irene Crespo Gómez, Cristina Tomás-Zapico, Antonio Fueyo Silva comparte el ámbito digestivo, pero se centra en bases universitarias frente a las actualizaciones quirúrgicas oncológicas de Eduardo Ferrero Herrero. Respecto a Advice. Valoración integral en esclerosis múltiple, de Jacobo A. Rubio Arias, esta obra delimita su alcance a la cirugía general y del aparato digestivo en 308 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387540531",
+        "isbn-9791370475369"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f4d57e7bb7dfa72",
-  "origen": "meta-web"
+  "fuente_hash": "9e62888b9c1f7863",
+  "origen": "gemini-web"
 }

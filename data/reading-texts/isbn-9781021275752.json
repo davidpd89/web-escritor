@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Misterios De Barcelona... se dirige a lectores de novela histórica interesados en relatos vinculados a una ciudad concreta. La obra de Josep Nicasi Milà de la Roca tiene 312 páginas y encaja menos con quienes buscan fantasía, ciencia ficción o una narración breve. Su clasificación orienta hacia la ficción de ambientación histórica.",
+      "texto": "Barcelona constituye el escenario de referencia de Los Misterios De Barcelona..., de Josep Nicasi Milà de la Roca. La obra pertenece a la novela histórica y plantea su identidad narrativa alrededor de los misterios asociados a esa ciudad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los Misterios De Barcelona... se presenta en tapa blanda, con 312 páginas en castellano. Este formato permite llevar el volumen, marcar el punto de lectura y conservarlo en una biblioteca física. La edición de Legare Street Press reúne el texto en un libro de extensión intermedia.",
+      "texto": "Los Misterios De Barcelona... tiene 312 páginas en la edición de tapa blanda publicada por Legare Street Press. El volumen está en castellano, lleva el ISBN 9781021275752 y tiene fecha editorial del 18 de julio de 2023.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "idioma",
-        "editorial"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Diablo En Palacio..., de Ramón Ortega y Frías, comparte con Los Misterios De Barcelona... un título que anuncia elementos de intriga vinculados a un lugar concreto, aunque cambia Barcelona por un palacio. El Horóscopo: Novela Histórica..., de Alexandre Dumas, también pertenece a la novela histórica, pero sitúa el horóscopo como elemento central de su título, mientras que Josep Nicasi Milà de la Roca destaca los misterios de Barcelona.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781021172082",
+        "isbn-9781021255839"
       ]
     }
   ],

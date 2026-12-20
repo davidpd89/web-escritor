@@ -4,23 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan aventuras en las que confluyen la fantasía y el terror. Se aleja de los gustos de quienes prefieren historias realistas o literatura fantástica sin componentes de horror.",
+      "texto": "El terror psicológico y la fantasía de Todos los viernes a medianoche (Runas), de José Antonio Cotrina Gómez, se dirigen a lectores interesados en personajes sometidos a decisiones extremas. Lara procede de Marasir y ha acumulado cuatro faltas en las pruebas del Emperador; su situación introduce una tensión marcada por el miedo al castigo y la necesidad de resistir.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Todos los viernes a medianoche combina fantasía oscura y terror mediante una competición de obediencia impuesta por el Emperador. Quince participantes reciben encargos semanales cuyo incumplimiento acumula faltas; Lara ya tiene cuatro y sabe que el quinto fracaso implica la muerte. El conflicto se articula alrededor de la coacción, la resistencia y las decisiones necesarias para sobrevivir.",
+      "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer sus 408 páginas en papel y conservar el ejemplar en la biblioteca personal. La edición Kindle resulta más manejable para quienes alternan la lectura entre el móvil y un lector electrónico.",
+      "texto": "Alianza Editorial publica Todos los viernes a medianoche en tapa blanda de 408 páginas y también ofrece una versión Kindle. La edición impresa está escrita en castellano y pertenece a Runas, con José Antonio Cotrina Gómez como autor.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sangrantes (Runas) comparte con Todos los viernes a medianoche la presencia de elementos sobrenaturales y su pertenencia a Runas. Marina Tena Tena presenta a Amalia, que conoce a los fantasmas desde niña; José Antonio Cotrina Gómez sitúa a Lara ante las pruebas mortales de un Emperador. Una parte de lo sobrenatural desde la experiencia con fantasmas y la otra desde un sistema de castigos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370094133"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7aa11ef6cd35a2af",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8b75146353d146ed",
+  "origen": "copilot-web"
 }

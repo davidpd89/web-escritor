@@ -4,50 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cucú, ¡tras! y el espejito del subtítulo definen este libro infantil de Susaeta Ediciones. Sus 12 páginas en libro de cartón se dirigen a la etapa de aparecer y esconderse jugando.",
+      "texto": "Cucú, ¡tras! nombra el juego de aparecer y esconderse que propone Susaeta Ediciones en Espejito. Es un libro de cartón de 12 páginas para los primeros lectores que aún miran más que leen.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "edicion"
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Espejito indica el elemento con el que se juega en Cucú, ¡tras! mientras se pasan las 12 páginas. El gesto de tapar y destapar acompaña ese espejito en cada vuelta de página.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Susaeta Ediciones lo presenta como libro de cartón, registrado en tapa dura, con 12 páginas. No hay Kindle ni audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Susaeta - Eres muy especial (Espejito) comparte el espejito, pero su centro es el mensaje eres muy especial. Susaeta - Animales del bosque (Dame un abrazo) cambia ese recurso por los animales del bosque y el abrazo del subtítulo. Frente a ambos, Susaeta - Cucú, ¡tras! (Espejito) organiza el juego en torno a aparecer y esconderse.",
+      "texto": "Susaeta - Eres muy especial (Espejito) comparte la colección Espejito y su espejo como recurso. Cucú, ¡tras! se diferencia por el juego de esconderse, frente a Susaeta - Animales del bosque (Dame un abrazo), centrado en animales del bosque.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791370342029",
         "isbn-9791370342777"
       ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Puede utilizarse para acompañar el juego del cucú durante la lectura compartida. Un adulto puede alternar la expresión del título con pequeñas pausas y dejar que el niño participe mientras pasa las páginas de cartón.",
-      "evidencias": [
-        "titulo",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura presenta 12 páginas de cartón en castellano. Este soporte facilita que los niños manipulen el ejemplar durante sus primeros acercamientos a la lectura y permite repetir la actividad en sesiones cortas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "idioma"
-      ]
     }
   ],
-  "descartados": [
-    "como_se_utiliza: repite otro bloque",
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: como_se_utiliza, que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "81edc0bc4d26e258",
   "origen": "meta-web"

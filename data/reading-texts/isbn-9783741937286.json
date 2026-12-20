@@ -1,31 +1,47 @@
 {
   "id": "isbn-9783741937286",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos que buscan un libro de arte y diseño, con 516 páginas de Thomas Hauffe. No encaja con quien prefiera ficción o un texto corto para leer de una sentada.",
+      "texto": "Art nouveau 1, de Thomas Hauffe, aborda un movimiento completo dentro de ARTE, no la trayectoria de un único artista. Sus 516 páginas en castellano lo convierten en el volumen más extenso de esta serie citada. Konemann lo incluye en historia, arte y diseño.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Art nouveau 1 (ARTE), de Thomas Hauffe, se ofrece en tapa dura en la edición de Konemann en castellano, con 516 páginas. Con ese grosor, la tapa dura protege mejor el lomo al abrirlo sobre una mesa para consultarlo por partes y al guardarlo en una estantería. Para llevarlo a diario en una mochila resulta menos práctico que un libro ligero, así que encaja mejor como volumen de consulta en casa o para regalar.",
+      "texto": "Konemann publica Art nouveau 1 solo en tapa dura, con 516 páginas en castellano. La entrega numerada como 1 de Thomas Hauffe tiene fecha del 17 de marzo de 2026. No hay Kindle ni audiolibro para consultar este volumen de ARTE.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Art deco (ARTE), de Markus Hattstein, comparte serie con el Art nouveau 1 de Thomas Hauffe y permite pasar de un movimiento al siguiente por el título. Baroque (ARTE), de Kristina Menzel, mantiene el criterio por periodos dentro de ARTE, pero retrocede al barroco. American painting (PINTURA), de Daniel Kiecol, cambia en cambio el eje: ya no es un movimiento europeo en el título, sino la pintura americana.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9783741937040",
+        "isbn-9783741937101",
+        "isbn-9783741937521"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16171e7e07d208b4",
+  "fuente_hash": "fc9e69411a45ef01",
   "origen": "meta-web"
 }

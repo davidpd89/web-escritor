@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan coloreando dibujos de estética kawaii y sienten curiosidad por la cultura japonesa. Las ilustraciones representan establecimientos, calles y especialidades gastronómicas como el sushi y el ramen. Su finalidad es creativa, distinta de la de un cuento infantil o una guía turística.",
+      "texto": "Ilustraciones de estética kawaii centradas en sushi, ramen y calles japonesas definen este cuaderno de Chickie Cafe para colorear. Encaja con quien busca pasar tiempo pintando escenas breves y amables, sin texto narrativo extenso.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 80 páginas para una actividad que requiere intervenir directamente sobre el papel. El ejemplar físico permite aplicar distintas combinaciones cromáticas con rotuladores y distribuir el trabajo de coloreado en varias sesiones.",
+      "texto": "Editorial Alma lo publica únicamente en tapa blanda con 80 páginas en castellano. Al no contar con edición Kindle ni audiolibro, toda la propuesta depende del trazo directo sobre papel.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "formato_edicion",
         "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Mi rincón cozy (Cozy coloring), la obra de Chickie Cafe comparte el formato de coloreado relajado, aunque aquí el repertorio gira en torno a comida y rincones de Japón. Con Mi diario de viajes: Sugerencias, actividades y datos curiosos para tus increíbles aventuras (Lonely Planet Junior) se aleja en mecánica porque no pide escribir relatos ni resolver fichas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388389177",
+        "isbn-9788408319337"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bbc40e252276f002",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

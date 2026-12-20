@@ -1,33 +1,46 @@
 {
   "id": "isbn-9788467967395",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien dibuja manga y quiere practicar manos expresivas en personajes femeninos con las técnicas de Hikaru Hayashi (Go office). Son 176 páginas de Norma Editorial dentro de Como dibujar manga. No encaja con quien busca leer una historia de manga con trama y personajes.",
+      "texto": "Dibujar manos expresivas en personajes femeninos es la tarea concreta de Hikaru Hayashi (Go office). Quien ya dibuja manga y quiere trabajar ese detalle encuentra aquí un manual centrado en manos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Personajes femeninos atractivos: Tecnicas para dibujar manos expresivas: 1 (Como dibujar manga) delimita el tema a las manos dentro del dibujo manga. El título lo identifica como el n.º 1 de Como dibujar manga.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa blanda de Norma Editorial, publicada el 2024-05-03, con 176 páginas en castellano dentro de Como dibujar manga. Ese formato se abre junto al material de dibujo, se consulta por ejercicios de manos expresivas y permite comparar el ejemplo impreso con el trazo propio. No consta Kindle, así que las técnicas de Hikaru Hayashi (Go office) se siguen sobre el papel.",
+      "texto": "Norma Editorial lo edita solo en tapa blanda. Esa edición suma 176 páginas en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
+        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial",
-        "titulo",
-        "autores"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Como dibujar chicas manga: 1 (Como dibujar manga) comparte colección y foco en personajes femeninos. Este volumen se restringe a manos expresivas; Como dibujar chicas manga: 1 (Como dibujar manga) anuncia un alcance más amplio sobre chicas manga.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467959512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9038ddeb3452df33",
+  "fuente_hash": "b0a77c56c77db4e6",
   "origen": "meta-web"
 }

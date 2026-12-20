@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que siguen a Animalize21 y disfrutan de aventuras con humor alrededor de un concurso de youtubers. No encaja con quien busque una historia larga o sin referencias a creadores, porque tiene 144 páginas y gira en torno a ese mundo.",
+      "texto": "El Gran Concurso de Youtubers centra El Rulas 5, aventura infantil con humor de Animalize21. El título lo identifica como el n.º 5 dentro de Jóvenes influencers.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato resistente para llevarlo en la mochila, releerlo y regalarlo. Sus 144 páginas lo hacen manejable para lecturas cortas antes de dormir o en trayectos.",
+      "texto": "Destino Infantil & Juvenil edita El Rulas 5. El Rulas y el Gran Concurso de Youtubers. (Jóvenes influencers) en tapa dura. Son 144 páginas en castellano, sin otro formato en la lista.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Rulas 4. El Rulas atrapado en el mundo gamer (Jóvenes influencers) precede en numeración a El Rulas 5. El Rulas y el Gran Concurso de Youtubers. (Jóvenes influencers). El mundo gamer del cuarto contrasta con el concurso de Youtubers del quinto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408299462"
       ]
     }
   ],

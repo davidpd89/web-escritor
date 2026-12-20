@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busque misterio y thriller con fondo histórico en la obra de Javier Sierra. No encaja con quien busque un relato breve, porque El fuego invisible tiene 528 páginas.",
+      "texto": "El fuego invisible (Biblioteca Javier Sierra) corresponde a lectores adultos interesados en el misterio y el thriller. Javier Sierra firma esta obra, incluida en Biblioteca Javier Sierra, una colección que también reúne otros títulos del autor. Su clasificación sitúa la lectura dentro de la narrativa de misterio.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es el libro de bolsillo de Booket, con 528 páginas. El formato reducido facilita llevar una novela larga, aunque por su grosor se lee mejor en casa, en sesiones continuadas. Quien prefiera leer en el móvil no tiene aquí alternativa digital.",
+      "texto": "El fuego invisible (Biblioteca Javier Sierra) tiene 528 páginas en tapa blanda. Booket publicó esta edición de bolsillo de Javier Sierra en castellano en febrero de 2025. El volumen lleva el ISBN 9788408293880.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La cena secreta (Biblioteca Javier Sierra) comparte con El fuego invisible (Biblioteca Javier Sierra) su pertenencia a la colección Biblioteca Javier Sierra y su vinculación con el misterio. Javier Sierra firma ambas obras, pero sus títulos anuncian elementos distintos: una cena caracterizada como secreta frente a un fuego invisible. Son referencias narrativas diferentes dentro de la misma colección.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408325796"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b674bdbab972866d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

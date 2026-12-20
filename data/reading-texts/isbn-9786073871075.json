@@ -4,23 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de narrativa contemporánea que prefieren obras de extensión contenida. Sus 160 páginas encajan menos con quienes buscan una lectura larga para mantener durante varias semanas.",
+      "texto": "Una casa sola / A Lonely House, de Selva Almada, pertenece a la narrativa contemporánea y utiliza una casa aislada como referencia central del título. La denominación combina español e inglés, mientras que la edición está publicada en castellano. Su planteamiento se sitúa en la ficción contemporánea vinculada a ese espacio.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 160 páginas, una extensión que facilita transportar el ejemplar durante los desplazamientos. El formato permite retomar la lectura en sesiones breves sin manejar un volumen demasiado extenso.",
+      "texto": "Una casa sola / A Lonely House tiene 160 páginas en tapa blanda. Penguin Random House Grupo Editorial publica esta edición de Selva Almada en castellano, identificada con el ISBN 9786073871075. El volumen conserva en su título las denominaciones española e inglesa.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónica de la lumbre / Chronicle of the Fire, de Geney Beltrán, comparte con Una casa sola / A Lonely House, de Selva Almada, su presentación mediante un título en español acompañado de su equivalente inglés. La diferencia temática está en los referentes anunciados: Crónica de la lumbre utiliza el fuego, mientras que Una casa sola sitúa una vivienda aislada como elemento central.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786073847940"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "07987e0f3b8c2946",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

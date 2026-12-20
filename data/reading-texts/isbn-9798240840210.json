@@ -1,30 +1,45 @@
 {
   "id": "isbn-9798240840210",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Diana Trejos de Villegas y busca un texto breve sobre economía centrado en liderazgo del siglo XXI. No encaja con quien espera ficción o un tratado largo, porque consta de 50 páginas.",
+      "texto": "El poder del liderazgo del siglo XXI, de Diana Trejos de Villegas, se centra en el liderazgo dentro del contexto empresarial contemporáneo. Su delimitación temporal sitúa el tema en el siglo XXI, por lo que interesa a quienes buscan reflexionar sobre la dirección de personas y organizaciones en ese marco.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda en la edición de Diana Trejos de Villegas, con 50 páginas. Ese formato facilita anotar y consultarlo en reuniones sin necesidad de dispositivo.",
+      "texto": "El poder del liderazgo del siglo XXI cuenta con 50 páginas en tapa blanda. Diana Trejos de Villegas figura como autora y editora de esta publicación en castellano, fechada el 31 de agosto de 2026. El ejemplar está identificado con el ISBN 9798240840210.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Liderazgo silencioso: El poder de influir sin hacer ruido, de Fernando Díez Ruiz, comparte con El poder del liderazgo del siglo XXI el interés por la influencia y el liderazgo. El primero delimita su enfoque a una forma de influir sin recurrir al protagonismo, mientras que el segundo plantea el liderazgo desde una perspectiva temporal centrada en el siglo XXI.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388406393"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ddc7d6f91c1d86cc",
-  "origen": "meta-web"
+  "fuente_hash": "98a296e281a6e820",
+  "origen": "copilot-web"
 }

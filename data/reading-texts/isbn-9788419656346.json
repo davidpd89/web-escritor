@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la astrología desde una perspectiva espiritual, especialmente en su relación con el concepto del alma. Su planteamiento temático se distingue del estudio científico de los cuerpos celestes y de las lecturas centradas en doctrinas religiosas concretas.",
+      "texto": "Hans Thörn Durefelt y Martina Thörn Durefelt firman Astrología para el alma, publicado por Kepler. Sus 216 páginas vinculan la astrología con el alma, no con un horóscopo por signos nombrado en el título.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 216 páginas en castellano y permite acompañar la lectura con anotaciones personales o señalar pasajes para retomarlos después. Kindle facilita la relectura mediante marcadores digitales, búsquedas de palabras y ajustes del tamaño de letra en dispositivos compatibles.",
+      "texto": "Kepler ofrece Astrología para el alma en tapa blanda, Kindle y audiolibro. El impreso lleva el ISBN 9788419656346 y suma 216 páginas en castellano. Su fecha editorial es 2026-11-17.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "isbn13",
         "numero_paginas",
-        "idioma"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los signos del Zodiaco y el amor, de Linda Goodman, limita su título a los signos y el amor. Astrología para el alma, de Hans Thörn Durefelt y Martina Thörn Durefelt, plantea la astrología desde el alma.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416344499"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59f5c9b6e33b5392",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fb51d372b215eb5a",
+  "origen": "meta-web"
 }

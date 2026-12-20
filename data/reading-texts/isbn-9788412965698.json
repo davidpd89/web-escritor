@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan una obra breve, de 70 páginas, para alternar con lecturas más extensas. Se aleja de los intereses de quienes prefieren una novela con personajes y una trama continuada.",
+      "texto": "El eco en el vacío: 6 (im-verso), de Jorge Gutiérrez Diego, pertenece a la poesía y utiliza una imagen relacionada con el sonido y la ausencia en su título. La obra tiene 70 páginas y aparece vinculada a im-verso, con el número 6 como identificación editorial.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de La Jungla de las Letras tiene 70 páginas y ocupa poco espacio en el bolso o la mochila. Al tratarse de una obra poética breve, el formato físico permite alternar lecturas cortas con relecturas más pausadas. También facilita marcar versos, anotar interpretaciones personales en los márgenes y recuperar pasajes sin depender de un dispositivo electrónico.",
+      "texto": "La Jungla de las Letras publica El eco en el vacío: 6 (im-verso) en tapa blanda, con 70 páginas en castellano. La edición de Jorge Gutiérrez Diego pertenece a im-verso y presenta una extensión breve para esta obra poética, publicada en julio de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la entrada de la noche - At night´s door, de Lázaro Castillo, comparte con El eco en el vacío: 6 (im-verso) el uso de imágenes que evocan espacios y situaciones de incertidumbre. La diferencia está en el motivo anunciado: Lázaro Castillo utiliza la llegada de la noche y un título bilingüe, mientras que Jorge Gutiérrez Diego contrapone el eco y el vacío.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789591023100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "64b307486960da3a",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

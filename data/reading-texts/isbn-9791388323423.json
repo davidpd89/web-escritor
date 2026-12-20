@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ensayo e historia en un volumen extenso de Alberto Fernández Teruel y Antonio González Serrano. Sus 420 páginas piden lectura adulta y pausada; no encaja con quien prefiera ficción o un texto breve.",
+      "texto": "Alberto Fernández Teruel y Antonio González Serrano firman a dos manos El candil, la lumbre y las telarañas danzaban con el poniente: 1, adscrito a historia y ensayo. Edición Punto Didot lo publica en 420 páginas, con el 1 incorporado al título.",
       "evidencias": [
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Edición Punto Didot, con 420 páginas en castellano. Es formato para leer en casa, subrayar y volver sobre pasajes de historia y ensayo sin cargar una encuadernación rígida. Para llevarlo a diario resulta voluminoso, y no consta edición digital entre los formatos disponibles.",
+      "texto": "420 páginas en tapa blanda y en castellano tiene este volumen de Edición Punto Didot, fechado el 2026-11-09. No figura en Kindle ni en audiolibro, pese a su extensión.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El deber de resistir: Memoria y luchas del Pueblo Gitano (GEBARA) acota su memoria a las luchas del Pueblo Gitano. El candil, la lumbre y las telarañas danzaban con el poniente: 1 se titula con objetos domésticos y el poniente, y el título lo identifica como el n.º 1.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410246874"
       ]
     }
   ],

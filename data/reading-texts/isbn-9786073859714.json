@@ -4,33 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia política americana y en los antecedentes de las crisis internacionales. Sus 544 páginas de no ficción se apartan de las lecturas breves de divulgación y de las novelas de entretenimiento.",
+      "texto": "Interesa a quienes buscan una obra extensa sobre the United States, Central America, and the Making of a Crisis en castellano. Jonathan Blitzer reúne 544 páginas bajo el sello de Penguin Random House Grupo Editorial.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Jonathan Blitzer aborda la formación de una crisis desde una perspectiva histórica y política. El planteamiento vincula distintos territorios americanos y sitúa el origen de la crisis en el centro del análisis.",
+      "texto": "La geopolítica regional y la formación histórica de una crisis migratoria y política estructuran el argumento. Su planteamiento combina historia y ensayo con lectura centrada en el poder y la actualidad.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 544 páginas, una extensión que permite distribuir la lectura en varias sesiones. El soporte físico facilita las anotaciones y la recuperación de pasajes durante consultas posteriores.",
+      "texto": "Penguin Random House Grupo Editorial edita este título únicamente en tapa blanda, con 544 páginas. No figura alternativa en Kindle ni en audiolibro dentro de los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cártel de Sinaloa / The Sinaloa Cartel, de Diego Enrique Osorno se aproxima por la dimensión política y de conflicto de su asunto, aunque delimita un caso distinto. Cuatro fronteras: Una reinterpretación de la geopolítica europea, de Sergi Lara desplaza el foco hacia otro espacio geográfico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798890986672",
+        "isbn-9788417951665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "17f8f332a748d1a3",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

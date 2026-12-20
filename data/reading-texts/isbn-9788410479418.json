@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rivales perfectos, de Begoña F. Baílez, encaja con quien busca una novela de romance larga para leer durante varios días. Con 804 páginas, no encaja con quien busque una historia corta o una lectura de una tarde.",
+      "texto": "804 páginas convierten Rivales perfectos, de Begoña F. Baílez, en un romance de extensión muy superior a la habitual del lote. La rivalidad del título marca el conflicto romántico anunciado.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 804 páginas forman un volumen extenso que se lee mejor en casa y se presta a marcar escenas. En Kindle, el mismo libro se lleva entero en el móvil sin cargar con su peso.",
+      "texto": "Ediciones Kiwi reúne las 804 páginas en tapa blanda. También consta en Kindle, sin audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de una periodista (ROMANTICA), también de Begoña F. Baílez, anuncia forma de diario y una periodista, frente a la rivalidad de Rivales perfectos. Horneando la Navidad sitúa su título en Navidad y en hornear.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410479845",
+        "isbn-9788410479531"
       ]
     }
   ],

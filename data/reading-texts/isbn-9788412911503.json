@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica con misterio y una extensión media, de 306 páginas, suficiente para desarrollar época e intriga sin llegar a un tomo muy grueso. La firma de Pavel Giroud, la edición de Editorial Traveler y el título Habana Nostra orientan sobre autor y escenario anunciado antes de abrirlo. No encaja con quien prefiera fantasía o una historia contemporánea sin marco histórico.",
+      "texto": "Pavel Giroud titula su novela Habana Nostra, de 306 páginas, publicada por Editorial Traveler. La editorial la incluye en narrativa contemporánea. Habana queda así como centro nominal de una novela extensa en castellano.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "autores",
+        "titulo",
+        "numero_paginas",
         "editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Traveler es en tapa blanda, con 306 páginas, un tamaño práctico para leer a diario y llevar en bolso o mochila. La cubierta flexible se maneja bien en trayectos y en sesiones largas, aunque se dobla con más facilidad que una rígida. Para regalar o prestar, conviene proteger las esquinas durante el transporte.",
+      "texto": "Editorial Traveler publica Habana Nostra impresa en tapa blanda. La edición en castellano suma 306 páginas, sin Kindle ni audiolibro citados. Su fecha es 2024-10-31 y su ISBN, 9788412911503.",
       "evidencias": [
         "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conspiración en Londres, de Felipe Pigna, une una ciudad y una conspiración en su título. Habana Nostra, de Pavel Giroud, se diferencia por nombrar Habana como centro nominal de la novela.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408329688"
       ]
     }
   ],

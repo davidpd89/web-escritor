@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que prefieren un volumen breve, de 96 páginas, firmado por Manuel Fabián Trigos Baena. No es una novela ni un libro infantil: La hoguera (Eria) se sitúa en poesía y narrativa contemporánea según su clasificación editorial.",
+      "texto": "Manuel Fabián Trigos Baena titula La hoguera (Eria) con una imagen única, la hoguera, como centro del libro. Son 96 páginas dentro de Eria, por lo que la lectura completa es breve y se puede abordar en pocas sesiones. Eolas Ediciones lo publica el 23 de marzo de 2026.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, un formato ligero para llevar y leer por partes un libro de 96 páginas. Para quien lo quiera conservar en una estantería de poesía, esa cubierta flexible exige más cuidado que una tapa dura.",
+      "texto": "Eolas Ediciones edita La hoguera (Eria) solo en tapa blanda y en castellano. El volumen suma 96 páginas en ese formato, sin tapa dura, Kindle ni audiolibro entre las opciones registradas. La fecha editorial indicada es el 23 de marzo de 2026.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cantos de experiencia comparte con La hoguera (Eria) la escritura poética articulada en piezas breves. Frente a William Blake, Manuel Fabián Trigos Baena concentra su título en la hoguera y publica dentro de Eria.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412085464"
       ]
     }
   ],

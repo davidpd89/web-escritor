@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo que se acerquen a Matar al hombre (para matar al padre), de Manuel Mañero. No encaja con quien busque una novela o una lectura infantil, porque sus 192 páginas se presentan como ensayo.",
+      "texto": "Manuel Mañero titula su ensayo Matar al hombre (para matar al padre), con hombre y padre como términos enfrentados. Ciudadela Libros lo incluye en ensayo y lo publicó el 2025-02-24. Sus 192 páginas delimitan una reflexión breve y concentrada.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa blanda, un formato ligero para transportar sus 192 páginas. Resulta práctico para leer en papel y anotar al margen.",
+      "texto": "Ciudadela Libros lo vende únicamente en Tapa blanda, con 192 páginas en castellano. La fecha editorial es 2025-02-24 para este ensayo de Manuel Mañero. No consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contra todo esto: Un manifiesto rebelde (Hispánica), de Manuel Rivas, se presenta como manifiesto, frente al ensayo de Manuel Mañero. Examen de mi padre (Mapa de las lenguas) (Hispánica), de Jorge Volpi, comparte la referencia al padre en el título con otro planteamiento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420431857",
+        "isbn-9788420431420"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b72aeb78ce42510e",
+  "fuente_hash": "2972c2c6e99b190b",
   "origen": "meta-web"
 }

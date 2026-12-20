@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lee esto (cuando necesites una señal) / Read This (When You Need a Sign) se dirige a lectores adultos que buscan libros de autoayuda y desarrollo personal. Ali Begun firma una obra cuyo título plantea la lectura como respuesta a un momento de necesidad personal. No pertenece al ámbito de la ficción narrativa.",
+      "texto": "Ali Begun firma un título catalogado en autoayuda bajo el sello de Penguin Random House Grupo Editorial. Su extensión de 256 páginas en castellano encaja con quienes buscan lecturas breves de desarrollo personal publicadas el 2026-12-08.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 256 páginas de Lee esto (cuando necesites una señal) / Read This (When You Need a Sign) en papel, para leer y consultar pasajes. Kindle permite acceder al texto desde un dispositivo electrónico y el audiolibro cambia la lectura por la escucha. Son tres maneras de utilizar una misma obra de desarrollo personal.",
+      "texto": "Tapa blanda reúne 256 páginas en la edición de Penguin Random House Grupo Editorial con ISBN 9786073877268. Quienes prefieran lectura digital o escucha cuentan también con Kindle y Audiolibro dentro de los formatos disponibles.",
       "evidencias": [
-        "titulo",
+        "formato_edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agotamiento digital. Reglas simples para recuperar tu vida / Digital Exhaustion: Simple Rules for Reclaiming Your Life, de Paul Leonardi comparte el enfoque práctico de bienestar cotidiano que rodea a Lee esto (cuando necesites una señal) / Read This (When You Need a Sign). Frente a Anatomía del corazón: Compasión budista para transformar tu vida / A Fearless Heart: How the Courage to Be Compassionate Can Transform Our Lives, de Thupten Jinpa, el título de Ali Begun no se apoya en un marco budista explícito.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073866927",
+        "isbn-9786073864572"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5b1c78599f3e50cc",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

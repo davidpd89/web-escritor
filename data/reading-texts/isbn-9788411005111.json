@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jerónimo Andreu escribe una crónica sentimental de Interviú en 464 páginas. Quien busque una novela o una historia general encontrará aquí un relato ligado a esa publicación concreta.",
+      "texto": "Los desnudos y los muertos: Una crónica sentimental de Interviú, de Jerónimo Andreu, se centra en la historia de Interviú desde una perspectiva de crónica. El subtítulo identifica la publicación como eje del relato y añade una dimensión sentimental al enfoque. Su orientación combina historia con cuestiones relacionadas con la actualidad política y empresarial.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Jerónimo Andreu firma una crónica sentimental de Interviú en 464 páginas: en tapa blanda es un tomo para leer por sesiones, marcar páginas y volver a un nombre concreto. En Kindle se aligera el peso en trayectos largos y en audiolibro la crónica se sigue de oído, con menos facilidad para localizar una fecha o un pasaje exacto.",
+      "texto": "Los desnudos y los muertos: Una crónica sentimental de Interviú puede elegirse en tapa blanda, Kindle o audiolibro. La edición impresa de Ediciones Península tiene 464 páginas y está publicada en castellano. Kindle ofrece lectura digital y el audiolibro permite escuchar la obra de Jerónimo Andreu.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "De dónde venimos: Lo que nos une y lo que nos divide (Tiempo de Memoria), de Géraldine Schwarz, también mira al pasado compartido. Los desnudos y los muertos: Una crónica sentimental de Interviú se diferencia por atar esa mirada a Interviú.",
+      "texto": "Las élites que dominan España: Una historia alternativa desde 1939 (NO FICCIÓN), de Andrés Villena Oliver, comparte con Los desnudos y los muertos: Una crónica sentimental de Interviú el interés por la historia y las relaciones de poder. Andrés Villena Oliver plantea un recorrido por las élites españolas desde 1939, mientras que Jerónimo Andreu utiliza la trayectoria de Interviú como centro de su crónica. La diferencia está entre una historia de las élites y otra articulada alrededor de una publicación.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411077682"
+        "isbn-9791387839260"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f5b3e5d53db631f",
-  "origen": "meta-web"
+  "fuente_hash": "639f5776ebf86768",
+  "origen": "copilot-web"
 }

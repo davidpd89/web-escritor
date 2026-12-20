@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Combina el interés por los enigmas con el gusto por las historias de ambientación histórica narradas mediante viñetas. El título lo identifica como el n.º 4, por lo que encaja menos con quienes buscan iniciar una colección desde el principio o prefieren novelas históricas exclusivamente en prosa.",
+      "texto": "Los misterios de la residencia kaika vol. 4, de AMEISHI, combina cómic, misterio y novela histórica en su clasificación. El escenario de la residencia y su numeración como vol. 4 marcan a quién le encaja dentro de la serie.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física en tapa blanda reúne 178 páginas en castellano. Su encuadernación flexible facilita el transporte y permite consultar páginas anteriores durante la lectura, algo práctico para quienes acostumbran a revisar detalles visuales en las historias de misterio.",
+      "texto": "AMEISHI aparece en Milky Way Ediciones con Los misterios de la residencia kaika vol. 4 únicamente en tapa blanda. Son 178 páginas en castellano, ISBN 9791388495106 y publicación editorial el 2026-10-29, sin versión Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
-        "categorias"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asesinatos en el Harem Imperial 04 sitúa crímenes en un harem imperial, mientras Los diarios de la boticaria núm. 14 sigue otra serie numerada. Los misterios de la residencia kaika vol. 4 concentra su intriga en una residencia, con AMEISHI.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388487347",
+        "isbn-9791387885625"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "794799bac1c66dbd",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

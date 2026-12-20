@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que leen manga y buscan un tomo de 224 páginas de Santi Casas. Quien prefiera una historia cerrada en un solo libro debe tener en cuenta que el título lo identifica como el n.º 1.",
+      "texto": "Maldito abre con un 1 la aportación de Santi Casas a Universo Planeta Manga. Planeta Manga: Maldito: 1 (Universo Planeta Manga) permite empezar por el primer tomo sin entrar en una numeración ya avanzada. Su orientación juvenil y la cabecera Planeta Manga sitúan al lector buscado.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, el formato habitual para seguir las viñetas de sus 224 páginas y guardarlo junto a otros tomos. Para leerlo fuera de casa, ese ejemplar de Planeta Cómic es la opción disponible.",
+      "texto": "224 páginas en tapa blanda forman el tomo de Planeta Cómic. No consta otro formato para Planeta Manga: Maldito: 1 (Universo Planeta Manga).",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Planeta Manga: Brain Rot (Universo Planeta Manga) comparte cabecera y universo, pero cambia el título central de Maldito a Brain Rot. Planeta Manga: Mientras Yubooh duerme nº 05: 5 (Universo Planeta Manga) ya va por el cinco frente a este primer tomo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387780913",
+        "isbn-9791387921811"
       ]
     }
   ],

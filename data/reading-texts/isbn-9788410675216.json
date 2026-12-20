@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Regina Wagner ofrece una breve historia de Guatemala dentro de Breves historias de países de América. Quien busque una monografía extensa o historia de otro país tendrá aquí una síntesis de 200 páginas centrada en Guatemala.",
+      "texto": "La historia de Guatemala es el objeto de estudio de Breve historia de Guatemala (Breves historias de países de América), de Regina Wagner. Su pertenencia a la colección Breves historias de países de América sitúa el contenido dentro de una serie dedicada al pasado de distintos países del continente.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle conviven para estas 200 páginas: papel para subrayar y prestar, Kindle para llevarlo en el móvil o en un lector. No consta audiolibro entre los formatos disponibles.",
+      "texto": "Breve historia de Guatemala (Breves historias de países de América) puede elegirse en tapa blanda o Kindle. La edición impresa de Los Libros de la Catarata tiene 200 páginas en castellano y se publicó el 26 de enero de 2026; Kindle constituye la alternativa digital del mismo título.",
       "evidencias": [
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Constitución de las Provincias Unidas del Centro de América: 37 (Leyes) comparte con Breve historia de Guatemala (Breves historias de países de América) el interés por el pasado centroamericano. La primera se centra en un texto constitucional de las Provincias Unidas del Centro de América, mientras que Regina Wagner dedica su obra a la historia de Guatemala como país.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788498161359"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c6e127aec578fc9e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

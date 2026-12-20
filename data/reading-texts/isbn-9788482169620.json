@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuaderno de campo para observar la naturaleza cercana, Entornos urbanos: Cuaderno de campo para jovenes naturalistas: 3, de Jonathan Rubines, encaja con lectores jóvenes curiosos por el entorno. Quien busque ficción narrativa o un manual técnico especializado no se verá reflejado en este planteamiento.",
+      "texto": "Jóvenes naturalistas es el destinatario que nombra el propio título Entornos urbanos: Cuaderno de campo para jovenes naturalistas: 3. Jonathan Rubines firma este cuaderno de 168 páginas, identificado por el título como el n.º 3.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 168 páginas en tapa blanda, la edición de Sua Edizioak pensada para la lectura en castellano es manejable para llevar en paseos cortos y tomar notas al aire libre. El título lo identifica como el n.º 3 dentro de su serie, lo que ayuda a situarlo como continuación si ya se sigue el cuaderno de campo. Al no contar con edición digital ni audiolibro en el catálogo, conviene decidirse por ella si se busca un soporte físico para anotar y consultar.",
+      "texto": "Sua Edizioak edita Entornos urbanos: Cuaderno de campo para jovenes naturalistas: 3 en Tapa blanda y en castellano. Jonathan Rubines firma 168 páginas, con ISBN 9788482169620 y fecha 2026-04-08. Tapa blanda es el único formato recogido para este cuaderno identificado en el título con el 3.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
+        "titulo",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "formatos_disponibles"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi primer cuaderno de campo (Ilustrados), de Miquel Baidal, Esperanza Jiménez, Vanessa González, coincide en el formato de cuaderno de campo. Entornos urbanos se centra en la ciudad y lleva el n.º 3 en el título, mientras aquel se presenta como primer cuaderno.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408318514"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f8b0fa62c3ede5fa",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

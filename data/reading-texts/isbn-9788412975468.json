@@ -4,25 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Katja Gehrmann sitúa a un oso de ciudad en el bosque en un libro infantil de 112 páginas. Quien busque una novela para adultos o un texto sin ese protagonista animal no encaja con la propuesta.",
+      "texto": "Oso de ciudad en el bosque, de Katja Gehrmann, es una obra infantil cuyo título sitúa a un oso procedente de la ciudad en un entorno forestal. Ese contraste entre ciudad y bosque constituye el punto de partida que identifica la propuesta. Lóguez Ediciones publica el libro en castellano, con una extensión de 112 páginas.",
       "evidencias": [
-        "autores",
         "titulo",
-        "sinopsis_editorial",
+        "autores",
+        "categorias",
+        "editorial",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "112 páginas en tapa dura aguantan mejor el manejo repetido en casa o en el aula. Ese formato también facilita regalarlo y conservarlo en la estantería infantil.",
+      "texto": "Oso de ciudad en el bosque tiene 112 páginas en tapa dura. Lóguez Ediciones publica esta edición de Katja Gehrmann en castellano, con fecha editorial de mayo de 2026. La encuadernación corresponde al volumen infantil protagonizado por un oso de ciudad en un entorno forestal.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bienvenido al bosque, de Susaeta Ediciones, comparte con Oso de ciudad en el bosque la ambientación forestal y su orientación hacia el público infantil. La diferencia está en el planteamiento del título: Bienvenido al bosque presenta el entorno como destino de la lectura, mientras que Katja Gehrmann introduce un personaje concreto, un oso de ciudad, dentro de ese espacio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370341732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2e5c8172e1af5d83",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

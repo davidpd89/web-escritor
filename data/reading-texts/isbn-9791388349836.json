@@ -4,46 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tomás Fernández Cantos firma La metamorfosis ilustrada por Tomás Fernández, incluida en cómic y novela gráfica. Quien busca una versión ilustrada, y no solo texto, tiene ese rasgo en el propio título.",
+      "texto": "Tomás Fernández Cantos ilustra La metamorfosis en 78 páginas clasificadas como cómic y novela gráfica. Quien busque una versión gráfica breve y en castellano tiene esa extensión y ese idioma como referencias concretas.",
       "evidencias": [
         "autores",
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Liberlibro.com A.c. firma esta versión ilustrada por Tomás Fernández, con Tomás Fernández Cantos como autor y texto en castellano. Sus 78 páginas, la tapa blanda y la publicación del 4 de diciembre de 2026 la separan de una edición solo textual.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
         "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "78 páginas en tapa blanda forman el volumen ilustrado de Tomás Fernández Cantos publicado por Liberlibro.com A.c. el 2026-12-04. No consta Kindle ni audiolibro, por lo que las ilustraciones se consultan en esa edición impresa en castellano.",
-      "evidencias": [
-        "numero_paginas",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Liberlibro.com A.c. identifica el volumen por la ilustración de Tomás Fernández ya en el título. Son 78 páginas en tapa blanda y en castellano, con fecha editorial del 4 de diciembre de 2026.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "78 páginas en tapa blanda es la única presentación citada. No constan tapa dura, Kindle ni audiolibro para La metamorfosis ilustrada por Tomás Fernández.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Chomsky: Una guía ilustrada (Filosofía - Filosofía y Ensayo), de John Maher, comparte lo ilustrado con La metamorfosis ilustrada por Tomás Fernández. Difieren en el asunto: una guía sobre Chomsky frente a una metamorfosis ilustrada por Tomás Fernández.",
+      "texto": "300 Miller comparte el terreno gráfico, pero su título remite a otro referente y a MILLER,FRANKIVARLEY,LYNN. Aquí Tomás Fernández Cantos ilustra La metamorfosis en solo 78 páginas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788430994281"
+        "isbn-9788467981469"
       ]
     }
   ],

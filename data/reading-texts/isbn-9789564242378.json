@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un álbum de 34 páginas sobre brotes, de Helen Martínez Ferreira, editado por Ediquid en castellano. No encaja con quien busque novela extensa o manual técnico, porque es un título breve incluido en infantil, autoayuda con 34 páginas.",
+      "texto": "El guardián de los brotes, de Helen Martínez Ferreira, pertenece a la literatura infantil y utiliza la figura de un guardián vinculada a los brotes como referencia central. La obra tiene 34 páginas y se sitúa también en el ámbito de la autoayuda según su clasificación editorial, lo que añade una orientación de desarrollo personal a su presentación.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 34 páginas de Ediquid se guardan fácil en mochila y se leen en voz alta; en Kindle, el mismo texto de El guardián de los brotes se lleva entero en el móvil para lectura en cualquier momento.",
+      "texto": "El guardián de los brotes puede elegirse en tapa blanda o Kindle. La edición impresa de Ediquid tiene 34 páginas en castellano y corresponde al ISBN 9789564242378; Kindle ofrece la alternativa de lectura digital de la obra de Helen Martínez Ferreira.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No sé cómo decirlo, de Agustina Escobar Aguirre, comparte con El guardián de los brotes su orientación infantil y la vinculación con cuestiones de desarrollo personal. El primero trata la expresión de los sentimientos y la petición de ayuda; Helen Martínez Ferreira presenta una obra cuyo título gira alrededor de un guardián y los brotes, con una clasificación que incluye infantil y autoayuda.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789564242446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a587a0824c8cb09b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,23 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en historias que combinan ciencia ficción y romance. Esa combinación la aleja tanto de la novela sentimental estrictamente realista como de las obras de ciencia ficción centradas exclusivamente en cuestiones científicas.",
+      "texto": "Erya y Laura Campos firman La última luna (Matchstories Fantasy), novela juvenil de ciencia ficción y romance de 384 páginas. La luna del título y la marca Matchstories Fantasy sitúan la historia en un marco fantástico juvenil.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 384 páginas en un ejemplar físico con cubierta flexible. Kindle facilita la lectura desde dispositivos compatibles, con tamaño de letra ajustable y sin necesidad de transportar el volumen.",
+      "texto": "La última luna (Matchstories Fantasy), de Erya y Laura Campos, se puede leer en tapa blanda o en Kindle en Ediciones Martínez Roca desde el 2026-06-10. La edición impresa tiene 384 páginas en castellano. El audiolibro no está entre los formatos disponibles para esta novela juvenil.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Luna 174: 60 (Luna roja), de Clara Duarte, también pone la luna en el título, con numeración 174 y colección Luna roja. La sexta facción 1 - La sexta facción (Veronica Roth), de Veronica Roth, se diferencia por anunciar una facción y un primer volumen.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427257672",
+        "isbn-9788424665265"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "611346d333f24d71",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

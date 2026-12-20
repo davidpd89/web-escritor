@@ -1,29 +1,39 @@
 {
   "id": "isbn-9791370651848",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita resolver dudas concretas sobre donaciones de bienes y dinero, tanto si es donante como donatario, y quiere las claves del ISD y otros tributos explicadas paso a paso. No encaja con quien busque una novela o una lectura general, porque Donar bienes y dinero: implicaciones fiscales para ambas partes. Paso a paso: Claves tributarias para donantes y donatarios: Tratamiento de las donaciones en el ISD y otros tributos es un manual de Derecho de Departamento de Documentación Iberley.",
+      "texto": "Donantes y donatarios aparecen como las dos partes afectadas por donar bienes y dinero. El tratamiento de las donaciones en el ISD y otros tributos marca las claves tributarias del volumen. Departamento de Documentación Iberley lo plantea paso a paso.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, y con 190 páginas funciona como manual de consulta para subrayar y tener a mano en el despacho. Al ser de Colex y en tapa blanda, está pensado para uso práctico y no para lectura en móvil o escucha.",
+      "texto": "190 páginas en castellano integran la edición de Colex con tapa blanda. El planteamiento Paso a paso acompaña a las claves tributarias para donantes y donatarios.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
+        "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo aplicar la exención por reinversión en vivienda habitual. Paso a paso: Todas las claves para aplicar con éxito este beneficio fiscal (requisitos, ... que pueden generar dudas) (monografico) comparte el análisis de un beneficio fiscal concreto. Su supuesto es reinvertir en vivienda habitual, no donar bienes y dinero en el ISD.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370650421"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03394b790fc8ea00",
+  "fuente_hash": "c8d4d11884874468",
   "origen": "meta-web"
 }

@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Natalia Belchí firma Debajo del muérdago, una novela romántica de 348 páginas. Interesa a quien busca romance en un solo volumen extenso; quien prefiera relatos breves o una historia cerrada en menos páginas encontrará una extensión distinta.",
+      "texto": "Natalia Belchí firma Debajo del muérdago, clasificado en romance y publicado por Pato Ediciones. Sus 348 páginas dan extensión de novela al motivo del muérdago que anuncia el título. Quien busca romance contemporáneo en castellano tiene aquí una propuesta centrada en ese elemento.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Debajo del muérdago, de Natalia Belchí, llega en tapa blanda de Pato Ediciones con 348 páginas, un grosor pensado para leer en casa, marcar escenas y prestarlo después sin cargar una encuadernación rígida. Al no haber Kindle, quien suela leer en el móvil o en lector electrónico tendrá que contar con el ejemplar físico en el bolso y en la estantería.",
+      "texto": "Pato Ediciones sacó Debajo del muérdago el 2025-12-22 en tapa blanda. El volumen impreso suma 348 páginas en castellano. Los formatos disponibles no incluyen Kindle ni audiolibro para esta novela de Natalia Belchí.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando el Búho se despierte es también de Natalia Belchí, como Debajo del muérdago. Comparten autoría; el título de este libro pone el acento en el muérdago, mientras el otro lo pone en el Búho.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399139839"
       ]
     }
   ],

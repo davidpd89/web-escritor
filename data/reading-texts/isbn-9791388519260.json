@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antes de saber volver (Una habitación propia), de Isabel María Barredo Clavijo, encaja con quien quiere una lectura breve de narrativa contemporánea. Con 72 páginas, queda lejos de quien busca una novela larga de cientos de páginas o un ensayo académico.",
+      "texto": "Antes de saber volver (Una habitación propia), de Isabel María Barredo Clavijo, pertenece a la narrativa contemporánea y plantea desde su título la idea del regreso como asunto central. Su identificación con Una habitación propia sitúa la obra dentro de esa colección. Talón de Aquiles publica el volumen en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 72 páginas que se leen de una sentada y pesan poco en el bolso. La edición de Talón de Aquiles en ese formato facilita llevarlo y anotar.",
+      "texto": "Antes de saber volver (Una habitación propia) tiene 72 páginas en tapa blanda. Talón de Aquiles publica esta edición en castellano. Su extensión corresponde a un volumen breve identificado con la colección Una habitación propia.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contigo en mí: Una novela basada en hechos reales (Una habitación propia), de A. Elle, comparte con Antes de saber volver (Una habitación propia) su pertenencia a Una habitación propia y el interés por experiencias personales. La diferencia está en su presentación: Contigo en mí se identifica como una novela basada en hechos reales, mientras que Antes de saber volver introduce la cuestión del regreso sin atribuirle ese origen autobiográfico.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388519024"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ca2aab63979e78d1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

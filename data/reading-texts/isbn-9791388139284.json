@@ -4,37 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La primera vez que le vi, de Laura Dave, encaja con quien busca Misterio y thriller con huida, secreto familiar y una hijastra que debe reconstruir su vida tras la desaparición de Owen. No encaja con quien quiere fantasía o una investigación policial procedimental pura.",
+      "texto": "Quienes busquen un thriller adulto centrado en la huida y el secreto familiar siguen a Hannah y su hijastra Bailey tras reaparecer Owen. Laura Dave construye el relato en 288 páginas a partir de un encuentro en Los Ángeles.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La primera vez que le vi, de Laura Dave, propone una lectura donde Hannah ve a Owen en Los Ángeles cinco años después de su desaparición y entiende que el peligro ha vuelto. Desde ahí la trama sigue la huida de Hannah y Bailey y una historia oculta que se va mostrando kilómetro a kilómetro.",
+      "texto": "El libro plantea una intriga de persecución en carretera cinco años después de una desaparición sin rastro. La primera vez que le vi combina tensión inmediata con la reconstrucción de un pasado oculto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda son 288 páginas que se leen de corrido y se guardan fácil; en Kindle se lleva entero en el móvil para avanzar en trayectos. La edición es tapa blanda con solapas de Roca Editorial.",
+      "texto": "Roca Editorial edita La primera vez que le vi en tapa blanda con solapas de 288 páginas y también la publica en Kindle. No figura audiolibro entre los formatos disponibles, por lo que la alternativa al papel es el lector electrónico.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "editorial",
         "edicion",
-        "editorial"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de El último verano de Melanie (Novela de intriga), construida sobre versiones contrapuestas de una noche, La primera vez que le vi prioriza el desplazamiento continuo. Con Asesinos en la niebla coincide en el suspenso, aunque aquí el detonante es el regreso de un marido dado por desaparecido.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410983427",
+        "isbn-9788425375903"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3646f820e7606f08",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

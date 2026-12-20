@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo sobre poder y política que buscan pensar la utopía, como anuncia Soñar de otro modo: La reinvención de la utopía: 33. Quien prefiera ficción o un manual práctico encontrará aquí otro tipo de lectura, de 256 páginas.",
+      "texto": "La reinvención de la utopía es el asunto de Soñar de otro modo: La reinvención de la utopía: 33, de Francisco Martorell Campos. Quien lee ensayo político y filosofía encuentra aquí ese debate en 256 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción registrada es la tapa blanda de La Caja Books, con 256 páginas en castellano, publicada el 2024-01-24. Al no constar Kindle ni audiolibro, quien quiera leer en pantalla o escuchar tendrá que buscar otra edición de Francisco Martorell Campos. En papel permite subrayar el ensayo y llevarlo en una bolsa sin cargar un volumen grueso.",
+      "texto": "La Caja Books edita Soñar de otro modo: La reinvención de la utopía: 33 en tapa blanda con 256 páginas. No hay otro formato recogido para Francisco Martorell Campos en esta edición.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "autores",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo funciona la propaganda: 16 (meta·polis), de Jason Stanley, examina la propaganda. Soñar de otro modo: La reinvención de la utopía: 33 se desplaza hacia la utopía y su reinvención, según anuncia Francisco Martorell Campos en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399152142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c51d7777981785e",
+  "fuente_hash": "2566597f6f511c5c",
   "origen": "meta-web"
 }

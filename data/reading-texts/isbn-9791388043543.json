@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía de tono personal, como sugiere el título Mi vida en una poesía, en 118 páginas. Quien espere unas memorias en prosa encontrará un libro clasificado como poesía.",
+      "texto": "Ana Isabel González Ramil presenta una vida en una poesía, con vida y poesía unidas ya en el título. Quien busca un poemario de 118 páginas con ese planteamiento autobiográfico en la cubierta tiene aquí la opción de Talón de Aquiles. Salió el 2025-10-20, como Estaciones del vacío y Madre de lunas y cunas: Latidos compartidos.",
       "evidencias": [
+        "autores",
         "titulo",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mi vida en una poesía, de Ana Isabel González Ramil, se ofrece solo en tapa blanda en la edición de Talón de Aquiles. Sus 118 páginas en castellano permiten llevarlo con facilidad, marcar poemas y volver a ellos sin cargar un volumen grande. Quien lea en pantalla no encontrará una versión digital.",
+      "texto": "Talón de Aquiles fechó el 2025-10-20 Mi vida en una poesía en tapa blanda. Ana Isabel González Ramil reúne 118 páginas en castellano. Quien elige entre los poemarios afines de Talón de Aquiles puede comparar esas 118 páginas con el título centrado en una vida.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "fecha_publicacion",
+        "titulo",
         "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estaciones del vacío, de Arantxa Iturbe Artola, comparte Talón de Aquiles, pero sustituye la vida por las estaciones y el vacío. Sumbisori, de Jessica Pérez González, no explicita en su título ese vínculo entre vida y poesía.",
+      "evidencias": [
+        "afines_catalogo",
+        "editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388043710",
+        "isbn-9791388122675"
       ]
     }
   ],

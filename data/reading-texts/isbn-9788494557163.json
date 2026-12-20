@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee ensayo y economía y empresa y busca un texto breve de 158 páginas firmado por Marnela de Abaixo SL Editorial Triacastela. No encaja con quien espera una novela o una memoria personal extensa, porque Hedónica (VI) se presenta dentro de ensayo en castellano.",
+      "texto": "Hedónica (VI), de Marnela de Abaixo SL Editorial Triacastela, se sitúa entre el ensayo y la economía, con una vinculación editorial adicional a las biografías y memorias. El título incorpora la indicación VI, que permite reconocer esta entrega dentro de la denominación Hedónica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura únicamente en Tapa blanda, con 158 páginas de Hedónica (VI) fáciles de subrayar y de llevar en una mochila. Ese ejemplar en papel se guarda en balda, se presta y se abre sin depender de batería ni de cargador.",
+      "texto": "Hedónica (VI) cuenta con una presentación impresa de 158 páginas y encuadernación en tapa blanda. Marnela de Abaixo S.l. - Editorial Triacastela publica este volumen en castellano, identificado por el ISBN 9788494557163. Es el formato recogido para esta entrega vinculada al ensayo y la economía.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "formato_edicion",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El negocio de los bebés: La gestación subrogada: 60 (A fondo), de Elena Crespi i Asensio, comparte con Hedónica (VI) su vinculación con el ensayo y las cuestiones económicas. El primero identifica expresamente la gestación subrogada como asunto central, mientras que Hedónica (VI) se presenta como una publicación relacionada con el ensayo, la economía y las memorias.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788446058236"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "393fc7575edc618a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

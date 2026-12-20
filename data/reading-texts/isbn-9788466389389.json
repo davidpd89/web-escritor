@@ -4,31 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busque misterio y thriller con desarrollo extenso encuentra en Todos los colores de la oscuridad (Best Seller | Ficción), de Chris Whitaker, una opción de 560 páginas. No encaja tanto con lectores que pidan tramas breves o fantasía explícita. Sale en castellano el 2026-09-03 en Penguin Bolsillo.",
+      "texto": "Chris Whitaker firma Todos los colores de la oscuridad (Best Seller | Ficción), una novela de 560 páginas entre romance y misterio y thriller. Penguin Bolsillo la fecha el 2026-09-03. Su extensión pide asumir una lectura adulta larga, no una novela corta de misterio.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle reparten las 560 páginas de Todos los colores de la oscuridad (Best Seller | Ficción), de Chris Whitaker, en dos soportes. La edición de bolsillo de Penguin Bolsillo ocupa un espacio físico definido en estantería o mochila, mientras que Kindle guarda el texto en pantalla.",
+      "texto": "Penguin Bolsillo presenta Todos los colores de la oscuridad como libro de bolsillo y también en Kindle, dentro de los formatos tapa blanda y Kindle. Son 560 páginas de Chris Whitaker.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "edicion"
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una dama en juego (Best Seller | Ficción), de Carla Montero, comparte colección con Todos los colores de la oscuridad, pero pone a una dama en el título. Muerto hasta el anochecer (Sookie Stackhouse 1) (Best Seller | Ficción), de Charlaine Harris, se identifica como Sookie Stackhouse 1, mientras Chris Whitaker no numera su novela.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788499089119",
+        "isbn-9788466359764"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d23622edddeaa703",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

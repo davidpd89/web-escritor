@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una novela breve de Olalla Castro, de 208 páginas en Lumen. Esa extensión se presta a leerla en pocas sesiones sin comprometerse con un tomo largo. No encaja con quien prefiere relatos sueltos, una saga extensa o no ficción sobre familia y crianza.",
+      "texto": "Olalla Castro titula Mañana (Narrativa) su libro en Lumen, incluido en familia y crianza y narrativa contemporánea. Esa doble adscripción marca el tipo de lectura, con 208 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato ligero para llevar y leer fuera de casa. Sus 208 páginas hacen que el volumen resulte manejable en el bolso.",
+      "texto": "Lumen limita Mañana (Narrativa), de Olalla Castro, a la tapa blanda. La edición en castellano tiene 208 páginas y fecha 2025-04-03, dentro del rótulo Narrativa. No figura Kindle entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mañana seguiré viva (Narrativa), de Marta Pérez-Carbonell, comparte palabra inicial y colección Narrativa con Olalla Castro. Frente a ese título más largo, Mañana (Narrativa) se queda en una sola palabra.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788426424211"
       ]
     }
   ],

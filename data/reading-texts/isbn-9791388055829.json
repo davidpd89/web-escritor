@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que buscan fantasía, romance y el tono de romantasy en El palacio del omega: La flor de las nieves, de Fumi Tsuyuhisa. Sus 210 páginas dan una lectura gráfica de una o dos sesiones, no una saga larga para seguir durante semanas. No encaja con quien prefiera narrativa solo en texto ni con quien evite el romance como eje.",
+      "texto": "Fantasía, romance y un palacio definen El palacio del omega: La flor de las nieves. Fumi Tsuyuhisa firma este cómic y novela gráfica de Milky Way Ediciones en castellano. Sus 210 páginas y la ausencia de número en el título lo presentan sin marca de volumen.",
       "evidencias": [
         "categorias",
         "titulo",
         "autores",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, formato habitual para leer y guardar en estantería junto a otros volúmenes gráficos. Sus 210 páginas lo hacen transportable sin renunciar a la lectura en papel.",
+      "texto": "210 páginas suma el tomo de Milky Way Ediciones en tapa blanda. Es el formato disponible de la obra de Fumi Tsuyuhisa.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hogar de la brisa y el dragon 02 también combina un espacio, el hogar, con un elemento fantástico, el dragon. Make the exorcist Fall IN love, vol. 2 cambia el palacio por un exorcista y es un vol. 2.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388055966",
+        "isbn-9788419914316"
       ]
     }
   ],

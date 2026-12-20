@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el teatro de formato breve y en la lectura de textos dramáticos. También encaja con aficionados a la interpretación, pero menos con quienes buscan una novela extensa desarrollada mediante una voz narrativa convencional.",
+      "texto": "Nacho Redondo firma Microteatro. Un árbol, dos hijos y este libro, identificado en el título como el n.º 11. Sus 250 páginas reúnen teatro en formato de microteatro.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite manejar las 250 páginas durante la lectura individual o compartida de textos teatrales. El soporte físico facilita marcar intervenciones, señalar pasajes y volver a ellos durante una sesión de trabajo dramático.",
+      "texto": "Microteatro Ediciones publica este volumen en tapa blanda. Tiene 250 páginas en castellano y es el único formato disponible.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Microteatro por amor: 2, de Varios autores, comparte serie y planteamiento de microteatro, con el amor como tema. 1936: 278 (Teatro), de Andrés Lima, Albert Boronat, Juan Cavestany y Juan Mayorga, sitúa su referencia en 1936.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412702552",
+        "isbn-9788410060739"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8781ff34adfa4d77",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

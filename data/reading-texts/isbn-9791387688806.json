@@ -1,30 +1,34 @@
 {
   "id": "isbn-9791387688806",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de los muertos tibetano: 115 (El Árbol del Paraíso) pertenece al ámbito de la religión y la espiritualidad. Su atribución a Anónimo del siglo XIII lo sitúa entre los textos de tradición antigua, por lo que encaja con lectores adultos interesados en escritos religiosos históricos. No está orientado a quien busque una novela contemporánea o un manual de desarrollo personal.",
+      "texto": "El libro de los muertos tibetano: 115 (El Árbol del Paraíso), de Anónimo del siglo XIII, pertenece a religión y espiritualidad. Ediciones Siruela lo sitúa en El Árbol del Paraíso con el número 115.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro de los muertos tibetano: 115 (El Árbol del Paraíso) cuenta con 192 páginas en tapa blanda. Ediciones Siruela publica esta edición en castellano, adecuada para la lectura física y la consulta de pasajes. Su extensión permite abordar el volumen en varias sesiones sin cargar con un libro especialmente largo.",
+      "texto": "Anónimo del siglo XIII figura en Ediciones Siruela dentro de El Árbol del Paraíso con el número 115. El libro de los muertos tibetano: 115 (El Árbol del Paraíso) se ofrece solo en tapa blanda. Son 192 páginas en castellano, del 18 de marzo de 2026, con ISBN 9791387688806.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "autores",
         "editorial",
-        "idioma"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "940c872ac0706f3a",
-  "origen": "copilot-web"
+  "fuente_hash": "ea24c2dc8ea0f3ff",
+  "origen": "meta-web"
 }

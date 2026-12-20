@@ -1,27 +1,42 @@
 {
   "id": "isbn-9791370119928",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a profesionales del derecho, estudiantes y lectores interesados en los procedimientos de ejecución hipotecaria y las posibilidades de oposición del consumidor. Su enfoque procesal lo diferencia de las publicaciones centradas en la contratación de hipotecas o en la planificación financiera doméstica.",
+      "texto": "Ejecución hipotecaria con oposición del consumidor: las claves procesales y la tutela del consumidor ejecutado centran el contenido. Departamento de Documentación Iberley lo ordena paso a paso.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 130 páginas dedicadas al procedimiento hipotecario y a la protección jurídica del consumidor ejecutado. El soporte impreso permite marcar cuestiones procesales, incorporar anotaciones y recuperar pasajes concretos durante el estudio o la preparación de asuntos relacionados con esta materia.",
+      "texto": "130 páginas en tapa blanda reúnen claves procesales de la ejecución hipotecaria y de la tutela del consumidor ejecutado. Colex publicó la edición en castellano el 2026-08-28, con ISBN 9791370119928, sin otra opción en formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo ejecutar sentencias en el orden contencioso-administrativo. Paso a paso: Guía práctica sobre el procedimiento de ejecución de sentencias contenido en la LJCA comparte la ejecución como problema procesal. Cambian el orden y el sujeto protegido: consumidor ejecutado en una hipoteca frente a sentencias en la LJCA.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370650988"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "76697c70357f61b4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b5960fe356dbea6e",
+  "origen": "meta-web"
 }

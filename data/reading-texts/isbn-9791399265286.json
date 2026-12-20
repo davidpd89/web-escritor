@@ -1,30 +1,46 @@
 {
   "id": "isbn-9791399265286",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un volumen breve de arte y diseño como La Dama del Tabaris para consulta visual. No encaja con quien espera novela larga, porque son 86 páginas de Maclug D´obrheravt en tapa dura.",
+      "texto": "Maclug D´obrheravt firma La Dama del Tabaris, publicado por Escribir Infinito. Con 86 páginas, es una lectura adulta breve centrada en la dama del título. El Tabaris aporta el otro referente concreto.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Dama del Tabaris se ofrece en Tapa dura, con 86 páginas que resisten mejor el uso y la exposición. Esa encuadernación de Escribir Infinito mantiene el libro abierto y lo hace presentable como regalo.",
+      "texto": "Escribir Infinito publica La Dama del Tabaris, de Maclug D´obrheravt, en encuadernación dura con 86 páginas. La edición en castellano lleva ISBN 9791399265286 y fecha 2026-11-11. No consta encuadernación blanda ni Kindle entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escribir en imágenes: Conversaciones sobre el cine sensorial de Pablo Berger: 23 (Cuadernos Tecmerin), de Vicente Rodríguez Ortega, gira sobre cine sensorial. La Dama del Tabaris se presenta, en cambio, desde una dama nombrada en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399205510",
+        "isbn-9788410132498"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1adc0303f4d16a9f",
+  "fuente_hash": "811ebbe697d15eb8",
   "origen": "meta-web"
 }

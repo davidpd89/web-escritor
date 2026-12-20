@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Norge Luis Labrada reúne Poses en 102 páginas de poesía. Conviene a quien lee poemarios breves y vuelve a textos sueltos; quien busque una novela o un ensayo seguido encontrará una lectura fragmentada por poemas.",
+      "texto": "Norge Luis Labrada reúne su poesía en Poses, publicado por Bluebird Editions en castellano. El volumen suma 102 páginas, extensión breve para un poemario. Quien busca poesía en un libro corto tiene aquí esa medida concreta.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Poses, de Norge Luis Labrada, tiene 102 páginas en tapa blanda de Bluebird Editions, formato ligero para abrirlo por un poema concreto y volver a él sin cargar un volumen grueso. Sin opción digital en la ficha, quien prefiera leer poesía en pantalla tendrá que quedarse con el papel y con su tamaño reducido para llevarlo encima.",
+      "texto": "Bluebird Editions editó Poses en tapa blanda con fecha 2025-12-24. Son 102 páginas en castellano de Norge Luis Labrada. Los formatos disponibles se quedan en esa edición impresa, sin Kindle ni audiolibro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Yo es Otro, de Frank Alejandro Cuesta, se compara con Poses por el juego con la identidad que sugiere su título. Poses, de Norge Luis Labrada, pone el acento en las poses y suma 102 páginas. Ambos títulos breves se distinguen por ese foco: el yo frente a las poses.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781951409258"
       ]
     }
   ],

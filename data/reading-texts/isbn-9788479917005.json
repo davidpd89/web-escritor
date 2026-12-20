@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en las relaciones entre España e Israel y en la política reciente. Alfredo Hidalgo Lavié aborda 40 años caminando juntos en un libro de 254 páginas. No encaja con quien busque una novela ni con lectores infantiles o juveniles.",
+      "texto": "Las relaciones entre España e Israel durante un periodo de 40 años constituyen el tema de la obra de Alfredo Hidalgo Lavié. El libro responde al interés por la evolución de los vínculos entre ambos países desde una perspectiva histórica y política.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 254 páginas de España e Israel, 40 años caminando juntos se sostienen bien durante lecturas largas en casa y se transportan sin pesar en la mochila. La edición en castellano de Editorial Universitas facilita subrayar y volver a los pasajes sobre los 40 años de relación entre ambos países. Quien quiera releer capítulos sueltos o consultar un tramo concreto lo tiene más a mano que en una edición rígida.",
+      "texto": "España e Israel, 40 años caminando juntos se publica en tapa blanda, con 254 páginas en castellano. Editorial Universitas presenta esta edición de Alfredo Hidalgo Lavié, identificada con el ISBN 9788479917005 y fechada el 2026-11-23.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
+        "numero_paginas",
         "idioma",
-        "autores"
+        "editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El final de Israel: 130 (Pensamiento crítico) comparte con España e Israel, 40 años caminando juntos el interés por Israel como asunto de análisis político. Ilan Pappé plantea desde el título una reflexión sobre el futuro de Israel, mientras Alfredo Hidalgo Lavié delimita su obra a cuatro décadas de relaciones entre España e Israel.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788446057956"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9600771f5769f103",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

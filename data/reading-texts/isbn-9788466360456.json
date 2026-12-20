@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una historia amplia del Tercer Reich contada por Michael Burleigh en 936 páginas. No encaja con quien busque una lectura breve o una novela, porque se trata de un ensayo histórico extenso.",
+      "texto": "El Tercer Reich es el objeto de El Tercer Reich: Una nueva historia (Contemporánea | Ensayo), de Michael Burleigh. Sus 936 páginas lo orientan a un lector adulto de historia contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,11 +14,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El Tercer Reich: Una nueva historia (Contemporánea | Ensayo) ofrece 936 páginas en libro de bolsillo para la lectura prolongada. En Kindle se lleva entero en el móvil y facilita buscar pasajes en un texto tan extenso.",
+      "texto": "Penguin Bolsillo lo presenta en tapa blanda, como libro de bolsillo de 936 páginas, y también en Kindle. La diferencia práctica está entre ese volumen impreso y la versión digital.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Castejón (1931-1945): Historia, represión y conculcación de derechos humanos: 261 (Ensayo y Testimonio), de Aitor Pescador Medrano, acota su historia a Castejón entre 1931 y 1945. Michael Burleigh, en cambio, titula su obra con el Tercer Reich en conjunto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491723288"
       ]
     }
   ],

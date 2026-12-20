@@ -1,36 +1,35 @@
 {
   "id": "isbn-9791388476204",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la colección de Eme Moragues y busca la entrega de Obra musical eme moragues: Vol. Xliii + el jazxz - X centrada en arte y diseño. No encaja con quien espera una historia general del jazz o un manual extenso, porque son 79 páginas de una serie concreta.",
+      "texto": "Vol. Xliii + el jazxz - X es una entrega avanzada de Eme Moragues dentro de Arte y diseño. Quien sigue la parte del jazxz en orden encuentra aquí la décima, publicada por El Séptimo Cielo el 2026-10-01. Su numeración alta lo separa de los volúmenes iniciales dedicados a nombres concretos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Obra musical eme moragues: Vol. Xliii + el jazxz - X está disponible en tapa blanda, con 79 páginas que se manejan bien para consulta y para archivar en la serie. La edición en tapa blanda de El Séptimo Cielo ocupa poco y permite subrayar sin depender de dispositivo.",
+      "texto": "79 páginas forman la edición en tapa blanda de El Séptimo Cielo. Para el Vol. Xliii no aparece Kindle ni audiolibro entre los formatos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Obra musical eme moragues: Vol VIII + Franz Schubert, que aborda otro compositor de referencia, este Vol. Xliii + el jazxz - X mantiene autor y formato pero cambia de repertorio. Respecto a Obra musical eme moragues: Vol. I + ludwig van Beethoven, el título lo identifica como el n.º Xliii, por lo que avanza mucho en la colección con el mismo enfoque de arte y diseño.",
+      "texto": "Obra musical eme moragues: Vol. III + Johann Sebastian Bach comparte serie y autor con este Vol. Xliii. Se separan en el asunto nombrado: Johann Sebastian Bach frente a el jazxz - X.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388200526",
@@ -43,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1a397ed811a7f9b",
+  "fuente_hash": "d89b712ef1144acd",
   "origen": "meta-web"
 }

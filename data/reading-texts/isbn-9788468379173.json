@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic y novela gráfica de fantasía de 160 páginas en castellano como Unfamiliar. La bruja cocinera: 1 (Cómic. Unfamiliar) de Haley Newsome. No encaja con quien busca novela sin imágenes o texto solo para adultos, porque la edición de Edebé se incluye en infantil y juvenil y cómic.",
+      "texto": "Haley Newsome abre Unfamiliar. La bruja cocinera: 1 (Cómic. Unfamiliar) como primer cómic de la serie. La bruja cocinera y sus 160 páginas orientan a lectores infantiles de fantasía dibujada.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 160 páginas de Unfamiliar. La bruja cocinera: 1 (Cómic. Unfamiliar) se abren bien para la lectura de viñetas y se guardan fácil en mochila. Es el formato disponible para esta edición de Edebé, por lo que prima la manejabilidad.",
+      "texto": "Edebé publica Unfamiliar. La bruja cocinera: 1 (Cómic. Unfamiliar) únicamente en tapa blanda. El cómic de Haley Newsome suma 160 páginas en castellano.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Unfamiliar. La bruja cocinera volumen 2 (Cómic. Unfamiliar), de Haley Newsome, continúa directamente a esta bruja cocinera. 6. ¡Vuelven las brujas! (Cómic. Las brujas de brooklyn), de Sophie Escabasse, comparte brujas en cómic pero en su volumen 6.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788468379180",
+        "isbn-9788468382968"
       ]
     }
   ],

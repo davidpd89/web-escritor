@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La relación entre naturaleza y vida es el eje de Gracias a la vida: La naturaleza indispensable (Divulgación), de Miguel Delibes de Castro. Su orientación científica encaja con lectores adultos interesados en comprender cuestiones ambientales desde la divulgación. No responde a la búsqueda de una novela de ficción ni de un manual técnico especializado.",
+      "texto": "La naturaleza indispensable es el centro de Gracias a la vida, de Miguel Delibes de Castro. Quien busca divulgación científica sobre el medio natural tiene aquí un volumen de 256 páginas en la colección Divulgación.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 256 páginas se publican en tapa blanda, dentro de una edición de bolsillo de Booket. Gracias a la vida: La naturaleza indispensable (Divulgación) puede transportarse como libro físico y consultarse sin dispositivos. El formato de bolsillo resulta práctico para llevar una lectura de divulgación científica en desplazamientos.",
+      "texto": "Booket reúne Gracias a la vida: La naturaleza indispensable (Divulgación), de Miguel Delibes de Castro, en libro de bolsillo con tapa blanda. Son 256 páginas en castellano en la edición de 2026. No hay alternativa en Kindle ni en audiolibro, así que la lectura de Miguel Delibes de Castro queda en ese volumen impreso.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
+        "autores",
         "editorial",
-        "categorias"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al gato lo que es del gato: La guía definitiva para entender lo que dice, siente y necesita tu amigo felino (Divulgación), de Eva San Martín, comparte colección con Gracias a la vida y también mira a los animales. Se diferencia en el foco: un gato concreto frente a la naturaleza indispensable que anuncia Miguel Delibes de Castro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408310471"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aea9b2683eff96bb",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

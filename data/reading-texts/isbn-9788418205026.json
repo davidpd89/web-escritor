@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 416 páginas, Eso no estaba en mi libro de la revolucion francesa (Historia) resulta adecuado para lectores de historia interesados en el trabajo de Ernest Bendriss bajo el sello de Almuzara. Quien busque ficción o un acercamiento muy breve quedará mejor cubierto con obras más cortas.",
+      "texto": "Ernest Bendriss centra Eso no estaba en mi libro de la revolucion francesa (Historia) en lo que, según anuncia el título, no estaba en el libro escolar. Sus 416 páginas dan espacio a un recorrido amplio por ese periodo, no a una síntesis breve.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
-        "categorias",
         "autores",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Almuzara publica este volumen de 416 páginas en tapa blanda, un formato manejable para subrayar y consultar en casa pese a su extensión considerable. No hay edición en tapa dura ni digital en este momento, por lo que toda la lectura se hace en papel.",
+      "texto": "Ernest Bendriss queda encuadernado por Almuzara en tapa blanda, en un tomo de Historia de 416 páginas. Esa extensión convierte la presentación en un volumen grueso para seguir la revolucion francesa anunciada en el título, y no se registra una alternativa en tapa dura.",
       "evidencias": [
+        "autores",
         "editorial",
+        "formatos_disponibles",
+        "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El nacimiento de un mundo nuevo- rústica: Historia de la Revolución francesa, de Jeremy D. Popkin, este título parte de la fórmula de lo omitido en el libro escolar. Ambos miran la Revolución francesa, pero el de Ernest Bendriss se presenta con esa promesa de datos ausentes y el otro como historia del nacimiento de un mundo nuevo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388236075"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d78dbed593838493",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

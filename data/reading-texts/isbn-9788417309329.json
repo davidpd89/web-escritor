@@ -1,33 +1,30 @@
 {
   "id": "isbn-9788417309329",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector que estudia o ejerce en clínica y busca Anatomía de la Mano: Fundamentos anatómicos para la práctica clínica de David Mayorga Naranjo. No encaja con quien quiere divulgación general sin base clínica, porque es un texto técnico de 201 páginas.",
+      "texto": "David Mayorga Naranjo orienta Anatomía de la Mano: Fundamentos anatómicos para la práctica clínica hacia la consulta técnica aplicada al ejercicio sanitario. Su enfoque responde a quienes necesitan revisar estructuras de la mano con criterio clínico más que leer una obra generalista.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Anatomía de la Mano: Fundamentos anatómicos para la práctica clínica, de David Mayorga Naranjo, solo consta en tapa blanda en edición de Cot en castellano. Con 201 páginas, es un manual compacto que se consulta rápido y se guarda en el cajón de consulta. En blanda se marca con posits y se lleva en la bata sin añadir peso.",
+      "texto": "Tapa blanda de 201 páginas editada por Cot en castellano, sin variantes en tapa dura, Kindle o audiolibro. El ejemplar reúne los fundamentos anatómicos del título en un bloque impreso de extensión media publicado el 2026-10-15.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Anatomía del Codo: Fundamentos anatómicos para la práctica clínica, de David Mayorga Naranjo, comparte autor y enfoque de fundamentos anatómicos para la práctica clínica, cambia la región anatómica. Con Traumatología: Tratamiento de las Fracturas: Conceptos básicos y avanzados, de David Mayorga Naranjo mantiene autor y ámbito traumatólogico, pero pasa de anatomía descriptiva a tratamiento.",
+      "texto": "Anatomía del Codo: Fundamentos anatómicos para la práctica clínica, de David Mayorga Naranjo, replica la misma estructura clínica pero traslada el estudio a otra articulación del miembro superior. Traumatología y Dolor: Anestesiología y terapia del dolor aplicada a la acción de un traumatólogo, de David Mayorga Naranjo, Alicia Díaz Ruz, amplía el marco hacia el manejo del dolor y la intervención traumatológica.",
       "evidencias": [
         "titulo",
         "autores",
@@ -35,12 +32,13 @@
       ],
       "enlaces": [
         "isbn-9788417309336",
+        "isbn-9788417309350",
         "isbn-9788417309367"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "597802d401ae5dc9",
-  "origen": "meta-web"
+  "fuente_hash": "e296c85bfab3a43f",
+  "origen": "gemini-web"
 }

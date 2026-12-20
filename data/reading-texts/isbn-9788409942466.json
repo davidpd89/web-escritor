@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788409942466",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien ocupa puestos de responsabilidad y quiere entender qué oculta la propia posición. El peso del cargo: Y todo lo que no te deja ver, de Xavier Garcia Pujadas, se mueve en economía y empresa y no encaja con quien busca ficción o manual fiscal técnico.",
+      "texto": "El cargo y lo que no deja ver centran el libro de Xavier Garcia Pujadas, clasificado en economía. Sus 238 páginas apuntan a quien ocupa o estudia puestos de responsabilidad en empresa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 238 páginas se subrayan y se llevan a reuniones. En Kindle, el mismo texto de Xavier Garcia Pujadas queda disponible en el móvil para consulta rápida.",
+      "texto": "Xavier Garcia Pujadas aparece como autor y editorial de El peso del cargo: Y todo lo que no te deja ver, en tapa blanda y Kindle. El impreso en castellano tiene 238 páginas de economía y empresa, sin alternativa en tapa dura.",
       "evidencias": [
-        "numero_paginas",
+        "autores",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cálculo aplicado a la empresa y los negocios comparte el ámbito de empresa con El peso del cargo: Y todo lo que no te deja ver. Aquel título anuncia cálculo aplicado, mientras Xavier Garcia Pujadas anuncia el peso del cargo y sus puntos ciegos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410409767"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8277fbcdd42e644",
+  "fuente_hash": "ac6610253d266995",
   "origen": "meta-web"
 }

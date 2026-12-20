@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo y política y actualidad interesados en Ecuador. El subtítulo sobre militarización, drogas y muerte lo aleja de quien busca una lectura ligera.",
+      "texto": "Ecuador, militarización, drogas y muerte articulan Bajo el imperio del terror: Militarización, drogas y muerte en el Ecuador, de Lizardo Herrera. Quien sigue política y actualidad latinoamericana tiene un ensayo de 216 páginas sobre ese país.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Lulu Press es en tapa blanda, de 216 páginas. En un ensayo como Bajo el imperio del terror: Militarización, drogas y muerte en el Ecuador, el papel flexible facilita subrayar, doblar esquinas y consultar pasajes.",
+      "texto": "Bajo el imperio del terror: Militarización, drogas y muerte en el Ecuador ocupa 216 páginas en tapa blanda en Lulu Press, con fecha 2024-12-13. Lizardo Herrera se lee en esa edición impresa en castellano, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "América Latina y las luchas sociales, de Julio Antonio Mella, amplía el marco a América Latina y sus luchas sociales. Bajo el imperio del terror: Militarización, drogas y muerte en el Ecuador se concentra en Ecuador y en la militarización que nombra su subtítulo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781921438172"
       ]
     }
   ],

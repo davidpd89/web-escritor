@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan de la fantasía y las aventuras en un campamento en las nubes. No encaja con quien busca una novela para adultos ni un libro suelto, porque el título lo identifica como el n.º 5.",
+      "texto": "Ana Punset lleva Unicornia 5 - Un campamento en las nubes a un campamento, con el título identificándolo como el n.º 5. Montena lo incluye en fantasía, aventuras e infantil dentro de Universo Unicornia.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Montena, publicada el 11 de mayo de 2023. Con 128 páginas y purpurina en la cubierta, Unicornia 5 - Un campamento en las nubes, de Ana Punset, se lleva de campamento, se lee en ratos sueltos y se guarda sin ocupar mucho en la mochila. No hay tapa dura, Kindle ni audiolibro, así que quien busque una edición rígida para conservar o una versión para escuchar tendrá que elegir otro título.",
+      "texto": "128 páginas en tapa blanda forman la edición de Montena de Unicornia 5 - Un campamento en las nubes. Ana Punset consta en castellano, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Unicornia 7 - Un palacio de hielo: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) comparte Universo Unicornia y purpurina con el campamento en las nubes. Ana Punset sustituye allí las nubes por un palacio de hielo como escenario nombrado en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419650733"
       ]
     }
   ],

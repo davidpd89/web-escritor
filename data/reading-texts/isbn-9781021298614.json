@@ -1,29 +1,40 @@
 {
   "id": "isbn-9781021298614",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de derecho interesados en un amparo contra actos y resoluciones del orden civil. No encaja con quien busca un manual general, porque es un caso concreto de Arístides Fernández Pinto y sus colitigantes.",
+      "texto": "Arístides F. Pinto promueve el amparo por sí y como representante común de sus colitigantes, según el título. Lo consulta quien sigue actos y resoluciones del orden civil del Tribunal Superior.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda tiene 44 páginas con el amparo promovido por Arístides F. Pinto y sus colitigantes contra actos del orden civil. Es breve para leer el caso completo de una sentada y llevarlo a una consulta sin que ocupe mucho en la carpeta. Para quien busque un tratado amplio de derecho, esta extensión se queda en un expediente concreto.",
+      "texto": "44 páginas en tapa blanda recogen el amparo promovido por Arístides F. Pinto y sus colitigantes. Legare Street Press publicó el texto en castellano el 2023-07-18. Su brevedad corresponde a un escrito sobre actos y resoluciones del orden civil.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "autores"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Código Penal Del Estado De México... reúne normas penales de un estado. Frente a ese código, este amparo se centra en un litigante concreto, Arístides F. Pinto, y sus colitigantes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021210913"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42e9707266e0f84f",
+  "fuente_hash": "5fb4f31d55968fe4",
   "origen": "meta-web"
 }

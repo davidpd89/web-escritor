@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adamuz. El último tren encaja con lectores adultos interesados en la narrativa contemporánea en castellano de extensión contenida. Sus 170 páginas se ajustan a quienes prefieren lecturas breves frente a obras narrativas de largo recorrido.",
+      "texto": "Adamuz y un último tren dan título a la obra de Elena Fragío Alfonso, clasificada editorialmente como narrativa contemporánea. Sus 170 páginas concentran la lectura en ese lugar y en ese tren final.",
       "evidencias": [
         "titulo",
+        "autores",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 170 páginas en un volumen de extensión reducida, práctico para transportar durante los desplazamientos cotidianos. Permite distribuir la lectura en sesiones breves y conservar el ejemplar físico sin dedicar demasiado espacio a su almacenamiento.",
+      "texto": "Adamuz. El último tren, de Elena Fragío Alfonso, sale con Editorial Niebla en tapa blanda y 170 páginas en castellano. No hay Kindle ni audiolibro entre los formatos disponibles para esta narrativa contemporánea de 170 páginas. La lectura de Adamuz y su último tren pasa únicamente por ese volumen impreso.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rota en mil pedazos, de Elena RUIZ VELASCO, anuncia una fractura en el título, mientras Adamuz. El último tren nombra un lugar y un tren. Ahora y en la hora (Hispánica), de Héctor Abad Faciolince, se sitúa en Hispánica; el de Elena Fragío Alfonso no lleva colección en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418409639",
+        "isbn-9788410496316"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a7919863320df6c6",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

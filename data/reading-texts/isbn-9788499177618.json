@@ -1,27 +1,46 @@
 {
   "id": "isbn-9788499177618",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el reiki y en la espiritualidad aplicada a la salud. Diane Stein lo plantea como una guía completa de este arte curativo, por lo que no encaja con quien busca una novela o una explicación médica convencional.",
+      "texto": "Diane Stein subtitula Reiki esencial como La guía más completa de este arte curativo, dentro de Masters - Top Paperback. Son 254 páginas en castellano, incluidas por la editorial en salud. La fecha editorial es 2026-11-20.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 254 páginas en un volumen manejable para consultar por partes. Al no constar Kindle ni audiolibro, la lectura y la consulta se hacen sobre el ejemplar impreso.",
+      "texto": "254 páginas en tapa blanda publica Ediciones Robinbook, S.l. para Reiki esencial: La guía más completa de este arte curativo (Masters - Top Paperback). No hay Kindle ni audiolibro entre los formatos disponibles. El texto de Diane Stein está en castellano.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El corazón del yoga: Una práctica de vida. se centra en el yoga como práctica de vida, mientras Reiki esencial: La guía más completa de este arte curativo (Masters - Top Paperback) se centra en el reiki. El camino akashico (Nueva consciencia) nombra lo akashico, distinto del arte curativo de Diane Stein.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788411723800",
+        "isbn-9788495094926"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00119f4725fde364",
+  "fuente_hash": "2d498ce1b658a3ea",
   "origen": "meta-web"
 }

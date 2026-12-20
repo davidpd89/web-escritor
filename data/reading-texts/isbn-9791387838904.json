@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en historias reales sobre la convivencia con un niño con autismo, contadas por Ana Isabel Alvea Sánchez. Quien busque ficción o un manual clínico encontrará otro tipo de libro en Mis tardes con Mateo.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Editorial Loto Azul, en castellano, con publicación del 29 de mayo de 2026. Mis tardes con Mateo: Historias de un niño con autismo: 154 (Narrativa), de Ana Isabel Alvea Sánchez, tiene 229 páginas y pertenece a biografías y memorias. En papel se puede leer una historia cada tarde, marcar pasajes y retomar el libro donde quedó.",
+      "texto": "Mateo protagoniza las historias de un niño con autismo que Ana Isabel Alvea Sánchez reúne en Mis tardes con Mateo. Editorial Loto Azul lo clasifica entre biografías y memorias y también como juvenil. El 154 de Narrativa en el título y sus 229 páginas completan esa presentación.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Editorial Loto Azul publica Mis tardes con Mateo en tapa blanda, con 229 páginas en castellano. Ana Isabel Alvea Sánchez firma esta edición fechada el 29 de mayo de 2026. No hay edición en Kindle ni en tapa dura entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El patrón perfecto.: Autismo, dibujar para comunicar., de Daniel Comín Pérez, comparte el autismo como tema central. Frente al dibujo para comunicar, Mis tardes con Mateo se presenta como historias de un niño.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399140866"
       ]
     }
   ],

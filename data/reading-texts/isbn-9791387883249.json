@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan de los álbumes ilustrados y con familias interesadas en trabajar la convivencia y el hábito de compartir mediante la lectura. Su planteamiento se aleja de los libros infantiles destinados principalmente a transmitir conocimientos científicos o proponer actividades.",
+      "texto": "Aggie y el fantasma: Un álbum ilustrado sobre la convivencia y aprender a compartir (Àlbums Locomotora), de Matthew Forsythe, presenta a Aggie junto a un fantasma. Es un álbum ilustrado infantil sobre convivir y compartir, en 64 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 64 páginas de este álbum ilustrado durante su manipulación habitual. La edición física permite observar las ilustraciones en compañía de un adulto y recuperar determinadas páginas para conversar sobre la convivencia.",
+      "texto": "Andana Editorial lo edita en tapa dura con 64 páginas, dentro de Àlbums Locomotora. No hay Kindle ni tapa blanda entre los formatos disponibles para este álbum de Matthew Forsythe.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Como El asombro: Un álbum ilustrado sobre el mindfulness, la gratitud y el valor de los pequeños detalles (Àlbums Locomotora), de Tom Percival, es un álbum de Àlbums Locomotora centrado en una emoción cotidiana. Se diferencia porque Aggie convive con un fantasma y aprende a compartir, mientras El asombro trabaja la gratitud y los pequeños detalles.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387883102"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dd09de066d1e23f7",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

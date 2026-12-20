@@ -1,27 +1,49 @@
 {
   "id": "isbn-9791388306365",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la ilustración a tinta, los documentos personales de escritores y las relaciones entre creación literaria y artística. No responde a la búsqueda de una novela convencional, puesto que reúne materiales gráficos y escritos vinculados a experiencias personales de la autora.",
+      "texto": "Silvia Plath aparece como dibujante a pluma y tinta, además de poeta y autora de La campana de cristal. Inglaterra, Francia, España y Estados Unidos son los lugares recogidos en sus dibujos.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Ted Hughes, el matrimonio secreto y el viaje de luna de miel a París y a España sitúan una etapa de los dibujos. Cartas, un diario de notas y una introducción de Frieda Hughes acompañan las ilustraciones.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 88 páginas de dibujos y documentos escritos. La encuadernación rígida resulta adecuada para conservar una recopilación artística destinada a consultas sucesivas, observar las ilustraciones con detenimiento o entregar el volumen como regalo.",
+      "texto": "Nórdica Libros publica Dibujos (Ilsutrados) en tapa dura con 88 páginas. Las ilustraciones a pluma y tinta, las cartas y el diario forman el contenido de esa única edición registrada.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Artbook anime guardianes de la noche 01: 1 es un libro de ilustraciones del anime Guardianes de la Noche y del estudio Ufotable. Dibujos (Ilsutrados) reúne obra gráfica personal de Silvia Plath con cartas, diario e introducción de Frieda Hughes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467986020"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aec8b779f16aa02a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8016006f73996c52",
+  "origen": "meta-web"
 }

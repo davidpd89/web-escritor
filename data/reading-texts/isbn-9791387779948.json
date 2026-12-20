@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La guerra de los mundos (integral): 1 (Novela gráfica), de Hitotsu Yokoshima, encaja con quien lee novela gráfica y ciencia ficción. Sus 544 páginas reúnen la historia completa en un solo volumen. No encaja con quien busca una novela en prosa o una lectura muy corta.",
+      "texto": "La guerra de los mundos (integral): 1 (Novela gráfica), de Hitotsu Yokoshima, presenta una obra de ciencia ficción mediante el formato de novela gráfica. El título la identifica con el número 1 y como edición integral, dos características relevantes para quien busca esta historia en formato gráfico.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura. Ese formato sostiene mejor un volumen de 544 páginas y aguanta la relectura. En la estantería pesa más que una edición breve, pero evita que el lomo se resienta con el uso.",
+      "texto": "Las 544 páginas de La guerra de los mundos (integral): 1 (Novela gráfica) se presentan en una edición de tapa dura publicada por Planeta Cómic. El volumen de Hitotsu Yokoshima está editado en castellano y reúne la obra bajo la denominación integral que figura en su título.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mecanoscrito del segundo origen: 1 (Novela gráfica) comparte con La guerra de los mundos (integral): 1 (Novela gráfica) la presentación de una historia en formato gráfico. La obra de Martín Pardo y Manuel de Pedrolo se identifica como novela gráfica, mientras que la de Hitotsu Yokoshima añade la denominación integral y se clasifica expresamente como ciencia ficción.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411615907"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "002d9983f9fc103f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

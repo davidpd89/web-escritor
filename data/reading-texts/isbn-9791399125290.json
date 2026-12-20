@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "DEstape, Tapa y Tapete se dirige a lectores interesados en la narrativa contemporánea de amplia extensión. Sus 492 páginas requieren una dedicación mayor que la habitual en quienes prefieren lecturas breves.",
+      "texto": "DEstape, Tapa y Tapete pertenece a la narrativa contemporánea y está firmado por Liher Laya Bermejo. Su título reúne tres términos relacionados por su construcción verbal, una elección que identifica la obra dentro del catálogo de ficción contemporánea de Editorial Veintinueve.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 492 páginas y permite conservar el libro en una biblioteca personal. Por su extensión, resulta práctica para una lectura repartida en varias sesiones con un marcapáginas.",
+      "texto": "DEstape, Tapa y Tapete se presenta en tapa blanda, con una extensión de 492 páginas. Editorial Veintinueve publica esta novela de narrativa contemporánea de Liher Laya Bermejo en castellano, con fecha editorial del 17 de noviembre de 2026. El volumen está identificado con el ISBN 9791399125290, correspondiente a esta edición impresa.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "autores",
+        "categorias",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "4 Pecados capitales comparte con DEstape, Tapa y Tapete el uso de un título construido mediante conceptos agrupados. Manuel Amores Torrijos anuncia cuatro pecados como referencia temática, mientras que Liher Laya Bermejo reúne tres términos relacionados por su sonoridad y construcción verbal, sin identificar personajes ni escenarios en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388477720"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f9b654c83e91131d",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo que siguen política y actualidad y quieren entender la balearización que anuncia el título La muerte del paraíso: Dos nobeles en la balearización: 15 (Llibres Ramon Llull). No encaja con quien busca novela, memorias personales o una guía de viajes, por su planteamiento argumentativo en 296 páginas.",
+      "texto": "Fernando Feliu subtitula La muerte del paraíso como Dos nobeles en la balearización, dentro de Llibres Ramon Llull con el número 15. Son 296 páginas en castellano, incluidas por la editorial en ensayo. La fecha editorial es 2026-11-20.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura la tapa blanda de Ediciones del Viaducto, con 296 páginas. Ese soporte permite subrayar, prestar y transportar el volumen sin pensar en un estuche rígido.",
+      "texto": "296 páginas en tapa blanda publica Ediciones del Viaducto para La muerte del paraíso: Dos nobeles en la balearización: 15 (Llibres Ramon Llull). No hay Kindle ni audiolibro entre los formatos disponibles. El texto está en castellano y lleva fecha editorial 2026-11-20.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fútbol por la libertad: 54 (Ensayo) lleva el ensayo al fútbol, mientras La muerte del paraíso: Dos nobeles en la balearización: 15 (Llibres Ramon Llull) lo lleva a dos nobeles y la balearización. Los hijos de los boomers: De la muerte de la clase media al auge de una generación antisistema (Referentes) se centra en una generación, frente al paraíso y la balearización de Fernando Feliu.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410435544",
+        "isbn-9788423369263"
       ]
     }
   ],

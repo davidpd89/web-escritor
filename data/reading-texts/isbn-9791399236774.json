@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el humor gráfico y la identidad cultural bilbaína. Su temática local lo diferencia de los cómics orientados principalmente a las aventuras fantásticas o a los conflictos románticos.",
+      "texto": "Bilbao y el bilbainismo ilustrado definen KEPA, bilbainismo ilustrado de un ilustre bilbaíno (SER DE BILBAO), de Eneko Liceranzu y Jasone Merino Ibarra. El humor gráfico local es su seña, con Kepa como figura nombrada.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 140 páginas en un volumen físico que permite recorrer el contenido gráfico y volver fácilmente a las ilustraciones. Este formato facilita su transporte y permite conservarlo junto a otros ejemplares de cómic y novela gráfica.",
+      "texto": "140 páginas en tapa blanda forman el álbum de Eneko Liceranzu y Jasone Merino Ibarra sobre Kepa y el bilbainismo. El Gallo de ORO lo coloca en SER DE BILBAO, colección que identifica su humor gráfico local. No existe versión en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias",
-        "titulo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Akane banashi, vol. 11 se identifica como volumen numerado, mientras KEPA, bilbainismo ilustrado de un ilustre bilbaíno (SER DE BILBAO) se ancla en Bilbao. Ambos son lectura gráfica, pero uno sigue una serie por volúmenes y el otro un personaje local.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388055935"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0ad8a1541f04aece",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

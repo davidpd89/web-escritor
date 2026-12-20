@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que prefieren historias en un futuro lejano en un volumen de 124 páginas. No encaja con quien busca una novela larga y única o lectura infantil.",
+      "texto": "Un futuro lejano y un rey muerto abren el planteamiento de Gareth Hanrahan, Chris A. Jackson y Kevin Knight. El título lo identifica como el n.º 1 y anuncia otras historias, así que la lectura se organiza en piezas breves dentro de ese marco.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa blanda, en la edición de Sugaar Editorial, con 124 páginas que se transportan sin dificultad en mochila o bolso. Al ser breve, funciona bien para leer historias de un futuro lejano en ratos sueltos y terminarlo en pocos días. Quien busque una edición rígida para estantería o para regalo formal no encontrará esa opción entre los formatos disponibles.",
+      "texto": "Sugaar Editorial publica El rey ha muerto: Y otras historias en un futuro lejano: 1 (Novela de ciencia ficción) en tapa blanda. Son 124 páginas en castellano, sin otra opción entre los formatos recogidos para esta edición.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El legado del hierro negro, también firmado por Gareth Hanrahan, este volumen reparte la autoría entre tres nombres. Brumas y engranes amplía todavía más esa nómina colectiva, mientras aquí el punto de partida queda fijado por el rey muerto del título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419767646",
+        "isbn-9786076987438"
       ]
     }
   ],

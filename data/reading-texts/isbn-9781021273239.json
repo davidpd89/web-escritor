@@ -1,31 +1,40 @@
 {
   "id": "isbn-9781021273239",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Catálogo De Las Aves Observadas En Andalucía, de Víctor López Seoane Y Pardo Montenegro, encaja con lectores adultos interesados en las aves y en la observación en Andalucía. No encaja con quien busque novela, porque es un catálogo de aves observadas.",
+      "texto": "Andalucía delimita el Catálogo De Las Aves Observadas En Andalucía de Víctor López Seoane Y Pardo Montenegro. Atiende a quien busca aves observadas en ese territorio, con el alcance geográfico fijado desde el título. Sus 62 páginas lo hacen un catálogo breve y localizado, no una guía general de aves.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Legare Street Press, en castellano, y eso encaja con un Catálogo De Las Aves Observadas En Andalucía pensado para salir a observar. Con 62 páginas, pesa poco, se hojea con una mano y se consulta en el momento, sin cargar con un volumen de mesa. Quien lo use como referencia de campo de Víctor López Seoane Y Pardo Montenegro lo llevará mejor en la mochila que en la estantería.",
+      "texto": "Con 62 páginas, el volumen de Legare Street Press se ofrece en tapa blanda. No aparece Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "titulo",
         "numero_paginas",
-        "autores"
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nociones de taxidermia se acerca al mundo animal desde la taxidermia, mientras este catálogo registra aves observadas en Andalucía. La Tauromaquia O Arte De Torear...... cambia de animal y de práctica.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021215369",
+        "isbn-9781021244154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df4f432f096cee82",
+  "fuente_hash": "de5a55f4900f63b5",
   "origen": "meta-web"
 }

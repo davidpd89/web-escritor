@@ -1,29 +1,50 @@
 {
   "id": "isbn-9788419884992",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Francisco Javier Barbero escribe sobre Franco Battiato, la trilogía Fleurs y otras versiones en 140 páginas. Encaja con quien escuche a ese artista y quiera leer sobre sus canciones con calma, no con quien busque una novela. Quien no siga esa música encontrará referencias que le resultarán ajenas.",
+      "texto": "Franco Battiato centra este volumen de Francisco Javier Barbero sobre la trilogía Fleurs y otras versiones. Quien busque un estudio concreto sobre ese repertorio tiene aquí un libro de 140 páginas.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "140 páginas en tapa blanda de Milenio Publicaciones se leen bien junto a la escucha de las versiones comentadas, con el libro abierto al lado. Es el único formato disponible, ligero para llevarlo a casa de otro aficionado o prestarlo. No hay Kindle ni audiolibro para consultarlo en el móvil.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Franco Battiato: La estación de los amores se centra en la trilogía Fleurs y en otras versiones, según precisa el subtítulo de Francisco Javier Barbero. Es el número 98 de Música y Milenio Publicaciones lo sitúa en arte y diseño.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "titulo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Milenio Publicaciones lo publica en tapa blanda con 140 páginas. No figura edición digital entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Héroes del directo: Del Kaos a la Avalancha: 100 (Música) comparte la colección Música, aunque cambia de artista y de asunto. El silencio de una artista, la pianista Sara Guzman (Ensayo y biografias) también gira en torno a una figura musical, con la pianista Sara Guzman como centro.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399135497",
+        "isbn-9788412408072"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed89653b63825009",
+  "fuente_hash": "c13b0c7a8b6afcfc",
   "origen": "meta-web"
 }

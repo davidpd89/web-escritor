@@ -1,35 +1,35 @@
 {
   "id": "isbn-9791254990124",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "ChatGPT para Dummies, de Bonaventura Di Bello, encaja con quien empieza con ChatGPT y quiere una guía en castellano. Quien busque un tratado teórico o un libro de ficción no encontrará aquí ese planteamiento.",
+      "texto": "Bonaventura Di Bello explica ChatGPT para Dummies como manual de ChatGPT. Dummies marca el nivel introductorio anunciado por Bonaventura Di Bello.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "ChatGPT para Dummies, de Bonaventura Di Bello, solo se ofrece en tapa blanda en la edición de Hoepli Ediciones. Con 176 páginas, es un manual corto para tener abierto junto al ordenador y probar lo que se lee. La tapa blanda permite dejarlo apoyado, marcar una página y consultarlo en sesiones breves.",
+      "texto": "176 páginas tiene ChatGPT para Dummies en tapa blanda de Hoepli Ediciones. Tapa blanda es la única presentación citada, sin Kindle ni audiolibro entre sus formatos. Bonaventura Di Bello firma ese manual, con ISBN 9791254990124. La fecha citada para esta edición es el 18 de mayo de 2023.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "IA generativa para Dummies, de Bonaventura Di Bello, comparte autor y colección con ChatGPT para Dummies. La diferencia está en el alcance: uno se centra en ChatGPT y el otro en la IA generativa en general, así que conviene elegir según el tema que se quiera aprender.",
+      "texto": "IA generativa para Dummies amplía el foco de ChatGPT a la IA generativa, también con Bonaventura Di Bello. Bonaventura Di Bello centra ChatGPT para Dummies en ChatGPT, frente al marco amplio de IA generativa para Dummies.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791254990346"
@@ -38,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "11b63be78b9d2ecd",
+  "fuente_hash": "b4de2183e228417e",
   "origen": "meta-web"
 }

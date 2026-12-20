@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en obras extensas que combinan fantasía, terror y narrativa contemporánea. Sus 528 páginas y su vinculación con el terror encajan menos con quienes buscan lecturas breves o prefieren evitar este género.",
+      "texto": "Xavier Camarasa Cachà abre con El Devorador de Virtud: el rostro que despierta: 1 una fantasía extensa. Quien lee fantasía en volúmenes largos tiene aquí 528 páginas y un título identificado con el n.º 1.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 528 páginas y está pensada para la lectura en soporte físico. Por su extensión, resulta más manejable repartir la lectura en varias sesiones que reservar una única jornada para terminarla.",
+      "texto": "Editorial Numancia publica El Devorador de Virtud: el rostro que despierta: 1, de Xavier Camarasa Cachà, en tapa blanda como único formato disponible. Son 528 páginas en castellano, una extensión muy superior a la de un volumen breve, con fecha editorial del 18 de noviembre de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aras. Leyendas de la ciudad blanca: IV El trono de Aras, de Jaume Castejón Martí, comparte el terreno de la fantasía con El Devorador de Virtud: el rostro que despierta: 1. Uno se identifica en el título con IV y el otro con 1, y este último suma 528 páginas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788491155249"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a7f5d97260556411",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tres Amores, de Rhodesia, encaja con quien busca poesía en un volumen breve de 48 páginas. Quien prefiera una novela larga o una trama continuada encontrará aquí otro tipo de lectura.",
+      "texto": "Rhodesia firma Tres Amores, un libro breve de 48 páginas clasificado en poesía. Quien busca una lectura poética corta en castellano tiene aquí esa extensión y ese tema amoroso anunciado en el título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tres Amores solo se ofrece en tapa blanda en la edición de Ukiyoto Publishing, en castellano. Con 48 páginas, cabe en un bolso pequeño y permite leerlo o releerlo por partes sin cargar un volumen grueso. Quien prefiera pantalla o escucha tendrá que contar con que aquí la opción es el ejemplar físico.",
+      "texto": "Ukiyoto Publishing edita Tres Amores en tapa blanda con 48 páginas. No consta otro formato para esta edición de Rhodesia.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Campos de Castilla (Letras Hispánicas), de Antonio Machado, sitúa la poesía en Castilla dentro de Letras Hispánicas. Tres Amores, de Rhodesia, concentra en cambio su título en tres amores y suma 48 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788437608662"
       ]
     }
   ],

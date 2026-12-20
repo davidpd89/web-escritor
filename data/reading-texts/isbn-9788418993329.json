@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo interesados en Manuel Álvarez Ortega y en nuevas lecturas de su obra, como anuncia el título. No es una novela ni una lectura ligera de ficción, y suma 230 páginas de Blas Sánchez Dueñas.",
+      "texto": "Blas Sánchez Dueñas estudia la recepción de Manuel Álvarez Ortega y propone nuevas lecturas de su obra. Quien ya conoce a Manuel Álvarez Ortega encuentra aquí un trabajo centrado en cómo se ha leído, no una antología suya.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Manuel Álvarez Ortega: Recepción y nuevas lecturas: Al otro lado de la escena: 34, de Blas Sánchez Dueñas, solo figura en tapa blanda. Con 230 páginas, el papel sirve para subrayar, poner notas al margen y consultar pasajes mientras se lee otra obra de Manuel Álvarez Ortega. Su tamaño contenido permite tenerlo abierto junto a un cuaderno sin ocupar media mesa.",
+      "texto": "Fundación Devenir, Poesía y Ensayo publica 230 páginas en tapa blanda. Manuel Álvarez Ortega: Recepción y nuevas lecturas: Al otro lado de la escena: 34 no figura en Kindle ni en audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La preclara sombra de Manuel Álvarez Ortega: 37, de Enrique Rodrigues-Moura y Guillermo Aguirre Martínez, comparte protagonista con este volumen de Blas Sánchez Dueñas. La diferencia está en el ángulo anunciado: recepción y nuevas lecturas frente a la sombra de Manuel Álvarez Ortega.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418993442"
       ]
     }
   ],

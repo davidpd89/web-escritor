@@ -4,37 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a niños pequeños interesados en la magia y a familias que buscan libros para compartir durante sus desplazamientos. Sus 10 páginas de cartón lo sitúan en las primeras etapas lectoras, lejos de las novelas de fantasía con tramas desarrolladas.",
+      "texto": "Mundo mágico, dentro de Libros para llevar, propone ese escenario fantástico en solo 10 páginas de cartón. La brevedad lo sitúa como un álbum para mirar y nombrar elementos del mundo mágico, no como una historia con desarrollo largo. Quien busque una primera entrada a la fantasía sin capítulos ni texto extenso encontrará aquí esa escala reducida.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "edicion",
-        "categorias"
+        "edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se puede incorporar a sesiones cortas de lectura acompañada, tanto en casa como durante las salidas. La temática mágica permite utilizar el libro como punto de partida para juegos de imaginación y conversaciones con el niño.",
+      "texto": "Hojear Mundo mágico funciona como recorrer un álbum corto de Libros para llevar: cada apertura muestra una parte de ese mundo y se nombra lo que aparece. Las 10 páginas se completan en una pasada y se pueden repetir señalando los mismos elementos mágicos. No hay juegos ni actividades anunciadas en el título, el uso es mirar, señalar y volver a empezar.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El formato en tapa dura contiene 10 páginas confeccionadas en cartón. Su estructura rígida favorece la manipulación infantil y ofrece resistencia durante el transporte y las sucesivas sesiones de lectura.",
+      "texto": "Libros para llevar edita Mundo mágico en tapa dura, como libro de cartón de Susaeta Ediciones fechado el 2026-09-09. Son 10 páginas en castellano, sin tapa blanda ni formato digital entre las opciones. Esa única presentación marca también su tamaño de lectura: un álbum breve de cartón, no una edición ampliada del mundo mágico.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
         "titulo",
-        "categorias"
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - Piratas (Libros para llevar) comparte colección y brevedad, pero sustituye el mundo mágico por piratas. Susaeta - La granja (Libros para llevar) mantiene el formato y cambia el escenario a la granja.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370341244",
+        "isbn-9791370341275"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "684b472674731f62",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

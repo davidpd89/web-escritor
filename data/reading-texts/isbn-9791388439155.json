@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que consultan datos y cifras explicados con imágenes, en 336 páginas de Andrew Pettie y Conrad Quilty-Harper. Quien busque un cuento seguido encontrará una obra de consulta, no una historia.",
+      "texto": "Miles de datos y cifras explicados con imágenes definen esta Enciclopedia infográfica Britannica de Andrew Pettie y Conrad Quilty-Harper. Quien busca consulta visual infantil, no una historia seguida, tiene aquí 336 páginas de infografías.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Enciclopedia infográfica Britannica: Miles de datos y cifras explicados con imágenes: 31, de Andrew Pettie y Conrad Quilty-Harper, viene en tapa dura en la edición de Editorial Base en castellano. Sus 336 páginas piden un sitio fijo en casa o en clase, donde abrirla, consultar imágenes y volver a ella muchas veces. Para llevarla a diario en la mochila, el formato resulta menos práctico que para consultarla sobre una mesa.",
+      "texto": "336 páginas en tapa dura componen la edición de Editorial Base. La Enciclopedia infográfica Britannica no aparece en tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Enciclopedia del océano, de Camilla de la Bédoyère, comparte el formato enciclopédico ilustrado. Pettie y Quilty-Harper abarcan datos de todo tipo con infografías; de la Bédoyère acota el tema al océano.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410553903"
       ]
     }
   ],

@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Matadero 36-39 encaja con lectores de literatura dramática y personas interesadas en la lectura de textos teatrales. Sus 104 páginas ofrecen una extensión contenida para quienes prefieren este género frente a la novela o el ensayo.",
+      "texto": "Dramaturgia de Ramón Paso que llega a los lectores en una pieza breve de 104 páginas, editada por Uvedebe. El título Matadero 36-39 sitúa la obra en un marco numérico preciso desde su portada.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 104 páginas y permite manejar el texto durante una lectura individual o compartida. El formato impreso facilita señalar intervenciones y añadir anotaciones relacionadas con la interpretación teatral.",
+      "texto": "Uvedebe edita Matadero 36-39 únicamente en Tapa blanda, con 104 páginas y la referencia Tapa blanda · Uvedebe. No se ofrecen alternativas digitales ni en tapa dura en este catálogo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el catálogo figura junto a Los cuernos de don Friolera: 063 (VdB Teatro SIGLO XX), de Ramón María del Valle-Inclán y a El rey que fue / The King He Was: 276 (Teatro), de Albert Boadella, Ramon Fontserè. Frente a esas referencias numeradas o bilingües, Matadero 36-39 se presenta en 104 páginas sin numeración de serie en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387644956",
+        "isbn-9788410060715"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4e2ce9b6994b9878",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

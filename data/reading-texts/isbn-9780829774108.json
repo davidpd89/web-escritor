@@ -1,10 +1,10 @@
 {
   "id": "isbn-9780829774108",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La relación con Dios Padre y la restauración de la identidad personal definen Abba: El amor de Dios Padre sana tus heridas y restaura tu identidad, de Edwin Castro. Su orientación religiosa encaja con lectores adultos interesados en abordar las heridas personales desde la espiritualidad cristiana. No responde a quien busca un manual de psicología desvinculado de la fe o una novela de ficción.",
+      "texto": "Abba: El amor de Dios Padre sana tus heridas y restaura tu identidad, de Edwin Castro, vincula la sanación personal y la identidad con el amor de Dios Padre. Su planteamiento pertenece al ámbito de la religión y la espiritualidad y también se relaciona editorialmente con la familia y la crianza. La cuestión central es la restauración personal desde una perspectiva de fe.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,19 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Abba: El amor de Dios Padre sana tus heridas y restaura tu identidad está disponible en tapa blanda y Kindle. La edición física de Zondervan tiene 210 páginas y permite consultar el contenido en papel; Kindle ofrece la posibilidad de leerlo en un dispositivo digital o en el móvil. Ambos formatos permiten abordar una lectura centrada en la espiritualidad y la identidad personal.",
+      "texto": "Zondervan publica Abba: El amor de Dios Padre sana tus heridas y restaura tu identidad en tapa blanda, con 210 páginas en castellano. El libro de Edwin Castro también figura en Kindle, como alternativa digital a la edición impresa. El volumen en papel lleva el ISBN 9780829774108.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "edicion",
-        "categorias"
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual de Relaciones Emocionalmente Sanas, Edición ampliada, Guía de estudio con acceso a videos: Discipulado que cambia profundamente tu relación con los demás comparte con Abba: El amor de Dios Padre sana tus heridas y restaura tu identidad el vínculo entre fe y bienestar emocional. Peter Scazzero presenta una guía de estudio centrada en las relaciones con los demás, mientras que Edwin Castro sitúa el amor de Dios Padre y la restauración de la identidad en el centro de su obra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780310184140"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34ed300e847d75c9",
+  "fuente_hash": "53e915c1e4993dfd",
   "origen": "copilot-web"
 }

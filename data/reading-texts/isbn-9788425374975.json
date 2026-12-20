@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en comprender sus necesidades nutricionales y organizar una alimentación de base mediterránea. Su contenido aborda la elección de nutrientes, el ayuno y la interpretación de etiquetas, por lo que su propósito va más allá de proporcionar recetas.",
+      "texto": "Curro Clavero, dietista, conecta historia evolutiva y ciencia actual para decidir qué poner en el plato. Quien quiere criterios sobre proteína, grasas, carbohidratos, ayuno o suplementos encuentra esos temas tratados.",
       "evidencias": [
         "sinopsis_editorial",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 336 páginas que combinan explicaciones sobre nutrición con recursos de aplicación cotidiana. El ejemplar físico permite marcar las secciones dedicadas a la compra, la organización de la despensa y la composición de los alimentos para consultarlas posteriormente.",
+      "texto": "336 páginas en tapa blanda reúnen Alimentación evolutiva: Aliméntate para vivir y no solo para sobrevivir (Alimentación saludable), de Curro Clavero. Grijalbo incluye en ese impreso en castellano lista de la compra, despensa base y claves para leer etiquetas. Kindle y audiolibro no figuran entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El gran libro de la dieta mediterránea: Hábitos, ciencia y salud para prevenir enfermedades (No Ficción) se centra en la dieta mediterránea. Alimentación evolutiva parte de la historia evolutiva y llega a una base mediterránea con lista de la compra y despensa base.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408331001"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ee34a4b37a5bd4a1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

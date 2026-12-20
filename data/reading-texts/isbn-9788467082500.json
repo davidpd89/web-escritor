@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos que prefieren acercarse a la historia mediante la ficción narrativa. Sus 416 páginas ofrecen una lectura de extensión considerable, alejada de quienes buscan una introducción histórica breve o un manual académico.",
+      "texto": "Ingrata patria (Novela histórica) pertenece a la ficción histórica y toma la patria como referencia central de su título. Elvira Roca Barea firma una novela situada editorialmente en el ámbito de la historia, por lo que su propuesta responde al interés por la narrativa que utiliza el pasado como marco literario.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Booket publica esta novela en tapa blanda y formato de bolsillo, con 416 páginas en castellano. Su presentación favorece el transporte durante los desplazamientos y permite llevar una novela histórica extensa sin recurrir a una encuadernación rígida.",
+      "texto": "Ingrata patria (Novela histórica) cuenta con 416 páginas en formato de bolsillo y tapa blanda. Booket publica esta edición en castellano en junio de 2026, con el texto de Elvira Roca Barea reunido en un único volumen.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "edicion",
+        "formato_edicion",
+        "editorial",
+        "fecha_publicacion",
         "idioma",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Egilona, reina de Hispania (Novela histórica) comparte con Ingrata patria (Novela histórica) el interés por la historia como materia de ficción. José Soto Chica identifica en su título a Egilona y su condición de reina de Hispania, mientras Elvira Roca Barea plantea una referencia más amplia a la patria. La diferencia está en la concreción de una figura histórica frente al concepto que da nombre a la segunda novela.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467082494"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c952445aab4134f6",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

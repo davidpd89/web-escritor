@@ -4,24 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Keroro 31 se dirige a lectores juveniles que disfrutan del humor narrado mediante viñetas. El título lo identifica como el n.º 31, una numeración poco adecuada para quienes prefieren comenzar una colección por su primer volumen.",
+      "texto": "El título lo identifica como el n.º 31 de Keroro 31, una entrega de humor en formato manga firmada por Mine Yoshizaki. Publicada por Norma Editorial el 2026-10-02, mantiene el tono cómico de la serie sin añadir más detalles argumentales.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 180 páginas en tapa blanda ofrecen una edición manejable para alternar la lectura en casa con los desplazamientos. El formato físico permite incorporarlo a una colección de volúmenes numerados.",
+      "texto": "Keroro 31 consta de 180 páginas en una edición de tapa blanda en castellano firmada por Mine Yoshizaki. Norma Editorial fija su fecha de publicación en 2026-10-02 bajo el ISBN 9788467985115. No incluye tapa dura, edición digital ni audiolibro en el catálogo.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma",
+        "isbn13",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hombre y el gato 03: 3, de Umi Sakurai comparte con Keroro 31 el registro cómico en viñetas, aunque cambia el foco hacia una convivencia cotidiana. Kindergarten wars 11, de You Chiba coincide en la presencia de humor dentro del catálogo, pero traslada la acción a un entorno escolar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467946482",
+        "isbn-9788467982176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3efd075bf2cda675",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Nuria Marco Raga y quiere entender la relación entre intestino y memoria implícita en 155 páginas dentro de Nutrición y bienestar y Psicología. No encaja con quien espera recetario o novela, porque el texto se sitúa en psicología y salud.",
+      "texto": "Memoria implícita, no un intestino roto, es la tesis que Nuria Marco Raga pone en el título. Quien busca explicaciones psicológicas para molestias digestivas encuentra aquí ese desplazamiento del foco.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 155 páginas de Tu intestino no está roto: es tu memoria implícita se subrayan y marcan con comodidad. En Kindle, el mismo contenido de Nuria Marco Raga queda a mano para consultas rápidas fuera de casa.",
+      "texto": "Tu intestino no está roto: es tu memoria implícita, de Nuria Marco Raga, se compra en tapa blanda de 155 páginas o en Kindle, en castellano. La edición impresa lleva fecha editorial 2026-10-18 y el audiolibro no figura entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "autores"
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Emociones sin digerir: Una guía para comprender el impacto psicológico de los problemas digestivos, de Beatriz Titos García, comparte el cruce entre digestión y psicología. Marco Raga lo nombra memoria implícita; Titos García, emociones sin digerir.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410644380"
       ]
     }
   ],

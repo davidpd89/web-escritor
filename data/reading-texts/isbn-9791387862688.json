@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Ramón Alonso Belaustegui firma Mixtura, un libro de historia de 476 páginas. Quien busque ficción breve o divulgación ligera de pocas páginas encontrará una exigencia distinta.",
+      "texto": "Mixtura, de José Ramón Alonso Belaustegui, se clasifica en historia y suma 476 páginas. Esa extensión marca una lectura histórica larga, firmada por un solo autor en Uno Editorial.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "476 páginas en tapa blanda forman un volumen grueso para leer en casa por partes. Al no figurar otro formato, conviene asumir ese peso en papel.",
+      "texto": "Fechada el 7 de enero de 2026, la salida de Uno Editorial en castellano reúne las 476 páginas de Mixtura en tapa blanda, con ISBN 9791387862688. Kindle y audiolibro quedan fuera, así que la decisión se reduce a aceptar ese único volumen impreso de historia.",
       "evidencias": [
+        "sinopsis_editorial",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Almería legendaria: 2 (Colección Hércules) acota su historia a Almería y a una colección numerada. Mixtura no lleva lugar ni colección en el título y se sostiene en las 476 páginas de José Ramón Alonso Belaustegui.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412983876"
       ]
     }
   ],

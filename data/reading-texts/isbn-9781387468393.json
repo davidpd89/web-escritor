@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No soy del Montón, de Marisela Cabrales, encaja con quien busca biografías y memorias y temas de economía y empresa en un libro breve. Con 104 páginas, se lee en pocas sesiones, así que no encaja con quien prefiera una biografía extensa o un manual técnico.",
+      "texto": "No soy del Montón, de Marisela Cabrales, se sitúa entre las lecturas de autoayuda y economía. Su título plantea una afirmación de singularidad personal y sus 104 páginas delimitan una obra breve relacionada con el desarrollo personal y las cuestiones económicas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, No soy del Montón, de Marisela Cabrales, se lee con comodidad en 104 páginas que mezclan biografías y memorias con economía y empresa. La edición de Lulu Press en castellano es ligera para llevarla fuera de casa, prestarla y retomarla en ratos cortos.",
+      "texto": "Lulu Press publica No soy del Montón en tapa blanda, con 104 páginas. La edición de Marisela Cabrales está escrita en castellano y lleva fecha de publicación de noviembre de 2022; la encuadernación indicada corresponde al formato recogido para este título.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
         "idioma",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hasta los cojones de fracasar comparte con No soy del Montón una formulación del título centrada en la experiencia personal y la relación con las dificultades. Juan Carlos Rodríguez Pérez presenta el fracaso como asunto explícito, mientras que Marisela Cabrales utiliza una afirmación de identidad individual en una obra vinculada a la autoayuda y la economía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412846782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6467e809839a0333",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

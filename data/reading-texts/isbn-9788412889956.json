@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de humor que aceptan varias novelas cortas reunidas en 176 páginas, en lugar de una sola historia larga. El título anuncia ese formato de piezas breves y la edición es de Pez de Plata. Quien busque chistes infantiles o una novela extensa de un solo argumento encontrará aquí otra estructura.",
+      "texto": "Juan Pérez Zúñiga reúne aquí varias novelas cortas bajo el título El cocodrilo azul: Y otras novelas cortas: 18 (La Risa Floja). Quien busca piezas breves dentro de La Risa Floja encuentra el n.º 18 que indica el título, publicado por Pez de Plata.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
+        "autores",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en la edición de Pez de Plata, sin Kindle para llevar las novelas cortas en el móvil. Con 176 páginas, el volumen se presta a leer una pieza, cerrar el libro y retomarlo otro día sin perder el hilo de una trama larga. Su grosor fino también facilita prestarlo o llevarlo en una bolsa pequeña.",
+      "texto": "Pez de Plata lo publica en tapa blanda con 176 páginas. No hay otro formato, así que la elección se limita a esa edición impresa en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Pratchett: 19 (La Risa Floja), de Iván Humanes, comparte colección y numeración inmediata con este n.º 18. Pirelli al rojo vivo: La maldición del diamante: 20 (La Risa Floja), de Julio Rodríguez, sigue esa misma serie, mientras Juan Pérez Zúñiga agrupa varias novelas cortas en un solo volumen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399038903",
+        "isbn-9791399038965"
       ]
     }
   ],

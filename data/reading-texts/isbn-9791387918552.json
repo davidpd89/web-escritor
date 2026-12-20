@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de manhwa y romance que ya siguen la serie, porque el título lo identifica como el n.º 10. No encaja con quien empiece desde cero o busque una historia autoconclusiva en prosa, ya que son 280 páginas de cómic.",
+      "texto": "Haehwa, Perilla y Narak firman A Business Proposal nº 10 (Manhwa), entrega avanzada de la serie. Quien ya sigue A Business Proposal encuentra aquí su continuidad en romance y humor dibujado.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, el formato habitual para leer y guardar en la estantería un volumen de 280 páginas. No figura en Kindle entre los formatos disponibles, así que la lectura es en papel.",
+      "texto": "280 páginas en tapa blanda componen el tomo de Planeta Cómic. Es el único formato disponible para A Business Proposal nº 10 (Manhwa).",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A Business Proposal nº 09: 9 (Manhwa) es la entrega anterior de Haehwa, Perilla y Narak. Princess Jellyfish nº 01/09: 1 (Manga Josei), de Akiko Higashimura, se aparta por ser manga josei y abrir otra serie.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387918040",
+        "isbn-9788411408578"
       ]
     }
   ],

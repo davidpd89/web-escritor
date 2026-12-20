@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ilusiones que matan, de Tiffany Calligaris, encaja con quienes buscan fantasía y misterio en una novela de 384 páginas; resulta menos indicada para quien prefiera ensayos o lectura digital. Sus etiquetas editoriales de fantasía, misterio y thriller delimitan el tono del volumen.",
+      "texto": "Ilusiones que matan, de Tiffany Calligaris, combina fantasía, romance y misterio, con una referencia a las ilusiones y sus consecuencias en el propio título. Su clasificación como romantasy añade una dimensión sentimental a una propuesta que también incorpora elementos de intriga.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, un formato manejable para 384 páginas y práctico para llevar en mochila. No contempla edición en tapa dura para estantería ni versión Kindle o audiolibro para lectura en pantalla o escucha.",
+      "texto": "Umbriel publica Ilusiones que matan en tapa blanda, con 384 páginas en castellano. La edición de Tiffany Calligaris lleva el ISBN 9791387749149 y tiene como fecha de publicación editorial el 2026-07-14.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Noches oscuras: Diez relatos macabros comparte con Ilusiones que matan la participación de Tiffany Calligaris y una orientación hacia elementos inquietantes. La diferencia está en la estructura y el enfoque: Noches oscuras: Diez relatos macabros anuncia una colección de relatos, mientras Ilusiones que matan se presenta como una obra de fantasía que combina romance y misterio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387749361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fbeff743914aa645",
-  "origen": "gemini-web"
+  "fuente_hash": "c21a399bc772d2c6",
+  "origen": "copilot-web"
 }

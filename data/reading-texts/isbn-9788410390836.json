@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca terror en una historia apocalíptica, como anuncia Apocalipsis Island: CHILE, de José del Real. Con 272 páginas, no encaja con quien evite el terror o busque una lectura infantil.",
+      "texto": "José del Real sitúa Apocalipsis Island: CHILE en el terror, con CHILE destacado en el título. Línea Z lo publicó el 2025-02-27 en castellano. Sus 272 páginas dan una novela de extensión media dentro de ese planteamiento apocalíptico e insular.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Apocalipsis Island: CHILE, de José del Real, está en tapa blanda de Línea Z, con publicación editorial el 2025-02-27. Sus 272 páginas de terror se llevan bien para leer fuera de casa o en sesiones nocturnas sin el peso de una cubierta rígida, aunque esa flexibilidad se nota si el libro se presta o viaja suelto en la mochila. La compra queda en papel: no hay Kindle para el móvil ni audiolibro para la escucha entre los formatos disponibles.",
+      "texto": "Línea Z publica Apocalipsis Island: CHILE en Tapa blanda, con 272 páginas. La edición en castellano de José del Real es de 2025-02-27. No consta Kindle ni audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anda de día, que la noche es mía: Historias sobre la muerte y el más allá, de María del Roxo, anuncia historias sobre la muerte. 4 dormitorios con piscina, de Inés Galiano, presenta un escenario doméstico en su título, frente a CHILE.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412958409",
+        "isbn-9788412386684"
       ]
     }
   ],

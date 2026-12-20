@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil interesado en los dinosaurios, tema central del título de Sylvie Baussier. Sus 36 páginas quedan cortas para quien busque un libro largo de lectura autónoma.",
+      "texto": "Sylvie Baussier dirige Descubre los dinosaurios a lectores infantiles que buscan una primera toma de contacto con estos animales. Sus 36 páginas en castellano ofrecen un recorrido breve centrado en la edición de Ediciones SM.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 36 páginas de Sylvie Baussier en un libro infantil sobre dinosaurios pensado para abrirse muchas veces. Aguanta mejor caídas, manos con prisa y guardarlo de pie en la estantería que una cubierta flexible. Para regalar, además, mantiene el ejemplar presentable tras varias lecturas en casa.",
+      "texto": "Tapa dura · Ediciones SM es la única presentación registrada para Descubre los dinosaurios de Sylvie Baussier, sin variantes en tapa blanda, Kindle ni audiolibro. Reúne 36 páginas en castellano, con fecha de publicación 2026-10-15 y el ISBN 9788410552531.",
       "evidencias": [
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas",
-        "autores",
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Busca dinosaurios (Mezcla y encuentra), de Susaeta Ediciones, no se define por una mecánica de búsqueda visual en el título. Con Construye y descubre dinosaurios y reptiles voladores (Actividades y destrezas), de David Comerón, Laura Pablo, Michael Benton, comparte el interés por los reptiles prehistóricos sin prometer montaje.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370342364",
+        "isbn-9788428569545"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e9d1ad07a8897b8d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

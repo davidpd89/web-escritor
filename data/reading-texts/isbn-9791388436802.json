@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil y con familias que buscan aventuras breves de Vanessa Márquez Martínez para leer en casa, también en voz alta. El título une El peo escapón y El pipí miedoso, un punto de partida corporal y humorístico para hablar de situaciones cotidianas. Sus 36 páginas no encajan con quien busque una novela larga para lectura autónoma.",
+      "texto": "Con 36 páginas y el título El peo escapón - El pipí miedoso: 0 (La casita esdrújula), la obra de Vanessa Márquez Martínez se sitúa en el ámbito infantil. El propio enunciado lo identifica como el n.º 0 dentro de La casita esdrújula y figura en Babidi-bú. Quienes busquen lecturas breves en castellano vinculadas a familia y crianza o autoayuda encuentran aquí una referencia directa.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Babidi-bú es en tapa dura y tiene 36 páginas en castellano. Esa cubierta resiste mejor el uso repetido, el paso entre hermanos y la lectura compartida en el sofá o en el aula. Es formato para guardar en la estantería infantil y volver a él sin que se doble con facilidad.",
+      "texto": "Únicamente existe en tapa dura dentro de Babidi-bú, con 36 páginas en castellano. Esta edición publicada el 2026-11-09 concentra todo el recorrido en un volumen corto. No hay alternativa en tapa blanda ni en soporte digital en el catálogo.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Tres huellas: 0 (La casita esdrújula), de Cristina Mena, comparte el marco de La casita esdrújula y la numeración 0, aunque cada título gira en torno a su propio asunto. Con Fini se come su miedo: 0 (La mirada de Daniel), de Daiana Coggiola, coincide en el tratamiento de una inquietud cotidiana, pero cambia de sello y de serie.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388436697",
+        "isbn-9791388436703"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3cdca35d5d61b71",
-  "origen": "meta-web"
+  "fuente_hash": "e76f0610107609b6",
+  "origen": "gemini-web"
 }

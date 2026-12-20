@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de la prosa breve y de la obra de Aurora de Albornoz reunida en un solo volumen. No encaja con quien busque una novela larga ni con quien prefiera una lectura ligera de entretenimiento.",
+      "texto": "Prosas completas reúne la prosa de Aurora de Albornoz en Estudios literarios, con edición de Begoña Camblor Pandiella y Alba González Sanz. Ediciones Trea lo clasifica como ensayo y lo publica en 160 páginas. Es una edición de estudio de esa prosa, no una selección suelta de relatos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de 160 páginas, fácil de llevar y de leer en sesiones cortas. El formato en papel se presta a releer una prosa y a detenerse en ella sin prisa.",
+      "texto": "Ediciones Trea imprime Prosas completas en tapa blanda, con 160 páginas en castellano. La edición de Aurora de Albornoz y Alba González Sanz se fecha el 1 de junio de 2026. Esa presentación es la única entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Allende lo breve, de Alberto Benito Fernández, se acerca por la prosa breve que anuncia su título. Prosas completas, en cambio, reúne la prosa completa de Aurora de Albornoz en edición de estudio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387720186"
       ]
     }
   ],

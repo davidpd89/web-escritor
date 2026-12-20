@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere trabajar en castellano solo el Module 5 de Grade 4 dentro de la serie Learn. No encaja con quien busque una antología de ejercicios de todo el curso, porque Spanish - Eureka Math Grade 4 Learn Workbook #4 (Module 5), de Great Minds, se centra en un único módulo.",
+      "texto": "Module 5 concentra todo este Learn Workbook #4 de Grade 4. Great Minds lo publica en castellano dentro del orden de Eureka Math, antes de los módulos finales.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es Tapa blanda, con 278 páginas centradas en el Module 5. Ese formato permite a Spanish - Eureka Math Grade 4 Learn Workbook #4 (Module 5) usarse como cuaderno de trabajo, escribiendo directamente sobre las páginas.",
+      "texto": "278 páginas en tapa blanda componen la edición de Great Minds dedicada a Module 5. Es del 15 de marzo de 2021 y no tiene otro formato recogido. El ISBN 9781640549937 identifica este Learn Workbook #4.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Spanish - Eureka Math Grade 4 Learn Workbook #2 (Module 3) comparte curso y serie Learn con este volumen. La distancia está en el avance: Module 3 en aquel y Module 5 en este #4. Entre ambos queda además el cuaderno de Module 4.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781640549913"
       ]
     }
   ],

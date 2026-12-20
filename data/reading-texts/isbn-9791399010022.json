@@ -1,32 +1,42 @@
 {
   "id": "isbn-9791399010022",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de arte y diseño interesados en vivienda colectiva y en la obra de Ramon Bosch, Bet Capdeferro y Eduardo Prieto reunida en Bloque 6x6 / 6x6 Block. No encaja con quien busca ficción o manual de bricolaje, porque es un libro de 122 páginas en tapa dura sobre un bloque concreto.",
+      "texto": "Bloque 6x6 / 6x6 Block, de Ramon Bosch, Bet Capdeferro y Eduardo Prieto, anuncia un bloque identificado por sus medidas en el título. Su interés está en ese proyecto concreto y en su presentación bilingüe.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 122 páginas de Bloque 6x6 / 6x6 Block permiten pasar planos y fotografías sin forzar el lomo y lo hacen apto para biblioteca profesional. Es el único formato disponible en Fabulatorio, pensado para consulta y exposición en estantería.",
+      "texto": "122 páginas en tapa dura componen Bloque 6x6 / 6x6 Block, publicado por Fabulatorio en castellano. Ramon Bosch, Bet Capdeferro y Eduardo Prieto firman el volumen bilingüe, fechado el 2026-11-02. La única presentación recogida es esa tapa dura.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "85 VPO / 85 Social Housing Units comparte con Bloque 6x6 / 6x6 Block el título bilingüe y una referencia numérica ligada a vivienda. La diferencia está en la cifra que organiza cada nombre: 85 unidades sociales frente a la fórmula 6x6 del bloque. Ambos títulos usan el inglés como segunda parte del nombre.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399010039"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e860c4ca8f7e9d11",
+  "fuente_hash": "b196de4d65b55100",
   "origen": "meta-web"
 }

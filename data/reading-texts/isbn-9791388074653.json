@@ -4,21 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica interesados en la etapa clásica de Dick Tracy de Chester Gould. No encaja con quien busca novela actual en prosa o un relato fuera del crimen de los años cincuenta.",
+      "texto": "Dick Tracy 1951-1952 delimita su interés por el periodo 1951-1952 que lleva en el título, con Chester Gould como autor. Son 176 páginas entre misterio y thriller y cómic y novela gráfica. Sin Fronteras lo fecha el 2026-09-17, fecha posterior a otros tomos de Dick Tracy del catálogo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 176 páginas de Sin Fronteras que ocupan poco en la estantería y se abren con facilidad. Es la opción disponible para leer las tiras de 1951-1952 en castellano.",
+      "texto": "Sin Fronteras edita Dick Tracy 1951-1952 en tapa blanda como única variante, fechada el 2026-09-17. El tomo de Chester Gould consta de 176 páginas en castellano, con ISBN 9791388074653. No se registra una alternativa en tapa dura para este periodo concreto.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pack 02 - Dick Tracy, de Chester Gould, comparte personaje y autor, pero se presenta como pack 02 frente al periodo 1951-1952. Archivos dc watchmen, de Alan Moore, Dave Gibbons, cambia de universo y de autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388441110",
+        "isbn-9791370132880"
       ]
     }
   ],

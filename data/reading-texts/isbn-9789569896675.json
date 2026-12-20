@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a quien lee poesía breve y con varias voces: Vladimir Boroa, Rodrigo Peralta y Carlos Vega en 84 páginas. No encaja con quien busque prosa narrativa o una historia continuada.",
+      "texto": "Vladimir Boroa, Rodrigo Peralta y Carlos Vega firman juntos Herrumbre o del nacer, un libro de poesía a tres voces. Esa autoría compartida lo distingue de un poemario de un solo nombre.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Herrumbre o del nacer, de Vladimir Boroa, Rodrigo Peralta y Carlos Vega, está en tapa blanda y en Kindle. El papel, con 84 páginas, favorece releer poemas sueltos y marcar páginas. El Kindle sirve para llevarlo en el móvil y abrir un texto breve en momentos cortos.",
+      "texto": "Ediciones Filacteria ofrece Herrumbre o del nacer en tapa blanda, con 84 páginas, y también en Kindle. La elección es entre el impreso de 84 páginas y la lectura digital en Kindle.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Testigo, de Jorge Luis Navarro, se pone junto a Herrumbre o del nacer como título breve de un solo referente, testigo frente a herrumbre y nacer. Cambia la autoría: Jorge Luis Navarro en solitario frente a Vladimir Boroa, Rodrigo Peralta y Carlos Vega.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789563626056"
       ]
     }
   ],

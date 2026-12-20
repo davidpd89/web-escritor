@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan fantasía dentro de infantil y juvenil en formato breve de 114 páginas. No encaja con quien quiere una novela extensa para adultos, porque es un texto corto de Ignacio Estévez Simonet.",
+      "texto": "Ignacio Estévez Simonet presenta Rosalvia. Lo que debe conservarse como fantasía infantil de 114 páginas. La conservación nombrada en el subtítulo marca su tema para lectores infantiles.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rosalvia. Lo que debe conservarse está en Tapa blanda con 114 páginas, cómodo para lectura seguida sin peso. Ese formato de tapa blanda es el único listado para este título.",
+      "texto": "Ignacio Estévez Simonet lo publica en tapa blanda con 114 páginas. No figuran Kindle ni audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rosalvia: El hilo que cambió de camino, también de Ignacio Estévez Simonet, comparte el nombre Rosalvia y pone el foco en un hilo. Este volumen subtitula Lo que debe conservarse, sin mencionar ese hilo.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409928705"
       ]
     }
   ],

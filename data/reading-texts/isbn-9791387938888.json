@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de biografías y memorias y de ocio interesados en Djalminha. No encaja con quien busque una biografía extensa, porque tiene 128 páginas.",
+      "texto": "Javier Guillén firma Djalminha: ¡Es de otra galaxia!, identificado en el título como 05 de Cromos. Quien busque ese volumen sobre Djalminha lo tiene en 128 páginas.",
       "evidencias": [
-        "categorias",
         "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa blanda, ligera para llevar, hojear y regalar sin envoltorio voluminoso. Sus 128 páginas lo hacen apto para trayectos y para dejarlo a mano entre otros volúmenes de la colección que indica el título. Si se va a consultar mucho, la cubierta flexible se marcará antes que una tapa dura.",
+      "texto": "Altamarea Ediciones lo edita en tapa blanda, con 128 páginas, como 05 de Cromos. Ese impreso es el único formato disponible para Djalminha: ¡Es de otra galaxia!",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Onésimo: El penúltimo regate: 06 (Cromos) es el 06 de Cromos y se centra en Onésimo. Djalminha: ¡Es de otra galaxia!: 05 (Cromos) es el 05 de la misma colección y se centra en Djalminha.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387938987"
       ]
     }
   ],

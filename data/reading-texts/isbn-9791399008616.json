@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Katharine Tynan reúne cuentos de terror en La atadura de muerte y otros cuentos. Quien evite la muerte como tema o busque una novela larga encontrará relatos breves de género terrorífico.",
+      "texto": "Katharine Tynan reúne en La atadura de muerte y otros cuentos una colección clasificada en Terror y Relatos. La biblioteca de Carfax la edita con 176 páginas. La muerte del primer cuento anunciado y la forma breve definen su lectura.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La atadura de muerte y otros cuentos, de Katharine Tynan, suma 176 páginas en tapa blanda de La biblioteca de Carfax. Se puede leer cuento a cuento en papel, cerrar entre relatos y llevarlo en bolso sin el volumen de una antología grande. No hay Kindle para leer en el móvil ni audiolibro para escuchar los cuentos.",
+      "texto": "La biblioteca de Carfax lo edita en tapa blanda con 176 páginas el 2026-01-26. No hay otro formato en la lista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bocadáver y otras autobiografías: 34 comparte la estructura de piezas reunidas, pero habla de autobiografías. Perdidos en la oscuridad y otras excursiones mantiene la oscuridad en el título, sin mencionar cuentos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412564099",
+        "isbn-9791399008661"
       ]
     }
   ],

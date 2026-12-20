@@ -1,29 +1,55 @@
 {
   "id": "isbn-9788430630912",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El futuro del dinero y de la banca: Estabilidad y competencia (Economía) se dirige a lectores adultos interesados en el funcionamiento del dinero y de la banca. Su enfoque económico encaja menos con quienes buscan una novela o una introducción general a las finanzas personales.",
+      "texto": "El futuro del dinero y de la banca: Estabilidad y competencia (Economía) se centra en cómo las tecnologías digitales pueden modificar el funcionamiento de los bancos. Miguel A. Fernández Ordóñez plantea cuestiones sobre el dinero público digital, los privilegios bancarios y la competencia entre empresas financieras, dirigidas a lectores interesados en la organización económica y sus posibles reformas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las criptomonedas, el euro digital, la inteligencia artificial y la tokenización forman parte del debate que examina El futuro del dinero y de la banca: Estabilidad y competencia (Economía). Miguel A. Fernández Ordóñez defiende estudiar un sistema de dinero público digital que permita competir a las empresas financieras sin privilegios bancarios, con el objetivo de reducir la fragilidad del sistema y los costes de las crisis.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible de El futuro del dinero y de la banca: Estabilidad y competencia (Economía) es en tapa blanda, publicada por Taurus. Sus 192 páginas permiten consultar el contenido en papel y volver a apartados concretos durante el estudio de cuestiones económicas.",
+      "texto": "El futuro del dinero y de la banca: Estabilidad y competencia (Economía) se publica en tapa blanda, con 192 páginas en castellano. Taurus presenta esta edición de Miguel A. Fernández Ordóñez como un volumen impreso dedicado al análisis de la estabilidad bancaria y la competencia financiera.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Economía monetaria y bancaria: Fundamentos y perspectivas comparte con El futuro del dinero y de la banca: Estabilidad y competencia (Economía) el estudio del sistema monetario y bancario. El primero anuncia un tratamiento de fundamentos y perspectivas, mientras Miguel A. Fernández Ordóñez concentra su análisis en el dinero público digital, la eliminación de privilegios bancarios y sus efectos sobre la competencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399068658"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "44245c5a74866eda",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4bde55af17455212",
+  "origen": "copilot-web"
 }

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788448652487",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con docentes, formadores y estudiantes adultos que quieren trabajar con aprendizaje basado en problemas y aplicar esa metodología en clase. No encaja con quien busque una novela, un libro de entretenimiento o una introducción general a la educación sin enfoque metodológico. Sus 200 páginas permiten estudiar la propuesta con calma y volver a los apartados que se quieran poner en práctica.",
+      "texto": "Problemas como punto de partida del aprendizaje: ese es el método que anuncia Aprendizaje basado en problemas (POD), de J.c. y Cols. Trullàs. Sus 200 páginas y su clasificación en Manuales y formación lo sitúan como texto de trabajo sobre ese enfoque.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,15 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, así que funciona como libro de trabajo para leer con lápiz y marcar ideas. Sus 200 páginas lo hacen manejable para llevarlo a clase o a reuniones de planificación. La tapa blanda facilita abrirlo sobre la mesa, subrayar y consultar los apartados mientras se diseña una actividad.",
+      "texto": "200 páginas en tapa blanda forman la edición de Mcgraw-hill Interamericana de España de Aprendizaje basado en problemas (POD). No figura Kindle ni audiolibro, así que este manual se presenta únicamente en el volumen impreso en castellano.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Matemáticas para Economía (UNIVERSIDAD) se centra en una materia universitaria concreta, frente al aprendizaje basado en problemas de Aprendizaje basado en problemas (POD). Gastronomia y Turismo en destinos insulares cambia el aula por destinos insulares y el aprendizaje por gastronomia y turismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788448641054",
+        "isbn-9788448620530"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce121625f8120264",
+  "fuente_hash": "4d9cb054dfbbf3cd",
   "origen": "meta-web"
 }

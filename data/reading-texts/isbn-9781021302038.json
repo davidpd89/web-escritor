@@ -4,33 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en las biografías religiosas y las manifestaciones de la espiritualidad. Su atención a las virtudes y los milagros responde a intereses distintos de quienes buscan una introducción general a las religiones.",
+      "texto": "Maria Angela Astorch Capuchina protagoniza 606 páginas de vida, virtudes, favores del Cielo, milagros y prodigios. Luis Ignacio Zevallos escribe para quien busca una hagiografía extensa de una capuchina concreta.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra aborda la trayectoria vital de una religiosa capuchina desde una perspectiva espiritual. Las virtudes personales, los milagros y los acontecimientos considerados prodigiosos constituyen los ejes temáticos de su planteamiento biográfico.",
+      "texto": "Maria Angela Astorch Capuchina se presenta mediante vida, virtudes, favores Del Cielo, milagros y prodigios encadenados. Luis Ignacio Zevallos la sitúa entre Biografías y memorias y Religión y espiritualidad, con una sola religiosa como eje.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda comprende 606 páginas en castellano. Por su extensión, admite una lectura repartida en numerosas sesiones, con la posibilidad de señalar pasajes de interés religioso en el ejemplar físico.",
+      "texto": "606 páginas en tapa blanda de Legare Street Press contienen la vida de Maria Angela Astorch Capuchina escrita por Luis Ignacio Zevallos. No hay tapa dura ni Kindle; la edición en castellano data del 2023-07-18.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
         "idioma",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vida, Martirio, Virtudes, Y Milagros De San Juan Nepomuceno ... comparte virtudes y milagros, pero añade martirio y se ocupa de San Juan Nepomuceno. Maria Angela Astorch Capuchina, en cambio, recibe favores Del Cielo y prodigios sin martirio en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021230102"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "592d5559c11a139f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

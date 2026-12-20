@@ -1,40 +1,41 @@
 {
   "id": "isbn-9788425453977",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el psicoanálisis y en la relación entre realidad y juego que anuncia el título. No es una lectura narrativa ni un manual de autoayuda breve: son 256 páginas de D. W. Winnicott en castellano.",
+      "texto": "D. W. Winnicott pone en relación realidad y juego en Realidad y juego (Biblioteca de Psicoanálisis). Es una lectura psicológica para quien sigue la Biblioteca de Psicoanálisis.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "idioma"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, así que la elección es esa edición de Herder Editorial. Con 256 páginas resulta manejable para subrayar, llevar a una sesión de estudio y volver a consultarla.",
+      "texto": "256 páginas en tapa blanda publica Herder Editorial de Realidad y juego (Biblioteca de Psicoanálisis). No consta otro formato disponible.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a A mí también me duele: Violencia vicaria: Niñas, niños y adolescentes supervivientes de la violencia machista en la pareja (Biblioteca de Psicología), de Raúl Lizana Zamudio, por situarse en el terreno psicológico. Se diferencia en el foco: Realidad y juego (Biblioteca de Psicoanálisis) pone el acento en el juego, mientras que el otro título se centra en la violencia vicaria.",
+      "texto": "Introducción clínica al psicoanálisis lacaniano: Teoría y técnica (Biblioteca de Psicoanálisis) comparte colección con Realidad y juego (Biblioteca de Psicoanálisis). Bruce Fink se centra en la clínica lacaniana, mientras D. W. Winnicott articula realidad y juego.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788425455070"
+        "isbn-9788425453953"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f66d043da46faeaf",
+  "fuente_hash": "a7064789d4bdb883",
   "origen": "meta-web"
 }

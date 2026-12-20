@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788429333039",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a lectores adultos interesados en la espiritualidad cristiana y el pensamiento sobre el amor y la projimidad. Quienes busquen ficción, manuales técnicos o una introducción breve ajena a la tradición de Editorial SAL Terrae encontrarán aquí otro enfoque.",
+      "texto": "Pepa Torres Pérez propone itinerarios de amor y projimidad en Guiadas por el deseo, volumen 500 de El Pozo de Siquén. Quien sigue esa colección encuentra aquí su entrega identificada con ese número.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible únicamente en tapa blanda con 208 páginas, este volumen resulta manejable para llevar a encuentros, retiros o lectura pausada en casa. No cuenta con edición en tapa dura, Kindle ni audiolibro en este catálogo.",
+      "texto": "Pepa Torres Pérez firma Guiadas por el deseo en un volumen de 208 páginas en tapa blanda. Editorial SAL Terrae lo sitúa como 500 en El Pozo de Siquén y lo publica en castellano. No figura en Kindle ni en audiolibro.",
       "evidencias": [
+        "autores",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adán, ¿dónde estás? (EL POZO DE SIQUEM): Del cor inquietum Dei al cor inquietum hominis: 501 (El Pozo de Siquén), de Amadeo Cencini, sigue numéricamente a este 500 dentro de la colección. Contar a Jesús (EL POZO DE SIQUEM): Lectura orante de 24 textos del evangelio: 503 (El Pozo de Siquén) se centra en textos del evangelio, frente a los itinerarios de amor y projimidad de Pepa Torres Pérez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788429333046",
+        "isbn-9788429333107"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "afbbc064a4d025ea",
-  "origen": "gemini-web"
+  "fuente_hash": "4aa0eff69f648748",
+  "origen": "meta-web"
 }

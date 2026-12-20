@@ -4,35 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta afín a lectores atraídos por los testimonios biográficos y el formato de conversación entre José Andrés-Gallego y Fernando Fernández Rodríguez. No es la opción más directa para quien busca una biografía cronológica de terceros o un manual temático.",
+      "texto": "Fernando Fernández Rodríguez conversa con José Andrés-Gallego en Sobre una pregunta que dió para una vida. Una pregunta sostenida durante una vida articula el encuentro. Ideas y Libros. Ediciones lo fecha el 2026-03-09.",
       "evidencias": [
         "titulo",
-        "autores",
+        "editorial",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Articula el recorrido vital e intelectual a partir de una conversación entre José Andrés-Gallego y Fernando Fernández Rodríguez, identificada como 361. El enfoque se apoya en el diálogo directo más que en la exposición doctrinal.",
+      "texto": "Conversación, no biografía narrada, es la forma entre José Andrés-Gallego y Fernando Fernández Rodríguez. La pregunta que dió para una vida da el hilo al diálogo. El título lo identifica como el n.º 361.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, con 220 páginas en castellano que permiten terminarlo en pocas tardes o llevarlo en cualquier desplazamiento. Publicada el 2026-03-09 por Ideas y Libros. Ediciones, su extensión breve encaja bien con una lectura seguida o como regalo de formato contenido. Quien busque edición en tapa dura, lectura en pantalla o escucha no encontrará alternativas en este catálogo.",
+      "texto": "220 páginas en tapa blanda forman la edición de Ideas y Libros. Ediciones fechada el 2026-03-09. Sobre una pregunta que dió para una vida no consta en Kindle ni en audiolibro. El diálogo en castellano queda en ese impreso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
+        "editorial",
         "fecha_publicacion",
-        "editorial"
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "José Andrés-Gallego, persona y obra: 362, de José ANDRÉS-GALLEGO, Carlos ÁLVAREZ JIMÉNEZ y Víctor Manuel ARBELOA, gira sobre la misma persona. Aquí el formato es una conversación con Fernando Fernández Rodríguez.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388088063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e61021a3037dbc08",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,33 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Animales (Bebé feliz), de Susaeta Ediciones, en libro de cartón breve para señalar y nombrar. La editorial lo incluye en infantil y sus 10 páginas lo colocan en primeras manipulaciones, no en cuentos largos con trama.",
+      "texto": "Animales (Bebé feliz) reúne animales en 10 páginas de cartón dentro de una colección orientada a bebés. El objetivo es mirar y nombrar animales en un recorrido muy breve, sin historia que seguir. Bebé feliz lo distingue de libros de animales de un hábitat concreto, como el bosque o el mar.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formato_edicion",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Animales (Bebé feliz) se usa como libro de cartón para señalar cada animal y repetir su nombre. Con 10 páginas y edición de Susaeta Ediciones en castellano, se hojea en regazo, una imagen por página, nombrando en voz alta.",
+      "texto": "Señalar cada animal, decir su nombre y pasar la página de cartón marca el uso de Animales (Bebé feliz). Las 10 páginas se completan rápido y se repiten pidiendo que se señale el animal que se nombra. Esa repetición breve es la actividad: reconocer el mismo animal cada vez que reaparece el recorrido.",
       "evidencias": [
         "titulo",
-        "formato_edicion",
-        "numero_paginas",
         "edicion",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa dura como libro de cartón. Con 10 páginas, la tapa dura soporta mejor el uso diario con manos pequeñas y el guardado en mochila, sin edición alternativa en blanda o digital.",
+      "texto": "Bebé feliz edita Animales en tapa dura y libro de cartón, por Susaeta Ediciones, con fecha del 2026-04-14. Son 10 páginas en castellano en la única presentación disponible. No hay tapa blanda ni edición digital, así que el álbum de animales se maneja siempre como objeto de cartón.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas"
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colores (Bebé feliz) comparte colección y brevedad, pero cambia los animales por colores para nombrar. Animales del bosque (Libro con asa) concreta los animales en el bosque y añade el asa como rasgo de manejo. Frente a ambos, Animales (Bebé feliz) mantiene el tema animal sin limitarlo a un hábitat en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370342975",
+        "isbn-9791370343071"
       ]
     }
   ],

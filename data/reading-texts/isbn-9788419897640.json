@@ -4,15 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la historia económica, la financiación pública y las relaciones entre banca y política colonial. Encaja menos con quienes buscan instrucciones sobre finanzas personales o una introducción general al funcionamiento de los bancos actuales.",
+      "texto": "Banco Hispano-Colonial y Hacienda española de ultramar entre 1876 y 1898 delimitan este estudio de José Antonio Gutiérrez Sebares. Sus 365 páginas tratan financiación colonial y capital extranjero, especialmente francés.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Examina la relación entre el sistema bancario y la administración colonial española desde 1876 hasta 1898. Estudia las dificultades fiscales que impulsaron el recurso al crédito privado y analiza la dependencia del capital extranjero en el mantenimiento de los territorios coloniales.",
+      "texto": "Origen del Banco Hispano-Colonial e influencia en la política colonial española forman su doble interés. También examina la insuficiencia fiscal del Estado y la vinculación con capital extranjero.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
@@ -20,16 +22,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 365 páginas y permite manejar el volumen durante sesiones prolongadas de estudio. Su presentación física facilita la incorporación de marcadores y anotaciones personales para recuperar cuestiones económicas concretas.",
+      "texto": "365 páginas en castellano componen la tapa blanda de Editorial Universidad de Cantabria sobre el Banco Hispano-Colonial. No figura Kindle ni audiolibro. El ISBN 9788419897640 identifica la edición fechada el 2026-11-10.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Discursos sobre economía política y otros escritos: 35 (Clásicos del Pensamiento Económico Español) reúne escritos económicos de Enrique Ramos Muñoz. Este estudio, en cambio, sigue al Banco Hispano-Colonial y la Hacienda de ultramar de 1876 a 1898.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434031722"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "875bdc8909ce16ac",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busque un testimonio breve en castellano de Amelia Berntsson sobre una vivencia personal con fondo espiritual encaja con El milagro de Sonia, con 104 páginas en tapa blanda de Editorial Letra Minúscula. No encaja con quien espere una novela inventada o un manual extenso, porque el libro se presenta como relato real centrado en una historia de vida.",
+      "texto": "El milagro de Sonia, de Amelia Berntsson, combina el ámbito biográfico con la religión y la espiritualidad. El título sitúa a Sonia y un milagro en el centro de una obra de 104 páginas, dirigida a lectores interesados en relatos personales relacionados con experiencias de carácter espiritual.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El milagro de Sonia de Amelia Berntsson ofrece sus 104 páginas en una edición de Editorial Letra Minúscula manejable para lectura breve y para prestar. En Kindle, ese mismo texto de 104 páginas se lleva entero en el móvil y permite ajustar tamaño de letra.",
+      "texto": "Editorial Letra Minúscula ofrece El milagro de Sonia en tapa blanda y Kindle. La edición impresa de Amelia Berntsson tiene 104 páginas en castellano; Kindle constituye la alternativa digital de esta obra vinculada a las biografías y la espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "editorial",
-        "formatos_disponibles"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con la sabiduría de la Cruz: Biografía de Santa Ángela: (Nueva edición) (MEMORIA), de Gloria Gamito, comparte con El milagro de Sonia el interés por las experiencias personales vinculadas a la espiritualidad. Gloria Gamito presenta expresamente una biografía de Santa Ángela, mientras que Amelia Berntsson centra su obra de 104 páginas en Sonia y en el milagro anunciado por el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788419188915"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "01cf38b730d2681e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

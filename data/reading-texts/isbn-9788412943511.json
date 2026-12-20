@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que buscan una novela de 300 páginas de Diego Garrote. El título lo identifica como el n.º 1, un dato a tener en cuenta si se prefiere empezar por ese punto.",
+      "texto": "Diego Garrote titula Ángeles acusadores: 1 su libro de misterio en Los Libros del Salvaje. El título lo identifica como el n.º 1, dato clave para quien siga un orden de lectura. Son 300 páginas en castellano, con fecha 2025-04-07.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ángeles acusadores: 1, de Diego Garrote, está disponible en tapa blanda. Sus 300 páginas se sostienen bien para sesiones largas en casa y el volumen cabe en una mochila para leer fuera. Es el formato a asumir si se quiere seguir este misterio en papel, sin alternativa digital en la ficha.",
+      "texto": "Los Libros del Salvaje publica Ángeles acusadores: 1 solo en tapa blanda. Diego Garrote suma 300 páginas en castellano en esa edición del 2025-04-07. No aparece Kindle entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "autores",
-        "categorias",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El órgano: 102, de Diego Sánchez Aguilar, comparte nombre Diego con Diego Garrote y terreno de misterio. Ángeles acusadores: 1 se identifica como el n.º 1, frente al 102 de aquel título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418504808"
       ]
     }
   ],

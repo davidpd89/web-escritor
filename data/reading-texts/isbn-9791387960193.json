@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791387960193",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en Elena Blasco y en libros breves vinculados al arte y el diseño. Sus 112 páginas lo alejan de quien busque una novela o un manual extenso, porque el centro es la figura nombrada en el título.",
+      "texto": "Elena Blasco da título y autoría a Sobrelilir con dignifá es lo que hace fá.: Elena Blasco. (Blow Up). La colección Blow Up y las 112 páginas lo sitúan como volumen breve de arte y diseño.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, publicada por La Fábrica Editorial. Con 112 páginas, resulta manejable para leerlo de una sentada o llevarlo encima, y menos pensado para quedarse abierto como libro de consulta grande.",
+      "texto": "Sobrelilir con dignifá es lo que hace fá.: Elena Blasco. (Blow Up) sale en La Fábrica Editorial en tapa blanda y en castellano. Son 112 páginas para el volumen de Elena Blasco en Blow Up, clasificado en Arte y diseño. La fecha editorial es 2026-03-05.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores",
+        "categorias",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abrazar al monstruo. (Blow Up), de Alberto Barreiro, comparte la colección Blow Up. Sobrelilir con dignifá es lo que hace fá.: Elena Blasco. (Blow Up) se diferencia por llevar el nombre de Elena Blasco en el propio título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387960407"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf9bb026b4eecf7c",
+  "fuente_hash": "cf3678d1b33923b3",
   "origen": "meta-web"
 }

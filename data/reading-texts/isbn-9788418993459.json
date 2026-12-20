@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Francisco Mas-Magro y Magro escribe sobre el amor o la simpatía en un libro de poesía de 116 páginas. Quien prefiera narrativa o ensayo argumentativo encontrará aquí versos y una trova, no una historia continuada.",
+      "texto": "Francisco Mas-Magro y Magro escribe poesía sobre el amor o la simpatía en Séptima menor y una trova. El volumen lleva el número 342 y suma 116 páginas, publicado el 12 de junio de 2026. La referencia musical del título y ese tema amoroso marcan su identidad concreta.",
       "evidencias": [
-        "titulo",
         "autores",
+        "categorias",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Séptima menor y una trova: Sobre el amor o la simpatía: 342 tiene 116 páginas en tapa blanda, único formato disponible. El papel permite detenerse en un poema, marcar una página y volver a ella días después sin buscar en una pantalla. Para regalar poesía, el ejemplar físico se entrega y se conserva mejor que un archivo.",
+      "texto": "Fundación Devenir, Poesía y Ensayo edita 116 páginas solo en tapa blanda. Séptima menor y una trova: Sobre el amor o la simpatía: 342 no tiene Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Refugio y desgarro: 343, de Javier Pérez Bazo, sigue en numeración al 342 de Francisco Mas-Magro y Magro. La cercanía es de serie, pero este volumen se define por la séptima menor, la trova y el amor o la simpatía. Son 116 páginas de poesía frente al refugio y desgarro del título vecino.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788418993503"
       ]
     }
   ],

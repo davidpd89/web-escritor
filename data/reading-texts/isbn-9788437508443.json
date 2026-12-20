@@ -4,19 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela extensa, de 462 páginas, de Marta Prieto. Quien prefiera lecturas breves o géneros como el terror o la fantasía encontrará aquí otro registro.",
+      "texto": "Marta Prieto firma Desearás estar bajo tierra en Tezontle, con 462 páginas. Quien busca narrativa contemporánea extensa en castellano tiene aquí esa extensión como dato principal de elección.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
         "numero_paginas",
-        "autores"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 462 páginas. Frente a una tapa dura, aligera un volumen grueso y facilita leerlo fuera de casa.",
+      "texto": "Desearás estar bajo tierra (Tezontle), de Marta Prieto, sale en tapa blanda con Fondo de Cultura Económica de España. Son 462 páginas en castellano, publicadas el 2025-09-08. Los formatos disponibles se limitan a esa edición impresa, sin Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los días verdes, los ojos grises (Tezontle), de Carolina-Laia Puigdevall Claver, comparte colección con Desearás estar bajo tierra. Caer bajo tierra: 106, de Mariana Orantes, repite la imagen de bajo tierra, pero con otra autora y numeración en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788437508658",
+        "isbn-9788418504877"
       ]
     }
   ],

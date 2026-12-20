@@ -1,30 +1,44 @@
 {
   "id": "isbn-9788497179508",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo literario que investigan a Jesús Arellano y su libro El canto del gallo, desde una mirada sociocrítica firmada por Blanca Aurora Mondragón Espinoza e Ignacio Ballester Pardo. No encaja si busca novela, biografía o manual práctico de otra disciplina.",
+      "texto": "El análisis sociocrítico de El canto del gallo. Poelectrones de Jesús Arellano constituye el objetivo de Entre encuentros y desencuentros: Un acercamiento sociocrítico a El canto del gallo. Poelectrones de Jesús Arellano (Monografías). Blanca Aurora Mondragón Espinoza e Ignacio Ballester Pardo presentan un estudio especializado dirigido al interés académico por la interpretación literaria.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo en Tapa blanda, con 188 páginas editadas por Publicaciones de la Universidad de Alicante. Esa extensión en rústica permite subrayado y trabajo académico continuado, sin alternativa en tapa dura o digital recogida aquí.",
+      "texto": "Entre encuentros y desencuentros: Un acercamiento sociocrítico a El canto del gallo. Poelectrones de Jesús Arellano (Monografías) tiene 188 páginas en tapa blanda. Publicaciones de la Universidad de Alicante edita el volumen en castellano, con el ISBN 9788497179508 y fecha editorial del 28 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "titulo"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aspectos de Teoría de la Literatura: Institucionalización, investigación, innovación comparte con Entre encuentros y desencuentros: Un acercamiento sociocrítico a El canto del gallo. Poelectrones de Jesús Arellano (Monografías) el interés por el estudio académico de la literatura. Antonio Chicharro Chamorro aborda cuestiones generales de teoría literaria, mientras que Blanca Aurora Mondragón Espinoza e Ignacio Ballester Pardo aplican una perspectiva sociocrítica a una obra concreta de Jesús Arellano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387583590"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3fc3c6ba4375685",
-  "origen": "meta-web"
+  "fuente_hash": "8f16634f0220d088",
+  "origen": "copilot-web"
 }

@@ -1,28 +1,44 @@
 {
   "id": "isbn-9788448271893",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en publicaciones artísticas vinculadas a creadores concretos. La participación de Silvia Martí Marí y Agustín Pérez Rubio sitúa el interés en una propuesta de autor, más que en una lectura de ficción convencional.",
+      "texto": "Silvia Martí Marí y Agustín Pérez Rubio articulan Silvia Martí Marí: Un vacío en NY en torno a la práctica artística y visual. Interesa a lectores habituados a catálogos y ensayos breves de arte y diseño.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 122 páginas se presentan en tapa blanda, una encuadernación flexible para la lectura y la consulta. La extensión permite incorporarlo a una colección de publicaciones artísticas sin recurrir a un volumen de gran número de páginas.",
+      "texto": "Tapa blanda es la única presentación registrada para esta publicación de Generalitat Valenciana, fechada el 2026-12-01. Cuenta con 122 páginas en castellano y código ISBN 9788448271893.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro del catálogo, Gaudí. La Sagrada Familia y el éxtasis, de Salva Rubio, Agustin Comotto comparte la aproximación a figuras y espacios del arte. Silvia Martí Marí: Un vacío en NY se separa por su extensión de 122 páginas y por el enfoque en la obra de Silvia Martí Marí y Agustín Pérez Rubio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387969332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f431b1d4247ee836",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cfa0759ac063e62a",
+  "origen": "gemini-web"
 }

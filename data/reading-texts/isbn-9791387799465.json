@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Klabund centra esta novela breve en Rasputín y en el imperio zarista. Quien busque un clásico alemán de asunto histórico tiene aquí 80 páginas; quien prefiera una trama actual o extensa encontrará otro tipo de lectura.",
+      "texto": "Klabund centra Rasputín en el auge y caída del gurú y del imperio zarista, según anuncia el propio título. Es una novela histórica breve, de 80 páginas, presentada como un clásico de la literatura alemana.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,14 +14,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rasputín, de Klabund, se ofrece en tapa blanda con 80 páginas en la edición de El Desvelo. Esa extensión permite leer el auge y caída que anuncia el título en una o dos sesiones y llevarlo en un bolsillo amplio o en el bolso. Para regalar un clásico de novela histórica, el ejemplar físico resulta breve y directo, sin el peso de una biografía extensa.",
+      "texto": "El Desvelo publica Rasputín en tapa blanda dentro de El Legado del Barón, con el número 48 en el título. La edición en castellano tiene 80 páginas.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Trafalgar: Episodios nacionales (Colección Milano - Novela), de Benito Pérez Galdós, también vuelve a un episodio histórico desde la novela. Rasputín, de Klabund, se concentra en cambio en una figura y en el imperio zarista.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388282188"
       ]
     }
   ],

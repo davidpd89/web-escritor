@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La poesía es el género de Cuaderno Bunik: 65, de Celso Castro, una obra de 112 páginas publicada por Editorial Comba. Su clasificación orienta la elección hacia lectores de poesía, especialmente adultos que buscan este género. No responde a quien busca una novela con una trama narrativa convencional.",
+      "texto": "112 páginas de poesía forman Cuaderno Bunik: 65, de Celso Castro, para quien busque un volumen breve de ese género. El título lo identifica como el n.º 65 y Editorial Comba lo fecha el 2026-09-30.",
       "evidencias": [
+        "numero_paginas",
+        "categorias",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuaderno Bunik: 65 se publica en tapa blanda y tiene 112 páginas. Esta combinación permite llevar el volumen en papel y consultarlo sin un lector electrónico. La edición de Editorial Comba ofrece así un libro físico de extensión contenida para leer o releer sus páginas.",
+      "texto": "112 páginas en tapa blanda componen la edición de Editorial Comba fechada el 2026-09-30. Cuaderno Bunik: 65 se publica en castellano como volumen de poesía, sin otro formato entre los disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El gran ensueño comparte autor, Celso Castro, con Cuaderno Bunik: 65. Este último se presenta en poesía, mientras el título afín nombra un gran ensueño sin esa indicación poética en su título.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410234130"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "58d0ee62bc25042e",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

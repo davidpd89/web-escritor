@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el cuidado de la espalda dentro del ámbito de autoayuda y salud que indica la editorial para Método espalda sana / The Healthy Back Method, de Margarita Orellana. No encaja con quien busque una novela o un libro de cocina, porque su marco es el bienestar y la salud.",
+      "texto": "Margarita Orellana centra Método espalda sana / The Healthy Back Method en la espalda, dentro de salud, autoayuda y bienestar. El título bilingüe identifica un problema corporal concreto, distinto de un manual general de nutrición. Grijalbo lo publica en castellano para lectores adultos.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Grijalbo en castellano presenta Método espalda sana / The Healthy Back Method, de Margarita Orellana, con el título en español y en inglés, lo que ayuda a identificarlo en estanterías y catálogos. La editorial lo sitúa en autoayuda y salud, dentro de Nutrición y bienestar, así que se consulta junto a otros libros de bienestar y se guarda con facilidad en casa. Es el único formato disponible para este título.",
+      "texto": "Grijalbo ofrece Método espalda sana / The Healthy Back Method en tapa blanda y también en Kindle. Margarita Orellana firma esta edición en castellano sobre la espalda. No consta audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "idioma",
         "titulo",
+        "formatos_disponibles",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Clave de la Longevidad Sana / The Key to Healthy Longevity comparte título bilingüe y salud, pero apunta a la longevidad y no a la espalda. El mapa interno de tu salud: Guía práctica para reinterpretar tu salud y prevenir enfermedades (Bienestar, salud y vida sana) amplía el foco a prevenir enfermedades.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786287832770",
+        "isbn-9788425373589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "166681c4d1b7c33f",
+  "fuente_hash": "942291513718fd2f",
   "origen": "meta-web"
 }

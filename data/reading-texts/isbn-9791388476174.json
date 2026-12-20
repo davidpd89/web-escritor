@@ -1,32 +1,31 @@
 {
   "id": "isbn-9791388476174",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Obra musical eme moragues: Vol. XL + el jazz - VII de Eme Moragues y quiere el volumen dedicado al jazz - VII. Con 72 páginas y encuadre en arte y diseño, no encaja con quien busca novela o un tratado largo.",
+      "texto": "Séptima parte del jazz, el Vol. XL continúa el bloque temático de Eme Moragues en Arte y diseño. Lo edita El Séptimo Cielo con fecha 2026-10-01, y su sitio lo marca el VII final del título. Quien ordene la subserie debe atender a ese VII además del volumen XL.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Únicamente en tapa blanda, con 72 páginas editadas por El Séptimo Cielo. Para Obra musical eme moragues: Vol. XL + el jazz - VII de Eme Moragues ese formato permite llevarlo como volumen de referencia breve y mantener la uniformidad de la colección.",
+      "texto": "72 páginas compone El Séptimo Cielo en tapa blanda para el jazz - VII. No aparece una segunda opción de formato.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mismo autor y colección que Obra musical eme moragues: Vol. I + ludwig van Beethoven y Obra musical eme moragues: Vol. III + Johann Sebastian Bach, de Eme Moragues. La similitud está en la fórmula de volumen breve; la diferencia, en el repertorio: aquí el jazz - VII, allí Beethoven y Bach.",
+      "texto": "Comparado con Obra musical eme moragues: Vol. IV + Georg Friedrich Händel, este tomo cambia un nombre propio por una subserie. Ambos pertenecen a Obra musical eme moragues, de Eme Moragues.",
       "evidencias": [
         "titulo",
         "autores",
@@ -43,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41722e4ff0f8b07c",
+  "fuente_hash": "fc9e5040d92d5427",
   "origen": "meta-web"
 }

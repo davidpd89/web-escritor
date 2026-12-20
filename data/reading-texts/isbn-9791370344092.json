@@ -4,33 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Navidad está orientado a pequeños lectores que disfrutan explorando libros mediante el tacto y la escucha, especialmente durante las fiestas navideñas. Sus 10 páginas y su componente sensorial responden a una experiencia distinta de la lectura infantil autónoma de textos extensos.",
+      "texto": "Polo Norte, sonidos y texturas convierten La Navidad, de Sarah Wade, en lectura infantil para tocar y escuchar. Son 10 páginas de libro de cartón de Susaeta Ediciones. La fecha editorial es 2026-11-10.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "edicion",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El libro combina la lectura de una aventura ambientada en el Polo Norte con la exploración de sonidos y superficies de distintas texturas. Un adulto puede acompañar la actividad leyendo el texto mientras el pequeño manipula las páginas y participa mediante los sentidos.",
+      "texto": "Leer, escuchar sonidos y tocar texturas se alternan durante el viaje al Polo Norte. Cada página de cartón suma una acción táctil o sonora a la aventura navideña. El recorrido completo ocupa 10 páginas.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de cartón contiene 10 páginas concebidas para una experiencia de lectura sensorial. Su estructura rígida facilita la manipulación infantil y permite conservar el componente táctil durante las lecturas compartidas.",
+      "texto": "Libro de cartón de 10 páginas es la presentación de Susaeta Ediciones para La Navidad. El formato disponible figura como tapa dura, sin Kindle ni audiolibro. Su ISBN es 9791370344092.",
       "evidencias": [
         "edicion",
         "numero_paginas",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Papá Noel. Una aventura navideña pregunta cómo se preparan Papá Noel y los renos antes de Navidad. La Navidad cambia la escena al Polo Norte y añade sonidos y texturas para tocar. Ambos títulos son de Susaeta Ediciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370344955",
+        "isbn-9791370344184"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f0f978c9917a56fd",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

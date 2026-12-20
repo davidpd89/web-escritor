@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien mira el cielo en paseos o desde casa y quiere poner nombre a lo que ve, en un libro breve de Gavin Pretor-Pinney centrado en las nubes. Sus 96 páginas lo hacen abordable para leer por partes y consultarlo cuando cambia el tiempo. Quien busque una novela o un tratado extenso de meteorología encontrará una propuesta de divulgación y tiempo libre, más ligera.",
+      "texto": "Gavin Pretor-Pinney propone Observar las nubes (CONOCIMIENTO), entre tiempo libre y ciencia. Quien mire el cielo y busque un libro breve de conocimiento tiene las nubes como tema central.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Cinco Tintas protege un libro de 96 páginas pensado para hojear, dejar en la mesa y volver a él al mirar por la ventana. Esa encuadernación también lo hace más presentable para regalar a quien disfruta observando nubes. Al ser breve y manejable, se consulta sin necesidad de apoyarlo como un manual grande.",
+      "texto": "96 páginas en tapa dura forman Observar las nubes (CONOCIMIENTO), de Gavin Pretor-Pinney, en Cinco Tintas. La fecha 2025-09-15 y el ISBN 9788419043801 corresponden a esa edición en castellano. CONOCIMIENTO es la colección visible en el título.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Floripedia: Una exploración de la belleza y el arte de las flores (CONOCIMIENTO), de Colvin, comparte la colección CONOCIMIENTO y cambia nubes por flores. Al gato lo que es del gato: La guía definitiva para entender lo que dice, siente y necesita tu amigo felino (Divulgación), de Eva San Martín, pasa del cielo a un animal doméstico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419043610",
+        "isbn-9788408310471"
       ]
     }
   ],

@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Daniela Dröscher construye en Mujer joven con gato una lectura de narrativa contemporánea publicada en castellano. No responde a quien busque ciencia ficción, fantasía ni ensayo divulgativo.",
+      "texto": "Daniela Dröscher firma Mujer joven con gato, una obra de 288 páginas editada por Adn Editorial Grupo Anaya en castellano. La fecha de publicación 2026-10-08 sitúa este título en el catálogo reciente de narrativa contemporánea.",
       "evidencias": [
         "autores",
-        "categorias",
+        "titulo",
+        "numero_paginas",
+        "editorial",
         "idioma",
-        "titulo"
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 288 páginas, el ejemplar en tapa blanda ofrece una lectura cómoda para el sofá o la mesilla. La versión Kindle resulta práctica para leer durante desplazamientos y ahorrar espacio en casa.",
+      "texto": "Adn Editorial Grupo Anaya distribuye Mujer joven con gato en tapa blanda, con 288 páginas y ISBN 9791387596675, y en Kindle. No incluye edición en tapa dura ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "formato_edicion",
+        "numero_paginas",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Bajo el agua, de Tara Menon, la novela de Daniela Dröscher comparte el espacio de la narrativa contemporánea con un volumen de 288 páginas. Con Fiesta con casuario, de Leonardo San Pietro, el contraste está en la presencia de un gato en el título frente a la figura del casuario.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387596590",
+        "isbn-9791387596552"
       ]
     }
   ],

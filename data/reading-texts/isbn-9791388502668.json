@@ -1,28 +1,45 @@
 {
   "id": "isbn-9791388502668",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren entender qué hábitos de vida están implicados en el desarrollo de diabetes mellitus tipo 2. Hábitos de vida implicados en el desarrollo de diabetes mellitus tipo 2, de María Inmaculada Munuera Martínez, aborda ese tema de forma breve y directa. No encaja con quien busque una novela o un tratado extenso sobre diabetes.",
+      "texto": "Quienes buscan información concreta sobre los factores de conducta asociados a la diabetes mellitus tipo 2 tienen en este texto de María Inmaculada Munuera Martínez una revisión directa en 64 páginas. La obra se centra en los hábitos de vida implicados en el desarrollo de esta patología.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 64 páginas. Es un volumen corto, fácil de llevar y de consultar en distintos momentos. Sirve para una lectura rápida centrada en los hábitos de vida.",
+      "texto": "Palmito Books, S.l. publica Hábitos de vida implicados en el desarrollo de diabetes mellitus tipo 2 únicamente en tapa blanda y en castellano, con 64 páginas y ISBN 9791388502668. Al no existir edición Kindle ni audiolibro en esta publicación del 2026-10-27, la lectura de María Inmaculada Munuera Martínez se limita a ese cuaderno impreso de consulta rápida.",
       "evidencias": [
+        "edicion",
+        "titulo",
         "formatos_disponibles",
+        "idioma",
         "numero_paginas",
-        "edicion"
+        "isbn13",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Enfermería pediátrica en diabetes mellitus tipo 1: educación y autocontrol, de María de los Ángeles Martínez Graus, también aborda la diabetes, pero se centra en la variante tipo 1 y en la educación y autocontrol en edad pediátrica. Asimismo, Calidad de vida y hábitos saludables de mujeres en la peri y posmenopausia en dos zonas básicas de salud de Tenerife., de Inés Simone Zarauza Lohez, María del Rosario Oriol García, Susana de Ahumada Peña y María Sánchez Llano, estudia hábitos saludables enfocados en mujeres en Tenerife durante la peri y posmenopausia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388402227",
+        "isbn-9791388485879"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b221d960ddef9f9e",
-  "origen": "meta-web"
+  "fuente_hash": "745479d564e8a46c",
+  "origen": "gemini-web"
 }

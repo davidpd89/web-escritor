@@ -1,27 +1,52 @@
 {
   "id": "isbn-9781021290151",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en una oración panegírica del Arcangel San Miguel. No encaja con quien busca un devocionario amplio o un tratado extenso, porque es una pieza breve y concreta.",
+      "texto": "Fr Joseph Fullana interesa a quien busca una oración panegírica breve sobre el glorioso arcángel San Miguel. Son 28 páginas ligadas al Capitulo General De Los Mínimos, no un devocionario extenso. La ocasión capitular concreta define a su lector.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "San Miguel, como glorioso arcángel, recibe el elogio panegírico de Fr Joseph Fullana. El Capitulo General De Los Mínimos aporta la ocasión y el marco de la oración. El enfoque es de alabanza en esa celebración, con solo 28 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Tapa blanda tiene solo 28 páginas, propias de una oración panegírica breve que se lee de una vez. Ese tamaño permite guardarla con otros folletos, llevarla a una celebración o releerla sin reservar una tarde entera. Quien espere un libro devocional amplio debe fijarse en esa extensión antes de elegirlo.",
+      "texto": "28 páginas en tapa blanda tiene esta oración panegírica en Legare Street Press, edición de 2023 en castellano. Es el único formato disponible para la pieza de Fr Joseph Fullana sobre San Miguel. No hay Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Discursos Sobre Las Virtudes Y Privilegios De S. Joseph, Propios Para Inspirar A Todo El Mundo Devocion, Y Amor A Este Gran Santo comparte el elogio devocional a una figura sagrada. Aquí el centro es San Miguel y el Capitulo General De Los Mínimos.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021293503"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc346cc90b7fb3ec",
+  "fuente_hash": "861bc6b45d245e35",
   "origen": "meta-web"
 }

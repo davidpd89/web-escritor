@@ -4,33 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia y el derecho a partir de la figura nombrada en el título, Rafael Altamira en el Comité de los Diez (Colegio Notarial de Cataluña). No encaja con quien busca una lectura generalista breve, porque Santiago Ripol Carulla firma un trabajo especializado de 192 páginas.",
+      "texto": "Santiago Ripol Carulla escribe para lectores que siguen la historia jurídica y el papel de Rafael Altamira en el Comité de los Diez. La edición vinculada al Colegio Notarial de Cataluña abarca 192 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la presencia de Rafael Altamira en el Comité de los Diez desde un enfoque que combina historia y derecho. El subtítulo entre paréntesis, Colegio Notarial de Cataluña, sitúa ese estudio en un marco institucional concreto.",
+      "texto": "Rafael Altamira en el Comité de los Diez (Colegio Notarial de Cataluña) examina ese episodio desde la intersección entre historia y Derecho. Pertenece al catálogo de Marcial Pons Ediciones Jurídicas y Sociales.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, un formato manejable para leer y consultar sus 192 páginas. Resulta práctico para llevarlo a una biblioteca o a un despacho sin el peso de una edición rígida.",
+      "texto": "Tapa blanda es la única encuadernación contemplada para el ISBN 9788413819884. Reúne 192 páginas en español.",
       "evidencias": [
         "formatos_disponibles",
+        "isbn13",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ciencias penales, franquismo y memoria democrática: una mirada desde el pasado, el presente y el futuro comparte el cruce entre memoria e instituciones jurídicas, pero se concentra en el ámbito penal y el franquismo. Constituciones fundacionales del Perú: 49 (Leyes) ofrece compilación documental normativa en lugar del estudio biográfico-institucional de 192 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410856349",
+        "isbn-9788498161427"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c11267e0957ca3a4",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

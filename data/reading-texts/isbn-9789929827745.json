@@ -1,31 +1,45 @@
 {
   "id": "isbn-9789929827745",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que escucha o lee cuentos breves de fantasía, como sugiere Barquito mágico (Mágicos Cuentos). No encaja con quien busca una novela, porque tiene 24 páginas y firma EDITORIAL Auxe.",
+      "texto": "EDITORIAL Auxe publica Barquito mágico (Mágicos Cuentos) como relato breve de fantasía de 24 páginas. El barquito mágico del título y la serie Mágicos Cuentos lo sitúan en lectura infantil corta, publicada el 26 de junio de 2024.",
       "evidencias": [
-        "categorias",
+        "autores",
         "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "autores"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda de Editorial Auxe, en castellano y con 24 páginas, una extensión de cuento muy breve dentro de relatos y fantasía. Se lee en voz alta en pocos minutos, se lleva sin peso en una mochila infantil y se guarda ocupando poco espacio. La contrapartida es la cubierta flexible: si se usa a diario con manos pequeñas, habrá que tratarlo con más cuidado.",
+      "texto": "24 páginas en tapa blanda forman Barquito mágico (Mágicos Cuentos), editado por Editorial Auxe en castellano. Publicado en 2024, es la única presentación recogida, sin tapa dura ni formato digital.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
         "editorial",
         "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Magic Animals 1. El poder del amuleto también recurre a lo mágico, pero con animales y un amuleto. Barquito mágico (Mágicos Cuentos) pone el elemento mágico en un barquito y se queda en 24 páginas.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408271833"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ec54c855e08e4bb",
+  "fuente_hash": "133b28fe07deef6d",
   "origen": "meta-web"
 }

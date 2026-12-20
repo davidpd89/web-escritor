@@ -1,33 +1,37 @@
 {
   "id": "isbn-9788441445123",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la religión y espiritualidad que buscan un texto breve de Ramiro Calle, Almudena Haurie y Simón Mundy. Sus 128 páginas lo hacen abordable para quien quiere una primera aproximación al tema. No encaja con quien busque una novela ni con lectores infantiles.",
+      "texto": "Los sutras de la Atención y del Diamante constituyen el contenido central de esta obra de Ramiro Calle, Almudena Haurie y Simón Mundy. Su pertenencia a Arca de sabiduría y su orientación religiosa la sitúan entre las lecturas relacionadas con los textos espirituales y las enseñanzas contemplativas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para llevar sus 128 páginas en el bolso y leerlo poco a poco. La edición de Editorial Edaf resulta práctica para subrayar y volver a los pasajes clave. No hay en esta ficha otra opción de formato entre la que elegir.",
+      "texto": "Editorial Edaf reúne Sutras de la Atención y del Diamante (Arca de sabiduría) en un volumen de 128 páginas en tapa blanda. La edición está publicada en castellano, lleva el ISBN 9788441445123 y tiene fecha de publicación editorial 2026-07-13.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Compartir autor con La sabiduría de los grandes yoguis (Best Seller | No Ficción), de Ramiro Calle, lo acerca a quien ya sigue su obra sobre yoga y sabiduría. Sutras de la Atención y del Diamante (Arca de sabiduría) se distingue por ser una obra conjunta de Ramiro Calle, Almudena Haurie y Simón Mundy, no un libro de un solo autor. Quien prefiera un texto firmado solo por Calle puede empezar por el otro título.",
+      "texto": "La sabiduría de los grandes yoguis (Best Seller | No Ficción), de Ramiro Calle, comparte con Sutras de la Atención y del Diamante (Arca de sabiduría) el interés por las enseñanzas espirituales. La diferencia está en el objeto de cada título: el primero se centra en la sabiduría de los yoguis, mientras el segundo reúne los sutras de la Atención y del Diamante y cuenta también con Almudena Haurie y Simón Mundy.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788466652582"
@@ -36,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3192aac7d23ab6c7",
-  "origen": "meta-web"
+  "fuente_hash": "4179daa79e73ffa4",
+  "origen": "copilot-web"
 }

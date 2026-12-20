@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles que buscan una lectura breve, tanto autónoma como compartida con un adulto. Sus 40 páginas encajan menos con quienes buscan una obra juvenil extensa para leer durante varias jornadas.",
+      "texto": "Bettina Obrecht firma Entonces me voy, dijo el tiempo (Rosa y manzana), un libro infantil de 40 páginas. Su título pone en boca del tiempo la frase de marcharse, dentro de la serie Rosa y manzana.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura protege las 40 páginas durante las sucesivas lecturas y facilita su conservación en una biblioteca infantil. Su extensión permite completar la lectura en una sesión compartida en familia.",
+      "texto": "Entonces me voy, dijo el tiempo (Rosa y manzana), de Bettina Obrecht, suma 40 páginas en la presentación de Lóguez Ediciones. Consta en castellano y en tapa dura, con ISBN 9788412975451 y fecha editorial de 4 de marzo de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "idioma",
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El ángel del abuelo (Rosa y manzana), de Jutta Bauer, comparte la serie Rosa y manzana con Entonces me voy, dijo el tiempo (Rosa y manzana). Cambian la autora, Jutta Bauer frente a Bettina Obrecht, y el asunto anunciado, el abuelo frente al tiempo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788489804494"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e7d27aab7432551c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

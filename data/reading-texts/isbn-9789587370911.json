@@ -1,43 +1,43 @@
 {
   "id": "isbn-9789587370911",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Heridas profundas, Sanidad profunda, de Charles H. Kraft, encaja con quien busca una lectura de religión y espiritualidad centrada en heridas y sanidad. Sus 320 páginas piden una lectura pausada, así que quien busque un texto breve o ajeno a ese tema puede quedarse fuera.",
+      "texto": "Charles H. Kraft plantea Heridas profundas, Sanidad profunda desde la religión y la espiritualidad. Conviene a adultos interesados en sanidad interior con ese marco, planteado en 320 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Heridas profundas, Sanidad profunda, de Charles H. Kraft, se ofrece en tapa blanda y en Kindle. La tapa blanda conviene para subrayar y volver a las 320 páginas, mientras que en Kindle se lleva entero en el móvil para leer en trayectos.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, de Clara Duarte, Heridas profundas, Sanidad profunda, de Charles H. Kraft, comparte el tema de sanar heridas desde una mirada cristiana. La diferencia está en la forma: el libro de Charles H. Kraft tiene 320 páginas y no se presenta como devocional con tarjetas.",
+      "modulo": "que_formato_elegir",
+      "texto": "Editorial Desafío ofrece tapa blanda y Kindle para Heridas profundas, Sanidad profunda. El impreso tiene 320 páginas; la alternativa es la edición electrónica del mismo texto de Charles H. Kraft.",
       "evidencias": [
         "titulo",
-        "autores",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abba: El amor de Dios Padre sana tus heridas y restaura tu identidad comparte el tema de las heridas, pero lo formula desde Dios Padre y la identidad. 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas añade un devocional de 40 días con tarjetas, formato distinto al libro de Charles H. Kraft.",
+      "evidencias": [
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798190512571"
+        "isbn-9798190512571",
+        "isbn-9780829774108"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3db34200f3ded38c",
+  "fuente_hash": "e62b7cf33a68cafe",
   "origen": "meta-web"
 }

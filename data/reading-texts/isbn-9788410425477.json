@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Romance contemporáneo de hockey ambientado en el fenómeno de TikTok. No encaja con quien quiere novela histórica o ensayo, porque Jugada maestra (edición especial limitada con cantos pintados): La sensación del Hockey Romance en TikTok (WonderLove) se presenta como romance.",
+      "texto": "Avery Keelan firma Jugada maestra, romance anunciado como Hockey Romance. El hockey define el tipo de romance antes que cualquier otro dato del título. Son 336 páginas dentro de WonderLove.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es Tapa blanda de Wonderbooks con la mención edición especial limitada con cantos pintados. Consta de 336 páginas y fecha editorial de 23 de marzo de 2026, lo que la distingue por su acabado exterior.",
+      "texto": "Wonderbooks presenta Jugada maestra como edición especial limitada con cantos pintados. La colección indicada es WonderLove y la encuadernación, tapa blanda. Su fecha es el 23 de marzo de 2026.",
       "evidencias": [
-        "edicion",
+        "editorial",
         "titulo",
-        "numero_paginas",
+        "edicion",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda. Con 336 páginas y cantos pintados, funciona como ejemplar de colección y regalo dentro de WonderLove.",
+      "texto": "Tapa blanda es el formato recogido para Jugada maestra, de Avery Keelan. Esa edición especial limitada con cantos pintados tiene 336 páginas en Wonderbooks. No constan Kindle ni audiolibro entre las opciones. El ISBN es 9788410425477 y la colección indicada, WonderLove.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Stay. Quieto: La nueva comedia romántica de las reinas del sports romance (WonderLove) comparte WonderLove y el romance deportivo. Inmune a ti (Kiss Me 3 - Off Campus 3) - Edición especial en tapa dura con cantos pintados: El libro que ha inspirado la serie Off Campus de Prime Video (Wonderlove) se anuncia además como tercera entrega.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410425828",
+        "isbn-9788410425729"
       ]
     }
   ],

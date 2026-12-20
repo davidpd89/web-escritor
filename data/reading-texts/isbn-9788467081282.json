@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La propuesta de Laia Castel en 288 páginas encaja con lectores atraídos por historias actuales y cercanas al presente cotidiano. Quienes busquen mundos fantásticos, tramas policíacas o tratados especializados no encontrarán aquí su registro principal.",
+      "texto": "Afterwork, de Laia Castel, se presenta con una sola palabra ligada a después del trabajo. Quien lee narrativa contemporánea breve en apariencia, con ese ambiente laboral sugerido, parte del título.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Publicada en tapa blanda por Editorial Espasa, esta edición de 288 páginas se adapta bien a lecturas en el transporte diario o como detalle impreso sin exceso de peso. El formato Kindle resulta práctico si se alternan dispositivos o se viaja con equipaje ligero.",
+      "texto": "Laia Castel ocupa 288 páginas en castellano en Editorial Espasa, con fecha del 15 de abril de 2026. Afterwork se ofrece en tapa blanda y en Kindle, dos vías de lectura. No consta audiolibro ni tapa dura para esta novela contemporánea.",
       "evidencias": [
-        "editorial",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juegos infames anuncia juegos con carga moral; Afterwork anuncia el después del trabajo. Las dos novelas se nombran con una imagen corta, infamia en una y jornada laboral en la otra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467081305"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "40d47924b56895ec",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

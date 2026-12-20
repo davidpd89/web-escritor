@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alguien más, de Guillaume Musso, es misterio en 296 páginas, una extensión media para leer en varias sesiones sin alargarse semanas. El título pone el foco en otra persona, así que la identidad de ese alguien marca la intriga anunciada. Quien no busque misterio o prefiera una novela mucho más larga no encaja aquí.",
+      "texto": "Alguien más pertenece al misterio y thriller, por lo que se sitúa en la ficción centrada en la intriga. Guillaume Musso firma esta novela, cuyo título introduce una referencia a la identidad de otra persona y permite identificarla dentro de su producción narrativa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "296 páginas en tapa blanda de Adn Editorial Grupo Anaya se leen con comodidad en desplazamientos y en casa. En Kindle, Alguien más se lleva en el móvil, se retoma donde se dejó y permite buscar un nombre. Papel para prestar o guardar; pantalla para llevarlo siempre encima.",
+      "texto": "Alguien más puede elegirse en tapa blanda o Kindle. La edición impresa de Adn Editorial Grupo Anaya tiene 296 páginas, está publicada en castellano y lleva fecha del 18 de junio de 2026. Kindle es la alternativa digital de la novela de Guillaume Musso.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El último gimlet comparte con Alguien más su vinculación con la narrativa de misterio. Diego Ameixeiras introduce en su título una referencia concreta a un gimlet, mientras Guillaume Musso utiliza una expresión que apunta a otra identidad. Ambos se sitúan en el terreno de la intriga, aunque sus títulos presentan focos distintos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387596576"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7a730db43f216337",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

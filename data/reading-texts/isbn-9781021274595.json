@@ -1,26 +1,42 @@
 {
   "id": "isbn-9781021274595",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca moluscos fósiles de los terrenos pliocenos de Cataluña, con descripciones y figuras. No encaja con quien busca una introducción general a los fósiles para empezar desde cero.",
+      "texto": "Moluscos fósiles de los terrenos pliocenos de Cataluña centran el trabajo de Jaime Almera. Quien estudie esos yacimientos encuentra descripciones, figuras de formas nuevas y enumeración de las encontradas.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 260 páginas. Conviene para consultar descripciones y figuras en mesa, con calma.",
+      "texto": "260 páginas en tapa blanda recogen los moluscos fósiles pliocenos de Cataluña descritos por Jaime Almera. Legare Street Press firma la edición en castellano del 2023-07-18 y no consta Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Elementos De Orictognosia, Ó Del Conocimiento De Los Fósiles: Dispuestos, Según Los Principios De A. G. Wérner Para El Uso Del Real Seminario Del Minería De México comparte el interés por los fósiles, con marco de principios de A. G. Wérner. Aquí el foco es más concreto: moluscos pliocenos recogidos en Cataluña.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021224354"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f82026b519e3f644",
+  "fuente_hash": "d00231b8256b906a",
   "origen": "meta-web"
 }

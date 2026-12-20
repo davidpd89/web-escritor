@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic y novela gráfica sobre biografías e historia, con Primo Levi: 0 de Matteo Mastragostino. No encaja con quien busque una biografía extensa solo en prosa, porque suma 120 páginas gráficas.",
+      "texto": "Matteo Mastragostino acerca a Primo Levi en formato de cómic y novela gráfica. La propuesta une biografía e historia en 120 páginas, con el nombre de Primo Levi como eje desde la cubierta.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Primo Levi: 0 reúne 120 páginas de La Otra H en un tomo breve de cómic y novela gráfica. El papel facilita leerlo seguido, volver a una viñeta y colocarlo junto a otros volúmenes de biografías e historia. Quien prefiera pantalla no tiene esa vía entre los formatos ofrecidos.",
+      "texto": "La Otra H fecha Primo Levi: 0 el 2021-05-04 en tapa blanda. Matteo Mastragostino firma 120 páginas en castellano donde se cruzan cómic y novela gráfica, biografías y memorias e historia. Al ser una edición gráfica, el papel es el soporte en el que se lee esa aproximación a Primo Levi.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
-        "numero_paginas",
+        "autores",
         "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Semprún: El hombre que arriesgó (MEMORIA GRAFICA) comparte el terreno de la memoria gráfica y una figura histórica en el título. Primo Levi: 0 se centra en Primo Levi y lo firma Matteo Mastragostino, frente a la autoría múltiple de aquel volumen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412835601"
       ]
     }
   ],

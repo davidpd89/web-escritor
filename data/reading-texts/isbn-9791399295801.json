@@ -4,18 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que siguen el fútbol y quieren mirar su parte menos visible, como anuncia El camino del fútbol invisible. Quien no tenga interés por este deporte o busque solo resultados y crónicas de partidos encontrará otro enfoque.",
+      "texto": "Antonio Fernández Marchán firma Tácticas del silencio: El camino del fútbol invisible, centrado en ese fútbol que el subtítulo califica de invisible. Quien busca biografías y memorias vinculadas al deporte encuentra aquí ese enfoque, no un manual de táctica.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 326 páginas forman un libro físico para leer por capítulos en casa. En Kindle, se puede llevar en el móvil y retomar la lectura en trayectos sin cargar el ejemplar impreso.",
+      "texto": "326 páginas componen el volumen de Ediciones Ruser en tapa blanda. También consta Kindle, así que la elección es entre ese impreso concreto y la versión digital de Tácticas del silencio: El camino del fútbol invisible.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi vida es el fútbol / Soccer Is My Life, de Raúl Orvañanos, comparte el fútbol como eje biográfico. La vida se entrena cada día: Autobiografía (No ficción) se presenta expresamente como autobiografía, mientras que Antonio Fernández Marchán pone el acento en el fútbol invisible.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466682961",
+        "isbn-9786073868129"
       ]
     }
   ],

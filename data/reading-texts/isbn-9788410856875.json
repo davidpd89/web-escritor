@@ -1,30 +1,39 @@
 {
   "id": "isbn-9788410856875",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien se ocupa de relaciones laborales y del uso de algoritmos en la selección de personal y en la extinción contractual. Quien busque inteligencia artificial en general encontrará un enfoque más estrecho, el laboral que anuncia Alexandre Pazos Perez en 200 páginas.",
+      "texto": "Algoritmos en selección de personal y extinción contractual son el núcleo de La inteligencia artificial en las relaciones laborales: El uso de algoritmos en la selección de personal y en la extinción contractual (Monografía). La firma Alexandre Pazos Perez.",
       "evidencias": [
         "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Aranzadi lo ofrece en tapa blanda y en Kindle. El impreso de Alexandre Pazos Perez tiene 200 páginas.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
         "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la monografía de Alexandre Pazos Perez sobre inteligencia artificial en las relaciones laborales ocupa 200 páginas de Aranzadi. Es un volumen para leer por bloques, selección de personal por un lado y extinción contractual por otro, con notas al margen. Su tamaño encaja en el uso de despacho o de clase, donde se vuelve a un apartado concreto sin manejar un tomo grueso.",
+      "modulo": "lecturas_afines",
+      "texto": "Gobernanza algorítmica de la justicia y el delito en el marco europeo de la IA: IA, mitos, realidad y desafíos (Monografía) también trata inteligencia artificial en clave jurídica. Justicia y delito se diferencian de selección de personal y extinción contractual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370610340"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1da523d53496a82",
+  "fuente_hash": "06c2403c97d0fae0",
   "origen": "meta-web"
 }

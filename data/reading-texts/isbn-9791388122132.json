@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos que buscan poesía para leer por piezas sueltas, no una trama que haya que seguir capítulo a capítulo: Algo referente al alma, de Carla Laredo, suma 130 páginas. Encaja con quien quiere abrir el libro en cualquier punto y dedicarle ratos breves. Quien espere una novela o un ensayo en prosa encontrará aquí otro tipo de lectura.",
+      "texto": "130 páginas de poesía en castellano firma Carla Laredo en Algo referente al alma. Talón de Aquiles lo publica con fecha editorial del 24 de noviembre de 2025, con el alma como centro del título.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma",
+        "autores",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Talón de Aquiles es en tapa blanda, con 130 páginas, un formato ligero para llevar el poemario encima y abrirlo por cualquier poema. Sirve también para subrayar versos o marcar páginas sin manejar un volumen rígido. Es el único formato disponible, por lo que la lectura es en papel y no en pantalla.",
+      "texto": "Talón de Aquiles publica Algo referente al alma en tapa blanda. Son 130 páginas, sin versión en Kindle entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bitácora de un instante, de Miguel Ángel Guinea Cabrera, se acerca como volumen breve de tono íntimo frente a Algo referente al alma. El libro de Carla Laredo se diferencia por poner el alma en el título y por presentarse como poesía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387650452"
       ]
     }
   ],

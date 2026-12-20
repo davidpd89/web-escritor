@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Regina Rodríguez Sirvent firma en Palomitas de madrugada una propuesta de narrativa contemporánea pensada para lectores adultos que buscan una historia extensa de 472 páginas. Quien prefiera tramas breves o libros con datos históricos o técnicos no encontrará aquí lo que busca.",
+      "texto": "Regina Rodríguez Sirvent titula Palomitas de madrugada su narrativa contemporánea. La madrugada y las palomitas dan la imagen concreta que orienta a quien busca ese tono cotidiano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa blanda y Kindle, esta edición de Suma de Letras reúne 472 páginas en formato impreso tradicional para quien prefiere pasar papel. En Kindle resulta más cómoda para llevar en el móvil o leer en desplazamientos sin sumar peso.",
+      "texto": "Suma de Letras publica tapa blanda y Kindle, con 472 páginas en la referencia impresa. Palomitas de madrugada consta en castellano en la edición de tapa blanda.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "formatos_disponibles"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las bragas al sol (Best Seller | Ficción) comparte autora, Regina Rodríguez Sirvent, pero cambia palomitas de madrugada por bragas al sol. Boda para ocho organiza su título en torno a una boda para ocho, una situación distinta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466381253",
+        "isbn-9791388206986"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "57fe05bb57bac86f",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

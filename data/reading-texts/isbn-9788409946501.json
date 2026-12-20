@@ -4,21 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca El orden del mal, de Francisco Migoya García, un título que la editorial incluye en misterio. No encaja con quien quiere una guía práctica o una novela de aventuras clásica sin intriga.",
+      "texto": "El orden del mal, de Francisco Migoya García, queda registrado en Misterio y thriller y la editorial lo incluye en misterio. Son 152 páginas en castellano. Esa extensión lo separa de un thriller voluminoso y lo acerca a una lectura de misterio concentrada en un solo volumen breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El orden del mal reúne 152 páginas y funciona como lectura breve en castellano que se guarda sin ocupar mucho. En Kindle, esas 152 páginas se leen en el móvil y se transportan sin añadir peso.",
+      "texto": "El orden del mal, de Francisco Migoya García, se registra con 152 páginas y fecha editorial 2026-11-17. Francisco Migoya García figura también como editorial de la tapa blanda en castellano. El ISBN 9788409946501 corresponde a esa salida breve. Kindle es la alternativa consignada, mientras audiolibro no aparece entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
+        "fecha_publicacion",
+        "editorial",
         "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crimen bajo la tramontana, de Mireia García Contreras, sitúa un crimen bajo la tramontana, frente al orden del mal que anuncia Francisco Migoya García. Donde el recuerdo aprende a mentir, de Cayetana Alonso Fernandez, pone el recuerdo y la mentira en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387640279",
+        "isbn-9788409940370"
       ]
     }
   ],

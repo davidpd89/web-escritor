@@ -4,32 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de poesía interesados en la memoria personal y el significado de los acontecimientos cotidianos. Su construcción fragmentaria se aleja de lo que busca quien prefiere una narración lineal con una trama claramente definida.",
+      "texto": "Pepi Bobis compone Pan de semillas y una oración: 40 (Mirto) con retazos de cosas hechas o no hechas y olvidadas al día siguiente. Quien busca poesía de lo cotidiano sin hechos extraordinarios encontrará ese material.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La propuesta combina escritura poética y evocación fragmentaria de experiencias personales. Los recuerdos imprecisos, las acciones cotidianas y las imágenes visuales sirven para explorar aquello que suele pasar inadvertido en la vida diaria.",
+      "texto": "Pepi Bobis arma Pan de semillas y una oración: 40 (Mirto) con retazos de actos hechos, actos omitidos y olvidos del día siguiente. Esos fragmentos se ordenan como fotogramas y dibujos de una procesión cotidiana, sin hechos extraordinarios, reflejada en lluvia que cae fuera del pozo.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 80 páginas en tapa blanda permiten una lectura breve o repartida en varias sesiones. La composición fragmentaria también favorece volver a determinados pasajes sin necesidad de retomar el conjunto desde el principio.",
+      "texto": "80 páginas en tapa blanda forman el número 40 de Mirto, publicado por Maclein y Parker. Pan de semillas y una oración: 40 (Mirto), de Pepi Bobis, consta solo en ese formato en castellano.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Galgos: Manual de acogimiento: 37 (Mirto) comparte colección Mirto, pero su título anuncia un manual de acogimiento de galgos. Pan de semillas y una oración: 40 (Mirto) se mueve en cambio entre retazos cotidianos, fotogramas y dibujos de Pepi Bobis.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412907797"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "075ef40ea1d0b6c9",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

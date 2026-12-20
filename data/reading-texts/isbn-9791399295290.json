@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el cómic y la novela gráfica con fondo de biografías y memorias e historia. Cisneros, de Gol. Jota y Juan Alvarez, se resuelve en 64 páginas. Quien busque solo texto corrido o una biografía extensa puede quedarse con ganas de más desarrollo.",
+      "texto": "Gol. Jota y Juan Alvarez titulan Cisneros una obra clasificada en Biografías y memorias, Historia y Cómic y novela gráfica, publicada por Cascaborra el 2026-12-10. Las 64 páginas y el apellido como único título la plantean como retrato gráfico breve de Cisneros.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura y tiene 64 páginas. Ese formato protege mejor un álbum breve pensado para hojearse y guardarse en estantería. También facilita regalarlo sin que se doble con facilidad.",
+      "texto": "Cascaborra edita Cisneros, de Gol. Jota y Juan Alvarez, en tapa dura de 64 páginas, con fecha 2026-12-10. El único formato disponible es ese impreso en castellano, sin tapa blanda ni Kindle entre las opciones.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mariana de Pineda también titula con un nombre propio, Mariana de Pineda frente a Cisneros. Semprún: El hombre que arriesgó (MEMORIA GRAFICA) añade un subtítulo sobre arriesgar, mientras Cisneros, de Gol. Jota y Juan Alvarez, se presenta solo con el apellido.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399238990",
+        "isbn-9788412835601"
       ]
     }
   ],

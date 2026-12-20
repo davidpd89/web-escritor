@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791387597313",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este libro de Fiona Cook propone celebrar el ciclo anual de la naturaleza con una guía ilustrada de 248 páginas. Corresponde a lectores interesados en el tiempo libre y en la espiritualidad vinculados a las estaciones. Quien busque un estudio doctrinal o una lectura sin componente estacional encontrará un planteamiento distinto.",
+      "texto": "La rueda del año: Guía ilustrada para celebrar los ritmos de la naturaleza (VARIOS), de Fiona Cook, explica una forma de relacionar las celebraciones con los ciclos naturales. Su planteamiento combina una orientación espiritual con actividades vinculadas al transcurso del año. El carácter ilustrado forma parte de la presentación anunciada en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 248 páginas aguantan el uso repetido a lo largo del año y la consulta de las ilustraciones. Funciona como libro para tener a mano en casa y volver a él en cada cambio de estación.",
+      "texto": "La rueda del año: Guía ilustrada para celebrar los ritmos de la naturaleza (VARIOS) tiene 248 páginas en tapa dura. Errata naturae publica esta edición ilustrada de Fiona Cook en castellano. El ISBN 9791387597313 identifica el volumen dedicado a las celebraciones relacionadas con los ciclos naturales.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el Japón sagrado: Un año de viaje entre templos, santuarios, mitos, espíritus y otras criaturas mágicas (La muchacha de dos cabezas), de Michiko Barbieri, comparte con La rueda del año: Guía ilustrada para celebrar los ritmos de la naturaleza (VARIOS) el interés por las tradiciones espirituales vinculadas al transcurso del año. Michiko Barbieri centra su recorrido en los templos, santuarios y mitos de Japón, mientras que Fiona Cook presenta una guía ilustrada sobre celebraciones relacionadas con los ciclos de la naturaleza.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387597122"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d932db6de213b796",
-  "origen": "meta-web"
+  "fuente_hash": "b2df8bda9cc0cd96",
+  "origen": "copilot-web"
 }

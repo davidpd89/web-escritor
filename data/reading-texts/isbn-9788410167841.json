@@ -4,34 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de poesía introspectiva interesados en la responsabilidad individual y colectiva ante el deterioro del entorno. Se aleja de las lecturas centradas exclusivamente en el amor romántico o el entretenimiento narrativo.",
+      "texto": "Quienes buscan versos sobre crisis moral, algoritmos y desgaste institucional encuentran en Ciudad un terreno afín. Luis Pérez Capitán divide el volumen en tramos como Claridad y el poema homónimo, orientados a una lectura pausada.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Ciudad combina la exploración de la identidad personal con una mirada crítica hacia la sociedad contemporánea. Sus poemas abordan el desasosiego, la conciencia ambiental y la relación entre la conducta humana y el mundo que la rodea.",
+      "texto": "La lectura propone un recorrido poético de 62 páginas que alterna introspección y crítica del entorno contemporáneo. Sus poemas oscilan entre el desasosiego y la llamada a revisar la relación con el mundo que rodea a Ciudad.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 62 páginas de poesía en castellano. Su extensión permite alternar la lectura de poemas individuales con sesiones dedicadas a las distintas partes del libro, además de recuperar y anotar versos sobre el papel.",
+      "texto": "Tapa blanda de 62 páginas editada por Ediciones Cinca el 2026-10-07 es la única opción listada para Ciudad. El catálogo no recoge alternativa en tapa dura, Kindle ni audiolibro para esta publicación en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Intentémoslo comparte el tono introspectivo articulado en verso, aunque Ciudad concentra su foco en la fricción urbana y moral de su capítulo homónimo. Frente a Al otro lado de las cosas: 62 (Colección Perversa), menos centrado en la memoria amorosa, prioriza el diagnóstico cívico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388243578",
+        "isbn-9791388327438"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "484dc7c425b286c8",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

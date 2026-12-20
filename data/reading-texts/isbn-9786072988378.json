@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de la fantasía con aventuras y con tono juvenil, alrededor de un tormento ligado al diablo. No encaja con quien busca un manual o una historia real breve, porque Nahash: Tormento del Diablo, de Alex Rdz. Cambrón, tiene 435 páginas de trama inventada.",
+      "texto": "Nahash: Tormento del Diablo combina la fantasía con la narrativa de aventuras para un público juvenil. La novela de Alex Rdz. Cambrón desarrolla esta combinación de géneros en una narración de 435 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en Tapa blanda y en Kindle. La Tapa blanda, con 435 páginas, deja margen para marcar y releer pasajes de fantasía; el Kindle lleva las 435 páginas en el móvil y permite ajustar letra y leer a oscuras.",
+      "texto": "Alex Rdz. Cambrón publica Nahash: Tormento del Diablo en tapa blanda y formato digital Kindle. El ejemplar impreso en castellano corresponde a la publicación del 13 de octubre de 2026.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "formato_edicion",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos desde el Reino Peligroso (NE en rústica) (Biblioteca J. R. R. Tolkien) ofrece un punto de comparación por su vinculación con la narrativa fantástica. La diferencia identificable está en la estructura: Nahash: Tormento del Diablo se presenta como novela juvenil de aventuras, mientras que el otro título identifica su contenido como cuentos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788445019467"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "18e19e34929b48ef",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

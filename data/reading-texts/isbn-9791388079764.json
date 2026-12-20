@@ -4,23 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No lo cuentes, de Justo Macías Pérez, suma 222 páginas de ficción actual con tono cómico en Exlibric. Su extensión permite leerlo en pocos días sin enfrentarse a una novela larga. Quien busque un ensayo serio o una novela de intriga encontrará otro registro.",
+      "texto": "No lo cuentes, de Justo Macías Pérez, se clasifica en Humor y la editorial Exlibric lo incluye en narrativa contemporánea. Esa doble etiqueta, con 222 páginas y publicación el 2026-02-11, lo sitúa como narrativa breve de tono humorístico, no como ensayo ni como novela histórica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "categorias",
         "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "No lo cuentes, de Justo Macías Pérez, se anuncia solo en tapa blanda de Exlibric, con 222 páginas e ISBN 9791388079764. Esa es la edición en castellano fechada el 2026-02-11, clasificada en Humor e incluida por la editorial en narrativa contemporánea. Sin Kindle ni audiolibro anunciados, la decisión queda entre adquirir ese volumen impreso o no adquirirlo en otro soporte.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "isbn13",
+        "idioma",
+        "fecha_publicacion",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "222 páginas en tapa blanda de Exlibric se leen bien durante trayectos cortos y se guardan sin ocupar mucho espacio. El formato en papel sirve para prestarlo o dejarlo en una mesilla. No hay lectura en móvil ni escucha disponibles.",
+      "modulo": "lecturas_afines",
+      "texto": "El cocodrilo azul: Y otras novelas cortas: 18 (La Risa Floja), de Juan Pérez Zúñiga, se presenta como novelas cortas dentro de La Risa Floja. No lo cuentes, de Justo Macías Pérez, no anuncia esa estructura plural en su título y consta como narrativa contemporánea.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788412889956"
       ]
     }
   ],

@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la serie Adéntrate en la Oscuridad y ya leyó la primera entrega. No encaja con quien busca una historia independiente, porque De rodillas (Adéntrate en la Oscuridad 2) (Best Seller | Ficción), de Navessa Allen, es continuación directa.",
+      "texto": "De rodillas (Adéntrate en la Oscuridad 2) (Best Seller | Ficción) lleva el 2 en el título, así que Navessa Allen lo sitúa después de la primera entrega. Son 376 páginas de romance dentro de esa serie.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda como libro de bolsillo, en edición de Penguin Bolsillo con 376 páginas. De rodillas (Adéntrate en la Oscuridad 2) (Best Seller | Ficción), de Navessa Allen, en ese formato de bolsillo cabe en el bolso y aguanta el trote diario entre capítulos.",
+      "texto": "Penguin Bolsillo lo publica como libro de bolsillo en tapa blanda, con 376 páginas. No consta Kindle ni audiolibro para De rodillas (Adéntrate en la Oscuridad 2) (Best Seller | Ficción).",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "titulo",
-        "autores"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A oscuras (Adéntrate en la Oscuridad 1) (Best Seller | Ficción), de Navessa Allen, es la entrega anterior a De rodillas (Adéntrate en la Oscuridad 2) (Best Seller | Ficción). La semejanza es autora y serie; la diferencia es el orden de lectura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387871819"
       ]
     }
   ],

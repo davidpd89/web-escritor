@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quienes leen romance en cómic y novela gráfica y siguen la serie de LAZYSHEEP y Hibiko Haruyama. Al ser The red thread 04: 4, el título lo identifica como el n.º 4, así que requiere haber leído los anteriores para seguir la trama.",
+      "texto": "The red thread 04: 4, de LAZYSHEEP y Hibiko Haruyama, pertenece a una serie de cómic romántico cuyo título identifica esta entrega como el n.º 4. Su lectura se plantea como continuación de una historia gráfica de romance, por lo que interesa especialmente a quienes siguen The red thread y buscan avanzar en sus entregas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,20 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "The red thread 04: 4 está en tapa blanda con 162 páginas en castellano de Norma Editorial y fecha 2026-10-02. Con 162 páginas es un tomo breve, cómodo para lectura por capítulos y para guardar junto a los números anteriores sin ocupar mucho.",
+      "texto": "Norma Editorial publica The red thread 04: 4 en tapa blanda, con 162 páginas en castellano. Esta edición reúne el contenido gráfico de la entrega identificada en el título como el n.º 4, dentro de una colección de romance y cómic.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "formato_edicion"
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casate con mi esposo 02: 2, de Sung Sojak y Studio Lico, comparte con The red thread 04: 4 el tratamiento del romance mediante narrativa gráfica y su presentación en entregas numeradas. El título identifica Casate con mi esposo 02: 2 como el n.º 2 de su serie, mientras que The red thread 04: 4, de LAZYSHEEP y Hibiko Haruyama, aparece identificado como el n.º 4 de la suya.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467981308"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "69b7cf655382e69d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

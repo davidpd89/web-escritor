@@ -4,19 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan fantasía y aventuras en cómic y novela gráfica, en el volumen que el título lo identifica como el n.º 6. No encaja con quien prefiera empezar una serie por el primer tomo o busque una novela sin dibujo.",
+      "texto": "A returner's Magic should BE special 06: 6, de WOOKJAKGA y USONAN, es cómic juvenil de fantasía y aventuras. El 06 del título marca un punto avanzado de la serie, dato clave antes de empezar por este volumen. Son 312 páginas, una extensión alta para un tomo juvenil.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 312 páginas en castellano. Es un tomo grueso para leer en papel y guardar junto a los anteriores; no hay opción en Kindle ni en audiolibro entre los formatos disponibles.",
+      "texto": "Norma Editorial publica 312 páginas en tapa blanda. No hay otro formato en la lista.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Solo leveling 13, de CHUGONG, también es un tomo numerado, con el 13 en el título. A returner's Magic should BE special 06: 6 se sitúa en el 06 y lleva Magic en el título, frente al leveling de Solo leveling 13. Ambos piden tener en cuenta el número de volumen antes de leer.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467979701"
       ]
     }
   ],

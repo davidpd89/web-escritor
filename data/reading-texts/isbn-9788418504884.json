@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Papel de arroz: 33, de Bernardita Maldonado, es poesía en 126 páginas. Quien busca un poemario de extensión media encaja; quien espera cien poemas numerados o varios poetas a la vez tiene alternativas cercanas.",
+      "texto": "Bernardita Maldonado firma Papel de arroz: 33, un volumen de poesía publicado por Candaya. Su extensión de 126 páginas lo sitúa como lectura poética breve frente a antologías más amplias.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bernardita Maldonado publica en Candaya 126 páginas de poesía en tapa blanda. Es una extensión media para leer en papel con pausas, marcar poemas y volver a ellos sin que el libro resulte voluminoso. Al no haber formato digital entre los disponibles, la lectura queda ligada al ejemplar físico.",
+      "texto": "Candaya identifica esta tirada como Tapa blanda · Candaya, con ISBN 9788418504884 y fecha 2026-01-19. Papel de arroz: 33, de Bernardita Maldonado, se lee en castellano en un volumen de 126 páginas. La decisión queda reducida al papel, porque Kindle y audiolibro no figuran entre los formatos disponibles. Quien busque Papel de arroz: 33 en pantalla tendrá que descartar esta presentación concreta de Candaya.",
       "evidencias": [
+        "edicion",
+        "isbn13",
+        "fecha_publicacion",
+        "titulo",
         "autores",
-        "editorial",
+        "idioma",
         "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carta al padre: 34, de Jesús Aguado, se acerca por la numeración consecutiva visible en ambos títulos. Papel de arroz: 33 lleva la firma de Bernardita Maldonado y desplaza el foco hacia la imagen del papel de arroz.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418504891"
       ]
     }
   ],

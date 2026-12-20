@@ -1,34 +1,38 @@
 {
   "id": "isbn-9791370331566",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fodertics 14.0, de Federico Bueno de Mata, Irene Gonzalez Pulido, encaja con lectores que trabajan o estudian derecho y necesitan un texto de formación. Sus 284 páginas indican un contenido estructurado y de consulta. No encaja con quien busca narrativa contemporánea de ficción.",
+      "texto": "Fodertics 14.0, de Federico Bueno de Mata e Irene Gonzalez Pulido, pertenece al ámbito de la formación especializada y el derecho. Su orientación jurídica interesa a estudiantes y profesionales que buscan bibliografía académica relacionada con estas materias. El título identifica la obra mediante la denominación Fodertics 14.0.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Editorial Comares. Sus 284 páginas se prestan a la consulta y al subrayado durante el estudio. Conviene como ejemplar de trabajo que se puede tener a mano junto a otros textos de derecho.",
+      "texto": "Fodertics 14.0 tiene 284 páginas en tapa blanda. Editorial Comares publica esta edición en castellano, fechada el 2026-09-01. El volumen de Federico Bueno de Mata e Irene Gonzalez Pulido está identificado con el ISBN 9791370331566.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aspectos legales de la ciberseguridad (Estudios), de Laura Grande Perez, Irene Gonzalez Pulido comparte con Fodertics 14.0 la autoría de Irene Gonzalez Pulido y el ámbito jurídico. El primero se centra en la ciberseguridad y el segundo lleva el número 14.0 en el título. Quien siga el trabajo de la autora puede ver cómo aborda dos materias cercanas.",
+      "texto": "Aspectos legales de la ciberseguridad (Estudios), de Laura Grande Perez e Irene Gonzalez Pulido, comparte con Fodertics 14.0 su vinculación con el derecho y la formación especializada. El primero delimita su objeto a los aspectos jurídicos de la ciberseguridad, mientras que el segundo se identifica como Fodertics 14.0 y presenta una orientación jurídica más amplia.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410856790"
@@ -37,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d350bdecdb6dcc93",
-  "origen": "meta-web"
+  "fuente_hash": "96c857f316c4e0f8",
+  "origen": "copilot-web"
 }

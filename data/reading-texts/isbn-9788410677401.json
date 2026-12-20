@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere entender genética sin entrar en un manual universitario. Epigenética: Anotaciones en el libro del genoma: 182 (¿QUÉ SABEMOS DE?), de Lluís Montoliu y Carlos Romá, encaja con lectores curiosos por la ciencia en formato corto de 144 páginas; no encaja con quien busca protocolos de laboratorio o un tratado extenso.",
+      "texto": "Lluís Montoliu y Carlos Romá dedican Epigenética: Anotaciones en el libro del genoma: 182 (¿QUÉ SABEMOS DE?) a explicar la epigenética dentro de la colección ¿QUÉ SABEMOS DE?. Cuenta con 144 páginas en Los Libros de la Catarata, con fecha de publicación 2026-10-09. La editorial la incluye en ciencia y el catálogo la ubica en Divulgación científica.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, de Los Libros de la Catarata. Con 144 páginas, cabe en bolso y permite lectura seguida sin apoyo electrónico.",
+      "texto": "Epigenética: Anotaciones en el libro del genoma: 182 (¿QUÉ SABEMOS DE?) se edita en Tapa blanda por Los Libros de la Catarata, con 144 páginas en castellano. El ISBN 9788410677401 no incorpora variantes en Kindle o audiolibro. La elección queda fijada en esa encuadernación impresa.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con La genética de los colores de la piel, el pelo y los ojos: Por qué somos rubios, morenos, pelirrojos o tenemos los ojos azules (Divulgación científica) coincide en la autoría de Lluís Montoliu y en el terreno genético, pero se centra en rasgos pigmentarios concretos. Frente a Geotermia: La energía renovable que nos proporciona el planeta Tierra: 176 (¿QUÉ SABEMOS DE?), comparte la colección ¿QUÉ SABEMOS DE? y cambia el objeto de estudio hacia la energía geotérmica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388075513",
+        "isbn-9788410675766"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "72343686f31e42f7",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,19 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una lectura breve, de 128 páginas, firmada por Néstor Reina y con la naturaleza presente en el título. No encaja con quien quiere una historia extensa o un recorrido histórico, porque su extensión y su planteamiento apuntan a una lectura más íntima.",
+      "texto": "La naturaleza nos acabará abrazando (NARRATIVA), de Néstor Reina, anuncia la naturaleza como presencia central. Son 128 páginas de Jekyll & Jill, menos extenso que una novela larga.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 128 páginas se terminan en pocas sesiones y se transportan con facilidad. No consta Kindle, así que no se puede llevar esta edición en el móvil según los formatos disponibles.",
+      "texto": "La naturaleza nos acabará abrazando (NARRATIVA), de Néstor Reina, lo publica Jekyll & Jill en tapa blanda con 128 páginas. La edición en castellano corresponde a 2025-05-26. Solo figura esa tapa blanda entre los formatos disponibles para este título de NARRATIVA.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mar de fondo (NARRATIVA), de Gemma Pellicer, comparte NARRATIVA y cambia naturaleza por mar en el título. Andar, de Thomas Bernhard, presenta un título de una sola palabra frente al título oracional de Néstor Reina.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412710038",
+        "isbn-9788412856750"
       ]
     }
   ],

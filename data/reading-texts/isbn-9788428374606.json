@@ -1,31 +1,42 @@
 {
   "id": "isbn-9788428374606",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja con normativa aeronáutica y necesita la Legislación aérea (Edición 2026) (Aeronáutica) de Alejandro Herrera Velasco al día. No encaja con quien busca novela o divulgación ligera dentro de Economía y empresa, porque es un manual de 414 páginas.",
+      "texto": "Alejandro Herrera Velasco reúne la legislación aérea en una edición de 2026 dentro de Aeronáutica. Sirve al estudio normativo del sector aéreo, con un alcance distinto al de un manual de pilotaje.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 414 páginas en edición de Ediciones Paraninfo que facilita el subrayado y el transporte a clase. Al no haber otros formatos disponibles, no hay opción de llevarlo entero en el móvil ni de escucha.",
+      "texto": "Legislación aérea (Edición 2026) (Aeronáutica) sale con Ediciones Paraninfo en tapa blanda y 414 páginas. Su fecha es 2026-10-13 y los formatos disponibles se limitan a ese volumen impreso de Alejandro Herrera Velasco.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Módulo 10. Legislación aeronáutica aborda también la normativa aeronáutica, aunque se presenta como módulo. Factores humanos 3.ª edición 2026 (Aeronáutica) comparte colección y año, pero cambia la legislación por los factores humanos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428366397",
+        "isbn-9788428367462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "20d274a9999a4591",
+  "fuente_hash": "525d006d1aa32b58",
   "origen": "meta-web"
 }

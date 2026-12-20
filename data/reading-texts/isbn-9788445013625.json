@@ -4,37 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores de fantasía que disfrutan de las recopilaciones narrativas y las ediciones ilustradas. Por su estructura de cuentos y su extensión, encaja menos con quienes buscan una novela breve de argumento único.",
+      "texto": "Cuentos inconclusos reúne relatos ilustrados en 736 páginas dentro de una biblioteca de autor. Alan Lee y John Howe acompañan una lectura extensa pensada para seguir esos cuentos con imágenes.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Minotauro publicó esta edición revisada e ilustrada en 2023, con encuadernación en tapa dura. Sus 736 páginas en castellano conforman un volumen pensado para la lectura y la contemplación de las ilustraciones.",
+      "texto": "Minotauro marca Cuentos inconclusos como revisada, ilustrada y fechada el 2023-03-22 en castellano. Alan Lee y John Howe figuran entre los autores junto al autor de Biblioteca citada en el título.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
         "fecha_publicacion",
-        "numero_paginas",
         "idioma",
-        "formato_edicion"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura favorece la conservación de una edición ilustrada destinada a consultas y relecturas. Con 736 páginas, es un volumen más apropiado para leer sobre una superficie de apoyo que para llevar habitualmente durante los desplazamientos.",
+      "texto": "736 páginas en tapa dura de Minotauro forman Cuentos inconclusos, único formato disponible. No consta tapa blanda ni Kindle para esta edición revisada en castellano del 2023-03-22.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos desde el Reino Peligroso (NE en rústica) (Biblioteca J. R. R. Tolkien) comparte cuentos, biblioteca y Alan Lee; Cuentos inconclusos se distingue por 736 páginas, tapa dura de Minotauro y condición revisada e ilustrada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788445019467"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "56651b0f6bc554db",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

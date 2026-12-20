@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va dirigido a lectores adultos de ensayo y política y actualidad que se preguntan, como plantea Vida de ricos (¿Es posible?), por la forma de vida de los ricos. No encaja con quien busque ficción ni un manual práctico de finanzas personales.",
+      "texto": "¿Es posible? acompaña a Vida de ricos, de Emilio Santiago Muíño, en 132 páginas de ensayo político. La pregunta del título marca un texto breve de discusión, no una biografía de fortunas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en una edición de Lengua de Trapo de 132 páginas. Es una extensión breve para leer de una sentada larga o en dos sesiones y para llevar encima sin peso.",
+      "texto": "Vida de ricos (¿Es posible?), de Emilio Santiago Muíño, se publica en tapa blanda de Lengua de Trapo desde 2025-07-16. El ensayo suma 132 páginas en castellano y ese es su único formato disponible.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "categorias",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo que hicimos juntos (¿Es posible?), de Jorge Tamames, comparte colección y pregunta entre paréntesis. Hacer mundo (¿Es posible?), de Carlos Corrochano, mantiene ese marco mientras Vida de ricos pone el acento en la riqueza.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788483813195",
+        "isbn-9788483813072"
       ]
     }
   ],

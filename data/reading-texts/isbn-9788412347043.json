@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan de los álbumes ilustrados como Las Hadas de Cottingley: Edición 10º aniversario TTT: 2 de Ana Sender Quintana. Quien busque una novela larga o una lectura para adultos encontrará otra propuesta en este catálogo.",
+      "texto": "Ana Sender Quintana presenta Las Hadas de Cottingley: Edición 10º aniversario TTT: 2 para público infantil. El título lo identifica como el n.º 2 y pone a las hadas de Cottingley en el centro.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa dura, con 40 páginas pensadas para la lectura compartida y para pasar las páginas muchas veces sin que el libro se deteriore. La versión de Tres Tigres Tristes, con Ana Sender Quintana, aguanta el uso repetido con niños y se deja abierto sobre la mesa. Quien busque una versión ligera para el móvil no encontrará aquí esa opción.",
+      "texto": "Las Hadas de Cottingley: Edición 10º aniversario TTT: 2, de Ana Sender Quintana, tiene 40 páginas en tapa dura de Tres Tigres Tristes. Publicado el 2023-10-01 en castellano, se ofrece solo en ese álbum impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "autores"
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo dificil: Edición 10º aniversario TTT: 1, de Raúl Nieto Guridi, es el volumen anterior de la misma edición aniversario. Este se diferencia por llevar Cottingley y sus hadas en el título, frente a Cuando te vas (SIN COLECCION), de Gastón Hauviller.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412347050",
+        "isbn-9788412112689"
       ]
     }
   ],

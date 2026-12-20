@@ -4,18 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en la novela histórica en una extensión media de 254 páginas. Quien busque fantasía, humor o una lectura infantil no encontrará aquí ese tipo de propuesta.",
+      "texto": "Fuego y azufre, de Francisco Javier Jiménez Martínez, se cataloga como novela histórica para adultos. Son 254 páginas en la edición en castellano de Lulu.com. El título no anuncia época ni lugar, así que la decisión pasa por autor y género.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta únicamente en tapa blanda, manejable para leer fuera de casa con sus 254 páginas. No aparece en Kindle, por lo que no hay opción de lectura en el móvil entre los formatos disponibles.",
+      "texto": "254 páginas en tapa blanda tiene Fuego y azufre en Lulu.com, con fecha 2024-11-14. La edición citada es en castellano. No figura Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El sendero del deber: De Buenos Aires a Madrid comparte autor, Francisco Javier Jiménez Martínez. Aquel título nombra un trayecto entre Buenos Aires y Madrid; Fuego y azufre no anuncia lugares en portada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781326196530"
       ]
     }
   ],

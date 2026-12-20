@@ -4,31 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías y memorias que buscan el relato de Carlos Salcido en 142 páginas. No encaja con quien busca ficción o un manual deportivo técnico, porque la editorial lo incluye en biografías y memorias.",
+      "texto": "Carlos Salcido firma Un guerrero forjado en el dolor, una obra de no ficción de 142 páginas publicada por Shanti Nilaya Editorial. Encaja con quien busca relatos de vida vinculados a Biografías y memorias y a Ocio y tiempo libre en español (ISBN 9781972719343). La ficha la sitúa en la familia de no ficción y con encuadernación de tapa blanda.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Shanti Nilaya Editorial es en tapa blanda, en castellano, con 142 páginas publicadas el 2026-11-09, un volumen breve que cabe en mochila y se maneja bien para subrayar. En Kindle, de los formatos disponibles, permite llevar Un guerrero forjado en el dolor de Carlos Salcido entero en el móvil y retomar la lectura sin cargar el ejemplar.",
+      "texto": "Tapa blanda y Kindle son las dos opciones disponibles para Un guerrero forjado en el dolor. La edición impresa de Shanti Nilaya Editorial reúne 142 páginas en castellano, mientras que Kindle ofrece la alternativa digital.",
       "evidencias": [
-        "editorial",
-        "formato_edicion",
-        "idioma",
-        "numero_paginas",
-        "fecha_publicacion",
         "formatos_disponibles",
         "titulo",
-        "autores"
+        "editorial",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con 12 canastas: 1 (Autor), de Carlos Álvarez comparte el cruce entre experiencia personal y deporte en el catálogo. Frente a Una vida con el Betis (SIN COLECCION), de Carlos Bellver Barrios, la obra de Carlos Salcido no vincula su título a un club concreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387719883",
+        "isbn-9788418720512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "10d087cb300b3b67",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

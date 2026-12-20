@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un misterio de 224 páginas firmado por Rafael Novoa Blanco, publicado por Ybernia. No encaja con quien quiera no ficción o relato breve, porque la editorial lo incluye en misterio y thriller.",
+      "texto": "Cada infierno, firmado por Rafael Novoa Blanco, pertenece a Misterio y thriller y se extiende a lo largo de 224 páginas. Llega en castellano bajo el sello Ybernia con fecha de 2026-11-16, pensada para quienes buscan enigmas y tensión narrativa.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
         "editorial",
-        "categorias",
-        "idioma"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 224 páginas que se leen en pocos días y se transportan sin peso extra. Al no haber otros formatos disponibles, la elección es entre llevarlo encima o dejarlo en casa para lectura continuada.",
+      "texto": "Ybernia edita Cada infierno únicamente en tapa blanda, con 224 páginas y registro del 2026-11-16. Quien busque esta obra de Rafael Novoa Blanco cuenta con esa encuadernación en el catálogo.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Hot Wax: un viaje ida y vuelta al infierno (THRILLER Y MISTERIO), de M.l. Rio, Cada infierno coincide en el motivo del infierno y la tensión del suspense, pero se presenta como una novela de 224 páginas de Rafael Novoa Blanco. A diferencia de Doce Cuentos Anodinos y uno más, de Rafael Feria Añez, articula el catálogo en una sola entrega de extensión media.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781257018161",
+        "isbn-9791387595609"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "65f4e5e5578fd765",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

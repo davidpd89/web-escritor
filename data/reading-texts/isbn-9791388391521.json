@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Acaba de decir si quiero cuando desperté se dirige a lectores jóvenes interesados en la poesía y la narrativa juvenil. Su doble adscripción literaria encaja menos con quienes buscan exclusivamente novelas convencionales en prosa.",
+      "texto": "Rox firma Acaba de decir si quiero cuando desperté, situado en poesía y con una frase de despertar y de decir sí quiero en el título. Son 132 páginas de Editorial Cuadranta para ese conjunto poético.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 132 páginas, la edición en tapa blanda de Acaba de decir si quiero cuando desperté resulta manejable para llevarla en una mochila. El formato impreso también permite marcar pasajes y volver a ellos durante la relectura.",
+      "texto": "Editorial Cuadranta publica Acaba de decir si quiero cuando desperté en tapa blanda, con 132 páginas en castellano. Rox no aparece en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El dolor de decir adiós comparte con Acaba de decir si quiero cuando desperté el decir como gesto central del título. Rox lo orienta a decir sí quiero al despertar, frente al dolor de decir adiós del otro libro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798279257607"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9f0b0d6fe4495f85",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

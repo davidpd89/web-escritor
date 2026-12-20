@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de divulgación científica interesados en innovaciones que marcarán el futuro y en el trabajo de Kelly Weinersmith y Zach Weinersmith. No encaja con quien busca memorias personales o novela, porque la edición de Blackie Books en castellano de 480 páginas se incluye en ciencia y en divulgación científica.",
+      "texto": "Kelly Weinersmith y Zach Weinersmith recorren innovaciones que marcarán nuestro futuro a partir de la idea de un ascensor al espacio. Con 480 páginas, es divulgación científica extensa sobre tecnología futura.",
       "evidencias": [
         "autores",
-        "categorias",
-        "editorial",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura, Tapa blanda y Kindle, con 480 páginas según la edición de Blackie Books. La tapa dura aguanta mejor la relectura y el regalo; la blanda aligera el peso; en Kindle se lleva entero en el móvil para consultar a ratos. No hay audiolibro entre los formatos disponibles.",
+      "texto": "Kelly Weinersmith y Zach Weinersmith firman Un ascensor al espacio: Un viaje fascinante por las innovaciones que marcarán nuestro futuro, con 480 páginas en Blackie Books. Los formatos disponibles reparten esa extensión entre tapa dura, tapa blanda y Kindle en castellano, sin audiolibro; la fecha editorial citada es 2026-10-21.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "titulo",
-        "editorial"
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El futuro de la especie humana: Del transhumanismo al poshumanismo, un viaje desconocido a través de la biotecnología y la inteligencia artificial (Reflejos de Actualidad), de Carlos Javier Alonso Gutiérrez, comparte la mirada al futuro. Se separa en el foco: biotecnología e inteligencia artificial frente a innovaciones como el ascensor al espacio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387812560"
       ]
     }
   ],

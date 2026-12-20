@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tutor por sorpresa. La saga de jaimita encaja con aficionados al cómic que disfrutan del romance y el humor. Sus 64 páginas ofrecen una lectura gráfica de extensión contenida, alejada de lo que buscan quienes prefieren novelas románticas escritas íntegramente en prosa.",
+      "texto": "Jaume Font sitúa Tutor por sorpresa. La saga de jaimita dentro de La saga de jaimita, con romance, humor y cómic y novela gráfica. Son 64 páginas publicadas por Serendipia Editorial. El tutor por sorpresa da el arranque y la saga marca la continuidad.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 64 páginas de esta edición y proporciona una cubierta más rígida para conservar el cómic. Es un formato pensado para la lectura física, la relectura y la incorporación del ejemplar a una colección personal.",
+      "texto": "Serendipia Editorial publica Tutor por sorpresa. La saga de jaimita en tapa dura de 64 páginas. Ese álbum de Jaume Font es el único formato disponible. No figura tapa blanda ni Kindle.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una pareja de cucos 22, de Miki Yoshikawa, marca su entrega en el título. Tutor por sorpresa. La saga de jaimita se identifica por su saga, y Akira fracasa en el amor Núm. 02: 2, de Shinta Harekawa, pone el fracaso amoroso en primer plano.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467983005",
+        "isbn-9791370520106"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d1b065252956876d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

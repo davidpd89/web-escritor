@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige al público infantil interesado en lecturas relacionadas con el crecimiento personal. Sus 43 páginas encajan con sesiones de lectura breves, frente a quienes buscan una narración extensa que permita mantener la lectura durante varios días.",
+      "texto": "Maya cambia el cuento: 0 (El gato leon) presenta a Maya interviniendo en un cuento, en un libro infantil de Elena Ogando Pena. El 0 y El gato leon entre paréntesis lo sitúan dentro de esa referencia, publicado por Editorial Rimpompante en diciembre de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 43 páginas en castellano. Su encuadernación rígida facilita la conservación del ejemplar durante las lecturas compartidas en familia y las consultas repetidas.",
+      "texto": "Maya cambia el cuento: 0 (El gato leon), de Elena Ogando Pena, solo consta en tapa dura. Editorial Rimpompante lo publicó el 2026-12-03 en castellano, con 43 páginas. Su ISBN 9791388150401 identifica ese volumen infantil numerado con 0.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "idioma",
-        "edicion"
+        "numero_paginas",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ciar y el miedo a la oscuridad: Un cuento de Hormitrópolis nombra un miedo concreto, la oscuridad, frente al cambio del cuento que anuncia Maya. El tesoro que nos une: Un cuento sobre el poder de la bondad (Cuentos que cuentan) declara la bondad como tema, mientras Elena Ogando Pena titula desde la acción de Maya.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409876440",
+        "isbn-9788410318595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c9eaf4b1edd5fd3f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan narrativa contemporánea breve, de 130 páginas. Quien quiera una novela larga o un género como el misterio encontrará aquí una extensión y un planteamiento distintos.",
+      "texto": "130 páginas de narrativa contemporánea firma Marcos García de Blas bajo el título El libro de los sueños perdidos (Narrativa). Talón de Aquiles lo publica en castellano con fecha editorial del 24 de noviembre de 2025.",
       "evidencias": [
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "editorial",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro de los sueños perdidos (Narrativa), de Marcos García de Blas, tiene 130 páginas en tapa blanda en la edición de Talón de Aquiles. Es un ejemplar breve de narrativa contemporánea para leer en pocas sesiones, llevar encima o regalar sin que resulte voluminoso en una estantería o en un bolso. Es el único formato disponible, así que quien lea en pantalla no tiene opción en Kindle para este título.",
+      "texto": "Talón de Aquiles edita El libro de los sueños perdidos (Narrativa) en tapa blanda. El volumen suma 130 páginas y no aparece en Kindle.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pequeños sueños resbaladizos, de Lola Marcos, comparte la presencia de los sueños en el título con El libro de los sueños perdidos (Narrativa). El libro de Marcos García de Blas se diferencia por calificar esos sueños como perdidos.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409957101"
       ]
     }
   ],

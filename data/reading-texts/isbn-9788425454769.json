@@ -1,41 +1,40 @@
 {
   "id": "isbn-9788425454769",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca conferencias de Viktor Frankl sobre logoterapia y el sentido, en un volumen de 304 páginas. Quien prefiera una historia narrada o una guía de ejercicios paso a paso encontrará aquí un planteamiento distinto, centrado en conferencias escogidas.",
+      "texto": "Viktor Frankl reúne conferencias escogidas sobre logoterapia bajo el título La voluntad de sentido. El formato de conferencias marca cómo está contado: intervenciones seleccionadas, no una novela ni un manual paso a paso.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 304 páginas para leer y subrayar en papel. Es el formato a elegir si se quiere consultar las conferencias de Viktor Frankl sin depender de una pantalla.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "autores"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Herder Editorial lo ofrece en tapa blanda, fuera de colección, con 304 páginas. No constan Kindle ni audiolibro entre sus formatos.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La presencia ignorada de Dios: Psicoterapia y religión (fuera de colección), también de Viktor Frankl, porque ambos títulos unen su nombre a la psicoterapia. Se diferencia de Psicoterapia y existencialismo (fuera de colección), igualmente de Viktor Frankl, en que este volumen se presenta como conferencias escogidas sobre logoterapia.",
+      "texto": "Psicoterapia y existencialismo (fuera de colección), de Viktor Frankl, comparte autor y la misma indicación editorial. La voluntad de sentido se distingue porque reúne conferencias escogidas sobre logoterapia.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425454745",
         "isbn-9788425454806"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "647eca5175c48852",
+  "fuente_hash": "5fa7117ab278a462",
   "origen": "meta-web"
 }

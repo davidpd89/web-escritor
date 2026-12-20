@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y romance que aceptan una novela extensa de 520 páginas, El mundo después de Dylan tillens. No encaja con quien busca una lectura breve o un romance sin componente fantástico.",
+      "texto": "Firenze Minroud sitúa El mundo después de Dylan tillens entre fantasía, romantasy y romance, con Dylan tillens como referencia del título. Pato Ediciones lo publicó el 2025-08-11 con 520 páginas. Esa extensión lo separa de una novela breve de fantasía y romance.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa blanda para El mundo después de Dylan tillens, así que la decisión es asumir un volumen de 520 páginas pensado para leer en casa o en sesiones largas. Esa extensión hace que pese más en la mochila que una novela breve y que convenga dejarlo en la mesilla entre sesiones. A cambio, el ejemplar en papel permite marcar capítulos y volver a pasajes de esta historia de fantasía y romance sin depender de una pantalla.",
+      "texto": "El mundo después de Dylan tillens, de Firenze Minroud, salió el 2025-08-11 en tapa blanda con Pato Ediciones. Son 520 páginas en castellano, sin edición en Kindle, audiolibro o tapa dura. Con esa extensión, la única opción recogida es el volumen impreso en tapa blanda.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El tiempo que nos une, de María Ruiz, pone el vínculo en el tiempo compartido. El mundo después de Dylan tillens, de Firenze Minroud, lo pone en un mundo posterior a Dylan tillens.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399202182"
       ]
     }
   ],

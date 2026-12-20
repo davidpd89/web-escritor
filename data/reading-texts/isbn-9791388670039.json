@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta afín a lectores atraídos por el debate cultural y universitario en torno a la tecnología; no es la opción más indicada para quien busca una guía práctica de software o ficción ligera. Erasmo Miranda Bojórquez sitúa el texto en Ensayo.",
+      "texto": "Universidad intercultural y marcos tecnológicos son el territorio de Erasmo Miranda Bojórquez en Antes de la pantalla. El sustrato cultural que nombra el subtítulo orienta la lectura hacia la cultura previa a la tecnología.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda y con 134 páginas, permite una lectura continua en pocas sesiones y cabe sin esfuerzo en una cartera académica. Liberlibro.com A.c. lo edita en castellano, sin variantes en Kindle o audiolibro.",
+      "texto": "Antes de la pantalla. El sustrato cultural de los marcos tecnológicos en la universidad intercultural, de Erasmo Miranda Bojórquez, suma 134 páginas en tapa blanda de Liberlibro.com A.c. Su fecha es 2026-12-11 y el único formato disponible es ese impreso en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿A qué responde la educación inclusiva?: Relatos breves sobre el sufrimiento oculto en las escuelas (Horizontes Educación) también mira la educación, pero desde relatos breves sobre escuelas. Antes de la pantalla. El sustrato cultural de los marcos tecnológicos en la universidad intercultural se sitúa en la universidad intercultural y en los marcos tecnológicos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410793118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a00c3a0f8c1fc81",
-  "origen": "gemini-web"
+  "fuente_hash": "95c0d05d0642bc17",
+  "origen": "meta-web"
 }

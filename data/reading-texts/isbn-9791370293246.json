@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ramón Martínez firma un diario de aventura de 574 páginas dentro de biografías y memorias y viajes. Quien busque ficción o un libro breve encontrará aquí un diario extenso, no una novela cerrada en pocas páginas.",
+      "texto": "El diario de Ramón Martínez se clasifica entre biografías y memorias y viajes, con la aventura señalada en el subtítulo. El título lo identifica como el Tomo 1 de El juego de los grandes.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 574 páginas se ofrecen en tapa blanda, formato manejable para llevarlo y retomarlo por tramos. Para regalar o conservar un diario tan extenso, esa única opción obliga a asumir el volumen en papel.",
+      "texto": "Letrame S.l. publica este Tomo 1 de Ramón Martínez en tapa blanda, con 574 páginas. No aparece una edición en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "edicion",
+        "autores",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El juego de los grandes. Tomo II: Mi diario: 01 (Aventura), de Ramón Martínez, continúa directamente este Tomo 1 con el mismo subtítulo. Del nacimiento al mar: Diario de un caminante por el Guadalquivir (Otras narrativas), de Fernando Morales Astola, también adopta forma de diario, pero ligado al Guadalquivir.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370293635",
+        "isbn-9788410286658"
       ]
     }
   ],

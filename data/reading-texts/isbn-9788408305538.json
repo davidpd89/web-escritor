@@ -4,36 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan ficción romántica contemporánea y disfrutan de novelas extensas. Por sus 536 páginas y su género, responde a gustos distintos de los de quien prefiere relatos breves o historias ajenas al romance.",
+      "texto": "Alejandra Beneyto firma La luz de todos nuestros otoños dentro de Ficción, clasificado en romance. Quien lee romance contemporáneo tiene una novela de 536 páginas publicada por Crossbooks.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos tintados distinguen esta edición de Crossbooks por el acabado exterior de las páginas. El volumen está encuadernado en tapa blanda, tiene 536 páginas y se publica en castellano.",
+      "texto": "Crossbooks marca La luz de todos nuestros otoños como edición con cantos tintados dentro de Ficción. Alejandra Beneyto aparece en tapa blanda, en castellano y con 536 páginas, con fecha editorial 2026-09-23.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "formato_edicion",
+        "edicion",
+        "idioma",
         "numero_paginas",
-        "idioma"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda combina las cubiertas flexibles con el acabado decorativo de los cantos tintados. Sus 536 páginas ofrecen una lectura extensa en papel y el diseño exterior aporta un elemento distintivo para regalar el ejemplar.",
+      "texto": "536 páginas en tapa blanda con cantos tintados forman la edición de Crossbooks fechada el 2026-09-23. Alejandra Beneyto no consta en Kindle ni en audiolibro, así que este romance de Ficción se lee en ese volumen tintado.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
         "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Todas las historias llevan tu nombre: Edición cantos tintados (Ficción), de Andrea Longarela, comparte cantos tintados y colección Ficción. La diferencia visible está en la autoría y la extensión: Alejandra Beneyto firma aquí 536 páginas frente al título de Andrea Longarela.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788408317937"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "315c52f1842e1187",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

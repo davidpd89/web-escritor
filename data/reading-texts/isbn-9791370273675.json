@@ -1,28 +1,39 @@
 {
   "id": "isbn-9791370273675",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien cursa el módulo AGA_A_0479_03 y necesita aplicar métodos físicos, biológicos y/o biotécnicos dentro de la serie AGA_C_008_4B. AGA_A_0479_03. Aplicación de métodos físicos, biológicos y/o biotécnicos. AGA_C_008_4B, de Raquel Katz Perales, no es para quien busque lectura general sobre agricultura sin marco formativo.",
+      "texto": "Raquel Katz Perales aplica métodos físicos, biológicos y/o biotécnicos en AGA_A_0479_03. Aplicación de métodos físicos, biológicos y/o biotécnicos. AGA_C_008_4B. La unidad pertenece al bloque AGA_C_008_4B.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 104 páginas de IC Editorial, resulta manejable para tomar apuntes en clase. En Kindle, el mismo texto de Raquel Katz Perales se lleva en el móvil para consultas rápidas y para buscar procedimientos concretos.",
+      "texto": "IC Editorial publica 104 páginas en tapa blanda y también en Kindle. La elección queda entre esos dos formatos para AGA_A_0479_03. Aplicación de métodos físicos, biológicos y/o biotécnicos. AGA_C_008_4B.",
       "evidencias": [
-        "numero_paginas",
         "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "autores"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "AGA_A_0409_05. Caracterización de los métodos de protección para las plantas. AGA_C_008_4B comparte métodos y código AGA_C_008_4B. AGA_A_0479_03. Aplicación de métodos físicos, biológicos y/o biotécnicos. AGA_C_008_4B se diferencia por aplicar métodos físicos, biológicos y/o biotécnicos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370273767"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aabbd2af242c8dbb",
+  "fuente_hash": "308831847897a230",
   "origen": "meta-web"
 }

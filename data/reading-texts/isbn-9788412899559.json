@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de divulgación científica interesados en la causa y el efecto que anuncia el subtítulo. No es para quien busque ficción ni una introducción de pocas páginas, porque suma 440 páginas.",
+      "texto": "La causalidad es el tema de El libro del porqué: La nueva ciencia de la causa y el efecto (IMPERDIBLES). Judea Pearl y Dana Mackenzie centran su obra en la relación entre causas y efectos desde una perspectiva científica. Su planteamiento corresponde a lectores adultos interesados en comprender cómo se estudian las relaciones causales.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, un libro de 440 páginas se maneja mejor que en tapa dura para leer en distintos sitios. Conviene para subrayar y volver a pasajes concretos durante una lectura pausada.",
+      "texto": "El libro del porqué: La nueva ciencia de la causa y el efecto (IMPERDIBLES) tiene 440 páginas en tapa blanda. Editorial Pasado y Presente publica esta edición en castellano, firmada por Judea Pearl y Dana Mackenzie. El volumen pertenece a IMPERDIBLES y presenta una extensión de 440 páginas para su tratamiento divulgativo de la causalidad.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "HARTOS: Lo que la evolución nos revela sobre los alimentos, la dieta, la salud y el buen comer (ENSAYO) comparte con El libro del porqué: La nueva ciencia de la causa y el efecto (IMPERDIBLES) el propósito de explicar relaciones científicas. Daniel E. Lieberman aplica la evolución al estudio de la alimentación y la salud, mientras que Judea Pearl y Dana Mackenzie se centran en la causalidad como objeto de estudio. La diferencia está entre explicar un fenómeno concreto mediante la evolución y estudiar las relaciones de causa y efecto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399120684"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "33548866a60d5532",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

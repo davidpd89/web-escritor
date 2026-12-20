@@ -4,32 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Biblioteca marvel 144. los 4 fantasticos 20 encaja con lectores de cómics de aventuras y ciencia ficción, especialmente quienes siguen a estos personajes. La obra de Stan Lee, Jack Kirby y John Romita Sr. se aleja de quien busca una novela narrada exclusivamente en prosa.",
+      "texto": "Biblioteca marvel 144. Los 4 fantasticos 20 recoge el final de la etapa de Jack Kirby en Los 4 Fantásticos, un momento concreto de la historia editorial del grupo. El título lo identifica como el n.º 20 de Los 4 fantasticos dentro de Biblioteca marvel, por lo que interesa especialmente a quienes siguen esa etapa y su continuidad.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El final del trabajo de Jack Kirby con Los 4 Fantásticos marca el contenido histórico de Biblioteca marvel 144. Los 4 fantasticos 20. El volumen recopila los números 101-104 de Fantastic Four junto con The Lost Adventure, combinando aventuras de superhéroes y ciencia ficción con el cierre de una etapa creativa.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Biblioteca marvel 144. los 4 fantasticos 20 está disponible en tapa blanda de tipo Bunko, con 160 páginas en castellano. Esta presentación de Panini Marvel reúne la lectura en un volumen físico de extensión contenida, apropiado para transportar o colocar junto a otras entregas de la colección.",
+      "texto": "Panini Marvel presenta Biblioteca marvel 144. Los 4 fantasticos 20 en tapa blanda de tipo Bunko, con 160 páginas en castellano. La edición, publicada el 17 de diciembre de 2026, acredita a Stan Lee, Jack Kirby y John Romita Sr.",
       "evidencias": [
+        "editorial",
         "titulo",
         "edicion",
-        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Biblioteca marvel 146. el poderoso thor 16 comparte colección con este volumen y cuenta también con la participación de Stan Lee. La diferencia está en los personajes protagonistas y en la composición del equipo creativo de cada obra.",
+      "texto": "Biblioteca marvel 146. El poderoso thor 16 permite contrastar la despedida de Jack Kirby de Los 4 Fantásticos con otra recopilación de Biblioteca marvel, dedicada a Thor. Ambas incluyen trabajos de Stan Lee y John Romita Sr., pero la primera recoge The Mighty Thor 180-185 y Biblioteca marvel 144. Los 4 fantasticos 20 reúne episodios de Fantastic Four junto con The Lost Adventure.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370582159"
@@ -38,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ada1b913e990faf1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3e7c64f88a950be6",
+  "origen": "copilot-web"
 }

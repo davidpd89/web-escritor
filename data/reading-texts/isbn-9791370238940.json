@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vastación encaja con lectores de ciencia ficción que buscan una lectura de extensión considerable. Sus 478 páginas se alejan de las preferencias de quienes buscan relatos breves o lecturas que puedan terminar en pocas sesiones.",
+      "texto": "Rosa del Desierto sitúa Vastación en la ciencia ficción con una extensión de 478 páginas. Quien busque un volumen largo dentro de este registro encuentra aquí el marco principal de la obra en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite leer las 478 páginas en un volumen con cubiertas flexibles. Es un formato práctico para distribuir la lectura en varias sesiones sin el peso adicional de una encuadernación rígida.",
+      "texto": "Grupo Editorial Círculo Rojo distribuye Vastación en tapa blanda, con 478 páginas en castellano. El registro de Grupo Editorial Círculo Rojo SL corresponde a esa misma edición impresa.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El cómplice de korimaya, de Roma Galée, Vastación comparte presencia en el catálogo sin repetir su título ni su firma autoral. Con El final, de Antonio Fidel Cruz Dueñas ocurre algo parecido: ambos figuran como referencias cercanas, pero la extensión de 478 páginas y el enfoque de ciencia ficción marcan el contraste de partida.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370605889",
+        "isbn-9791370675851"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3758af574570e263",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

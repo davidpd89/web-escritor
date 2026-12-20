@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781955182935",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Perdonar encaja con lectores adultos interesados en religión y espiritualidad y en pensar el perdón desde esa mirada. No encaja con quien busque una novela ni con quien prefiera un desarrollo personal sin marco religioso.",
+      "texto": "El perdón es el asunto central de Perdonar, de Timothy Keller, una obra situada en el ámbito de la religión y la espiritualidad. Su planteamiento temático corresponde a lectores interesados en reflexionar sobre el perdón desde una perspectiva religiosa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 344 páginas permiten una lectura reflexiva y con marcas del libro de Timothy Keller. Al ser el único formato disponible, la edición de Poiema Publicaciones USA en castellano es la opción para esa lectura.",
+      "texto": "Perdonar tiene 344 páginas en la edición de tapa blanda de Poiema Publicaciones USA. El volumen está publicado en castellano, lleva el ISBN 9781955182935 y tiene fecha editorial de enero de 2024.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "autores",
+        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Artículos morales no aptos para progres, de Adrián Costa Trillo, comparte con Perdonar, de Timothy Keller, el interés por cuestiones morales, aunque el primero anuncia una recopilación de artículos y el segundo concentra su asunto en el perdón. Las primeras cartas cristianas: Evidencia papirológica: 6 (Shadum), de Ignacio Sanz Extremeño, aborda la tradición cristiana desde el estudio de documentos antiguos, mientras que Perdonar se centra en una cuestión espiritual concreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788447226986",
+        "isbn-9781291275124"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f5df43ebfcd7d0af",
-  "origen": "meta-web"
+  "fuente_hash": "724ca5f90d2a8066",
+  "origen": "copilot-web"
 }

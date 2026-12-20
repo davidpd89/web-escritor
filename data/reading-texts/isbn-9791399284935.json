@@ -4,34 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el funcionamiento de las prisiones y las experiencias laborales de sus funcionarios. Los episodios de violencia, las adicciones y los conflictos personales lo alejan de quienes buscan una lectura de evasión con situaciones cotidianas amables.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Entalegado es una autoficción narrada en primera persona que combina experiencia profesional, crítica institucional y humor negro. Abarca veinticinco años de trabajo penitenciario y relaciona el encierro físico con otras formas de dependencia presentes en la vida cotidiana.",
+      "texto": "Veinticinco años de autoficción penitenciaria sitúan a Entalegado cerca de quienes buscan relatos crudos sobre el sistema carcelario. El narrador, un funcionario de prisiones que recorre destinos como Donostia, las Rías Baixas y Lanzarote, sostiene una mirada con humor negro sobre la precariedad y las cárceles sociales.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Editorial Elvira reúne 246 páginas en castellano. Permite abordar una trayectoria profesional de varias décadas en un volumen de extensión moderada, adecuado para alternar sesiones de lectura en casa y durante desplazamientos.",
+      "modulo": "encaje_documentado",
+      "texto": "Autoficción penitenciaria en primera persona define la propuesta de Entalegado dentro de la narrativa contemporánea. El relato sigue a un joven recién licenciado que oposita a funcionario de prisiones y encadena destinos marcados por la heroína, los años del plomo y los clanes de la cocaína gallega.",
       "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda · Editorial Elvira reúne las 246 páginas de Entalegado en castellano, la única edición recogida en el catálogo. Publicada el 2026-11-12 bajo el sello Editorial Elvira, concentra el recorrido completo del volumen sin alternativa digital ni audiolibro.",
+      "evidencias": [
+        "titulo",
         "editorial",
-        "formatos_disponibles",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "sinopsis_editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El derecho a quedarse quieto, de Marina Perezagua, comparte con Entalegado el pulso contemporáneo centrado en cómo el entorno presiona al individuo, aunque aquí el foco se desplaza al interior de las prisiones. Frente a El Copas (Narrativa contemporánea), de Rito Mijarez Castro, el libro de Paco Morgan cambia el aprendizaje universitario por un periplo de veinticinco años entre cárceles.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399242249",
+        "isbn-9791388236129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7ab6d5d80b35e7db",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

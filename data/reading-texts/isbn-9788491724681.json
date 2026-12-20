@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de historia y testimonio interesados en las dos repúblicas que anuncia el título. Tiene 176 páginas y firma Galo Vierge Santa Eufemia, así que no es una opción para quien busque ficción o lectura infantil.",
+      "texto": "Dos repúblicas y su tragedia centran Recuerdo y tragedia de dos repúblicas: 285 (Ensayo y Testimonio), de Galo Vierge Santa Eufemia. Con 176 páginas, se plantea como ensayo y testimonio histórico dentro de Ensayo y Testimonio. El 285 identifica su lugar en esa colección de Pamiela Argitaletxea.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, publicado por Pamiela Argitaletxea. Sus 176 páginas dan un volumen ligero para leer en papel y anotar, sin Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "176 páginas en tapa blanda y en castellano componen Recuerdo y tragedia de dos repúblicas: 285 (Ensayo y Testimonio), en Pamiela Argitaletxea. Consta solo en ese formato, sin Kindle ni audiolibro. Es un volumen histórico breve dentro de Ensayo y Testimonio.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Francisco Lorda Yoldi: Vecino y concejal de Iruñea (1877-1939): 233 (Ensayo y Testimonio) comparte la colección Ensayo y Testimonio y el marco histórico. Aitor Pescador Medrano sigue a Francisco Lorda Yoldi, mientras Galo Vierge Santa Eufemia abarca dos repúblicas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788491721550"
       ]
     }
   ],

@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Salvar una especie (Smithsonian®: Informational Text), de Angela Davids, es un libro infantil de ciencia en castellano, con 34 páginas. Encaja con niños que se inician en textos informativos. Quien busque una novela o una lectura larga no lo encontrará aquí.",
+      "texto": "Angela Davids no nombra un animal en el título: Salvar una especie (Smithsonian®: Informational Text) pone el acento en la acción de salvar y en una especie por concretar al leer. Para lectores infantiles interesados en conservación, son 34 páginas en castellano de Teacher Created Materials, Inc, fechadas el 31 de mayo de 2022. La colección Smithsonian®: Informational Text anticipa texto informativo breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Salvar una especie (Smithsonian®: Informational Text) se ofrece en tapa blanda y en Kindle. La tapa blanda, de 34 páginas, es ligera para que un niño la sostenga. El Kindle sirve para leerlo en el móvil o en una tableta.",
+      "texto": "Kindle acompaña a la tapa blanda en la edición de Teacher Created Materials, Inc. El volumen impreso tiene 34 páginas en castellano.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Salvar el Ártico (Smithsonian®: Informational Text) repite el verbo salvar, pero su objeto es el Ártico y no una especie. Cefalópodos que cambian de color (Smithsonian®: Informational Text) se centra en un grupo animal concreto y en su cambio de color.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781087625287",
+        "isbn-9781087644516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5cc071a56a7911b9",
-  "origen": "perplexity-web"
+  "origen": "meta-web"
 }

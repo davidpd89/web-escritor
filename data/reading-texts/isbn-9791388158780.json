@@ -1,33 +1,38 @@
 {
   "id": "isbn-9791388158780",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en conocer espacios patrimoniales y lugares vinculados al ocio cultural. Su atención al parque y al palacio del Capricho responde a un interés localizado, distinto del de quienes buscan información sobre numerosos destinos en un mismo volumen.",
+      "texto": "El parque y el palacio del Capricho nombra el conjunto que recorre Mónica García Martínez. El catálogo lo sitúa en viajes y ocio y tiempo libre, con 100 páginas en castellano. El atractivo está en ese parque y ese palacio concretos, no en una ruta general.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda resulta práctica para llevar el libro durante una salida cultural. Sus 100 páginas en castellano permiten repartir la lectura entre la preparación de una visita y los momentos de descanso durante el recorrido.",
+      "texto": "Mónica García Martínez publica El parque y el palacio del Capricho en tapa blanda con Ceiba World Music. La edición en castellano suma 100 páginas. No figuran Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "autores",
         "titulo",
-        "categorias"
+        "edicion",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La quinta de los molinos comparte autora con El parque y el palacio del Capricho: Mónica García Martínez. Ambos títulos centran la lectura en lugares concretos, aunque el segundo reúne en su planteamiento un espacio ajardinado y un edificio palaciego.",
+      "texto": "La quinta de los molinos, de Mónica García Martínez, comparte autora y atención a un lugar. Aquí el recorrido se nombra desde el parque y el palacio del Capricho, no desde una quinta.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388158841"
@@ -36,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f72afbb2af09426e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "51f7543f8ebc2d1b",
+  "origen": "meta-web"
 }

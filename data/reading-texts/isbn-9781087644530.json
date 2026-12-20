@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ciencia del vidrio (Smithsonian®: Informational Text), de Lesley Ward, es un libro de no ficción corto, de 34 páginas, para quien busca divulgación científica en formato infantil. No encaja con quien quiera un cuento o una novela, ni con un lector adulto que busque un tratado técnico.",
+      "texto": "Lesley Ward explica el vidrio a público infantil dentro de Smithsonian®: Informational Text. La ciencia del vidrio sirve a quien busca un material cotidiano como tema científico, no animales ni fenómenos naturales.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La ciencia del vidrio (Smithsonian®: Informational Text) solo está disponible en tapa blanda, así que la decisión se reduce a tener el libro en papel. Sus 34 páginas lo hacen ligero para llevarlo en la mochila o dejarlo en un aula.",
+      "texto": "34 páginas en tapa blanda forman la única presentación de Teacher Created Materials, Inc para este título. No figura Kindle entre las opciones, así que la lectura queda en el ejemplar impreso.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vehículos eléctricos (Smithsonian®: Informational Text) comparte autora, Lesley Ward, pero cambia el vidrio por vehículos. Cefalópodos que cambian de color (Smithsonian®: Informational Text), de Dona Herweck Rice, pasa de un material fabricado a animales marinos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781087643755",
+        "isbn-9781087644516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "091061c639ab49a0",
-  "origen": "perplexity-web"
+  "origen": "meta-web"
 }

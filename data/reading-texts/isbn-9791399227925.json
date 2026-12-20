@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia de la arquitectura y el patrimonio religioso de Covadonga. Su objeto de estudio concreto responde a una búsqueda especializada, distinta de la de quienes desean una introducción general a la arquitectura o una guía turística.",
+      "texto": "El recorrido arquitectónico por el Santuario y Real Sitio de Covadonga de Antonio González-Capitel Martínez se dirige a quienes buscan un estudio histórico y formal del conjunto. Sus 92 páginas combinan el análisis constructivo con la memoria del enclave asturiano.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 92 páginas en castellano dedicadas a la historia arquitectónica del conjunto monumental. Su extensión reducida facilita el transporte del ejemplar y su consulta durante actividades de estudio relacionadas con el patrimonio.",
+      "texto": "Real Instituto de Estudios Asturianos edita este volumen de 92 páginas únicamente en Tapa blanda. La publicación del 2026-10-27 en castellano reúne su contenido bajo el ISBN 9791399227925 sin alternativa digital ni en tapa dura.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Redes transnacionales en la cultura arquitectónica: Italia-España 1976-2006 (ARQUITECTURA), de Varios autores, Ángeles Layuno, Sergio Pace, Antonio Pizza, comparte el interés por la arquitectura, pero se centra en un único sitio en lugar de redes internacionales. A diferencia de Historia de la construcción. Origen y consolidación de una disciplina. Homenaje al profesor Santiago Huerta (Institucional), de Joaquin Antuña Bernardo, Paula Fuentes González, Rosa Ana Guerra Pestonit, acota el foco a un monumento concreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387634674",
+        "isbn-9788413964683"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "88718e2b4e2263dd",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

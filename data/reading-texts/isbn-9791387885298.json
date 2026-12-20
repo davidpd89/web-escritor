@@ -4,22 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que ya siguen Los diarios de la boticaria y buscan misterio. El título lo identifica como el 13, en edición española, así que no es el punto de entrada para quien desconozca la serie.",
+      "texto": "Hyuganatsu firma Los diarios de la boticaria 13 | Edición española, incluido en cómic y novela gráfica y en misterio y thriller. El título lo identifica como el n.º 13. Devir lo publicó el 18 de marzo de 2026 en castellano.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los diarios de la boticaria 13 | Edición española, de Hyuganatsu, está disponible en tapa blanda en la edición de Devir, con 184 páginas. Ese grosor lo hace fácil de llevar en la mochila, leer en trayectos cortos y guardar en la estantería junto a Los diarios de la boticaria núm. 14 sin que ocupe como una novela larga. Para regalarlo a quien ya colecciona la serie en papel encaja por continuidad de formato; quien prefiera leer en móvil o escuchar la historia tendrá que buscar otra edición, porque aquí el formato listado es solo la tapa blanda.",
+      "texto": "Devir registra Los diarios de la boticaria 13 | Edición española solo en tapa blanda. Hyuganatsu suma 184 páginas en esta edición en castellano. Su ISBN es 9791387885298 y su fecha, el 18 de marzo de 2026.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los diarios de la boticaria núm. 14, de Hyuganatsu, continúa la numeración tras Los diarios de la boticaria 13 | Edición española. Ambos comparten autor y serie, con el 13 situado antes del 14.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
         "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387885625",
+        "isbn-9791388450778"
       ]
     }
   ],

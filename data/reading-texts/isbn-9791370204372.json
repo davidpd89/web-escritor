@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la arqueología y en el conocimiento histórico de Córdoba. Su delimitación geográfica lo distingue de las introducciones generales a la disciplina y de las guías centradas en organizar visitas turísticas.",
+      "texto": "Antonio Monterroso Checa reúne en 216 páginas un recorrido por la arqueología de Córdoba bajo el sello Almuzara, fechado el 2026-10-06. Interesa a quien busca un acercamiento histórico local y patrimonial sin recurrir a un tratado enciclopédico.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 216 páginas y permite realizar anotaciones durante la consulta histórica. Kindle facilita la búsqueda de términos dentro del texto y permite adaptar el tamaño de la letra durante la lectura.",
+      "texto": "Historias de la arqueología de Córdoba se ofrece en tapa blanda de Almuzara con 216 páginas y también en Kindle. La tapa blanda conserva la estructura de 216 páginas de la edición impresa, mientras que Kindle facilita la consulta en dispositivo electrónico.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Córdoba y los santos mártires (Arte y patrimonio), de Antonio Varo Pineda, la obra de Antonio Monterroso Checa centra su recorrido en la arqueología de Córdoba a lo largo de 216 páginas. Con Historia de los mozarabes en cordoba: Mártires cristianos bajo el dominio omeya, de Rafael Sánchez Saus, comparte el marco cordobés pero prioriza la lectura arqueológica de Almuzara.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370204426",
+        "isbn-9791370205027"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8feb06cb21a4efce",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

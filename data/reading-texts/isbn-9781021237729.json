@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia historia de España con ejercicios metódicos, como anuncia el título de Pedro Cabello Y Madurga. Son 88 páginas de trabajo; quien busque un relato seguido o ficción no encontrará ese uso.",
+      "texto": "Los ejercicios para estudiar la historia de España constituyen el contenido de Ejercicios Metódicos Para Facilitar El Estudio De La Historia De España..., de Pedro Cabello Y Madurga. Su planteamiento didáctico se centra en facilitar el aprendizaje de esta materia mediante ejercicios organizados de forma metódica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Legare Street Press, en castellano, para las 88 páginas de Ejercicios Metódicos Para Facilitar El Estudio De La Historia De España... de Pedro Cabello Y Madurga. Su poco grosor facilita llevarlo junto a apuntes, abrirlo sobre la mesa y trabajar los ejercicios por sesiones cortas. Al ser un material de estudio, conviene proteger la cubierta flexible si se va a anotar y consultar a menudo.",
+      "texto": "Ejercicios Metódicos Para Facilitar El Estudio De La Historia De España... tiene 88 páginas en la edición de tapa blanda de Legare Street Press. El volumen está publicado en castellano, lleva el ISBN 9781021237729 y tiene fecha editorial del 18 de julio de 2023.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
         "idioma",
-        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia De Galicia: Que Comprende Los Orígenes Y Estado De Los Pueblos Septentrionales Y Occidentales De La España Antes De Su Conquista Por Los Romanos..., de José Verea Y Aguiar, comparte con Ejercicios Metódicos Para Facilitar El Estudio De La Historia De España... el interés por la historia española. El primero desarrolla un estudio regional sobre Galicia y sus orígenes; Pedro Cabello Y Madurga propone ejercicios para facilitar el aprendizaje de la historia de España.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021295323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "414d862cb8216133",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

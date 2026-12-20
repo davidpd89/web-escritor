@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "432 páginas sobre poder y política, firmadas por Iván Redondo, piden interés por la actualidad política y por las biografías y memorias. Quien busque ficción, una lectura de una tarde o un tema ajeno al poder encontrará aquí un compromiso de tiempo distinto.",
+      "texto": "El manual, de Iván Redondo, se incluye en poder y política según Contraluz. Su título, sin subtítulo, presenta el contenido como manual.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
-        "autores"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "432 páginas pesan menos en Kindle si se lee en desplazamientos o en el móvil. La tapa dura resulta más cómoda para conservarlo, subrayar con calma o regalarlo.",
+      "texto": "432 páginas en tapa dura o edición en Kindle son las opciones de El manual. Contraluz publica el impreso en castellano.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Manual Del Dictador: Por qué la mala conducta es casi siempre buena política: 124 (Biblioteca de Ensayo / Serie mayor), de Bruce Bueno de Mesquita, Alastair Smith, explica su enfoque en el subtítulo, frente al título seco El manual. Elección Pública: Un Manual para los Políticamente Sobrios, de John Cobin, delimita su asunto a la elección pública.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418859786",
+        "isbn-9798905937378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "967e22a1ab3bd051",
+  "fuente_hash": "50d37a14cab3fc1a",
   "origen": "meta-web"
 }

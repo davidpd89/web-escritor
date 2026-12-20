@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se pregunta por la inteligencia de la máquina y sigue la colección Astrolabio Ciencias Sociales de Merced Alicia Mercado García. No encaja con quien busca un manual técnico de uso, porque el libro se encuadra en Filosofía y parte de la pregunta del título.",
+      "texto": "Merced Alicia Mercado García pregunta por qué una máquina no puede ser inteligente al pasar de la Inteligencia Artificial a las Tecnologías Adaptativas. Astrolabio Ciencias Sociales acoge sus 218 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Plantea si una máquina puede ser inteligente y por qué el salto hacia tecnologías adaptativas no equivale a inteligencia. La propuesta de Merced Alicia Mercado García se encuadra en Filosofía y se publica en tapa blanda por Ediciones Universidad de Navarra, S.a.",
+      "texto": "Inteligencia Artificial y Tecnologías Adaptativas marcan el recorrido anunciado en el título. La pregunta sobre la inteligencia de una máquina ordena el planteamiento de Merced Alicia Mercado García.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda con 218 páginas, manejable para subrayar y anotar. Ese formato de Ediciones Universidad de Navarra, S.a. facilita llevarlo en la mochila y consultarlo en clase.",
+      "texto": "218 páginas en tapa blanda componen De la Inteligencia Artificial a las Tecnologías Adaptativas en Ediciones Universidad de Navarra, S.a. El ISBN 9788431341589 identifica el volumen de Astrolabio Ciencias Sociales. Está fechado el 2026-09-10 y se publica en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Persona en bioética (Astrolabio Ciencias Sociales), de Juan Manuel Burgos, comparte colección con el libro de Merced Alicia Mercado García. La diferencia está en el objeto: Inteligencia Artificial y Tecnologías Adaptativas frente a la persona en bioética.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788431341886"
       ]
     }
   ],

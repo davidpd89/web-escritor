@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Cardenal Antonio Despuig y Dameto (1745-1813): Patronazgo y Clientela: 30, de Alberto Juan Felani Pintos, encaja con lectores interesados en biografías, historia y en el estudio de esta figura. Quien busque ficción o un volumen breve encontrará un planteamiento distinto en este libro de 256 páginas.",
+      "texto": "Antonio Despuig y Dameto (1745-1813) es el cardenal estudiado por Alberto Juan Felani Pintos desde el patronazgo y la clientela. Quien busque ese periodo y esas redes de poder tiene aquí el objeto concreto, no una biografía general sin eje.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Tall Editorial ofrece este título en tapa blanda y en castellano. Con 256 páginas, el formato blando reduce el peso para manejarlo con comodidad en sesiones largas de estudio o lectura de mesa.",
+      "texto": "El Tall Editorial edita en tapa blanda estas 256 páginas. El título lleva el número 30 y no hay otro formato disponible.",
       "evidencias": [
         "editorial",
         "formatos_disponibles",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mitra y loriga: El obispo de Barcelona Berenguer de Palou II (c. 1197-1241): 4 (Tempus) también estudia a un eclesiástico con poder, pero en 1197-1241 y como obispo de Barcelona. El Cardenal Antonio Despuig y Dameto (1745-1813): Patronazgo y Clientela: 30 se traslada a 1745-1813 y al patronazgo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418865732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4d9df26ce8b0ad90",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

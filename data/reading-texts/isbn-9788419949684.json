@@ -4,24 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica y fantasía que siguen series europeas y quieren continuar Pendragon 3: El rey garra (Comics europeos) de Benoît Dellac, Jérôme Le Gris y Paolo Martinello. No encaja con quien busca novela sin imágenes o un ensayo, porque es un álbum de 56 páginas en tapa dura.",
+      "texto": "Pendragon 3: El rey garra (Comics europeos) es el tercer volumen según su título, firmado por Benoît Dellac, Jérôme Le Gris y Paolo Martinello. Conviene situarlo tras los anteriores de Pendragon antes de empezar por este.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 56 páginas de Pendragon 3: El rey garra (Comics europeos) protegen las planchas a color y aguantan relecturas y colección. Es el único formato disponible en Tengu Ediciones, pensado para conservar en estantería y regalar.",
+      "texto": "Tengu Ediciones publica Pendragon 3: El rey garra (Comics europeos) en tapa dura, con 56 páginas en castellano. Benoît Dellac, Jérôme Le Gris y Paolo Martinello firman este tercer volumen, fechado el 2026-11-02. La única presentación recogida es la tapa dura.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Issunboshi (Comics americanos), de Ryan Lang, se presenta en su título como cómic americano. Pendragon 3: El rey garra (Comics europeos) se presenta como cómic europeo y además como volumen 3 de Pendragon. La comparación marca origen editorial distinto y una posición seriada que Issunboshi (Comics americanos) no anuncia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419949677"
       ]
     }
   ],

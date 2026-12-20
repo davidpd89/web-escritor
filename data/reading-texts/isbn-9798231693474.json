@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cómo obtuve mi habilidad para ver el destino, lobito encaja con quien busca fantasía y aventuras en forma de relatos, con 324 páginas para leer por piezas. No encaja con quien prefiera realismo contemporáneo, una novela única muy breve o una lectura infantil.",
+      "texto": "Ver el destino es la habilidad que anuncia Cómo obtuve mi habilidad para ver el destino, lobito desde el título. La editorial lo incluye en aventuras, fantasía y relatos, con 324 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace más llevadero un volumen de relatos de 324 páginas si se lee a ratos o se transporta entre sesiones. Aun así, por extensión no es un libro de bolsillo ligero, y conviene apoyarlo bien para no castigar el lomo.",
+      "texto": "324 páginas en tapa blanda forman el volumen de Editorial Trascendental fechado el 2025-04-29. Cómo obtuve mi habilidad para ver el destino, lobito se ofrece en castellano y queda clasificado en aventuras, fantasía y relatos.",
       "evidencias": [
-        "categorias",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos desde el Reino Peligroso (NE en rústica) (Biblioteca J. R. R. Tolkien) comparte el terreno del cuento fantástico sugerido por su título. Cómo obtuve mi habilidad para ver el destino, lobito se diferencia por poner en primer plano esa habilidad para ver el destino.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445019467"
       ]
     }
   ],

@@ -1,26 +1,44 @@
 {
   "id": "isbn-9791399308921",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la comunicación, la discapacidad y la inclusión social. Su perspectiva regional y analítica responde a intereses distintos de los de quien busca aprender técnicas de redacción periodística.",
+      "texto": "Javier Mendoza Moreno examina cómo los medios extremeños representan a las personas con discapacidad y si les abren espacio propio. Su análisis también busca fomentar actitudes de tolerancia y respeto hacia ese colectivo.",
       "evidencias": [
+        "autores",
         "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 184 páginas. Su extensión permite organizar la lectura en varias sesiones y utilizar el ejemplar físico para subrayar argumentos o incorporar anotaciones personales.",
+      "texto": "Ápeiron Ediciones publica Periodismo y discapacidad en Extremadura: la lucha por la inclusión únicamente en tapa blanda, con ISBN 9791399308921. Esa edición en castellano, fechada el 2026-11-10, reúne 184 páginas. No hay tapa dura, Kindle ni audiolibro entre los formatos disponibles para elegir.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
+        "isbn13",
+        "idioma",
+        "fecha_publicacion",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Gestión de la PRL en Pymes y MicroPymes-SEAD097PO (v2), centrado por su título en prevención laboral en empresas pequeñas, este libro examina la representación periodística de la discapacidad en Extremadura. Ambos tratan la inclusión desde ámbitos distintos: gestión empresarial en un caso y medios de comunicación en el otro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388586835"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e34f5673f08862ab",
-  "origen": "chatgpt-web"
+  "fuente_hash": "048488f07a6be394",
+  "origen": "meta-web"
 }

@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de narrativa contemporánea que aceptan una novela de 288 páginas de Alfonso Mateo-Sagasta. Circo de gallos: 227 se sitúa también como novela juvenil, no como lectura infantil. Quien busque un libro breve para primeros lectores encontrará aquí una extensión mayor.",
+      "texto": "Circo de gallos: 227, de Alfonso Mateo-Sagasta, pertenece al ámbito de la novela histórica. El título introduce la imagen de un circo de gallos como referencia de la obra y la identifica con el número 227. Su clasificación como ficción histórica orienta la lectura hacia una narración vinculada a ese género.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores",
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Reino de Cordelia lo publica en tapa blanda, con 288 páginas en castellano. Es un formato manejable para leer en papel a diario, llevar en la mochila y avanzar por capítulos. La cubierta flexible reduce peso frente a una rígida en un volumen de este grosor.",
+      "texto": "Circo de gallos: 227 reúne 288 páginas en tapa blanda. La edición de Reino de Cordelia S.l. está publicada en castellano y lleva el ISBN 9791387599522. El volumen de Alfonso Mateo-Sagasta corresponde al título identificado con el número 227.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "edicion",
+        "idioma",
+        "isbn13",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación por autoría es El olor de las especias (Tezontle), de Alfonso Mateo-Sagasta, útil para quien ya conoce su escritura. Se diferencia porque Circo de gallos: 227 se sitúa en narrativa juvenil y contemporánea. Quien elija entre ambos debe decidir si busca lectura juvenil o la otra propuesta del mismo autor.",
+      "texto": "El olor de las especias (Tezontle), de Alfonso Mateo-Sagasta, comparte con Circo de gallos: 227 la autoría y una referencia temática expresada mediante imágenes concretas. El primero utiliza las especias como elemento central del título, mientras que el segundo introduce un circo de gallos y figura clasificado como novela histórica. La comparación permite distinguir ambas obras por sus respectivos motivos anunciados.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
+        "autores",
         "categorias"
       ],
       "enlaces": [
@@ -38,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a8f97107d5a1fbe",
-  "origen": "meta-web"
+  "fuente_hash": "bde30fe47b525cd0",
+  "origen": "copilot-web"
 }

@@ -1,27 +1,52 @@
 {
   "id": "isbn-9791388248009",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan actividades, ejercicios y recursos para avanzar en el proceso terapéutico sobre el trauma. No encaja con quien busque una novela o una lectura de divulgación general sin trabajo práctico.",
+      "texto": "Quienes trabajan o avanzan en un proceso terapéutico ligado al trauma tienen aquí un repertorio de 101 estrategias. Linda A. Curran orienta el volumen hacia el acompañamiento clínico y el trabajo práctico con ejercicios.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Reúne actividades, ejercicios y recursos concebidos para apoyar el avance terapéutico en materia de trauma. Su estructura funciona como manual de consulta y aplicación dentro de la psicología.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para trabajar con sus 256 páginas, subrayar ejercicios y consultarlo durante el proceso terapéutico. Su extensión lo hace adecuado para tenerlo a mano en casa o en consulta.",
+      "texto": "Rigden Edit edita Trauma: 101 estrategias para sanar: Actividades, ejercicios y recursos para avanzar en el proceso terapéutico. en tapa blanda con 256 páginas. Es el único formato registrado en el catálogo, publicado el 25 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Conversaciones con Giovanni Liotti sobre trauma y disociación: Volumen 2. El diálogo terapéutico y el trabajo relacionado con la alianza, basado en el diálogo teórico y clínico, este título prioriza consignas y ejercicios numerados. También se distingue de Trabajo terapeutico con niños con trauma complejo (Biblioteca de psicologia): 296 por no acotar su propuesta a la población infantil.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399267242",
+        "isbn-9788433039798",
+        "isbn-9791399267235"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7b22d5c23ad23dd",
-  "origen": "meta-web"
+  "fuente_hash": "aac2e0397e4119c9",
+  "origen": "gemini-web"
 }

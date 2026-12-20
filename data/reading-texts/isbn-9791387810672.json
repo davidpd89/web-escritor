@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rosas muertas se dirige a lectores que buscan una historia de misterio y prefieren dedicar varias sesiones a una misma obra. Sus 416 páginas la sitúan lejos de las preferencias de quienes buscan relatos cortos o lecturas centradas exclusivamente en el romance.",
+      "texto": "Malenka Ramos firma Rosas muertas, incluido en misterio y thriller por Contraluz. Las 416 páginas sitúan la lectura en una novela larga de ese registro, publicada el 28 de mayo de 2026 en castellano.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 416 páginas protegidas por cubiertas rígidas, un formato adecuado para conservar el ejemplar físico o regalarlo. Kindle permite distribuir la lectura en distintos momentos del día sin transportar el volumen y ajustar la presentación del texto en pantalla.",
+      "texto": "Contraluz ofrece tapa dura y Kindle para Rosas muertas. La edición impresa citada suma 416 páginas.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El caso de las japonesas muertas (Best Seller), de Antonio Mercero, también anuncia muertes desde el título, como Rosas muertas. Aquí firma Malenka Ramos y el título no se presenta como caso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466357401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c83cdefad0cf46a4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un visitante sideral frente a la humanidad sitúa la historia en la ciencia ficción, en 186 páginas. Quien busque romance o un relato realista sin ese punto de partida extraterrestre puede dejarlo para otro momento.",
+      "texto": "El visitante sideral, de Dr. Roberto César Hernández Elizondo, pone a la humanidad frente a un visitante llegado de fuera. Editorial Musa lo clasifica como ciencia ficción.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "186 páginas de El visitante sideral: Descubriendo a la humanidad en tapa blanda de Editorial Musa se transportan sin el peso de un volumen largo. Resulta práctico para leer ciencia ficción en sesiones de trayecto y guardarlo luego en una estantería pequeña; la lectura en pantalla queda fuera de las opciones de esta edición.",
+      "texto": "186 páginas en tapa blanda tiene El visitante sideral: Descubriendo a la humanidad. Editorial Musa lo publica en castellano.",
       "evidencias": [
         "numero_paginas",
-        "titulo",
         "formatos_disponibles",
+        "titulo",
         "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cuarto triángulo: El despertar de la humanidad está en juego, de Uri Juliag, también pone a la humanidad en el subtítulo, pero en clave de despertar en juego. El visitante sideral: Descubriendo a la humanidad, de Dr. Roberto César Hernández Elizondo, lo plantea como descubrimiento por un visitante.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399314342"
       ]
     }
   ],

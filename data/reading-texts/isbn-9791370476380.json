@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos atraídos por un título como La herramienta que forjó un imperio y por una lectura extensa de Carlos Fernández de Cañete Echegoyen. No encaja con quien busca un libro corto, porque tiene 446 páginas.",
+      "texto": "Carlos Fernández de Cañete Echegoyen titula su obra La herramienta que forjó un imperio, con un objeto como motor del imperio anunciado. Quien sigue relatos de formación de imperios encuentra aquí ese planteamiento en una extensión de novela larga.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La herramienta que forjó un imperio, de Carlos Fernández de Cañete Echegoyen, solo consta en tapa blanda en la edición de Editorial Dykinson. Son 446 páginas, así que es una lectura para avanzar por sesiones en casa más que para llevarla a diario en un bolso pequeño. La tapa blanda aligera ese volumen frente a una encuadernación rígida y facilita abrirlo, marcar el punto de lectura y retomarlo sin que pese tanto en las manos.",
+      "texto": "446 páginas en tapa blanda de Editorial Dykinson, S.l. componen esta edición en castellano. No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pintor de la derrota, de Álvaro Armiñán Santonja, pone a un pintor y una derrota en el título, frente a la herramienta y el imperio de Carlos Fernández de Cañete Echegoyen. Cruzando fronteras, de Ricardo Valenzuela, anuncia un desplazamiento sin imperio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370633936",
+        "isbn-9788412931235"
       ]
     }
   ],

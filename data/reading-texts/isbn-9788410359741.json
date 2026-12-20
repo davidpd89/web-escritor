@@ -1,21 +1,25 @@
 {
   "id": "isbn-9788410359741",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una guía de Virgo dentro del zodiaco, escrita por Astrid Carvel. Quien prefiera ficción o necesite otro signo encontrará un libro muy centrado, de 128 páginas, en Virgo.",
+      "texto": "Virgo delimita esta entrega de Astrid Carvel en FUERA DE ESCENA, editada por Newton Compton Editores. La guía emplea 128 páginas en Virgo, sin repartirlas entre varios signos. Quien busque Virgo en castellano tiene aquí un tomo monográfico de 2025.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Newton Compton Editores suma 128 páginas sobre Virgo en un volumen ligero para leer, marcar y volver a consultar. En Kindle, la guía de Virgo queda en el móvil o en el lector para abrirla cuando haga falta sin llevar el ejemplar. Para regalar a una persona de Virgo encaja mejor el papel; para consultar en movimiento, la pantalla.",
+      "texto": "Virgo llega en tapa blanda de Newton Compton Editores, con una extensión de 128 páginas. Kindle es la segunda opción para Guía astrológica de Virgo: Todos los secretos de tu signo del zodiaco (FUERA DE ESCENA). Astrid Carvel no suma audiolibro a esos dos formatos.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
         "formatos_disponibles"
@@ -23,19 +27,19 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede ponerse junto a Guía astrológica de Cáncer: Todos los secretos de tu signo del zodiaco (FUERA DE ESCENA), también de Astrid Carvel. Se parecen en autora y enfoque; se diferencian por tratar Virgo frente a Cáncer.",
+      "texto": "Guía astrológica de Capricornio: Todos los secretos de tu signo del zodiaco (FUERA DE ESCENA) comparte autora y planteamiento monográfico por signo. Capricornio centra aquel volumen y Virgo centra este.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419620866"
+        "isbn-9788410359673"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "18808c1c9f4821e3",
+  "fuente_hash": "a5679ac1a612d174",
   "origen": "meta-web"
 }

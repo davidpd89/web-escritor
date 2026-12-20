@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en cómic y novela gráfica una entrada breve a la ecología; El pequeño libro de la ecologia de Hervé Bourhis condensa el tema en 152 páginas de lectura visual. No encaja con quien espere un ensayo largo de historia o un manual técnico.",
+      "texto": "Hervé Bourhis trata la ecologia en El pequeño libro de la ecologia dentro del cómic y la novela gráfica. Norma Editorial lo presenta como un libro breve sobre ese tema, con 152 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura; las 152 páginas en tapa dura de Norma Editorial sostienen bien la relectura y el préstamo. Ese formato conserva la página de cómic a tamaño completo y resiste el uso frecuente.",
+      "texto": "152 páginas encuadernadas en tapa dura forman la edición de Norma Editorial de El pequeño libro de la ecologia, de Hervé Bourhis. Es una edición en castellano fechada el 2022-02-18, identificada con el ISBN 9788467949193. No constan tapa blanda, Kindle ni audiolibro como alternativas a ese volumen en tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
+        "formatos_disponibles",
         "editorial",
-        "titulo"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El britbook, de Hervé Bourhis, recorre seis décadas de música y cultura popular británica, mientras El pequeño libro de la ecologia se concentra en la ecologia. Sapiens. Una historia gráfica 1 - El nacimiento de la humanidad también usa la historia gráfica, pero su asunto es el nacimiento de la humanidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467986358",
+        "isbn-9788418006814"
       ]
     }
   ],

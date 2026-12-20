@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan misterio y aventuras en una novela de 192 páginas de Alberto Rey. Queda fuera de quien busca narrativa contemporánea adulta sin componente juvenil o una lectura infantil breve.",
+      "texto": "Andrew Anderson y Abby Rawson regresan a Steamfield cuando George Jameson, el vampiro de Steamfield, queda en libertad. Quien sigue investigaciones con pistas y venganza encuentra además imprentas, fábricas y dirigibles en la ciudad.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Steamfield mezcla crimen anterior, carta y dibujos hallados en el manicomio de Bethlem, y una conspiración mayor que la venganza. Andrew y Abby también cargan heridas compartidas y sentimientos no confesados mientras protegen a antiguos compañeros del periódico.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa blanda, suficiente para llevar sus 192 páginas en la mochila y leerlo de forma continuada. No hay tapa dura, Kindle ni audiolibro si se prefiere regalarlo en edición rígida, leer en el móvil o escucharlo.",
+      "texto": "Andrew Anderson y Abby Rawson regresan a Steamfield en las 192 páginas que Grupo Editorial Arcanas edita en tapa blanda. Alberto Rey firma Las Crónicas de Steamfield en castellano, sin versión en Kindle ni audiolibro.",
       "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El gabinete del Dr. Leng (Inspector Pendergast 21) (Best Seller | Ficción) enfrenta a Aloysius Pendergast y Constance Green a un asesino en serie. Aquí la amenaza es George Jameson ya conocido por Andrew y Abby, y Steamfield con sus dirigibles marca la ambientación.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466389006"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "218d6ad945d7ae12",
+  "fuente_hash": "44f5a06da3e555f7",
   "origen": "meta-web"
 }

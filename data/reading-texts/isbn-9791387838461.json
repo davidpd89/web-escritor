@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores atraídos por la poesía en castellano de Paz Martín-Pozuelo y por piezas breves de tono recogido. Quien busque una trama extensa o divulgación técnica no encontrará aquí ese formato. Con 108 páginas, encaja en momentos de lectura pausada.",
+      "texto": "Canto de silencio (Poesía), de Paz Martín-Pozuelo, pertenece a la poesía y relaciona dos conceptos contrapuestos: el canto y el silencio. Se orienta a lectores adultos interesados en una propuesta poética cuyo título sitúa esa oposición en el centro de la obra.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda acompaña bien la lectura reposada de sus 108 páginas y cabe sin esfuerzo en un bolso. Es una opción manejable para releer poemas sueltos en casa o en tránsito. No está disponible en tapa dura, Kindle ni audiolibro.",
+      "texto": "Canto de silencio (Poesía) reúne 108 páginas en tapa blanda. Editorial Loto Azul publicó este volumen de Paz Martín-Pozuelo en castellano el 26 de febrero de 2026, con una extensión delimitada para esta publicación poética.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Catorce lunas: 246 (Narrativa) comparte con Canto de silencio (Poesía) la autoría de Paz Martín-Pozuelo y el uso de imágenes evocadoras en sus títulos. El primero se identifica expresamente como narrativa y utiliza las lunas como referencia, mientras que el segundo pertenece a la poesía y construye su título mediante la oposición entre canto y silencio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388263545"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ee6e2af5dc6d99d2",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

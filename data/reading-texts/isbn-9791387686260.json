@@ -4,27 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores en edad infantil y familias que buscan un libro breve de Lucie Albon encajan con esta obra de 24 páginas. Quienes esperen tramas extensas o textos complejos para adultos no encontrarán aquí ese desarrollo.",
+      "texto": "Magimagen, de Lucie Albon, pertenece al ámbito infantil y se presenta como libro de cartón. Su extensión breve lo sitúa entre las primeras lecturas manipulables, con Editorial Kókinos como sello.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "editorial",
+        "edicion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El formato de tapa dura de Editorial Kókinos, presentado como libro de cartón de 24 páginas, resiste mejor el manejo frecuente y encaja como regalo infantil. No ofrece alternativa en ebook ni audiolibro en el catálogo actual.",
+      "texto": "Magimagen llega en castellano como libro de cartón de Editorial Kókinos, con 24 páginas y tapa dura. Lucie Albon firma esta edición fechada el 18 de marzo de 2026. Esos 24 folios de cartón definen el objeto completo, sin una versión en tapa blanda entre los formatos disponibles.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "edicion",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "52aa60b05e3ac749",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

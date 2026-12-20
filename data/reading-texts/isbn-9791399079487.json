@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía contemporánea en formato breve y quiere un libro de 84 páginas para leer en ratos sueltos. No encaja con quien busca novela o ensayo extenso, porque Los huecos habitados: La poesía desnuda: 3 (Esencias) se incluye en poesía.",
+      "texto": "José Luis González Sánchez firma en Los huecos habitados: La poesía desnuda: 3 (Esencias) un poemario breve de 84 páginas pensado para lectores de poesía contemporánea en castellano. El título lo identifica como el n.º 3 dentro de la serie Esencias.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 84 páginas que caben en bolsillo y se prestan a la relectura de poemas sueltos. Ese formato ligero permite llevarlo encima y abrirlo por cualquier página sin el peso de una edición mayor.",
+      "texto": "Colibrí Ediciones edita Los huecos habitados: La poesía desnuda: 3 (Esencias) en tapa blanda, con 84 páginas en castellano y fecha de 2026-10-29. No cuenta con alternativa digital ni encuadernación rígida en esta ficha.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde duermen los inviernos, de Soledad González Vaquero se sitúa en el mismo terreno poético, pero el título lo identifica como el n.º 3 de una serie frente a una entrega independiente. Entre enrietos anda el verso, de José Luis España Sánchez, Alexis Díaz Pimienta, reúne dos firmas y un enfoque más dialogado que la propuesta individual de José Luis González Sánchez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412957259",
+        "isbn-9791399246926"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "03962f2b0145d4f8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

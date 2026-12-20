@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788498756258",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La gestión de la experiencia del cliente a gran escala es el eje de Empatía en acción: Cómo ofrecer excelentes experiencias al cliente a gran escala. Tony Bates y Natalie Petouhoff firman un libro orientado a lectores adultos interesados en la relación entre empatía y actividad empresarial; no responde a quien busca una novela o una introducción general a la economía.",
+      "texto": "Mejorar la experiencia del cliente mediante la empatía, incluso a gran escala, es el objetivo de Empatía en acción: Cómo ofrecer excelentes experiencias al cliente a gran escala. Tony Bates y Natalie Petouhoff abordan una cuestión de gestión empresarial centrada en la relación entre las organizaciones y sus clientes.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 400 páginas están disponibles en tapa blanda y Kindle. La primera permite consultar el volumen físico y mantenerlo en una biblioteca de trabajo; Kindle facilita llevar el contenido en un lector electrónico o en el móvil. Ambas opciones corresponden al libro de Tony Bates y Natalie Petouhoff.",
+      "texto": "Empatía en acción: Cómo ofrecer excelentes experiencias al cliente a gran escala se ofrece en tapa blanda y Kindle. Gestión 2000 publica la edición impresa en castellano, con 400 páginas; Kindle constituye la alternativa digital del libro de Tony Bates y Natalie Petouhoff.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tecnologías para la comercialización y la gestión del cliente en la era post covid-IFCT85, de Miren Iciar Madera Larrechea, comparte con Empatía en acción: Cómo ofrecer excelentes experiencias al cliente a gran escala el interés por mejorar la relación empresarial con los clientes. La primera obra se centra en las tecnologías comerciales y de gestión; Tony Bates y Natalie Petouhoff sitúan la empatía en el centro de la experiencia del cliente a gran escala.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388586200"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab2fe414c6a323e8",
+  "fuente_hash": "64fc6fe2fd8053c7",
   "origen": "copilot-web"
 }

@@ -4,32 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en los misterios esotéricos, las organizaciones secretas y las intrigas relacionadas con manuscritos antiguos. Su combinación de leyendas religiosas y ficción conspirativa lo distancia de las lecturas que buscan una reconstrucción exclusivamente documental del pasado.",
+      "texto": "Quienes busquen intrigas ocultas y manuscritos antiguos hallarán en El testamento del rey salomón: 34 (Hespérides) una trama que cruza épocas y geografías. Guillermo Mas Arellano sigue el rastro del Lemegeton vinculado al monte Moriah en Jerusalén.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela combina intriga histórica y misterio esotérico mediante la búsqueda de un manuscrito a través de diferentes épocas. El conflicto gira alrededor del interés que despierta ese documento entre organizaciones religiosas, servicios de inteligencia y grupos terroristas.",
+      "texto": "El cruce entre historia secreta y thriller de facciones define esta novela de 360 páginas. Órdenes como los caballeros templarios o la Orden de Santiago y agencias como el MI6 o la CIA persiguen el manuscrito antes de que caiga en los Agentes del Caos.",
       "evidencias": [
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 360 páginas y ofrece un soporte físico para una lectura repartida en varias sesiones. Permite señalar referencias a organizaciones, lugares y tradiciones esotéricas para recuperarlas conforme avanza la intriga.",
+      "texto": "Editorial Eas publica este volumen únicamente en tapa blanda, con 360 páginas en castellano y fecha de 2026-11-09. No incluye alternativas en Kindle ni en audiolibro dentro de las opciones disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El cuerpo equivocado (Novela de intriga), de Jorge Ortega, anclada en una investigación policial en la España de los años sesenta, El testamento del rey salomón: 34 (Hespérides) amplía el tablero hacia el esoterismo y las sociedades secretas. Con El jardín de las brujas (Grandes novelas), de Clara Tahoces, comparte el peso de lo oculto, aunque aquí el motor es un manuscrito vinculado al rey Salomón.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466687232",
+        "isbn-9788425377105"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "69e959e3304eb0dd",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

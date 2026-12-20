@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan misterio de Esther Alarcón en formato breve, con Cuatro Caminos de 180 páginas incluido por la editorial en misterio. No encaja con quien quiere novela extensa de otro género o cómic, porque aquí el foco es intriga en tapa blanda.",
+      "texto": "Esther Alarcón firma Cuatro Caminos, clasificado en Misterio y thriller y publicado por Editorial Veintinueve el 2026-12-10. Sus 180 páginas plantean una novela de misterio de extensión contenida, con esos cuatro caminos como única pista del título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuatro Caminos circula en Tapa blanda, con 180 páginas que se leen en pocas sentadas. Ese formato de Editorial Veintinueve facilita llevarlo en bolso y guardarlo sin ocupar mucho.",
+      "texto": "Editorial Veintinueve edita Cuatro Caminos, de Esther Alarcón, en tapa blanda de 180 páginas, fechada el 2026-12-10. El único formato disponible es el impreso en castellano, sin opción en Kindle o audiolibro.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuatro Cristales Rotos: Los secretos pesan más que la nieve comparte el arranque con Cuatro y añade secretos y nieve en el subtítulo. Cuatro Caminos, de Esther Alarcón, deja el enigma en esos caminos, mientras Cuatro muñecas rusas lo desplaza a unas muñecas rusas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789564238357",
+        "isbn-9788410046887"
       ]
     }
   ],

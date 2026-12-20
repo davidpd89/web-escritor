@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y aventuras que buscan una novela de 360 páginas identificada en el título como el n.º 1. No encaja con quien prefiera una lectura breve o ajena a esos géneros.",
+      "texto": "Shiva y su tridente encabezan la novela juvenil de Marta Elías, cuyo título lo identifica como el n.º 1. Sus 360 páginas lo colocan al inicio de una secuencia de fantasía y aventuras.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El tridente de Shiva: 1, de Marta Elías, se ofrece en tapa blanda en la edición de Los Libros del Salvaje. Con 360 páginas, la cubierta flexible facilita llevarlo en la mochila y leerlo en sesiones fuera de casa. Para regalarlo o releerlo con frecuencia, conviene asumir que no tiene la protección de una tapa dura.",
+      "texto": "Los Libros del Salvaje edita El tridente de Shiva: 1, de Marta Elías, en tapa blanda con 360 páginas. Es el único formato disponible para esta edición en castellano. Su publicación data del 17 de febrero de 2025.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La espada invencible: 2, de Marta Elías, continúa la numeración que aquí empieza con el n.º 1. El tridente de Shiva: 1 abre esa secuencia, mientras el título afín se presenta como segundo volumen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412943542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c47f3ccb7b0da46",
+  "fuente_hash": "5773c27bc3878f16",
   "origen": "meta-web"
 }

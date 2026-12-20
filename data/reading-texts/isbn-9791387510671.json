@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791387510671",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia psicología y comunicación humana desde 296 páginas; no encaja con quien busca ficción narrativa. Ficciones de la realidad. Realidades de la ficción. Estrategias de la comunicación humana se encuadra en psicología.",
+      "texto": "Marcelo R. Ceberio plantea Ficciones de la realidad. Realidades de la ficción. Estrategias de la comunicación humana como una lectura centrada en la comunicación y la formación psicológica. Reúne 296 páginas publicadas el 2026-10-19 bajo el sello Psicología.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "fecha_publicacion",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo figura en Tapa blanda y Kindle, con 296 páginas. La primera sirve para subrayar, la segunda para llevar la obra en el móvil y buscar términos. Cada formato mantiene el contenido de 296 páginas en castellano.",
+      "texto": "Dos opciones figuran para esta obra: Tapa blanda y Kindle. La edición impresa de 296 páginas corresponde al sello Psicología, mientras que la versión digital ofrece alternativa electrónica.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo que no se dice también duele: menores y autolesiones Reflexiones desde la comunicación (Ciencias de la comunicación) comparte enfoque comunicativo con Ficciones de la realidad. Realidades de la ficción. Estrategias de la comunicación humana. A diferencia de Principios y estrategias DBT para el tratamiento multidisciplinar de los trastornos de la alimentación.: 300 (Biblioteca de Psicología), no se vincula a un protocolo clínico concreto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370383343",
+        "isbn-9788433039958"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88e6b13ac82e5885",
-  "origen": "meta-web"
+  "fuente_hash": "e00cf4f7278abf54",
+  "origen": "gemini-web"
 }

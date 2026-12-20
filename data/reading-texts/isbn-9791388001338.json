@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectoras adultas que quieren meditaciones y reflexiones diarias para recuperar equilibrio en momentos ocupados, como propone Sarah Ban Breathnach. No encaja con quien busque una novela o un ensayo continuo, porque su uso es el de una guía para consultar día a día.",
+      "texto": "Trescientas sesenta y cinco propuestas de lectura articulan El encanto de la vida sencilla: 365 días para una vida feliz y en armonía, firmado por Sarah Ban Breathnach. Su origen en 1995 mantuvo el título más de dos años en la clasificación del New York Times y popularizó nociones como el Diario de gratitud o Ser auténtico.",
       "evidencias": [
+        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite dejarlo a mano y abrirlo cada mañana, aunque sus 896 páginas lo hacen voluminoso para llevar a diario. En Kindle se consulta en el móvil en cualquier sitio y el audiolibro permite escuchar la reflexión sin leerla.",
+      "texto": "Ocho cientas noventa y seis páginas en formato de bolsillo reúne El encanto de la vida sencilla: 365 días para una vida feliz y en armonía en Books4pocket. Quienes prefieran no depender del ejemplar en papel disponen además de ediciones en Kindle y audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo recuperar la alegría: Reflexiones neurobiológicas y espirituales, de Alfred Sonnenfeld, comparte con El encanto de la vida sencilla: 365 días para una vida feliz y en armonía el cruce entre reflexión interior y bienestar. Afirmaciones Diarias para la Transformación Espiritual para Diabéticos, de Janice M Mann, emplea entradas diarias centradas en una condición médica concreta.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467082814",
+        "isbn-9798182753531"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9bcae404cae423c0",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

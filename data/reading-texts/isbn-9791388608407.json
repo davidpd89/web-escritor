@@ -1,27 +1,46 @@
 {
   "id": "isbn-9791388608407",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con docentes de música en Educación Secundaria que quieren probar el aula invertida con un estudio aplicado en clase. Quien busque un libro de música para aprender un instrumento o una teoría general de la enseñanza no encontrará aquí ese contenido.",
+      "texto": "Eva Sifre Flores aplica Flipped Classroom al aula de música. El estudio se delimita a Educación Secundaria, como indica el subtítulo. Palmito Books lo publica en 120 páginas en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, fácil de llevar al centro y de consultar entre clases por sus 120 páginas. Su brevedad lo hace manejable como material de trabajo para preparar sesiones, no como un tratado extenso para estudiar durante meses.",
+      "texto": "Palmito Books, S.l. registra tapa blanda como único formato. Flipped Classroom en el aula de música suma 120 páginas en castellano. La referencia lleva ISBN 9791388608407 y fecha 2026-11-23.",
       "evidencias": [
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Digitalización en educación secundaria, de Aurelio Teruel Alamán y Víctor Borrego Fita, comparte educación secundaria pero no el aula de música. Educación Física en Secundaria: planificación curricular y propuestas para el aula, de Gabriel González Rojo, cambia música por Educación Física y planificación curricular.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388535222",
+        "isbn-9791388535642"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "527971a6e3b1f95f",
+  "fuente_hash": "5b564655a9138f99",
   "origen": "meta-web"
 }

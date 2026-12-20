@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica con misterio y narrativa contemporánea. No encaja igual con quien busque una lectura corta, porque Luna roja (Best Seller | Ficción), de Nieves Herrero, tiene 536 páginas.",
+      "texto": "Nieves Herrero combina historia, misterio y narrativa contemporánea en Luna roja (Best Seller | Ficción), según la clasificación de Penguin Bolsillo. Sus 536 páginas la sitúan como novela larga para quien busca ese cruce, no como lectura breve de misterio.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Penguin Bolsillo concentra 536 páginas en un libro de bolsillo. En Kindle se evita ese grosor y el texto se lleva entero en el móvil o en el lector.",
+      "texto": "Luna roja (Best Seller | Ficción), de Nieves Herrero, tiene dos vías en Penguin Bolsillo: libro de bolsillo en tapa blanda o Kindle. El impreso en castellano alcanza 536 páginas, una extensión que en bolsillo concentra la novela completa de historia y misterio. La fecha de publicación indicada es 2026-03-12.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Prometida / The Fiancée comparte autora, Nieves Herrero, con Luna roja (Best Seller | Ficción). La comparación dentro de su obra se separa de Una dama en juego (Best Seller | Ficción), de Carla Montero, que cambia de firma.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073879019",
+        "isbn-9788499089119"
       ]
     }
   ],

@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la Saga Hades y Perséfone de Scarlett St. Clair y busca fantasía con romance. No encaja con quien quiera empezar por este volumen, porque el título lo identifica como el n.º 4.",
+      "texto": "Saga Hades y Perséfone 4 identifica El juego del castigo (Saga Hades y Perséfone 4) (Lo más visto), de Scarlett St. Clair, como entrega numerada de la saga. Montena lo clasifica en misterio y romance, con 488 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en la edición de Montena. Sus 488 páginas piden una lectura por entregas, con el ejemplar en casa o en la mochila.",
+      "texto": "Montena registra El juego del castigo (Saga Hades y Perséfone 4) (Lo más visto), ISBN 9791387972158, únicamente en tapa blanda. Scarlett St. Clair suma 488 páginas en castellano en ese ejemplar, sin Kindle ni audiolibro entre los formatos disponibles. La fecha editorial consignada es 2026-04-30.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "edicion"
+        "titulo",
+        "isbn13",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La caricia de la oscuridad / A Touch of Darkness: 1 (HADES Y PERSÉFONE), de Scarlett St. Clair, lleva el 1 en el título frente al 4 de El juego del castigo (Saga Hades y Perséfone 4) (Lo más visto). Ambas pertenecen a Hades y Perséfone, pero ocupan lugares distintos de la saga.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073869317"
       ]
     }
   ],

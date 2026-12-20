@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para el público infantil que busca lecturas de extensión reducida. Sus 52 páginas permiten repartir la lectura en sesiones cortas y responden a un interés diferente del de quienes buscan novelas juveniles extensas.",
+      "texto": "Sobrina Purpurina da nombre al personaje del título de Natalia Peris Ombuena, identificado como 1. Ya lo sabía yo abre ese título infantil de Spark Ediciones. Sus 52 páginas marcan una lectura breve.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Spark Ediciones se presenta en tapa blanda y tiene 52 páginas. Su extensión reducida y encuadernación flexible facilitan el manejo del ejemplar durante la lectura infantil, tanto individual como acompañada.",
+      "texto": "Spark Ediciones publica en tapa blanda y en castellano Ya lo sabía yo: Sobrina Purpurina: 1. Son 52 páginas de Natalia Peris Ombuena, con fecha editorial del 10 de diciembre de 2026. El número 1 acompaña a Sobrina Purpurina en el título.",
       "evidencias": [
         "editorial",
         "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Iris y Luna: cuidadoras de cachorritos mágicos 1 - ¡Un cole lleno de magia!: ¡Un libro con purpurina en la cubierta! (Primeras lecturas) comparte la purpurina y la numeración inicial. Ya lo sabía yo: Sobrina Purpurina: 1 se distingue por centrar el título en una sobrina y en la frase Ya lo sabía yo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410269194",
+        "isbn-9788410269149",
+        "isbn-9788410269712",
+        "isbn-9791387695057",
+        "isbn-9791387695453"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1543bf54bc8617d6",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

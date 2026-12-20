@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La última nota: El éxito que devora encaja con lectores que buscan misterio en 262 páginas y siguen a MJ Mondéjar. No encaja con quien evita las tramas centradas en el mundo del éxito y la presión mediática.",
+      "texto": "El éxito y su posible dimensión destructiva constituyen el conflicto anunciado por La última nota: El éxito que devora, de MJ Mondéjar. La obra pertenece al misterio y al thriller, y su título relaciona una última nota con las consecuencias del éxito, estableciendo un punto de partida para una lectura centrada en la intriga.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La última nota: El éxito que devora está en tapa blanda y en Kindle. La tapa blanda de Editorial Letra Minúscula, con 262 páginas, queda bien para lectura seguida y para anotar. El Kindle permite llevar esas 262 páginas en el móvil y continuar en cualquier sitio sin peso.",
+      "texto": "La última nota: El éxito que devora se ofrece en tapa blanda y Kindle. Editorial Letra Minúscula publica la edición impresa de MJ Mondéjar con 262 páginas en castellano. Ambas opciones permiten elegir entre el volumen encuadernado y la versión electrónica de esta obra de misterio.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La sonata sin nombre (Grandes novelas) y La última nota: El éxito que devora comparten referencias musicales en sus títulos. Beatriz O'Shea sitúa una sonata sin nombre como elemento identificador de su obra, mientras que MJ Mondéjar relaciona una última nota con el éxito y sus consecuencias. La segunda añade expresamente una dimensión de amenaza vinculada al éxito.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466685108"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "59c0873504aea1d7",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

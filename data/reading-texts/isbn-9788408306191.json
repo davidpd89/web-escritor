@@ -1,27 +1,49 @@
 {
   "id": "isbn-9788408306191",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien prepara una escapada y quiere rutas a pie, mapas y lugares señalados en Róterdam de Cerca 1: Todo lo imprescindible para una escapada: rutas a pie, mapas y los mejores lugares (Guías De cerca Lonely Planet). No encaja con quien busca una novela o una guía extensa de país, porque suma 160 páginas.",
+      "texto": "Una escapada a Róterdam con rutas a pie y mapas es el uso declarado en el título de Catherine Le Nevez. Forma parte de Guías De cerca Lonely Planet, centrada en una sola ciudad.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Róterdam se recorre mediante rutas a pie apoyadas en mapas y una selección de lugares destacados en el subtítulo. El enfoque De cerca reduce la ciudad a una escapada manejable en 160 páginas de Geoplaneta.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, un formato pensado para consultarlo durante la escapada y abrirlo por las rutas y los mapas. Sus 160 páginas lo mantienen ligero en la mochila frente a guías más voluminosas.",
+      "texto": "Geoplaneta lo edita en tapa blanda con 160 páginas. No figuran Kindle ni audiolibro entre los formatos disponibles de esta guía.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Oxford y los Cotswolds De cerca 1 comparte la fórmula de rutas a pie, mapas y lugares para una escapada, pero cambia Róterdam por Oxford y los Cotswolds. Países Bajos 2 amplía el marco a todo el país con rutas detalladas y consejos de expertos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408206590",
+        "isbn-9788408289630"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d4b91af85cd167e",
+  "fuente_hash": "476596cd80a13b95",
   "origen": "meta-web"
 }

@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Militares por la república encaja con lectores interesados en la relación entre el ámbito militar, el poder y la política. Su carácter ensayístico lo distingue de las novelas ambientadas en conflictos armados y de las lecturas centradas exclusivamente en cuestiones de técnica militar.",
+      "texto": "Militares por la república, de Amadeo Martínez Inglés, pone a militares partidarios de la república en el centro. Sus 250 páginas se mueven entre historia y debate político actual.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Militares por la república cuenta con una edición en tapa blanda de 250 páginas, adecuada para repartir la lectura en varias sesiones. El soporte impreso permite subrayar argumentos políticos y señalar pasajes que se quieran recuperar posteriormente.",
+      "texto": "Militares por la república, de Amadeo Martínez Inglés, se registra con el ISBN 9791388580468. Punto Rojo Libros S.l. lo publica el 2026-11-10 en castellano, entre Historia y Política y actualidad. El impreso en tapa blanda suma 250 páginas y carece de Kindle y audiolibro.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "isbn13",
+        "edicion",
+        "fecha_publicacion",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "AZAÑA Y ALCALÁ-ZAMORA, DOS HOMBRES Y UNA REPUBLICA: Anatomía de un desencuentro (Historia de las dinámicas sociales, culturales y políticas) comparte la república como marco. Militares por la república pone a los militares en el título, no a AZAÑA Y ALCALÁ-ZAMORA.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370203047"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "46ad65b35602a3e8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

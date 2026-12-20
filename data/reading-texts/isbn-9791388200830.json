@@ -1,49 +1,48 @@
 {
   "id": "isbn-9791388200830",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien reúne Obra musical eme moragues: Vol. Xxxviii + el jazz - VI de Eme Moragues y quiere el volumen del jazz - VI. Al tener 81 páginas y pertenecer a arte y diseño, no encaja con quien busca narrativa o un estudio extenso.",
+      "texto": "El jazz - VI ocupa el Vol. Xxxviii en la secuencia de Eme Moragues, clasificada en Arte y diseño. Quien colecciona esa subserie lo coloca entre la quinta y la séptima parte, en la edición de El Séptimo Cielo del 2026-10-01. El VI final es el dato que fija su orden interno.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda, con 81 páginas en castellano de El Séptimo Cielo. Obra musical eme moragues: Vol. Xxxviii + el jazz - VI de Eme Moragues queda como libro breve de consulta y se alinea en estantería con los demás volúmenes de Eme Moragues.",
+      "texto": "81 páginas en tapa blanda trae El Séptimo Cielo para esta sexta entrega. La edición en castellano es la única registrada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección con Obra musical eme moragues: Vol VIII + Franz Schubert y Obra musical eme moragues: Vol. II + Franz Joseph haydn, de Eme Moragues. Todos son volúmenes cortos de la misma autoría; este se centra en el jazz - VI, los otros en Schubert y Haydn.",
+      "texto": "Obra musical eme moragues: Vol. Xxxviii + el jazz - V comparte incluso el número de volumen en el título. La diferencia visible es el cierre: V en aquel y VI en este tomo de Eme Moragues.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791388200823",
         "isbn-9791388200526",
         "isbn-9791388200458",
         "isbn-9791388200465",
-        "isbn-9791388200472",
-        "isbn-9791388200489"
+        "isbn-9791388200472"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a866a0e982de28fd",
+  "fuente_hash": "e60c1c4a15772a07",
   "origen": "meta-web"
 }

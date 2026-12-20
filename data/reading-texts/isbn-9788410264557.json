@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fuegos artificiales (Jiraiya) encaja con seguidores de Jiraiya que busquen relatos breves en cómic y novela gráfica en castellano. El volumen de 232 páginas lo aleja de quien prefiera una novela extensa o un manual técnico. Tampoco responde a quien espere una edición en tapa dura o un audiolibro.",
+      "texto": "Fuegos artificiales (Jiraiya) reúne cómic y relatos de Jiraiya, es decir, historietas breves y no una única novela gráfica larga. Quien ya conoce a Jiraiya por Trío de ases (Jiraiya) encuentra aquí otro volumen del mismo autor.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 232 páginas y fecha de publicación del 12 de marzo de 2026, Fuegos artificiales (Jiraiya) se ofrece en tapa blanda por Ediciones la Cúpula. Al no figurar edición digital ni de audio, el peso y la flexibilidad de la cubierta blanda marcan la lectura en desplazamientos. Quien necesite subrayar con comodidad o conservar el ejemplar en estantería deberá contar con el desgaste propio de la rústica.",
+      "texto": "232 páginas en rústica reúnen los relatos en cómic de Fuegos artificiales (Jiraiya), editados por Ediciones la Cúpula en castellano el 12 de marzo de 2026. El ISBN 9788410264557 corresponde a esa presentación impresa. Kindle y audiolibro quedan fuera de los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "categorias",
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Trío de ases (Jiraiya), de Jiraiya, comparte autor con Fuegos artificiales (Jiraiya). Historias con aroma a cafe, de Tetsuya Toyoda, también se presenta como historias, pero de otro autor.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410264571",
+        "isbn-9791388178894"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d517748a6be6242c",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

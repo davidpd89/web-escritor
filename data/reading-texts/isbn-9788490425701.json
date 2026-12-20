@@ -1,28 +1,39 @@
 {
   "id": "isbn-9788490425701",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Su público comprende estudiantes y lectores interesados en los estudios teatrales y la presencia de la cultura grecolatina en las artes escénicas contemporáneas. Responde a un interés académico por el teatro, diferente del que lleva a buscar una obra dramática para leer o representar.",
+      "texto": "Francisco José Bravo de Laguna Romero estudia tres modelos de recepción y recreación de la tradición grecolatina en la escena actual. Interesa a quien sigue teatro contemporáneo y su diálogo con los clásicos grecolatinos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 284 páginas se presentan en tapa blanda, con una encuadernación flexible para el manejo durante el estudio. El volumen permite trabajar sobre los modelos de recepción teatral en soporte físico, con la posibilidad de marcar pasajes y añadir anotaciones de lectura.",
+      "texto": "Universidad de las Palmas de Gran Canaria lo edita en tapa blanda dentro de Colección de Divulgación Científica, con 284 páginas. Es el único formato disponible para este título numerado como 25.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El universo temático de los villancicos de la Catedral de Toledo: 22 (INVESTIGACIÓN Y PATRIMONIO MUSICAL) también examina una tradición cultural, aunque musical y toledana. CUARTERÍAS. En los márgenes del teatro: TRES modelos de recepción y recreación de la tradición grecolatina en la escena actual: 25 (Colección de Divulgación Científica) se ocupa en cambio de la escena teatral.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788490447789"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb8f1c003740b6de",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8681e5d4b2a2d078",
+  "origen": "meta-web"
 }

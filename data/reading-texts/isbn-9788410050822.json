@@ -4,35 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a quienes buscan ampliar su repertorio de recetas y preparar platos distintos de los habituales. Por su enfoque culinario, no responde a quien busca una obra de nutrición, teoría gastronómica o ficción.",
+      "texto": "Paula Gonu propone recetas diferentes para salir de lo de siempre en Comer y esas cosas. Quien busca variar el recetario cotidiano con su firma encuentra ese propósito en el subtítulo.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Reúne recetas orientadas a introducir variedad en la cocina cotidiana, bajo la autoría de Paula Gonu. Sus 160 páginas permiten consultar las preparaciones en un volumen dedicado a la cocina y al tiempo libre.",
+      "texto": "Paula Gonu anuncia en Comer y esas cosas recetas diferentes para salir de lo de siempre, sin cerrar el título con una cifra de recetas, un aparato o una dieta concreta. Montena lo sitúa en Lo más visto, lo publicó en castellano el 2024-10-24 y lo adscribe a cocina y ocio y tiempo libre. El uso queda así en variar el recetario cotidiano con la firma de Paula Gonu, frente a recetarios limitados a una técnica precisa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, publicada por Montena y con 160 páginas. Este formato permite mantener el recetario en una estantería de cocina y consultarlo en papel durante la preparación de los platos.",
+      "texto": "160 páginas en tapa dura publicó Montena para Comer y esas cosas, de Paula Gonu, dentro de Lo más visto. El ISBN 9788410050822 corresponde a la edición en castellano fechada el 2024-10-24, adscrita a cocina y ocio y tiempo libre. No consta tapa blanda, Kindle ni audiolibro, así que el recetario solo se ofrece en ese ejemplar rígido de 160 páginas.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "isbn13",
+        "idioma",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cocina en armonía: 80 recetas para disfrutar en cada ocasión (No ficción ilustrados), de Silvia Muñoz de Morales (SilviaMMB), cuantifica 80 recetas. Paula Gonu, en cambio, anuncia recetas diferentes para salir de lo de siempre sin dar una cifra en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419650795"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7b7362e1c37b65ec",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

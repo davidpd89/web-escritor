@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía de Federico Garca Lorca y, en concreto, sonetos y otras obras reunidas en un volumen de 240 páginas. No es una novela ni un libro infantil: es lectura poética para adultos, también para quien ya conoce Poeta en Nueva York y quiere seguir con ese conjunto.",
+      "texto": "Los poemas y sonetos de Federico Garca Lorca son el centro de Poeta en Nueva York sonetos y otras obras / Poet in New York. Sonnets and Other Works (Poesía Completa, 3). El título identifica el volumen como el n.º 3 de Poesía Completa y reúne en su denominación Poeta en Nueva York, sonetos y otras obras.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta edición se ofrece en tapa blanda, un formato manejable para leer los 240 páginas en casa o llevarlo en el bolso. Al ser el único formato disponible, la elección no pasa por Kindle ni por tapa dura, sino por si se quiere el ejemplar físico de Debolsillo.",
+      "texto": "Debolsillo publica este volumen en tapa blanda, con 240 páginas en castellano. La edición tiene fecha de publicación 2026-04-07 y corresponde al ISBN 9786287824331. El formato disponible para esta referencia es el impreso en tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poesía completa (Obras Completas) comparte con este volumen la atención a la producción poética de Federico García Lorca, pero su título plantea un conjunto completo de obras frente a la selección identificada como Poesía Completa, 3. Sonnets of Dark Love: Sonetos del amor oscuro (Biblioteca Lorca) centra su título en los sonetos, mientras que este volumen también incorpora Poeta en Nueva York y otras obras.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388236099",
+        "isbn-9791387766344",
+        "isbn-9791388282409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "64b8ec7d512d9801",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

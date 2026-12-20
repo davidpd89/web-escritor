@@ -4,41 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Textos recobrados: 1919-1929 (Hispánica) se orienta a lectores adultos interesados en los escritos de Jorge Luis Borges, especialmente en su vertiente poética y ensayística. Por su carácter de recopilación, no responde a la búsqueda de una novela con una trama única.",
+      "texto": "Quienes rastrean la formación juvenil de Jorge Luis Borges hallan en Textos recobrados: 1919-1929 (Hispánica) su etapa ultraísta y sus primeros debates sobre el idioma. Conviene a lectores interesados en archivos literarios y revistas de época más que en una antología depurada. Reúne poemas, relatos, cartas, entrevistas y reseñas de España y Argentina.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Alfaguara compila en 520 páginas piezas de 1919 a 1929 que habían quedado dispersas o fuera de selecciones posteriores. La ficha marca el 2027-01-28 para este tomo del sello Hispánica. Su cronología junta seis libros iniciales con colaboraciones sueltas.",
+      "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las vanguardias, la discusión sobre la metáfora, los barrios porteños y la poesía criolla vertebran este periodo. El enfoque es documental y de taller, centrado en cómo se forjó una voz al discutir su propia tradición. Combina verso, ensayo temprano y periodismo.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Textos recobrados: 1919-1929 (Hispánica) está disponible en tapa blanda y Kindle. La edición física tiene 520 páginas y permite consultar el volumen en papel; Kindle facilita transportar y leer esa extensión en formato digital.",
+      "texto": "Alfaguara distribuye Textos recobrados: 1919-1929 (Hispánica) en tapa blanda, con 520 páginas, y en Kindle. El tomo impreso resulta útil para leer los poemarios y artículos en secuencia; el formato digital agiliza localizar referencias concretas entre sus 520 páginas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El oro de los tigres (Hispánica) comparte autor con Textos recobrados: 1919-1929 (Hispánica), aunque se presenta como un título independiente y no como una recopilación delimitada por esos años. El aprendizaje del escritor (Ensayo), también de Jorge Luis Borges, ofrece otra referencia vinculada al ensayo, frente al alcance poético y ensayístico de Textos recobrados: 1919-1929 (Hispánica).",
+      "texto": "Respecto a Textos recobrados. 1931-1955 (Hispánica), de Jorge Luis Borges: «Temo parecer indulgente; sé lo imposible de escribir una página sin haber escrito un volumen»., este volumen retrocede a los años ultraístas y asciende a 520 páginas. Con Estuche Jorge Luis Borges esencial (contiene: Poesía completa | Cuentos completos | Inquisiciones) (Contemporánea | Narrativa), de Jorge Luis Borges: Estuche Jorge Luis Borges esencial (contiene: Poesía completa | Cuentos completos | Inquisiciones) (Contemporánea | Narrativa), de Jorge Luis Borges se diferencia por priorizar inéditos y descartes frente a una selección canónica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426431714",
-        "isbn-9791387846169"
+        "isbn-9788466382557",
+        "isbn-9791388364044"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03495740d0965943",
-  "origen": "chatgpt-web"
+  "fuente_hash": "aa1cf5daf428eb2a",
+  "origen": "gemini-web"
 }

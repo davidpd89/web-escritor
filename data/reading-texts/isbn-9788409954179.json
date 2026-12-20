@@ -1,28 +1,38 @@
 {
   "id": "isbn-9788409954179",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Operaciones Auxiliares de Gestión de Tesorería: Manual práctico de Formación Profesional · Centro Cultural Salmantino está pensado para quien estudia formación profesional de gestión de tesorería en castellano. No encaja con quien busque novela, poesía o autoayuda, porque es un manual práctico.",
+      "texto": "Carlo J. Sanchez de la Peña firma un manual práctico de Formación Profesional sobre operaciones auxiliares de gestión de tesorería. El subtítulo lo vincula al Centro Cultural Salmantino.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda, con 234 páginas. El manual en ese formato se deja subrayar y llevar a clase, con extensión contenida para consulta directa.",
+      "texto": "Ainhoa Sánchez Sánchez edita 234 páginas en tapa blanda. No constan Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual Práctico del IVA - 3ª Edición actualización legislativa 2019 comparte el carácter de manual práctico, pero se centra en el IVA. Operaciones Auxiliares de Gestión de Tesorería: Manual práctico de Formación Profesional · Centro Cultural Salmantino se centra en tesorería.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788494975295"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "707e8575a1e84c06",
+  "fuente_hash": "ff4e11f7d4f76c06",
   "origen": "meta-web"
 }

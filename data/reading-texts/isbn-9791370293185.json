@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un secreto que muere con alguien da título a la ficción de Fernando Hernández González, incluida en misterio. Quien busque romance o fantasía sin secreto central puede no encontrar su lectura.",
+      "texto": "Un secreto que muere con alguien da título a Conmigo muere tu secreto: 1 (Ficción), de Fernando Hernández González. El título lo identifica como el n.º 1 dentro de Ficción.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Conmigo muere tu secreto: 1 (Ficción), de Fernando Hernández González, suma 302 páginas en tapa blanda, extensión de novela para leer en casa, llevar de viaje o prestar sin la rigidez de la tapa dura. Letrame lo ofrece solo así, de modo que quien prefiera leer en el móvil o guardar una edición más sólida no tiene alternativa dentro de esta ficha.",
+      "texto": "302 páginas en tapa blanda componen Conmigo muere tu secreto: 1 (Ficción). Letrame publica en castellano a Fernando Hernández González solo en esa presentación.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de la reina, de M.ª Concepción Regueiro Digón, comparte la palabra secreto en el título. Fernando Hernández González lo liga a morir conmigo y lo numera como 1 en Ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419879738"
       ]
     }
   ],

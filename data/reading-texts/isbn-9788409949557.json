@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan una novela de misterio de cierta extensión. Sus 460 páginas requieren una dedicación mayor que la de una lectura breve, por lo que responde menos a quienes prefieren historias cortas.",
+      "texto": "Misterio en Abantos: La séptima puerta del infierno (Los Misterios de Maen) sitúa el misterio en Abantos y lo vincula a Los Misterios de Maen. Enrique R. Casas lo firma en 460 páginas, clasificado en misterio y thriller y también en novela juvenil según su descripción editorial. Su fecha de publicación es el 16 de noviembre de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kindle permite llevar la novela completa en un dispositivo electrónico sin cargar con las 460 páginas de la edición impresa. La tapa blanda ofrece una alternativa para quienes prefieren leer en papel y conservar el ejemplar en su biblioteca.",
+      "texto": "460 páginas tiene la tapa blanda de Misterio en Abantos: La séptima puerta del infierno (Los Misterios de Maen). También hay Kindle, así que la elección es entre esa edición impresa y la digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "This is me: La historia del cromosoma XXY comparte autor, Enrique R. Casas, pero cambia el misterio de Abantos por una historia ligada al cromosoma XXY. Bilbao. Fiebre y veneno (Novela) sitúa su título en Bilbao, no en Abantos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409963843",
+        "isbn-9791387673406"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f1ef23c765fe1510",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

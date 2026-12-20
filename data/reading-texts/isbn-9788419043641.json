@@ -1,35 +1,35 @@
 {
   "id": "isbn-9788419043641",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en viajes y en casas singulares, con autoría de Jacinthe Gigou y Thijs Demeulemeester. No encaja con quien busca ficción o instrucciones para construir, porque reúne 150 casas en 256 páginas.",
+      "texto": "Jacinthe Gigou y Thijs Demeulemeester reúnen 150 casas imprescindibles (VIAJES) para mirar la vivienda desde el viaje y el arte y diseño. El interés está en recorrer casas concretas, no en seguir una trama.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es tapa dura de Cinco Tintas, publicada el 2025-03-03, sin edición en Kindle para consultar en pantalla. Con 256 páginas y 150 casas seleccionadas por Jacinthe Gigou y Thijs Demeulemeester, se hojea mejor sobre una mesa que en transporte, saltando entre casas según el destino o el interés por el diseño. La encuadernación rígida ayuda a conservarlo y a regalarlo, a cambio de cargar el volumen completo si se lleva de viaje.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
         "titulo",
         "autores",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "256 páginas en tapa dura componen la salida de Cinco Tintas fechada el 2025-03-03. 150 casas imprescindibles (VIAJES), de Jacinthe Gigou y Thijs Demeulemeester, no suma Kindle ni audiolibro a esa edición en castellano. La decisión queda así entre comprarlo en ese volumen rígido o no comprarlo en otro soporte.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Las 100 Islas más Bellas del Mundo (Los 100...más Bellos), de Carla Nieto Martinez, por reunir lugares en una selección numerada. Se diferencia en el objeto: aquí son casas y en el otro, islas.",
+      "texto": "Las 100 Islas más Bellas del Mundo (Los 100...más Bellos) también ordena lugares en una selección numerada. Frente a las islas de Carla Nieto Martinez, Jacinthe Gigou y Thijs Demeulemeester centran la lista en casas.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -39,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9331d64dd8be3e3",
+  "fuente_hash": "38019ee90aadc6fb",
   "origen": "meta-web"
 }

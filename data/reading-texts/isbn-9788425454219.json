@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788425454219",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las leyes de la simplicidad cruza diseño, tecnología, negocios y vida, como enumera su subtítulo. Quien busque solo un manual técnico encontrará un planteamiento más amplio en 144 páginas.",
+      "texto": "Diseño, tecnología, negocios y vida son los cuatro ámbitos que enumera Las leyes de la simplicidad, de John Maeda. Quien trabaja en diseño y busca aplicar la simplicidad a esos ámbitos tiene el alcance declarado en el subtítulo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "144 páginas de Las leyes de la simplicidad en tapa blanda hacen un libro breve sobre diseño, tecnología, negocios y vida, fácil de revisar por apartados y de dejar sobre la mesa de trabajo. Para anotar ideas aplicables al propio proyecto, el papel permite marcar leyes concretas y volver a ellas. Al no constar formato digital, consultarlo fuera de casa implica llevar el ejemplar.",
+      "texto": "144 páginas en tapa blanda componen la edición de Herder Editorial. Las leyes de la simplicidad: Diseño, tecnología, negocios, vida (fuera de colección) no figura en Kindle ni en audiolibro.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Creatívoros: El arte de crear sin pedir permiso, de Penélope Haro, pone el foco en crear sin pedir permiso. Dialéctica de la estetización: Ensayos sobre la relación entre el arte y la vida (Biblioteca de Filosofía), de Varios autores, comparte el cruce entre arte y vida, mientras John Maeda añade tecnología y negocios.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9798901962015",
+        "isbn-9788425454257"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "98e82c5ec28dcc13",
+  "fuente_hash": "a084d09a1546e172",
   "origen": "meta-web"
 }

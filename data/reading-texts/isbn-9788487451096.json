@@ -4,20 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La palabra cuando, de Juan Piqueras, encaja con quien lee poesía en castellano y busca un libro de extensión media. Sus 128 páginas permiten leerlo en varias sesiones sin seguir una trama. Quien busque novela o ensayo no encontrará ese enfoque.",
+      "texto": "La palabra cuando, de Juan Piqueras, es poesía de 128 páginas en SAN Sebastian de los Reyes, fechada el 2023-11-01. Palabra y cuando ponen lenguaje y tiempo en el título, sin referencia a un lugar o a una imagen. Es para quien busca a Juan Piqueras en un poemario de extensión media.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, cómoda para leer en casa o fuera. Con 128 páginas, es más extenso que los poemarios más breves del mismo sello y sigue siendo manejable. Sirve para leer poco a poco y releer.",
+      "texto": "128 páginas en tapa blanda componen La palabra cuando, de Juan Piqueras, en castellano. SAN Sebastian de los Reyes lo fechó el 2023-11-01, con ISBN 9788487451096. La edición recogida es solo impresa.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Palabra e imagen, de José Hierro, comparte la palabra inicial con La palabra cuando, de Juan Piqueras, dentro de la poesía. José Hierro añade imagen; Juan Piqueras añade cuando, con 128 páginas en su edición. Elegir entre ambos pasa por ese segundo término y por la autoría.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788495710550"
       ]
     }
   ],

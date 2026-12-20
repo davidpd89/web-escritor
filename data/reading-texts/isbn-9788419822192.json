@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de romance que quieren una novela extensa de Ali Hazelwood, de 480 páginas, con tiempo para que la relación se desarrolle sin prisa. El guiño a la teoría del título apunta a quien disfruta el ambiente científico dentro del romance. Quien busque una lectura corta, relatos o un género distinto puede encontrarla larga.",
+      "texto": "Teoría y amor se combinan en el romance de Ali Hazelwood para Contraluz. La teoría del amor plantea esa tensión entre explicación y sentimiento.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "titulo"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, con 480 páginas, así que es un ejemplar para conservar, prestar o regalar con cubierta rígida. Ese grosor se nota al transportarlo y al leer en la cama o en transporte. Quien priorice ligereza tendrá que valorar si le compensa frente a leerlo solo en casa.",
+      "texto": "480 páginas presenta Contraluz en tapa dura, con ISBN 9788419822192 y fecha 2024-05-16. La teoría del amor queda en castellano en esa edición impresa. Tapa blanda, Kindle y audiolibro no constan.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "titulo",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La química del amor, de Ali Hazelwood, comparte autora y vocabulario científico aplicado al amor. La teoría del amor sustituye la química por la teoría, conservando la misma estructura de título. La hipótesis del amor, de Ali Hazelwood, ofrece la variante con hipótesis frente a ambas. Alfa, de Ali Hazelwood, se aparta de esa fórmula y reduce el título a una sola palabra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419822178",
+        "isbn-9788419822185",
+        "isbn-9788419988799"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd411de7d794d916",
+  "fuente_hash": "0e45734db19afb61",
   "origen": "meta-web"
 }

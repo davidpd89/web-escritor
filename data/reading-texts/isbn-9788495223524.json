@@ -4,24 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue trabajos de divulgación en ciencia y quiere revisar la trayectoria de 40 años que recoge José Antonio García Soler. No encaja con quien busca ficción o una lectura breve, porque son 580 páginas de recopilación.",
+      "texto": "José Antonio García Soler recopila los trabajos realizados en los 40 años de servicio, como dice el título. Recopilación de los trabajos realizados en los 40 años de servicio encaja con quien sigue su trayectoria profesional.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Recopilación de los trabajos realizados en los 40 años de servicio solo figura en Tapa blanda entre los formatos disponibles. Son 580 páginas en castellano editadas por Grupo M&g Difusión, S.l., con fecha 2026-09-17, por lo que la blanda permite abrirlo plano en mesa, anotar al margen y archivarlo. Al no haber tapa dura, Kindle ni audiolibro, es una edición pensada para consulta continuada más que para lectura en móvil.",
+      "texto": "Grupo M&g Difusión, S.l. lo edita en tapa blanda con 580 páginas, en castellano. Recopilación de los trabajos realizados en los 40 años de servicio tiene fecha editorial 2026-09-17. Es el único formato recogido, con ISBN 9788495223524.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "titulo",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Recopilacion precedentes judiciales de los usos y costumbres del campo d'Elx, de José Antonio García Soler, comparte autor y carácter de recopilación. Este otro título se centra en precedentes judiciales del campo d'Elx, frente a los 40 años de servicio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788495223531"
       ]
     }
   ],

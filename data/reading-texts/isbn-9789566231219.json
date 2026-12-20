@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Howard Nemerov reúne Poemas. Howard Nemerov en 268 páginas de poesía. No encaja con quien busque narrativa o una selección de varios autores, porque todo el volumen gira en torno a un nombre.",
+      "texto": "Poemas. Howard Nemerov es una obra de poesía de Howard Nemerov publicada en castellano. Su presentación identifica directamente al poeta y el género literario, por lo que se orienta a lectores adultos interesados en conocer su producción poética.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Poemas. Howard Nemerov ocupa 268 páginas en tapa blanda de Editorial Deriva, suficiente para leer por tandas y marcar poemas sin que el volumen resulte inmanejable fuera de casa. Para dejarlo abierto sobre la mesa o prestarlo mucho, la cubierta flexible se dobla y se marca antes que una encuadernación rígida, así que rinde mejor como ejemplar personal de lectura.",
+      "texto": "Poemas. Howard Nemerov cuenta con 268 páginas en tapa blanda. Editorial Deriva publica esta edición en castellano de Howard Nemerov, fechada en enero de 2026. El volumen está identificado como una publicación de poesía y reúne una extensión de 268 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo comparte con Poemas. Howard Nemerov su presentación como obra poética. Manuel Vivanco anuncia expresamente una selección de 100 poemas, mientras que Howard Nemerov aparece identificado como autor en el propio título de su volumen. La diferencia está en el criterio de presentación: una cantidad concreta de composiciones frente a una recopilación identificada por el nombre del poeta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "807dd27b8c77328b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

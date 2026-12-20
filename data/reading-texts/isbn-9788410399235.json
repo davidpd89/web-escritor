@@ -4,30 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Give me butterflies, de Jillian Meadows, pertenece al romance y se presenta como narrativa contemporánea. Sus 432 páginas encajan con quien busca una novela romántica de cierta extensión, pero no con quien prefiere relatos breves o una lectura centrada en otros géneros.",
+      "texto": "Give me butterflies mantiene su título en inglés en la edición en castellano de Jillian Meadows. Inlov lo clasifica en romance y la descripción editorial añade ciencia y narrativa contemporánea entre sus ámbitos. Con 432 páginas y sin numeración de serie, plantea una lectura romántica larga y autónoma en apariencia.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial",
+        "autores",
+        "editorial",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 432 páginas de Give me butterflies se publican en tapa blanda, en una edición en castellano de Inlov. Es una opción física para leer y conservar en papel, con una encuadernación flexible frente a la rigidez de una tapa dura.",
+      "texto": "Inlov es la editorial de la versión en castellano fechada el 4 de marzo de 2026 e identificada como 9788410399235. Se presenta en tapa blanda con 432 páginas de Jillian Meadows. No consta formato digital ni audiolibro entre las opciones disponibles.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
         "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "isbn13",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f1365b5f486b4d54",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee cómic y novela gráfica buscando humor y un asunto de crecimiento personal, tal como anuncia El arte de crecer (Crecimiento personal), de Juanma Juanmaricón. Sus 128 páginas lo sitúan en una lectura de una o dos sentadas, no en una saga larga. Quien prefiera una novela solo en texto, o un manual ordenado por pasos, encontrará aquí otro tipo de propuesta.",
+      "texto": "Juanma Juanmaricón aborda crecer en El arte de crecer (Crecimiento personal), dentro de cómic y novela gráfica. Sus 128 páginas y la mención a biografías y memorias orientan la lectura hacia una experiencia personal contada en viñetas.",
       "evidencias": [
-        "categorias",
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor un cómic de 128 páginas que se hojea, se presta y se vuelve a abrir por las viñetas que hacen gracia. También lo hace más presentable para regalar El arte de crecer (Crecimiento personal) sin que se doble la cubierta en la bolsa. Si se busca leerlo en pantalla, esta edición apuesta por el objeto en papel para conservar.",
+      "texto": "Grijalbo lo publicó en 2021 únicamente con cubierta rígida. El volumen en castellano reúne 128 páginas, sin versión en Kindle registrada para El arte de crecer (Crecimiento personal).",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
+        "idioma",
         "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los f*cking 30 (Zenith Original), de Ana Oncina Tortosa, comparte el interés por una etapa vital marcada en el título. El arte de crecer (Crecimiento personal) no fija una edad concreta y lo formula como crecimiento personal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408216117"
       ]
     }
   ],

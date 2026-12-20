@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788410857766",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita consultar el Código de Comercio y otras normas mercantiles en un volumen de Aranzadi. Quien busque una explicación didáctica o un manual introductorio encontrará un texto normativo, no una exposición ordenada de la materia.",
+      "texto": "Ramon Garcia Luengo presenta el Código de Comercio junto a otras Normas Mercantiles. Con 1700 páginas, es una recopilación normativa mercantil para consulta jurídica, no un manual explicativo breve.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 1700 páginas forman un volumen de consulta para tener en el despacho o en la mesa de estudio. Al ser el único formato disponible, conviene prever un lugar fijo para consultarlo en lugar de llevarlo a diario.",
+      "texto": "1700 páginas alcanza Código de Comercio y otras Normas Mercantiles, de Ramon Garcia Luengo, en tapa blanda de Aranzadi. Un volumen normativo de esa extensión solo figura en impreso entre los formatos disponibles, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Código de comercio y leyes mercantiles - Comentado (15.ª edición 2026): Comentarios, concordancias, jurisprudencia e índices analíticos (codigo comentado) añade comentarios, concordancias y jurisprudencia. Código de Comercio y otras Normas Mercantiles se presenta como código y normas, sin anunciar ese aparato comentado en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370116255",
+        "isbn-9791370115876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef6ae847053a584f",
+  "fuente_hash": "e1ae0a57def7b836",
   "origen": "meta-web"
 }

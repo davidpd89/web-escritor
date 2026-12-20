@@ -4,24 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan un libro de autoayuda de María Colás para trabajar sobre sí mismos. Quien busque una novela, un manual técnico o un libro infantil no lo encontrará aquí, porque Almas cristalinas: 01 (Autoayuda) se presenta como autoayuda.",
+      "texto": "María Colás firma Almas cristalinas, identificado como 01 en Autoayuda, con 288 páginas. El título pone el foco en las almas, sin anunciar un tema práctico concreto como el dinero o el trabajo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda en castellano de Letrame, con 288 páginas. Esa extensión cabe en una lectura repartida en varias sesiones y permite subrayar y volver a los pasajes. Como abre la serie con el 01, quien empiece por aquí sigue el orden previsto sin buscar otro volumen anterior.",
+      "texto": "288 páginas en tapa blanda es la presentación de Letrame para Almas cristalinas. Es el único formato indicado para esta edición de María Colás.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mejor vino se sirve al final: 01 (Autoayuda), de María Teresa Gómez Fayad, comparte la numeración 01 y la autoayuda. Almas cristalinas, de María Colás, usa una imagen de almas frente a la imagen del vino que se sirve al final.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370631055"
       ]
     }
   ],

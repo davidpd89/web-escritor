@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nevada, de Claire Vaye Watkins, encaja con quien prefiere relatos y quiere entrar y salir del libro sin seguir una única trama. La edición de Malas Tierras Editorial suma 288 páginas, así que no es una muestra breve, sino un volumen completo de narrativa contemporánea. No encaja con quien busque una novela larga con los mismos personajes de principio a fin.",
+      "texto": "Relatos, no novela, es la forma de Nevada, de Claire Vaye Watkins, clasificado en Relatos y con 288 páginas. Quien prefiere piezas breves de narrativa contemporánea en castellano puede leerlo por partes sin seguir una única trama larga. Malas Tierras Editorial lo publicó el 2024-01-24.",
       "evidencias": [
+        "categorias",
         "titulo",
         "autores",
-        "categorias",
-        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nevada solo está en tapa blanda, en castellano y con 288 páginas. Ese formato facilita leer un relato en un trayecto, marcar la página y retomar otro después sin peso excesivo. Quien lea en móvil tendrá que pasar al ejemplar físico de Malas Tierras Editorial.",
+      "texto": "Malas Tierras Editorial publica Nevada en tapa blanda con 288 páginas. Es el único formato recogido para Claire Vaye Watkins en esta edición.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el sur de Indiana (SIN COLECCION), de Frank Bill, también nombra un territorio en el título. Nevada, de Claire Vaye Watkins, se distingue por reunir relatos bajo el nombre de Nevada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412537789"
       ]
     }
   ],

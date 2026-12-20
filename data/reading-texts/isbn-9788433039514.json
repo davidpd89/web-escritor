@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788433039514",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales y estudiantes de psicología interesados en planificar el tratamiento psicoterapéutico mediante la formulación. Quien busque autoayuda general o ficción encontrará un enfoque técnico distinto.",
+      "texto": "Mardi J. Horowitz plantea la formulación como base para planificar el tratamiento psicoterapéutico. Desclée de Brouwer lo incluye en psicología, ensayo y ciencia, en Biblioteca de Psicología.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La formulación como base para planificar el tratamiento psicoterapéutico: 291 (Biblioteca de Psicología), de Mardi J. Horowitz, está en tapa blanda. Sus 152 páginas resultan prácticas para estudiar, subrayar y volver a pasajes concretos en despacho, aula o biblioteca. Al ser el único formato disponible, la decisión pasa por asumir la lectura y la consulta en papel.",
+      "texto": "Biblioteca de Psicología numera como 291 esta obra de Mardi J. Horowitz en tapa blanda. Desclée de Brouwer la deja en 152 páginas, sin Kindle.",
       "evidencias": [
         "titulo",
         "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La confianza en psicoterapia: 282 (Biblioteca de Psicología), de John G. Allen, comparte colección con Mardi J. Horowitz. Frente a la confianza en psicoterapia, aquí el centro es la formulación para planificar el tratamiento psicoterapéutico.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433032775"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7517d0618049f8c1",
+  "fuente_hash": "78e1916ff1e155ca",
   "origen": "meta-web"
 }

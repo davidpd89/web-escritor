@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las aventuras de piratas son el punto de partida de Alberto, el pirata tuerto, de Noelia Serón García. Sus 60 páginas y su clasificación como literatura infantil lo sitúan entre las lecturas para niños interesados en personajes aventureros; por extensión y temática, se aleja de las novelas juveniles largas y de la narrativa adulta.",
+      "texto": "Noelia Serón García presenta a Alberto, el pirata tuerto ya en el título, con nombre y rasgo físico como gancho infantil. Aventuras, relatos e infantil coinciden en la clasificación editorial, así que no se plantea como novela larga. Con 60 páginas en castellano, encaja en una lectura corta de piratas para público infantil.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Alberto, el pirata tuerto reúne 60 páginas en una edición de tapa blanda publicada por Cuac. Su extensión permite organizar la lectura en sesiones cortas y el formato físico facilita compartir el ejemplar durante la lectura acompañada, sin necesidad de utilizar una pantalla.",
+      "texto": "Cuac edita Alberto, el pirata tuerto en tapa blanda, con fecha 2026-01-30. Son 60 páginas en castellano y es el único formato disponible, sin tapa dura ni Kindle. Para un título infantil de esa extensión, la referencia física es ese volumen blando de Cuac.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "titulo",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pirata Pepe y la princesa: 59 (Cuentos de ahora), de Ana María Romero Yebra, comparte protagonista pirata con Alberto, el pirata tuerto. Bob Esponja: Una aventura pirata. Primeros lectores se distingue por nombrar a Bob Esponja y por el rótulo Primeros lectores.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408311294",
+        "isbn-9788467539233"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e81f344aaea478aa",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

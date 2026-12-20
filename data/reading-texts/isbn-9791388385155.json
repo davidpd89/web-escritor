@@ -1,31 +1,32 @@
 {
   "id": "isbn-9791388385155",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en religión y espiritualidad y en las palabras de Ayatolá Seyyed Ali Jamenei sobre María y Jesús. No encaja con quien busque ficción o un enfoque ajeno a lo religioso.",
+      "texto": "Ayatolá Seyyed Ali Jamenei reúne en TD María Y jesús en las palabras del Líder Supremo un texto de religión y espiritualidad de 180 páginas. Publicado por Mandala Ediciones, se centra en las figuras de María y Jesús.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, en la edición de Mandala Ediciones, con 180 páginas en castellano. La encuadernación rígida protege el volumen de Ayatolá Seyyed Ali Jamenei para conservarlo, prestarlo o releer pasajes sobre María y Jesús. A cambio, pesa más que una tapa blanda y resulta menos cómoda para llevar a diario.",
+      "texto": "Tapa dura define la presentación de TD María Y jesús en las palabras del Líder Supremo en Mandala Ediciones. Consta de 180 páginas en castellano conforme a la edición impresa.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
         "editorial",
         "numero_paginas",
-        "idioma",
-        "autores",
-        "titulo"
+        "idioma"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45f8315da948d160",
-  "origen": "meta-web"
+  "fuente_hash": "e236970efd45135f",
+  "origen": "gemini-web"
 }

@@ -4,37 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro de Navidad en castellano para niños y niñas muy pequeños, con 8 páginas y lectura en voz alta. No encaja con quien quiera un cuento largo o una novela, porque es un pop-up breve incluido en poesía, infantil.",
+      "texto": "Dania Florino orienta este cuento navideño a niños y niñas pequeños, con foco en la lectura compartida. Su planteamiento visual breve encaja con quienes buscan una primera aproximación a Papá Noel.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "idioma",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se juega abriendo cada página para desplegar el Pop-Up que anuncia el título, con Papá Noel como motivo central. Con 8 páginas en tapa dura, la interacción es levantar, mirar y volver a cerrar en cada escena.",
+      "texto": "Pop-up en cada página define la dinámica de Navidad mágica con Papá Noel (Pop-up de cuento): Con Pop-Up en cada página para niños y niñas. Sus 8 páginas en castellano están pensadas para desplegar figuras durante la lectura en voz alta.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 8 páginas con Pop-Up en cada página resisten mejor la manipulación y se sostienen de pie al abrirse. Es el único formato, pensado para uso en mesa y no para lectura en móvil.",
+      "texto": "Penguin Kids ofrece este título únicamente en tapa dura, con 8 páginas fechadas en octubre de 2022. La mecánica desplegable impide que figure en formatos digitales dentro del catálogo.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "formato_edicion",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los tres cerditos (Pop-up de cuento): Con Pop-Up en cada página para niños y niñas replica el formato desplegable de Penguin Kids, aunque traslada el foco de la Navidad a un cuento tradicional. Por su parte, El gran festín - Un cuento para aprender a comer de todo: Un álbum ilustrado para conseguir una alimentación saludable y variada. Para niños y niñas a partir de 3 años.: 8 (Cuentos con valores) prioriza un objetivo educativo sobre el recurso pop-up.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "numero_paginas"
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418817670",
+        "isbn-9788419898722"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8f0631a1549ab9b0",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,24 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una obra de extensión moderada. Sus 208 páginas permiten plantear una lectura de pocas jornadas, especialmente para quienes prefieren alternar libros antes que dedicar varias semanas a un único volumen.",
+      "texto": "Animales pequeños, de Mercedes Duque Espiau, pertenece a la narrativa contemporánea y se presenta como una novela de extensión breve. El título utiliza la imagen de animales de pequeño tamaño como referencia central, dentro de una obra publicada en la colección de bolsillo Maxi-tusquets.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
+        "edicion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda reúne 208 páginas y está orientada a una lectura fácil de transportar. Su formato permite llevar el libro en un bolso o mochila y aprovechar los desplazamientos para avanzar en la lectura.",
+      "texto": "Animales pequeños se publica como libro de bolsillo en tapa blanda, con una extensión de 208 páginas. Maxi-tusquets presenta esta edición en castellano, fechada el 17 de junio de 2026. La encuadernación y la denominación de bolsillo identifican la presentación impresa de esta obra de Mercedes Duque Espiau.",
       "evidencias": [
+        "titulo",
+        "autores",
         "edicion",
+        "formato_edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tesis sobre una domesticación, de Camila Sosa Villada, permite comparar con Animales pequeños el uso de conceptos relacionados con los animales y la domesticación como elementos de sus títulos. La diferencia identificable está en el enfoque anunciado: Mercedes Duque Espiau utiliza la imagen de animales pequeños, mientras que Camila Sosa Villada presenta la domesticación como objeto de una tesis.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411077910"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a42cc139462d535c",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

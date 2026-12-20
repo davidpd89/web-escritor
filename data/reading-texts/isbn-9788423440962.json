@@ -1,26 +1,40 @@
 {
   "id": "isbn-9788423440962",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien afronta una herencia o una donación y necesita entender los aspectos legales y fiscales antes de decidir. No encaja con quien busca una novela o una lectura de ocio, porque es una guía práctica orientada a ahorrar impuestos y evitar problemas.",
+      "texto": "Quienes necesitan resolver trámites sucesorios y fiscales cuentan en Todo lo que necesitas saber sobre herencias y donaciones: Guía práctica para ahorrar impuestos y evitar problemas con un manual de 264 páginas. Alejandro Ebrat Picart reúne criterios legales y tributarios con referencias a cada comunidad autónoma y a la prevención de conflictos familiares.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda resulta cómodo para subrayar y volver a un apartado durante un trámite; en Kindle se puede buscar un término y llevar la guía en el móvil. Para compartirla en casa suele pesar más el papel, para consultarla fuera pesa más la edición digital.",
+      "texto": "Deusto edita esta guía en tapa blanda con 264 páginas y ofrece paralelamente versión Kindle. Elegir la edición impresa mantiene el volumen físico del sello, en tanto que Kindle entrega el mismo contenido en lectura electrónica.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Valuación de Empresas e Intangibles. Aspectos fiscales y financieros (Derecho tributario y fiscal -México-), de Ismael Bustamante Sámano, comparte el cruce entre fiscalidad y norma, aunque allí pesa la valoración societaria en México. A diferencia de La función del secretario en el gobierno corporativo y familiar: 8 (Derecho, empresa familiar y deporte), de Pablo Álvarez de Linera Granda, este volumen atiende al traspaso patrimonial particular.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370596477",
+        "isbn-9788446058335"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "626990003488b9d3",
-  "origen": "meta-web"
+  "fuente_hash": "28c4d44fca1f64a9",
+  "origen": "gemini-web"
 }

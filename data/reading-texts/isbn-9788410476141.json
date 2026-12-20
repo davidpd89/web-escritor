@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela de 320 páginas de Itamar Vieira Junior. Quien prefiera lecturas breves, infantiles o de no ficción encontrará una propuesta distinta en extensión y planteamiento.",
+      "texto": "Itamar Vieira Junior publica Salvar el fuego: 90 (Ficción) en Pepitas de calabaza, como narrativa contemporánea. Quien busca ficción actual en un volumen de 320 páginas, numerado 90 en su colección, tiene aquí ese título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, manejable para leer las 320 páginas en casa o llevar el libro en una bolsa. No figura otra opción entre los formatos disponibles para esta edición de Pepitas de calabaza en castellano.",
+      "texto": "Pepitas de calabaza edita Salvar el fuego: 90 (Ficción) en tapa blanda con 320 páginas. No consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Marcelino: Decires de un hombre: 88 (Ficción), de Bibiana Collado Cabrera, comparte la colección Ficción y una numeración cercana, 88 frente a 90. Cambia la autoría y el foco del título, Marcelino frente a salvar el fuego.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410476431"
       ]
     }
   ],

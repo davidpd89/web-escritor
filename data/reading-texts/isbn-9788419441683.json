@@ -4,42 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela juvenil que disfrutan del terror y las aventuras en cómic y novela gráfica, con 272 páginas de Red; no encaja con quien evita el susto o busca una novela sin ilustraciones.",
+      "texto": "Red abre School Bus Graveyard con una entrega que el título identifica como el n.º 1. Random Cómic lo clasifica entre terror, aventuras, juvenil y cómic y novela gráfica. Sus 272 páginas permiten empezar la serie desde el principio.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 272 páginas pesan poco en la mochila y se leen seguidas; es el formato que figura para Random Cómic. No consta edición en tapa dura o digital para esta entrega.",
+      "texto": "Random Cómic publica School Bus Graveyard 1 (Random Cómics) en tapa blanda, sin Kindle registrado. Red firma 272 páginas identificadas con 9788419441683. La fecha editorial que consta es 2026-09-17.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Con Skinwalker coincide en ambientación de terror, pero School Bus Graveyard (edición en español) 1: Edición en español (Random Cómics) es obra de Red en tapa blanda para público juvenil. Frente a El buque fantasma (Clásicos Literarios), ambos exploran lo sobrenatural, pero aquel es clásico literario y este es cómic de aventuras y terror.",
-      "evidencias": [
+        "editorial",
         "titulo",
+        "formatos_disponibles",
         "autores",
-        "afines_catalogo",
-        "categorias",
-        "formato_edicion"
-      ],
-      "enlaces": [
-        "isbn-9791399158656",
-        "isbn-9788499177946"
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41b640d80209fa7f",
+  "fuente_hash": "1f7cafd3ee9e3af8",
   "origen": "meta-web"
 }

@@ -1,27 +1,49 @@
 {
   "id": "isbn-9781021173522",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con fieles y párrocos adultos que buscan un devocionario con medios para la perfección y recursos para la parroquia. No encaja con quien quiere una lectura religiosa breve y sin uso pastoral.",
+      "texto": "Fieles y párrocos son los destinatarios nombrados por José Mach en el propio título. Se trata de un devocionario extenso, pensado para la perfección y para santificar la parroquia.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Medios para la perfección de los fieles y recursos para los párrocos forman el eje del devocionario. Áncora De Salvación presenta esa ayuda espiritual con un lenguaje propio de la devoción católica tradicional.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El devocionario tiene 698 páginas en Tapa blanda, el volumen más extenso de este conjunto y claramente de consulta. Está pensado para fieles y párrocos que busquen un medio concreto o un recurso para la parroquia, no para leerlo seguido. Su sitio es una mesa o una estantería cercana, abierto por apartados según la necesidad del momento.",
+      "texto": "698 páginas en tapa blanda forman Áncora De Salvación en la edición de Legare Street Press de 2023. El texto va en castellano y ese volumen impreso es el único formato disponible. No hay Kindle ni audiolibro para el devocionario de José Mach.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alianza De Amor Con El Corazón De Jesús... comparte la orientación devocional hacia la vida espiritual. Áncora De Salvación se distingue por dirigirse también a los párrocos y a la santificación de la parroquia.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021295101"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d0cb1b77bad8c3f9",
+  "fuente_hash": "f1e8b931b1d7b5de",
   "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Unicornia 11 - Un regalo nevado: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia), de Ana Punset, encaja con lectores infantiles que disfrutan de la fantasía y las aventuras en el universo Unicornia. Quien busque una historia independiente puede notar que forma parte de una serie numerada.",
+      "texto": "Un regalo nevado da título al episodio infantil de Ana Punset. Unicornia 11 - Un regalo nevado: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) combina fantasía y aventuras.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,14 +13,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Unicornia 11 - Un regalo nevado: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia), de Ana Punset, solo está en tapa blanda de Montena, en castellano y con 128 páginas. El formato ligero facilita la lectura en casa y el transporte en la mochila. Quien busque tapa dura o lectura digital no encontrará esas opciones para este título.",
+      "texto": "El volumen 11 de Montena, fechado el 2024-11-28, suma 128 páginas en tapa blanda. Lleva purpurina en la cubierta e ISBN 9788419975683, y es la única opción entre los formatos disponibles.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Unicornia 7 - Un palacio de hielo: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) comparte frío y purpurina en el título. Aquí el frío se concreta en un regalo nevado, no en un palacio de hielo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419650733"
       ]
     }
   ],

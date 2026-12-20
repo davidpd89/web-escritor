@@ -4,34 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía épica con misterio y con querencia por novela juvenil y romance. No encaja con quien quiere novela breve y realista, porque The Raven Scholar (edición especial limitada en tapa dura con cantos pintados): La novela épica de fantasía que se ha convertido en un fenómeno internacional (Oz Editorial) es una novela extensa de fantasía.",
+      "texto": "Antonia Hodgson firma The Raven Scholar, novela épica de fantasía de 672 páginas. El título se mantiene en inglés en la edición en castellano. Esa extensión marca una lectura larga dentro del género anunciado.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta es la edición especial limitada en tapa dura con cantos pintados de Oz Editorial, en castellano. Tiene 672 páginas y se identifica por su encuadernación en tapa dura, distinta de otras rústicas del mismo título.",
+      "texto": "Oz Editorial presenta The Raven Scholar, de Antonia Hodgson, como edición especial limitada con cantos pintados. La encuadernación indicada es tapa dura. Su fecha es el 23 de marzo de 2026 y suma 672 páginas en castellano. El ISBN de esta versión limitada es 9788418431227.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "autores",
         "edicion",
-        "formato_edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La ficha recoge un único formato: Tapa dura, en la edición especial limitada en tapa dura con cantos pintados de Oz Editorial. Son 672 páginas, así que la tapa dura de The Raven Scholar (edición especial limitada en tapa dura con cantos pintados): La novela épica de fantasía que se ha convertido en un fenómeno internacional (Oz Editorial) sostiene mejor el bloque y protege los cantos pintados en balda y como regalo. Para llevar en mochila a diario, esas 672 páginas en tapa dura pesan y ocupan más que una rústica.",
+      "texto": "Tapa dura es el formato recogido para The Raven Scholar. El volumen especial con cantos pintados de Antonia Hodgson llega a 672 páginas. No figuran Kindle, tapa blanda ni audiolibro entre las opciones. Esa única versión impresa lleva el ISBN 9788418431227.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "edicion",
-        "editorial",
-        "formato_edicion"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Herederas de sombras (edición especial con cantos pintados): Tres hermanas. Tres legados (Ficción crossover) comparte los cantos pintados y anuncia tres hermanas. Sight Unseen. Bajo el mismo hechizo: Edición con cantos tintados pone el hechizo en primer plano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788427250833",
+        "isbn-9788408318729"
       ]
     }
   ],

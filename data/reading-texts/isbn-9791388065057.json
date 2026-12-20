@@ -1,29 +1,40 @@
 {
   "id": "isbn-9791388065057",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pilar Del Campo Puerta prepara test comentado para oposiciones de Auxiliar de Bibliotecas, como complemento al manual que nombra el subtítulo. Quien no prepare esa oposición no tiene uso para un volumen de test tan dirigido.",
+      "texto": "Auxiliar de Bibliotecas es la oposición a la que se dirige este test comentado de Pilar Del Campo Puerta. El título lo define como complemento al Manual de Oposiciones y como Vol. II en 2ª edición.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "314 páginas en tapa blanda de Vision Libros permiten responder, corregir y marcar fallos directamente sobre el papel de estudio. Es el formato disponible para trabajar Todas las Bibliotecas a tu alcance Vol. II - 2ª edición: Test comentado. Test para razonar y contestar. Un complemento al Manual de Oposiciones para Auxiliar de Bibliotecas sin pantalla.",
+      "texto": "Vision Libros reúne 314 páginas en tapa blanda para Todas las Bibliotecas a tu alcance Vol. II - 2ª edición: Test comentado. Test para razonar y contestar. Un complemento al Manual de Oposiciones para Auxiliar de Bibliotecas. Consta en castellano y en un solo formato.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Planeación para el Desarrollo Municipal: (Manual) se presenta como manual, mientras este volumen trabaja con test comentado para razonar y contestar. La oposición de Auxiliar de Bibliotecas marca aquí un destino mucho más concreto que el desarrollo municipal de aquel título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781506538631"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29a4cb96102a28a3",
+  "fuente_hash": "ad218e5debcdbe52",
   "origen": "meta-web"
 }

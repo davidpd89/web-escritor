@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "464 páginas de fantasía y aventuras hacen de Paty Centella y el círculo de las hadas (Astor Jr), de Antonio Sánchez-Escalonilla, una lectura juvenil de largo recorrido. Quien busque un libro corto o realista sin hadas no encaja con esta propuesta.",
+      "texto": "Paty Centella y el círculo de las hadas (Astor Jr), de Antonio Sánchez-Escalonilla, une fantasía y aventuras en clave juvenil. Sus 464 páginas exigen una lectura larga, muy distinta de una novela breve de Astor Jr.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Paty Centella y el círculo de las hadas (Astor Jr) consta en Tapa blanda, opción práctica pese a sus 464 páginas para leer en casa o en la mochila. Al no figurar Kindle, no se puede llevar en el móvil dentro de los formatos disponibles.",
+      "texto": "Ediciones Palabra publica las 464 páginas de Paty Centella y el círculo de las hadas (Astor Jr) en tapa blanda. Antonio Sánchez-Escalonilla firma esta única presentación recogida entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jano y el talismán del trueno (MR Narrativa), de Damián Mollá, comparte el esquema de protagonista juvenil ligado a un elemento fantástico, el talismán del trueno. En el libro de Antonio Sánchez-Escalonilla ese elemento es el círculo de las hadas que acompaña a Paty Centella.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788427054868"
       ]
     }
   ],

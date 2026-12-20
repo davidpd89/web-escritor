@@ -1,29 +1,42 @@
 {
   "id": "isbn-9791388586255",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita base en economía y empresa y busca Globalización y marketing internacional-COMT018PO, de Vicente Selva Belén, para formación del código COMT018PO. No encaja con quien espere novela o ensayo divulgativo general, porque el contenido es técnico y centrado en marketing internacional.",
+      "texto": "Globalización y marketing internacional-COMT018PO es un manual de Vicente Selva Belén con código formativo en el título. Sus 206 páginas se orientan a formación en economía y empresa, no a lectura general sobre globalización.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 206 páginas que facilitan el estudio por temas de Globalización y marketing internacional-COMT018PO. El blando de Ediciones Playa Blanca permite subrayar y llevar el manual a clase.",
+      "texto": "Ediciones Playa Blanca lo ofrece en tapa blanda con 206 páginas. Es el único formato disponible para Globalización y marketing internacional-COMT018PO.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Técnicas de fidelización del viajero: marketing y transformación digital-COMM12 comparte marketing y código formativo con el manual de Vicente Selva Belén. Aquel se centra en fidelización del viajero; este, en globalización y marketing internacional.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388586170"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae000745d7d410d9",
+  "fuente_hash": "2af3467b90a1e149",
   "origen": "meta-web"
 }

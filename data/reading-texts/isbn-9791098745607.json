@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No kings! se dirige a lectores adultos interesados en el ensayo político y las cuestiones relacionadas con el poder. Su vinculación con la historia también encaja con quienes buscan ampliar su cultura política, frente a quienes prefieren una lectura de ficción o entretenimiento narrativo.",
+      "texto": "No kings!, de Yann Fournier, pertenece al ensayo político y utiliza una consigna contraria a los reyes como título. Su clasificación editorial reúne historia, poder y política, con una formulación que sitúa la autoridad monárquica como referencia. El enfoque corresponde a lectores interesados en el pensamiento político y las formas de poder.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Altered Words reúne 251 páginas en castellano. Su extensión permite distribuir la lectura en varias sesiones y disponer de un ejemplar físico en el que realizar anotaciones, marcar argumentos o señalar pasajes para consultas posteriores.",
+      "texto": "No kings! tiene 251 páginas en tapa blanda. Altered Words publica esta edición de Yann Fournier en castellano, identificada con el ISBN 9791098745607. El volumen corresponde a una obra de ensayo político cuyo título mantiene una formulación en inglés.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
         "idioma",
-        "formatos_disponibles"
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aperturas al pensamiento político posfundacional (fuera de colección), de Laura Llevadot, comparte con No kings!, de Yann Fournier, su interés por el pensamiento político y las formas de fundamentar la autoridad. El primero anuncia un estudio del pensamiento político posfundacional; el segundo utiliza una consigna contraria a los reyes como referencia central. La diferencia está entre un enfoque teórico explícito y una formulación política de rechazo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788425454059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "980fe821e7092ac4",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

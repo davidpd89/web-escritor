@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que siguen series de fantasía y aventuras en formato cómic, con una entrega de 248 páginas. Quien no haya leído los volúmenes anteriores puede perderse parte de la trama, porque el título lo identifica como el n.º 04.",
+      "texto": "Lector omnisciente 04 (Webtoon accion), de Sleepy-C, lleva el 04 en el título dentro de Webtoon accion. Quien sigue la serie en viñetas tiene aquí una entrega juvenil de 248 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar sus 248 páginas y seguir la serie donde se dejó. La edición de Planeta Cómic se maneja con comodidad en lecturas por entregas y en relecturas de arcos concretos.",
+      "texto": "Sleepy-C firma Lector omnisciente 04 (Webtoon accion), la entrega 04 de una serie que la editorial sitúa entre fantasía, aventuras y cómic juvenil. Planeta Cómic la publica en castellano el 29 de abril de 2026 en tapa blanda, con 248 páginas. El ISBN 9791387919580 identifica ese tomo impreso dentro de Webtoon accion. No se ofrece en tapa dura, Kindle ni audiolibro, de modo que la lectura queda ligada a esa edición en papel.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "categorias",
+        "editorial",
+        "sinopsis_editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lector omnisciente nº 05: 5 (Manhwa) continúa la numeración tras Lector omnisciente 04 (Webtoon accion), con Sleepy-C en ambos. Dragon Ball Super nº 03: El Plan Cero Humanos: 3 (Manga Shonen) cambia de serie y de cabecera, frente a la continuidad directa del nº 05.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388100024",
+        "isbn-9788416636495"
       ]
     }
   ],

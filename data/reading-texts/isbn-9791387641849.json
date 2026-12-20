@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hiroko Oyamada reúne relatos en 248 páginas bajo el título Jardín, dentro de la narrativa contemporánea. Encaja con quien prefiera piezas breves y leer a ratos, sin seguir una única trama durante semanas. Quien busque una novela extensa, acción continua o un desenlace único no encaja con este formato.",
+      "texto": "Hiroko Oyamada firma Jardín, clasificado en Relatos y también vinculado a narrativa contemporánea. Impedimenta le da 248 páginas, más que un relato suelto y en formato de volumen de piezas. El título de una palabra no anuncia protagonista ni escenario concreto.",
       "evidencias": [
         "autores",
-        "categorias",
-        "numero_paginas",
         "titulo",
+        "categorias",
+        "editorial",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "248 páginas en tapa blanda se leen a relatos sueltos sin cargar mucho peso. En Kindle, cada pieza se retoma en el móvil en ratos cortos.",
+      "texto": "248 páginas tiene el ejemplar impreso de Jardín que Impedimenta publica en tapa blanda. La otra opción registrada es Kindle, sin audiolibro entre los formatos disponibles. La elección queda entre el volumen en papel de Hiroko Oyamada y su lectura digital.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cepillar al gato, de Jane Campbell, comparte vecindad de relatos con Jardín en el catálogo. Hiroko Oyamada titula con una sola palabra, Jardín, frente a la acción concreta de cepillar al gato. Impedimenta publica su volumen en 248 páginas, dato que ayuda a situar su extensión.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387641658"
       ]
     }
   ],

@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una novela de Lara Moreno de 328 páginas. No encaja con quien busque un ensayo o una novela histórica extensa, porque la obra se sitúa en la narrativa contemporánea.",
+      "texto": "La ciudad nombra el espacio central de la narrativa contemporánea de Lara Moreno publicada por Lumen. El paréntesis Narrativa la integra en esa línea y sus 328 páginas dan una novela de extensión media. La clasificación en narrativa contemporánea la separa de la novela histórica o de género.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La ciudad (Narrativa) ofrece 328 páginas cómodas para la lectura continuada y para llevarla en el bolso. Es el formato recogido para este título, sin otras opciones.",
+      "texto": "328 páginas en tapa blanda publica Lumen para La ciudad (Narrativa), de Lara Moreno. Es la edición en castellano fechada en 2022.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ama de casa (Narrativa) comparte colección Narrativa, pero cambia la ciudad por el ámbito doméstico del título. Lara Moreno centra su novela en La ciudad, frente a esa otra referencia de casa.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426424785"
       ]
     }
   ],

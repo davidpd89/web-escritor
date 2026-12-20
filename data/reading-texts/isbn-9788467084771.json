@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con mujeres que quieren entender hormonas, menstruación, anticoncepción, fertilidad y menopausia antes de decidir. Responde a preguntas sobre dolor en el sexo, congelar óvulos, FIV y estrógenos en la menopausia. No encaja con quien busca una respuesta rápida sin valorar beneficios, riesgos y opciones.",
+      "texto": "Hormonas, menstruación, anticoncepción, fertilidad y menopausia articulan El cuerpo que habitamos: Hormonas, sexo, fertilidad, menopausia y todo lo que necesitas para decidir en libertad, de Regina Cárdenas, pensado para quienes evalúan opciones médicas como una FIV o el uso de estrógenos. No funciona como recetario de cocina ni como diagnóstico clínico individual.",
       "evidencias": [
         "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 224 páginas. Es un formato manejable para leerlo por etapas, desde la primera regla hasta la menopausia, y volver a los capítulos de anticoncepción o fertilidad cuando surge una decisión. Para regalarlo, el subtítulo anticipa los temas de hormonas, sexo, fertilidad y menopausia.",
+      "texto": "Doscientas veinticuatro páginas en tapa blanda integran la edición de Editorial Espasa en castellano, con fecha de publicación el 24 de febrero de 2027. La ficha no contempla versión Kindle ni audiolibro, de modo que la consulta de apartados sobre fertilidad o menopausia ocurre en papel.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Equilibrio hormonal y síntomas del ciclo centran Cuando las hormonas se desmadran: Descubre por qué su equilibrio es clave para tu bienestar físico y emocional (Vivir Mejor), de Miriam Al Adib Mendiri, un enfoque más pegado a alteraciones concretas que el recorrido general de El cuerpo que habitamos: Hormonas, sexo, fertilidad, menopausia y todo lo que necesitas para decidir en libertad. Frente a Dime qué comes y te diré qué bacterias tienes: El intestino, nuestro segundo cerebro (Cocina saludable), de Blanca García-Orea Haro, el eje pasa de la endocrinología y la fertilidad a la microbiota digestiva.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788413445878",
+        "isbn-9788425374302"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4d113f81063707cc",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

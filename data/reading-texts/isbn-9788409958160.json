@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Siempre tuya, Catherine se dirige a lectores de romance que buscan una obra extensa en castellano. Sus 465 páginas la sitúan entre las lecturas que requieren varias sesiones, especialmente para quien acostumbra a leer en papel. No encaja con quien busca un cómic, una lectura breve o una edición electrónica.",
+      "texto": "Ana Castañeda pone a Catherine en el centro de Siempre tuya, Catherine, un romance de 465 páginas. Esa extensión corresponde a una novela adulta desarrollada, no a una historia corta. La edición lleva fecha del 2026-12-17.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Siempre tuya, Catherine está disponible en tapa blanda, con 465 páginas en castellano. Esta encuadernación permite leer el libro en papel sin el peso añadido que suele tener una cubierta rígida. La edición está publicada por Ana Cristina Castañeda Sánchez y puede conservarse como volumen físico después de la lectura.",
+      "texto": "Siempre tuya, Catherine solo puede elegirse en tapa blanda, con 465 páginas en castellano. Ana Cristina Castañeda Sánchez figura como editorial de esta edición del 2026-12-17. No consta tapa dura entre los formatos disponibles.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
         "editorial",
-        "edicion"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tras cruzar el alba: Cuando el amor deja de ser un juego para convertirse en religión explicita el amor en el subtítulo, mientras Ana Castañeda lo concentra en Catherine. A un segundo de ti: 1 (Indomite) abre una numeración con su 1.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409927050",
+        "isbn-9788409205691"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5cf9e231136102e3",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

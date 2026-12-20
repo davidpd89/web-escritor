@@ -1,31 +1,45 @@
 {
   "id": "isbn-9788410859883",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una monografía en castellano sobre vivienda inaccesible y urbanismo en crisis desde el derecho y trabaja con normativa urbanística. No encaja con quien espere una guía práctica de compra, alquiler o decoración. Vivienda inaccesible y urbanismo en crisis: ¿Tienen Solución? (Monografías), de Gerardo Roger Fernández Fernández, consta de 200 páginas en edición de Aranzadi.",
+      "texto": "La relación entre la vivienda inaccesible y los problemas del urbanismo es el asunto de Vivienda inaccesible y urbanismo en crisis: ¿Tienen Solución? (Monografías). Gerardo Roger Fernández Fernández plantea ambas cuestiones desde una publicación jurídica, con atención a la posibilidad de encontrar soluciones a los problemas anunciados en el título.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
-        "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 200 páginas en edición de Aranzadi que facilitan el subrayado y la consulta en despacho o biblioteca. Ese formato permite llevarlo en mochila y abrirlo plano para anotar.",
+      "texto": "Vivienda inaccesible y urbanismo en crisis: ¿Tienen Solución? (Monografías) se publica en tapa blanda, con 200 páginas. Aranzadi presenta el volumen en castellano, identificado con el ISBN 9788410859883 y con fecha editorial del 28 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Urbanismo, vivienda y crecimiento económico: El caso de Madrid (Monografías) comparte con Vivienda inaccesible y urbanismo en crisis: ¿Tienen Solución? (Monografías) el interés por la relación entre vivienda y planificación urbana. Juan Ramon Fernandez Torres delimita su estudio al caso de Madrid y al crecimiento económico; Gerardo Roger Fernández Fernández plantea el problema de la inaccesibilidad de la vivienda y la crisis urbanística desde una perspectiva más general.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410857155"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e0f6263230b978a",
-  "origen": "meta-web"
+  "fuente_hash": "18fdc0e4072ccf62",
+  "origen": "copilot-web"
 }

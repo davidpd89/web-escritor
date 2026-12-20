@@ -1,41 +1,52 @@
 {
   "id": "isbn-9788466371827",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con adultos interesados en ventas, mercado y competencia empresarial. Si no eres el primero, ¡eres el último!: Una estrategia de ventas para dominar el mercado y vencer a tus competidores (Best Seller | No Ficción), de Grant Cardone, tiene 240 páginas y no encaja con quien busca ficción o economía académica.",
+      "texto": "Dominar el mercado y vencer a tus competidores resume el destinatario de Si no eres el primero, ¡eres el último! de Grant Cardone. Penguin Bolsillo lo presenta en 240 páginas dentro de Best Seller | No Ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Una estrategia de ventas articula Si no eres el primero, ¡eres el último!, con el mercado y los competidores como ejes del subtítulo. Grant Cardone formula esa competencia desde la posición de ser el primero.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, en libro de bolsillo. Sus 240 páginas en ese formato se llevan bien al trabajo o en viajes cortos.",
+      "texto": "Penguin Bolsillo ofrece Si no eres el primero, ¡eres el último! como libro de bolsillo de 240 páginas. No aparecen Kindle ni audiolibro entre los formatos disponibles de Grant Cardone en esta edición.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Vendes o vendes (edición limitada): Cómo salirte con la tuya en los negocios y en la vida (Campaña | Ahora por menos), de Grant Cardone, por compartir autor y tema de ventas. Frente a Pack Grant Cardone (Contiene: Vendes o vendes | La regla de oro de los negocios) (Best Seller | No Ficción), de Grant Cardone, este es un solo título centrado en ser el primero en el mercado.",
+      "texto": "Vendes o vendes (edición limitada): Cómo salirte con la tuya en los negocios y en la vida (Campaña | Ahora por menos) extiende las ventas a la vida, mientras Si no eres el primero, ¡eres el último! se concentra en mercado y competidores. Grant Cardone firma ambos, con edición limitada en el primero y Best Seller | No Ficción en el segundo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788466395649",
         "isbn-9788466375887"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa1ea91a9973aef6",
+  "fuente_hash": "831cbc57fbb5ee08",
   "origen": "meta-web"
 }

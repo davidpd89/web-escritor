@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a lectores dispuestos a sostener un ensayo largo sobre la situación actual y el futuro de la humanidad, y disuade a quien busque un relato breve o una guía práctica inmediata. Antoine O. Pallmall firma El futuro que nos aguarda en el siglo XXI: Situación actual y futuro de la humanidad con 700 páginas editadas por Alfar. Su extensión exige tiempo de lectura continuada.",
+      "texto": "Antoine O. Pallmall examina la situación actual y el futuro de la humanidad en el siglo XXI. El futuro que nos aguarda en el siglo XXI: Situación actual y futuro de la humanidad plantea una mirada de conjunto, no un caso concreto.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es la única vía de acceso a las 700 páginas de El futuro que nos aguarda en el siglo XXI: Situación actual y futuro de la humanidad. Alfar no dispone de edición en tapa dura, Kindle ni audiolibro. Un tomo de ese volumen resulta más manejable en escritorio que en desplazamientos largos.",
+      "texto": "Antoine O. Pallmall desarrolla en 700 páginas El futuro que nos aguarda en el siglo XXI: Situación actual y futuro de la humanidad. Ediciones Alfar lo publica en castellano en tapa blanda, con fecha 2026-03-19. Esas 700 páginas marcan una lectura larga sobre la situación actual y el futuro de la humanidad.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A toda máquina: China y la gran carrera por el futuro acota el futuro a China, frente a la humanidad entera de Antoine O. Pallmall. 25 de 25: Conversaciones sobre el primer cuarto de siglo XXI (Fuera de colección) se anuncia como conversaciones y mira al primer cuarto de siglo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410424470",
+        "isbn-9788419132697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "906ee904c7fc0163",
-  "origen": "gemini-web"
+  "fuente_hash": "8244c913cea88603",
+  "origen": "meta-web"
 }

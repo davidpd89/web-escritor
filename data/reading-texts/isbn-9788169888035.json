@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788169888035",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la preparación personal ante posibles crisis económicas y situaciones de inestabilidad geopolítica. Su orientación hacia la economía y la autoayuda responde a intereses distintos de quienes buscan ficción de entretenimiento o estudios exclusivamente históricos.",
+      "texto": "La preparación ante un colapso económico o un caos geopolítico es el asunto de Määrän päässä: Kolminäytöksinen näytelmä: Cómo prepararse para un colapso económico o un caos geopolítico. Adrian Vale plantea una materia relacionada con la economía y la preparación personal ante situaciones de inestabilidad.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 246 páginas en castellano. La cubierta flexible facilita su transporte y permite utilizar el ejemplar físico para subrayar conceptos económicos o señalar pasajes relacionados con la preparación ante situaciones de crisis.",
+      "texto": "Mindful Pages publica Määrän päässä: Kolminäytöksinen näytelmä: Cómo prepararse para un colapso económico o un caos geopolítico en tapa blanda y Kindle. La edición impresa tiene 246 páginas en castellano; Kindle constituye la alternativa de lectura digital de esta obra de Adrian Vale.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "titulo"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diccionario del (des)orden económico internacional (Estudios de economia y sociologia) comparte con Määrän päässä: Kolminäytöksinen näytelmä: Cómo prepararse para un colapso económico o un caos geopolítico el interés por las alteraciones del orden económico. El primero anuncia una estructura de diccionario sobre economía internacional, mientras que Adrian Vale centra su obra en la preparación ante un posible colapso económico o caos geopolítico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370381295"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7488f4565f79e958",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b3eae45adcdd2af1",
+  "origen": "copilot-web"
 }

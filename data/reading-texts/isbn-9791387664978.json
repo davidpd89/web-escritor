@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Beresteira y una muerte no azarosa sitúan Agua pasada: En Beresteira, nadie muere por azar en el misterio. Rodrigo Carretero firma una novela para quien busca enigma; no encaja con quien pide romance o ensayo.",
+      "texto": "Las muertes en Beresteira constituyen el misterio anunciado por Agua pasada: En Beresteira, nadie muere por azar, de Rodrigo Carretero. El título sitúa la intriga en una localidad concreta y plantea que las muertes tienen una causa que merece investigarse. La obra pertenece al misterio y thriller.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Agua pasada: En Beresteira, nadie muere por azar, de Rodrigo Carretero, se edita en Tapa blanda con Maeva Ediciones. Sus 320 páginas forman un volumen manejable para sesiones seguidas en casa y para llevar en una bolsa. Al leer en papel, marcar una pista o volver atrás unas páginas se hace de forma inmediata.",
+      "texto": "Agua pasada: En Beresteira, nadie muere por azar se publica en tapa blanda, con 320 páginas en castellano. La edición de Maeva Ediciones lleva el ISBN 9791387664978 y tiene fecha de publicación 2026-04-20. Esta referencia corresponde al formato impreso de tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asesinato en la Toscana: Un cozy crime con Armstrong y Oscar de protagonistas comparte con Agua pasada: En Beresteira, nadie muere por azar el misterio relacionado con muertes en lugares concretos. La obra de T. A. Williams presenta un asesinato en la Toscana con Armstrong y Oscar como protagonistas, mientras que Rodrigo Carretero sitúa su intriga en Beresteira y plantea que las muertes no ocurren por azar.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419235541"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a72c5960c99201f3",
-  "origen": "meta-web"
+  "fuente_hash": "c03c5ca02947e3ce",
+  "origen": "copilot-web"
 }

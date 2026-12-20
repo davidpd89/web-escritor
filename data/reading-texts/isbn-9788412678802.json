@@ -1,41 +1,43 @@
 {
   "id": "isbn-9788412678802",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca arte y diseño en torno a retratos y acepta un volumen de consulta de Xavier Mollà i Revert. Sus 1522 páginas lo convierten en obra para hojear por partes en mesa, no para leer seguida. No encaja con quien quiera un libro ligero, de viaje o de consulta rápida en pocos minutos.",
+      "texto": "Xavier Mollà i Revert reúne 720 retrats en un volumen de arte y diseño de 1522 páginas. La cifra del título y esa extensión definen un libro de consulta visual, no una lectura breve.",
       "evidencias": [
-        "categorias",
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, una cubierta necesaria para sostener 1522 páginas sin que el lomo sufra tanto al abrirlo. Está pensado para consultar apoyado en mesa y guardar en estantería con espacio. Llevarlo encima resulta poco práctico por volumen y peso.",
+      "texto": "720 retrats, de Xavier Mollà i Revert, se edita en tapa dura con 1522 páginas. Es la única opción registrada, de Ed. Xavier Mollà i Revert, sin Kindle ni tapa blanda. La magnitud del volumen queda marcada por los 720 retrats del título y por esas 1522 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con La sort de trobar un trèvol, de Xavier Mollà i Revert. Frente a Unánime: Cocina y fotografía, de Bernd H. Knöller y Xavier Mollà i Revert, aquí el foco del título son los retratos.",
+      "texto": "Unánime: Cocina y fotografía, de Bernd H. Knöller y Xavier Mollà i Revert, une cocina y fotografía en el título. 720 retrats se centra en cambio en la cifra de retratos y suma 1522 páginas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788412115994",
         "isbn-9788494520242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "693748d09498cb06",
+  "fuente_hash": "a04fd24223110ca7",
   "origen": "meta-web"
 }

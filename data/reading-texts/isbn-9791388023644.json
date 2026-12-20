@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por los árboles ancestrales y busca divulgación científica en 224 páginas de Valerie Trouet. En torno a los árboles ancestrales pone el foco en árboles con mucha edad, así que la lectura gira alrededor de la naturaleza y no de una trama inventada. No encaja con quien prefiera ficción, una guía práctica de jardinería o instrucciones para plantar y podar.",
+      "texto": "Valerie Trouet acerca la divulgación científica y el ensayo a los árboles ancestrales en En torno a los árboles ancestrales. La obra aparece también vinculada al ocio y tiempo libre en el sello Blume (naturart), con 224 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura conviene para conservar y regalar un libro de 224 páginas de lectura pausada, de los que se dejan en la mesa y se retoman por capítulos. Frente a una tapa blanda, la encuadernación rígida protege mejor las esquinas si se consulta a menudo. Para llevarlo a diario en la mochila resulta menos flexible que un ejemplar blando.",
+      "texto": "Blume edita En torno a los árboles ancestrales en tapa dura con una extensión de 224 páginas. Solo consta este formato en el catálogo, bajo el ISBN 9791388023644 y fecha de publicación 2026-10-13.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Árboles y palmeras de la ciudad de Almería: 349 (Fuera de colección), de José Luis Molina Pardo, Esther Giménez Luque: Árboles y palmeras de la ciudad de Almería: 349 (Fuera de colección), de José Luis Molina Pardo, Esther Giménez Luque., acotado a un inventario local, En torno a los árboles ancestrales se centra en ejemplares ancestrales. Con Las aves de nuestros jardines, ciudades y pueblos (NATURALEZA), de Antoine Isambert, Sandra Lefrançois: Las aves de nuestros jardines, ciudades y pueblos (NATURALEZA), de Antoine Isambert, Sandra Lefrançois. comparte el enfoque sobre fauna y flora cercanas, aunque aquí el eje son los árboles.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387881269",
+        "isbn-9788413514598"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "19225227de41c573",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

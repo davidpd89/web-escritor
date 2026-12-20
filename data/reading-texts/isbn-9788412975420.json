@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y con adultos que buscan un libro corto para leer con niños. El equívoco (Grandes Momentos), de Erich Fried, tiene 40 páginas, por lo que no encaja con quien busca una novela juvenil larga.",
+      "texto": "Erich Fried firma un título infantil de 40 páginas en Grandes Momentos. El equívoco pone un malentendido en el centro ya desde la cubierta. Lóguez Ediciones lo sitúa entre sus álbumes breves en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El equívoco (Grandes Momentos), de Erich Fried, consta solo en tapa dura en la edición de Lóguez Ediciones. La cubierta rígida protege mejor un libro infantil de 40 páginas que se abre muchas veces y pasa de unas manos a otras. Pese a la tapa dura, su escasa extensión lo mantiene ligero para llevarlo en la mochila.",
+      "texto": "40 páginas en tapa dura forman la salida de Lóguez Ediciones del 2025-09-02. El ISBN 9788412975420 identifica esa presentación en castellano. Kindle y audiolibro no aparecen para Grandes Momentos en este título.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comer un lobo (Pequeñológuez), de Cédric Ramadier, comparte editorial infantil con El equívoco (Grandes Momentos). La diferencia está en la colección y en el título: un equívoco frente a comer un lobo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788494565304"
       ]
     }
   ],

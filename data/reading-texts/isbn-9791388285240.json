@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil y familiar atraído por historias de amistad y leyendas marineras; encaja menos con lectores adultos que busquen un tratado técnico. Sus 82 páginas se centran en el encuentro entre un niño y un hombre de mar en una isla.",
+      "texto": "Nei es el único niño en la isla a la que llega, y Leoni, un viejo hombre de mar, vive allí desde siempre. Elena Osés plantea en La isla más pequeña jamás habitada una amistad entre ambos y el plan del tío Chuso para que lleguen más niños.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 82 páginas manejables para lectura compartida o en solitario. Publicada por Cuac en castellano el 2026-11-12, no dispone de tapa dura ni edición electrónica en este catálogo.",
+      "texto": "La isla más pequeña jamás habitada, de Elena Osés, consta en Cuac en tapa blanda con 82 páginas. En esas páginas Nei llega a la isla de Leoni y el tío Chuso prepara su plan para que lleguen más niños. No hay Kindle entre los formatos disponibles, de modo que la historia de Nei y Leoni queda en el impreso breve.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "fecha_publicacion",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vera Vamp 3 - Jaleo en el museo (Peques) trata también la amistad y aprender a encajar, según su descripción. La isla más pequeña jamás habitada sitúa ese encaje en una isla con Nei, Leoni y leyendas marineras.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427258976"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "84962a786e8f0eb3",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

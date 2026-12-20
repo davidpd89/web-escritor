@@ -4,31 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan una lectura breve de aventuras; no es lo que espera quien busca novela para adultos o un ensayo extenso. Publicado el 15 de diciembre de 2026 por Editora Independiente, este título de Eva Castillo Reyes se sitúa en el ámbito infantil.",
+      "texto": "Capo y Nata protagonizan Las aventuras de Capo y Nata, de Eva Castillo Reyes, un libro infantil de aventuras. Sus 72 páginas lo sitúan como lectura breve para niños que siguen a dos personajes nombrados en el título.",
       "evidencias": [
+        "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción disponible es la tapa blanda, un formato ligero para sus 72 páginas en castellano. Al no contar con edición en tapa dura, Kindle ni audiolibro, conviene si se busca un ejemplar físico sencillo para mochila o un regalo infantil sin pretensiones. Publicado por Editora Independiente el 2026-12-15, el volumen de Eva Castillo Reyes se lee de un tirón o en sesiones cortas.",
+      "texto": "Editora Independiente publica Las aventuras de Capo y Nata en tapa blanda, con 72 páginas en castellano. No consta otra encuadernación entre los formatos disponibles de este libro de Eva Castillo Reyes.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "idioma",
+        "titulo",
+        "autores",
         "editorial",
-        "fecha_publicacion",
-        "autores"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Candela y el cocinero de sueños (Las aventuras de Candela) se parece a Las aventuras de Capo y Nata en poner las aventuras de su protagonista en el título. Candela actúa como nombre único de su serie, mientras que Eva Castillo Reyes reparte el protagonismo entre Capo y Nata.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410860230"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a7e6d28e7a74224f",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las vacaciones en Roma de Pablo y splash. Vacaciones en Roma: 3 (Cómic. Pablo y splash) se presentan como una aventura en formato cómic para público infantil. Sus 240 páginas encajan con lectores que prefieren la narración gráfica, pero menos con quienes buscan una novela escrita únicamente en prosa.",
+      "texto": "Vacaciones en Roma sitúa el tercer episodio de Pablo y splash fuera de casa, en formato cómic de Sheena Dempsey. Edebé lo agrupa en aventuras, cómic y novela gráfica e infantil y juvenil, con 240 páginas. El título lo identifica como el n.º 3 de Cómic. Pablo y splash.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pablo y splash. Vacaciones en Roma: 3 (Cómic. Pablo y splash) reúne 240 páginas en tapa blanda, con edición en castellano de Edebé. Para leerlo en papel, este formato permite pasar las páginas y seguir la narración gráfica directamente en el volumen físico.",
+      "texto": "Roma da nombre a esta entrega en castellano de Edebé, publicada el 4 de marzo de 2026 con ISBN 9788468377148. El cómic se presenta en tapa blanda y alcanza 240 páginas. No consta tapa dura ni edición digital entre los formatos disponibles.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "editorial",
-        "idioma",
-        "categorias"
+        "isbn13",
+        "categorias",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ajax 3. ¡Gatocórcholis!, de Mr Tan, comparte el número 3, pero su título no anuncia un viaje como Vacaciones en Roma. Electra. El secreto del pájaro azul: 2 (Cómic), de Brian Freschi, es un número 2 y gira en torno a un secreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788468377346",
+        "isbn-9791387744205"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1b45f49162df0c16",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

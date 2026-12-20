@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788410312517",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que necesitan consultar el tratamiento de la Enfermedad de Parkinson en un documento breve y centrado en el volumen 4. No encaja con quien busque una explicación general y extensa de la enfermedad, porque el libro de Bernardo Andy Castro Fernández y Feliz Feliz Cici Esmerali tiene 12 páginas.",
+      "texto": "Bernardo Andy Castro Fernández y Feliz Feliz Cici Esmerali firman un volumen sobre optimizar el tratamiento de la Enfermedad de Parkinson. El título lo identifica como Volumen 4 y su extensión es de 12 páginas, propia de material formativo muy concreto.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la única opción recogida para Optimizando el tratamiento de la Enfermedad de Parkinson. Volumen 4. Sus 12 páginas la hacen fácil de llevar, consultar y guardar junto a otros materiales de trabajo.",
+      "texto": "Optimizando el tratamiento de la Enfermedad de Parkinson. Volumen 4 sale en tapa blanda de Sanidad y Ediciones, en castellano. Son solo 12 páginas, con fecha 2026-10-21, y no consta en Kindle ni en audiolibro.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atención enfermera al paciente con enfermedad de Parkinson: movilidad, seguridad y calidad de vida comparte la Enfermedad de Parkinson, pero desde la atención enfermera. Optimizando el tratamiento de la Enfermedad de Parkinson. Volumen 4 se centra en optimizar el tratamiento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388402180"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ac0d30790bbf70d",
+  "fuente_hash": "c2d3125c96e7966d",
   "origen": "meta-web"
 }

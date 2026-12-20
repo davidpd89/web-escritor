@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prefiere narrativa contemporánea en piezas breves frente a una novela continua. Con 180 páginas, no es la opción más indicada para quienes buscan manuales o estudios extensos.",
+      "texto": "Aunque estemos rotos: 49 (Narrativa), de Angelina Peraza, se sitúa en relatos y narrativa contemporánea. Kálathos Ediciones SL lo publica en castellano, y el título lo identifica con el número 49 dentro de Narrativa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Kálathos Ediciones SL está disponible en tapa blanda, pensada para leer en tramos o regalar. Sus 180 páginas permiten intercalar sesiones cortas sin depender de un dispositivo.",
+      "texto": "180 páginas tiene Aunque estemos rotos: 49 (Narrativa) en tapa blanda, ISBN 9791399242430. Kálathos Ediciones SL firma esta edición en castellano fechada el 2026-11-10, sin Kindle recogido.",
       "evidencias": [
+        "titulo",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos autobiográficos: Volumen I (Narrativas hispánicas), de Álvaro Pombo, comparte la forma breve del cuento y añade el componente autobiográfico en el título. Aunque estemos rotos: 49 (Narrativa), de Angelina Peraza, se presenta como relatos sin esa marca autobiográfica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433947840"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7fc1aba697799b41",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

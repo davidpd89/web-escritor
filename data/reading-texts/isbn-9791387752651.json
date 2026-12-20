@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía y aventuras con un punto de misterio y terror, en 304 páginas. No encaja con quien evita historias de vampiros o busca un cuento muy breve.",
+      "texto": "Emma Carroll pone a las hijas de Drácula en Drácula e hijas (Juvenil): Dracula and daughters: 1. Con 304 páginas de fantasía y aventuras, se dirige a lectores juveniles que ya sostienen una novela larga.",
       "evidencias": [
+        "autores",
         "titulo",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Drácula e hijas (Juvenil): Dracula and daughters: 1 viene en tapa dura, adecuada para una novela juvenil de 304 páginas que puede pasar de mano en mano. La cubierta rígida protege mejor el lomo en relecturas y préstamos entre lectores jóvenes. A cambio, abulta más que una edición flexible si se lleva a diario en la mochila escolar.",
+      "texto": "Editorial Alma publica Drácula e hijas (Juvenil): Dracula and daughters: 1 solo en tapa dura. Son 304 páginas en castellano en esa única encuadernación.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lina Lupina 2. Misterio en Vamp City, de Antonio Sachs, Lourdes Navarro, comparte vampiros y misterio con las hijas de Drácula. Lina Lupina 1. Aventura en Lobo City, de Antonio Sachs, Lourdes Navarro, cambia Vamp City por Lobo City.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408282655",
+        "isbn-9788408282648"
       ]
     }
   ],

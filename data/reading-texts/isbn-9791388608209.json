@@ -1,26 +1,42 @@
 {
   "id": "isbn-9791388608209",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que necesitan entender los derechos y obligaciones en materia de información y documentación clínica en torno a la autonomía del paciente. Quien busque un manual extenso o una introducción general a la medicina no encontrará aquí ese desarrollo.",
+      "texto": "Derechos y obligaciones en materia de información y documentación clínica es el asunto de Guía y análisis de la Ley básica reguladora de la autonomía del paciente. Rafaela Baeza Florido, Alberto German Morant Artiel y Noura Mohamed Mohamed firman esta guía sobre esa ley.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda resulta cómoda para consultar sus 32 páginas de forma rápida y llevarlas en una carpeta o un bolso. Su brevedad la hace adecuada como guía de consulta puntual, no como obra de estudio prolongado.",
+      "texto": "Palmito Books condensa en 32 páginas en tapa blanda la guía de Rafaela Baeza Florido, Alberto German Morant Artiel y Noura Mohamed Mohamed. Trata derechos y obligaciones sobre información y documentación clínica, en castellano y con fecha 2026-11-13.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Autonomía del paciente y derechos en la atención sanitaria: Información, consentimiento y documentación clínica comparte autonomía, información y documentación clínica. Se diferencia en que nombra también el consentimiento, mientras que Guía y análisis de la Ley básica reguladora de la autonomía del paciente se centra en esa ley concreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388535499"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fbc4899fe4e7f81",
+  "fuente_hash": "398a9112e0f62364",
   "origen": "meta-web"
 }

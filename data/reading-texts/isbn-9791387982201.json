@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las aventuras juveniles son el marco de Fosquito Fosforito: EL GRAN VIAJE A LA SALADA CALLE DEL DULCE OLOR: 0 (DOCE SURICATOS), de Luis María García Moreno. Sus 146 páginas y su clasificación como narrativa juvenil orientan la lectura hacia ese público; quien busque una novela adulta o un manual de autoayuda encontrará un planteamiento distinto.",
+      "texto": "Luis María García Moreno presenta a Fosquito Fosforito en Fosquito Fosforito: EL GRAN VIAJE A LA SALADA CALLE DEL DULCE OLOR: 0 (DOCE SURICATOS). Quien lee narrativa juvenil de aventuras tiene aquí 146 páginas en DOCE SURICATOS.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fosquito Fosforito: EL GRAN VIAJE A LA SALADA CALLE DEL DULCE OLOR: 0 (DOCE SURICATOS) se presenta en tapa blanda, con 146 páginas en castellano. Es una edición física de Babidi-bú que permite leer y consultar el libro sin dispositivos electrónicos; su extensión también facilita transportarlo para leer fuera de casa.",
+      "texto": "146 páginas en tapa blanda reúne Fosquito Fosforito: EL GRAN VIAJE A LA SALADA CALLE DEL DULCE OLOR: 0 (DOCE SURICATOS), de Luis María García Moreno, en Babidi-bú. DOCE SURICATOS figura en el título y la publicación editorial es el 9 de febrero de 2026. No figura Kindle ni audiolibro como formato disponible.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Club de los Supervivientes: Y el asalto al Castillo de Hindenburg plantea un asalto a un castillo protagonizado por un club. Fosquito Fosforito: EL GRAN VIAJE A LA SALADA CALLE DEL DULCE OLOR: 0 (DOCE SURICATOS) se diferencia por el gran viaje a la salada calle del dulce olor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781519144935"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d4e3a969dd78be28",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

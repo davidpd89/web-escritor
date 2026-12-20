@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en historia y en documentos relativos al descubrimiento y a Yucatán. Sus 436 páginas pueden no encajar con quien busca una narración divulgativa breve o una novela.",
+      "texto": "Documentos ineditos relativos al descubrimiento, reunidos por Real Academia De La Historia, forman esta colección de 436 páginas. El título precisa que son relaciones de Yucatán y que se trata de la Pte. 2, dato decisivo si se busca la parte anterior. Legare Street Press publicó esta edición en castellano el 2023-07-18, dentro de historia.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa blanda para Colección De Documentos Ineditos Relativos Al Descubrimiento: Relaciones De Yucatán, Pte. 2, de Real Academia De La Historia. Con 436 páginas, el papel ayuda a señalar documentos, comparar relaciones de Yucatán y volver a una página concreta sin perder el contexto. Es un volumen para consulta detenida en mesa, no para leer de pie o en trayectos cortos.",
+      "texto": "Relaciones de Yucatán, Pte. 2 ocupan 436 páginas en tapa blanda de Legare Street Press. Real Academia De La Historia figura como autora de la edición en castellano del 2023-07-18. No consta Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "autores",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cronicon Mayoricense: Noticias Y Relaciones Históricas De Mallorca Desde 1229 Á 1800 ...... reúne noticias de Mallorca entre 1229 y 1800. Esta colección reúne documentos ineditos del descubrimiento y relaciones de Yucatán.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021181862"
       ]
     }
   ],

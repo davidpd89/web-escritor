@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre versos, acrósticos y rimas encaja con lectores interesados en la expresión poética y los recursos formales que anuncia su título. Sus 260 páginas ofrecen una extensión considerable para quienes acostumbran a leer poesía por etapas, frente a quienes buscan una novela o una lectura narrativa breve.",
+      "texto": "Martí Balaguer Albiac anuncia versos, acrósticos y rimas en Entre versos, acrósticos y rimas, poesía de Editorial Letra Minúscula. Sus 260 páginas indican un volumen extenso, no una plaquette breve de poemas.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 260 páginas facilita la consulta física de los versos y permite realizar anotaciones junto a las composiciones. La versión Kindle favorece la lectura durante los desplazamientos, el acceso desde dispositivos compatibles y el ajuste del tamaño de letra.",
+      "texto": "Entre versos, acrósticos y rimas se ofrece en tapa blanda de 260 páginas y también en Kindle, ambos desde Editorial Letra Minúscula. La fecha editorial del impreso en castellano es 2026-11-09.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El corazón de cuarzo: Leyendas, rimas y ensayo combina leyendas, rimas y ensayo en su subtítulo. Entre versos, acrósticos y rimas se acota a versos, acrósticos y rimas, sin leyendas ni ensayo en el título.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410904583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fcbcc24be390eec4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

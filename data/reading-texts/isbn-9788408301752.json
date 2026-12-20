@@ -1,26 +1,52 @@
 {
   "id": "isbn-9788408301752",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara un recorrido por Grecia y busca rutas detalladas, mapas y consejos de expertos en un solo volumen. No encaja con quien busca una lectura narrativa o una guía breve de una sola ciudad.",
+      "texto": "Viajeros que preparan un recorrido por Grecia encuentran en esta guía de Kate Armstrong, Alexis Averbuck, Ryan Ver Berkmoes, Helen Iatrou, Vesna Maric, Andrea Schulte-Peevers y Sarah Souli un apoyo de consulta amplia. Sirve a quien necesita planificar rutas y consultar recomendaciones de conjunto. Resulta menos específica para quien busca un recorte monográfico de una sola isla.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, un formato manejable para consultar durante el viaje pese a sus 672 páginas. Esa extensión lo hace más útil como guía completa de consulta que como libro ligero de bolsillo.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Rutas detalladas, mapas y consejos estructuran Grecia 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet). Publicada por Geoplaneta el 17 de septiembre de 2025, ofrece un recorrido de consulta amplia por el territorio griego. Su enfoque responde a una guía de país pensada para organizar itinerarios y comparar zonas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda es el formato disponible en esta edición de Geoplaneta. Tiene 672 páginas en castellano y corresponde al ISBN 9788408301752. No se listan otras ediciones en este catálogo.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Islas griegas 5: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Región Lonely Planet), de Vesna Maric, Andrea Schulte-Peevers, Ryan Ver Berkmoes, Alexis Averbuck, Helen Iatrou comparte equipo de firmas y estructura de guía, aunque acota el foco a las islas; Creta 1: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Región Lonely Planet), de Ryan Ver Berkmoes, Andrea Schulte-Peevers reduce la escala a una sola isla. La diferencia es que Grecia 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) abarca el conjunto del país.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408223283",
+        "isbn-9788408273028"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ced136133e1b827",
-  "origen": "meta-web"
+  "fuente_hash": "279be80fc760ffb3",
+  "origen": "gemini-web"
 }

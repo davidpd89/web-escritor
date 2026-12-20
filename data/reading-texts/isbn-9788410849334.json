@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un libro de cartón de 10 páginas de Susaeta Ediciones para tacto y primeras palabras. Susaeta - Dino (Amigos de fieltro) no encaja con quien quiere narración larga o capítulos con conflicto, porque su extensión y su inclusión en infantil marcan otro uso.",
+      "texto": "Dino, con nombre propio, protagoniza Susaeta - Dino (Amigos de fieltro) para público infantil. Susaeta Ediciones lo incluye en infantil, en castellano, desde el 13 de febrero de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "autores"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa tocando los elementos de fieltro que indica el título Susaeta - Dino (Amigos de fieltro) mientras se pasan las 10 páginas de libro de cartón. La edición en libro de cartón de Susaeta Ediciones permite señalar, nombrar y manipular sin seguir un texto corrido.",
+      "texto": "Tocar el fieltro de Dino, mirar la página y volver a tocarlo antes de avanzar convierte Susaeta - Dino (Amigos de fieltro) en una lectura de contacto repetido. El gesto se mantiene durante 10 páginas de cartón, sin necesidad de completar una tarea distinta en cada una. Esa repetición hace reconocible a Dino por el tacto además de por el nombre.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 10 páginas de cartón aguantan mejor la manipulación repetida y el uso con fieltro. Al estar solo Tapa dura entre los formatos disponibles, no hay versión en tapa blanda o digital que valorar para este libro.",
+      "texto": "9788410849334 identifica Susaeta - Dino (Amigos de fieltro) en Tapa dura, dentro de Libro de cartón · Susaeta Ediciones. La presentación tiene 10 páginas en castellano y salió el 13 de febrero de 2026. No consta una segunda presentación entre la que elegir.",
       "evidencias": [
+        "isbn13",
+        "titulo",
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - Unicornia (Amigos de fieltro) comparte Amigos de fieltro con Susaeta - Dino, pero cambia a Dino por Unicornia. Bienvenido a la granja, de Susaeta Ediciones, se centra en una granja y no en un amigo de fieltro nombrado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410849341",
+        "isbn-9791370341749"
       ]
     }
   ],

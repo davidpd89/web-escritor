@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Qué hago con mi vida?: Revoluciona tu búsqueda de empleo (No ficción ilustrados) está escrito por Eva Porto para jóvenes que empiezan a buscar trabajo. Tiene 144 páginas y es de no ficción; no corresponde a quien busque novela.",
+      "texto": "Eva Porto plantea ¿Qué hago con mi vida? como revolución de la búsqueda de empleo para público juvenil. No ficción ilustrados marca un acercamiento visual a decidir el rumbo laboral.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¿Qué hago con mi vida?: Revoluciona tu búsqueda de empleo (No ficción ilustrados) solo está en tapa blanda, de Montena. Con 144 páginas, es un volumen ligero para llevar encima, sin Kindle ni audiolibro.",
+      "texto": "144 páginas en tapa blanda publica Montena dentro de No ficción ilustrados. Solo consta esa edición impresa ilustrada, sin Kindle en las opciones.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Florecer: El arte de crear conexión y propósito en comunidad (Desarrollo personal), de Daniel Coyle, pone el acento en conexión y comunidad. ¿Qué hago con mi vida?, de Eva Porto, se dirige a la búsqueda de empleo juvenil.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387513344"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "19c018c850f670f1",
-  "origen": "perplexity-web"
+  "origen": "meta-web"
 }

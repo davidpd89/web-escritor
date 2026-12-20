@@ -1,28 +1,42 @@
 {
   "id": "isbn-9789877601671",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien enseña matemática y busca apoyo desde las neurociencias, en contextos de ocio y tiempo libre. No encaja con quien busca un libro de ejercicios para alumnado sin base didáctica. Neurociencias y Matemática Emocional (Ayudando a Enseñar Matemática) de María Alejandra Zaieg, Gabriela Guevara se dirige a formadores.",
+      "texto": "Ayudando a Enseñar Matemática precisa el uso de Neurociencias y Matemática Emocional. María Alejandra Zaieg y Gabriela Guevara firman un libro orientado a enseñar matemática desde ese cruce.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 129 páginas se manejan como manual de consulta en clase; en Kindle se lleva entero en el móvil para revisar. Los dos formatos de los formatos disponibles contienen la misma edición de Editorial Brujas.",
+      "texto": "129 páginas en tapa blanda componen Neurociencias y Matemática Emocional (Ayudando a Enseñar Matemática), de María Alejandra Zaieg y Gabriela Guevara. Editorial Brujas ofrece también Kindle entre los formatos disponibles, sin audiolibro. La fecha que consta es 2026-08-24 y el idioma, es.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ciencia e Innovación Multidisciplinarias comparte el planteamiento multidisciplinario que sugiere unir neurociencias y matemática emocional. Difiere porque Neurociencias y Matemática Emocional (Ayudando a Enseñar Matemática) nombra una finalidad docente concreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788468598840"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "acbd85cae58271ca",
+  "fuente_hash": "aa6b3490eec0efa3",
   "origen": "meta-web"
 }

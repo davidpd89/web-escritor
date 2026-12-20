@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la narrativa contemporánea en castellano y busca una lectura contenida de 212 páginas de José Antonio Pastor Sáez. No encaja con quien espera un manual o un ensayo, porque Cadaunadas (Narrativa) se encuadra en narrativa contemporánea.",
+      "texto": "José Antonio Pastor Sáez firma Cadaunadas (Narrativa), clasificada como narrativa contemporánea por Ézaro. Su salida consta el 18 de enero de 2027 y el volumen llega a 212 páginas. Es una lectura adulta de ficción continuada, con el título Cadaunadas como única pista temática antes de abrirlo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Cadaunadas (Narrativa) ofrece 212 páginas en castellano para leer y subrayar sin funda. Al ser el único formato disponible entre los listados, es la opción para regalo y biblioteca personal.",
+      "texto": "Ézaro edita Cadaunadas (Narrativa) en tapa blanda, en castellano y con 212 páginas. Entre los formatos disponibles no aparecen Kindle ni audiolibro. Así, la compra se reduce a ese impreso concreto de Ézaro.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "idioma",
+        "editorial",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carlota Fainberg, de Antonio Muñoz Molina, ofrece otro título de narrativa con nombre propio al frente. Cadaunadas (Narrativa), de José Antonio Pastor Sáez, se presenta con un título colectivo y la marca Narrativa entre paréntesis.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420441610"
       ]
     }
   ],

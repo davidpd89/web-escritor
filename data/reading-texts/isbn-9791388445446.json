@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El reflejo de lo que somos, de Ángel Rovira Sánchez, encaja con lectores de romance que buscan una novela breve en castellano. No encaja con quien espera poesía, ensayo o infantil, porque la editorial lo incluye en romance.",
+      "texto": "El reflejo de lo que somos sitúa a Ángel Rovira Sánchez en el romance con una novela de 168 páginas. Quien busque romance en castellano en un volumen breve, sin una saga numerada en el título, tiene aquí esa extensión. La editorial lo incluye en romance y no anuncia serie.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda y su edición es en tapa blanda, con 168 páginas que se llevan fácil en mochila o bolso. Ese formato aligera la lectura continuada y el préstamo.",
+      "texto": "168 páginas en castellano componen la tapa blanda de Exlibric para El reflejo de lo que somos. Su fecha editorial es 2026-10-08 y no consta Kindle ni audiolibro entre los formatos disponibles. La lectura recogida es, por tanto, la del impreso de Ángel Rovira Sánchez.",
       "evidencias": [
+        "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A un segundo de ti: 1 (Indomite), de Natalia Sánchez Diana, se anuncia como entrega 1 de Indomite y mide el tiempo en un segundo. El reflejo de lo que somos, de Ángel Rovira Sánchez, no lleva número ni serie en el título. Su imagen central es un reflejo compartido, no una cuenta atrás amorosa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409205691"
       ]
     }
   ],

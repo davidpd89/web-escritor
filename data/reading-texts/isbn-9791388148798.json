@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan misterio en Las cuatro gotas de Félix Rozno, dentro de misterio, narrativa contemporánea y aventuras. No encaja con quien prefiera una lectura sin intriga ni tensión, porque la editorial la incluye en misterio.",
+      "texto": "Trescientas ocho páginas sostienen Las cuatro gotas, una propuesta de Félix Rozno situada en el cruce entre misterio, narrativa contemporánea y aventuras. El título encaja con lectores que buscan intriga de largo aliento en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 308 páginas. Ese formato permite llevar Las cuatro gotas de Félix Rozno en el bolso o la mochila y leerla en sesiones largas sin el peso de una edición más voluminosa.",
+      "texto": "Tapa blanda es el único formato disponible para Las cuatro gotas, con 308 páginas en la edición de UNO Editorial. Publicada el 2026-11-25, no figura acompañada de edición digital ni de cubierta rígida en el catálogo.",
       "evidencias": [
         "titulo",
-        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatomía de una coartada coincide con Las cuatro gotas en el terreno del misterio y la intriga. El cruce con aventuras y narrativa contemporánea diferencia el recorrido de Félix Rozno frente a un planteamiento centrado solo en el enigma.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387845568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3ea70845560f21b3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

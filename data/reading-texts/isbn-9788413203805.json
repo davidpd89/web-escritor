@@ -4,34 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los archivos secretos de el norte de castilla: Expedientes de censura en el Archivo General de la Administración (AGA), de Antonio Bueno García, encaja con quien consulta expedientes de censura de un diario conservados en el AGA. Quien busque una crónica de actualidad o una introducción general a la prensa no lo encontrará aquí.",
+      "texto": "Antonio Bueno García documenta los expedientes de censura vinculados a El Norte de Castilla en el Archivo General de la Administración. Interesa a investigadores de prensa, control informativo y archivo histórico.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Examina expedientes de censura de El Norte de Castilla conservados en el Archivo General de la Administración. El enfoque es archivístico e histórico, publicado por Ediciones Universidad de Valladolid.",
+      "texto": "Los archivos secretos de el norte de castilla: Expedientes de censura en el Archivo General de la Administración (AGA) rastrea mecanismos administrativos de censura sobre un medio concreto. Combina reconstrucción histórica y lectura político-institucional de los fondos.",
       "evidencias": [
         "titulo",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo disponible en Tapa blanda, con 354 páginas, publicado por Ediciones Universidad de Valladolid en castellano. El formato de 354 páginas está pensado para consulta de expedientes del AGA, con margen para notas y con el libro abierto junto a fotocopias. No hay edición en tapa dura ni digital en los formatos disponibles.",
+      "texto": "Ediciones Universidad de Valladolid entrega 354 páginas en tapa blanda (Tapa blanda · Ediciones Universidad de Valladolid) para Los archivos secretos de el norte de castilla: Expedientes de censura en el Archivo General de la Administración (AGA). El registro corresponde a castellano, identificado con el ISBN 9788413203805 y publicado el 2026-02-23. Queda fuera de este catálogo cualquier alternativa en tapa dura o formato electrónico.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
+        "numero_paginas",
+        "edicion",
+        "titulo",
         "idioma",
-        "formato_edicion"
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "España en viñetas: La creación del estado de las Autonomías a través del humor gráfico (1977 - 1983): 3 (Comunicación), de Itziar Reguero Sanz comparte el estudio de medios impresos, pero trabaja el humor gráfico. La disputada tumba de antonio machado: El santuario laico de Collioure y el uso político de los símbolos (Estudios), de Antonio Niño Rodríguez examina el simbolismo político más que los expedientes de censura.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413203812",
+        "isbn-9788419892737"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fad2cac1019a867c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

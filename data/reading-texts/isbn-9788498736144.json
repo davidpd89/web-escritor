@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien vive en Madrid o estudia su patrimonio y quiere asomarse a interiores a través de Madrid de puertas adentro. No encaja con quien busca una novela ambientada en Madrid o un manual técnico de arquitectura.",
+      "texto": "Madrid de puertas adentro, de María Jesús Pérez Moreno, se sitúa entre el arte, el diseño y la historia vinculados a Madrid. El título propone una perspectiva centrada en los espacios interiores de la ciudad. Su clasificación editorial dentro del arte y el diseño resulta relevante para lectores interesados en esa dimensión de Madrid.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda entre los formatos disponibles, con 432 páginas de Madrid de puertas adentro. Ese volumen extenso da margen para fotografías y descripciones y se consulta mejor por capítulos que de una tirada.",
+      "texto": "Madrid de puertas adentro cuenta con 432 páginas en tapa blanda. Ediciones la Libreria publica esta edición en castellano, firmada por María Jesús Pérez Moreno. El volumen impreso lleva el ISBN 9788498736144.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Madrid brutal 2, de Alejandro García Alcántara, comparte con Madrid de puertas adentro, de María Jesús Pérez Moreno, la atención a Madrid desde el ámbito artístico. La diferencia está en el enfoque anunciado: el título de Alejandro García Alcántara utiliza la referencia a lo brutal y una numeración, mientras que María Jesús Pérez Moreno centra su propuesta en una mirada de puertas adentro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498736229"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f1a505c25b032e9e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

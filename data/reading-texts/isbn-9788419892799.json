@@ -4,35 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la historia cultural de la Transición, el cine español y la representación de la homosexualidad. Por su análisis de la censura, la sexualidad y las transformaciones sociales, se distancia de las biografías cinematográficas convencionales y de los manuales de técnica audiovisual.",
+      "texto": "Geoffroy Huard dirige El destape gay a quienes siguen la historia cultural de la Transición y el cine de Eloy de la Iglesia. Quienes busquen un catálogo visual de fotogramas o una biografía cronológica del director no hallarán ese formato en sus 228 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
         "sinopsis_editorial",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Geoffroy Huard investiga las condiciones que hicieron posible la visibilidad comercial del cine gay durante la Transición pese al rechazo social de la homosexualidad. Examina el papel de Eloy de la Iglesia y Los placeres ocultos mediante documentación de censura, periódicos históricos y testimonios, vinculando la representación cinematográfica con las disputas por las libertades culturales.",
+      "texto": "El destape masculino y gay durante la Transición se analiza a partir de Los placeres ocultos, archivos de censura, prensa y entrevistas. El estudio cuestiona que la apertura derivara solo del cambio político y subraya el peso del éxito comercial.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Marcial Pons Ediciones de Historia tiene 228 páginas en castellano. El volumen físico permite señalar referencias sobre películas, archivos y acontecimientos históricos, y volver a ellas durante una lectura de investigación cultural.",
+      "texto": "Marcial Pons Ediciones de Historia publica este ejemplar en tapa blanda con 228 páginas y fecha 2026-10-16. No constan ediciones en tapa dura, e-book ni audiolibro asociadas al ISBN 9788419892799.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El destape gay comparte atención a las ausencias del relato español con Arte Matrio: Descubre por qué la historia del arte español (también) te representa (Contextos), de Sara Rubayo: La historia del arte español como nunca te la han contado. Frente a la cronología extensa de Civilización: Una historia del arte y la cultura que dieron forma a la civilización moderna: 126, de Kenneth Clark: Un recorrido por un milenio de arte y cultura occidental., se centra en el cine de la Transición y en Los placeres ocultos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387592493",
+        "isbn-9788449346095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "86c515b4452cf090",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

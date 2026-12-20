@@ -1,29 +1,44 @@
 {
   "id": "isbn-9791387634742",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la arquitectura y su relación con el diseño y la construcción. Pese a la referencia al juego en el título, su temática pertenece al ámbito arquitectónico, frente a los libros infantiles de entretenimiento.",
+      "texto": "Juegos de construcción (Arquitectura) reúne 176 páginas de Begoña de Abajo centradas en la relación entre materia y proyecto. Resulta adecuado para quienes siguen el trabajo de esta autora o buscan reflexiones breves vinculadas a la arquitectura.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 176 páginas en castellano. Su encuadernación flexible facilita llevar el volumen a sesiones de estudio de arquitectura y alternar su consulta con otras publicaciones sobre diseño.",
+      "texto": "Ediciones Asimetricas,s.l edita este volumen de 176 páginas en castellano con fecha 2026-11-30. Su única opción registrada en el catálogo es Tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "titulo",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tag. Temas. Arquitecturas. Genealogías. Vol.02, de Begoña de Abajo, Arantza Ozaeta Cortázar, prolonga la firma de la autora en el ámbito arquitectónico. En contraste, Bloque cebra: La nueva especie invasora en tuciudad (Arquitectura), de Miguel Acebrón, Alex Beunza, Miguel Esteban, lleva el foco hacia un caso urbano específico.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387634766",
+        "isbn-9791387634735"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86ae34b824dd0f05",
-  "origen": "chatgpt-web"
+  "fuente_hash": "07474924b75102d3",
+  "origen": "gemini-web"
 }

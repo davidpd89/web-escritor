@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410473560",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Genética en Endocrinología Pediátrica. 3ª Edición: Puntos clave. 3 Curso, de Isabel Gonzalez Casado, Angel Campos Barros, Atilano Carcavilla Urqui, Ana Coral Barreda Bonis, encaja con quien estudia o trabaja la genética en endocrinología pediátrica y necesita puntos clave. Quien busque divulgación general o ficción puede no encontrar aquí lo que espera.",
+      "texto": "Puntos clave de 3 Curso reúne Genética en Endocrinología Pediátrica. 3ª Edición: Puntos clave. 3 Curso para quienes consultan genética aplicada a la endocrinología pediátrica. Isabel Gonzalez Casado, Angel Campos Barros, Atilano Carcavilla Urqui y Ana Coral Barreda Bonis presentan el material como manual de formación.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,20 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Genética en Endocrinología Pediátrica. 3ª Edición: Puntos clave. 3 Curso, de Isabel Gonzalez Casado, Angel Campos Barros, Atilano Carcavilla Urqui, Ana Coral Barreda Bonis, se presenta en tapa blanda en la edición de Canal Estrategia Editorial. Con 12 páginas en castellano, se lee en una sola sesión y se guarda entre los apuntes del curso como hoja de consulta de puntos clave.",
+      "texto": "Canal Estrategia Editorial publica Genética en Endocrinología Pediátrica. 3ª Edición: Puntos clave. 3 Curso en tapa blanda con 12 páginas. Tapa blanda es el único formato disponible en castellano para esta 3ª edición.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En relación con Genética reproductiva: Guía actualizada y ampliada, de Xavier Vendrell Monton, Josep Pla Victori, Signe Altmae, Fernando Bronet Campos, este texto acota la consulta a puntos clave de endocrinología pediátrica. Frente a Genética clínica del cáncer hereditario, de Mireia García López, Carlos Jiménez González, Luis Cánovas García, Nico Agostino La Franca, María Ángeles Torregrosa Hernández, Moisés Ruiz Mendieta, Nuria Morales Madrid, Isabel Nieto Chacón, Alicia Hita Ruiz comparte el campo genético con un enfoque de síntesis breve.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410473553",
+        "isbn-9788410544956"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e6228ba0e4896056",
-  "origen": "meta-web"
+  "fuente_hash": "5265346f2c1eb496",
+  "origen": "gemini-web"
 }

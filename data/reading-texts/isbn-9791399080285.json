@@ -4,20 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Chernóbil nombra el territorio de Chernóbil: Zona de exclusión (MARESIA), de Gonzalo Jiménez Varas, en clave de poesía. Quien espera un reportaje o una novela sobre el desastre no encontrará ese relato en prosa.",
+      "texto": "Chernóbil da nombre y escenario a esta poesía de Gonzalo Jiménez Varas. Chernóbil: Zona de exclusión (MARESIA) se concentra en ese lugar en solo 86 páginas. Pie de Página lo publicó en castellano el 17 de febrero de 2026.",
       "evidencias": [
         "titulo",
+        "categorias",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "86 páginas hacen de la tapa blanda de Pie de Página un volumen breve para llevar y releer por partes. Su tamaño reducido facilita leerlo en trayectos cortos sin cargar un libro grueso.",
+      "texto": "86 páginas componen la edición en tapa blanda de Pie de Página. Chernóbil: Zona de exclusión (MARESIA), de Gonzalo Jiménez Varas, se ofrece en castellano con ISBN 9791399080285. Esa presentación impresa es la única disponible.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "titulo",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la deriva (Eria), de Bartolomé Ferrando, sugiere desplazamiento en su título, frente al lugar cerrado que nombra la zona de exclusión de Gonzalo Jiménez Varas. 37, de Alicia Savaxe, reduce su título a una cifra y no señala un territorio concreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399166828",
+        "isbn-9791387753757"
       ]
     }
   ],

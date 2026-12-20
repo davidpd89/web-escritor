@@ -1,32 +1,53 @@
 {
   "id": "isbn-9781036953188",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una guía sobre el Rey Horus, el zodíaco y la sabiduría del Antiguo Egipto, firmada por Carolina B. Boschetti. Quien busque una novela o una lectura breve encontrará un texto de 296 páginas con otro planteamiento.",
+      "texto": "Carolina B. Boschetti orienta esta guía hacia quienes buscan cruzar simbología del Antiguo Egipto con el recorrido zodiacal. El planteamiento se apoya en la figura de Horus y en el interés por la religión y la espiritualidad desde una lectura estructurada. Sus 296 páginas mantienen un tono expositivo accesible para lecturas continuadas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "King Horus and his Journey around the Zodiac / El Rey Horus y su Viaje por el Zodíaco: Guía a la Sabiduría del Antiguo Egipto se ofrece en tapa blanda, en la edición de Planeta Aleph en castellano. Sus 296 páginas quedan en un ejemplar impreso que se puede subrayar, marcar con pestañas y consultar por apartados sobre Horus y el zodíaco. Para quien lo use como guía de consulta de Carolina B. Boschetti, el papel facilita volver a una página concreta sin depender de una pantalla.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El recorrido zodiacal de Horus sirve de eje para interpretar la sabiduría del Antiguo Egipto en King Horus and his Journey around the Zodiac / El Rey Horus y su Viaje por el Zodíaco: Guía a la Sabiduría del Antiguo Egipto. La edición de Planeta Aleph sitúa el texto en el cruce entre simbología tradicional y espiritualidad.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda de Planeta Aleph reúne 296 páginas en castellano con fecha de publicación del 26 de marzo de 2026. Es la única opción disponible en el catálogo para el ISBN 9781036953188.",
+      "evidencias": [
         "edicion",
         "numero_paginas",
         "idioma",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El ojo del mundo: La vida de Buda (Sabiduría perenne), de Javier García Campayo coincide en el tratamiento espiritual de figuras fundacionales, pero sigue una biografía doctrinal en lugar de un mapa zodiacal egipcio. Frente a El hilo infinito: Viaje a las raíces de Europa (Argumentos), de Paolo Rumiz, aquí prima el simbolismo mítico sobre la crónica de viaje.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433949578",
+        "isbn-9788411214803"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7863dac47dc198ad",
-  "origen": "meta-web"
+  "fuente_hash": "97ae790ba4c96168",
+  "origen": "gemini-web"
 }

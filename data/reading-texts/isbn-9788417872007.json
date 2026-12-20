@@ -1,29 +1,36 @@
 {
   "id": "isbn-9788417872007",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia sanidad y necesita anatomofisiología y patología básicas en un manual transversal. Sus 256 páginas lo sitúan como material de estudio, no como lectura de ocio para quien busca narrativa.",
+      "texto": "Anatomofisiología y patología básicas (MODULOS TRANSVERSALES - SANIDAD) reúne materias fundamentales para la formación sanitaria: anatomía, fisiología y patología. Altamar presenta estos contenidos dentro de MODULOS TRANSVERSALES - SANIDAD, por lo que el libro se orienta a estudiantes de formación profesional sanitaria que necesitan estudiar esas disciplinas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, formato manejable para llevar a clase y consultar durante el curso. Con 256 páginas, se transporta con menos peso que un manual encuadernado en tapa dura.",
+      "texto": "Anatomofisiología y patología básicas (MODULOS TRANSVERSALES - SANIDAD) tiene 256 páginas en tapa blanda. Editorial Altamar publica esta edición en castellano, fechada en noviembre de 2025. El volumen está identificado como parte de MODULOS TRANSVERSALES - SANIDAD y figura con Altamar como autor.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con FOL para personal sanitario y sociosanitario (MODULOS TRANSVERSALES - SANIDAD), también vinculado a sanidad. La diferencia está en el contenido: este título trata anatomofisiología y patología básicas, mientras que el otro se centra en FOL.",
+      "texto": "FOL para personal sanitario y sociosanitario (MODULOS TRANSVERSALES - SANIDAD) comparte con Anatomofisiología y patología básicas (MODULOS TRANSVERSALES - SANIDAD) su vinculación a la formación sanitaria y a MODULOS TRANSVERSALES - SANIDAD. El primero se centra en FOL para personal sanitario y sociosanitario, mientras que el segundo reúne anatomofisiología y patología básicas. La diferencia está entre la formación laboral y el estudio de materias relacionadas con el funcionamiento y las alteraciones del organismo.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -33,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f2d42069a4f076d",
-  "origen": "meta-web"
+  "fuente_hash": "cc642623bf5b750e",
+  "origen": "copilot-web"
 }

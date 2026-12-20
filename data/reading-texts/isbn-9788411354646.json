@@ -1,43 +1,47 @@
 {
   "id": "isbn-9788411354646",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita aprender a hacer la declaración de la renta y busca un manual corto de 84 páginas centrado en derecho. No encaja con quien quiere literatura o desarrollo personal, porque Aprende a realizar tu declaración de la renta-ADGN10 de Elsa Rubio Duce es un texto formativo incluido en Manuales y formación y Derecho.",
+      "texto": "ADGN10 enseña a realizar la declaración de la renta, tarea administrativa nombrada sin rodeos por Elsa Rubio Duce. Sus 84 páginas mantienen el foco en ese trámite. Avanza Editorial lo fecha el 2026-10-06.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa blanda, edición de Avanza Editorial con 84 páginas. Al ser tapa blanda y breve, resulta cómodo para consultar al lado del ordenador mientras se practica, y ocupa poco en la estantería del despacho.",
+      "texto": "Aprende a realizar tu declaración de la renta-ADGN10, de Elsa Rubio Duce, consta solo en tapa blanda de Avanza Editorial. Tiene 84 páginas en castellano, fechadas el 2026-10-06, sin Kindle ni audiolibro. El ISBN 9788411354646 señala ese impreso sobre la declaración de la renta.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro del mismo catálogo coincide con Curso básico de protección de datos-CTRG0012, de Elsa Rubio Duce, también de la misma autora y enfoque formativo, pero este se centra en renta en lugar de privacidad. Respecto a Prevención de riesgos laborales y ergonomía en hostelería-SEAD02, de Elsa Rubio Duce, comparte estructura de curso breve y el sello de Avanza Editorial, con distinto ámbito profesional.",
+      "texto": "Curso básico de protección de datos-CTRG0012 también presenta un aprendizaje administrativo delimitado de Elsa Rubio Duce. Aprende a realizar tu declaración de la renta-ADGN10 se distingue por centrarse en la renta.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411354714",
-        "isbn-9791388586651"
+        "isbn-9788411354714"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f08cddf5f3ba210",
+  "fuente_hash": "5c2dbcce66f8f2a2",
   "origen": "meta-web"
 }

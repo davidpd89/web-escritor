@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todas las criaturas grandes y pequeñas -4-: Un veterinario en apuros encaja con quien sigue a James Herriot y quiere un volumen de 240 páginas dentro de Clásicos y Biografías y memorias. No encaja con quien busca ficción inventada o manual veterinario técnico. Su tono de memoria real lo sitúa en lectura tranquila para adultos.",
+      "texto": "El título lo identifica como el n.º 4 de Todas las criaturas grandes y pequeñas. Los lectores interesados en las memorias profesionales relacionadas con los animales tienen en James Herriot una perspectiva centrada en el oficio veterinario.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura y en Kindle. En tapa dura, las 240 páginas de la edición de Blackie Books se conservan mejor para relectura y préstamo; en Kindle se lleva completo en el móvil y permite ajustar letra para lectura nocturna.",
+      "texto": "El cuarto volumen de Todas las criaturas grandes y pequeñas se publica en tapa dura y Kindle. Blackie Books presenta la versión impresa en castellano, con 240 páginas dedicadas a las experiencias profesionales de James Herriot. La encuadernación rígida distingue la presentación física de estas memorias veterinarias.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Libro De Ana María Matute: Antología de literatura y vida comparte con el volumen de James Herriot el interés por la experiencia vital vinculada a una profesión. La antología reúne literatura y vida, mientras que James Herriot centra su relato en la experiencia veterinaria.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418187797"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2acc92a8c546eac1",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

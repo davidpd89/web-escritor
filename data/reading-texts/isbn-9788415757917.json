@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee ensayo en castellano y busca Anagramanias de Mario Coll en 209 páginas editado por Arena Libros. No encaja con quien no quiere ensayo o no quiere un texto en tapa blanda centrado en ese tema.",
+      "texto": "Anagramanias se dirige por su título a quien se detiene en los anagramas y en el juego con las palabras. Mario Coll firma un volumen que la editorial incluye en misterio, publicado por Arena Libros el 2026-11-13. La edición en castellano suma 209 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
         "editorial",
-        "formato_edicion"
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 209 páginas de Anagramanias se llevan bien en mano y permiten marcar páginas de Mario Coll. Al ser el único formato disponible, es la opción para lectura, consulta y préstamo.",
+      "texto": "Anagramanias, de Mario Coll, consta en tapa blanda (bunko) con 209 páginas. Arena Libros publica la edición en castellano el 2026-11-13, identificada por el ISBN 9788415757917. La editorial incluye el título en misterio. No figuran tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "autores"
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dos soledades: Un diálogo sobre la novela en América Latina (Hispánica) comparte el interés por el lenguaje literario. Anagramanias se separa porque su título remite a anagramas, mientras que Dos soledades: Un diálogo sobre la novela en América Latina (Hispánica) se presenta como diálogo sobre la novela.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788420454160"
       ]
     }
   ],

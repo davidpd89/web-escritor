@@ -1,30 +1,38 @@
 {
   "id": "isbn-9788413392899",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en homilías y en religión y espiritualidad. Quien busque narrativa o un devocional breve encontrará aquí un volumen de 408 páginas identificado en el título como Homilías privadas II.",
+      "texto": "Benedicto Xvi Xvi reúne homilías privadas del tiempo ordinario en Dios es la verdadera realidad: Homilías privadas II. Tiempo ordinario: 168. Es lectura religiosa en forma de homilías, con el número 168 en el título.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 408 páginas aguantan mejor la consulta repetida de las homilías, el uso sobre la mesa y el regalo a un lector interesado en religión y espiritualidad. Es el único formato disponible para esta edición de Benedicto Xvi Xvi, así que la decisión no es entre papel y pantalla. Conviene valorar el espacio en la estantería y si se leerá por sesiones breves o se consultará como volumen de referencia.",
+      "texto": "Encuentro edita estas homilías solo en tapa dura. El volumen suma 408 páginas en castellano, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
+        "edicion",
         "formatos_disponibles",
-        "autores",
-        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El rostro del hombre: Las dimensiones reales de nuestro yo: 177, de Luigi Giussani, comparte la numeración en el título, con el 177 frente al 168. Dios es la verdadera realidad recoge homilías privadas del tiempo ordinario, frente al yo que anuncia ese otro título.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788413393063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a8a622d0fe4283b",
+  "fuente_hash": "054044a54307b476",
   "origen": "meta-web"
 }

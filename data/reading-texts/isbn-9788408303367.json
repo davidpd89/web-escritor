@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de misterio dispuestos a una novela larga de Terry Hayes: El año de la langosta (Crimen y misterio) tiene 848 páginas. La edición de Booket de 2025-05-14 se vincula también a narrativa contemporánea y poder y política. No encaja con quien busque una lectura breve o evite el crimen y el misterio.",
+      "texto": "848 páginas convierten El año de la langosta, de Terry Hayes, en una lectura larga de misterio dentro de Crimen y misterio. Quien decide por extensión tiene ahí el dato clave frente a thrillers de la mitad de páginas. Booket lo publicó el 2025-05-14 en castellano.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
+        "categorias",
         "editorial",
         "fecha_publicacion",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa blanda como libro de bolsillo, pese a sus 848 páginas. Quien prefiera no cargar un tomo grueso no tiene Kindle entre los formatos disponibles.",
+      "texto": "Libro de bolsillo en tapa blanda, con 848 páginas, es la presentación de Booket para El año de la langosta. Esa combinación importa porque el volumen de Terry Hayes es extenso y aun así se vende en bolsillo. La fecha recogida es 2025-05-14.",
       "evidencias": [
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Demonios bajo la cama (SUSPENSE / THRILLER), de Javier Chicote, comparte el terreno del thriller con El año de la langosta. Terry Hayes lo sitúa en Crimen y misterio, mientras aquel título anuncia suspense en su propio paréntesis.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410645615"
       ]
     }
   ],

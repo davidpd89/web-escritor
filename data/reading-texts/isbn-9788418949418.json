@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que siga aventuras y fantasía en cómic y lea con letra mayúscula, como anuncia el título. El título lo identifica como el n.º 3, así que funciona mejor para quien ya conoce las entregas anteriores. Sus 144 páginas mantienen una extensión manejable para leer por ratos.",
+      "texto": "Fail en clase sitúa en el aula esta aventura infantil de Edgar Powers y Salvatore Costanza. El título lo identifica como el n.º 3 de Hámster Máster y conserva la indicación Letra mayúscula.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 144 páginas forman un tomo infantil en papel que se puede compartir, hojear hacia atrás y dejar marcado en una viñeta. La letra mayúscula anunciada en el título se sigue en papel sin ampliar pantalla ni depender de batería. En Kindle, la misma entrega se consulta en dispositivo y se transporta junto a otras sin añadir peso. Conviene papel para leer en casa y Kindle para viajes o mochila cargada.",
+      "texto": "Fail en clase puede leerse en tapa blanda o en Kindle dentro de la edición de Montena. El papel suma 144 páginas para esta entrega de Edgar Powers y Salvatore Costanza, publicada el 2023-01-12. El ISBN 9788418949418 identifica el volumen impreso en castellano.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias",
-        "titulo"
+        "autores",
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La cercanía mayor es con Hámster Máster 2 - Ardillas ninja challenge (Letra mayúscula), de Edgar Powers y Salvatore Costanza. Se diferencia en el número que anuncia el título y en el subtítulo.",
+      "texto": "Comparado con Hámster Máster 2 - Ardillas ninja challenge (Letra mayúscula), este volumen cambia el reto de las ardillas ninja por Fail en clase sin cambiar de autores. Malicia y Caos 1 - Malos supermalos (Ficción Kids), de Ken Lamug, abre en cambio su propia serie con Malos supermalos.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418798498"
+        "isbn-9788418798498",
+        "isbn-9788427223554"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1832beebd86a8ae9",
+  "fuente_hash": "4ef28cc44fb24c51",
   "origen": "meta-web"
 }

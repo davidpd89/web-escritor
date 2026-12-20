@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bioy (Narrativas hispánicas), de Diego Trelles Paz, encaja con quien busca una novela de misterio en castellano y con trasfondo histórico. Quien prefiera una lectura ligera o un relato corto encontrará aquí 320 páginas de narrativa contemporánea con intriga.",
+      "texto": "Bioy (Narrativas hispánicas) pertenece a la ficción de misterio y thriller, con una vinculación editorial a la narrativa contemporánea. Diego Trelles Paz firma esta obra publicada dentro de Narrativas hispánicas, cuyo título concentra la atención en Bioy.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de Editorial Anagrama, y sus 320 páginas la hacen manejable para llevarla y leerla por capítulos. No aparecen opciones de Kindle ni audiolibro en los datos de esta edición.",
+      "texto": "Bioy (Narrativas hispánicas) tiene 320 páginas en tapa blanda. Editorial Anagrama publica esta edición de Diego Trelles Paz en castellano, dentro de Narrativas hispánicas y con fecha de junio de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las pruebas de mi inocencia (Panorama de narrativas) comparte con Bioy (Narrativas hispánicas) su proximidad al misterio narrativo. Jonathan Coe introduce en su título la necesidad de demostrar una inocencia, mientras Diego Trelles Paz presenta una obra identificada con Bioy y vinculada al thriller. La primera anuncia un conflicto relacionado con una acusación; la segunda destaca por su identificación nominal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433949295"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e56a41961fd44697",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

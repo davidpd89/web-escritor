@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca La edad de oro de los videojuegos - Rústica (Look -Rústica), de Ivan Batlle, sobre ocio y tiempo libre con base histórica. No encaja con quien espera narrativa contemporánea, novela o guía de juego actual.",
+      "texto": "Ivan Batlle firma La edad de oro de los videojuegos - Rústica (Look -Rústica), un título centrado en esa etapa de los videojuegos. Su encuadre editorial es el tiempo libre, no una guía de juego.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, en edición de Redbook. Con 232 páginas, resulta cómodo para consulta en mesa y para llevar como lectura de referencia ligera.",
+      "texto": "Redbook lo publica en tapa blanda con 232 páginas y en castellano. No consta Kindle ni audiolibro entre los formatos disponibles de esta edición.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estuche cultura manga + anime, también de Ivan Batlle, comparte autor con La edad de oro de los videojuegos - Rústica (Look -Rústica), pero cambia videojuegos por manga y anime. Héroes, pioneros y leyendas del universo granota, de Jorge Hernández Madrid, lleva ese repaso de figuras a otro universo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410459311",
+        "isbn-9788409943951"
       ]
     }
   ],

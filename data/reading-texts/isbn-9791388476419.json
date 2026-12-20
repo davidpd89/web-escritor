@@ -1,30 +1,48 @@
 {
   "id": "isbn-9791388476419",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Su temática encaja con aficionados al country y seguidores de la producción musical de Flor de Espino. Es una publicación de carácter artístico, alejada de los intereses de quienes buscan novelas, relatos o lecturas centradas en otros géneros musicales.",
+      "texto": "Obra musical flor de espino: Vol. XVII + el country XII se relaciona con las publicaciones de Flor de Espino dedicadas al country. El título lo identifica como el n.º XVII de la obra general y señala XII para el country, una combinación que permite distinguirlo de otras entregas con numeraciones diferentes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 97 páginas de esta publicación musical en una encuadernación flexible. Su extensión facilita guardarla en una estantería junto a otros volúmenes de Flor de Espino y transportarla para su lectura fuera de casa.",
+      "texto": "Las 97 páginas de Obra musical flor de espino: Vol. XVII + el country XII están editadas en tapa blanda. El Séptimo Cielo publica este volumen en castellano, con el ISBN 9791388476419 y fecha editorial 2026-10-01.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical flor de espino: Vol. XVII + el country II comparte con Obra musical flor de espino: Vol. XVII + el country XII la autoría de Flor de Espino y la referencia al country. Ambos títulos incluyen XVII como número de volumen general, pero se distinguen por la numeración del country: II en el primero y XII en el segundo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388476105",
+        "isbn-9791388476082",
+        "isbn-9791388476129",
+        "isbn-9791388476136",
+        "isbn-9791388476143"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc51baad56e4aba7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b71bed913ead4528",
+  "origen": "copilot-web"
 }

@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan misterio, en una novela de 254 páginas de Carlos Martínez de Tejada. Quien prefiera misterio adulto o sin marco juvenil puede orientarse a otro título.",
+      "texto": "¡Me lo paso de muerte! anuncia desde el título un tono desenfadado ante la muerte, firmado por Carlos Martínez de Tejada. Ese contraste entre pasarlo bien y la muerte orienta a un lector joven que busca intriga contada sin solemnidad.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 254 páginas de ¡Me lo paso de muerte! se llevan en la mochila, se prestan a otro lector joven y se marcan para retomar el misterio donde quedó. En Kindle, la novela de Carlos Martínez de Tejada queda en el móvil o en el lector para avanzar en trayectos, leer de noche o continuar sin cargar el tomo. El papel encaja para compartirlo y guardarlo en la estantería; el digital, para aprovechar huecos cortos de lectura.",
+      "texto": "254 páginas componen el volumen en tapa blanda de Editorial Kaunan SL. También consta Kindle, de modo que ¡Me lo paso de muerte! tiene dos vías: el impreso de 254 páginas o la edición digital.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "edicion",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuatro Cristales Rotos: Los secretos pesan más que la nieve, de Diego Molina, comparte con ¡Me lo paso de muerte! el eje de los secretos por desvelar. El título de Diego Molina remite a la nieve, mientras Carlos Martínez de Tejada presenta su misterio como narrativa juvenil.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789564238357"
       ]
     }
   ],

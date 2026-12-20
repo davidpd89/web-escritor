@@ -4,35 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de ensayo, economía y política y actualidad que quieran seguir el debate sobre hipervigilancia y consultoría en 140 páginas de Ahoztar Zelaieta Zamakona. La referencia a la Ertzaintza en el título marca un interés muy concreto. No encaja con quien busque una novela o un texto general sin ese foco institucional.",
+      "texto": "Ahoztar Zelaieta Zamakona firma este volumen centrado en la Ertzaintza, la hipervigilancia y el capitalismo de consultoría dentro de la serie ORREAGA. Quien busque un análisis de poder político y economía en clave vasca encontrará aquí un estudio breve de 140 páginas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El título pone el foco en la tecnología de hipervigilancia y en el capitalismo de consultoría aplicados a la Ertzaintza que viene. El planteamiento es de ensayo sobre poder y política, con la economía como otro eje. Son 140 páginas, así que el recorrido es concentrado y no un tratado extenso.",
+      "texto": "Tecnología de hipervigilancia y capitalismo de consultoría articulan el eje de La Ertzaintza que viene: Tecnología de hipervigilancia y capitalismo de consultoría (ORREAGA). El texto examina esos procesos desde la perspectiva de Txalaparta, publicada el 17 de enero de 2024 en castellano.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Txalaparta lo edita en tapa blanda, con 140 páginas que se llevan bien para leer, subrayar y volver a pasajes concretos. Es un formato ligero para un ensayo de consulta y discusión. Solo consta esta edición en papel, sin opción en pantalla.",
+      "texto": "Tapa blanda · Txalaparta es la única presentación registrada para La Ertzaintza que viene: Tecnología de hipervigilancia y capitalismo de consultoría (ORREAGA), sin alternativa digital ni audiolibro. Reúne 140 páginas en español, un volumen breve dentro de la serie ORREAGA. El registro corresponde al ISBN 9788419319906, publicado el 2024-01-17.",
       "evidencias": [
-        "editorial",
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El narco-oasis vasco: Capos del narcotráfico y mafias policiales con impunidad política (ORREAGA), de Ahoztar Zelaieta Zamakona comparte autoría y marco ORREAGA con La Ertzaintza que viene: Tecnología de hipervigilancia y capitalismo de consultoría (ORREAGA). En contraste con Zaldibar. Zona cero (ORREAGA), de Ahoztar Zelaieta Zamakona, este título pone el foco en el aparato policial y la vigilancia tecnológica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417065973",
+        "isbn-9788418252211"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6b553e87da9656d2",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -1,29 +1,58 @@
 {
   "id": "isbn-9788466244916",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan un plan de ejercicios de 30 días para organizar su actividad física. Quien prefiera leer sobre deporte sin seguir un plan encontrará aquí una propuesta práctica.",
+      "texto": "Giovanni Costa firma Fitness: Plan de Ejercicios 30-Días: 2, un programa cerrado de 30 días en 192 páginas. Quien quiera seguir ejercicios día a día dentro de ese plazo tiene aquí la segunda entrega identificada con el 2. Libsa lo publicó el 2025-07-28.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "El programa se reparte en 30 jornadas de ejercicios y lleva el número 2 en el título firmado por Giovanni Costa. Sus 192 páginas permiten seguir el orden diario hasta completar el plan. Libsa lo publicó en castellano el 2025-07-28.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fitness: Plan de Ejercicios 30-Días: 2, de Giovanni Costa, está en tapa blanda de Libsa. Sus 192 páginas se consultan en papel al preparar la sesión, al revisar qué toca en el plan de 30 días o al dejar el libro abierto en casa sin depender de batería ni notificaciones. Para llevarlo al gimnasio en el móvil, los formatos disponibles obligan a cargar el ejemplar físico.",
+      "texto": "192 páginas en tapa blanda componen el plan de Giovanni Costa publicado por Libsa. La edición en castellano salió el 2025-07-28 y se identifica con el número 2. Los 30 días de ejercicios se siguen en esa presentación impresa.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "numero_paginas",
         "formatos_disponibles",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Yoga. Ejercicios cuerpo-mente (Deporte Fácil) se centra en yoga, mientras este plan de Giovanni Costa se ordena en 30 días de fitness. Uno nombra una disciplina concreta y el otro, un calendario de ejercicios.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466237956"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49ad2a21305e6d5e",
+  "fuente_hash": "9a747473d37cbc49",
   "origen": "meta-web"
 }

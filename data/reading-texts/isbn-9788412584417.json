@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi libro sobre PULPOS (Mis libros SOBRE ANIMALES) se dirige al público infantil interesado en los pulpos y en los libros dedicados a animales. Sus 130 páginas ofrecen una extensión concreta para organizar la lectura en varias sesiones. Encaja menos con quien busca una historia de ficción protagonizada por personajes humanos o un manual especializado para adultos.",
+      "texto": "Mi libro sobre PULPOS (Mis libros SOBRE ANIMALES) está destinado al público infantil interesado en los pulpos y los animales. La obra de Luca Paltrinieri, Karlos Aizpurua Paltrinieri y Eneko Aizpurua Falcón pertenece a la serie Mis libros SOBRE ANIMALES, centrada en temáticas zoológicas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción en papel de Mi libro sobre PULPOS (Mis libros SOBRE ANIMALES) es la tapa blanda. El volumen reúne 130 páginas en español y pertenece a una colección dedicada a los animales. Su encuadernación flexible permite manejarlo durante la lectura infantil y guardarlo junto a otros libros de consulta sobre fauna.",
+      "texto": "El Club de la Lucha Creativa publica Mi libro sobre PULPOS (Mis libros SOBRE ANIMALES) en tapa blanda. El volumen contiene 130 páginas en castellano y corresponde a la edición del 2022-08-01.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi libro sobre PULPOS (Mis libros SOBRE ANIMALES) comparte con Aprendo y juego con Jorán y Mariana descubren los animales del mar su interés por la fauna marina dentro de la literatura infantil. El primero concentra su temática en los pulpos, mientras que el libro de Claudia Morales Zalazar presenta una aproximación más amplia a los animales del mar mediante Jorán y Mariana.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409945184"
       ]
     }
   ],

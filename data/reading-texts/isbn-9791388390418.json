@@ -1,46 +1,51 @@
 {
   "id": "isbn-9791388390418",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca economía en castellano en una edición corta de 168 páginas de Varios autores. No encaja con quien busca narrativa o ficción, porque El algoritmo es el mercado se incluye en economía y empresa.",
+      "texto": "IA, proceso de compra y marketing articulan El algoritmo es el mercado, obra de management de Varios autores. Quien dirige equipos y sigue esos cambios tiene 168 páginas de Profit Editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "35 capítulos del manuscrito original se convierten en prompts con respuestas de máximo 350 palabras. El algoritmo es el mercado plantea así una conversación directa sobre cómo la IA ha transformado la compra y el marketing.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El algoritmo es el mercado presenta 168 páginas en castellano, manejable para anotar y transportar. Al figurar como único formato entre los disponibles, resuelve tanto la lectura de mesa como el préstamo.",
+      "texto": "Profit Editorial publica El algoritmo es el mercado en tapa blanda con 168 páginas. No aparece en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "formato_edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, comparte la autoría colectiva y la materia de economía y empresa, aunque aquel aborda fiscalidad y este el mercado. Con Empoderar a las personas en las organizaciones, de Varios autores, coincide en el enfoque organizativo desde economía, pero se diferencia por el objeto central, aquí el algoritmo como mercado.",
+      "texto": "Por que china esta ganando al resto del mundo analiza una transformación económica nacional, mientras que El algoritmo es el mercado se centra en IA, compra y marketing. Ambos tratan economía y empresa, pero uno mira a China y el otro al prompt como forma.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9788497991872"
+        "isbn-9791388130236"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3084edadc1634fe9",
+  "fuente_hash": "78473a2c858008d8",
   "origen": "meta-web"
 }

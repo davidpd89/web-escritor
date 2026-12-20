@@ -1,41 +1,46 @@
 {
   "id": "isbn-9788477950790",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en arte y memoria, en un libro de 164 páginas firmado por Amador Griñó Andrés, Susana Blas y Art al Quadrat. La autoría compartida indica un trabajo colectivo, no una monografía de un solo autor. No encaja con quien busque ficción, un manual práctico de diseño o lectura infantil.",
+      "texto": "Amador Griñó Andrés, Susana Blas y Art al Quadrat firman JO soc memoria de les rapades, centrado en la memoria de les rapades. Diputación de Valencia lo publicó el 29 de junio de 2023 como volumen de 164 páginas vinculado al arte y diseño.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, en la edición de Diputación de Valencia, adecuada para conservar las 164 páginas y consultarlo sobre una mesa. La cubierta rígida protege el ejemplar si se guarda junto a otros libros de arte. Para llevarlo a diario resulta menos práctico, y no consta en Kindle.",
+      "texto": "164 páginas en tapa dura componen JO soc memoria de les rapades, editado por Diputación de Valencia. La edición en castellano de 2023 es la única presentación recogida, sin tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con Art al Quadrat. Memorias colectivas/Represiones cotidianas por compartir colectivo y el eje de la memoria. También dialoga con Arte, memoria y trauma. Aletheia, dar forma al dolor, vol. 1: Sobre procesos, arte y memoria: 367, más centrado en procesos.",
+      "texto": "Art al Quadrat. Memorias colectivas/Represiones cotidianas comparte a Art al Quadrat y el tema de las memorias colectivas. JO soc memoria de les rapades concreta esa memoria en les rapades desde el título.",
       "evidencias": [
+        "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788417434502",
-        "isbn-9788424513726"
+        "isbn-9788417434502"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f022919145461e6",
+  "fuente_hash": "c2adf887623b9352",
   "origen": "meta-web"
 }

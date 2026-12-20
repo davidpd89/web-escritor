@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pablo Pérez Pastor plantea un manual para personas imperfectas en 288 páginas de desarrollo personal. Quien busque ficción o un tratado teórico sin aplicación práctica encontrará un enfoque distinto.",
+      "texto": "Desarrollo personal para ovejas negras: El manual para personas imperfectas, de Pablo Pérez Pastor, plantea el crecimiento personal desde la aceptación de la imperfección. Su título utiliza la figura de la oveja negra para identificar a quienes se perciben diferentes. La propuesta se presenta expresamente como un manual de desarrollo personal.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Desarrollo personal para ovejas negras: El manual para personas imperfectas ocupa 288 páginas en tapa blanda y Kindle. El papel facilita subrayar, escribir al margen y dejar marcadores en los pasajes que se quieran repasar. En Kindle se puede retomar un capítulo en el móvil durante una pausa breve, sin llevar el manual encima.",
+      "texto": "Vergara publica Desarrollo personal para ovejas negras: El manual para personas imperfectas en tapa blanda, con 288 páginas, y también ofrece Kindle. La edición impresa en castellano lleva el ISBN 9791388038204. Ambas opciones corresponden al libro de Pablo Pérez Pastor.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cree lo increíble, logra lo imposible: Supera tus límites y alcanza resultados extraordinarios (Desarrollo personal), de Nir Eyal y Julie Li, comparte con Desarrollo personal para ovejas negras: El manual para personas imperfectas el interés por la superación personal. La diferencia está en el enfoque anunciado: Nir Eyal y Julie Li se centran en superar límites y conseguir resultados, mientras que Pablo Pérez Pastor toma la imperfección y la figura de la oveja negra como punto de partida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387513320"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2f395778f29a1d6f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

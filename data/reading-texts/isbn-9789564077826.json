@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Filosofía y Derecho que busquen en Libertad E Igualdad de Joseph Bickermann una lectura corta y centrada en dos conceptos jurídicos básicos. No encaja con quien espera novela, memorias o manual práctico con casos actuales.",
+      "texto": "La relación entre libertad e igualdad constituye el asunto central de Libertad E Igualdad, de Joseph Bickermann. Su clasificación filosófica y jurídica corresponde a lectores adultos interesados en examinar ambos conceptos desde el pensamiento político y el derecho.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 148 páginas en edición de Ediciones Olejnik. Ese formato permite subrayar y llevarlo en la mochila para clase o despacho sin peso extra.",
+      "texto": "Libertad E Igualdad se publica en tapa blanda, en una edición identificada como bunko y compuesta por 148 páginas. Ediciones Olejnik presenta este volumen de Joseph Bickermann en castellano, con el ISBN 9789564077826.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El valor Del Estado Y El Significado Del Individuo comparte con Libertad E Igualdad el interés por las relaciones entre principios políticos y posición del individuo. Carl Schmitt sitúa su reflexión alrededor del Estado y el individuo, mientras Joseph Bickermann delimita la suya a los conceptos de libertad e igualdad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789564075709"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e89dbc283d74bbee",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

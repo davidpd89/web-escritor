@@ -1,42 +1,52 @@
 {
   "id": "isbn-9781021245199",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de espiritualidad clásica interesados en la vida religiosa femenina que anuncia el título. El título lo identifica como el n.º 2. No encaja con quien busque lectura breve o ficción.",
+      "texto": "Segundo volumen de la obra de Alfonso Maria de Ligorio sobre la vida religiosa femenina, pensado para quien ya conoce el planteamiento del tratado. Su extensión y registro corresponden a literatura devocional de archivo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La continuidad del tratado sobre las virtudes de la religiosa se cruza con las etiquetas de historia y religión y espiritualidad. La ficha no añade resúmenes temáticos adicionales más allá de la numeración del tomo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Legare Street Press, para un volumen grueso de 486 páginas de Alfonso Maria de Ligorio. Conviene leerlo por partes, con apoyo, y marcar los pasajes de consulta con separadores. Al no constar en Kindle, no se puede aligerar el peso leyéndolo en pantalla.",
+      "texto": "Cuatrocientas ochenta y seis páginas en tapa blanda integran la reimpresión de Legare Street Press publicada el 2023-07-18. Solo figura esta edición en el catálogo, sin variante Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "autores"
+        "formato_edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona directamente con La Verdadera Esposa De Jesucristo Ó Sea La Monja Santa En El Ejercicio De De Las Virtudes Peculiares A Su Estado ..., 1... por compartir título y autor. Se diferencia de Las fiestas de María (Neblí), centrado en fiestas marianas.",
+      "texto": "Frente a La Verdadera Esposa De Jesucristo Ó Sea La Monja Santa En El Ejercicio De De Las Virtudes Peculiares A Su Estado ..., 1..., de Alfonso Maria de Ligorio, comparte el mismo tratado y autor, pero actúa como su continuación numerada. En relación con Vida Y Virtudes, favores Del Cielo, milagros Y Prodigios De La V.m.sor Maria Angela Astorch Capuchina, de Luis Ignacio Zevallos, coincide en el ámbito conventual, aunque aquel se orienta a la biografía edificante.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9781021255884",
-        "isbn-9788432175497"
+        "isbn-9781021302038"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c073fb56f1724793",
-  "origen": "meta-web"
+  "fuente_hash": "be8153dd8930fdc2",
+  "origen": "gemini-web"
 }

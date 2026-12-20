@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poesía flamenca, de Martinez, Grande, encaja con quien lee poesía en castellano y le interesa el mundo flamenco que anuncia su título. Sus 160 páginas dan para una lectura pausada en varios días. Quien busque novela, biografía o ensayo sobre flamenco no encontrará ese enfoque aquí.",
+      "texto": "Poesía flamenca reúne a Martinez y Grande en un volumen de poesía centrado en lo flamenco que anuncia su título. Sus 160 páginas lo sitúan como lectura poética breve frente a antologías más extensas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,10 +14,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato ligero para leer en casa o fuera. Sus 160 páginas lo hacen más extenso que otros poemarios del mismo sello, sin dejar de ser manejable. Conviene si se quiere un ejemplar para leer y releer con calma.",
+      "texto": "SAN Sebastian de los Reyes publica Poesía flamenca en tapa blanda, con 160 páginas en castellano. No consta una alternativa en Kindle o audiolibro para esta edición.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Composiciones de lugar, de Andrés Catalán, Poesía flamenca acota su asunto a lo flamenco desde el título. Ambos comparten el terreno poético, pero el de Martinez y Grande suma esa referencia concreta que el otro no anuncia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788495710574"
       ]
     }
   ],

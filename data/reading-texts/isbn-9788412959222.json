@@ -1,29 +1,45 @@
 {
   "id": "isbn-9788412959222",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca un juego de rol en solitario y dispone de poco tiempo, con 36 páginas. No encaja con quien quiere novela o manual extenso, porque Escriba: Juego de rol en solitario figura en Ocio y tiempo libre y consta de 36 páginas.",
+      "texto": "Jugar al rol en solitario es la actividad que propone Escriba: Juego de rol en solitario, de Frederic Brecon Eggebert Walker. Su modalidad individual lo distingue de los juegos de rol organizados alrededor de un grupo de participantes y sitúa la experiencia de juego en una sola persona.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción registrada es Tapa blanda, con 36 páginas. Escriba: Juego de rol en solitario lo publica Asociación de Juegos de Rol Rat Dice, y su formato breve cabe en una carpeta y deja anotar reglas al margen.",
+      "texto": "Escriba: Juego de rol en solitario tiene una edición de 36 páginas en tapa blanda. Asociación de Juegos de Rol Rat Dice publica este volumen de Frederic Brecon Eggebert Walker en castellano, con fecha del 25 de septiembre de 2026. Su extensión es la de un reglamento breve en formato impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alea 3: Juego de rol: 1, de Francisco Tapia-Fuentes, comparte con Escriba: Juego de rol en solitario, de Frederic Brecon Eggebert Walker, su identificación expresa como juego de rol. La diferencia principal está en la modalidad anunciada: Escriba se define como una experiencia en solitario, mientras que Alea 3: Juego de rol: 1 destaca su identificación como juego de rol y su numeración.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412831276"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57237b47c47ff928",
-  "origen": "meta-web"
+  "fuente_hash": "e563d378e9262d3d",
+  "origen": "copilot-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El fantasma de la Ópera (VINTAGE), de Gastón Leroux, se sitúa entre el terror y el misterio clásico. Su clasificación también lo vincula con el thriller, por lo que reúne tres referencias concretas para identificar el tipo de narrativa: terror, intriga y literatura clásica.",
+      "texto": "El fantasma de la Ópera (VINTAGE), de Gastón Leroux, pertenece al terror clásico y al misterio. La referencia a un fantasma y a la Ópera identifica los elementos centrales anunciados por el título, mientras que VINTAGE distingue esta presentación de la obra.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,31 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El fantasma de la Ópera (VINTAGE) tiene 288 páginas en tapa dura, publicadas por Newton Compton Editores. La edición está en castellano y corresponde a la colección identificada como VINTAGE en el título.",
+      "texto": "El fantasma de la Ópera (VINTAGE) puede elegirse en tapa dura, tapa blanda o audiolibro. Newton Compton Editores publica la edición VINTAGE en tapa dura, con 288 páginas en castellano; la tapa blanda ofrece otra encuadernación y el audiolibro permite escuchar la obra de Gastón Leroux.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
+        "edicion",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Déjalo entrar (THRILLER) comparte con El fantasma de la Ópera (VINTAGE) su vinculación con la narrativa de intriga. La diferencia documentada está en la clasificación: el libro de Gastón Leroux figura también como clásico y terror, mientras que el título de William Friend se presenta en el catálogo bajo la denominación THRILLER.",
+      "texto": "La ahorcada, de Mayte Navales, ofrece una comparación con El fantasma de la Ópera (VINTAGE) por la presencia de figuras asociadas a la muerte en sus títulos. La diferencia está en la figura anunciada: Gastón Leroux identifica expresamente un fantasma vinculado a la Ópera, mientras que Mayte Navales presenta a una persona ahorcada.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387575540"
+        "isbn-9788410140400"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "baa4b939555d9a8b",
+  "fuente_hash": "7f7321502eb45929",
   "origen": "copilot-web"
 }

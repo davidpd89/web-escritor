@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Dónde está la Navidad? encaja con lectores infantiles interesados en la temática navideña y las lecturas breves. Sus 24 páginas ofrecen una extensión reducida frente a los libros infantiles de lectura prolongada.",
+      "texto": "¿Dónde está la Navidad?, firmado por Srta Elena Rodríguez Roncero y Alynor Díaz, encaja en la lectura infantil vinculada a la temática navideña. Su extensión de 24 páginas y el sello En Clave Menor apuntan a sesiones cortas pensadas para primeros lectores o acompañamiento adulto. La edición figura en castellano con fecha del 2026-11-16.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¿Dónde está la Navidad? se presenta en tapa blanda, con 24 páginas en castellano. Su corta extensión permite plantear la lectura compartida en una sola sesión durante las vacaciones navideñas. Como regalo infantil, ocupa poco espacio y resulta fácil de transportar en desplazamientos familiares.",
+      "texto": "Veinticuatro páginas en Tapa blanda definen la única edición disponible de ¿Dónde está la Navidad?. En Clave Menor no registra alternativa digital ni en audio. La selección se reduce a comprobar si interesa ese volumen de 24 páginas en castellano.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a MARÍA Y ELENA: Un cuento de Navidad, de Mari Cruz Ojeda, ¿Dónde está la Navidad? mantiene el eje navideño pero se presenta como una obra más breve, de 24 páginas. Frente a Dulce Navidad / Cozy Christmas: Coloring Book for Adults and Kids (Coco Wyo), de Coco Wyo, el contraste está en que aquí no se plantea como cuaderno para colorear de adultos y niños.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409939145",
+        "isbn-9798890989888"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "38f8668daa83c179",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

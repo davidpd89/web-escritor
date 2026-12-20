@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Represaliadas encaja con lectores adultos interesados en la memoria biográfica, la historia y su tratamiento mediante la narrativa gráfica. Sus 400 páginas plantean una lectura de mayor extensión que un cómic breve y se alejan de quienes buscan ficción gráfica exclusivamente de entretenimiento.",
+      "texto": "Represaliadas, de Isabel Ruiz Ruiz, se sitúa entre la historia, las biografías y la narrativa gráfica. Su título centra la atención en mujeres que han sufrido represalias, mientras que su clasificación combina el interés por las experiencias personales con su dimensión histórica.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 400 páginas en castellano y proporciona una encuadernación rígida para proteger un volumen de considerable extensión. El soporte físico favorece la consulta repetida de las páginas y permite apreciar la composición gráfica sin depender de una pantalla.",
+      "texto": "Ilustropos presenta Represaliadas, de Isabel Ruiz Ruiz, en tapa dura, con 400 páginas en castellano. Esta edición impresa reúne una obra vinculada a la historia, las biografías y la narrativa gráfica, con una extensión de 400 páginas y publicación editorial en julio de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Che / Evita, de Héctor Germán Oesterheld y Alberto Breccia, comparte con Represaliadas, de Isabel Ruiz Ruiz, el interés por figuras humanas vinculadas a la historia y su representación mediante narrativa gráfica. La diferencia está en los protagonistas anunciados: Che / Evita identifica expresamente a Che y Evita, mientras que Represaliadas utiliza una denominación colectiva femenina.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419940568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3fd9975e0b53e412",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -1,41 +1,45 @@
 {
   "id": "isbn-9791370273637",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "AGA_A_3051_03. Instalación de pequeñas infraestructuras de protección de cultivos. AGA_C_001_3B de Miguel Ángel Maya Álvarez encaja con alumnado de AGA_C_001_3B que necesita montar protecciones de cultivo. No encaja con quien busca narrativa o fundamentos agronómicos generales sin foco en infraestructuras pequeñas.",
+      "texto": "AGA_A_3051_03. Instalación de pequeñas infraestructuras de protección de cultivos. AGA_C_001_3B, de Miguel Ángel Maya Álvarez, trata esa instalación concreta dentro de Manuales y formación. Sus 120 páginas lo mantienen como unidad específica, no como tratado agrícola amplio.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 120 páginas de AGA_A_3051_03. Instalación de pequeñas infraestructuras de protección de cultivos. AGA_C_001_3B se prestan al trabajo con esquemas en clase. En Kindle, el texto de IC Editorial queda disponible en el móvil durante la instalación en campo.",
+      "texto": "IC Editorial publica AGA_A_3051_03. Instalación de pequeñas infraestructuras de protección de cultivos. AGA_C_001_3B en tapa blanda, con 120 páginas y fecha 2026-09-01. También figura en Kindle el manual de Miguel Ángel Maya Álvarez. Los formatos disponibles no incluyen tapa dura, así que las opciones son impreso en tapa blanda o digital.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "AGA_A_3051_04. Siembra y trasplante de plantas. AGA_C_001_3B comparte autor y certificado, pero trata siembra y trasplante. Este título trata la instalación de pequeñas infraestructuras de protección.",
+      "texto": "AGA_A_3053_04. Preparación de plantas para comercialización. AGA_C_001_3B comparte conjunto y autor, aunque pasa a la comercialización de plantas. Infraestructuras e instalaciones agrícolas. AGA_B_0408. trata infraestructuras con un alcance agrícola más amplio.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370274085"
+        "isbn-9791370273149",
+        "isbn-9791388464287"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f574c2077bd9d7c",
+  "fuente_hash": "38947d5f9ac2e97d",
   "origen": "meta-web"
 }

@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jaime Pasquier reúne sabiduría antigua para la vida moderna en 154 páginas. Encaja con quien busque desarrollo personal y filosofía en lectura corta; no encaja con quien prefiera una novela o un manual técnico.",
+      "texto": "La vida virtuosa: Sabiduría antigua para la vida moderna, de Jaime Pasquier, relaciona principios filosóficos antiguos con cuestiones de desarrollo personal contemporáneo. Interesa a lectores que buscan reflexionar sobre la virtud y su aplicación a la vida actual. Su enfoque combina filosofía, ensayo y autoayuda.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle permiten elegir entre papel y pantalla para La vida virtuosa: Sabiduría antigua para la vida moderna, de Jaime Pasquier. Las 154 páginas en tapa blanda se prestan a relectura con notas al margen, útil en desarrollo personal y filosofía. En Kindle se lleva en el móvil para leer por partes durante el día.",
+      "texto": "La vida virtuosa: Sabiduría antigua para la vida moderna se ofrece en tapa blanda y Kindle. La edición impresa tiene 154 páginas y está publicada en castellano por Jaime Pasquier. Kindle constituye la alternativa digital, mientras que el ejemplar en papel está identificado con el ISBN 9798240837814.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
-        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Criticón: sabiduría práctica (Quintaesencia), de Baltasar Gracián, comparte con La vida virtuosa: Sabiduría antigua para la vida moderna el interés por relacionar la sabiduría con la conducta personal. El primero anuncia una orientación hacia la sabiduría práctica, mientras que el segundo plantea expresamente trasladar principios antiguos a la vida moderna.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434436770"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2f7ab044c6913bc2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Legado de la Rosa / The Rose Legacy (Academia Valrose 1) se orienta a lectores juveniles que buscan fantasía con elementos románticos. La clasificación editorial reúne fantasía, romance y novela juvenil, por lo que encaja con quienes desean combinar esos géneros. No responde a la búsqueda de una novela realista sin componentes fantásticos.",
+      "texto": "Academia Valrose 1 marca el arranque de El Legado de la Rosa / The Rose Legacy (Academia Valrose 1), de Claudia Ramírez Lomelí. La academia y la rosa del título sitúan la fantasía juvenil en ese marco escolar nombrado.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Legado de la Rosa / The Rose Legacy (Academia Valrose 1) está disponible en tapa blanda, con 512 páginas en castellano. Esta edición física permite leer una novela extensa sin depender de un dispositivo electrónico. Por su longitud, conviene tener en cuenta el espacio que ocupará al transportarla o guardarla en una estantería.",
+      "texto": "512 páginas, en tapa blanda, es la única presentación de Academia Valrose 1. Claudia Ramírez Lomelí firma este primer volumen en castellano.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sangre de dragón (Academia Bloodwing 1) Edición limitada con cantos tintados también abre una academia numerada, Bloodwing frente a Valrose, y añade cantos tintados. Aurora (La Academia, 2): Edición limitada a precio especial (Colección Especial) es un segundo volumen de academia, mientras El Legado de la Rosa / The Rose Legacy (Academia Valrose 1) es el primero.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408316459",
+        "isbn-9788408325635"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f34e5e94afb3d99a",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

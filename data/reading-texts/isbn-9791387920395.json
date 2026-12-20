@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue manhwa de fantasía y romance en formato cómic y novela gráfica. El país donde el dragón hace llover nº 02: 2 (Manhwa), de Summer, continúa una historia juvenil; el título lo identifica como el n.º 2 y no es entrada para quien busque una novela solo en texto.",
+      "texto": "El país donde el dragón hace llover nº 02: 2 (Manhwa), de Summer, pertenece al cómic juvenil y combina fantasía y romance. El título lo identifica como el n.º 02, dentro de una serie de manhwa que utiliza la figura del dragón como elemento central de su denominación.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda y son 248 páginas. Ese formato de Planeta Cómic se abre bien para viñetas y se guarda fácil en estantería.",
+      "texto": "Planeta Cómic publica El país donde el dragón hace llover nº 02: 2 (Manhwa) en tapa blanda, con 248 páginas en castellano. Esta edición de Summer lleva el ISBN 9791387920395 y tiene fecha de publicación editorial 2026-07-15.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El país donde el dragón hace llover nº 01: 1 (Manhwa), de Summer, es la referencia directa para comparar las entregas de esta serie de fantasía y romance. Los títulos identifican el primer volumen como n.º 01 y El país donde el dragón hace llover nº 02: 2 (Manhwa) como n.º 02, de modo que la diferencia comprobable es su posición dentro de la colección.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387920722"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e97b183ba100521e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

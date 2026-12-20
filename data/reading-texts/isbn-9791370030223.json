@@ -1,32 +1,41 @@
 {
   "id": "isbn-9791370030223",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales que buscan lo esencial en hematología e inmunología en 260 páginas. No encaja con quien necesita un tratado extenso ni con una lectura infantil o de ocio.",
+      "texto": "Priya Sriskandarajah resume lo esencial en hematología e inmunología, dos materias en un solo manual. Quien estudia o repasa esas dos áreas juntas tiene aquí ese recorte, publicado por Elsevier.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hay tapa blanda y Kindle para este manual de Priya Sriskandarajah, publicado por Elsevier en castellano con 260 páginas. La tapa blanda conviene para estudiar en mesa, marcar páginas y volver a un apartado sin depender de batería. El Kindle conviene para llevar las 260 páginas en el móvil o en un lector y consultar hematología e inmunología en desplazamientos, aunque subrayar y hojear resulta menos directo que en papel.",
+      "texto": "Elsevier lo edita en tapa blanda con 260 páginas. Lo esencial en hematología e inmunología también está en Kindle, sin edición en tapa dura entre los formatos citados.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inmunología se limita a una de las dos materias del título de Priya Sriskandarajah. Lo esencial en hematología e inmunología suma hematología e inmunología y anuncia un planteamiento de lo esencial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370030230"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a7d9f4be851314f",
+  "fuente_hash": "2b64715c066171e2",
   "origen": "meta-web"
 }

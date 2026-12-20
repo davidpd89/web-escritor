@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica y misterio que aceptan 592 páginas de María Villamayor. El título lo identifica como el n.º 3, algo relevante para quien quiera seguir el orden de Las doce llaves.",
+      "texto": "Las doce llaves llega a su entrega identificada en el título como la n.º 3 con Lienzo de sangre, de María Villamayor. Sus 592 páginas combinan novela histórica, misterio y arte, un planteamiento para seguir la serie en orden.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda en edición de bolsillo de Booket, pensada para llevar un volumen de 592 páginas con menos rigidez. Es el formato disponible para esta edición.",
+      "texto": "592 páginas en libro de bolsillo definen la edición de Booket de Lienzo de sangre: Las doce llaves, 3 (Novela), de María Villamayor. Salió el 2025-07-09 en tapa blanda y no hay otro formato disponible para esta tercera entrega identificada en el título.",
       "evidencias": [
-        "formatos_disponibles",
+        "numero_paginas",
         "edicion",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lienzo de sangre (Autores Españoles e Iberoamericanos), también de María Villamayor, es la referencia más cercana dentro de su propia serie. Aquitania: Edición limitada a precio especial (Colección Especial), de Eva García Sáenz de Urturi, ofrece otro cruce de historia y misterio con una protagonista y una época distintas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408286233",
+        "isbn-9788408326649"
       ]
     }
   ],

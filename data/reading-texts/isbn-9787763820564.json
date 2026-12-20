@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miscelánea. Antipoesía, pseudopoesía y cosas hechas con pala, de Jose Luis Molano San Miguel, encaja con quien busca poesía breve y experimental. No encaja con quien espera una antología clásica o un poemario narrativo extenso, pues son 104 páginas de piezas diversas.",
+      "texto": "Jose Luis Molano San Miguel reúne en Miscelánea. Antipoesía, pseudopoesía y cosas hechas con pala un conjunto breve de 104 páginas en castellano. Su tono irónico y fragmentario encaja con lectores atraídos por la poesía heterodoxa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Miscelánea. Antipoesía, pseudopoesía y cosas hechas con pala, de Jose Luis Molano San Miguel, tiene 104 páginas en Tapa blanda de Punto Rojo Editorial. Solo está en ese formato, por lo que la lectura es en papel y permite subrayar a mano. Con ese tamaño se lee de un tirón y se lleva sin peso.",
+      "texto": "Punto Rojo Editorial edita Miscelánea. Antipoesía, pseudopoesía y cosas hechas con pala en Tapa blanda, con 104 páginas fechadas el 2026-10-01. La ficha no contempla alternativas en tapa dura ni formato electrónico, por lo que la edición en Tapa blanda es la referencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
         "edicion",
-        "formato_edicion"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Bitácora de un instante, de Miguel Ángel Guinea Cabrera, Miscelánea. Antipoesía, pseudopoesía y cosas hechas con pala comparte la brevedad del formato poético, pero se aparta por su giro hacia la antipoesía. Con Asuntos del cielo, de Miguel Hernández, la diferencia reside en el registro lírico clásico frente al planteamiento de 104 páginas de este volumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788412680058",
+        "isbn-9780244159801",
+        "isbn-9791387650452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00f75a15cea4f16a",
-  "origen": "meta-web"
+  "fuente_hash": "557b81ef12f93b68",
+  "origen": "gemini-web"
 }

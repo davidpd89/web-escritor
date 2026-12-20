@@ -4,20 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los tontos encaja con lectores que buscan relatos de narrativa contemporánea en lugar de una novela extensa. La obra de Joan Silber cuenta con 260 páginas y se publica en castellano. Su clasificación como relatos la aleja de quienes prefieren una única historia desarrollada en formato de novela.",
+      "texto": "Joan Silber reúne Los tontos en 260 páginas, una extensión mayor que la habitual en un libro breve de relatos. Chai Editora lo presenta en castellano para leer piezas cortas con continuidad de autora.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los tontos se ofrece en tapa blanda, con 260 páginas en castellano. Esta edición de Chai Editora permite leer en papel una obra clasificada como relatos y repartir su lectura en distintas sesiones. La encuadernación flexible facilita llevar el volumen y guardarlo sin ocupar tanto espacio como una edición rígida.",
+      "texto": "Joan Silber se lee en Los tontos únicamente en tapa blanda, con 260 páginas en castellano de Chai Editora. No hay tapa dura, Kindle ni audiolibro, pese a ser un volumen de relatos más extenso que un libro breve.",
       "evidencias": [
+        "autores",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
@@ -25,10 +26,23 @@
         "editorial",
         "categorias"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los niños tontos, de Ana María Matute, comparte la palabra tontos con Los tontos de Joan Silber, pero añade niños al título. Esa diferencia marca el contraste frente a este volumen de 260 páginas sin esa referencia infantil en el nombre.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788437635712"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "132e98d65815d848",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

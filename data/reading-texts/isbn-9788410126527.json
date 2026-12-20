@@ -4,38 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de fantasía juvenil y cómic y novela gráfica que siguen la serie de Iwamoto Nao. No encaja con quien no quiera continuar saga, porque el título lo identifica como el n.º 7 y forma parte de aventuras en 192 páginas.",
+      "texto": "El título Los siete caballeros del reino Marronnier 7 (Edición especial) identifica esta entrega como la número 7 de la serie de Iwamoto Nao. Su clasificación combina cómic y novela gráfica con fantasía, aventuras y narrativa juvenil, y sitúa el reino Marronnier como referencia central de la obra.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Es la Edición especial de Fandogamia Editorial, C.b., en castellano y tapa blanda, con 192 páginas. Aparece catalogada como cómic y novela gráfica, aventuras, fantasía y novela juvenil, con publicación en julio de 2026.",
+      "texto": "La denominación Edición especial forma parte del título de Los siete caballeros del reino Marronnier 7 (Edición especial). Fandogamia Editorial, C.b. publica esta versión en castellano el 16 de julio de 2026, con el ISBN 9788410126527. El título la identifica como el n.º 7.",
       "evidencias": [
-        "edicion",
+        "titulo",
         "editorial",
+        "fecha_publicacion",
         "idioma",
-        "numero_paginas",
-        "categorias",
-        "fecha_publicacion"
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 192 páginas propias de tomo de manga. En tapa blanda se colecciona junto a los otros números y pesa poco para llevar.",
+      "texto": "Los siete caballeros del reino Marronnier 7 (Edición especial) se presenta en un volumen de 192 páginas con tapa blanda. Esta publicación de Fandogamia Editorial, C.b. corresponde a la obra de Iwamoto Nao y está editada en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los siete caballeros del reino Marronnier 9 (Ed. especial) es la comparación más directa para Los siete caballeros del reino Marronnier 7 (Edición especial): ambos títulos pertenecen a la misma serie de Iwamoto Nao y se presentan como ediciones especiales. La diferencia identificable es la numeración: uno lleva el 9 y el otro el 7, lo que permite distinguir ambas entregas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410126787"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4a1ae702b9683a84",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

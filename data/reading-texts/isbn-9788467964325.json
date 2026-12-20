@@ -1,34 +1,42 @@
 {
   "id": "isbn-9788467964325",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La historia cinematográfica de Conan el barbaro: La historia oficial de la pelicula (Libros ilustrados) interesa a quienes buscan libros ilustrados relacionados con el cine. John Walsh firma un volumen de 176 páginas publicado por Norma Editorial. Su enfoque editorial lo aleja de quien busca una novela de aventuras convencional.",
+      "texto": "John Walsh firma Conan el barbaro dentro de Libros ilustrados, con la historia oficial como planteamiento anunciado en el título. El volumen tiene 176 páginas y se incluye en arte y diseño.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 176 páginas y encuadernación en tapa dura, Conan el barbaro: La historia oficial de la pelicula (Libros ilustrados) se presenta como un volumen físico de consulta. Este formato permite conservarlo en una biblioteca y volver a sus contenidos ilustrados sin depender de un dispositivo electrónico. Norma Editorial publica esta edición en castellano.",
+      "texto": "Norma Editorial lo edita en tapa dura como único formato disponible. Son 176 páginas en castellano.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "idioma",
         "editorial",
-        "categorias"
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El rodaje de la odisea (Libros ilustrados), de James Mottram, comparte la colección Libros ilustrados con Conan el barbaro. La diferencia está en el foco anunciado: un rodaje frente a la historia oficial que nombra el título de John Walsh.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467984392"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41af801dcbc33906",
-  "origen": "copilot-web"
+  "fuente_hash": "ce25afbf40e0720e",
+  "origen": "meta-web"
 }

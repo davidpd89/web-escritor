@@ -1,28 +1,42 @@
 {
   "id": "isbn-9788413514819",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes, investigadores y lectores adultos interesados en los estudios literarios y la representación de la autonomía femenina. Encaja menos con quienes buscan leer directamente las novelas de Carmen de Burgos o encontrar una biografía convencional de la escritora.",
+      "texto": "Carmen de Burgos (1867–1932) centra este estudio de Claudia Cristina Martino sobre la figura de la escritora y periodista en la narrativa. Su análisis divide el trabajo en escritos no narrativos y periodísticos, y en cuatro grupos temáticos de ficción vinculados al viaje y a la mujer moderna. Quienes buscan una aproximación crítica a esos textos encuentran aquí un recorrido estructurado por temas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 452 páginas de análisis literario. La división entre producción periodística y narrativa permite organizar la lectura por ámbitos de estudio, mientras que el ejemplar físico facilita marcar pasajes y recuperar anotaciones durante el trabajo académico.",
+      "texto": "Editorial Universidad de Almería publica esta edición en tapa blanda con 452 páginas. El ejemplar reúne el estudio completo en castellano bajo el sello de Universidad de Almería, con fecha de publicación del 2026-10-30.",
       "evidencias": [
+        "editorial",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El viaje traducido: Autoras de habla alemana por España e Hispanoamérica (Babélica) comparte el enfoque en autoras y en el viaje como eje de lectura. Frente a ese volumen centrado en el paso de escritoras de habla alemana por el mundo hispano, esta obra de Claudia Cristina Martino examina la trayectoria y los grupos temáticos en torno a Carmen de Burgos.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387789886"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c060058a87ea2787",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b07a79f40751b7e5",
+  "origen": "gemini-web"
 }

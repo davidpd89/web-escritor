@@ -1,30 +1,50 @@
 {
   "id": "isbn-9781971710600",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un análisis de derechos humanos en México de Silvia María Morales Gómez, Mateo Ovando Arias y necesita un manual de 524 páginas. No encaja si quiere narrativa contemporánea o una lectura breve, porque Justicia y Dignidad. Un análisis multidimensional de los derechos humanos en México: Justicia social, derecho constitucional y desafíos contemporáneos se incluye en poder y política y derecho.",
+      "texto": "Silvia María Morales Gómez y Mateo Ovando Arias firman un análisis multidimensional de los derechos humanos en México de 524 páginas, catalogado entre Manuales y formación, Derecho y poder y política. Encaja con quienes necesitan un desarrollo extenso de derecho constitucional y desafíos contemporáneos más que una síntesis divulgativa.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Justicia y Dignidad. Un análisis multidimensional de los derechos humanos en México: Justicia social, derecho constitucional y desafíos contemporáneos ofrece 524 páginas en la edición de Editorial Musa para consultar y subrayar. En Kindle, esas 524 páginas se llevan completas en el móvil y permiten búsquedas rápidas del texto.",
+      "texto": "Editorial Musa publica en castellano Justicia y Dignidad. Un análisis multidimensional de los derechos humanos en México: Justicia social, derecho constitucional y desafíos contemporáneos, de Silvia María Morales Gómez y Mateo Ovando Arias, con 524 páginas y fecha 2026-10-14. Permite elegir entre Tapa blanda y Kindle, con la referencia Tapa blanda · Editorial Musa asociada al ISBN 9781971710600.",
+      "evidencias": [
+        "editorial",
+        "idioma",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "edicion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Derecho, justicia y sostenibilidad económica (Estudios), de Alicia Gonzalez Navarro, Giovanni Fonte M, este libro se centra en los derechos humanos en México a lo largo de 524 páginas. Con La implantación de la Mediación en España, de Aldona Ziaja comparte el terreno jurídico del catálogo, pero difiere en el ámbito territorial y en la extensión indicada.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370610616",
+        "isbn-9791388243035"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f499d81c739de90f",
-  "origen": "meta-web"
+  "fuente_hash": "237b84085d35d2d0",
+  "origen": "gemini-web"
 }

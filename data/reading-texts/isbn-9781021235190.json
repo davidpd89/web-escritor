@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer poesía en un volumen breve como Pétalos, de José Inés Novelo. Sus 110 páginas permiten leer poema a poema, en sesiones cortas, y releer los que más llamen la atención. No encaja con quien busque una novela, un relato largo o un estudio sobre poesía.",
+      "texto": "José Inés Novelo firma Pétalos, un libro incluido en poesía e historia por la editorial. Quien busca poesía bajo un título de una sola palabra, Pétalos, y con ese autor, lo localiza sin ambigüedad.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es la tapa blanda de Legare Street Press, en castellano. Con 110 páginas cabe en un bolso y se lee en pocas sesiones, lo que ayuda a una lectura pausada de los poemas. En papel permite volver atrás y releer un poema concreto sin depender de una pantalla.",
+      "texto": "110 páginas componen Pétalos de José Inés Novelo, publicado por Legare Street Press el 2023-07-18. El ISBN 9781021235190 identifica esta presentación en castellano. La opción disponible es Tapa blanda, sin tapa dura ni formato digital para este libro de poesía.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cantos Pastorales..., de Alexander Pope, también remite a una forma poética, pero declara el registro pastoril en el título. Pétalos de José Inés Novelo opta por una imagen floral breve sin anunciar cantos ni ambiente pastoril.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021290861"
       ]
     }
   ],

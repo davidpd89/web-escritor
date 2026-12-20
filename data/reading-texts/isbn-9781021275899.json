@@ -1,29 +1,41 @@
 {
   "id": "isbn-9781021275899",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en herrar caballos de montar y de coche, con observaciones sobre los caballos. No encaja con quien busca equitación general sin entrar en el herrado.",
+      "texto": "Herrar caballos de montar y de coche es el asunto de Étienne Guillaume Lafosse, que añade observaciones y descubrimientos sobre los caballos. Quien busque herrado aplicado a esos dos usos del caballo encuentra el tema delimitado en el título. Las 182 páginas concentran esa práctica, sin convertirla en un tratado general de doma.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y tiene 182 páginas sobre herrar caballos de montar y de coche, con observaciones de Étienne Guillaume Lafosse. Su tamaño facilita consultarlo antes de herrar y repasarlo después sin cargar un manual voluminoso. Para quien solo quiere leerlo una vez en casa, también se recorre en pocas sesiones.",
+      "texto": "182 páginas componen esta edición de Legare Street Press en tapa blanda. La fecha editorial registrada es 2023-07-18.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte De Amansar I Domar Caballos I Mulos: De Quitarles Sus Vicios I Darles Gracias I Habilidades, Segun El Sistema Rarey trata doma y vicios, no el herrado de Lafosse. Ambos se ocupan del manejo del caballo desde tareas distintas.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021243836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0affbc4b5b38b41a",
+  "fuente_hash": "889f2509e0c7676f",
   "origen": "meta-web"
 }

@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un testimonio en castellano sobre cuidar desde la distancia, contado por McGlothin Davis, PhD, RN, Mary en primera persona. No encaja con quien espera ficción, poesía o manual técnico, porque la editorial lo incluye en biografías y memorias, ensayo y familia y crianza.",
+      "texto": "El cuidado de otra persona cuando existe una separación física es el asunto anunciado en Hacer la diferencia: cuidar desde la distancia. McGlothin Davis, PhD, RN, Mary presenta una obra vinculada a las experiencias personales y al ámbito familiar, con el cuidado a distancia como tema central.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hacer la diferencia: cuidar desde la distancia está en Tapa blanda, con 172 páginas en edición de Mcglothin Davis, Inc. Ese formato permite subrayar experiencias y llevar el libro en desplazamientos, sin versión en audio o digital indicada.",
+      "texto": "Hacer la diferencia: cuidar desde la distancia se presenta en tapa blanda y tiene 172 páginas. Mcglothin Davis, Inc. publica esta edición en castellano, identificada con el ISBN 9798991374316 y fechada editorialmente el 28 de septiembre de 2026.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Libro de familia: Historia de un corazón itinerante (No ficción) comparte con Hacer la diferencia: cuidar desde la distancia el interés por las experiencias personales relacionadas con los vínculos familiares. El título de Amparo Aragón presenta una historia familiar asociada al desplazamiento, mientras que McGlothin Davis, PhD, RN, Mary centra su obra en el cuidado ejercido desde lejos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410274808"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "33ca76fc986eefe2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

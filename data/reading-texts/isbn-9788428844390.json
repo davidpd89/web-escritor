@@ -1,29 +1,49 @@
 {
   "id": "isbn-9788428844390",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con quienes buscan reflexión espiritual contemporánea y pastoral aplicada; no encaja con lectores ajenos a la temática religiosa o que prefieren ficción. Víctor Ricardo Moreno Holguín firma esta entrega editada por PPC Editorial.",
+      "texto": "Víctor Ricardo Moreno Holguín propone Monjes Urbanos para la sed mística en las urbes y la crisis de formas religiosas convencionales. Quien busca prácticas contemplativas cotidianas encontrará un itinerario espiritual integral.",
       "evidencias": [
         "autores",
-        "editorial",
-        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Consecratio mundi frente a fuga mundi resume la propuesta de transformar la realidad desde dentro. Sencillez, presencia y compasión articulan ese entrenamiento modular y escalable.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Su edición en tapa blanda reúne 192 páginas en un formato manejable para lectura diaria o grupos de estudio. También sirve como obsequio discreto dentro de una biblioteca pastoral.",
+      "texto": "Víctor Ricardo Moreno Holguín expone su itinerario contemplativo en 192 páginas en tapa blanda. PPC Editorial lo coloca como número 49 de Pastoral Aplicada. Ese impreso es el único formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Es justo y necesario dar gracias por Cristo (Pastoral Aplicada) comparte colección y trata el prefacio de la misa. Monjes Urbanos: Místicos para el siglo XXI: 49 (Pastoral Aplicada) se centra en contemplación urbana y consecratio mundi.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788428844147"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8365404e24de0cf5",
-  "origen": "gemini-web"
+  "fuente_hash": "fbae8cd346876b3f",
+  "origen": "meta-web"
 }

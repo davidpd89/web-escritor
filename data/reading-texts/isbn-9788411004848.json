@@ -4,39 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien sigue a Manuela Carmena en biografías y memorias y política y actualidad, con 256 páginas en castellano. No es para quien evita el ensayo político, porque La joven política: Un alegato por la tolerancia y crítico con los partidos (BIOGRAFÍA Y MEMORIAS) es un alegato por la tolerancia y crítico con los partidos.",
+      "texto": "Manuela Carmena reúne en La joven política: Un alegato por la tolerancia y crítico con los partidos (BIOGRAFÍA Y MEMORIAS) una mirada personal sobre la vida pública. Resulta legible en 256 páginas para quien siga el debate sobre tolerancia y partidos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Expone una mirada a la participación pública desde la experiencia municipal, con énfasis en la tolerancia y la distancia frente a las dinámicas de los partidos. El libro de Manuela Carmena de 256 páginas se edita en tapa blanda por Ediciones Península.",
+      "texto": "Tolerancia y crítica hacia los partidos estructuran este texto de Ediciones Península fechado en abril de 2026. Combina el registro de biografías y memorias con cuestiones de poder y política.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "edicion",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, Kindle y Audiolibro, con 256 páginas. La Tapa blanda de Ediciones Península sirve para subrayar, el Kindle para llevarlo en el móvil y el Audiolibro para escuchar La joven política: Un alegato por la tolerancia y crítico con los partidos (BIOGRAFÍA Y MEMORIAS) sin páginas.",
+      "texto": "Tapa blanda, Kindle y audiolibro conviven en el catálogo para La joven política: Un alegato por la tolerancia y crítico con los partidos (BIOGRAFÍA Y MEMORIAS). La edición física de Ediciones Península reúne 256 páginas en es, identificada con el ISBN 9788411004848 y fechada el 2026-04-08. Elegir entre papel, lectura electrónica o audio depende de si se prioriza el volumen impreso del sello o los formatos digitales y sonoros.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "titulo"
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, aquí la propia Manuela Carmena firma el alegato. Respecto a Salirse del tablero: Crónica de una generación que creyó cambiar la política y el periodismo (y acabó rota) (No ficción), de Sergio Gregori, comparte el cruce entre política y memoria con un enfoque en primera persona.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466684279",
+        "isbn-9788430628537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "530f24628bceba42",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

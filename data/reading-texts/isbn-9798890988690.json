@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mexikid: Sueña / Mexikid: Dreams: A Graphic Memoir se dirige a lectores juveniles interesados en las memorias narradas mediante recursos gráficos. Su enfoque autobiográfico lo diferencia de los cómics de ficción y de las biografías tradicionales escritas únicamente en prosa.",
+      "texto": "Mexikid: Sueña / Mexikid: Dreams: A Graphic Memoir presenta a Pedro Martín en memoria gráfica de 320 páginas. La combinación de memoria personal y viñeta lo separa de una biografía escrita solo en prosa.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mexikid: Sueña / Mexikid: Dreams: A Graphic Memoir se publica en tapa blanda, con 320 páginas en castellano. Esta edición física permite recorrer sus páginas gráficas y conservar el volumen para futuras lecturas, sin depender de un dispositivo electrónico.",
+      "texto": "Vintage Espanol publica 320 páginas en tapa blanda y castellano de Pedro Martín. Mexikid: Sueña no suma Kindle ni audiolibro recogidos, así que la memoria gráfica se lee en ese impreso.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "idioma",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aristóteles, de Alecos Papadatos, también es novela gráfica centrada en una figura nombrada en el título. Mexikid: Sueña / Mexikid: Dreams: A Graphic Memoir se presenta como memoria gráfica de Pedro Martín, no como biografía de un personaje histórico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388003332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b56fd7dbe205f4b9",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

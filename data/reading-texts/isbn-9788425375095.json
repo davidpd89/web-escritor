@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A.J. Finn firma una novela de intriga de 544 páginas para adultos que leen misterio y thriller. Quien prefiera novelas breves o sin tensión sostenida tendrá aquí una lectura larga de género.",
+      "texto": "A.J. Finn firma La mujer en la ventana (Novela de intriga), una novela de intriga de 544 páginas. Quien busca misterio en formato largo, dentro de Novela de intriga, encuentra aquí esa extensión.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda, Kindle y audiolibro cubren tres usos: papel en casa, móvil para las 544 páginas y escucha en desplazamientos. Para regalo, el ejemplar impreso de Grijalbo es la opción visible.",
+      "texto": "Grijalbo ofrece La mujer en la ventana (Novela de intriga) en tapa blanda, Kindle y audiolibro. La edición impresa en castellano suma 544 páginas, frente a la lectura en Kindle y la escucha en audiolibro.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La academia (Novela de intriga) comparte la colección Novela de intriga con La mujer en la ventana (Novela de intriga). Una anuncia una academia y la otra a una mujer en la ventana, dos puntos de partida distintos para la intriga.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425365805"
       ]
     }
   ],

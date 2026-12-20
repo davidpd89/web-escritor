@@ -1,27 +1,40 @@
 {
   "id": "isbn-9788410856417",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales y estudiantes que necesitan un tratado de extranjería amplio para consulta continuada. Sus 1500 páginas indican una obra de referencia extensa, poco adecuada para quien busca una visión breve o una primera aproximación ligera.",
+      "texto": "Alberto Palomar Olmeda y Carmen Perez Gon firman Tratado de Extranjería (Gran tratado) para una consulta jurídica sobre extranjería. La etiqueta Gran tratado y sus 1500 páginas indican un alcance extenso, no una introducción breve.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, el volumen de 1500 páginas queda mejor protegido para permanecer en una biblioteca de despacho y consultarse a menudo. Es el único formato disponible, así que la elección pasa por asumir un libro físico voluminoso y no una edición para móvil.",
+      "texto": "1500 páginas componen el ejemplar de Aranzadi en tapa dura. Tratado de Extranjería (Gran tratado) aparece solo en ese formato.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Menores, jóvenes y adicciones (Gran tratado) comparte la etiqueta Gran tratado con Tratado de Extranjería (Gran tratado). Cambia la materia por completo: menores, jóvenes y adicciones frente a extranjería.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410857131"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cbacbbeb7e9efa8a",
+  "fuente_hash": "877663340c7f3e65",
   "origen": "meta-web"
 }

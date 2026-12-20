@@ -1,42 +1,42 @@
 {
   "id": "isbn-9786073864244",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos que buscan un libro de economía firmado por Arturo Elías Ayub. No encaja con quien espera una novela o un manual técnico, ya que el título lo presenta como El emprendedor (Edicion Especial) / The Entrepreneur (Special Edition) y suma 200 páginas.",
+      "texto": "Arturo Elías Ayub centra El emprendedor (Edicion Especial) / The Entrepreneur (Special Edition) en la figura del emprendedor. Quien busca economía y empresa desde ese perfil tiene el tema en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa dura para esta edición de 200 páginas. La cubierta rígida lo hace más adecuado para conservarlo o entregarlo como regalo que para llevarlo a diario en un bolsillo.",
+      "texto": "Grijalbo Mondadori ofrece tapa dura y tapa blanda para esta edición especial. La referencia de 200 páginas corresponde a la edición en tapa dura recogida en edición.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El título más cercano es El negociador: Consejos para triunfar en la vida y en los negocios (Crecimiento personal), también de Arturo Elías Ayub. La diferencia está en el foco que anuncian ambos títulos, el emprendedor en un caso y la negociación en el otro.",
+      "texto": "El negociador: Consejos para triunfar en la vida y en los negocios (Crecimiento personal) comparte autor, Arturo Elías Ayub, pero cambia emprendedor por negociador. El arte de hacer preguntas: El método socrático para triunfar en la vida y en los negocios (Crecimiento personal) se apoya en el método socrático.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425371981"
+        "isbn-9788425371981",
+        "isbn-9788425374470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d75f9f4dedfe3aa4",
+  "fuente_hash": "853fd7c1b014a23f",
   "origen": "meta-web"
 }

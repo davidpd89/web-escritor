@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en reflexionar sobre los desplazamientos forzados desde el pensamiento filosófico y las cuestiones sociales. Su planteamiento ensayístico se distingue de las lecturas que buscan una historia de ficción sobre el desarraigo.",
+      "texto": "Carlos Pereda subtitula Una meditación plebeya su Desplazamientos forzados: Una meditación plebeya (Contrapunto). Quien busque ensayo y filosofía sobre desplazamientos forzados tiene tema y enfoque en el título.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 192 páginas de la edición en tapa blanda permiten distribuir la lectura en sesiones de estudio y reflexión. El soporte impreso facilita el subrayado de argumentos y la recuperación posterior de pasajes concretos.",
+      "texto": "Desplazamientos forzados: Una meditación plebeya (Contrapunto), de Carlos Pereda, consta en tapa blanda con Herder Editorial. Tiene 192 páginas en castellano, fecha del 19 de octubre de 2026 y ningún formato alternativo disponible.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desde lo arruinado: Recomposiciones del mundo entre el deseo y el daño (Contrapunto), de Laura Quintana, comparte la referencia Contrapunto. Desplazamientos forzados: Una meditación plebeya (Contrapunto) nombra el desplazamiento; Laura Quintana nombra lo arruinado y su recomposición.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425454349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eec61a6cb994a075",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

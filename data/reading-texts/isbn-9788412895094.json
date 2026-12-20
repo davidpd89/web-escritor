@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los pequeños cristaleros, de Antonia Roselló Rodríguez, se sitúa en infantil con 52 páginas. Quien busque una novela juvenil larga o lectura para adultos tendrá aquí una propuesta breve y de otro público.",
+      "texto": "Antonia Roselló Rodríguez titula Los pequeños cristaleros un libro infantil donde el oficio de cristaleros aparece en diminutivo. La clasificación editorial lo deja en infantil, sin aventuras ni fantasía añadidas. Con 52 páginas en castellano, se sitúa en una lectura corta para ese público.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Antonia Roselló Rodríguez firma Los pequeños cristaleros en 52 páginas en tapa dura de Ediciones Ekaré, una cubierta que protege mejor un libro infantil que se lee, se presta entre hermanos y se vuelve a abrir al día siguiente. La lista de formatos disponibles se limita a esa edición física, sin tapa blanda más flexible ni Kindle para leer en pantalla. Para regalar o dejar en una estantería infantil, la rigidez compensa; para meterlo en una mochila pequeña, ocupará más que un cuento flexible.",
+      "texto": "Ediciones Ekaré publica Los pequeños cristaleros en tapa dura, fechado el 2026-02-01. Tiene 52 páginas en castellano y es el único formato disponible, sin tapa blanda ni Kindle. Para Antonia Roselló Rodríguez, la referencia física es ese volumen duro y breve de Ediciones Ekaré.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "categorias"
+        "edicion",
+        "titulo",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bienvenido a la granja, de Susaeta Ediciones, comparte brevedad de título infantil con Los pequeños cristaleros. Ana de las tejas verdes: Novela Gráfica, de Mariah Marsden y Brenna Thummler, se diferencia por el rótulo Novela Gráfica y por nombrar a Ana.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417708672",
+        "isbn-9791370341749"
       ]
     }
   ],

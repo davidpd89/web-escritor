@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue cómics de terror y quiere continuar una serie en tomos, con una entrega de 128 páginas. No encaja con quien busca una novela sin dibujo ni con quien prefiere historias autoconclusivas sin continuidad.",
+      "texto": "Jeff Lemire y Gabriel H. Walta firman Carretera fantasma. Tomo 3 (Sillón Orejero), y el título lo identifica como Tomo 3. Astiberri Ediciones lo sitúa en cómic y novela gráfica y terror, en 128 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
+        "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 128 páginas aguantan bien la relectura y el cuidado de las viñetas en la estantería. Al ser el único formato disponible, la elección se reduce a esa edición de Astiberri Ediciones.",
+      "texto": "128 páginas en tapa dura componen este Tomo 3 de Astiberri Ediciones. Es el único formato disponible en Sillón Orejero para Carretera fantasma. Tomo 3 (Sillón Orejero).",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "edicion"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gideon Falls. Edición integral. Libro 1. La leyenda del granero negro (Sillón Orejero), de Jeff Lemire y Andrea Sorrentino, comparte colección y autor. Allí hay un granero sobrenatural; aquí, la carretera fantasma del Tomo 3.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387927714"
       ]
     }
   ],

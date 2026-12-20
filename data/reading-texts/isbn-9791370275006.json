@@ -1,40 +1,54 @@
 {
   "id": "isbn-9791370275006",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a trabajadores y estudiantes del sector del transporte y mantenimiento de vehículos que necesitan formación en seguridad laboral. Su contenido se centra en la prevención de accidentes y enfermedades profesionales, no en el aprendizaje de técnicas de reparación de vehículos.",
+      "texto": "La prevención de accidentes en talleres y puestos de mantenimiento de vehículos es el ámbito formativo de Vicente García Segura y Roberto Pérez Huguet. El manual enseña a reconocer riesgos específicos de cada puesto, interpretar obligaciones laborales y actuar ante emergencias que puedan afectar a los trabajadores.",
       "evidencias": [
         "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Los contenidos se organizan en fundamentos de seguridad laboral, riesgos generales, prevención específica, gestión preventiva y primeros auxilios. Incluyen protección individual y colectiva, planes de evacuación, documentación laboral y evaluación de accidentados. Cada apartado presenta una introducción y termina con un resumen.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 160 páginas de formación sobre seguridad laboral. El soporte impreso permite consultar los procedimientos preventivos durante el estudio y anotar conceptos relacionados con los riesgos de cada puesto.",
+      "texto": "IC Editorial reúne en 160 páginas de tapa blanda la formación sobre riesgos específicos en vehículos, emergencias y primeros auxilios. El ejemplar en castellano, identificado con el ISBN 9791370275006, corresponde a una publicación de Vicente García Segura y Roberto Pérez Huguet.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autores y objetivos formativos con 1782. Prevención de riesgos laborales. Artes gráficas. Ambos manuales estudian la seguridad laboral, pero aplican los conocimientos preventivos a sectores profesionales distintos: el transporte y mantenimiento de vehículos frente a las artes gráficas.",
+      "texto": "1782. Prevención de riesgos laborales. Electricidad y electrónica comparte con el manual sobre vehículos de Vicente García Segura y Roberto Pérez Huguet la formación en riesgos profesionales y normativa preventiva. El primero delimita su ámbito a electricidad y electrónica; el segundo incorpora riesgos por puesto de trabajo, protocolos ante daños y actuaciones de emergencia en el mantenimiento de vehículos.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370275211"
+        "isbn-9791370275259"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3791f356d39aa388",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9c24c545996bdffe",
+  "origen": "copilot-web"
 }

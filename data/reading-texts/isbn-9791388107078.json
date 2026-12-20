@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores infantiles que disfrutan de las aventuras entre amigos, los museos y las historias inspiradas en cuadros. El recorrido por diez ciudades españolas vincula la imaginación de los protagonistas con el patrimonio artístico. Su planteamiento se ajusta menos a quienes buscan aventuras centradas exclusivamente en la acción.",
+      "texto": "Belén Monreal sigue a Iván, Ana y Adrián por museos repartidos entre Valencia, Madrid, Sevilla, Córdoba, Barcelona y Toledo. El cuaderno del abuelo Rafael acompaña a los tres amigos mientras inventan historias ante las obras.",
       "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 116 páginas en castellano y permite llevar el ejemplar durante excursiones o visitas culturales. Las diez historias vinculadas a obras artísticas ofrecen una forma de repartir la lectura entre distintas sesiones. El formato físico permite regresar a los pasajes relacionados con cada museo.",
+      "texto": "Entre pinceles y misterios, de Belén Monreal, sale el 2026-11-10 en castellano con Editorial Sargantana. El impreso en tapa blanda tiene 116 páginas; no hay Kindle ni audiolibro para acompañar el recorrido por museos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El viaje que nadie esperaba: Una aventura en el Camino de Santiago comparte el viaje como motor de la aventura. Entre pinceles y misterios recorre Valencia, Madrid, Sevilla, Córdoba, Barcelona y Toledo tras obras de arte.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409953912"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a5cabfa6e1bc94ba",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

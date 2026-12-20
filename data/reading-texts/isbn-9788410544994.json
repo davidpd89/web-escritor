@@ -1,27 +1,46 @@
 {
   "id": "isbn-9788410544994",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la relación entre el microbioma intestinal y la obesidad, especialmente desde una perspectiva científica. Su planteamiento temático encaja menos con quienes buscan una lectura centrada en recetas, dietas o rutinas de ejercicio.",
+      "texto": "Microbioma intestinal asociada a obesidad, firmado por Marta Cavero Lucas y Noelia Lahoz García, se dirige a lectores de manuales y formación que buscan el vínculo entre microbiota intestinal y obesidad. La obra salió en castellano el 2026-09-15 con una extensión de 55 páginas.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta el contenido sobre microbioma intestinal y obesidad en un volumen de 55 páginas. Es una extensión manejable para consultar el tema en sesiones breves, subrayar conceptos y conservar el ejemplar como material de estudio.",
+      "texto": "Tapa blanda define la única presentación de Microbioma intestinal asociada a obesidad en Monsalvez2007 S.l., con 55 páginas en castellano. El registro corresponde al ISBN 9788410544994 sin alternativa digital ni cubierta rígida.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casos Clínicos de Microbiología e Inmunología, del microorganismo a la respuesta inmunitaria, Parte I, de Andrey Jafeth Álvarez Castillo reúne casos clínicos microbianos e inmunitarios frente al vínculo con obesidad de Microbioma intestinal asociada a obesidad. Bioestadística aplicada al laboratorio clínico, de Lourdes González Muñoz, se centra en métodos estadísticos de laboratorio en lugar de la microbiota intestinal.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410544949",
+        "isbn-9788410544765"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1657ba2759dd91ec",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2f9467f75ad4d3e9",
+  "origen": "gemini-web"
 }

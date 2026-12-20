@@ -1,27 +1,43 @@
 {
   "id": "isbn-9788495223531",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien investiga usos y costumbres del campo d'Elx y necesita precedentes judiciales concretos reunidos por José Antonio García Soler. No encaja con quien busca novela o divulgación general, porque es un texto incluido en derecho.",
+      "texto": "Los usos y costumbres del campo d'Elx, recogidos a partir de precedentes judiciales, son el objeto concreto de José Antonio García Soler. Quien busque jurisprudencia vinculada a ese ámbito local encontrará aquí una recopilación delimitada por lugar y materia.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Con 255 páginas, resulta manejable para consulta en despacho o archivo y para llevar a reuniones de campo.",
+      "texto": "255 páginas reúne la recopilación de José Antonio García Soler sobre el campo d'Elx en su edición en tapa blanda de Grupo M&g Difusión, S.l. Es una edición en castellano fechada el 2026-09-17, sin alternativa en Kindle o audiolibro.",
       "evidencias": [
+        "numero_paginas",
+        "autores",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Recopilación de los trabajos realizados en los 40 años de servicio, también de José Antonio García Soler, reúne trabajos de una trayectoria profesional completa. Recopilacion precedentes judiciales de los usos y costumbres del campo d'Elx acota en cambio su materia a precedentes sobre el campo d'Elx.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788495223524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d192b92fcd5acf2",
+  "fuente_hash": "6190d1d1bed640f2",
   "origen": "meta-web"
 }

@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Fantasía en formato corto y con quien lee Relatos de Carmen Hernández Montalbán; sus 128 páginas en tapa blanda permiten leer por piezas. No encaja con quien evita lo fantástico o quiere una novela larga con una sola trama central.",
+      "texto": "El susurro de los relojes: 81 (Prosa Nostra), de Carmen Hernández Montalbán, reúne 128 páginas en el cruce de fantasía y relatos; el título lo identifica como el n.º 81. Ediciones de la Discreta lo publica en castellano el 2026-11-06.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "categorias",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 128 páginas de Ediciones de la Discreta en castellano. Ese volumen ligero facilita llevarlo encima y abrirlo para anotar, sin alternativa en Kindle o audiolibro.",
+      "texto": "Ciento veintiocho páginas conforman la edición en tapa blanda de Ediciones de la Discreta para El susurro de los relojes: 81 (Prosa Nostra). Solo aparece en tapa blanda dentro de los formatos registrados.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "idioma",
-        "titulo"
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Leyendas de Bécquer: Ilustradas por Teresa Guzmán (Biblioteca Infantil y Juvenil), de María Teresa Guzmán Ruiz conecta con lo fantástico tradicional, pero incorpora ilustraciones y un marco de leyenda. El origen del País de las Maravillas, de Covadonga González-Pola y coautores reúne múltiples firmas en torno a un imaginario coral distinto al volumen de Carmen Hernández Montalbán.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412720914",
+        "isbn-9788410286641"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e6436e05d593dd52",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

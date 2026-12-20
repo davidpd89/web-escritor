@@ -4,19 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que prefieren un libro breve para leer a ratos. Sus 96 páginas y la firma de Rocío Rojas-Marcos lo alejan de quien busque narrativa o una obra extensa.",
+      "texto": "Rocío Rojas-Marcos titula Miedo (VANDALIA) su libro de poesía de 96 páginas. Quien busca un poemario breve en VANDALIA centrado en el miedo desde el título encaja con esa propuesta.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Fundación José Manuel Lara lo publica en tapa blanda con 96 páginas. También consta en Kindle para leer los poemas de Rocío Rojas-Marcos en digital.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite volver a un poema y marcar páginas con facilidad. El Kindle lleva las 96 páginas en el móvil, útil para lecturas cortas fuera de casa.",
+      "modulo": "lecturas_afines",
+      "texto": "De un adiós permanente (VANDALIA), de Jacobo Cortines, comparte VANDALIA pero anuncia un adiós permanente frente al miedo de Rocío Rojas-Marcos. Dime el regreso (VANDALIA), de Jordi Doce, pone el regreso en el título, mientras Miedo (VANDALIA) nombra directamente el miedo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419132802",
+        "isbn-9788419132932"
       ]
     }
   ],

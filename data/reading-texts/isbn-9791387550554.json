@@ -4,25 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia a través de una vida concreta y quiere entender un personaje por su nombre propio. No encaja con quien espera ficción o un ensayo general sin anclaje biográfico.",
+      "texto": "Gil de Echauri y Zárate, de Javier Vicuña Urtasun, se sitúa entre la biografía y la historia, con una figura identificada por su nombre como asunto central. Sus 272 páginas ofrecen una extensión media para lectores interesados en el estudio histórico de personas concretas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en Tapa blanda, con 272 páginas que permiten una lectura seguida y tomar notas en el propio libro. Ese formato de Lamiñarra resulta manejable para llevarlo a clase o a archivo y consultarlo.",
+      "texto": "Lamiñarra publica Gil de Echauri y Zárate en tapa blanda, con 272 páginas en castellano. Esta edición de Javier Vicuña Urtasun reúne el contenido histórico y biográfico en un volumen impreso identificado con el ISBN 9791387550554.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Don Javier de Borbón-Parma, el príncipe místico del carlismo (Memorias y biografías), de Ricardo Mateos Sainz de Medrano, comparte con Gil de Echauri y Zárate el enfoque biográfico sobre figuras vinculadas a la historia. Ricardo Mateos Sainz de Medrano delimita su obra al príncipe místico del carlismo, mientras que Javier Vicuña Urtasun centra la suya en Gil de Echauri y Zárate, a lo largo de 272 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791370204891"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e5dbabb05257ba55",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

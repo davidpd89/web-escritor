@@ -1,29 +1,29 @@
 {
   "id": "isbn-9791387995355",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee cómic y novela gráfica y le interesa Vivo cantando, de Miguel Martínez, en su edición de Diabolo Ediciones. Quien busque un ensayo sobre música o una biografía escrita en prosa no encontrará aquí ese planteamiento, porque la obra se sitúa en el medio gráfico.",
+      "texto": "Vivo cantando, de Miguel Martínez, se incluye en cómic y novela gráfica. La edición alcanza 272 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege bien sus 272 páginas y facilita guardarlo junto a otros volúmenes gráficos. La edición de Diabolo Ediciones se presta a la lectura en casa, con el libro abierto y sin prisas.",
+      "texto": "272 páginas tiene la edición de Diabolo Ediciones en tapa dura. No hay Kindle ni tapa blanda entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Paranoidland (NOVELA GRAFICA HUMOR) comparte el medio y a Miguel Martínez entre sus autores, por lo que quien disfrute de la narración gráfica reconocerá un terreno común. La diferencia está en el tono que marca su propio subtítulo: Paranoidland se presenta como novela gráfica de humor, mientras Vivo cantando no se define por esa etiqueta.",
+      "texto": "Paranoidland (NOVELA GRAFICA HUMOR) reúne a Miguel Martínez entre varios autores y se anuncia como humor, mientras Vivo cantando firma solo Miguel Martínez. La autoría compartida marca la diferencia.",
       "evidencias": [
         "titulo",
         "autores",
@@ -36,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5cd446bacdf5cfd5",
+  "fuente_hash": "3455ec6250048f40",
   "origen": "meta-web"
 }

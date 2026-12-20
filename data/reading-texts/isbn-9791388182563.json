@@ -1,42 +1,61 @@
 {
   "id": "isbn-9791388182563",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nietzsche (Clásicos), de Stefan Zweig, encaja con quien quiere una aproximación breve a la figura de Nietzsche desde el ensayo biográfico. No encaja con quien busque un tratado filosófico sistemático o una biografía extensa.",
+      "texto": "Nietzsche (Clásicos) presenta la trayectoria vital del filósofo desde una perspectiva biográfica y psicológica. Stefan Zweig concede especial importancia a su aislamiento, sus problemas de salud y su deterioro mental, en lugar de organizar el relato como una exposición sistemática de sus teorías.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La nueva traducción de José Rafael Hernández Arias distingue esta edición de Nietzsche (Clásicos), publicada por Arpa Editores. El traductor firma también una introducción contextual y el volumen incorpora veinte imágenes relacionadas con la vida del filósofo; el texto llevaba sin traducirse al español desde 1935.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La soledad de Nietzsche articula el retrato que Stefan Zweig construye en Nietzsche (Clásicos). El relato sigue sus desplazamientos hacia el sur de Europa por motivos de salud, su relación con la música y su pérdida de la razón en Turín, utilizando una aproximación psicológica influida por Freud.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 128 páginas que lo hacen manejable para llevar y anotar. Esa extensión breve favorece la lectura en una o dos sentadas y el préstamo.",
+      "texto": "Nietzsche (Clásicos) se publica en tapa blanda y tiene 128 páginas. Arpa Editores presenta esta versión en castellano con una traducción de José Rafael Hernández Arias, una introducción del mismo especialista y una selección de veinte imágenes biográficas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Freud: Esbozo del alma: 14 (seriecero), de Stefan Zweig, comparte autor y enfoque de retrato de un pensador, pero cambia de protagonista y de escuela. Con La curación por el espíritu, también de Stefan Zweig, coincide en el ensayo biográfico sobre figuras de la cultura, aunque aquí el recorte es un solo nombre, Nietzsche (Clásicos).",
+      "texto": "Freud: Esbozo del alma: 14 (seriecero) comparte con Nietzsche (Clásicos) el interés de Stefan Zweig por figuras vinculadas al pensamiento y la psicología. El primero se centra en Freud, mientras que Nietzsche (Clásicos) reconstruye la vida del filósofo a través de su aislamiento, su enfermedad y el desenlace de su trayectoria personal.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399083750",
-        "isbn-9788466379021"
+        "isbn-9791399083750"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6b4d8ab7e9509a4",
-  "origen": "meta-web"
+  "fuente_hash": "359bacd94130f473",
+  "origen": "copilot-web"
 }

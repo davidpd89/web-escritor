@@ -1,28 +1,51 @@
 {
   "id": "isbn-9788410944336",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en un relato de fe ambientado en el siglo I. No encaja con quien busque historia académica sin testimonios religiosos ni referencias a bendiciones y creencias.",
+      "texto": "Lectores interesados en testimonios cristianos sobre un niño humilde del Imperio romano del siglo I hallan en La historia más grande jamás contada: El relato de un testigo presencial el enfoque de Bear Grylls. El texto subraya persecuciones, cárcel y martirio de testigos, un tono crudo que puede resultar duro.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La transmisión oral y escrita de la fe desde los primeros seguidores hasta el presente vertebra este libro de La Esfera de los Libros. Recoge la cita atribuida al Dr. Billy Graham y retrata el tránsito de un niño humilde a maestro en el Imperio romano del siglo I.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 368 páginas se prestan a leer en casa, marcar pasajes sobre los testigos presenciales y prestarlo o regalarlo en papel. En Kindle, Bear Grylls se lleva en el móvil para seguir el relato ambientado en el Imperio romano durante trayectos, esperas o viajes. La tapa blanda conviene si se quiere ejemplar físico manejable; Kindle, si importa leer sin cargar el libro.",
+      "texto": "Dos ediciones figuran para La historia más grande jamás contada: El relato de un testigo presencial: tapa blanda y Kindle. La edición en castellano de La Esfera de los Libros alcanza 368 páginas en papel, mientras Kindle proporciona la versión electrónica.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "autores",
-        "sinopsis_editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Nosotros que luchamos con Dios: Una nueva perspectiva sobre la mayor historia jamás contada (Divulgación), de Jordan B. Peterson, este libro se apoya en el testimonio de testigos presenciales más que en un comentario divulgativo. Con El poder de las reliquias: Los objetos sagrados que cambiaron la historia, de Margarita Torres, comparte el interés por lo sagrado, aunque aquí prima el relato de persecución frente a los objetos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410944091",
+        "isbn-9788408315537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37c9fe8dad507b17",
-  "origen": "meta-web"
+  "fuente_hash": "7c38678cb6932d66",
+  "origen": "gemini-web"
 }

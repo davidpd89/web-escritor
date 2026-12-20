@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788410651142",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que fotografían y quieren trabajar la abundancia visual con técnicas concretas, de la mano de Antony Zacharias. No encaja con quien busque un manual de cámara básico o una historia de la fotografía.",
+      "texto": "Antony Zacharias reúne 50 técnicas orientadas a capturar la belleza en la abundancia, que es la definición de maximalista que da el subtítulo. Hoaki lo coloca en arte y diseño. El conjunto ocupa 144 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para tenerlo junto a la cámara y consultar mientras se practica. Sus 144 páginas reúnen 50 técnicas, por lo que se lee por bloques y se vuelve a cada una.",
+      "texto": "Hoaki lo edita en tapa blanda, con 144 páginas para las 50 técnicas. No consta otro formato para El fotógrafo maximalista.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fotografía consciente. Una práctica meditativa para capturar instantes únicos, de Paul Sanders, comparte capturar en fotografía. Antony Zacharias anuncia maximalismo y abundancia; Paul Sanders anuncia práctica meditativa e instantes únicos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410651135"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9eaaf422727ad05",
+  "fuente_hash": "3bb9f0c0a971ac02",
   "origen": "meta-web"
 }

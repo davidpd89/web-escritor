@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un matrimonio en alta mar, de Sophie Elmhirst, se sitúa en el ámbito de las biografías y memorias. Sus 256 páginas encajan con lectores adultos interesados en relatos personales vinculados a las relaciones familiares y al entorno marítimo que anuncia el título. No está orientado a quien busca una guía práctica de navegación ni una novela fantástica.",
+      "texto": "Sophie Elmhirst centra Un matrimonio en alta mar en un matrimonio situado en alta mar, como anuncia el título. Quien busca biografías y memorias con ese escenario marítimo tiene aquí 256 páginas en Salamandra. El matrimonio y el mar son los dos ejes que presenta el título.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un matrimonio en alta mar cuenta con una edición en tapa blanda de Salamandra. El volumen tiene 256 páginas, una extensión que permite leerlo por sesiones y conservarlo como ejemplar físico. El formato en papel resulta adecuado para quienes prefieren consultar o releer una obra de carácter biográfico sin utilizar una pantalla.",
+      "texto": "256 páginas en tapa blanda publica Salamandra para Un matrimonio en alta mar, de Sophie Elmhirst. Es el único formato disponible para esta obra. No hay Kindle ni audiolibro entre las opciones.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bitácora del encierro comparte la escritura de una experiencia cerrada en forma de bitácora. Un matrimonio en alta mar se diferencia por situar la experiencia en alta mar y en un matrimonio.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781716032936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2b82e8da3094161a",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

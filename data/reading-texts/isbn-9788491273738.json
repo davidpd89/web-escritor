@@ -1,27 +1,44 @@
 {
   "id": "isbn-9788491273738",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en arquitectura, conservación patrimonial e historia de los espacios destinados al espectáculo. Su enfoque documental y especializado se distancia de las guías turísticas y de las lecturas sobre programación cinematográfica o teatral.",
+      "texto": "El estudio de expedientes de obra, licencias y archivos en Rehabilitación de cines y teatros en Extremadura (Extremadura Artística) orienta la lectura hacia investigadores y especialistas en arquitectura y patrimonio. Laura Fernández Rojo examina en 336 páginas cómo se han conservado y reutilizado estos recintos escénicos.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 336 páginas de estudio arquitectónico y patrimonial. El formato impreso facilita las consultas sucesivas y las anotaciones durante el análisis de los criterios de rehabilitación.",
+      "texto": "Publicauex Editorial reúne las 336 páginas de Rehabilitación de cines y teatros en Extremadura (Extremadura Artística) en una encuadernación en tapa blanda. Tampoco figuran aquí ediciones digitales ni sonoras.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte de proyectar en arquitectura: 17ª edición actualizada y ampliada, de Ernst Neufert, Johannes Kister, Mathias Brockhaus, Matthias Lohmann se acerca a Rehabilitación de cines y teatros en Extremadura (Extremadura Artística) por su anclaje en la arquitectura. Aquel volumen funciona como manual sistemático de normas y proyectos de construcción, en tanto que Laura Fernández Rojo centra su trabajo en la evolución histórica y reutilización de salas en Extremadura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425236099"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7cae119bd80adfdb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8bd97d6e7ffb6244",
+  "origen": "gemini-web"
 }

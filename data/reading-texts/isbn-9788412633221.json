@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en LiterUp Ediciones una historia de terror de Verónica Cervilla para leer de una sentada. No encaja si quiere guía práctica o relato infantil, porque Quién cuidará de ti se encuadra en terror y tiene 280 páginas.",
+      "texto": "Quién cuidará de ti plantea su terror desde una pregunta de cuidado, en 280 páginas de Verónica Cervilla. LiterUp Ediciones lo publicó el 2023-05-29, y esa combinación de título y género marca su lectura.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas",
-        "editorial"
+        "autores",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, que con 280 páginas facilita la lectura nocturna y el préstamo. La edición de LiterUp Ediciones de 2023-05-29 conserva maquetación en castellano para ese uso.",
+      "texto": "Verónica Cervilla ocupa 280 páginas en Quién cuidará de ti, editado por LiterUp Ediciones el 2023-05-29. Se recoge en castellano en tapa blanda, sin otra presentación para esta obra de terror.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "edicion",
-        "fecha_publicacion"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La trastienda: food and drinks, también de Verónica Cervilla, comparte autoría y el terreno del terror con Quién cuidará de ti. Cambia el foco del título: una trastienda con food and drinks frente a una pregunta sobre quién cuidará de ti.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399127867"
       ]
     }
   ],

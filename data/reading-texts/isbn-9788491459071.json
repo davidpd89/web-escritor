@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tori Kosara y Natalia Rojas Castro firman un álbum de 40 páginas pensado para público infantil y familiar que busca escenas breves alrededor de un aeropuerto. Funciona bien en lecturas compartidas antes de dormir. Quienes busquen tramas extensas o texto denso lo verán demasiado breve.",
+      "texto": "Tori Kosara y Natalia Rojas Castro firman El aeropuerto buenas noches, un cuento infantil de Picarona. En 40 páginas, el aeropuerto se convierte en escenario de buenas noches para lectores infantiles.",
       "evidencias": [
         "autores",
-        "numero_paginas",
         "titulo",
+        "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible solo en tapa dura de Picarona, una cubierta firme que resiste mejor el manoseo infantil en sus 40 páginas. No hay edición Kindle ni audiolibro, por lo que no resuelve la consulta en el móvil ni la escucha pasiva. Como regalo, su presentación física es su mayor baza.",
+      "texto": "40 páginas en tapa dura forman la única presentación de El aeropuerto buenas noches en Picarona, en castellano y con fecha 27 de abril de 2026. El ISBN 9788491459071 corresponde a ese álbum infantil de Tori Kosara y Natalia Rojas Castro, sin tapa blanda ni Kindle.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Buenas noches, bosque: Un cuento tierno infantil con rimas para dormir, ideal para bebés y niños pequeños (Buenas Noches, Naturaleza), de Emily Johnson, lleva las buenas noches al bosque y con rimas, frente al aeropuerto de Tori Kosara. Buenas noches Nux, de Karina Berihuete, centra el título en Nux y no en un lugar como el aeropuerto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798991197502",
+        "isbn-9783912159028"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a0cae78171b0775c",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

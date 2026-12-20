@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Candela y el cocinero de sueños (Las aventuras de Candela) encaja con lectores infantiles que buscan aventuras con elementos fantásticos. Sus 176 páginas ofrecen una extensión intermedia dentro de la narrativa infantil; por su orientación temática, queda fuera de las lecturas centradas en conflictos realistas para adultos.",
+      "texto": "Candela se enfrenta aquí al cocinero de sueños, en Las aventuras de Candela de Reyes Maria Martínez Hernández. Son 176 páginas de aventura infantil, más extensa que un álbum breve.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 176 páginas de Candela y el cocinero de sueños (Las aventuras de Candela) se presentan en tapa blanda. Es una edición física de Editorial Bambú, en castellano, que permite leer y consultar el libro sin depender de un dispositivo electrónico.",
+      "texto": "Reyes Maria Martínez Hernández publica Candela y el cocinero de sueños (Las aventuras de Candela) con Editorial Bambú el 2026-09-07, en tapa blanda y 176 páginas en castellano. Esa aventura infantil impresa de 176 páginas es el único formato disponible, sin Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "autores",
         "editorial",
-        "idioma"
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Candela y el rey de papel (Las aventuras de Candela) es la otra aventura de Candela de Reyes Maria Martínez Hernández, con rey de papel frente a cocinero de sueños. El hilo de los sueños: La semana de los hilos dorados comparte los sueños en el título, pero su imagen central es un hilo y no un cocinero.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410860315",
+        "isbn-9788409946877"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5c91d41013f234dc",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

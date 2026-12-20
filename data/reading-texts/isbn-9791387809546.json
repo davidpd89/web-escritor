@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de la fantasía y las aventuras con unicornios, dentro del Universo Unicornia. No encaja con quien busque una novela larga, porque sus 128 páginas plantean una lectura corta.",
+      "texto": "Magicornia 5 - El libro extraordinario coloca a Ana Punset dentro de Universo Unicornia, con el título identificándolo como el n.º 5. Montena lo clasifica en fantasía, aventuras e infantil, y lo fecha el 2026-05-21. 128 páginas marcan una extensión breve para seguir esa línea de Magicornia.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 128 páginas se manejan con facilidad y pesan poco en la mochila. Esa extensión corta invita a leer un rato cada día en casa o en el colegio sin cansar las manos.",
+      "texto": "9791387809546 identifica la edición de Montena en tapa blanda de Magicornia 5 - El libro extraordinario. Ana Punset consta en castellano con 128 páginas, dentro de Universo Unicornia. Kindle, audiolibro y tapa dura no aparecen entre sus formatos.",
       "evidencias": [
+        "isbn13",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Unicornia 5 - Un campamento en las nubes: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) comparte Universo Unicornia con Magicornia 5 - El libro extraordinario. Ana Punset cambia el libro extraordinario por un campamento en las nubes en ese título afín.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419421418"
       ]
     }
   ],

@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a quien lee teatro y quiere una tragedia en cinco actos de Friedrich Hebbel y Jacinto Grau. Judith: Tragedia En Cinco Actos, con 264 páginas, no encaja con quien busque novela o comedia ligera.",
+      "texto": "Friedrich Hebbel y Jacinto Grau presentan Judith: Tragedia En Cinco Actos como tragedia teatral en cinco actos. Quien lee teatro buscando una protagonista única nombrada en el título, Judith, y una estructura en cinco actos encuentra aquí esa combinación.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato cómodo para leer en castellano las 264 páginas de Judith: Tragedia En Cinco Actos, de Friedrich Hebbel y Jacinto Grau. Permite avanzar acto por acto y volver a una escena concreta sin cargar con un volumen pesado. La edición de Legare Street Press se presta a la lectura en casa, al ensayo y a la consulta de réplicas.",
+      "texto": "264 páginas suma Judith: Tragedia En Cinco Actos en la salida de Legare Street Press. Friedrich Hebbel y Jacinto Grau aparecen como autores de esta edición en tapa blanda, en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "titulo",
-        "autores",
         "editorial",
+        "autores",
+        "formatos_disponibles",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fedra: Tragédia En Cinco Actos... coincide con Judith: Tragedia En Cinco Actos en género trágico y en los cinco actos. La diferencia inmediata es la protagonista del título, Fedra en un caso y Judith en el otro, con Friedrich Hebbel y Jacinto Grau aquí.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021225580"
       ]
     }
   ],

@@ -1,35 +1,34 @@
 {
   "id": "isbn-9798896925132",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de derecho que buscan un tratado de derecho constitucional comparado, identificado en el título como Tomo XVII. No encaja con quien quiera una lectura corta: son 1178 páginas de Allan R Brewer-Carías.",
+      "texto": "Derecho constitucional comparado se presenta como Tomo XVII de Colección Tratado de Derecho Constitucional, con 1178 páginas de Allan R Brewer-Carías. Esa posición dentro de la colección y su clasificación en derecho lo sitúan como volumen de tratado, no como introducción breve.",
       "evidencias": [
         "titulo",
-        "categorias",
         "numero_paginas",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "No hay elección de formato: solo consta la tapa blanda de Editorial Juridica Venezolana International, publicada el 2025-07-25. Son 1178 páginas del Tomo XVII de la Colección Tratado de Derecho Constitucional, un volumen pensado para quedarse en un despacho o una biblioteca y consultarse por apartados. Llevarlo a diario implica cargar el tratado completo de Allan R Brewer-Carías, porque no consta edición en Kindle ni audiolibro que permita repartir la lectura. Para anotar y comparar pasajes, el papel permite marcar páginas y volver a ellas sin depender de una pantalla.",
+      "texto": "1178 páginas en tapa blanda y en castellano componen Derecho constitucional comparado. Tomo XVII. Colección Tratado de Derecho Constitucional. Editorial Juridica Venezolana International lo publicó el 2025-07-25.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
         "titulo",
-        "autores"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más cercana es La constitución de 1999. Derecho constitucional venezolano. 5a Edición, del mismo Allan R Brewer-Carías. Frente a ese título centrado en la constitución de 1999, este es el Tomo XVII de una colección de tratado y aborda el derecho constitucional comparado.",
+      "texto": "La constitución de 1999. Derecho constitucional venezolano. 5a Edición, de Allan R Brewer-Carías, se centra en Venezuela. Derecho constitucional comparado. Tomo XVII. Colección Tratado de Derecho Constitucional adopta en cambio una perspectiva comparada.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo"
       ],
       "enlaces": [
@@ -39,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "534c02e47c3cc94f",
+  "fuente_hash": "a16005beebeb67c4",
   "origen": "meta-web"
 }

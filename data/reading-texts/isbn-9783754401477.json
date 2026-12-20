@@ -1,21 +1,21 @@
 {
   "id": "isbn-9783754401477",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Art for All: Arquitectura californiana encaja con lectores interesados en la arquitectura desde una perspectiva artística e histórica. Por su especialización y sus 504 páginas, responde menos a las necesidades de quien busca una introducción general y breve al diseño.",
+      "texto": "Arquitectura californiana es el asunto de Art for All, con Barbara Lamprecht, Barbara-Ann Campbell-Lange, Elizabeth A. T. Smith, Gloria Koenig y James Steele. Su clasificación en Arte y diseño lo orienta a quien busca ese tipo de arquitectura.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 504 páginas en tapa dura configuran un volumen pensado para conservar y consultar en casa. La cubierta rígida aporta protección durante el uso continuado, mientras que la extensión favorece una lectura repartida en varias sesiones.",
+      "texto": "Taschen lo publica en tapa dura, con 504 páginas. Es un volumen extenso y el único formato disponible.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas"
       ]
@@ -23,6 +23,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "05da069d4ca1db47",
-  "origen": "chatgpt-web"
+  "fuente_hash": "25adeb2993ab9855",
+  "origen": "meta-web"
 }

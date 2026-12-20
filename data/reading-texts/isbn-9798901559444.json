@@ -1,10 +1,10 @@
 {
   "id": "isbn-9798901559444",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ley Organica de Hidrocarburos. Reforma de 2026 se dirige a lectores interesados en la legislación sobre hidrocarburos y su reforma. La obra de Allan R Brewer-Carías pertenece al ámbito del derecho y cuenta con 472 páginas. No responde a quien busca una explicación general sobre combustibles o tecnología energética, pues su materia declarada es jurídica.",
+      "texto": "Ley Organica de Hidrocarburos. Reforma de 2026 es el objeto de este volumen de Allan R Brewer-Carías, clasificado en derecho. Sus 472 páginas lo diferencian de una edición breve de la norma y lo acercan a un estudio extenso de la reforma.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ley Organica de Hidrocarburos. Reforma de 2026 está disponible en tapa blanda, con 472 páginas en castellano. La edición física de Editorial Juridica Venezolana International permite mantener el volumen como material de consulta jurídica. Por su extensión, conviene prever espacio para utilizarlo sobre una mesa durante el estudio.",
+      "texto": "Editorial Juridica Venezolana International publicó Ley Organica de Hidrocarburos. Reforma de 2026 el 2026-02-10 en castellano. Allan R Brewer-Carías firma 472 páginas en tapa blanda.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ley Organica de Hidrocarburos Y Su Reglamento de 2026, de Allan R Brewer-Carías, añade el reglamento a la misma ley. Ley Organica de Minas, del mismo autor, cambia de materia hacia la minería.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9798905044274",
+        "isbn-9798901559307"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a497ede22c5410c3",
-  "origen": "copilot-web"
+  "fuente_hash": "c0b43138d73a4e50",
+  "origen": "meta-web"
 }

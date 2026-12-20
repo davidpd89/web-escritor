@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de los clásicos con humor y de la narrativa en castellano de William Carleton. No encaja con quien busque una novela actual de trama larga ni con quien prefiera un ensayo sin ficción.",
+      "texto": "De camino a Maynooth, de William Carleton, pertenece al ámbito de los clásicos y el humor. Maynooth aparece como referencia central del título, mientras su clasificación literaria lo sitúa entre las obras narrativas clásicas que incorporan una dimensión humorística.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 194 páginas se llevan con facilidad y se leen en sesiones cortas. Es la única presentación disponible para De camino a Maynooth, así que la elección es entre llevarlo encima o leerlo en casa.",
+      "texto": "Las 194 páginas de De camino a Maynooth se presentan en tapa blanda bajo el sello Ápeiron Ediciones. La obra de William Carleton está publicada en castellano, lleva el ISBN 9791399184518 y tiene fecha de publicación editorial 2026-07-13.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Don Quijote de la Mancha, de Andrés Trapiello, permite establecer una comparación con De camino a Maynooth desde la tradición narrativa y el humor. La diferencia visible en sus planteamientos está en sus referencias centrales: William Carleton presenta un camino hacia Maynooth, mientras el otro título identifica a Don Quijote de la Mancha como figura principal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788423353385"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6fb6c103c17e504d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

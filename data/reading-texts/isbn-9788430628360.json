@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la biografía literaria y en la dimensión sentimental de la vida de Lorca. Su atención a la relación del poeta con su amante americano responde a una búsqueda biográfica, diferente de la de quienes desean leer directamente su producción poética.",
+      "texto": "Lorca en Vermont sitúa al poeta español junto a su amante americano, según el subtítulo de Patricia A. Billingsley. Biografías marca el tipo de libro y Vermont acota el escenario. Sus 288 páginas se concentran en ese lugar y esa relación.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite conservar las 288 páginas en papel, consultar pasajes concretos y realizar anotaciones manuales. Kindle facilita la búsqueda de términos dentro del texto y permite adaptar el tamaño de letra durante la lectura.",
+      "texto": "Taurus fija la extensión en 288 páginas en tapa blanda. Kindle es el otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Jaime Gil de Biedma: Retrato de un poeta (Tiempo de Memoria), de Miguel Dalmau Soler, ambos retratan a un poeta nombrado. Billingsley lo desplaza a Vermont; Dalmau Soler anuncia un retrato.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411077750"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0adfad97edb51b07",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

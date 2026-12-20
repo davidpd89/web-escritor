@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia filosofía y derecho y quiere leer a Francisco de Vitoria sobre poder, derecho y guerra en castellano. No encaja con quien busca divulgación ligera o narrativa actual, porque Escritos sobre el poder, el derecho y la guerra reúne textos clásicos y la editorial lo incluye en derecho, filosofía, historia.",
+      "texto": "Poder, derecho y guerra son los tres asuntos de Escritos sobre el poder, el derecho y la guerra, de Francisco de Vitoria. La combinación de filosofía y derecho marca el tipo de lectura.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Francisco de Vitoria aparece en Escritos sobre el poder, el derecho y la guerra en una edición de Calenda Libros de 301 páginas en tapa blanda. Está fechada el 2026-10-07, en castellano, con ISBN 9788412914368 y clasificada en filosofía y derecho. No figuran Kindle, tapa dura ni audiolibro entre los formatos disponibles. Por tanto, los tres asuntos del título, poder, derecho y guerra, se leen en esa única edición impresa citada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 301 páginas que facilitan la anotación al margen y la lectura por capítulos. Es un formato manejable para clase y biblioteca personal dentro de la edición de Calenda Libros.",
+      "modulo": "lecturas_afines",
+      "texto": "De legibus: 1 (Acta Humanitatis) comparte autor, Francisco de Vitoria, y el terreno del derecho. Escritos sobre el poder, el derecho y la guerra amplía el enunciado al poder y la guerra, frente al título breve De legibus: 1 (Acta Humanitatis).",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410912731"
       ]
     }
   ],

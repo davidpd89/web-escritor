@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mejor así 08: 8 es una entrega gráfica identificada por el título como el n.º 8, firmada por SOURYU. Quien prefiera empezar una serie desde el principio o busque narrativa sin dibujo tendrá que mirar otro título.",
+      "texto": "SOURYU continúa Mejor así con un volumen que el título identifica como el n.º 8. Quien siga la serie en cómic encontrará aquí la entrega posterior a las anteriores, no un arranque independiente.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,10 +13,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "186 páginas componen el ejemplar en tapa blanda, una extensión contenida para una sesión larga de lectura gráfica. No consta otro formato entre los disponibles para leerlo en pantalla.",
+      "texto": "186 páginas reúne Norma Editorial para Mejor así 08: 8 en tapa blanda. No consta tapa dura, Kindle ni audiolibro para esta entrega.",
       "evidencias": [
         "numero_paginas",
+        "editorial",
+        "titulo",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Animal crossing 08: 8, de Sayori Abe, coincide en ser otro tomo numerado de cómic con el mismo dígito en portada. Chainsaw man 21, de Tatsuki Fujimoto, también continúa una serie larga, aunque su numeración llega mucho más lejos que la de Mejor así 08: 8.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467936148",
+        "isbn-9788467982114"
       ]
     }
   ],

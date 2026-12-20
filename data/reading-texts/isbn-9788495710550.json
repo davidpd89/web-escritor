@@ -4,20 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Palabra e imagen, de José Hierro, encaja con quien lee poesía en castellano y quiere un libro manejable de 108 páginas. Su extensión permite leerlo en pocos ratos sin seguir una trama. No encaja con quien busque una novela o un ensayo desarrollado.",
+      "texto": "Palabra e imagen, de José Hierro, reúne en su título dos términos, palabra e imagen, dentro de la poesía de SAN Sebastian de los Reyes. Son 108 páginas, una extensión mayor que otros poemarios de 2023-11-01 del mismo entorno editorial. Interesa a quien busca específicamente a José Hierro.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, adecuada para leer y transportar sin peso. Con 108 páginas, se sostiene bien en la mano y cabe en un bolso. Es una opción práctica para la lectura cotidiana.",
+      "texto": "108 páginas en tapa blanda componen Palabra e imagen, de José Hierro, en castellano. SAN Sebastian de los Reyes lo fechó el 2023-11-01, con ISBN 9788495710550. No figura Kindle entre los formatos de esta edición.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La palabra cuando, de Juan Piqueras, comparte la palabra inicial con Palabra e imagen, de José Hierro, y ambos se mueven en poesía. José Hierro suma imagen como segundo término; Juan Piqueras suma cuando. Esa diferencia de título ayuda a elegir entre un eje visual y uno temporal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788487451096"
       ]
     }
   ],

@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Patricia Geis Conti acerca a Antoni Gaudí a lectores infantiles interesados en arte y diseño. Con 24 páginas no encaja con quien busque una biografía extensa para adultos, sino con una primera toma de contacto breve.",
+      "texto": "Antoni Gaudí protagoniza el álbum breve de Patricia Geis Conti publicado por Combel Editorial. Con 24 páginas en tapa dura, su extensión lo diferencia de los libros juego con solapas de Los Dudús de la misma autora.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura y 24 páginas de Combel Editorial forman un álbum resistente para mirar en familia. Es el único formato disponible, adecuado para hojear y guardar en la estantería infantil.",
+      "texto": "24 páginas en tapa dura de Combel Editorial componen Antoni Gaudí - ¡Mira qué artista! de Patricia Geis Conti. Consta solo en ese formato, con fecha editorial de 3 de marzo de 2026.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El niño que descubrió los secretos del arte sin salir de casa también acerca el arte a la infancia. Antoni Gaudí - ¡Mira qué artista! se concentra en un solo artista y en 24 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789801881537"
       ]
     }
   ],

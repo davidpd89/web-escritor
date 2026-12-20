@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic que disfrutan de las aventuras humorísticas y las historias de carretera. Su naturaleza gráfica responde menos a las preferencias de quienes buscan una novela convencional en prosa.",
+      "texto": "Cosas de Ratas protagoniza el road trip que Borja Pakrolsky titula Derroteros. Apa Apa Cómics lo clasifica entre aventuras, humor y cómic y novela gráfica, en una edición en castellano de 160 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 160 páginas de narrativa gráfica. La rigidez de las cubiertas proporciona mayor protección al ejemplar durante las sucesivas lecturas y su conservación en una biblioteca personal.",
+      "texto": "APA APA Comics edita Derroteros. Un road trip de Cosas de Ratas, de Borja Pakrolsky, en tapa dura. Son 160 páginas en castellano, con fecha editorial 2026-11-16.",
       "evidencias": [
+        "edicion",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Astérix y los normandos. Edición especial, de René Goscinny, comparte el terreno del cómic de aventuras. Derroteros. Un road trip de Cosas de Ratas, de Borja Pakrolsky, se diferencia por su road trip y por Cosas de Ratas como referencia del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788469646472"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4f35d2412a831118",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

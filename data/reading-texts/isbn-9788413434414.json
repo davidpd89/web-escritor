@@ -4,26 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poemas breves pensados para lectura compartida definen Rondas de Rodari (Poesía), de Juan Carlos Martín Ramos, un título breve de 48 páginas. No resulta adecuado para quien prefiera narrativa extensa o ensayos complejos.",
+      "texto": "Rondas de Rodari (Poesía), de Juan Carlos Martín Ramos, reúne poesía clasificada también en Infantil y juvenil. Kalandraka Editora publica 48 páginas en castellano el 2026-04-09. Es un volumen breve de poesía infantil con Rodari nombrado en el título.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Únicamente se edita en tapa dura con Kalandraka Editora, un acabado resistente para manos pequeñas y lectura en voz alta. Sus 48 páginas lo hacen sencillo de regalar y de conservar en una estantería infantil.",
+      "texto": "Kalandraka edita Rondas de Rodari (Poesía), de Juan Carlos Martín Ramos, en Tapa dura según la edición Tapa dura · Kalandraka. Son 48 páginas en castellano, con ISBN 9788413434414 y fecha 2026-04-09. Tapa dura es el único formato recogido para este volumen de Poesía.",
       "evidencias": [
+        "edicion",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9779a2e8229bd643",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de novela histórica interesados en la Exposición Internacional de Zaragoza de 2008 que propone el título. Agua que no has de beber: La Exposición Internacional de Zaragoza, 2008: 24 (LA HISTORIA DE ARAGÓN EN NOVELA), de Javier Lahoz Lostao, forma parte de LA HISTORIA DE ARAGÓN EN NOVELA y tiene 208 páginas. No es una guía actual de la ciudad ni un ensayo técnico sobre exposiciones.",
+      "texto": "Zaragoza en 2008, durante su Exposición Internacional, es el escenario de Agua que no has de beber, de Javier Lahoz Lostao. El título lo identifica como el n.º 24 de LA HISTORIA DE ARAGÓN EN NOVELA, dato clave para ubicarlo en la serie.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda. Con 208 páginas en edición de Editorial Doce Robles, el volumen resulta cómodo para llevar y para tener a mano en estantería.",
+      "texto": "208 páginas en tapa blanda contienen la novela de Javier Lahoz Lostao sobre la Exposición Internacional de Zaragoza de 2008. Editorial Doce Robles la integra como n.º 24 de LA HISTORIA DE ARAGÓN EN NOVELA, así que el tomo se ordena junto a los demás números de la colección. Kindle, audiolibro y tapa dura no están disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "CAESAR AVGVSTA: La fundación de la Zaragoza romana, siglo I a.C.: 22 (LA HISTORIA DE ARAGÓN EN NOVELA) comparte serie y ciudad con Agua que no has de beber. La diferencia temporal es clara: fundación romana frente a la Exposición Internacional de Zaragoza de 2008.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399132458"
       ]
     }
   ],

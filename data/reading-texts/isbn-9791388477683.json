@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El día que dejé de resistir encaja con lectores interesados en la narrativa contemporánea y los textos de orientación personal. Su planteamiento titular remite a un cambio de actitud, alejado de las expectativas de quienes buscan un manual práctico con ejercicios.",
+      "texto": "Silvia Ochoa Estrada reúne en El día que dejé de resistir un volumen de 141 páginas editado por Editorial Numancia el 2026-11-18. Resulta acorde con quienes leen relatos de vida contenidos y directos en castellano.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física en tapa blanda tiene 141 páginas en castellano. Su extensión permite distribuir la lectura en varias sesiones cortas y conservar el ejemplar para posteriores consultas o relecturas.",
+      "texto": "Tapa blanda · Editorial Numancia es la única presentación registrada para el ISBN 9791388477683, con 141 páginas. No figura edición digital ni sonora asociada a esta ficha de Editorial Numancia.",
       "evidencias": [
-        "formatos_disponibles",
+        "edicion",
+        "isbn13",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de 1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo), de James Shapiro: 1599, El día que dejé de resistir no se plantea como biografía centrada en una figura literaria. Con Adamuz. El último tren, de Elena Fragío Alfonso: Adamuz comparte la presencia en el catálogo en castellano, pero la autoría corresponde a Silvia Ochoa Estrada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "idioma"
+      ],
+      "enlaces": [
+        "isbn-9791388032813",
+        "isbn-9791399183269"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4b91275b606e0a2c",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

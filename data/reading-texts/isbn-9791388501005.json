@@ -1,28 +1,41 @@
 {
   "id": "isbn-9791388501005",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales sanitarios y estudiantes interesados en el tratamiento del asma, especialmente en la función de la vía aérea pequeña. Su enfoque especializado se aleja de los libros de divulgación general sobre enfermedades respiratorias.",
+      "texto": "Jonathan Álvarez Pinto encabeza un equipo que trata el asma integrando la vía aérea pequeña. 50 Preguntas clave en: Tratamiento del asma organiza el contenido en preguntas clave.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 40 páginas en castellano. Su extensión permite transportarla durante la jornada de estudio o trabajo y consultar cuestiones concretas sobre el tratamiento del asma sin recurrir a un manual de mayor volumen.",
+      "texto": "Permanyer publica 50 Preguntas clave en: Tratamiento del asma: integrando la vía aérea pequeña en Tapa blanda. 40 páginas componen la única edición recogida en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "50 Preguntas clave en: Analgesia multimodal en cirugía y dolor musculoesquelético repite el formato de preguntas clave de 50 Preguntas clave en: Tratamiento del asma: integrando la vía aérea pequeña. Jonathan Álvarez Pinto trata el asma y Andrés Hernández Ortiz trata analgesia multimodal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388501197"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73cdfbc60974520e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d9dbe9f513c44881",
+  "origen": "meta-web"
 }

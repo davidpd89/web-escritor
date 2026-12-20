@@ -4,24 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de ensayo interesados en cuestiones históricas y filosóficas. Su planteamiento de no ficción encaja menos con quienes buscan una novela de ambientación histórica o una lectura centrada en personajes ficticios.",
+      "texto": "Los juicios de Nemi, de Alejandro Salamanca, se centra en el cruce entre historia, ensayo y filosofía a lo largo de 167 páginas. Encaja con quien busca una lectura breve editada por Alejandro Salvador Salamanca Garcia.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 167 páginas de la edición en tapa blanda permiten abordar el ensayo sin recurrir a un volumen de gran extensión. El formato impreso facilita el subrayado, las anotaciones al margen y la consulta posterior de argumentos durante la lectura.",
+      "texto": "Tapa blanda es el único soporte registrado para Los juicios de Nemi, con 167 páginas en castellano. El sello Alejandro Salvador Salamanca Garcia publica esta referencia identificada con ISBN 9788409949533, sin edición en tapa dura ni versión Kindle. Quien busque lectura en pantalla o audiolibro no encontrará alternativas listadas en el catálogo.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Simposios y banquetes griegos (SIN COLECCION) y Auge y caída de imperios I: Consideraciones filosóficas (Pensamiento) comparten el marco de la antigüedad y la reflexión especulativa con Los juicios de Nemi. El volumen de Alejandro Salamanca reúne 167 páginas editadas por Alejandro Salvador Salamanca Garcia, un formato más acotado que las obras extensas de tradición clásica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788417951269",
+        "isbn-9791399179316"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fe0029421eb65cac",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

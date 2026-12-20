@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788428377386",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cursa el módulo MP1782. Nivel básico de Prevención de riesgos laborales - Actividades Físicas y Deportivas de Javier Rodrigo Agulló y necesita el contenido específico de Actividades Físicas y Deportivas. No encaja con quien busca prevención en construcción o en otras familias, aunque comparta código MP1782.",
+      "texto": "La prevención de riesgos laborales en Actividades Físicas y Deportivas es la materia de este manual de Javier Rodrigo Agulló. Su identificación como MP1782 y su nivel básico lo sitúan en la formación preventiva vinculada a esa especialidad profesional.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Con 146 páginas de Ediciones Paraninfo, es un volumen manejable para llevar a clase y subrayar. La edición es tapa blanda.",
+      "texto": "Las 146 páginas de MP1782. Nivel básico de Prevención de riesgos laborales - Actividades Físicas y Deportivas se presentan en tapa blanda. Ediciones Paraninfo publica esta edición en castellano, identificada con el ISBN 9788428377386.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "MP1782. Nivel básico de Prevención de riesgos laborales - Agraria comparte con este volumen la formación preventiva básica del módulo MP1782. Ambos están firmados por Javier Rodrigo Agulló, pero sus especialidades son distintas: Agraria en el título afín y Actividades Físicas y Deportivas en este manual.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428377409",
+        "isbn-9788428377362",
+        "isbn-9788428377393",
+        "isbn-9788428377324"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a129d2ca9041665",
-  "origen": "meta-web"
+  "fuente_hash": "799aaafb2eb91126",
+  "origen": "copilot-web"
 }

@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere una historia en castellano firmada por Issa Luna Pla y editada por Universo de Letras. Pizza Parlor, con 252 páginas en tapa blanda, se mueve entre familia y crianza y narrativa contemporánea. No encaja con quien busque fantasía épica o manual práctico.",
+      "texto": "Pizza Parlor, de Issa Luna Pla, se presenta como narrativa contemporánea y también aparece vinculada a familia y crianza en los datos editoriales. Sus 252 páginas y su título en inglés, referido a una pizzería, lo diferencian de una novela breve o de un ensayo familiar.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En esta ficha figura solo Tapa blanda. Con 252 páginas resulta cómodo para llevar y leer seguido. No hay tapa dura, Kindle ni audiolibro listados para decidir.",
+      "texto": "Universo de Letras lo ofrece en tapa blanda como único formato, sin tapa dura, Kindle ni audiolibro. La edición en castellano de Issa Luna Pla tiene 252 páginas y publicación en 2026.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
+        "idioma",
+        "autores",
         "numero_paginas",
-        "titulo"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El sol de diciembre, de Teresa Álvarez Olías, se identifica por una estación y un mes, mientras Pizza Parlor lo hace por un local de pizzas. Ambos títulos son breves y concretos, pero apuntan a referentes muy distintos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399267518"
       ]
     }
   ],

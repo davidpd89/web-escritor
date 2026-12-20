@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en novela histórica y romance de Rocío Galeote, en una edición de Pato Ediciones de 364 páginas. También encaja con quien acepta componentes de fantasía junto a ese marco histórico. Quien busque misterio contemporáneo, narrativa juvenil o literatura infantil tendrá otro tipo de lectura.",
+      "texto": "Nueces y canela, de Rocío Galeote, se anuncia desde dos ingredientes cotidianos y se desarrolla en 364 páginas. Quien busca una historia larga de una sola autora, con ese contraste entre lo doméstico del título y su extensión, tiene aquí esa propuesta.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nueces y canela se ofrece en tapa blanda de Pato Ediciones, con 364 páginas. Es un formato ligero para una novela de esa extensión y para llevarla fuera de casa. No hay Kindle para leerla en el móvil ni tapa dura para un regalo más resistente.",
+      "texto": "364 páginas en tapa blanda componen Nueces y canela, de Rocío Galeote, publicado por Pato Ediciones el 2024-12-02. La lectura en castellano queda en esa edición impresa, porque Kindle y audiolibro no figuran entre sus formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Thistlemarsh. Los fae se están mudando (Ficción crossover), de Moorea Corrigan, anuncia fae en su subtítulo y un traslado como conflicto visible. Nueces y canela, de Rocío Galeote, no nombra criaturas ni lugares en su título y se presenta desde dos ingredientes, nueces y canela.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427256385"
       ]
     }
   ],

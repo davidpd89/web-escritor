@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "László Krasznahorkai firma narrativa contemporánea de 424 páginas, presentada en el título como novela bachiana de Florian Herscht. No responde a quien busque lectura breve, infantil o de género con reglas cerradas.",
+      "texto": "Florian Herscht y la referencia bachiana definen Herscht 07769, de László Krasznahorkai. Son 424 páginas de narrativa contemporánea, una novela extensa articulada alrededor de ese personaje.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "424 páginas de László Krasznahorkai en tapa blanda piden lectura seguida en casa o en un trayecto largo, con sitio para apoyar el volumen. Quien lo lleve a diario notará el peso en la mochila, mientras que en mesilla permite marcar páginas y retomar la novela bachiana de Florian Herscht sin depender de batería.",
+      "texto": "424 páginas en tapa blanda componen la edición en castellano de Editorial Acantilado fechada el 2026-05-06. El ISBN 9791387964221 identifica ese impreso como único formato disponible. No hay Kindle ni audiolibro para Herscht 07769: La novela bachiana de Florian Herscht: 396.",
       "evidencias": [
         "numero_paginas",
-        "autores",
         "formatos_disponibles",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El maestro de amor: 402 comparte numeración de colección visible en el título, como el 396 de Herscht 07769. Difieren el autor y el centro: Mauricio Wiesenthal frente a László Krasznahorkai y su Florian Herscht bachiano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387964733"
       ]
     }
   ],

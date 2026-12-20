@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historias con aroma a cafe pertenece al cómic y la novela gráfica, con presencia también en relatos. Las 210 páginas de Tetsuya Toyoda responden a quien busca narrativa gráfica en lugar de una novela escrita exclusivamente en prosa; no es la elección correspondiente a quien quiere un manual sobre café o una obra de consulta.",
+      "texto": "Tetsuya Toyoda agrupa Historias con aroma a cafe como cómic y novela gráfica y también como relatos. El plural historias y las 210 páginas apuntan a piezas breves en viñetas reunidas en un volumen, no a una novela gráfica de una sola trama extensa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,19 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El formato bunko en tapa blanda es la edición de Historias con aroma a cafe publicada por Editorial Ivrea. Sus 210 páginas reúnen la obra en un volumen físico, una opción para quien prefiere leer cómics impresos y conservarlos en su biblioteca. La edición se ofrece en castellano.",
+      "texto": "210 páginas en tapa blanda (Bunko) forman la edición de Ivrea de Historias con aroma a cafe, de Tetsuya Toyoda. Publicada el 12 de marzo de 2026 en castellano, esa presentación bunko es la única entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "autores",
         "edicion",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antes de que te Extingas, de Takashi Ushiroyato, se compara como cómic de autor japonés en el catálogo, mientras Historias con aroma a cafe agrupa historias de Tetsuya Toyoda. El café del título marca aquí un motivo concreto frente a la extinción del otro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388487354"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b82b691b1e3f7047",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

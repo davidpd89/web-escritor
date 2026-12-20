@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fantasía y romance confluyen en Las cien noches de Hero (Rústica), de Isabel Greenberg, una obra clasificada como cómic y novela gráfica. Se orienta a lectores que buscan esos géneros mediante narración gráfica, con una extensión de 224 páginas. Quien prefiera una novela convencional escrita únicamente en prosa encontrará aquí otro formato narrativo.",
+      "texto": "Las cien noches de Hero, de Isabel Greenberg, combina fantasía y romance mediante el lenguaje del cómic y la novela gráfica. El título sitúa a Hero en el centro de una referencia temporal de cien noches, mientras que su clasificación temática vincula la obra con la fantasía romántica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las cien noches de Hero (Rústica) reúne 224 páginas en tapa blanda, con edición de El Chico Amarillo. Este formato físico permite recorrer la narración gráfica directamente sobre papel y volver a sus páginas durante la lectura. La combinación de extensión y encuadernación resulta práctica para transportar el volumen o conservarlo en una colección de cómics.",
+      "texto": "El Chico Amarillo publica Las cien noches de Hero en tapa blanda, con 224 páginas en castellano. Esta edición de la novela gráfica de Isabel Greenberg lleva el ISBN 9791387641566 y tiene fecha de publicación editorial del 2026-06-29.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Castillos en el mar, volumen 2 comparte con Las cien noches de Hero su vinculación con la narrativa gráfica y el uso de imágenes de carácter fantástico en sus títulos. Wendy Martin presenta una obra identificada como volumen 2 y asociada a castillos en el mar, mientras que Isabel Greenberg sitúa a Hero y sus cien noches en el centro de su propuesta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388034633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b2985d78be06adc",
+  "fuente_hash": "429e2ec9c1f7187d",
   "origen": "copilot-web"
 }

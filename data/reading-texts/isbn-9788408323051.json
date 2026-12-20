@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el vino y en los lugares donde se produce y se disfruta. Los lugares del vino, de Pedro Ballesteros Torres, tiene 448 páginas, una extensión amplia para consultar y leer con detenimiento. Quien busque un recetario de cocina diaria encontrará aquí un libro centrado en el vino.",
+      "texto": "Pedro Ballesteros Torres dedica 448 páginas a Los lugares del vino en Planeta Gastro. El acento está en los lugares vinculados al vino, dentro de cocina y ocio y tiempo libre, no en un recetario. Es un libro extenso para quien quiera recorrer esos lugares con calma.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
+        "titulo",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 448 páginas sirven para la consulta en casa y para leerlo con calma. En Kindle se lleva entero en el móvil y resulta práctico para consultar durante un viaje o una visita. No hay audiolibro entre los formatos disponibles.",
+      "texto": "Planeta Gastro edita Los lugares del vino, de Pedro Ballesteros Torres, en tapa blanda con 448 páginas y también en Kindle. La publicación es del 2026-06-03 y no hay audiolibro. El impreso es un volumen grueso frente a la opción digital.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comprender el vino. Edición especial con cantos tintados, de Pedro Ballesteros Torres, comparte autor y materia, el vino, con una edición especial con cantos tintados. Los lugares del vino desplaza el acento hacia los lugares.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408327356"
       ]
     }
   ],

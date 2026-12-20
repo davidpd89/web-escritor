@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que quieren una novela de George Mann de 456 páginas, no un tomo gráfico breve. El título lo sitúa en High Republic III y lo presenta expresamente como novela. No encaja con quien busque empezar por una entrega corta o prefiera leer con dibujos.",
+      "texto": "High Republic III sitúa la novela de George Mann dentro de Star Wars: Novelas. Sus 456 páginas piden familiaridad con ese marco de Star Wars antes que una lectura independiente breve.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, una opción más ligera para manejar sus 456 páginas en casa o en transporte. La cubierta flexible facilita abrirlo durante sesiones largas.",
+      "texto": "456 páginas ocupa Star Wars. High Republic III: El ojo de la oscuridad (novela) (Star Wars: Novelas), de George Mann, en tapa blanda de Planeta Cómic. Esa edición en castellano, con ISBN 9788411617147, se publicó el 19 de febrero de 2025. Es el único formato disponible, así que la novela de High Republic III se lee aquí en ese volumen blando de 456 páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Star Wars. High Republic III: Pruebas de los Jedi (novela) (Star Wars: Novelas), de Charles Soule, comparte etapa High Republic III. George Mann firma en cambio El ojo de la oscuridad, con otro foco anunciado en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411619622"
       ]
     }
   ],

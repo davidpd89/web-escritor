@@ -1,31 +1,34 @@
 {
   "id": "isbn-9788409941056",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a adultos interesados en organizar su información personal para situaciones de emergencia. Su finalidad es práctica, por lo que responde a una necesidad distinta de la de quienes buscan entretenimiento literario o reflexión sobre el bienestar emocional.",
+      "texto": "Información personal para una emergencia en España es el objeto de Por si acaso: Libreta personal · España: Encuentra la información que necesitas en una emergencia. Libretas Por si acaso la presenta en 72 páginas.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 72 páginas y permite conservar la información personal en un soporte físico. Su extensión facilita guardar la libreta en un lugar accesible para futuras consultas.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte su finalidad preventiva con Por si acaso: Libreta de la casa · España: Encuentra la información que necesitas en una emergencia. y Por si acaso: Libreta de las mascotas · España: Encuentra la información que necesitas en una emergencia. Las tres pertenecen a Libretas Por si acaso, pero se distinguen por el ámbito de información que abordan: la persona, el hogar o los animales domésticos.",
+      "modulo": "que_formato_elegir",
+      "texto": "Por si acaso: Libreta personal · España: Encuentra la información que necesitas en una emergencia. tiene 72 páginas en castellano y fecha 2026-10-27. Libretas Por Si Acaso la encuaderna en tapa blanda, sin otra presentación para los datos personales.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Por si acaso: Libreta de las mascotas · España: Encuentra la información que necesitas en una emergencia. mantiene serie y uso de emergencia, pero registra mascotas. Por si acaso: Libreta de la casa · España: Encuentra la información que necesitas en una emergencia. desplaza el contenido hacia la casa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788409938124",
@@ -36,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2147f2c4bd464598",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c6165f163145f6b3",
+  "origen": "meta-web"
 }

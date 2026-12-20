@@ -4,37 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de filosofía interesados en la fundamentación de ideas absolutas. No encaja con quien busca divulgación breve, porque es un curso de 410 páginas con enfoque académico.",
+      "texto": "Víctor Cousin y Calleja firman un tratado de curso filosófico orientado a quienes estudian la fundamentación de las ideas absolutas. Conviene a lectores dispuestos a seguir un desarrollo conceptual extenso en castellano.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata el fundamento de las ideas absolutas de lo verdadero, lo bello y lo bueno, como indica su título completo. El enfoque es el de un curso filosófico firmado por Víctor Cousin y Calleja.",
+      "texto": "La reflexión gira en torno a las ideas absolutas de lo verdadero, lo bello y lo bueno a lo largo de 410 páginas. Legare Street Press lo adscribe a filosofía y recoge en su nota editorial referencias a historia y ensayo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 410 páginas, editado por Legare Street Press el 18 de julio de 2023. La extensión corresponde a un curso sobre el fundamento de las ideas absolutas de lo verdadero, lo bello y lo bueno, que pide lectura con subrayado y marca de páginas.",
+      "texto": "Tapa blanda concentra las 410 páginas de Curso De Filosofía Sobre El Fundamento De Las Ideas Absolutas De La Verdadero, Lo Bello Y Lo Bueno..., sin opción registrada en tapa dura ni edición electrónica. Legare Street Press edita este ejemplar en castellano con fecha 2023-07-18 y el ISBN 9781021210821, alineado con el rótulo Tapa blanda · Legare Street Press. Su extensión extensa exige prever sesiones de lectura sostenidas en un único volumen físico.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
         "titulo",
-        "formato_edicion"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte De Pensar Ò Logica Admirable ..., de Antoine Arnauld se aproxima por el tratamiento clásico del razonamiento, mientras Curso De Filosofía Sobre El Fundamento De Las Ideas Absolutas De La Verdadero, Lo Bello Y Lo Bueno... centra el eje en la fundamentación axiológica. Del Espíritu De Las Leyes, Volume 1..., de Charles Louis de Secondat Montesquieu desplaza el foco hacia el orden jurídico e institucional.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021293459",
+        "isbn-9781021220639"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "72217c31fdf08a6c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

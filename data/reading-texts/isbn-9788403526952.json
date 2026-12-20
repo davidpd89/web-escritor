@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos que buscan reflexionar sobre sus decisiones, su trayectoria laboral y su relación con los demás. Su estructura de reflexiones independientes encaja con la lectura pausada, más que con la búsqueda de un programa de ejercicios pautados.",
+      "texto": "Konosuke Matsushita, fundador de Panasonic, reúne 120 reflexiones en El camino: Tu guía hacia una vida con sentido y alegría (Inspiración). Publicado por primera vez en 1968, ordena esas reflexiones para leerlas despacio.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 280 páginas permiten marcar las reflexiones a las que se desea regresar y conservarlas para futuras consultas. Kindle facilita incorporar lecturas breves a la rutina diaria desde el móvil o un lector electrónico.",
+      "texto": "Aguilar lo ofrece en tapa blanda y en Kindle, dentro de Inspiración según el título. La referencia impresa es de 280 páginas, con ISBN 9788403526952 y fecha del 21 de enero de 2027. No hay audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio ordena su propuesta en 5 pilares, frente a las 120 reflexiones de Konosuke Matsushita. Cómo ser un estoico: Edición limitada a precio especial (Colección Especial) recurre a la filosofía antigua.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423440887",
+        "isbn-9788408331582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "91e68e5f154b7b0a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

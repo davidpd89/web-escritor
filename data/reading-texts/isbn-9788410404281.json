@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410404281",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el teatro japonés y en las formas del NÔ y el kabuki, con el enfoque de Mariló Rodríguez del Alisal y Javier Vives. No encaja con quien busque una obra de ficción o una introducción general a Japón sin centrarse en escena.",
+      "texto": "El teatro NÔ y el kabuki de Japón son las materias de Japón a escena. Teatro NÔ y kabuki (Arte), de Mariló Rodríguez del Alisal y Javier Vives. La obra se centra en dos formas concretas de expresión escénica japonesa. Su orientación pertenece al estudio artístico y cultural del teatro.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,20 +13,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, una opción manejable para consultar sus 192 páginas y volver a los pasajes sobre escena. Al ser la única edición disponible, la elección es este ejemplar físico.",
+      "texto": "Satori Ediciones publica Japón a escena. Teatro NÔ y kabuki (Arte) en tapa blanda, con 192 páginas en castellano. Esta edición de Mariló Rodríguez del Alisal y Javier Vives lleva el ISBN 9788410404281 y está fechada el 2026-04-20. La encuadernación disponible es tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Historia y arte del jardín japonés el interés por el arte japonés y la autoría de Javier Vives. Se diferencia en el objeto de estudio, pues Japón a escena. Teatro NÔ y kabuki (Arte) se centra en el teatro, mientras el otro título trata el jardín.",
+      "texto": "Historia y arte del jardín japonés, de Javier Vives, comparte con Japón a escena. Teatro NÔ y kabuki (Arte) el interés por las manifestaciones artísticas de Japón. La diferencia está en la disciplina estudiada: Historia y arte del jardín japonés se centra en los jardines, mientras que Mariló Rodríguez del Alisal y Javier Vives examinan el teatro NÔ y el kabuki. Ambas obras permiten acercarse a expresiones culturales japonesas distintas.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410404236"
@@ -35,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ecd05b5e3c7bb7ed",
-  "origen": "meta-web"
+  "fuente_hash": "b4f997fdb6261196",
+  "origen": "copilot-web"
 }

@@ -1,27 +1,40 @@
 {
   "id": "isbn-9791370476212",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales del derecho, especialistas en relaciones laborales y lectores interesados en las implicaciones contractuales del absentismo. Su planteamiento jurídico lo aleja de las lecturas sobre productividad personal o motivación en el trabajo.",
+      "texto": "Manuel Jesús García Rolo plantea si el absentismo laboral es un incumplimiento contractual o una crisis en las relaciones laborales. Esa pregunta ordena una monografía jurídica de 492 páginas, pensada para estudiar el conflicto desde el contrato y no solo desde la ausencia.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 492 páginas y permite realizar anotaciones directamente sobre el papel. Por su extensión y temática jurídica, admite tanto una lectura continuada como sesiones de consulta en el escritorio.",
+      "texto": "492 páginas en tapa blanda componen la edición de Editorial Dykinson. No hay otro formato entre los disponibles, así que la elección se reduce a ese volumen impreso en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gestión del absentismo laboral en la empresa. Paso a paso: Cómo actuar ante bajas, ausencias, retrasos y faltas de asistencia del trabajador comparte el absentismo, pero su subtítulo anuncia actuación ante bajas y retrasos. Aquí el centro es jurídico: incumplimiento contractual frente a crisis en las relaciones laborales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370651008"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "612670ad37691f19",
-  "origen": "chatgpt-web"
+  "fuente_hash": "af800555973e9c6a",
+  "origen": "meta-web"
 }

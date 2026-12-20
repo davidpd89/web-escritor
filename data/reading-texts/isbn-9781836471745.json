@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren leer a George Orwell con texto paralelo bilingüe en inglés y español. Quien busque solo la versión en castellano encontrará una presentación distinta.",
+      "texto": "George Orwell aparece aquí en texto paralelo bilingüe inglés-español con Rebelión en la granja - Animal Farm. Quien quiere leer Animal Farm cotejando inglés y español tiene esa disposición bilingüe como rasgo principal.",
       "evidencias": [
         "autores",
         "titulo"
@@ -12,31 +12,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace manejable un volumen bilingüe de 173 páginas pensado para alternar entre inglés y español. Resulta práctico para estudiar en una mesa, marcar pasajes y llevarlo a clase sin cargar un libro rígido. Si se consulta a diario con el lomo muy abierto, ofrecerá menos resistencia que la tapa dura.",
+      "texto": "173 páginas componen Rebelión en la granja - Animal Farm: Texto paralelo bilingüe - Bilingual edition: Inglés - Español / English - Spanish: 16 (Ediciones Bilingües), de George Orwell, en Rosetta EDU. Publicado el 29 de enero de 2026, se ofrece en tapa dura y en tapa blanda, dos encuadernaciones para el mismo texto paralelo bilingüe.",
       "evidencias": [
-        "formatos_disponibles",
+        "numero_paginas",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Rebelión en la granja, de George Orwell, por compartir obra y autor. La diferencia está en el uso: esta edición añade texto paralelo bilingüe en inglés y español, con 173 páginas. Quien solo quiera leer en castellano no necesita esa presentación doble.",
+      "texto": "Rebelión en la granja: Edición conmemorativa 80.º aniversario (Áncora & Delfín) presenta la misma obra de George Orwell en edición conmemorativa. 1984 (Áncora & Delfín) cambia de novela manteniendo autor y colección Áncora & Delfín.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "numero_paginas"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788445017647",
-        "isbn-9791387952877",
-        "isbn-9788466362344"
+        "isbn-9788423367771",
+        "isbn-9788423365050"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "330b57973dcd3dea",
+  "fuente_hash": "8b260df545a0ac5d",
   "origen": "meta-web"
 }

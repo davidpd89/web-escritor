@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Barrio 1981: Un buen plan encaja con lectores adultos interesados en la narrativa de componente histórico. Resulta menos afín a quienes buscan exclusivamente ficción fantástica o historias románticas como eje de la lectura.",
+      "texto": "1981 y un barrio enmarcan Barrio 1981: Un buen plan, de Marisol Pérez Urbano. La novela de Mspu Editora se mueve entre historia, narrativa contemporánea y novela histórica según su presentación editorial.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Barrio 1981: Un buen plan está disponible en tapa blanda, una encuadernación flexible que facilita su transporte y la lectura fuera de casa. Las 294 páginas permiten distribuir la novela en varias sesiones sin manejar un volumen demasiado extenso. El formato impreso también facilita marcar pasajes y volver a fragmentos anteriores para recuperar referencias históricas durante la lectura.",
+      "texto": "Mspu Editora registra una sola presentación para Barrio 1981: Un buen plan, blanda y en castellano. Son 294 páginas con ISBN 9788409869169 y fecha editorial de 2026-11-24. Marisol Pérez Urbano no aparece aquí en Kindle, audiolibro ni tapa dura.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
+        "idioma",
         "numero_paginas",
-        "sinopsis_editorial"
+        "isbn13",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Operación Gladio (Los casos de Juan Urbano 2) (Hispánica), de Benjamín Prado, se presenta como segundo caso de Juan Urbano. Barrio 1981: Un buen plan, de Marisol Pérez Urbano, ancla en cambio su título en un año y un barrio, sin numeración de serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788420407265"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3d82ed5e0725cfc7",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

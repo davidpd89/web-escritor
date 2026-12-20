@@ -1,42 +1,42 @@
 {
   "id": "isbn-9791370274580",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con docentes que preparan Sanidad vegetal y control fitosanitario. AGA_C_008_4B - Guía para el docente y solucionarios y necesitan la guía de Miguel Ángel Sánchez Maza de 196 páginas. No encaja con quien busca un manual de campo para aplicar productos, porque es una guía metodológica para el aula.",
+      "texto": "Instructores de la especialidad AGA_C_008_4B utilizan esta guía para el docente y solucionarios en el aula de sanidad vegetal y control fitosanitario. El texto de Miguel Ángel Sánchez Maza prioriza el soporte de corrección docente frente a una lectura divulgativa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 196 páginas de IC Editorial que aguantan el uso diario en clase y permiten anotar solucionarios. Al ser guía para el docente, el papel facilita fotocopiar esquemas y tenerlo a mano durante la impartición.",
+      "texto": "Con 196 páginas en castellano, la edición de IC Editorial llega en tapa blanda. Como Tapa blanda es el único formato disponible, no cabe elegir entre versiones en rústica, cartoné o e-book.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "editorial",
+        "formato_edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección y propósito con Actividades auxiliares de almacenaje. COM_C_001_3B - Guía para el docente y solucionarios, del mismo autor Miguel Ángel Sánchez Maza, pero cambia de ámbito, de sanidad vegetal a almacenaje. Frente a Actividades auxiliares de venta y atención al cliente. COM_C_002_3B - Guía para el docente y solucionarios, mantiene el formato de guía docente y varía el sector, de agrario a comercio.",
+      "texto": "Con Operaciones básicas en viveros y centros de jardinería. AGA_C_001_3B - Guía para el docente y solucionarios, de Miguel Ángel Sánchez Maza: Operaciones básicas en viveros y centros de jardinería comparte autor y estructura de solucionario, pero estrecha el enfoque hacia el control fitosanitario. Respecto a Servicios auxiliares en restaurante y bar. HOT_C_002_3B - Guía para el docente y solucionarios, de Miguel Ángel Sánchez Maza: Servicios auxiliares en restaurante y bar, conserva el formato de guía docente y modifica por completo el ámbito profesional.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370274597",
-        "isbn-9791370274603"
+        "isbn-9791370275457",
+        "isbn-9791370274610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "04b6f7e0c53cc9d8",
-  "origen": "meta-web"
+  "fuente_hash": "759d06b6a6a2bdeb",
+  "origen": "gemini-web"
 }

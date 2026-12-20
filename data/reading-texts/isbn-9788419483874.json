@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a aficionados a la cocina con interés particular por la pasta. Su temática culinaria específica encaja menos con quienes buscan un manual de nutrición o una recopilación general de técnicas gastronómicas.",
+      "texto": "La pasta es el eje temático de De otra pasta (Comerse el mundo), de Alicia Mañas Aldaya. La obra pertenece a la colección Comerse el mundo y se orienta a lectores interesados en la cocina, con un enfoque gastronómico centrado en este alimento.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 160 páginas de la edición en tapa blanda forman un volumen manejable para consultar en la cocina. El formato físico permite marcar las páginas de interés y añadir anotaciones personales relacionadas con las preparaciones.",
+      "texto": "Col&col Ediciones publica De otra pasta (Comerse el mundo) en tapa blanda, con 160 páginas en castellano. Esta edición de Alicia Mañas Aldaya pertenece a la colección Comerse el mundo, lleva el ISBN 9788419483874 y tiene como fecha de publicación el 23 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cocina de caza, setas y trufas-HOTR0005, de Javier Sainz Sánchez, comparte con De otra pasta (Comerse el mundo) el enfoque culinario centrado en ingredientes concretos. Javier Sainz Sánchez delimita su contenido a la caza, las setas y las trufas, mientras que Alicia Mañas Aldaya toma la pasta como tema principal dentro de la colección Comerse el mundo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388586453"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0cefd7988857f36a",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

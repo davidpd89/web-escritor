@@ -1,44 +1,48 @@
 {
   "id": "isbn-9788426432933",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que siguen a Ximena Maier y quieren Cuaderno del Prado como libro gráfico y de arte, no como novela. Sus 184 páginas y la edición de Lumen lo sitúan como lectura para hojear con calma y volver a páginas concretas. No encaja con quien espera una guía práctica de visita, horarios o recorridos, ni con quien busca una historia larga en prosa.",
+      "texto": "Cuaderno del Prado, de Ximena Maier, pone el Prado en el centro de 184 páginas entre arte y diseño y ocio y tiempo libre. La edición de Lumen del 2025-07-10 se sitúa además junto a cómic y novela gráfica y biografías y memorias en su clasificación editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "numero_paginas",
         "categorias",
+        "editorial",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 184 páginas de Lumen se prestan a hojear, regalar y conservar junto a otros libros de arte. En Kindle se gana portabilidad para llevar Cuaderno del Prado en el móvil o el lector electrónico y abrirlo fuera de casa. Si importa el objeto en papel, tapa dura; si importa llevarlo encima sin peso, Kindle.",
+      "texto": "Lumen ofrece Cuaderno del Prado, de Ximena Maier, en tapa dura y en Kindle desde 2025-07-10. La versión impresa tiene 184 páginas; quien elija Kindle opta por la presentación digital de esos mismos formatos disponibles.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es Una casa portuguesa, también de Ximena Maier. Comparten autoría, pero Cuaderno del Prado remite al Prado en el título y Una casa portuguesa remite a una casa portuguesa.",
+      "texto": "Una casa portuguesa, también de Ximena Maier, comparte autora y mirada gráfica, pero cambia el Prado por una casa portuguesa. El camino del artista. Kit de herramientas: El cuaderno de trabajo con todos los ejercicios del método (Inspiración), de Julia Cameron, se plantea como cuaderno de ejercicios.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788426433091"
+        "isbn-9788426433091",
+        "isbn-9788403526587"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9cca9ca7ae6278c2",
+  "fuente_hash": "3dd4dabba89941ef",
   "origen": "meta-web"
 }

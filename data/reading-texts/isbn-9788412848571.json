@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que prefieren 208 páginas frente a novelas muy extensas. No encaja con quien busque un manual, pese a la palabra inicial del título.",
+      "texto": "Tratado de geometría corresponde a lectores adultos interesados en narrativa contemporánea. Tana Oshima utiliza en el título la denominación de un tratado matemático para presentar una obra literaria. Esta combinación sitúa la geometría como referencia expresa de una narración publicada por Menoslobos.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "titulo"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tratado de geometría, de Tana Oshima, está en tapa blanda con Menoslobos. Sus 208 páginas se llevan bien a diario y permiten leer en transporte sin cargar un tomo rígido. Para prestarlo o releerlo, la cubierta flexible protege menos que una tapa dura.",
+      "texto": "Tratado de geometría tiene 208 páginas en tapa blanda. Menoslobos publicó esta edición de Tana Oshima en castellano en febrero de 2025, con ISBN 9788412848571. El volumen corresponde a la presentación impresa de la obra.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La chica más lista que conozco: Un tratado sobre la vergüenza (Narrativa) comparte con Tratado de geometría el uso de la palabra tratado dentro de una propuesta narrativa. Sara Barquinero identifica expresamente la vergüenza como asunto de su obra, mientras que Tana Oshima utiliza la geometría como referencia titular. La diferencia está en el concepto que cada libro anuncia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426433190"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "43aa5560c6762167",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

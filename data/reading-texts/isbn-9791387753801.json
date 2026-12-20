@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía interesados en el haiku y en un texto breve de José María García López. Sus 136 páginas lo alejan de quien busca una novela o una lectura narrativa extensa.",
+      "texto": "José María García López dedica La belleza del haiku: 36 al haiku como forma poética, en 136 páginas. Eolas Ediciones lo incluye en poesía. Quien lee sobre poesía breve y quiere detenerse en el haiku tiene aquí ese objeto único, numerado como 36.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato manejable para leer y anotar sus 136 páginas. Quien prefiera leer en el móvil o escuchar el texto no encuentra aquí Kindle ni audiolibro.",
+      "texto": "136 páginas en tapa blanda forman La belleza del haiku: 36, de José María García López. Eolas Ediciones lo publicó en castellano el 9 de marzo de 2026. Solo esa tapa blanda figura entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El camino del haiku (Literatura) comparte el haiku como objeto, aunque lo plantea como camino. La belleza de la palabra poética: 34 se acerca por la belleza poética, pero amplía el foco a la palabra poética.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387753719",
+        "isbn-9788410404359"
       ]
     }
   ],

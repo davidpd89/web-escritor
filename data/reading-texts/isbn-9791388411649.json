@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nordeste amargo encaja con lectores que disfrutan del misterio dentro de la narrativa contemporánea y prefieren dedicar tiempo a una obra extensa. Sus 544 páginas lo alejan de las preferencias de quienes buscan una historia breve para completar en pocas sesiones.",
+      "texto": "Nordeste amargo, de Eduardo Noriega Seijas, es una novela larga de Editorial Adarve, con 544 páginas en castellano. El nordeste del título marca el territorio y el adjetivo amargo marca el tono de la intriga. Quien busque una lectura corta tiene aquí un volumen extenso.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 544 páginas de Nordeste amargo forman un volumen pensado para una lectura prolongada, especialmente cómoda en casa. Kindle evita transportar el ejemplar físico durante los desplazamientos y permite adaptar el tamaño de la letra en sesiones largas.",
+      "texto": "544 páginas suma Nordeste amargo en tapa blanda, con Kindle también registrado. Editorial Adarve firma la edición impresa en castellano, con fecha editorial 2026-11-01. No consta tapa dura ni audiolibro para la novela de Eduardo Noriega Seijas.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El inspector Amundsen en Lillehammer nombra a un inspector y a Lillehammer en el título. Nordeste amargo no nombra inspector en portada y sitúa la referencia en el nordeste.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388411724"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "890083e91779c5df",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,24 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en formato antología; Por sus obras los conoceréis. 200 poetas seleccionan su \"poema\": Antología: 168 (Anaquel de Poesía), de Alicia Arés, Enrique Gracia Trinidad, reúne 304 páginas en tapa blanda. No encaja con quien quiere novela o un tema fuera de relatos, poesía.",
+      "texto": "200 poetas seleccionan su \"poema\" en este volumen de Anaquel de Poesía, reunido por Alicia Arés y Enrique Gracia Trinidad. Sirve a quien quiere contrastar muchas voces en un solo libro, no seguir a un único autor.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 304 páginas editadas por Cuadernos del Laberinto funcionan para lectura por poemas y consulta repetida. Al estar solo ese formato, no hay alternativa en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "Cuadernos del Laberinto lo publica en tapa blanda con 304 páginas. No consta otra presentación entre los formatos disponibles para esta antología numerada como 168.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "editorial",
-        "formatos_disponibles"
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El gaviero y sus mares: Antología poética sobre el mar: 167 (Anaquel de Poesía), también antológico, este reúne la selección de 200 poetas. Aquel acota el tema al mar y firma Juan Ruiz de Torres, mientras aquí Alicia Arés y Enrique Gracia Trinidad ordenan el conjunto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387751722"
       ]
     }
   ],

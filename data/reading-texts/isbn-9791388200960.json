@@ -1,28 +1,49 @@
 {
   "id": "isbn-9791388200960",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la producción musical de Flor de Espino y en los crooners. Por su temática artística, responde a intereses musicales antes que a la búsqueda de una novela de ficción o de entretenimiento narrativo.",
+      "texto": "Obra musical flor de espino: Vol. V + los crooners V corresponde, según su título, al volumen V de la obra musical de Flor de Espino. La mención de los crooners vincula esta entrega con otras publicaciones numeradas de la autora y permite identificarla dentro de ese conjunto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 89 páginas y permite incorporar este volumen a una colección musical impresa sin ocupar demasiado espacio. Su extensión reducida facilita el transporte y la consulta en distintos lugares.",
+      "texto": "Con 89 páginas, Obra musical flor de espino: Vol. V + los crooners V tiene una edición en tapa blanda publicada por El Séptimo Cielo. El volumen de Flor de Espino está en castellano, lleva el ISBN 9791388200960 y figura con fecha de publicación 2026-10-01.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical flor de espino: Vol. IV + los crooners IV es una entrega cercana por numeración y comparte con Obra musical flor de espino: Vol. V + los crooners V la autoría de Flor de Espino y la referencia musical a los crooners. La distinción está en los números IV y V de sus respectivos títulos, que identifican volúmenes diferentes de la misma serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388200922",
+        "isbn-9791388200939",
+        "isbn-9791388200946",
+        "isbn-9791388200953",
+        "isbn-9791388476334"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a14d6945a843053b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a3b723450e9a4fef",
+  "origen": "copilot-web"
 }

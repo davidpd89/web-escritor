@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela de extensión media, Corazón de siete leguas, de Katharina Winkler. Son 256 páginas, suficientes para una historia seguida sin llegar a novela larga. No encaja con quien quiera fantasía, misterio con resolución policial o un libro de relatos.",
+      "texto": "Corazón de siete leguas: 213 (Largo recorrido) pertenece a la narrativa contemporánea y está firmado por Katharina Winkler. El título lo identifica con el número 213 de Largo recorrido, por lo que permite reconocer su ubicación editorial dentro de esa colección. Su clasificación corresponde a ficción contemporánea para adultos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Editorial Periférica, práctica para llevar sus 256 páginas a diario. La cubierta flexible facilita abrirlo en transporte y leer por tramos. Para regalar y conservar durante años, en cambio, se marcará antes que una tapa dura si se guarda sin protección.",
+      "texto": "Corazón de siete leguas: 213 (Largo recorrido) tiene 256 páginas en tapa blanda. Editorial Periférica publica esta edición en castellano de la obra de Katharina Winkler. El volumen incorpora la identificación 213 (Largo recorrido), que permite localizar esta edición concreta dentro del catálogo editorial.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Niño parabólico: 215 (Largo recorrido) comparte con Corazón de siete leguas: 213 (Largo recorrido) su pertenencia a Largo recorrido y su presentación como narrativa de la misma línea editorial. Constantino Molina firma el título identificado con el número 215, mientras que Katharina Winkler firma el 213. Los títulos utilizan imágenes distintas, una relacionada con lo parabólico y otra con la expresión siete leguas, sin establecer una continuidad argumental entre ambas obras.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410171633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1187bad32a198e85",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

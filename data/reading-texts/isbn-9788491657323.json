@@ -1,29 +1,40 @@
 {
   "id": "isbn-9788491657323",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "408 páginas de Corrado Maggioni sobre María en el misterio de Cristo celebrado por la Iglesia piden interés religioso y paciencia de estudio. Quien busque narrativa, una introducción breve o divulgación sin marco de religión y espiritualidad puede dejarlo de lado.",
+      "texto": "María en el misterio de Cristo celebrado por la Iglesia, de Corrado Maggioni, trata la figura de María dentro de la celebración eclesial. Forma parte de Biblioteca litúrgica, con el número 72 en el título.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura y 408 páginas forman un volumen de biblioteca, pensado para consulta repetida y conservación. Centre de Pastoral Litúrgica lo ofrece en ese formato, así que llevarlo a diario o leerlo en el móvil resulta menos cómodo.",
+      "texto": "408 páginas en tapa dura tiene María en el misterio de Cristo celebrado por la Iglesia: 72 (Biblioteca litúrgica). Centre de Pastoral Litúrgica es la editorial de esa edición.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una catedral de alabanza: Espiritualidad del tiempo en la liturgia de las horas: 73 (Biblioteca litúrgica), de Olivier-Marie Sarr, sigue en la misma colección con el número 73 y se centra en la liturgia de las horas. Corrado Maggioni, en el 72, se centra en María.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788491657729"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d870cf4e6ef8fd6d",
+  "fuente_hash": "62af1ea0e0405c69",
   "origen": "meta-web"
 }

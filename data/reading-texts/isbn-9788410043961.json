@@ -1,30 +1,33 @@
 {
   "id": "isbn-9788410043961",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Relojes. The Essentials, de Paco Guarnaccia, está orientado a quienes buscan una publicación sobre relojes vinculada al diseño y las aficiones. Sus 240 páginas permiten dedicar tiempo al tema sin abordar una obra de extensión excesiva. No responde al interés de quien busca específicamente una novela o una guía de dibujo.",
+      "texto": "Los relojes son el objeto de Relojes. The Essentials, de Paco Guarnaccia. La obra se orienta a lectores adultos interesados en la relojería desde su dimensión visual y de diseño, dentro de una publicación clasificada entre el arte y las aficiones.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Relojes. The Essentials reúne 240 páginas en una edición de tapa dura de Editorial Base. Este formato ofrece una encuadernación rígida para conservar el volumen en una biblioteca personal o regalarlo a alguien interesado en los relojes. La elección responde al uso como libro físico de consulta y lectura.",
+      "texto": "Relojes. The Essentials se presenta en tapa dura, con 240 páginas en castellano. Editorial Base publica esta edición de Paco Guarnaccia, identificada con el ISBN 9788410043961 y fechada el 21 de septiembre de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Arte en 15 minutos. Dibujo a tinta: Aprende a dibujar con tinta y plumilla en seis pasos o menos comparte con Relojes. The Essentials su relación con el ámbito artístico y visual. La diferencia está en el enfoque: el libro de Paco Guarnaccia trata sobre relojes, mientras que el de Anna Tromop plantea el aprendizaje de una técnica de dibujo mediante pasos.",
+      "texto": "Camino a Tenango: El descubrimiento de un bordado, de Gimena Romero, comparte con Relojes. The Essentials el interés por objetos vinculados al diseño y a las prácticas artesanales. Gimena Romero centra su obra en el bordado de Tenango; Paco Guarnaccia toma los relojes como objeto principal de una publicación sobre arte, diseño y aficiones.",
       "evidencias": [
         "titulo",
         "autores",
@@ -32,12 +35,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425236266"
+        "isbn-9788425234996"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8df76518b5700e0",
+  "fuente_hash": "156b31d9c992be0a",
   "origen": "copilot-web"
 }

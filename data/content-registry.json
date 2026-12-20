@@ -595030,24 +595030,6 @@
       "sourceFile": "recomendaciones/generos/psicologia/index.html"
     },
     {
-      "id": "reading-genre-relatos",
-      "url": "/recomendaciones/generos/relatos/",
-      "label": "Libros de relatos",
-      "shortLabel": "Relatos",
-      "type": "article",
-      "territory": "recomendaciones",
-      "parentId": "recommendations-hub",
-      "hubId": "recommendations-hub",
-      "discoverability": "secondary",
-      "audience": [
-        "reader"
-      ],
-      "jobs": [
-        "buscar-lecturas"
-      ],
-      "sourceFile": "recomendaciones/generos/relatos/index.html"
-    },
-    {
       "id": "reading-genre-economia-y-empresa",
       "url": "/recomendaciones/generos/economia-y-empresa/",
       "label": "Libros de economía y empresa",
@@ -595064,6 +595046,24 @@
         "buscar-lecturas"
       ],
       "sourceFile": "recomendaciones/generos/economia-y-empresa/index.html"
+    },
+    {
+      "id": "reading-genre-relatos",
+      "url": "/recomendaciones/generos/relatos/",
+      "label": "Libros de relatos",
+      "shortLabel": "Relatos",
+      "type": "article",
+      "territory": "recomendaciones",
+      "parentId": "recommendations-hub",
+      "hubId": "recommendations-hub",
+      "discoverability": "secondary",
+      "audience": [
+        "reader"
+      ],
+      "jobs": [
+        "buscar-lecturas"
+      ],
+      "sourceFile": "recomendaciones/generos/relatos/index.html"
     },
     {
       "id": "reading-genre-humor",
@@ -595353,6 +595353,42 @@
         "buscar-lecturas"
       ],
       "sourceFile": "recomendaciones/novedades-de-la-semana/index.html"
+    },
+    {
+      "id": "reading-index-formato-kindle",
+      "url": "/recomendaciones/kindle/",
+      "label": "Libros en Kindle: novedades y próximos lanzamientos",
+      "shortLabel": "Kindle",
+      "type": "article",
+      "territory": "recomendaciones",
+      "parentId": "recommendations-hub",
+      "hubId": "recommendations-hub",
+      "discoverability": "secondary",
+      "audience": [
+        "reader"
+      ],
+      "jobs": [
+        "buscar-lecturas"
+      ],
+      "sourceFile": "recomendaciones/kindle/index.html"
+    },
+    {
+      "id": "reading-index-formato-audiolibros",
+      "url": "/recomendaciones/audiolibros/",
+      "label": "Audiolibros: novedades y próximos lanzamientos",
+      "shortLabel": "Audiolibros",
+      "type": "article",
+      "territory": "recomendaciones",
+      "parentId": "recommendations-hub",
+      "hubId": "recommendations-hub",
+      "discoverability": "secondary",
+      "audience": [
+        "reader"
+      ],
+      "jobs": [
+        "buscar-lecturas"
+      ],
+      "sourceFile": "recomendaciones/audiolibros/index.html"
     },
     {
       "id": "reading-page-2",

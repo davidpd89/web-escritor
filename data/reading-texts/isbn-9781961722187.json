@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de poesía atraídos por un título que cruza ilusiones y botánica, en un volumen de 132 páginas de Legna Rodríguez Iglesias. Encaja con quien lee poemas sueltos, marca páginas y vuelve a un texto concreto en días distintos. Quien busque una novela o un manual de plantas encontrará otra cosa.",
+      "texto": "Legna Rodríguez Iglesias titula Ilusiones de Botánica este libro de poesía de 132 páginas. La botánica del título marca el campo de imágenes que anuncia la obra desde la cubierta.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ilusiones de Botánica solo consta en tapa blanda de Blurb, con 132 páginas. En papel se abre bien para releer poemas sueltos, subrayar versos y dejar pestañas en los textos que se quieran recuperar. Se lleva en un bolso sin dificultad, pero no hay Kindle para leerlo en el móvil.",
+      "texto": "Blurb edita Ilusiones de Botánica en tapa blanda y en castellano. El volumen de Legna Rodríguez Iglesias alcanza 132 páginas, sin otra opción.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "idioma",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Botánica celeste: 177 (Ærea), de Paula Díaz Altozano, comparte la palabra botánica en el título, aunque añade el calificativo celeste frente a las ilusiones de Legna Rodríguez Iglesias. Anatomía de un adiós, de Ruth Iglesias Villafáñez, también es poesía cercana en el catálogo, pero su título se orienta a una despedida.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412878820",
+        "isbn-9791388353185"
       ]
     }
   ],

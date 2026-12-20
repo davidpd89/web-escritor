@@ -1,32 +1,36 @@
 {
   "id": "isbn-9788466243209",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de libros religiosos interesados en la devoción y el culto a las vírgenes. No encaja con quien busque ficción o temas alejados de la religión y la espiritualidad.",
+      "texto": "Devoción y Culto, dentro de Libros religiosos, es el asunto de Virgenes: Devoción y Culto: 8 (Libros religiosos), de Noemí Marcos Alba. El número 8 lo sitúa dentro de esa colección de Libsa.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa dura, en una edición de 192 páginas de Libsa. Es la opción para guardar Virgenes: Devoción y Culto: 8 (Libros religiosos) junto a otros volúmenes de la colección y consultarlo en casa.",
+      "texto": "El número 8 de Libros religiosos llega en tapa dura con Virgenes: Devoción y Culto: 8 (Libros religiosos), de Noemí Marcos Alba. Libsa lo publica en castellano con 192 páginas, fecha del 2024-05-20 e ISBN 9788466243209. Es el único formato registrado, sin Kindle ni audiolibro asociados.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su afín más cercano es Santos: Vidas Ejemplares: 9 (Libros religiosos), de la misma autora, Noemí Marcos Alba. Ambos pertenecen a Libros religiosos, pero este se centra en vírgenes y aquel en santos.",
+      "texto": "Santos: Vidas Ejemplares: 9 (Libros religiosos), de Noemí Marcos Alba, continúa la numeración de Libros religiosos tras Virgenes: Devoción y Culto: 8 (Libros religiosos). Aquel se centra en vidas ejemplares de santos y este en la devoción y el culto a las vírgenes.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788466243216"
@@ -35,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49896687cddb51ea",
+  "fuente_hash": "b96abcd3714d7520",
   "origen": "meta-web"
 }

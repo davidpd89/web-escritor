@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para quienes buscan fantasía y aventuras en castellano con un recorrido de extensión media. Queda menos alineado con lectores que prefieran ensayo doctrinal, crónica histórica o textos estrictamente realistas.",
+      "texto": "Cuanto supe de Lucas pone a Lucas en el centro ya desde el título, dentro de una obra de fantasía. Son 230 páginas organizadas en torno a lo que se llega a saber de él. Esa formulación en pasado marca una mirada retrospectiva sobre Lucas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se edita únicamente en tapa blanda, con 230 páginas a cargo de Universo de Letras. Es un formato ligero y práctico para leer en desplazamientos o prestar sin el peso de una edición cartoné.",
+      "texto": "230 páginas en tapa blanda edita Universo de Letras para Cuanto supe de Lucas. La fantasía centrada en Lucas se ofrece en castellano y solo en papel. No figura Kindle ni audiolibro entre los formatos.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adria y la esfera en el espejo (La trilogía de las esferas) comparte fantasía con protagonista nombrada, Adria, y marco de trilogía. Cuanto supe de Lucas pone el peso en lo sabido de Lucas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781953540522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "98b47607949337f1",
-  "origen": "gemini-web"
+  "fuente_hash": "d115a4101af9761f",
+  "origen": "meta-web"
 }

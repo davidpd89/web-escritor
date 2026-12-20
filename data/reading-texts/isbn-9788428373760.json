@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788428373760",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oscar Sanchez Estella trata Office con Word, Excel, access y power point dentro de Administración y Gestión. Quien ya domine esos programas o busque teoría empresarial encontrará un manual de formación muy aplicado.",
+      "texto": "Word, Excel, access y power point son las herramientas reunidas por Oscar Sanchez Estella en Office: Word, Excel, access y power point-adgg052po (Administración y Gestión). La referencia adgg052po y Administración y Gestión precisan su marco formativo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Oscar Sanchez Estella reúne Word, Excel, access y power point en 344 páginas, solo en tapa blanda de Ediciones Paraninfo. El papel resulta útil junto al ordenador: se puede seguir un procedimiento con el manual abierto, marcar lo ya practicado y volver a un apartado sin minimizar programas.",
+      "texto": "Office: Word, Excel, access y power point-adgg052po (Administración y Gestión), de Oscar Sanchez Estella, suma 344 páginas en tapa blanda de Ediciones Paraninfo. La fecha registrada es el 28 de enero de 2026 y el único formato es ese impreso en castellano.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Marco organizativo y normativo de las Administraciones Públicas y de la Unión Europea (Administración y Gestión), de Carlos Gil de Gómez Pérez-Aradros, comparte Administración y Gestión con el manual de Oscar Sanchez Estella. Difieren en el contenido nombrado: marco normativo frente a Word, Excel, access y power point.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428374033"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17db427388611b7a",
+  "fuente_hash": "08b16873178e9329",
   "origen": "meta-web"
 }

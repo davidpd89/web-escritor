@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de romance interesados en historias amorosas vinculadas al acecho, tema que introduce el propio título. Por su extensión de 512 páginas, encaja menos con quienes buscan relatos románticos breves.",
+      "texto": "Love Me, Stalk Me. Amor al acecho (Ediciones B), de Laura Bishop, presenta el romance bajo una referencia explícita al acecho. El título vincula la relación amorosa con una idea de vigilancia o persecución, un matiz que permite distinguir su planteamiento del romance centrado únicamente en el encuentro sentimental.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 512 páginas para quienes prefieren leer en papel. Kindle evita transportar un volumen de esa extensión y permite continuar la lectura desde el móvil o un lector electrónico.",
+      "texto": "Las 512 páginas de Love Me, Stalk Me. Amor al acecho (Ediciones B) se publican en tapa blanda bajo el sello Ediciones B. La novela de Laura Bishop también cuenta con formato Kindle. La edición impresa está en castellano y se identifica mediante el ISBN 9788466684163.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hate Me, Take Me. Amor a ciegas (Ediciones B), de Laura Bishop, comparte con Love Me, Stalk Me. Amor al acecho (Ediciones B) el interés por relaciones sentimentales marcadas por conflictos. La diferencia está en el punto de partida: Hate Me, Take Me. Amor a ciegas (Ediciones B) presenta un emparejamiento mediante IA con una expareja que ya causó una ruptura dolorosa, mientras que Love Me, Stalk Me. Amor al acecho (Ediciones B) introduce el acecho como elemento de su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466684187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "edc3c94ef6095a9f",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

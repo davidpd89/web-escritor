@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca teatro en castellano de Ana García Peña con formato breve. La aldea vacía: 224 (Teatroautor) tiene 78 páginas y la editorial la sitúa entre Teatro y Arte y diseño, lo que la aleja de quien busca novela larga o ensayo extenso.",
+      "texto": "La aldea vacía: 224 (Teatroautor), de Ana García Peña, corresponde a escritura dramática dentro de la colección Teatroautor de Fundación Sgae. Sus 78 páginas ofrecen un texto breve de esta serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda se maneja como libreto de 78 páginas de Fundación Sgae, fácil de anotar en lectura de mesa. En Kindle se lleva completo en el móvil y permite búsquedas rápidas del texto de La aldea vacía: 224 (Teatroautor).",
+      "texto": "Fundación Sgae publica La aldea vacía: 224 (Teatroautor) en tapa blanda, con 78 páginas, y también cuenta con edición Kindle. El ISBN 9788480489737 identifica la edición impresa en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
         "editorial",
-        "formato_edicion"
+        "titulo",
+        "formato_edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Casa de muñecas / Hedda Gabler: Edición con prólogo y notas, de Henrik Ibsen, La aldea vacía: 224 (Teatroautor) prescinde de aparato crítico de prólogo y notas. Con 25 de noviembre o el comportamiento de las Mariposas, de Jimena Coppolino, comparte el formato escénico, pero se singulariza por el número 224 de Teatroautor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388282782",
+        "isbn-9788410907652"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b3f4cc2c17629e18",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

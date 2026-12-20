@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Honor Jones firma Dormida: 372 para quienes buscan narrativa contemporánea en castellano sin necesidad de una extensión desmesurada. Quien prefiera ensayos, manuales o sagas largas no encontrará aquí ese enfoque. Con 312 páginas y publicación fechada el 2026-09-21, encaja como lectura seguida de una sola obra.",
+      "texto": "Dormida: 372, de Honor Jones, pertenece a la narrativa contemporánea para adultos. La obra se presenta dentro del catálogo de ficción literaria de Libros del Asteroide, con una extensión de 312 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "fecha_publicacion"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle son las dos opciones disponibles para Dormida: 372, ambas sobre un volumen de 312 páginas. El formato en tapa blanda sirve para conservar el ejemplar en estantería, mientras que Kindle facilita llevar el texto en el móvil o lector digital durante desplazamientos.",
+      "texto": "Dormida: 372 puede adquirirse en tapa blanda o Kindle. La edición impresa de Libros del Asteroide contiene 312 páginas en castellano; Kindle ofrece la alternativa digital de la novela de Honor Jones.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El retiro: 370, de Charlotte Wood, comparte con Dormida: 372, de Honor Jones, su vinculación con la narrativa contemporánea y la numeración editorial de Libros del Asteroide. Los títulos identifican asuntos distintos: El retiro remite a un apartamiento, mientras que Dormida toma como referencia el estado de sueño.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388056161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9de44b93a2f58b9b",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

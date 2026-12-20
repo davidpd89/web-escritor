@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Desarrollo personal un diario de ruta interior extenso, como Diario de mi ruta interior de Yolanda Muñoz de 508 páginas. No encaja con quien quiere ficción narrativa o un manual técnico breve de ejercicios.",
+      "texto": "Yolanda Muñoz escribe Diario de mi ruta interior como un diario extenso de autoayuda, con 508 páginas en Ibera. La ruta interior del título ordena un recorrido personal largo, muy por encima de un cuaderno breve de ejercicios. Quien busque desarrollo personal en forma de diario tiene aquí esa extensión concreta.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con 508 páginas en edición de Ibera. Ese grosor en papel permite escritura y consulta prolongada; al no haber Kindle en los listados, no existe versión para llevar entero en el móvil ni audiolibro para escucha.",
+      "texto": "Ibera lo publica en tapa blanda con 508 páginas. No hay Kindle ni audiolibro entre los formatos de Diario de mi ruta interior.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuaderno de trabajo interior: El camino hacia un ego sano y maduro comparte el trabajo interior con el diario de Yolanda Muñoz. Aquel se presenta como cuaderno y nombra el ego; este adopta forma de diario y suma 508 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410908963"
       ]
     }
   ],

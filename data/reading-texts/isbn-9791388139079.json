@@ -1,30 +1,45 @@
 {
   "id": "isbn-9791388139079",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien dirige equipos y quiere aplicar las 9 tácticas de Mentalidad de mando: 9 tácticas para el líder del siglo XXI (No ficción), de Coronel David Cuesta, con un texto de 288 páginas enfocado a Economía y empresa. Su enfoque es de No ficción y de liderazgo operativo, no de relato novelesco. No encaja con quien busca novela, ni con quien espera un tema ajeno a empresa y mando.",
+      "texto": "Coronel David Cuesta ordena su propuesta en 9 tácticas para el líder del siglo XXI. Roca Editorial lo coloca en economía y empresa, dentro de No ficción. Sus 288 páginas apuntan a mando y liderazgo, no a gestión financiera.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 288 páginas de Roca Editorial permiten subrayar y llevar el manual a reuniones. Es la única presentación disponible para Mentalidad de mando: 9 tácticas para el líder del siglo XXI (No ficción).",
+      "texto": "Roca Editorial deja Mentalidad de mando: 9 tácticas para el líder del siglo XXI (No ficción) en tapa blanda. Son 288 páginas con código 9791388139079 y fecha 2026-09-17. Kindle no consta entre sus formatos disponibles.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El líder estoico / The Stoic Leader: Ancient Lessons to Succeed in Business, de John Sellars y Justin Stead, también trata el liderazgo. Coronel David Cuesta lo organiza en 9 tácticas; Sellars y Stead parten de lecciones antiguas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073871600"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4106893f814d44b3",
+  "fuente_hash": "4f27bd133186de01",
   "origen": "meta-web"
 }

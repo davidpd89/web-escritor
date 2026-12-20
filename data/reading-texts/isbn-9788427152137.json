@@ -1,27 +1,52 @@
 {
   "id": "isbn-9788427152137",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quienes buscan momentos breves de reflexión personal al comenzar la semana. Su atención a las relaciones humanas, la vulnerabilidad y los pequeños acontecimientos diarios lo distingue de los tratados teológicos centrados en cuestiones doctrinales.",
+      "texto": "Los lunes como umbral entre descanso y rutina marcan el tono de Frases de lunes: 38 (EDUCACION), pensado para quien busca breves apuntes de espiritualidad cotidiana. Francisco José Ruiz Pérez SJ reúne anotaciones nacidas en pasillos de hospital, salas de espera y el metro.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El paso del descanso semanal a la jornada ordinaria vertebra Frases de lunes: 38 (EDUCACION), con estampas recogidas en hospitales, esperas, bancos urbanos o vagones. El volumen propone pausas breves ante las prisas y revisa la vulnerabilidad diaria dentro de Religión y espiritualidad.",
+      "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 196 páginas se presentan en tapa blanda. La brevedad de las reflexiones permite mantener el ejemplar junto a la cama o en el escritorio y retomarlo durante las pausas de la jornada.",
+      "texto": "Tapa blanda es el único formato de esta edición de Ediciones Mensajero, con 196 páginas en castellano. El registro de publicación marca el 2026-11-01 para este volumen compacto.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aforismos para reflexionar y meditar: 109 (Fragmentos) comparte con Frases de lunes: 38 (EDUCACION) el formato breve de pensamiento anotado, aunque aquel parte de cuadernos filosóficos y este ancla sus citas en el arranque semanal. Frente a Cuando llega la felicidad: Un viaje por la Biblia para quien ha dejado de creer en ella (Religión. Fuera de Colección), la obra de Francisco José Ruiz Pérez SJ prescinde del recorrido bíblico largo para centrarse en estampas urbanas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387548278",
+        "isbn-9788432175169"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5e629f57143aa672",
-  "origen": "chatgpt-web"
+  "fuente_hash": "469f3a8fae49614f",
+  "origen": "gemini-web"
 }

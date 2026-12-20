@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles interesados en la fantasía que disfrutan de novelas de cierta extensión. Sus 490 páginas encajan menos con quienes buscan una lectura breve o prefieren historias de carácter realista.",
+      "texto": "Lena P. Castaño sitúa El secreto de la Ciudadela en fantasía juvenil, con una ciudadela y un secreto como promesa central del título. Sus 490 páginas lo hacen una lectura juvenil larga.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 490 páginas en un volumen físico con cubierta flexible. Su extensión permite distribuir la lectura entre varias sesiones y utilizar un marcapáginas para retomarla.",
+      "texto": "Munyx Editorial publica El secreto de la Ciudadela en tapa blanda. Son 490 páginas en castellano, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de Xein (Guardianes de la Ciudadela 2) (Best Seller | Ficción), de Laura Gallego, comparte secreto y Ciudadela en el título. El secreto de la Ciudadela, de Lena P. Castaño, no nombra a Xein ni a los Guardianes en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387871604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "43b761b0e8b73f2d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

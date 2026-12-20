@@ -1,41 +1,43 @@
 {
   "id": "isbn-9788418534553",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja en Ciencias Sociales y en Turismo y busca investigaciones actuales de Eduardo Parra López, José Alberto Martínez González y Almudena Barrientos-Báez. No encaja con quien busca una novela o una lectura breve, porque tiene 496 páginas.",
+      "texto": "Investigaciones actuales en Ciencias Sociales y en Turismo (Ciencias de la comunicación) reúne trabajo académico firmado por Eduardo Parra López, José Alberto Martínez González y Almudena Barrientos-Báez. Su terreno es la investigación en ciencias sociales aplicada también al turismo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, en la edición de Tirant Humanidades de 2022, así que la decisión es usarlo en papel. Sus 496 páginas se consultan mejor sobre una mesa, con marcas y notas para volver a un apartado. Quien prefiera leer en el móvil tendrá que asumir ese volumen físico en desplazamientos.",
+      "texto": "Tirant Humanidades encuaderna en tapa blanda las 496 páginas de Investigaciones actuales en Ciencias Sociales y en Turismo. La edición en castellano es de 2022-03-15 y se inscribe en Ciencias de la comunicación. Su extensión lo sitúa como volumen académico de consulta por capítulos, firmado por tres autores.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "idioma",
         "fecha_publicacion",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Claves del diálogo entre la comunicación y la salud: 11 (Comunicación, Neurocomunicación y Salud), también con Almudena Barrientos-Báez, por el interés por la comunicación. Se diferencia porque Investigaciones actuales en Ciencias Sociales y en Turismo (Ciencias de la comunicación) pone el foco en Ciencias Sociales y en Turismo.",
+      "texto": "Claves del diálogo entre la comunicación y la salud: 11 (Comunicación, Neurocomunicación y Salud) comparte a Almudena Barrientos-Báez, pero centra el cruce en comunicación y salud. Caer en la red con Inteligencia (Artificial) (Sociedad y comunicación) también la incluye entre sus autores y desplaza el tema hacia la inteligencia artificial.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9791399156744"
+        "isbn-9791399156744",
+        "isbn-9788413817934"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "418afce22faa01f6",
+  "fuente_hash": "a000f78e34990b22",
   "origen": "meta-web"
 }

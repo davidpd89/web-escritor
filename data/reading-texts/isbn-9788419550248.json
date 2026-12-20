@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en la fantasía que también disfrutan de la narrativa contemporánea y las aventuras. Su combinación de géneros se aparta de las preferencias de quienes buscan historias estrictamente realistas, sin componentes fantásticos.",
+      "texto": "320 páginas de fantasía firma K-Ming Chang en Bestiario: 20 (centellas), publicado por Aristas Martínez. El 20 y centellas lo colocan dentro de una colección numerada, dato útil si se busca ese volumen concreto y no otro de la serie.",
       "evidencias": [
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Aristas Martínez contiene 320 páginas en castellano. Su encuadernación flexible permite sostener el volumen durante sesiones de lectura prolongadas y transportarlo entre distintos lugares de lectura.",
+      "texto": "Aristas Martínez lo edita en tapa blanda de 320 páginas. Es el único formato registrado para Bestiario: 20 (centellas).",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Horrores invisibles: 13 (centellas), de Gertrude Barrows, comparte centellas con Bestiario: 20 (centellas). Se diferencian en el número de colección y en la imagen del título: horrores invisibles frente a bestiario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419550187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bc753f62fb21c1ca",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

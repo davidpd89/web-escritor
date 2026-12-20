@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica con base en religión y espiritualidad, en edición de 256 páginas de Isabel Gómez-Acebo. No encaja con quien quiere fantasía actual o thriller contemporáneo, porque Los recuerdos de Mary Ward: 47 (Litteraria) se incluye en novela histórica.",
+      "texto": "Isabel Gómez-Acebo sitúa Los recuerdos de Mary Ward: 47 (Litteraria) en el catálogo de Ediciones Mensajero con 256 páginas. Atrae a lectores interesados en la memoria de Mary Ward dentro de la colección Litteraria.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 256 páginas de Los recuerdos de Mary Ward: 47 (Litteraria) de Ediciones Mensajero resultan manejables para subrayado y lectura en mesa. Al ser el único formato, es el que contiene la edición completa en castellano.",
+      "texto": "Ediciones Mensajero edita este volumen en tapa blanda con 256 páginas y fecha del 2026-11-01. La ficha recoge únicamente esa encuadernación en castellano.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Doña Gracia: La mujer que le recordó el camino a su pueblo, de Aaron Nommaz, este título figura como entrega 47 de la serie Litteraria. Frente a La Guardia del Camino, de Lucas Varona Muñoz, gira en torno a los recuerdos de Mary Ward en Ediciones Mensajero.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9789659335961",
+        "isbn-9791388037917"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9d7eb2d9212093e5",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

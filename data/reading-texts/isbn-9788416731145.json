@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que siguen la colección Premio Nacional de Poesía Joven Félix Grande y buscan una edición breve de 50 páginas. No encaja con quien no quiere poesía contemporánea en tapa blanda.",
+      "texto": "Sergio Navarro Navarro reúne poesía en Historia del tacto: 18 (Premio Nacional de Poesía Joven Félix Grande). Ayuntamiento de San Sebastíán de los Reyes lo edita en 50 páginas, un poemario breve.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda, con 50 páginas editadas por Ayuntamiento de San Sebastíán de los Reyes el 2022-03-01. Esa edición en castellano de Historia del tacto: 18 (Premio Nacional de Poesía Joven Félix Grande) cabe en bolsillo y permite leerla de principio a fin y subrayar a mano sin funda rígida.",
+      "texto": "En papel, Sergio Navarro Navarro queda recogido en un volumen breve de 50 páginas publicado por Ayuntamiento de San Sebastíán de los Reyes. Su encuadernación es en tapa blanda y no consta versión en Kindle ni en audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
         "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La señal: 8 (Premio Nacional de Poesía Joven Félix Grande), de Jacob Lorenzo, comparte premio en el título, pero lleva el 8 frente al 18 de Historia del tacto: 18 (Premio Nacional de Poesía Joven Félix Grande). Las voces de Jano: 17 (Premio Nacional de Poesía Joven Félix Grande), de María Domínguez del Castillo, se acerca en numeración con el 17.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788495710659",
+        "isbn-9788416731121"
       ]
     }
   ],

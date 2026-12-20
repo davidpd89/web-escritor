@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vieja guardia: A través del tiempo. Libro uno: 1, de Greg Rucka y Leandro Fernandez, encaja con quien busca aventuras con fantasía en cómic. No es la opción para quien prefiera una historia cerrada en un solo volumen.",
+      "texto": "Greg Rucka y Leandro Fernandez firman este cómic, cuyo título lo identifica como el n.º 1 de La vieja guardia: A través del tiempo. Con 184 páginas, plantea una entrada al inicio de la serie en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 184 páginas se leen con facilidad y se transportan sin peso. El título lo identifica como el libro uno, así que conviene empezar por aquí.",
+      "texto": "Norma Editorial publica esta entrega en tapa blanda, sin otra opción entre los formatos disponibles. El volumen suma 184 páginas en castellano.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ataque a los titanes 25 (Nuevo pvp), de Hajime Isayama, comparte el formato de cómic seriado, aunque su numeración sitúa esa entrega mucho más avanzada. Black Clover 19, de Yuki Tabata, también llega con un número alto, frente al n.º 1 que marca el título de La vieja guardia: A través del tiempo.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467978339",
+        "isbn-9788467944754"
       ]
     }
   ],

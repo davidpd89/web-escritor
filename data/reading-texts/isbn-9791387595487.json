@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En nuestros silencios, de Ferran Avellaneda, encaja con quien busca narrativa contemporánea en castellano y una lectura de fondo actual. No encaja con quien prefiera una trama de género marcada o un ensayo, porque la editorial la incluye en narrativa contemporánea.",
+      "texto": "En nuestros silencios (NARRATIVA GENERAL), de Ferran Avellaneda, pertenece a la narrativa contemporánea y sitúa el silencio compartido en el centro de su título. La formulación «nuestros silencios» apunta a una dimensión colectiva o relacional, sin identificar por sí misma a los personajes. Stefano Books publica esta novela en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, así que la elección es esa edición de Stefano Books. Con 352 páginas, resulta manejable para leer en casa o llevar en el bolso sin recurrir a otra versión.",
+      "texto": "En nuestros silencios (NARRATIVA GENERAL) tiene 352 páginas en tapa blanda. Stefano Books publica la novela de Ferran Avellaneda en castellano, con fecha editorial de mayo de 2026. Esta presentación corresponde al volumen impreso de la obra.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los recuerdos de Libby (NARRATIVA GENERAL), de Stephanie Booth, permite comparar el peso de lo que se recuerda con lo que permanece en silencio en En nuestros silencios (NARRATIVA GENERAL). Ambos títulos remiten a experiencias personales, pero Stephanie Booth identifica expresamente los recuerdos de Libby, mientras que Ferran Avellaneda utiliza una formulación colectiva centrada en los silencios.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387595562"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c89c7c03e26ef4fb",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

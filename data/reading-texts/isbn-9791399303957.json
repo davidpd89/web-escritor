@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La memoria de las cosas encaja con lectores que prefieren el relato breve frente a las novelas extensas. Sus 114 páginas permiten abordar la lectura en sesiones cortas, mientras que quienes buscan una novela de largo recorrido encontrarán un formato narrativo diferente.",
+      "texto": "Aga López firma La memoria de las cosas en 114 páginas, una extensión breve para leer relatos sin entrar en una novela larga. Lula Editorial lo sitúa entre los relatos, así que el interés está en piezas cortas y no en una trama única continuada.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de La memoria de las cosas, publicada por Lula Editorial, reúne 114 páginas de relatos en castellano. Su extensión reducida y su cubierta flexible favorecen el transporte en un bolso o mochila durante los desplazamientos diarios. El formato de relatos permite alternar su lectura con otros libros, mientras que el soporte impreso facilita marcar pasajes, realizar anotaciones y recuperar fragmentos en posteriores relecturas.",
+      "texto": "Aga López aparece en tapa blanda y en tapa dura con La memoria de las cosas, sin Kindle ni audiolibro. La edición de Lula Editorial citada suma 114 páginas en castellano, así que la elección queda entre las dos encuadernaciones impresas.",
       "evidencias": [
+        "autores",
+        "formatos_disponibles",
         "titulo",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El coleccionista de posibilidades: Relatos de memoria, azar y destino comparte con La memoria de las cosas la memoria como palabra central del título y la forma de relatos. Frente a Sr Carlos Buhigas Schubert, aquí la firma es Aga López y el volumen se queda en 114 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788409948093"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f816f6b2b4d9658",
-  "origen": "chatgpt-web"
+  "fuente_hash": "be8c5f6f55fe69d6",
+  "origen": "meta-web"
 }

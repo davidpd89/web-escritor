@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Morirás lejos incluye los Cuentos de la España actual, como anuncia su título, y se sitúa entre los relatos. Quien prefiera una novela seguida encontrará piezas breves en un volumen de 204 páginas.",
+      "texto": "María Teresa León incluye los Cuentos de la España actual dentro de Morirás lejos: (Incluye los Cuentos de la España actual): 237 (Otros títulos). Son 204 páginas de relatos publicadas por Editorial Renacimiento. Quien lee cuentos y quiere además esa parte de la España actual tiene aquí ambas piezas juntas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "204 páginas de Morirás lejos en tapa blanda reúnen los Cuentos de la España actual de María Teresa León en un volumen que se puede abrir por un relato, cerrarlo y retomarlo días después sin perder el hilo de una trama única. Para leer en casa y marcar cuentos concretos, el papel facilita volver a una pieza señalada y comparar unas con otras. Para llevarlo en trayectos, su extensión resulta manejable frente a una novela larga, aunque quien lea en el móvil tendrá que cargar el ejemplar porque no consta formato digital.",
+      "texto": "204 páginas en tapa blanda suma Editorial Renacimiento en el 237 de Otros títulos. Morirás lejos: (Incluye los Cuentos de la España actual): 237 (Otros títulos) salió en castellano el 9 de marzo de 2026. Solo esa tapa blanda aparece entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de Ana María Matute comparte la forma de cuentos de una autora, aunque sin el añadido de la España actual. Cuentos de navidad: Relatos de España e Hispanoamérica desde el S.XIX hasta hoy (NARRATIVA) se diferencia por su tema navideño y varios autores.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423370047",
+        "isbn-9791387618308"
       ]
     }
   ],

@@ -1,30 +1,48 @@
 {
   "id": "isbn-9791388476372",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para quien colecciona Obra musical flor de espino: Vol. XIII + los crooners XIII de Flor de Espino y quiere la entrega de los crooners XIII. Son 89 páginas en tapa blanda dentro de arte y diseño, una extensión contenida. Quien no siga la numeración de la serie o busque solo country puede despistarse.",
+      "texto": "La referencia a los crooners vincula Obra musical flor de espino: Vol. XIII + los crooners XIII con otras publicaciones musicales de Flor de Espino. El título lo identifica como el n.º XIII del conjunto y permite distinguir esta entrega de los volúmenes anteriores dedicados a los crooners.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción listada es Tapa blanda, que es la edición de El Séptimo Cielo para este título. Con 89 páginas, se maneja bien como volumen de consulta y encaja con el resto de la colección en la estantería. No hay versión en tapa dura ni digital indicada para este volumen.",
+      "texto": "Sus 89 páginas corresponden a una edición en tapa blanda publicada por El Séptimo Cielo. Obra musical flor de espino: Vol. XIII + los crooners XIII está editada en castellano, lleva el ISBN 9791388476372 y tiene como fecha editorial 2026-10-01.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "titulo",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical flor de espino: Vol. IV + los crooners IV comparte con Obra musical flor de espino: Vol. XIII + los crooners XIII la autoría de Flor de Espino y la referencia musical a los crooners. Sus denominaciones distinguen entregas diferentes: la primera lleva el número IV y la segunda el XIII, sin que esa numeración determine una continuidad argumental.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388200922",
+        "isbn-9791388200939",
+        "isbn-9791388200946",
+        "isbn-9791388200953",
+        "isbn-9791388476334"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "132314efdcda5083",
-  "origen": "meta-web"
+  "fuente_hash": "bf50784f66d7a79e",
+  "origen": "copilot-web"
 }

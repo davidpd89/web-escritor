@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere preparar tartas y busca un libro de cocina en castellano de Adriana Molina. Sus 224 páginas dan espacio a un recetario centrado en ese tipo de dulce, no a cocina general. No encaja con quien busque platos salados, pasta o pescado.",
+      "texto": "Crear tartas exquisitas es el asunto central de Dulce Tentación: El Arte de Crear Tartas Exquisitas, de Adriana Molina. Quien busca repostería centrada en tartas, y no cocina general, encuentra aquí ese enfoque concreto en 224 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
         "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 224 páginas para consultar mientras se prepara una tarta. La cubierta flexible facilita moverlo entre encimera y mesa y guardarlo junto a otros recetarios. Para uso continuado en cocina, conviene protegerlo de salpicaduras.",
+      "texto": "Adriana Molina publica esta obra en tapa blanda como único formato disponible. Son 224 páginas en castellano, sin alternativa en Kindle ni en audiolibro dentro de los formatos citados.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Disfruta de la repostería: Recetas dulces que siempre salen bien (No Ficción), de Alma Obregón, abarca recetas dulces en general según su título. Dulce Tentación: El Arte de Crear Tartas Exquisitas acota el foco a las tartas, de modo que la elección pasa por ese tema concreto frente a una repostería más amplia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408284635"
       ]
     }
   ],

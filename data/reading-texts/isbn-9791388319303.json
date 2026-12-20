@@ -4,19 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector que quiere entrar en relatividad y universo cuántico sin ser especialista. No encaja con quien busca manual universitario con fórmulas o ficción; La relatividad y el universo cuántico, de Javier Gimeno, está incluido en divulgación científica.",
+      "texto": "Javier Gimeno desarrolla la relatividad y el universo cuántico en 508 páginas de divulgación científica. Editorial Autografía lo incluye en ciencia y su extensión exige una lectura sostenida. El foco no es el espacio en general, sino esos dos conceptos del título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "categorias",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda. Con 508 páginas resulta cómodo para lectura progresiva y para marcar capítulos.",
+      "texto": "Editorial Autografía publica La relatividad y el universo cuántico en tapa blanda de 508 páginas. Ese volumen extenso de Javier Gimeno es el único formato disponible. No figura Kindle ni tapa dura.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ecos del universo violento: 40 (Sin Fronteras), de Manel Perucho Pla, se centra en un universo violento. Curiosonautas. El universo y sus secretos, de Mar Gómez, trata los secretos del universo, mientras Javier Gimeno delimita relatividad y universo cuántico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788411187831",
+        "isbn-9788491226000"
       ]
     }
   ],

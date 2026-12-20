@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan aventuras y ciencia ficción en una novela de 298 páginas de Penélope Fernández. Quien prefiera narrativa adulta sin esos componentes o un libro mucho más breve tendrá que valorar esa extensión y ese género.",
+      "texto": "Penélope Fernández titula Alicia tiene que morir (Narrativa) una historia juvenil de aventuras y ciencia ficción. Sus 298 páginas y el nombre de Alicia en el título marcan el punto de partida.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 298 páginas de Penélope Fernández caben en una mochila y el libro se flexiona al leer en trayectos o en la cama. Esa misma encuadernación se marca antes en las esquinas y el lomo que una tapa dura, un dato a valorar si va a circular entre lectores juveniles o a guardarse tras la lectura. La versión en castellano de Ediciones Versátil es la única entre los formatos disponibles.",
+      "texto": "Penélope Fernández aparece en Ediciones Versátil con Alicia tiene que morir (Narrativa) en tapa blanda. La edición en castellano tiene 298 páginas y fecha de publicación 2026-03-16. No figura Kindle, audiolibro ni tapa dura entre los formatos disponibles para la historia de Alicia.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "editorial"
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hasta el último suspiro, de Anne Aguirre, comparte la tensión de un título extremo frente a Alicia tiene que morir (Narrativa). Infortunio (Trilogía de la Brecha 1), de Brandon Sanderson y Janci Patterson, se diferencia porque su título lo identifica como inicio de trilogía.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399139846",
+        "isbn-9788410466180"
       ]
     }
   ],

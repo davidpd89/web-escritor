@@ -1,27 +1,43 @@
 {
   "id": "isbn-9788491657774",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en vivir la liturgia desde la experiencia de Iglesia, en solo 64 páginas. Quien busque una novela o un tratado extenso encontrará una lectura breve y temática.",
+      "texto": "Vivir la liturgia como Iglesia centra este número 116 de Celebrar, firmado por Rodolf Puigdollers i Noblom. Sus 64 páginas lo sitúan como una lectura breve sobre liturgia dentro de religión y espiritualidad.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Vivir como Iglesia: vivir la liturgia se lee de una sentada o en dos ratos, con solo 64 páginas fáciles de llevar encima. El formato flexible encaja para lectura personal y para repartir o prestar sin un volumen pesado. Es el único formato disponible, sin tapa dura ni versión digital.",
+      "texto": "64 páginas en tapa blanda componen Vivir como Iglesia: vivir la liturgia: 116 (Celebrar), publicado por Centre de Pastoral Litúrgica en castellano. Es el único formato disponible para este número 116 de Celebrar, de Rodolf Puigdollers i Noblom.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a La Palabra de Dios se ha hecho carne: 67 (CPL Libri), comparte autoría de Rodolfo Puigdollers Noblom y el marco litúrgico. Frente a ese título centrado en la Palabra de Dios, este pone el acento en vivir como Iglesia y en la liturgia.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491657354"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94ec478c5a09230a",
+  "fuente_hash": "a268a1c1e3f9805b",
   "origen": "meta-web"
 }

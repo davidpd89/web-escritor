@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "I. M. Redwright escribe fantasía juvenil de acción y aventuras en 384 páginas. Quien prefiera romance realista o lecturas cortas encontrará aquí espadas, erupción y una extensión considerable.",
+      "texto": "La Erupción Zafiro pertenece al universo de La Decisión de la Espada, identificado en el título como fantasía juvenil de acción y aventuras. I. M. Redwright firma una novela de 384 páginas que combina elementos fantásticos con una orientación aventurera; el título no indica una posición numérica dentro de la serie.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 384 páginas de fantasía juvenil de acción y aventuras, la tapa blanda de I. M. Redwright se dobla al leer y entra en la mochila sin la rigidez de un tomo duro. En Kindle el grosor desaparece y el libro va en el móvil; en audiolibro la acción se sigue caminando o en el autobús, sin mirar la página.",
+      "texto": "La Erupción Zafiro cuenta con 384 páginas en su edición de tapa blanda de Harpercollins. La novela de I. M. Redwright también aparece en Kindle y audiolibro, tres formatos para acceder a esta entrega de La Decisión de la Espada.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
-        "formatos_disponibles",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Hijo del Traidor (El Sendero del Guardabosques, Libro 1) (JUVENIL) comparte con La Erupción Zafiro su orientación hacia la narrativa fantástica juvenil. La obra de Pedro Urvi se identifica expresamente como el primer libro de El Sendero del Guardabosques; la de I. M. Redwright pertenece a La Decisión de la Espada, pero su título no establece un número de entrega.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410646889"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e2e0653ef8ab3d33",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

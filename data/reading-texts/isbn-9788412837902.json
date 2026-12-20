@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que prefieren obras de 126 páginas. No encaja con quien busca ensayo o poesía, porque Concebir un ciervo, de Marta J. Sanchís, se incluye en narrativa contemporánea.",
+      "texto": "Marta J. Sanchís firma Concebir un ciervo en 126 páginas, una extensión breve dentro de la narrativa contemporánea. Quien busca una lectura corta de Editorial Dieciséis, sin la amplitud de una novela larga, encuentra aquí ese formato concentrado.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Concebir un ciervo, de Marta J. Sanchís, está en tapa blanda en Editorial Dieciséis, con 126 páginas. En papel, y sin Kindle entre los formatos disponibles, resulta un ejemplar breve para leer seguido, llevar fuera de casa o prestar sin que pese en la mochila.",
+      "texto": "126 páginas en tapa blanda componen el único formato de Concebir un ciervo. Editorial Dieciséis lo publicó el 2024-02-19 en castellano, sin alternativa en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Broma, de Lucía Marín, sirve de comparación por su presencia junto a Concebir un ciervo entre títulos breves de narrativa contemporánea. Frente a ese título, el de Marta J. Sanchís se distingue por sus 126 páginas y por publicarlo Editorial Dieciséis.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788412837995"
       ]
     }
   ],

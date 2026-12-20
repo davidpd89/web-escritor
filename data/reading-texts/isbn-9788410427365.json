@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de desarrollo personal interesados en vivir sin remordimientos, como anuncia el subtítulo de Kim Hyenam. No es una novela ni un libro infantil: son 192 páginas de claves para disfrutar cada segundo.",
+      "texto": "Kim Hyenam formula en el título el deseo de vivir la vida de nuevo y añade claves para disfrutar cada segundo sin remordimientos. Son 192 páginas dirigidas a revisar decisiones pasadas desde esa pregunta inicial.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Neko Books concentra 192 páginas en un volumen manejable para subrayar claves, doblar una esquina y retomarlo en casa o en el bolso. En Kindle se lleva en el móvil o en el lector electrónico, útil para avanzar en trayectos cortos sin cargar el libro. Si la idea es volver sobre pasajes concretos y anotarlos a mano, el papel facilita ese uso; si manda la portabilidad, encaja mejor el formato digital.",
+      "texto": "Neko Books ofrece Si pudiera vivir mi vida de nuevo, de Kim Hyenam, en tapa blanda y en Kindle. La edición impresa tiene 192 páginas en castellano y pertenece a GRANDES ÉXITOS DE ASIA. Se identifica con el ISBN 9788410427365 y fecha editorial de 2026-03-25.",
       "evidencias": [
         "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Memorias de una coreana entre plantas: Un recorrido íntimo para reconectar con la magia de lo cotidiano (GRANDES ÉXITOS DE ASIA), de Kim Keum-hee, comparte colección con Kim Hyenam. Si pudiera vivir mi vida de nuevo se orienta a los remordimientos, mientras aquel título se apoya en las plantas y lo cotidiano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410427617"
       ]
     }
   ],

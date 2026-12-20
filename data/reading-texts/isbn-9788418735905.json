@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ann Treneman reúne jardinería y botánica en un compendio de 224 páginas. Interesa a quien cultiva o quiere datos curiosos de plantas; no a quien busca ficción ni un manual paso a paso de cultivo.",
+      "texto": "Ann Treneman reúne hechos asombrosos de la botánica en un compendio de jardinería. Guía curiosa de las plantas: Compendio de jardinería sobre hechos asombrosos de la botánica: 3 (Brotes) encaja con quien busca curiosidades vegetales más que un manual de cultivo paso a paso.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lectio Ediciones publica el compendio de Ann Treneman en tapa dura, con 224 páginas. La rigidez ayuda a consultarlo abierto mientras se revisan plantas o se toman notas de jardinería, y también lo hace apto como regalo; no aparece una versión digital para llevarlo al vivero en el móvil.",
+      "texto": "Brotes numera como 3 el compendio botánico de Ann Treneman, publicado por Lectio Ediciones en tapa dura. Sus 224 páginas de jardinería y hechos asombrosos de las plantas no constan en Kindle ni en audiolibro.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "autores",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuaderno del jardinero (NO FICCIÓN) también pone las plantas en el centro, como indica su título. Guía curiosa de las plantas se presenta como compendio de hechos asombrosos de la botánica, mientras el otro se anuncia como cuaderno del jardinero.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467084962"
       ]
     }
   ],

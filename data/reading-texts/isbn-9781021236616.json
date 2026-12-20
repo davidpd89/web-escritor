@@ -1,28 +1,44 @@
 {
   "id": "isbn-9781021236616",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busque un método práctico para hablar con Dios, en la obra de Antoine Franc ((S I )). No encaja con quien busque una novela ni un estudio histórico sobre la oración.",
+      "texto": "Hablar Con Dios es la práctica que anuncia Método Práctico Para Hablar Con Dios de Antoine Franc ((S I )). Quien busca un método, y no un libro bíblico concreto, encuentra ese planteamiento en el propio título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Legare Street Press. Sus 454 páginas piden una lectura seguida en casa, con el libro a mano para volver sobre los pasos del método.",
+      "texto": "454 páginas suma Método Práctico Para Hablar Con Dios de Antoine Franc ((S I )) en castellano. La publicación de Legare Street Press es del 2023-07-18 y lleva el ISBN 9781021236616. Está catalogada en Tapa blanda, sin Kindle ni audiolibro entre sus formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "autores",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alianza De Amor Con El Corazón De Jesús..., de Henri Ramière, comparte el terreno devocional, pero centra su título en el Corazón De Jesús. Método Práctico Para Hablar Con Dios se formula como método y lo firma Antoine Franc ((S I )).",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021295101"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "acbd3c6725346ea4",
+  "fuente_hash": "0a9d392d269afb7d",
   "origen": "meta-web"
 }

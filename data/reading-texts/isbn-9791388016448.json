@@ -4,23 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en los objetos mágicos, los enigmas y las aventuras familiares. La protección del planeta y la lucha contra el hambre forman parte del conflicto, por lo que se distancia de las historias fantásticas centradas exclusivamente en el entretenimiento.",
+      "texto": "Odissea, niña curiosa e inventora de diez años, busca con su familia la piedra desaparecida del objetivo número 2, «La hambruna». Natalia Abril Castellano mezcla misterio y fantasía en El misterio del colgante.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 142 páginas para una lectura repartida en varias sesiones, con una cubierta flexible que facilita su transporte. Kindle permite continuar la historia en dispositivos compatibles y ajustar el tamaño de letra a las necesidades del lector.",
+      "texto": "Mr. Momo ofrece El misterio del colgante en tapa blanda y Kindle, en castellano desde el 2026-11-05. Natalia Abril Castellano firma 142 páginas impresas sobre Odissea y la piedra de «La hambruna», con ISBN 9791388016448 y sin audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los guardianes de la bahía mágica: 2 presenta a Ruby Fairygale en Patch Island con su abuela Nana y Noah. El misterio del colgante gira en cambio en torno a Odissea, el colgante mágico de su abuela y las piedras preciosas de la cueva secreta.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387752378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "18b54ca498c57708",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

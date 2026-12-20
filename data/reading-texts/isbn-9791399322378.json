@@ -4,19 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que desean revisar su dependencia de la fuerza de voluntad para conseguir cambios personales. Su planteamiento se centra en buscar alternativas a ese mecanismo, frente a los libros de autoayuda orientados principalmente a reforzar la disciplina individual.",
+      "texto": "Quien desconfía de apoyarse solo en la constancia personal encuentra en Tu órgano más obediente: Por qué la fuerza de voluntad no funciona y qué hacer en su lugar una propuesta de Juan Martínez. El propio subtítulo plantea revisar el mecanismo de la voluntad y buscar alternativas prácticas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite trabajar sobre las 298 páginas mediante subrayados y anotaciones relacionadas con los propios objetivos personales. Kindle facilita dividir la lectura en sesiones breves, ajustar el tamaño de letra y recuperar los fragmentos marcados desde un dispositivo electrónico.",
+      "texto": "Desequilibrio Ediciones ofrece este título en Tapa blanda y Kindle, con 298 páginas en la edición impresa en castellano. La ficha no registra edición en tapa dura ni en audiolibro.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
+        "formato_edicion",
+        "idioma",
         "formatos_disponibles"
       ]
     }
@@ -24,5 +29,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "ddf4f40bc47bb789",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

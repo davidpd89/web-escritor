@@ -4,19 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jakob Martin Strid firma una historia infantil de fantasía y aventuras en 112 páginas. Quien busca un relato breve para público infantil tiene aquí esa extensión; quien busca novela juvenil larga o lectura adulta queda fuera por tono y tamaño.",
+      "texto": "Jakob Martin Strid cuenta La increïble història de la pera gegant (Ilustres ilustrados) como aventura infantil de fantasía. Sus 112 páginas superan el álbum breve y sostienen una historia larga de la pera gegant.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "112 páginas en tapa dura aguantan la lectura compartida y el paso de mano en mano. Es el único formato disponible, así que la elección pasa por querer el objeto físico en casa o para regalar.",
+      "texto": "Gribaudo Kids publica La increïble història de la pera gegant (Ilustres ilustrados) en tapa dura. El volumen suma 112 páginas.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La increíble historia de la pera gigante (Ilustres ilustrados), de Jakob Martin Strid, es la versión en castellano del mismo título de la pera. Dinosaurios contra alienígenas (Ilustres ilustrados), de Andrea Castellani, comparte Ilustres ilustrados y cambia la pera por dinosaurios y alienígenas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399073096",
+        "isbn-9788412763164"
       ]
     }
   ],

@@ -4,18 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de los recuerdos y las escenas de una vida contada en primera persona. Ráfagas de vida, de Francisco Navarro Galindo, se sitúa en las biografías y memorias. Quien busque una novela con trama inventada o un ensayo de ideas no encontrará ese planteamiento.",
+      "texto": "Ráfagas de vida, de Francisco Navarro Galindo, se clasifica en biografías y memorias, con la vida como materia anunciada en el título. Quien busca un relato personal, frente a una biografía de otra persona escrita por un tercero, encuentra aquí esa firma en primera línea y una extensión contenida.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace cómoda la lectura de sus 166 páginas en casa o fuera. Es un volumen ligero para leer por fragmentos y retomar sin perder el hilo. Quien lo quiera para regalar puede acompañarlo de una nota personal.",
+      "texto": "166 páginas suma Ráfagas de vida en la edición en tapa blanda de Grupo Editorial Círculo Rojo SL, publicada el 2026-10-20. Francisco Navarro Galindo aparece en castellano y solo en ese formato impreso, sin Kindle ni audiolibro entre los disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "fecha_publicacion",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónicas de un Estudiante de Medicina, de Diego De la hoz López, comparte el relato en primera persona, aunque lo vincula a estudiar Medicina. El arquitecto que salió del agujero: Varias veces, de Eduardo Verdes-Montenegro Atalaya, también anuncia una trayectoria personal, identificada por la profesión de arquitecto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370606954",
+        "isbn-9791370603649"
       ]
     }
   ],

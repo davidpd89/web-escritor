@@ -1,27 +1,40 @@
 {
   "id": "isbn-9788412490688",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se forma para el apoyo domiciliario y necesita trabajar la alimentación familiar dentro de ese trabajo. No encaja con quien busque un recetario doméstico o consejos generales de alimentación, porque el libro corresponde a un certificado de profesionalidad. Sus 196 páginas lo hacen abordable como material de estudio sin convertirse en un volumen de consulta extenso.",
+      "texto": "Alimentación familiar y apoyo domiciliario forman el contenido del MF0251_2 de María Dolores Salmerón Salmerón. Quien prepara certificados de profesionalidad con el código MF0251-2: 7 tiene aquí su manual específico.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, así que sirve como manual para llevar a clase y consultar en casa. Sus 196 páginas permiten avanzar por apartados y repasar sin cargar con un libro pesado. La tapa blanda facilita subrayar procedimientos y marcar los temas del módulo mientras se estudia.",
+      "texto": "196 páginas suma Leopoldo Nemesio Pascual en tapa blanda para el MF0251_2. No hay otro formato disponible entre tapa dura, Kindle o audiolibro.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atención y Apoyo psicosocial domiciliario (MF0250_2): MF0250-2: 6 (certificados de profesionalidad), de María Dolores Salmerón Salmerón, comparte domicilio como escenario. Se separa por materia: apoyo psicosocial allí, alimentación familiar en el MF0251_2.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412490671"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e1bb4af877a676c",
+  "fuente_hash": "da7a75cedcc18934",
   "origen": "meta-web"
 }

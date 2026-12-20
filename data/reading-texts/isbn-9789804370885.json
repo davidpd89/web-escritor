@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro de desarrollo personal centrado en el femenino interior. Volver a Ti: Un encuentro con tu Divino Femenino, de Adaliz Calderon, tiene 172 páginas y la editorial lo incluye en Desarrollo personal y Psicología. No encaja con quien quiere novela, historia o manual técnico.",
+      "texto": "Volver a Ti: Un encuentro con tu Divino Femenino, de Adaliz Calderon, se centra en el desarrollo personal a través del concepto de Divino Femenino. La obra relaciona el encuentro con uno mismo y esa dimensión femenina desde un enfoque próximo a la autoayuda y la psicología.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Puede leerse en Tapa blanda o en Kindle. En tapa blanda, sus 172 páginas de Panhouse se manejan bien para anotaciones; en Kindle se lleva entero en el móvil para lecturas cortas. La edición de referencia es Tapa blanda · Panhouse.",
+      "texto": "Volver a Ti: Un encuentro con tu Divino Femenino se ofrece en tapa blanda y Kindle. La edición impresa de Panhouse tiene 172 páginas en castellano y se publicó en marzo de 2022. Kindle constituye la alternativa digital de la obra de Adaliz Calderon.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "edicion"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No huyas de ti: Cómo relacionarte mejor con tus emociones difíciles y convertirlas en tu fuerza comparte con Volver a Ti: Un encuentro con tu Divino Femenino el interés por la relación con uno mismo. Bárbara Tovar centra su libro en las emociones difíciles y su transformación en fortaleza, mientras que Adaliz Calderon utiliza el concepto de Divino Femenino como eje del desarrollo personal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387813932"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ada1bf495a118aa1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de narrativa contemporánea que aceptan una obra breve de Amélie Nothomb, de 144 páginas. No encaja con quien busque una novela extensa ni con quien prefiera géneros como el misterio o la fantasía.",
+      "texto": "Psicopompo (Panorama de narrativas) pertenece a la narrativa contemporánea de Amélie Nothomb y forma parte de la colección Panorama de narrativas. Su publicación por Editorial Anagrama permite situarlo dentro del catálogo de ficción de la autora, en una obra de 144 páginas.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda resulta ligero por sus 144 páginas y sirve para leer de una sentada o en trayectos. En Kindle se lleva en el móvil y en audiolibro se puede escuchar sin mirar la página.",
+      "texto": "Psicopompo (Panorama de narrativas) cuenta con una edición de Editorial Anagrama en tapa blanda y 144 páginas en castellano. También figura en Kindle y audiolibro, de modo que la obra de Amélie Nothomb puede leerse en formato impreso o digital, o escucharse.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estupor y temblores: 747 (Compactos) y Psicopompo (Panorama de narrativas) son obras de Amélie Nothomb publicadas en colecciones diferentes. La primera pertenece a Compactos y la segunda a Panorama de narrativas; ambas se sitúan en el catálogo narrativo de la autora, aunque Psicopompo se identifica mediante un título independiente y una edición de Editorial Anagrama.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788433960764"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2ca16bd1958ce29b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

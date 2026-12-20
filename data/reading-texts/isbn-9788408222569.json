@@ -1,27 +1,50 @@
 {
   "id": "isbn-9788408222569",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con viajeros que preparan una estancia en la costa este de EE UU y quieren organizar sus propios recorridos. No responde al mismo interés que un relato de viajes destinado a la lectura recreativa.",
+      "texto": "Costa este de EE UU reúne a Isabel Albiston, Mark Baker y un equipo amplio de autores. Quien prepara rutas por esa zona encuentra mapas y consejos de expertos en Guías de Región Lonely Planet.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Costa este de EE UU 3 abarca una región entera mediante rutas detalladas, experiencias y mapas. Isabel Albiston, Mark Baker, Amy C. Balfour y un equipo amplio firman esta entrega de Guías de Región Lonely Planet con consejos de expertos.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La versión en tapa blanda contiene 672 páginas y permite consultar físicamente los mapas durante la preparación del recorrido. Por su extensión, conviene tener en cuenta el espacio que ocupará en el equipaje si se lleva durante el viaje.",
+      "texto": "672 páginas en tapa blanda forman el volumen de Geoplaneta publicado el 2023-05-03. Su ISBN 9788408222569 corresponde al impreso en castellano, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cancún, Cozumel y Yucatán 1: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Región Lonely Planet) usa la misma fórmula regional. Costa este de EE UU 3 cambia el territorio y amplía el equipo hasta Isabel Albiston, Mark Baker y otros autores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408280163"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e20d2598e0fea555",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e19056c3023f3ee6",
+  "origen": "meta-web"
 }

@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan poesía breve y directa, en formato de libro corto para leer en una tarde. No encaja con quien busca narrativa o un poemario extenso, porque Cuerpo y alma: 12 (Poesía y Pensamiento) de José Balaguer tiene 86 páginas y está incluido en poesía.",
+      "texto": "José Balaguer reúne en Cuerpo y alma: 12 (Poesía y Pensamiento) una propuesta de poesía y pensamiento. El título lo identifica como el n.º 12, dato a tener en cuenta si se sigue esa numeración.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 86 páginas que hacen que pese poco y se pueda llevar doblado en el bolso. Al ser edición de Yeray Ediciones en tapa blanda, se presta bien al regalo y a la lectura anotada.",
+      "texto": "Yeray Ediciones presenta Cuerpo y alma: 12 (Poesía y Pensamiento) en tapa blanda, en castellano y dentro de poesía. José Balaguer suma 86 páginas en esta edición fechada el 2026-11-13. El título lo identifica como el n.º 12, dato visible también en esa edición impresa.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "titulo",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "categorias",
+        "autores",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En silencio, un cuerpo en guerra, de Sheila Calonge, también pone el cuerpo en el título, aunque añade la guerra como marco. Cuerpo, feminidad y ocupación: Antología de poetas palestinas contemporáneas (POESIA), de Jaafar Al Aluni, es una antología de poetas palestinas, frente al libro firmado por José Balaguer.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387604752",
+        "isbn-9791399177541"
       ]
     }
   ],

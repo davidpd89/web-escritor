@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que prefieren acercarse al pasado mediante la ficción y buscan una novela histórica de extensión reducida. Sus 132 páginas favorecen una lectura relativamente breve, frente a quienes prefieren grandes sagas históricas o estudios documentales de carácter académico.",
+      "texto": "La Hoja de Palmito, de Enrique Mateo Fernández, se clasifica como novela histórica. Quien busca ficción histórica breve encuentra ese encuadre en el título vegetal de Enrique Mateo Fernández.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Dawn Entertainment contiene 132 páginas. Dentro de la novela histórica, esta extensión permite plantear la lectura en pocas sesiones y facilita transportar el ejemplar durante viajes o desplazamientos cotidianos.",
+      "texto": "132 páginas en tapa blanda tiene La Hoja de Palmito de Enrique Mateo Fernández. Dawn Entertainment lo publica en castellano, clasificado como Novela histórica, con fecha de 2026-12-01.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cid Rodrigo De Vivar (el Cid Campeador): Novela Histórica Original... nombra a un personaje histórico concreto frente a La Hoja de Palmito. El olor de las especias (Tezontle), de Alfonso Mateo-Sagasta, desplaza la imagen a las especias.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021295750",
+        "isbn-9788437508603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ca2dd65a656e6dda",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

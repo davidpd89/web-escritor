@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La fantasía y las aventuras juveniles sitúan El Bosque de Orfeo, de Ester León, entre las lecturas de ficción alejadas del realismo. Sus 200 páginas encajan con quienes buscan escenarios imaginarios y una extensión moderada; no responde a la búsqueda de una novela histórica ni de una obra de divulgación.",
+      "texto": "El Bosque de Orfeo une fantasía, aventuras y narrativa juvenil en la firma de Ester León. El bosque del título y la referencia a Orfeo marcan el territorio de la historia. Sus 200 páginas lo dejan en una extensión contenida para ese público.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Bosque de Orfeo tiene 200 páginas y puede elegirse en tapa blanda o Kindle. La edición física de Libellum Editorial permite conservarlo en papel o regalarlo; Kindle facilita llevar la novela completa en un lector electrónico o dispositivo compatible, sin ocupar espacio en la estantería.",
+      "texto": "200 páginas tiene El Bosque de Orfeo, de Ester León, en la tapa blanda en castellano de Libellum Editorial fechada el 2026-05-07. El ISBN 9791399166200 corresponde a esa edición, disponible también en Kindle. No consta audiolibro para esta historia de fantasía y aventuras.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jano y el talismán del trueno (MR Narrativa), de Damián Mollá, comparte aventura juvenil con un objeto mágico en el título. Ester León centra el suyo en un bosque ligado a Orfeo, no en un talismán.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427054868"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "09d389c154e67723",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

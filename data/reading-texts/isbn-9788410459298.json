@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788410459298",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historia del Jazz - 30 Aniversario Edición Rústica (Música) encaja con aficionados interesados en conocer la dimensión histórica de este género musical. Sus 624 páginas se ajustan menos a quienes buscan una introducción breve o prefieren aprender música mediante ejercicios de interpretación instrumental.",
+      "texto": "Frank Tirro recorre la historia del jazz en un volumen de 624 páginas marcado como 30 Aniversario. Quien quiere una panorámica amplia y no una introducción breve tiene aquí esa extensión como señal principal.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Historia del Jazz - 30 Aniversario Edición Rústica (Música) reúne 624 páginas. Su extensión favorece la lectura repartida entre distintas sesiones y la consulta en casa, donde el volumen puede mantenerse abierto mientras se escuchan grabaciones de jazz.",
+      "texto": "Historia del Jazz - 30 Aniversario Edición Rústica (Música), de Frank Tirro, llega en tapa blanda de Redbook con 624 páginas. Es una edición en castellano fechada el 27 de noviembre de 2026 y los formatos disponibles no incluyen Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El poder del Metal. Una historia muy Heavy (Música), de Miguel de Lys, comparte el planteamiento de historia de un género musical. Historia del Jazz - 30 Aniversario Edición Rústica (Música) se centra en el jazz y en su aniversario editorial, frente al metal que anuncia el otro título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410459410"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4c2b9b34b00f0178",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d1610e2a9a52037c",
+  "origen": "meta-web"
 }

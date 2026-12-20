@@ -4,16 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para lectores adultos que se interesan por el cruce entre crítica literaria, arte y práctica médica. Queda lejos de quienes busquen una biografía cronológica exhaustiva o una narración de ficción.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Explora los vínculos entre la obra de John Berger y el ejercicio de la medicina de cabecera a lo largo de más de cincuenta años. Iona Heath parte de su experiencia profesional para reflexionar sobre la mirada y el oficio.",
+      "texto": "John Berger ocupa el centro de una lectura que Iona Heath ha mantenido durante más de cincuenta años. Su experiencia atendiendo pacientes en Londres, en un barrio vulnerable, dialoga con esa obra.",
       "evidencias": [
         "titulo",
         "autores",
@@ -21,18 +12,40 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Siglo XXI de España Editores reúne 228 páginas en un formato sobrio, cómodo para anotar ideas al margen. Es una extensión contenida para releer ensayos breves sin sensación de pesadez.",
+      "modulo": "temas_y_enfoque",
+      "texto": "John Berger y la experiencia clínica de Heath en Londres se miran mutuamente a lo largo del texto. El enfoque parte de una lectura prolongada de Berger, de más de cincuenta años, aplicada a la práctica médica.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "John Berger: Modos de aprender, de Iona Heath, se publica en Siglo XXI de España Editores en castellano y tapa blanda. Sus 228 páginas recogen el diálogo entre Berger y la medicina en Londres.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carmen Martín Gaite (1925-2025) Un paradigma de mujer de letras (Serie Conmemorativa, XXI), de José Teruel Benavente, se centra en una escritora concreta. Aquí Iona Heath escribe sobre John Berger desde su experiencia como médica en Londres, no solo desde la obra.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410911475"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "47209dc6d0ba52e4",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las constelationes zodiaco: Origen, historia y visibilidad de Thomas Regnery encaja con quien busca divulgación en castellano sobre origen, historia y visibilidad del zodiaco. No encaja con quien espere ficción juvenil o un atlas fotográfico extenso, porque consta de 156 páginas y la editorial lo incluye en ciencia.",
+      "texto": "Thomas Regnery aborda origen, historia y visibilidad en Las constelationes zodiaco: Origen, historia y visibilidad. El zodiaco es el objeto nombrado en el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa dura, con 156 páginas en edición de Bod - Books On Demand. El formato rígido conserva mejor las páginas de consulta y facilita tenerlo a mano para referencia; al ser corto, resulta manejable en mesa de trabajo.",
+      "texto": "156 páginas reúne Las constelationes zodiaco: Origen, historia y visibilidad, de Thomas Regnery, en tapa dura de Bod - Books On Demand. No aparecen tapa blanda, Kindle ni audiolibro entre sus formatos. La edición en castellano tiene fecha 2026-12-08.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Termodinámica, de Juan López Moraña, nombra una disciplina en una palabra, frente al zodiaco de Las constelationes zodiaco: Origen, historia y visibilidad. Cromosomas, de Fabian Negrin, Kalina Muhova, pone los cromosomas como centro del título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410920347",
+        "isbn-9791388269295"
       ]
     }
   ],

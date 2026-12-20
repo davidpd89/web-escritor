@@ -4,33 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a aficionados al fútbol interesados en conocer la evolución histórica del Real Madrid mediante acontecimientos, figuras y anécdotas de distintas épocas. Su enfoque retrospectivo encaja menos con quienes buscan aprender técnicas de entrenamiento o profundizar en el análisis táctico.",
+      "texto": "Antonio Romero, tras más de dos décadas siguiendo al Real Madrid, firma un recorrido por sus 125 años de historia blanca. Cinco grandes etapas ordenan momentos, anécdotas y protagonistas del club.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra aborda la historia del Real Madrid desde una perspectiva periodística y cronológica. Distribuye su contenido en 125 capítulos anuales, agrupados en cinco etapas y acompañados de material gráfico. Esta estructura permite consultar acontecimientos concretos o seguir la evolución completa del club.",
+      "texto": "Cinco etapas reparten el recorrido por el Real Madrid hasta su aniversario de 2027. Cada año recibe un capítulo propio, acompañado de imágenes, anécdotas y protagonistas señalados por Antonio Romero.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 408 páginas y permite consultar el material gráfico en soporte físico, además de conservar el volumen como libro conmemorativo. Kindle facilita el acceso a los capítulos durante desplazamientos y reduce el espacio necesario para almacenar la obra.",
+      "texto": "Alianza Editorial publica 408 páginas en tapa dura y también Kindle. El abundante material gráfico forma parte de la edición impresa descrita.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La forja de la gloria: Breve historia del Real Madrid contada por un filósofo aficionado al fútbol (NO FICCIÓN) también trata la historia del Real Madrid, desde un filósofo aficionado. Antonio Romero, en cambio, organiza 125 capítulos anuales como periodista que sigue al equipo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467064001"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8c1c1469e1d6232b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

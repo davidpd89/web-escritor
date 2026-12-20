@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La otra soledad, de Alfonso Carpintero Fernández, encaja con quien lee narrativa contemporánea en castellano. Con 264 páginas, se dirige a quien dispone de tiempo para una novela de esa extensión. Quien busque una lectura breve encontrará aquí una extensión mayor.",
+      "texto": "La otra soledad, de Alfonso Carpintero Fernández, se sitúa en Narrativa contemporánea con un desarrollo de 264 páginas. Resulta adecuada para quien busca ficción actual en castellano editada por Diversidad Literaria.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para leer sus 264 páginas en casa o fuera. Esa edición en tapa blanda sirve también para regalar sin complicaciones de formato.",
+      "texto": "Solamente figura Tapa blanda para esta edición de Diversidad Literaria, fechada el 2026-10-27. Reúne 264 páginas en español identificadas con el ISBN 9791388508585.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En relación con A pesar de todo, yo, de María Macarena Clavería Mayoral, la novela de Alfonso Carpintero Fernández comparte el registro íntimo de la narrativa actual. A diferencia de El año en que perdí mi nombre, de J.A. Iáñez Fernández, su extensión declarada alcanza las 264 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388508554",
+        "isbn-9788409923441"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "edbee0ad926e7091",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

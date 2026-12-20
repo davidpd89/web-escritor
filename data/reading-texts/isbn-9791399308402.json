@@ -4,21 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a lectores jóvenes y familias que prefieren el cómic breve frente a novelas de prosa densa o lectura adulta. Sus 104 páginas, publicadas por Gato Sueco Editorial S. Coop. Mad., ofrecen un recorrido ágil; quien busque una obra autoconclusiva sin vínculo con una serie puede preferir otro título.",
+      "texto": "Sabine Lemire firma esta entrega de cómic infantil en la que el título lo identifica como el n.º 3 de Nina. Conviene a lectores habituales de viñetas breves que siguen una serie seriada sin necesidad de sinopsis extensa.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Únicamente está disponible en tapa blanda, con 104 páginas editadas por Gato Sueco Editorial S. Coop. Mad. Resulta cómodo para llevar en mochila y leer de una sentada, sin edición en tapa dura, Kindle ni audiolibro.",
+      "texto": "Gato Sueco Editorial publica Nina 3 en tapa blanda con 104 páginas en castellano. El catálogo recoge esta encuadernación como única opción disponible.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Ajax 3. ¡Gatocórcholis! comparte la numeración de entrega en historieta, mientras Nina 3 lleva la firma de Sabine Lemire y se edita en Gato Sueco Editorial S. Coop. Mad. Frente a Amigas para siempre (Cómic infantil juvenil), mantiene el formato de cómic con 104 páginas en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387744205",
+        "isbn-9788411403702"
       ]
     }
   ],

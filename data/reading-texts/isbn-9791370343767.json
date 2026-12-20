@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Camilla de la Beyodere presenta animales como superhéroes en 128 páginas para público infantil. Quien prefiera cuentos sin animales o una lectura muy corta encontrará un volumen más extenso.",
+      "texto": "Los animales presentados como superhéroes son el tema de Susaeta - Animales superhéroes (Planeta amigo), de Camilla de la Beyodere. El libro pertenece a la colección Planeta amigo y combina una temática animal con su clasificación infantil y de divulgación científica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "128 páginas en tapa dura de Susaeta Ediciones se conservan bien para abrirlas una y otra vez en casa y mirar a los animales con calma. La cubierta rígida protege un volumen infantil pensado para hojear, no solo para leer de corrido. No hay otro formato disponible para Susaeta - Animales superhéroes (Planeta amigo).",
+      "texto": "Susaeta - Animales superhéroes (Planeta amigo) tiene 128 páginas y se publica en tapa dura. Esta edición de Susaeta Ediciones está escrita en castellano y lleva la firma de Camilla de la Beyodere. Su fecha de publicación es el 19 de junio de 2026.",
       "evidencias": [
         "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - Animales superhéroes (Planeta amigo) comparte colección con Susaeta - Guardianes del planeta (Planeta amigo), de Susaeta Ediciones. Ambos títulos vinculan sus temas con Planeta amigo, pero el libro de Camilla de la Beyodere centra la atención en los animales, mientras que Guardianes del planeta plantea una perspectiva más amplia sobre el planeta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370343750"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4c97b8340079c680",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

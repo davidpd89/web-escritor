@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que eligen una novela breve en extensión, de 258 páginas. Quien busque no ficción, un libro infantil o una obra de consulta encontrará otro tipo de lectura en Tres cartas con sobre azul, de Olga Vázquez.",
+      "texto": "Tres cartas con sobre azul anuncia ya su materia: tres cartas y un sobre azul como motivo de la narración. Olga Vázquez desarrolla esa propuesta en 258 páginas de narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato ligero para llevar un libro de 258 páginas en el bolso o la mochila. Para leer en pantalla o escuchar, esta edición de Aliar 2015 Ediciones no ofrece otra opción entre los formatos disponibles.",
+      "texto": "Aliar 2015 Ediciones edita Tres cartas con sobre azul en tapa blanda, con 258 páginas. No consta versión en Kindle o audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Confesión en la Piedra del Sol, de Antonio Peláez Martos, comparte el tono de escritura personal que sugiere una confesión. Tres cartas con sobre azul, de Olga Vázquez, se organiza en cambio alrededor de tres cartas identificadas por el sobre azul.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388058400"
       ]
     }
   ],

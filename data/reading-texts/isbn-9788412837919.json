@@ -4,21 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que quieren un libro breve de Alexis Sellés, de 148 páginas. También puede interesar a quien busca una lectura juvenil por extensión, aunque la clasificación principal sea narrativa contemporánea. No es para quien espere una novela larga con muchos hilos.",
+      "texto": "Alexis Sellés escribe Leche de pantera como narrativa contemporánea incluida también en novela juvenil. Su extensión, 148 páginas, lo sitúa como novela breve frente a títulos juveniles más largos. Editorial Dieciséis lo publicó el 2024-04-08 en castellano.",
       "evidencias": [
-        "categorias",
         "autores",
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Editorial Dieciséis, con 148 páginas para leer en papel y llevar en el bolso. Su extensión permite terminarlo en pocos días y prestarlo sin cargar un volumen pesado. No consta versión en pantalla en esta ficha.",
+      "texto": "Editorial Dieciséis lo presenta en tapa blanda con 148 páginas. Leche de pantera, de Alexis Sellés, salió el 2024-04-08 en castellano. No figura en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aunque caminen por el valle de la muerte, de Álvaro Colomer, es otra novela de autor único frente a Leche de pantera, de Alexis Sellés. Bajos fondos: 15 (centellas), de Can Xue, se diferencia por llevar el número 15 y la colección centellas en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788439732150",
+        "isbn-9788419550231"
       ]
     }
   ],

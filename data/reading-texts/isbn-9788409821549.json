@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ecos de vida encaja con lectores interesados en la poesía en castellano y en obras que permiten dedicar tiempo a la lectura y relectura de textos individuales. Sus 126 páginas se ajustan a quienes prefieren alternar la poesía con otras lecturas, antes que seguir una trama novelesca continuada.",
+      "texto": "Eddie Nicola Depestre Triana firma Ecos de vida, clasificado en poesía y publicado el 12 de diciembre de 2026. El volumen alcanza 126 páginas, una extensión amplia para un poemario con la vida como palabra central del título. No se anuncia un personaje, una trama ni una serie que ordene la lectura.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "idioma",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Ecos de vida reúne 126 páginas en castellano. Su extensión facilita llevar el ejemplar durante los desplazamientos, leer poesía en sesiones breves y marcar los pasajes que se quieran recuperar sin necesidad de recorrer nuevamente todo el volumen.",
+      "texto": "Ecos de vida se edita en tapa blanda bajo el nombre de Eddie Nicola Depestre Triana como editorial. Son 126 páginas en castellano, con fecha de publicación del 12 de diciembre de 2026. La ficha de formatos solo recoge esa tapa blanda, sin Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la noche, de Ugo Foscolo, acota su motivo a la noche frente al alcance más amplio de Ecos de vida. Amanecer en Bilbao, de Joseba Sasía Muñoz, añade un lugar concreto, Bilbao, que aquí no aparece en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370332082",
+        "isbn-9791387806583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5158c0946111d9e1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

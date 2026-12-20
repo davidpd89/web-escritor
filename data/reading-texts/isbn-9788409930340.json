@@ -1,30 +1,46 @@
 {
   "id": "isbn-9788409930340",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "SOPACRIMEN: Mansiones de lujo (Inglaterra y Escocia), de Inspector Lara, encaja con quien busca cómic y novela gráfica de misterio ligado a mansiones. No encaja con quien espera un ensayo de ocio y aficiones sin componente narrativo dibujado.",
+      "texto": "El cruce entre cómic, misterio y novela juvenil define SOPACRIMEN: Mansiones de lujo (Inglaterra y Escocia), firmado por Inspector Lara. La ficha editorial suma también narrativa contemporánea en un recorrido ambientado en mansiones de Inglaterra y Escocia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 248 páginas de la edición de Carmen María García Martínez, formato que conserva el dibujo y la maquetación de mansiones. Es el que corresponde a esta edición concreta.",
+      "texto": "Una tirada de 248 páginas en tapa blanda define SOPACRIMEN: Mansiones de lujo (Inglaterra y Escocia) en el catálogo de Carmen María García Martínez. La edición figura como Tapa blanda · Carmen María García Martínez bajo el ISBN 9788409930340, sin alternativa en e-book ni en audio. Salió en castellano el 2026-10-09, por lo que la decisión recae en ese único formato impreso.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "titulo",
+        "editorial",
+        "edicion",
+        "isbn13",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de AO ashi 38, de Yugo Kobayashi, centrado en el fútbol, SOPACRIMEN: Mansiones de lujo (Inglaterra y Escocia) gira en torno al misterio en mansiones británicas. Con De todo un Paco presenta... ¿Por qué Spiderman es pobre? (y otras movidas con capa): Manual de bolsillo para superhéroes (No ficción juvenil), de Paco Hernández, comparte el público juvenil, aunque aquel adopta el formato de manual de no ficción.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467979046",
+        "isbn-9788427238145"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79e5f92e387492da",
-  "origen": "meta-web"
+  "fuente_hash": "370a5f31f078b7ec",
+  "origen": "gemini-web"
 }

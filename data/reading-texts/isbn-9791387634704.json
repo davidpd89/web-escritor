@@ -1,42 +1,43 @@
 {
   "id": "isbn-9791387634704",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un libro de arquitectura de referencia, con autoría coral de Varios autores, Celia Chacón Carretón, Ángel Martínez García-Posada, Javier Navarro de Pablos. No encaja con quien quiere ficción o una introducción breve, porque Galerías 04 (Arquitectura) tiene 480 páginas y carácter especializado.",
+      "texto": "Celia Chacón Carretón, Ángel Martínez García-Posada y Javier Navarro de Pablos participan en Galerías 04 (Arquitectura). El interés se concentra en galerías y arquitectura, con varios autores.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 480 páginas permiten consultarlo como volumen de estudio y llevarlo a obra o clase. Al estar solo en ese formato de Ediciones Asimetricas,s.l, esa edición concentra todo el contenido.",
+      "texto": "Ediciones Asimetricas,s.l publica en castellano 480 páginas en tapa blanda de Galerías 04 (Arquitectura). Celia Chacón Carretón, Ángel Martínez García-Posada y Javier Navarro de Pablos figuran entre sus autores. La tapa blanda es el formato recogido para 2026-10-12.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "AV casas 2026 comparte el tema de vivienda y arquitectura y la autoría coral de Varios autores, con un enfoque más centrado en casas. Banksy: I want to be what you saw in me (MISCELANEAS) coincide en el interés por el arte visual contemporáneo y en reunir a Varios autores, pero con tono monográfico sobre arte urbano.",
+      "texto": "La arquería de nuevos ministerios: Cuarenta años de exposiciones y arquitectura. 1973-2023 comparte arquitectura y exposiciones con Galerías 04 (Arquitectura). Javier Navarro de Pablos firma el afín y también figura entre los autores de Galerías 04 (Arquitectura).",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399265019",
-        "isbn-9789509509504"
+        "isbn-9791387634872"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb599312ee469e6a",
+  "fuente_hash": "7baeb29b536e7377",
   "origen": "meta-web"
 }

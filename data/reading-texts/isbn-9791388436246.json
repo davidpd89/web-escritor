@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector infantil que busca una historia breve de 36 páginas para lectura compartida. No encaja con quien quiera novela juvenil extensa o ensayo, porque Corazón de melón: 0 (La mirada de Daniel) es un álbum en tapa dura de pocas páginas.",
+      "texto": "Corazón de melón forma parte de La mirada de Daniel. Laura Madrigal Cánovas firma un libro infantil de 36 páginas publicado por Babidi-bú.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura. Las 36 páginas en tapa dura resisten el uso repetido y se abren bien para lectura en voz alta. No existe en tapa blanda ni en formato digital en esta edición.",
+      "texto": "Babidi-bú publica Corazón de melón: 0 (La mirada de Daniel) en Tapa dura. 36 páginas forman la única edición recogida en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuéntalo: 0 (La mirada de Daniel) comparte colección con Corazón de melón: 0 (La mirada de Daniel). Laura Madrigal Cánovas titula Corazón de melón y Sara Vallejo Pascual titula Cuéntalo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388436482"
       ]
     }
   ],

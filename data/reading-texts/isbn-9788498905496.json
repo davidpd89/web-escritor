@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788498905496",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el ámbito penitenciario desde una reflexión multidisciplinar enmarcada en el proyecto vr4react. No encaja con quien busque una novela o una introducción general, porque el libro de Beatriz GARCÍA SÁNCHEZ es un espacio de reflexión especializado en derecho.",
+      "texto": "El ámbito penitenciario, enmarcado en el proyecto vr4react, es el objeto de Beatriz GARCÍA SÁNCHEZ desde una mirada multidisciplinar. Quien trabaja o investiga prisiones y su marco jurídico tiene aquí ese espacio de reflexión.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 407 páginas que se manejan bien para la consulta y el estudio. Ese formato sirve para leerlo por capítulos y subrayar, sin el peso de una edición de consulta de tapa dura.",
+      "texto": "Una mirada multidisciplinar sobre el ámbito Penitenciario suma 407 páginas en tapa blanda en Portal Derecho, con fecha del 23 de noviembre de 2026. El ISBN 9788498905496 identifica esa edición en castellano, la única disponible.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cooperación Judicial Internacional y Cibercrimen: Especialidades de la tutela cautelar (Monografía) también es una monografía jurídica, centrada en cibercrimen y pruebas digitales. Beatriz GARCÍA SÁNCHEZ se ocupa del ámbito penitenciario y del proyecto vr4react.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370610692"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "98b01ff6b731447b",
+  "fuente_hash": "2d352ffabf6cc36a",
   "origen": "meta-web"
 }

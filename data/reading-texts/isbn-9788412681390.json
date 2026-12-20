@@ -1,29 +1,49 @@
 {
   "id": "isbn-9788412681390",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "encaja con quien busca misterio en torno a un crimen, en 192 páginas de Simón Blasco Perales, sin enfrentarse a una novela muy extensa. su extensión permite terminarlo en pocas sesiones y seguir el caso sin perder el hilo. no encaja con quien espera un libro de ocio práctico, fantasía extensa o una saga larga.",
+      "texto": "Simón Blasco Perales titula El crimen de las tijeras un volumen de ocio y aficiones de 192 páginas. Quien busca misterio en Con Pluma y Píxel lo reconoce por el crimen anunciado en el título.",
       "evidencias": [
+        "autores",
         "titulo",
-        "sinopsis_editorial",
+        "categorias",
         "numero_paginas",
-        "autores"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "consta en tapa blanda, con 192 páginas sobre el crimen de las tijeras. es un ejemplar ligero para llevar fuera de casa, leer en trayectos y terminar en pocas sesiones sin cargar un tomo grueso. la cubierta flexible se marca antes que una rígida si se mete a diario en la mochila.",
+      "texto": "192 páginas en tapa blanda, sin Kindle ni audiolibro, concentran El crimen de las tijeras en un único ejemplar de Con Pluma y Píxel. La edición en castellano está fechada el 2024-02-28, lleva el código 9788412681390 y mantiene una extensión breve para seguir el crimen anunciado en el título.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ladrones de ojos: 5 (Acción 2.0), de Guillermo Conde García, comparte terreno de misterio y juego con El crimen de las tijeras. Este se diferencia por firmarlo Simón Blasco Perales y por sus 192 páginas en Con Pluma y Píxel.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399122961"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "11ed4bdae1de03ba",
+  "fuente_hash": "dff249a3b202e391",
   "origen": "meta-web"
 }

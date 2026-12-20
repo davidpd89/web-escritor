@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Misterio y thriller que buscan novela juvenil larga, con 422 páginas de la mano de Fran González. No es para quien evita el crimen como eje; Lo que habita en mí (CRIMEN) se encuadra en esa etiqueta de la editorial.",
+      "texto": "Fran González firma Lo que habita en mí (CRIMEN), una novela juvenil de misterio. El paréntesis CRIMEN y ese título interior orientan la lectura hacia un conflicto que se lleva dentro.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda, con 422 páginas que piden marcapáginas y lectura por capítulos. Al ser una edición de Libros Indie en ese formato, se sostiene bien para la lectura continuada en casa.",
+      "texto": "Libros Indie edita Lo que habita en mí (CRIMEN), de Fran González, en tapa blanda con 422 páginas. Esa extensión impresa es la única recogida para esta novela juvenil de misterio. No figura Kindle ni audiolibro como alternativa.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde el recuerdo aprende a mentir sugiere, por su título, un misterio ligado a la memoria. Lo que habita en mí (CRIMEN) anuncia en cambio un crimen y algo que habita en el protagonista.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409940370"
       ]
     }
   ],

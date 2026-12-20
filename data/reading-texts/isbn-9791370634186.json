@@ -4,28 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan un ensayo de Elvira Carreras Torres en torno a la idea que anuncia La obra de arte eres tú. No encaja con quien prefiere ficción o un texto breve, porque alcanza las 242 páginas.",
+      "texto": "La obra de arte eres tú pertenece al ámbito del desarrollo personal y plantea desde su título una mirada centrada en la propia persona. Elvira Carreras Torres firma esta publicación de Letrame, que la editorial también sitúa en el terreno del ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "categorias",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La elección se limita a la Tapa blanda de Letrame Grupo Editorial, en castellano, así que la decisión es de uso en papel y no de pantalla o escucha. Con 242 páginas, La obra de arte eres tú se puede llevar en una mochila, subrayar y releer por partes sin el peso de un volumen extenso. Para regalarlo, ese mismo formato en papel permite entregarlo directamente, frente a quien prefiera leer en el móvil.",
+      "texto": "Las 242 páginas de La obra de arte eres tú se presentan en tapa blanda. Letrame Grupo Editorial publica esta edición en castellano, con fecha del 11 de diciembre de 2026 e ISBN 9791370634186.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "edicion",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cfa0fb3910fd6dec",
-  "origen": "meta-web"
+  "fuente_hash": "9be3bd702a6b942c",
+  "origen": "copilot-web"
 }

@@ -1,30 +1,47 @@
 {
   "id": "isbn-9788419461391",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en consultar información científica especializada sobre la dalbavancina. Su carácter monográfico y sus 36 páginas responden a una necesidad de consulta temática, distinta de la lectura recreativa o de la formación científica general.",
+      "texto": "Dalbavancina es el asunto monográfico de Reig Jofre, dentro de manuales y formación. Quien necesita una monografía sobre Dalbavancina tiene aquí 36 páginas dedicadas a ese tema, publicadas por International Marketing & Communication.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 36 páginas encuadernadas mediante grapado. Su extensión reducida facilita el transporte, la consulta puntual y la conservación junto a otras publicaciones científicas especializadas.",
+      "texto": "International Marketing & Communication presenta Monografía Dalbavancina, de Reig Jofre, grapada y recogida como tapa blanda, con 36 páginas en castellano. No hay otro formato en la lista para este manual de formación.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "sinopsis_editorial"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guía de recomendaciones prácticas en Enfermería. Disfagia se orienta a recomendaciones en Enfermería sobre disfagia, frente a la monografía sobre Dalbavancina. Terapias avanzadas en EII. Puntos clave cambia el tema a terapias avanzadas en EII.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419461360",
+        "isbn-9788419461384"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62fe24c9ae1ac5d7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e89e92e06ba879d9",
+  "origen": "meta-web"
 }

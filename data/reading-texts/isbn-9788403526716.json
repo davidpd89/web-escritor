@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores interesados en reflexionar sobre la falta de energía y los juicios asociados a la pereza. Su planteamiento pertenece al ámbito de la autoayuda, por lo que responde a una búsqueda diferente de la formación clínica o la lectura de ficción.",
+      "texto": "La diferencia entre sentirse vago y estar en modo ahorro de energía es el punto de partida de No soy vago, estoy en modo ahorro de energía, de Dancing Snail. El libro pertenece a la colección Inspiración y trata esta cuestión desde el desarrollo personal, en una obra de 248 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 248 páginas en un volumen que puede transportarse y consultarse sin dispositivos electrónicos. El soporte físico permite subrayar las reflexiones y añadir anotaciones personales durante la lectura.",
+      "texto": "No soy vago, estoy en modo ahorro de energía tiene una edición de 248 páginas en tapa blanda publicada por Aguilar. El volumen de Dancing Snail pertenece a la colección Inspiración, está escrito en castellano y tiene fecha de publicación del 21 de mayo de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No es flojera, estoy en modo ahorro de energía / I'm Not Lazy. I'm On Energy Saving Mode comparte con No soy vago, estoy en modo ahorro de energía (Inspiración) la distinción entre pereza y ahorro de energía. Ambos libros están firmados por Dancing Snail, pero el primero presenta un título bilingüe, mientras que el segundo pertenece a la colección Inspiración.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073871365"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "86d4543be442b4b9",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

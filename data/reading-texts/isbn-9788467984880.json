@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de cómic y novela gráfica que sigan Las hermanas seasons 02: 2, de Rick Remender, Paul Azaceta, Matheus Lopes. El título lo identifica como el n.º 2 de la segunda temporada, por lo que no funciona como inicio sin conocer el planteamiento previo.",
+      "texto": "Rick Remender, Paul Azaceta y Matheus Lopes firman Las hermanas seasons 02: 2, cuyo título lo identifica como el n.º 2. Quien sigue esa serie de hermanas tiene aquí la entrega siguiente en formato de cómic.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda con 120 páginas de Norma Editorial. El formato ligero ayuda a continuar la serie mensual sin peso extra y mantiene la obra a mano para releer el arco 02.",
+      "texto": "Norma Editorial publica Las hermanas seasons 02: 2 en tapa blanda, con 120 páginas. No figuran Kindle ni audiolibro entre los formatos disponibles para esta entrega.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nana de napalm comparte a Rick Remender como autor, mientras que Las hermanas seasons 02: 2 suma a Paul Azaceta y Matheus Lopes. Frente a Chainsaw man 21, de Tatsuki Fujimoto, cambia la autoría y se mantiene la lectura por entregas numeradas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467984156",
+        "isbn-9788467982114"
       ]
     }
   ],

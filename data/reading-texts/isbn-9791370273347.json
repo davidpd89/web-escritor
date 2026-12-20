@@ -1,32 +1,34 @@
 {
   "id": "isbn-9791370273347",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "AGA_A_3053_02. Instalación de infraestructuras básicas de un vivero. AGA_C_001_3B de José Luis Sánchez Jiménez encaja con quien cursa el certificado AGA_C_001_3B y necesita el módulo de infraestructuras de vivero. No encaja con quien busca una guía general de jardinería o una obra de narrativa, porque su contenido pertenece a Manuales y formación.",
+      "texto": "Instalar las infraestructuras básicas de un vivero es la tarea que ordena este manual de José Luis Sánchez Jiménez, identificado como AGA_A_3053_02 y AGA_C_001_3B. Sus 194 páginas se dirigen a quien sigue esa unidad formativa concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 194 páginas de AGA_A_3053_02. Instalación de infraestructuras básicas de un vivero. AGA_C_001_3B se pueden subrayar y llevar al aula o al taller. En Kindle, el mismo texto de IC Editorial se consulta en el móvil dentro del vivero.",
+      "texto": "IC Editorial lo publica en tapa blanda y en Kindle, así que la elección es entre papel y lectura digital. La edición impresa descrita tiene 194 páginas, corresponde al código AGA_A_3053_02 y lleva el ISBN 9791370273347. Su fecha de publicación es 2026-09-01.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "titulo",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "AGA_A_3051_02. Recepción del material vegetal. AGA_C_001_3B comparte autor y certificado con este libro, pero se centra en la recepción del material. Este título se centra en la instalación de la base física del vivero.",
+      "texto": "AGA_A_3051_02. Recepción del material vegetal. AGA_C_001_3B comparte autor, código AGA_C_001_3B y ámbito del vivero. Se diferencia en la fase tratada: recepción del material vegetal frente a instalación de infraestructuras básicas.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
+        "titulo",
         "autores"
       ],
       "enlaces": [
@@ -36,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8697c8eef8c68309",
+  "fuente_hash": "bd8da694430ab6b0",
   "origen": "meta-web"
 }

@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren trabajar el dolor como puerta hacia el propósito y buscan un texto breve de Desarrollo personal y Psicología. No encaja con quien busca un manual técnico o una novela, porque es un ensayo corto centrado en resignificar la experiencia personal.",
+      "texto": "Centrada en reinterpretar el dolor como vía hacia el propósito, la obra de Daiana Dos Santos orienta su lectura hacia la gestión personal y psicológica. Resulta adecuada para quien busca un planteamiento reflexivo sobre adversidad y sentido.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura con 130 páginas, en edición de Nova Primavera en castellano. Ese acabado en tapa dura aguanta mejor la relectura y el regalo y se sostiene abierto sobre la mesa para subrayar y volver a pasajes cortos.",
+      "texto": "Nova Primavera edita Resignificar para vivir: El dolor como puerta hacia el propósito en tapa dura con 130 páginas en castellano. Su ficha, fechada el 2026-11-06, no registra otras encuadernaciones ni formatos digitales.",
       "evidencias": [
-        "formato_edicion",
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de No estoy bien y no sé por qué: Cómo dejar de vivir en piloto automático y superar la ansiedad silenciosa, enfocada en la ansiedad y el piloto automático, Resignificar para vivir: El dolor como puerta hacia el propósito pone el acento en la resignificación del dolor. Frente a ¡Libre, por fin!: Claves para escapar de trampas de la mente, sanar tus relaciones y vivir con propósito (Crecimiento personal), su extensión de 130 páginas sugiere un desarrollo más contenido.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410428522",
+        "isbn-9788425372889"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9399772f8782fca5",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

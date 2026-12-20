@@ -1,33 +1,41 @@
 {
   "id": "isbn-9781021214119",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La espiritualidad y el misticismo son los intereses que acercan al lector a Directorio Místico..., de Giovanni Battista Scaramelli. Sus 408 páginas en castellano corresponden a una obra de temática religiosa, alejada de las expectativas de quien busque una novela de aventuras o un relato de ficción.",
+      "texto": "Directorio místico es el título de Giovanni Battista Scaramelli, en edición histórica en castellano. Busca lector de espiritualidad mística que quiera un directorio, diferenciado de una novena o de ejercicios de retiro. Las 408 páginas dan amplitud a ese directorio.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Directorio Místico... cuenta con una edición de 408 páginas en tapa blanda, publicada por Legare Street Press. El volumen en castellano permite una lectura continuada en papel y la consulta de pasajes sobre su temática religiosa, sin depender de un dispositivo electrónico.",
+      "texto": "408 páginas reúne el tomo de Legare Street Press en tapa blanda. No consta otro formato disponible.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alianza De Amor Con El Corazón De Jesús... nombra una alianza con el Corazón de Jesús, distinta del directorio místico de Scaramelli. Ambas obras se sitúan en espiritualidad, con objeto anunciado diferente.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "categorias"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021295101"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48bea09adea2f406",
-  "origen": "copilot-web"
+  "fuente_hash": "e01b38e1650d288e",
+  "origen": "meta-web"
 }

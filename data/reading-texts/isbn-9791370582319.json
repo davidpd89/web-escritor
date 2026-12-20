@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en las historias románticas contadas mediante cómic. Su propuesta se diferencia de la novela romántica en prosa, pues pertenece al ámbito de la narrativa gráfica.",
+      "texto": "Sumiko Arai firma El chico que me gusta no es un chico 04, cómic juvenil de romance. El título lo identifica como el n.º 04, dato a tener en cuenta para seguir el orden.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de formato bunko reúne 176 páginas en un volumen físico. Esta presentación permite seguir la narración gráfica sobre papel y transportar el ejemplar para leer fuera de casa.",
+      "texto": "176 páginas en tapa blanda (Bunko) forman la edición de Panini Comics en castellano. El chico que me gusta no es un chico 04 no se ofrece en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "edicion",
+        "editorial",
+        "idioma",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fumando juntos detras del super 09, de JINUSHI, comparte la numeración visible en el título propio de una serie de cómic. El chico que me gusta no es un chico 04 se diferencia por llevar el 04 y por la autoría de Sumiko Arai.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370581633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "96e4d7214cf2fa3d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

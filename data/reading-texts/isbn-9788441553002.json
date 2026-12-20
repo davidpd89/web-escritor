@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788441553002",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien dirige una compañía o trabaja en una startup y quiere ordenar sus mitos, hitos y ritos en un sistema de funcionamiento. Miguel Arias aborda esa vida interna de la empresa desde la experiencia de quien la gestiona. Quien busque una novela o un manual de fiscalidad encontrará otro tipo de lectura.",
+      "texto": "Los mitos, hitos y ritos que configuran una startup son el centro de El latido de tu startup: Mitos, hitos y ritos que dan forma al sistema operativo de tu compañía (TÍTULOS ESPECIALES). Miguel Arias aborda la organización empresarial desde los elementos que construyen su funcionamiento interno. El tema se dirige a quienes estudian la creación y el desarrollo de compañías emergentes.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 208 páginas se manejan con facilidad para subrayar y volver a consultar en el trabajo. En Kindle, el mismo texto viaja en el móvil para leer entre reuniones. La elección depende de si se prefiere anotar en papel o llevarlo siempre encima.",
+      "texto": "Anaya Multimedia edita El latido de tu startup: Mitos, hitos y ritos que dan forma al sistema operativo de tu compañía (TÍTULOS ESPECIALES) en tapa blanda, con 208 páginas. También ofrece una versión Kindle. La edición impresa en castellano lleva el ISBN 9788441553002 y pertenece a TÍTULOS ESPECIALES.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Growth Logistics: Estrategia para escalar negocios digitales (SOCIAL MEDIA), de Cristian Ferreyra, comparte con El latido de tu startup: Mitos, hitos y ritos que dan forma al sistema operativo de tu compañía (TÍTULOS ESPECIALES), de Miguel Arias, el interés por el desarrollo empresarial. La diferencia está en el enfoque: Cristian Ferreyra trata las estrategias para escalar negocios digitales, mientras que Miguel Arias se centra en los mitos, hitos y ritos que estructuran una startup.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788441552814"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17c694e2adfc2883",
-  "origen": "meta-web"
+  "fuente_hash": "6d09cbdbf08d1f58",
+  "origen": "copilot-web"
 }

@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que siguen una historia en 115 páginas, como anuncia La Semilla Dorada (El mundo de Niko), de Esteban Ortega. Quien busque un libro de consulta con datos encontrará una historia, no una enciclopedia.",
+      "texto": "La Semilla Dorada (El mundo de Niko), de Esteban Ortega, pertenece a la literatura infantil y se identifica mediante su relación con El mundo de Niko. El título introduce una semilla dorada como elemento central de la presentación y sitúa la obra dentro de un universo narrativo nombrado expresamente.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa blanda, con 115 páginas, ligera para que la maneje un lector infantil. No figuran tapa dura ni edición digital entre los formatos disponibles.",
+      "texto": "Las 115 páginas de La Semilla Dorada (El mundo de Niko) se publican en tapa blanda. Editorial la Semilla Dorada presenta esta edición de Esteban Ortega en castellano, con fecha del 18 de octubre de 2026 y el ISBN 9789199208701.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aventuras de Blef. Un paquete misterioso: 2, de Eva Clemente, comparte con La Semilla Dorada (El mundo de Niko) su vinculación con personajes y elementos que pueden articular una historia infantil. El primero presenta a Blef y un paquete misterioso, mientras que Esteban Ortega identifica su obra con una semilla dorada y el universo de El mundo de Niko.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412359787"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "19db13012cac7508",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

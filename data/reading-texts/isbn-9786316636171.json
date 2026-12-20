@@ -1,31 +1,45 @@
 {
   "id": "isbn-9786316636171",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en los reportajes de Canta Rock entre 1983 y 1988. Quien busque una novela o una lectura breve encontrará aquí 392 páginas de Pipo Lernoud centradas en ese periodo.",
+      "texto": "Los reportajes de Canta Rock publicados entre 1983 y 1988 constituyen el contenido anunciado de Voces de la primavera democrática. Los reportajes de Canta Rock (1983-1988). Pipo Lernoud reúne una materia vinculada al periodismo musical y a la primavera democrática. El periodo delimitado permite situar estos textos en un contexto histórico concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Gourmet Musical Ediciones, en castellano. Son 392 páginas de reportajes de Canta Rock de 1983-1988, un volumen para leer por entregas y volver a un texto concreto sin cargar con una edición de mayor peso. Para regalar a quien sigue a Pipo Lernoud, conviene tener en cuenta que es papel flexible, no tapa dura.",
+      "texto": "Voces de la primavera democrática. Los reportajes de Canta Rock (1983-1988) cuenta con 392 páginas en tapa blanda. Gourmet Musical Ediciones publica esta edición en castellano de la obra de Pipo Lernoud. El volumen lleva el ISBN 9786316636171.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "numero_paginas",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Notas musicales de un periodista cultural: Entrevistas 1967-2025, de Carlos Ulanovsky, comparte con Voces de la primavera democrática. Los reportajes de Canta Rock (1983-1988) el uso de materiales periodísticos relacionados con la música. La diferencia está en el tipo de textos y el periodo: Carlos Ulanovsky presenta entrevistas de 1967 a 2025, mientras que Pipo Lernoud reúne reportajes de Canta Rock correspondientes a 1983-1988.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786316636188"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45dc6da82ce2b5dd",
-  "origen": "meta-web"
+  "fuente_hash": "c4b2c85eb9e9c879",
+  "origen": "copilot-web"
 }

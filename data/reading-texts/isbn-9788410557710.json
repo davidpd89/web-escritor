@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de los cómics humorísticos, las amenazas extraterrestres y las aventuras en equipo. Resulta menos afín a quienes prefieren historias realistas, pues el conflicto combina peligros espaciales con situaciones en las que la imaginación y la confianza entre compañeros tienen especial importancia.",
+      "texto": "Dav Pilkey lleva a los lectores infantiles a una entrega con los cuquialiens del espacio, el comandante Madaleno y los Megacolegas. El título lo identifica como el n.º 14 dentro de Policán, con humor de viñetas y un conflicto coral sobre confiar unos en otros.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 224 páginas del cómic durante las relecturas y el uso habitual infantil, además de ofrecer un ejemplar físico para regalar. Kindle evita transportar el volumen, aunque una pantalla amplia facilita apreciar las viñetas y leer sus textos.",
+      "texto": "Ediciones SM publica La vida según Joselito: 14 (Policán) en tapa dura de 224 páginas y también en Kindle. Quienes prefieran el volumen físico en castellano cuentan con la cubierta rígida de esta edición.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "formato_edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias",
-        "sinopsis_editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómic Moztruos 1: Un amigo muy espacial, de Pedro Mañas Romero coincide en el cruce entre viñetas y criaturas espaciales, aunque arranca como primer volumen frente a la decimocuarta entrega de Dav Pilkey. Gato Pachorro: Vida pachorra: 3 (Edelvives - Cómic), de Ronan Badel comparte el formato de tira cómica infantil, con un tono más cotidiano y menos centrado en invasiones.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410558618",
+        "isbn-9788414066843"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "321d30349ef07894",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

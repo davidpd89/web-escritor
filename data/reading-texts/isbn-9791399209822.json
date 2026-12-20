@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eonn 03, de Abel Carrasco, Josep Busquet, encaja con quien sigue cómic de fantasía y aventuras en entregas cortas. Con 76 páginas en tapa dura, de Maldragon Editorial, pide lectura visual continuada. No encaja con quien busca novela solo de texto o manual extenso.",
+      "texto": "Eonn 03, de Abel Carrasco y Josep Busquet, combina fantasía y aventuras en formato de cómic. El título identifica esta entrega con el número 03, un dato relevante para lectores que siguen Eonn y buscan una narración gráfica vinculada a ambos géneros.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura entre los formatos disponibles, con 76 páginas que protegen mejor el dibujo y el color. Esa edición de Maldragon Editorial funciona para colección y regalo. No hay tapa blanda ni Kindle para este título.",
+      "texto": "Las 76 páginas de Eonn 03 están encuadernadas en tapa dura. Maldragon Editorial publica esta edición en castellano, identificada con el ISBN 9791399209822, que corresponde al volumen firmado por Abel Carrasco y Josep Busquet.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids) comparte con Eonn 03 la combinación de fantasía y narración gráfica. La obra de Tui T. Sutherland se identifica con una profecía y el número 1, mientras que el título de Abel Carrasco y Josep Busquet señala el número 03 y se clasifica también como aventura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427223516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c0adb7866475341b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

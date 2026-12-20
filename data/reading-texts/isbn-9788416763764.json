@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rosa parks: 0, de MariaPaola Pesce, encaja con lectores juveniles que quieren acercarse a una biografía en cómic y novela gráfica sin afrontar un texto extenso. Sus 128 páginas permiten leerlo en una o dos sesiones y comentarlo después. No encaja con quien busca una biografía detallada solo en prosa o una novela de ficción.",
+      "texto": "Rosa parks: 0, de MariaPaola Pesce, acerca una biografía en cómic a quien busca una vida concreta contada gráficamente. La Otra H lo sitúa entre biografías y memorias y cómic y novela gráfica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda, con 128 páginas, es ligera para llevar a clase, a la biblioteca o en la mochila. Ese formato facilita prestarla y releerla por escenas, aunque la cubierta flexible se marca antes que una rígida. Para uso continuado en aula conviene protegerla con una funda.",
+      "texto": "Rosa parks: 0, de MariaPaola Pesce, se edita en tapa blanda por La Otra H. Son 128 páginas en castellano, con fecha de 2022-02-15. El ISBN 9788416763764 identifica ese único formato impreso, sin Kindle ni audiolibro recogidos.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Angela Davis: 0, de Mel Zohar, sigue el mismo patrón de nombre propio seguido de 0, pero cambia a Rosa parks por Angela Davis. Beethoven: el manga: 0, de Jun Matsuura, también se centra en una figura nombrada, aunque lo anuncia expresamente como el manga.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416763665",
+        "isbn-9788416763443"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5091a02455071d04",
+  "fuente_hash": "71a93d5213ebf5a7",
   "origen": "meta-web"
 }

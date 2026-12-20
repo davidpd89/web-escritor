@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Moonwalk (Trayectos) se dirige a lectores interesados en las memorias de figuras artísticas y en conocer su trayectoria a través de sus propios escritos. La autoría de Michael Jackson distingue esta lectura de las biografías redactadas por terceros y de los estudios técnicos sobre música o interpretación.",
+      "texto": "El relato autobiográfico de Michael Jackson se dirige a lectores interesados en el recorrido vital y artístico del cantante dentro de la colección Trayectos. Sus 360 páginas abordan la trayectoria desde una perspectiva personal, vinculada en el catálogo a la memoria y a las artes.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 360 páginas en castellano y permite conservar las memorias de Michael Jackson como parte de una biblioteca dedicada a figuras artísticas. El soporte físico facilita alternar la lectura continuada con la relectura de pasajes señalados mediante anotaciones o marcapáginas.",
+      "texto": "Alba Editorial comercializa Moonwalk (Trayectos) exclusivamente en Tapa blanda, con 360 páginas en castellano. El catálogo no recoge alternativa en formato digital ni audiolibro para esta impresión registrada el 2026-10-28.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "autores",
-        "categorias"
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Algún tiempo atrás. La vida de Gustavo Cerati / Some Time Ago. The Life of Gusta vo Cerati: La vida de Gustavo Cerati/ the Life of Gustavo Cerati, de Sergio Marchi, este volumen ofrece la propia voz de Michael Jackson en lugar de una reconstrucción externa. Con Antoni Gaudí, vida y obra (Biografía), de Armand Puig comparte el interés por figuras creativas de gran proyección, pero cambia el registro musical por el recorrido arquitectónico.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073836142",
+        "isbn-9791387833732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7bce64c776c4add3",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

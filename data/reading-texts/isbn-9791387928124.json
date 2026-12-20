@@ -4,25 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Piranesi encaja con lectores adultos de fantasía que también buscan misterio. Quien busque una novela breve de aventuras directas debe contar con un tono más enigmático y con 272 páginas.",
+      "texto": "Susanna Clarke firma Piranesi con un cruce de fantasía, misterio y thriller que conecta con quienes buscan intriga fuera de los códigos convencionales. La ficha de Salamandra también sitúa el volumen en aventuras y narrativa contemporánea, con una extensión contenida de 272 páginas. Publicado el 2026-10-22 en castellano, encaja con lectores atraídos por enigmas de atmósfera cerrada.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 272 páginas se conservan mejor para relectura o regalo; en tapa blanda pesa menos para transportar. Kindle permite llevarlo en el móvil y Audiolibro sirve para escucharlo sin leer en pantalla.",
+      "texto": "Salamandra respalda Piranesi en Tapa dura, Tapa blanda, Kindle y Audiolibro, partiendo de una edición de referencia en tapa dura de 272 páginas. Quien busque el soporte físico anunciado en la ficha de 2026-10-22 tiene la encuadernación rígida como base, mientras que el catálogo abre alternativas en rústica, lectura digital y audio.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El detective que tenía mariposas en el estómago (Midian), de Alfredo Álamo Marzo, Piranesi comparte el peso del enigma pero se apoya en el sello Salamandra y en una extensión cerrada de 272 páginas. Con Ilusiones que matan, de Tiffany Calligaris, el punto de contacto pasa por el suspenso, aunque esta obra suma el registro de fantasía y aventuras de su edición en castellano.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494756542",
+        "isbn-9791387749149"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "597ee1d2afebc6d0",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

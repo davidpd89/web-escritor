@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores jóvenes interesados en la poesía y en la expresión literaria mediante el lenguaje poético. Responde a preferencias distintas de las de quienes buscan principalmente novelas de acción o lecturas centradas en el desarrollo de una trama.",
+      "texto": "Diáspora de la luz pone la dispersión y la luz en el título de Mamen Pérez, identificado como 394 en ITES. La editorial lo sitúa entre novela juvenil y poesía, un cruce que importa a quien busca versos con esa doble adscripción. Sus 156 páginas marcan un poemario de extensión media.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 156 páginas se presentan en tapa blanda, un formato manejable para alternar la lectura con otras actividades. El ejemplar impreso permite señalar fragmentos poéticos y volver sobre ellos sin depender de un dispositivo electrónico.",
+      "texto": "Olé Libros publica 156 páginas en tapa blanda. Es el único formato disponible para Diáspora de la luz: 394 (ITES).",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Raíz: 335 (ITES) comparte colección con un número anterior y una imagen vegetal en el título. Diáspora de la luz: 394 (ITES) cambia esa raíz por dispersión y luz como motivos titulares.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387951740"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f6989e6f8cf3fda7",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

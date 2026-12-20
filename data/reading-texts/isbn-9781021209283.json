@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien investiga apellidos españoles y sus escudos de armas y quiere consultarlos en un catálogo. No encaja con quien busque una historia narrada, porque su planteamiento es de consulta por entradas.",
+      "texto": "Linajes Nobles De España: Catálogo De Todos Los Apellidos Y Escudos De Armas Que A Cada Uno Pertenecen..., de Juan José Vilar Prayla, ordena apellidos y escudos de armas en 208 páginas. Se clasifica en Historia y en Guías y referencia, como catálogo para consultar linajes concretos.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para consultar sus 208 páginas y marcar apellidos. Esa edición de Legare Street Press sirve para tener el catálogo a mano sin depender de una pantalla.",
+      "texto": "208 páginas componen Linajes Nobles De España: Catálogo De Todos Los Apellidos Y Escudos De Armas Que A Cada Uno Pertenecen... en tapa blanda. Es la edición en castellano de Legare Street Press del 2023-07-18, sin Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Blasón Español Ó La Ciencia Heráldica: Escudos De Armas De Los Diferentes Reinos... [de] España..., de Ramón Medél, comparte los escudos de armas como materia. Juan José Vilar Prayla los organiza por apellidos y linajes nobles.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021207289"
       ]
     }
   ],

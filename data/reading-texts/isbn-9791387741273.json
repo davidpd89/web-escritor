@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crowntide (edición en español) (Lightlark 4) (Sin límites), de Alex Aster, encaja con lectores juveniles que ya conocen la serie y buscan su continuación en clave de fantasía y romance. El título lo identifica como el n.º 4, así que no funciona como lectura independiente para quien no conozca los anteriores.",
+      "texto": "Crowntide lleva Lightlark al tramo que el título identifica como el n.º 4 dentro de Sin límites. Alex Aster combina fantasía y romance en novela juvenil según Alfaguara, a lo largo de 560 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 560 páginas se leen por entregas largas y se guardan con facilidad en la estantería de la serie. Es la única presentación disponible, pensada para seguir la colección en papel.",
-      "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Skyshade (edición en español) (Lightlark 3) (Sin límites) es la entrega previa de la misma serie de Alex Aster, mientras Crowntide (edición en español) (Lightlark 4) (Sin límites) la prolonga. Comparten autora y universo; la diferencia está en el momento de la trama que aborda cada volumen.",
+      "modulo": "que_formato_elegir",
+      "texto": "560 páginas tiene Crowntide (Lightlark 4) (Sin límites), de Alex Aster en Alfaguara con fecha 2026-02-19. Consta en tapa blanda en castellano, sin Kindle, audiolibro ni tapa dura citados.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Skyshade (Lightlark 3) (Sin límites) queda justo antes de este n.º 4 de Alex Aster. Grim y Oro: duelo de coronas (Lightlark) (Sin límites) nombra a Grim y Oro sin número de serie en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788419191755",
-        "isbn-9788419191021"
+        "isbn-9788419191021",
+        "isbn-9791387949464"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5cf98cd834bed1ef",
+  "fuente_hash": "0e0b17c182079250",
   "origen": "meta-web"
 }

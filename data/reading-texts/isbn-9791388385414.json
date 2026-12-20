@@ -1,29 +1,46 @@
 {
   "id": "isbn-9791388385414",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan narrativa centrada en este tramo de edad, firmada por Daniel Maldonado Balvidaes. Quienes prefieran ensayo técnico, divulgación o historias orientadas a público infantil o adulto pueden encontrar menos afinidad con el enfoque de la obra.",
+      "texto": "La Inteligencia Invisible de los Aromas, de Daniel Maldonado Balvidaes, reúne 340 páginas en torno a los aromas, el bienestar y la dimensión espiritual. El registro editorial señala además que la editorial la incluye en juvenil, con fecha del 8 de diciembre de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible en tapa blanda de Mandala Ediciones reúne 340 páginas en un formato manejable para llevar en mochila o leer en trayectos. Al no contar con edición digital ni audiolibro en el catálogo actual, resulta más adecuada para lectura física que para escuchar.",
+      "texto": "Tapa blanda · Mandala Ediciones sostiene las 340 páginas de La Inteligencia Invisible de los Aromas en castellano. Solo consta Tapa blanda para la obra de Daniel Maldonado Balvidaes.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "autores",
         "edicion",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo ser sano y vital», de Paramhansa Yogananda: Cómo ser sano y vital, de Paramhansa Yogananda. se aproxima a La Inteligencia Invisible de los Aromas por el cruce entre bienestar y vida interior. Por su parte, Guía sobre la enfermedad y el ayuno de ramadán, de Rebeca García Agudo, Sami Aoufi Rabih: Guía sobre la enfermedad y el ayuno de ramadán, de Rebeca García Agudo, Sami Aoufi Rabih. delimita su foco en una práctica concreta.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412348866",
+        "isbn-9791387507534"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5dccce59e741eb10",
+  "fuente_hash": "50a9f0200ab87b44",
   "origen": "gemini-web"
 }

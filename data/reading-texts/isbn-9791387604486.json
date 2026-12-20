@@ -1,28 +1,48 @@
 {
   "id": "isbn-9791387604486",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gaudí centra este volumen de Juan Eduardo Cirlot, pensado para quien se interesa por su arte más allá de una guía de visita. Quien busque itinerarios prácticos o datos de viaje necesitará otro tipo de libro.",
+      "texto": "Gaudí es el centro de El Arte de Gaudí: 11, de Juan Eduardo Cirlot, publicado por Vaso Roto Ediciones el 1 de marzo de 2026. Quien busque arte y diseño en torno a ese nombre tiene aquí un volumen de 168 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entre tapa blanda y Kindle, la elección depende de si se quiere hojear 168 páginas en papel o llevarlas en el móvil. Para regalar a una persona aficionada al arte, el ejemplar impreso de Vaso Roto Ediciones tiene presencia propia.",
+      "texto": "Vaso Roto Ediciones ofrece El Arte de Gaudí: 11, de Juan Eduardo Cirlot, en tapa blanda con 168 páginas y también en Kindle. La edición en castellano está fechada el 1 de marzo de 2026, así que la elección queda entre ese impreso de 168 páginas y la versión Kindle.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gaudí. La Sagrada Familia y el éxtasis comparte a Gaudí como centro, pero su título apunta a La Sagrada Familia. El Arte de Gaudí: 11, de Juan Eduardo Cirlot, plantea el acercamiento desde el arte en general.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387969332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07925c5a0e69ef0e",
+  "fuente_hash": "985a37d9f4263414",
   "origen": "meta-web"
 }

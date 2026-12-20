@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "JC Llorens firma No soñaréis, obra de fantasía y aventuras de 374 páginas editada por Universo de Letras. No es un cuento breve ni una historia de realismo contemporáneo, sino una novela extensa dentro de esos géneros. Quien busque poesía, ensayo o una trama sin fantasía encontrará aquí otra propuesta.",
+      "texto": "No soñaréis, de JC Llorens, se clasifica en fantasía y aventuras y también aparece vinculado a narrativa contemporánea en los datos editoriales. Sus 374 páginas lo colocan como novela extensa de Universo de Letras, no como relato breve. El título en forma de negación, No soñaréis, marca el motivo visible sin revelar la trama.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "374 páginas en tapa blanda de Universo de Letras, en castellano y con publicación editorial el 7 de abril de 2026, son el único formato disponible de No soñaréis. Sin Kindle ni audiolibro entre los formatos disponibles, la lectura de esta obra de fantasía y aventuras queda en papel, en casa o llevando el tomo en la mochila. Para regalarlo o prestarlo, el ejemplar físico es también la única vía, con sus 374 páginas reunidas en un solo volumen.",
+      "texto": "No soñaréis, de JC Llorens, se edita en Universo de Letras en tapa blanda como novela de fantasía y aventuras. Tiene 374 páginas en castellano, fecha editorial del 7 de abril de 2026 e ISBN 9791387715830. No aparecen Kindle ni audiolibro entre los formatos disponibles, de modo que esas 374 páginas solo se ofrecen en el impreso de Universo de Letras.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
         "titulo",
+        "autores",
+        "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Hijo del Traidor (El Sendero del Guardabosques, Libro 1) (JUVENIL), de Pedro Urvi, se identifica como Libro 1 de una serie. No soñaréis no lleva esa numeración de serie en su título y se presenta como volumen independiente.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410646889"
       ]
     }
   ],

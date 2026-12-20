@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "GUARDIANES SENDAI: Y la Puerta del Sol encaja con lectores que buscan combinar fantasía y aventuras en una narración extensa. Sus 439 páginas se ajustan menos a quienes prefieren relatos breves o lecturas centradas exclusivamente en situaciones realistas.",
+      "texto": "Oscar López desarrolla GUARDIANES SENDAI: Y la Puerta del Sol en 439 páginas de fantasía, narrativa contemporánea y aventuras. Oscar López figura también como editorial, con fecha 2026-11-27. SENDAI y la Puerta del Sol nombran el eje del título.",
       "evidencias": [
+        "autores",
         "titulo",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una encuadernación rígida para proteger las 439 páginas durante su conservación y relectura. En Kindle, el mismo volumen puede leerse desde un dispositivo electrónico sin transportar el ejemplar físico.",
+      "texto": "Oscar López figura como editorial de la edición en tapa dura, de 439 páginas, y también existe Kindle. Esos son los dos formatos disponibles.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sombra de Eternidad: Reinicio del mundo I anuncia un reinicio del mundo y una primera parte, frente a la Puerta del Sol de este título. Viaje al reino invisible: El libro de los misterios plantea un reino invisible, escenario distinto de SENDAI.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410900677",
+        "isbn-9788410903937"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3d881e4e9bced205",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

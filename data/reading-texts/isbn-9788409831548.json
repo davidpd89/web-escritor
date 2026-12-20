@@ -4,38 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la expresión del amor mediante fragmentos de prosa poética y su combinación con las ilustraciones. Su planteamiento se aleja de lo que busca quien prefiere una novela convencional con una trama continuada.",
+      "texto": "Carmina Such, junto con Ilustraciones de AdiósMargarita!, firma una entrega de prosa poética y fragmentos de amor en edición ilustrada de 128 páginas. La Conga Editorial sitúa esta obra en narrativa contemporánea, novela juvenil y poesía en castellano. Quien busque piezas breves acompañadas de imagen encuentra aquí una propuesta centrada en ese cruce.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El rasgo distintivo de esta edición es la incorporación de ilustraciones a la prosa poética de Carmina Such. Publicada por La Conga Editorial, reúne 128 páginas en castellano con encuadernación en tapa dura.",
+      "texto": "La Conga Editorial publica el 13 de febrero de 2026 una tirada en castellano identificada como Lo que nunca te cuento. Carmina Such. Edición Ilustrada. | Prosa poética, Fragmentos de amor, Edición ilustrada, La Conga Editorial. Incorpora el trabajo gráfico de Ilustraciones de AdiósMargarita! en 128 páginas. El sello la presenta como edición ilustrada frente a ediciones de texto corrido.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar las 128 páginas de esta edición ilustrada en un volumen físico destinado tanto a la lectura personal como al regalo. Su composición mediante fragmentos de prosa poética permite alternar sesiones breves de lectura con la observación de las ilustraciones.",
+      "texto": "Tapa dura · La Conga Editorial concentra las 128 páginas de esta edición ilustrada en un único soporte físico. No se ofrecen alternativas en tapa blanda, Kindle ni audiolibro. La encuadernación rígida acompaña el componente visual de Ilustraciones de AdiósMargarita!.",
       "evidencias": [
-        "formatos_disponibles",
+        "edicion",
+        "editorial",
         "numero_paginas",
-        "titulo",
+        "formatos_disponibles",
         "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El dolor de decir adiós, de Faty Salinas, se acerca a Lo que nunca te cuento. Carmina Such. Edición Ilustrada. | Prosa poética, Fragmentos de amor, Edición ilustrada, La Conga Editorial por el registro lírico centrado en la emoción. Sin embargo, esta ficha incorpora Ilustraciones de AdiósMargarita! y 128 páginas en tapa dura. Respecto a Las Flores del Mal, de Charles Baudelaire, no comparte el marco de edición ilustrada contemporánea de La Conga Editorial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "edicion",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9798279257607",
+        "isbn-9781387887804"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8c3212e2d02a36ce",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

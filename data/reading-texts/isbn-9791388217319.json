@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan un libro sobre flores y otras maravillas botánicas. No es una historia de ficción al uso, porque el título lo presenta como parte de Naturpedia y se centra en ese tema natural.",
+      "texto": "Cocai Design reúne flores y otras maravillas botánicas en un volumen infantil de la serie Naturpedia. Son 80 páginas dedicadas a ese mundo vegetal, según anuncia Flores: y otras maravillas botánicas (Naturpedia). La divulgación científica aparece junto al público infantil en su clasificación.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Flores: y otras maravillas botánicas (Naturpedia), de Cocai Design, solo consta en tapa dura en la edición de Editorial Eccomi, con 80 páginas. Para un libro infantil sobre flores pensado para abrirse por temas, consultarse en casa y volver a él, la cubierta rígida protege mejor las esquinas y mantiene el ejemplar presentable en la estantería. Si se busca algo ligero para llevar en la mochila o leer en pantalla, esta edición no ofrece esa alternativa: la elección es el ejemplar físico en tapa dura.",
+      "texto": "80 páginas en tapa dura forman Flores: y otras maravillas botánicas (Naturpedia), de Cocai Design. Editorial Eccomi fecha esta edición en castellano el 2027-05-03. No figuran tapa blanda ni Kindle entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La gran investigación de la polinización: Y cómo obtenemos comida de las flores (El libro Océano de...) comparte las flores como centro. Debora Hocking las conecta con polinización y comida; Cocai Design las presenta como maravillas botánicas en Naturpedia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786075841649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "395ba2edf88e5b2f",
+  "fuente_hash": "1172d4530cea176f",
   "origen": "meta-web"
 }

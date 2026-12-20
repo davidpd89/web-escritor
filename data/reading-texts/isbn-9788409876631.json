@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta afín a lectores juveniles atraídos por historias románticas centradas en regresos y comienzos; queda lejos de quienes buscan ensayo o no ficción. Del Puente hasta Reyes: A veces volver también es una forma de empezar, firmado por Saku ., se extiende a lo largo de 304 páginas. Quienes rehúyan el romance en clave juvenil probablemente busquen otro registro.",
+      "texto": "Del Puente hasta Reyes: A veces volver también es una forma de empezar anuncia un regreso como punto de partida. Saku . lo firma en romance y narrativa juvenil, con 304 páginas. Es una novela juvenil extensa, no un relato corto de enamoramiento.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Saku. sostiene bien una lectura continua de 304 páginas y encaja como ejemplar físico para regalar. Kindle aporta portabilidad inmediata para llevar Del Puente hasta Reyes: A veces volver también es una forma de empezar en el móvil o lector electrónico.",
+      "texto": "304 páginas en tapa blanda conviven con la opción Kindle. No hay tapa dura ni audiolibro entre los formatos disponibles de Del Puente hasta Reyes.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "31 días para enamorarte: Cada día, una carta, de Sophie Jomain, organiza el enamoramiento en 31 días y cartas. Del Puente hasta Reyes, en cambio, pone el acento del subtítulo en volver.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ecb8384190c78f74",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

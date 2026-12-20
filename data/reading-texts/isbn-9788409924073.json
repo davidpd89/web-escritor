@@ -1,32 +1,39 @@
 {
   "id": "isbn-9788409924073",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales y lectores interesados en la gestión empresarial desde una perspectiva psicológica. Aborda la gestión por creencias frente al modelo basado en competencias y, con sus 800 páginas, se aleja del tipo de lectura que busca quien prefiere una introducción breve a la materia.",
+      "texto": "800 páginas ocupa Enrique Llimona en explicar la ventaja adaptativa que, según el subtítulo, la gestión por competencias no explica. Juan Enrique Llimona Valonero lo edita en castellano con fecha 2026-11-21. Quien busque el fundamento extenso de la gestión por creencias, y no solo su aplicación, tiene aquí ese desarrollo largo.",
       "evidencias": [
+        "numero_paginas",
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 800 páginas en castellano. Por su extensión, el ejemplar físico permite distribuir la lectura en varias sesiones, incorporar marcadores y realizar anotaciones durante el estudio de los modelos de gestión.",
+      "texto": "800 páginas en tapa blanda es la única vía de Juan Enrique Llimona Valonero para Gestión por Creencias. Enrique Llimona firma el volumen en castellano, fechado editorialmente el 2026-11-21. Sin Kindle ni audiolibro, un texto de esa extensión se lee en el ejemplar impreso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y planteamiento empresarial con Gestión por Creencias en acción: La guía para reprogramar lo que la gestión por competencias no entrena. Ambos libros de Enrique Llimona examinan los límites del modelo basado en competencias, aunque el primero aborda su capacidad explicativa y el segundo plantea la aplicación práctica de la gestión por creencias.",
+      "texto": "Gestión por Creencias en acción: La guía para reprogramar lo que la gestión por competencias no entrena, de Enrique Llimona, se presenta como guía práctica. Este título desarrolla la ventaja adaptativa en 800 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9600abdeb79b7eb3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5707141b877cdb97",
+  "origen": "meta-web"
 }

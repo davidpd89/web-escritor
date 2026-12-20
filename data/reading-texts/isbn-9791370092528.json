@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a quienes desean acercarse a la poesía de José Emilio Pacheco mediante una selección de su obra. El carácter antológico permite leer poemas por separado, frente a la experiencia de quienes prefieren una novela con argumento continuado.",
+      "texto": "José Emilio Pacheco es el único poeta reunido en Antología poética (El libro de bolsillo - Literatura), de 288 páginas. Alianza Editorial lo incluye en poesía. La colección El libro de bolsillo - Literatura identifica esta selección.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una encuadernación resistente para conservar y releer una antología de 288 páginas. Kindle permite acceder a los poemas desde dispositivos electrónicos y llevar el volumen completo sin ocupar espacio físico.",
+      "texto": "Alianza Editorial lo ofrece en tapa dura, con 288 páginas, pese al nombre El libro de bolsillo - Literatura de la colección. También consta en Kindle. No figura audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología poética (Austral Poesía), de Alfonsina Storni, comparte la fórmula de antología dedicada a una sola voz poética. Esta reúne a José Emilio Pacheco y pertenece a El libro de bolsillo - Literatura. También consta Antologia Poetica-Machado, de Antonio Machado, como otra selección de un autor.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466363754",
+        "isbn-9788476401552",
+        "isbn-9788467058925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b7cb6b2158b23b0c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

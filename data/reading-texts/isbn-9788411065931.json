@@ -4,30 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "CIE-11 es un manual de Varios autores publicado por Panamericana, dentro de Manuales y formación. Sus 736 páginas y su fecha de 2026-10-01 lo sitúan como obra extensa de estudio o consulta profesional. El título, reducido al código CIE-11, ya indica que no es una introducción narrativa ni un texto breve.",
+      "texto": "CIE-11, de Varios autores, corresponde a una obra de formación y consulta técnica vinculada al ámbito científico. Su publicación por Panamericana y su extensión de 736 páginas la sitúan entre los volúmenes de referencia de carácter profesional, orientados al estudio de contenidos especializados.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "categorias",
         "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Panamericana edita CIE-11 en tapa blanda como único formato disponible. Son 736 páginas en castellano en un solo volumen impreso.",
+      "texto": "Panamericana edita CIE-11 en tapa blanda, con 736 páginas en castellano. El volumen, atribuido a Varios autores, tiene fecha de publicación 2026-10-01. Esta presentación impresa reúne una extensión considerable para un manual de formación científica.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprender dsm-5-tr a través de estudios de casos permite comparar CIE-11 con otra obra de formación que identifica un sistema de clasificación en su título. La primera anuncia un aprendizaje mediante estudios de casos, mientras que CIE-11 se presenta directamente bajo la denominación del sistema. Ambas figuran bajo la autoría de Varios autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411063159"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "17c56108bab4b492",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

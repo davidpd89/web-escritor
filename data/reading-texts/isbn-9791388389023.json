@@ -1,31 +1,44 @@
 {
   "id": "isbn-9791388389023",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca tiempo libre en forma de caso criminal breve para resolver en una sentada. El asesino NO es Moriarty (Archivo Criminal), de Alberto Jiménez, tiene 128 páginas en tapa blanda dentro de Archivo Criminal. No encaja con quien espera novela negra extensa o ensayo histórico, porque es una propuesta de ocio jugable.",
+      "texto": "Moriarty queda descartado como asesino desde el título de El asesino NO es Moriarty (Archivo Criminal), de Alberto Jiménez. Dentro de ocio y aficiones, sus 128 páginas plantean el juego criminal de Archivo Criminal en torno a esa negación.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 128 páginas de El asesino NO es Moriarty (Archivo Criminal) se llevan en bolsillo y se hojean rápido durante un viaje corto. Es el formato que aparece y que edita Editorial Alma, más práctico para subrayar pistas que la tapa dura de regalo.",
+      "texto": "128 páginas en tapa blanda tiene El asesino NO es Moriarty (Archivo Criminal), de Alberto Jiménez. Editorial Alma lo publica en castellano como único formato de este volumen de Archivo Criminal.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El asesino está entre nosotros (Archivo Criminal), de Nate Blackwell, comparte colección y planteamiento criminal. Este volumen, de Alberto Jiménez, se diferencia por negar a Moriarty desde el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388389030"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1c731a5ca8ac537",
+  "fuente_hash": "bd002dbfb6a1c272",
   "origen": "meta-web"
 }

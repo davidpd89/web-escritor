@@ -1,30 +1,45 @@
 {
   "id": "isbn-9791370273897",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien estudia o trabaja en limpieza profesional y necesita operaciones de mobiliario y objetos explicadas paso a paso; no es una lectura de ocio narrativo. SSC_A_3104_02. Realización de operaciones de limpieza de mobiliario y de objetos, de Elsa Rubio Duce, consta de 114 páginas y figura en Economía y empresa.",
+      "texto": "SSC_A_3104_02 limita la limpieza a mobiliario y objetos, superficies distintas de suelos o cristales. Elsa Rubio Duce dedica 114 páginas a esas operaciones. IC Editorial lo fecha el 2026-09-21.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 114 páginas que facilitan tenerlo a mano en el lugar de trabajo. La edición de IC Editorial en tapa blanda permite abrirlo sobre una mesa y marcar fichas de procedimiento.",
+      "texto": "114 páginas en castellano forman la tapa blanda de IC Editorial para SSC_A_3104_02. No aparece Kindle entre los formatos disponibles. Su ISBN 9791370273897 identifica la edición de 2026-09-21.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "titulo",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "SSC_A_3104_03. Realización de operaciones de limpieza de paredes, ventanas, puertas, suelos y alfombras. SSC_C_003_3B sigue la numeración inmediata a SSC_A_3104_02. Cambian las superficies tratadas, de mobiliario y objetos a paredes, ventanas, puertas, suelos y alfombras.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370274023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac8854aa65e60115",
+  "fuente_hash": "b9d4c8cb7bdd9f2e",
   "origen": "meta-web"
 }

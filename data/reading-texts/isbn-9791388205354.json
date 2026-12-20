@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de biografías políticas e históricas que busquen el recorrido de Z. Anthony kruszewski firmado por Beata Halicka. Quien prefiera ficción rápida o novelas breves encontrará poca afinidad con un volumen de 506 páginas.",
+      "texto": "La vida superando fronteras. Z. Anthony kruszewski, de Beata Halicka, se centra en una trayectoria personal identificada mediante el nombre de Z. Anthony kruszewski. Su clasificación combina biografías y memorias, historia y poder y política. El título utiliza la superación de fronteras como referencia para presentar esa vida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La vida superando fronteras. Z. Anthony kruszewski solo se ofrece en tapa blanda, con 506 páginas publicadas por Sílex Ediciones. Resulta manejable para subrayar en mesa de estudio o llevar en mochila, aunque no admite lectura en Kindle ni escucha en audio.",
+      "texto": "La vida superando fronteras. Z. Anthony kruszewski reúne 506 páginas en tapa blanda. Sílex Ediciones publica esta obra de Beata Halicka en castellano, con fecha editorial de 2026-09-30. El volumen está identificado con el ISBN 9791388205354.",
       "evidencias": [
         "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arte de perder: Alfonso Osorio, una biografía en transición (Política y Sociedad en la Historia de España) comparte con La vida superando fronteras. Z. Anthony kruszewski el interés por una trayectoria individual vinculada a la historia política. Adrián Magaldi Fernández identifica a Alfonso Osorio y la transición como ejes de su biografía, mientras que Beata Halicka centra su obra en Z. Anthony kruszewski y la superación de fronteras.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425919374"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8032ce508f376ea1",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

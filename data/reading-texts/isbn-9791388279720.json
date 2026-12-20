@@ -1,42 +1,50 @@
 {
   "id": "isbn-9791388279720",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de los acertijos de lógica, el sudoku y los casos con crimen para resolver con papel y lápiz. Quien busque una novela o un libro para leer sin participar se encontrará con un librojuego que exige resolver cada reto.",
+      "texto": "Tercer volumen de Murdoku, Vuelta al mundo plantea recorrer el planeta resolviendo casos. Manuel Garand combina sudoku, crimen y acertijos de lógica en un librojuego de 224 páginas. Temas de Hoy lo fecha el 2027-02-24.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en rústica con solapas, un formato cómodo para llevarlo de viaje y resolver los retos fuera de casa. Sus 224 páginas permiten avanzar por los acertijos en orden o saltar entre ellos.",
+      "texto": "224 páginas en rústica con solapas tiene Murdoku: Vuelta al mundo en Temas de Hoy. Consta únicamente en tapa blanda, sin Kindle, audiolibro ni tapa dura registrados. Manuel Garand firma este tercer volumen en castellano, fechado el 2027-02-24. Su ISBN 9791388279720 lo distingue de Murdoku 2 (edición especial SORTEO) y de Murdoku (edición especial SORTEO).",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "edicion",
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Murdoku: Viaje al pasado: 80 acertijos de lógica y asesinatos (Voces de hoy), de Manuel Garand, este volumen mantiene la combinación de asesinatos, lógica y sudokus, pero cambia el escenario por la vuelta al mundo. Frente a Estuche Murdoku: vol. 1+ vol. 2: Incluye: Murdoku + Murdoku: Viaje al pasado (Voces de hoy), de Manuel Garand, aquí se ofrece un solo volumen, el tercero, en lugar de los dos primeros reunidos.",
+      "texto": "Murdoku: Viaje al pasado: 80 acertijos de lógica y asesinatos (Voces de hoy) ordena los casos hacia el pasado. Murdoku: Vuelta al mundo cambia el eje a un recorrido alrededor del planeta en el tercer volumen.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388279362",
         "isbn-9791388279119"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e8f6d8ab9e4e748",
+  "fuente_hash": "b9e27c371a0e517e",
   "origen": "meta-web"
 }

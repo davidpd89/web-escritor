@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de romance contemporáneo que se fijan en el juego amoroso que anuncia el subtítulo de Match Point: El amor es un juego que nadie quiere perder (Matchstories Romántica Contemporánea). Con 432 páginas, no encaja igual si se busca una lectura corta o una novela alejada del romance.",
+      "texto": "Katherine Reilly une amor y juego en Match Point: El amor es un juego que nadie quiere perder (Matchstories Romántica Contemporánea). El match point del título marca el terreno deportivo de la relación.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Ediciones Martínez Roca. Sus 432 páginas lo hacen más propio de lectura en casa o de llevar en una bolsa amplia que de bolsillo pequeño, y sirve también como ejemplar para prestar o regalar en papel.",
+      "texto": "Ediciones Martínez Roca publica Match Point: El amor es un juego que nadie quiere perder (Matchstories Romántica Contemporánea) en tapa blanda, con 432 páginas. También existe en Kindle.",
       "evidencias": [
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dime que me quede (Romántica Contemporánea), de Donna Kenci, comparte la romántica contemporánea sin el marco deportivo. Match Point: El amor es un juego que nadie quiere perder (Matchstories Romántica Contemporánea) convierte el amor en un juego con punto decisivo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408318262"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c65e6d5b6f287aae",
+  "fuente_hash": "e557852f63a58d6a",
   "origen": "meta-web"
 }

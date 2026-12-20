@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busque una novela histórica extensa en castellano de Aurelio González encaja con La hija de los dioses (Novela histórica), con 496 páginas en tapa blanda. No encaja con quien quiera un texto breve o fuera de historia y novela histórica, que son las etiquetas que le da la editorial.",
+      "texto": "La hija de los dioses (Novela histórica), de Aurelio González, se presenta como una narración histórica cuyo título introduce una figura vinculada a los dioses. Sus 496 páginas plantean una lectura extensa dentro de la ficción histórica, para lectores interesados en relatos que combinan referencias al pasado con elementos de carácter religioso o mitológico.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La hija de los dioses (Novela histórica) de Aurelio González ofrece sus 496 páginas en un volumen de Grijalbo pensado para lectura prolongada y para tener a mano. En Kindle, ese mismo texto de 496 páginas se lleva entero en el móvil y permite ajustar letra y buscar.",
+      "texto": "Grijalbo publica La hija de los dioses (Novela histórica) en tapa blanda y Kindle. El volumen impreso de Aurelio González tiene 496 páginas en castellano, mientras que Kindle ofrece la alternativa digital de esta novela histórica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cid Rodrigo De Vivar (el Cid Campeador): Novela Histórica Original..., de Manuel Fernández Y González, comparte con La hija de los dioses (Novela histórica) el tratamiento narrativo de un pasado histórico. La primera identifica expresamente a Rodrigo de Vivar como figura central, mientras que Aurelio González presenta una protagonista definida por su relación con los dioses, en una novela de 496 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9781021295750"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f943376a8eac3e01",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

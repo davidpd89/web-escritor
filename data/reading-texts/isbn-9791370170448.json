@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de romance y novela histórica que buscan un volumen extenso de Bronwyn Scott. Reúne Un acompañante de lujo y Un hombre fuera de su alcance en 640 páginas. No encaja con quien prefiera una historia breve o contemporánea sin componente histórico.",
+      "texto": "Bronwyn Scott reúne Un acompañante de lujo y Un hombre fuera de su alcance en Ómnibus Harlequin Internacional. Las 640 páginas y la doble cabecera del título indican un volumen doble de romance.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en la edición de Harlequin Ibérica. Sus 640 páginas hacen que sea un tomo grueso para leer en casa o llevar en bolsa grande. Es el único formato entre los disponibles para este título.",
+      "texto": "Un acompañante de lujo - Un hombre fuera de su alcance: 91 (Ómnibus Harlequin Internacional), de Bronwyn Scott, sale en tapa blanda con Harlequin Ibérica. Son 640 páginas en castellano para las dos cabeceras que reúne el ómnibus. Kindle y audiolibro quedan fuera de los formatos disponibles de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tormenta en la villa de las telas (La villa de las telas 5) (Éxitos), de Anne Jacobs, se identifica como entrega 5 de La villa de las telas. Amor en la tormenta (Colección Titania NOVELA), de Paz Fanlo, comparte el romance en el título, pero no la estructura de ómnibus con dos cabeceras de Bronwyn Scott.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788401027512",
+        "isbn-9791388058882"
       ]
     }
   ],

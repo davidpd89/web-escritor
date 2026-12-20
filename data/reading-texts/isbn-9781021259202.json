@@ -4,37 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue Historia y Política y actualidad a través de textos breves y polémicas documentales. No encaja con quien busca una síntesis actual o un relato extenso, porque son 32 páginas centradas en la contestación de Lorenzo Montúfar a Don Antonio José de Irisarri publicada en Londres.",
+      "texto": "Treinta y dos páginas de réplica publicada en Londres en 1863 definen Contestación De Don Lorenzo Montúfar Á Don Antonio José De Irisarri: Publicada En Londres El Año De 1863, firmada por Lorenzo Montúfar y Antonio José de Irisarri. Resulta útil para quienes consultan piezas breves de debate político e histórico decimonónico.",
       "evidencias": [
-        "categorias",
         "numero_paginas",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda una polémica concreta publicada en Londres el año de 1863, con la contestación de Lorenzo Montúfar a Don Antonio José de Irisarri. El enfoque es documental: reproduce el texto de la época dentro de la edición de Legare Street Press.",
+      "texto": "El cruce de posturas entre Lorenzo Montúfar y Antonio José de Irisarri sostiene este impreso fechado en 1863. La edición de Legare Street Press lo sitúa entre la historia, la política y la memoria documental.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, con 32 páginas en castellano editadas por Legare Street Press. Esa extensión breve se maneja bien para consulta rápida y para llevarlo marcado sin peso.",
+      "texto": "El folleto de 32 páginas de Lorenzo Montúfar y Antonio José de Irisarri figura únicamente en tapa blanda dentro del catálogo (ISBN 9781021259202). Legare Street Press lo publicó en castellano el 2023-07-18 como Tapa blanda · Legare Street Press, sin edición digital ni versión en audio. La elección se reduce a aceptar o descartar esa tirada breve en papel.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "autores",
+        "formatos_disponibles",
+        "isbn13",
+        "editorial",
         "idioma",
-        "editorial"
+        "fecha_publicacion",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Continuación Y Conclusión De La Respuesta De Don José María Calatrava Á Un Libelo Publicado Contra Él... se aproxima por el formato de contestación pública a un escrito previo, mientras que el texto de Lorenzo Montúfar y Antonio José de Irisarri se circunscribe a la polémica de 1863. En contraste con Memorias Para Servir A La Historia Del Jacobinismo, Volumes 2-3, de mayor amplitud memorialística, aquí predomina la réplica puntual.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021294791",
+        "isbn-9781021301819"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cbb9d8b6cd1d4f26",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

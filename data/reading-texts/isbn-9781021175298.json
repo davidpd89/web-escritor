@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en los fundamentos del razonamiento y del conocimiento científico. Su materia se centra en cuestiones filosóficas y metodológicas, frente a los libros de experimentación práctica o de desarrollo personal.",
+      "texto": "Quienes estudian los fundamentos del razonamiento y la prueba hallan en Sistema De La Lógica Demostrativa E Inductiva: O Sea, Esposición Comparada De Los Principios De Evidencia Y Los Métodos De Investigación Científica... una exposición sistemática de John Stuart Mill. El texto examina cómo se sostienen las inferencias y los procedimientos de indagación científica. Encaja con lectores dispuestos a seguir argumentaciones filosóficas densas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "John Stuart Mill estudia los fundamentos del razonamiento demostrativo e inductivo. Su enfoque filosófico compara los métodos de investigación científica y examina los principios que sustentan la obtención del conocimiento.",
+      "texto": "Los principios de evidencia y los métodos de investigación científica centran la comparación entre lógica demostrativa e inductiva. John Stuart Mill plantea el contraste como arquitectura del tratado. El recorrido prioriza el rigor metodológico frente a la anécdota.",
       "evidencias": [
         "titulo",
         "autores",
@@ -21,16 +22,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa blanda reúne 382 páginas dedicadas al estudio de la lógica. El soporte impreso permite marcar argumentos, incorporar anotaciones y regresar a pasajes concretos durante el análisis de los conceptos.",
+      "texto": "Con 382 páginas en tapa blanda, el catálogo registra un único formato para esta edición de Legare Street Press fechada el 2023-07-18. No constan opciones en tapa dura ni ediciones electrónicas asociadas al ISBN 9781021175298. La consulta se resuelve en ese volumen en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formato_edicion",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte De Pensar Ò Logica Admirable ..., de Antoine Arnauld: Arte De Pensar Ò Logica Admirable ..., de Antoine Arnauld. coincide en el examen formal del razonamiento, pero responde a una tradición previa a la sistematización inductiva de John Stuart Mill. Del Espíritu De Las Leyes, Volume 1...», de Charles Louis de Secondat Montesquieu: Del Espíritu De Las Leyes, Volume 1... amplia el horizonte hacia el análisis institucional y jurídico.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021293459",
+        "isbn-9781021220639"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0da1fbea7db93bcd",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio y thriller en narrativa contemporánea, con 192 páginas de Juan Vilá. No encaja con quien quiere una novela extensa ni con quien evita tramas con tensión sostenida.",
+      "texto": "Juan Vilá construye Fango y anhelo (Episodios nacionales) como ficción breve de tensión contenida vinculada a la etiqueta de episodios nacionales. Publicada el 2026-10-07 por Lengua de Trapo, conecta con quienes buscan intriga de corte literario. Su extensión moderada favorece una lectura seguida.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "titulo",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 192 páginas se leen de una sentada y la edición de Lengua de Trapo resulta ligera para llevar. Al estar solo en este formato, no hay alternativa en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "Fango y anhelo (Episodios nacionales) está disponible exclusivamente en tapa blanda en este catálogo, con 192 páginas en castellano. Lengua de Trapo fija su publicación el 2026-10-07 sin ofrecer alternativa en formato electrónico o audiolibro. Quien busque lectura digital o encuadernación rígida no encontrará otra opción listada.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 4 mentiras, el título de Juan Vilá incorpora el marco de episodios nacionales en su propia denominación. Con A oscuras (Andanzas) comparte la atmósfera sombría, pero mantiene un desarrollo más acotado.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419074409",
+        "isbn-9788411077651"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eaf3e03e3f72d851",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

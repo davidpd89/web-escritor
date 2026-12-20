@@ -4,24 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a G. K. Chesterton hablando de la época victoriana en la literatura, en 224 páginas. No encaja con quien busque ficción del autor ni una historia literaria general sin ese marco victoriano.",
+      "texto": "G. K. Chesterton examina La Época Victoriana en la literatura en un ensayo de Barlin Libros. Son 224 páginas sobre literatura y época victoriana.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa blanda, una edición en papel de 224 páginas manejable para leer y anotar. Al no constar Kindle, quien prefiera leer en el móvil tendrá que asumir el ejemplar físico.",
+      "texto": "Barlin Libros edita La Época Victoriana en la literatura en tapa blanda, con 224 páginas. No consta Kindle para G. K. Chesterton en los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es El candor del padre Brown (El libro de bolsillo - Literatura), también de G. K. Chesterton. Se parecen en la autoría y se diferencian en el planteamiento: este título trata la época victoriana en la literatura y el otro lleva el nombre del padre Brown en el título.",
+      "texto": "El candor del padre Brown (El libro de bolsillo - Literatura), de G. K. Chesterton, comparte autor con La Época Victoriana en la literatura. La diferencia está en el objeto: el padre Brown frente a la época victoriana en la literatura.",
       "evidencias": [
         "titulo",
         "autores",
@@ -34,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8edcd027ed511be9",
+  "fuente_hash": "8889d82dda481b8a",
   "origen": "meta-web"
 }

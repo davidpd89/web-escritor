@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Irreductibilidad encaja con lectores que buscan poesía en castellano y prefieren alternar la lectura con pausas. Sus 122 páginas permiten distribuirla en sesiones breves, frente a quienes buscan una narración extensa con personajes y una trama argumental.",
+      "texto": "Irreductibilidad, de Iván Delin Fierno, es una obra poética cuyo título remite a aquello que no puede reducirse a otra cosa. Esta elección conceptual la sitúa entre las propuestas de poesía que pueden interesar a lectores atraídos por las ideas abstractas y su expresión literaria.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 122 páginas de poesía en un volumen manejable. El formato físico facilita marcar versos, realizar anotaciones y regresar a pasajes concretos durante la relectura.",
+      "texto": "Talón de Aquiles publica Irreductibilidad en tapa blanda, con una extensión de 122 páginas. El libro de Iván Delin Fierno está editado en castellano, lleva el ISBN 9791388458613 y tiene fecha de publicación editorial 2026-07-13.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi soledad, de Machín Huguet, permite comparar dos propuestas poéticas cuyos títulos apuntan a conceptos personales. Mientras Mi soledad nombra directamente una experiencia de aislamiento, Irreductibilidad, de Iván Delin Fierno, plantea una noción más abstracta relacionada con aquello que se resiste a ser reducido.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388486531"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ddf59f202a3a7061",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

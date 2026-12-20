@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Greta García presenta Muere, papá: 1 en 120 páginas, dentro de cómic y novela gráfica y juvenil según la clasificación editorial. Quien busque una novela solo de texto o un ensayo de arte encontrará otro formato.",
+      "texto": "Greta García firma Muere, papá: 1, un cómic juvenil con humor y arte y diseño. El título lo identifica como el n.º 1, dato útil si se busca empezar por el primer volumen.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "120 páginas en tapa dura protegen bien un volumen gráfico pensado para hojear y releer. Para llevarlo en mochila pesa más que un cuaderno fino, aunque aguanta mejor préstamos y uso repetido.",
+      "texto": "Muere, papá: 1 se vende en la edición de Editorial Tránsito en tapa dura y en castellano. Son 120 páginas para el n.º 1 de Greta García, un tomo corto dentro del cómic juvenil con Humor. La fecha editorial es 2026-03-04, dato útil para distinguir esta edición de entregas posteriores.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
+        "autores",
+        "categorias",
+        "fecha_publicacion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Viñetas 10: Robots RAM & ROM, de Salmarina, también se apoya en personajes dibujados, dos robotitos con emociones humanas. Muere, papá: 1 se diferencia por presentarse como n.º 1 y por el humor que marca su clasificación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410929845"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7598d5b1cf0bbd75",
+  "fuente_hash": "8be34b04ddaa8c86",
   "origen": "meta-web"
 }

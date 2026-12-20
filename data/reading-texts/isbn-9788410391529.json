@@ -4,24 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance histórico de Julia Quinn que aceptan una novela de 320 páginas. No encaja con quien prefiera ambientes actuales o relatos cortos independientes.",
+      "texto": "Por culpa de Miss Bridgerton pertenece a la narrativa romántica de ambientación histórica de Julia Quinn. La referencia a Miss Bridgerton vincula el título con el universo familiar presente en otras novelas de la autora, aunque el título no establece una posición numerada dentro de la serie.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor las 320 páginas si se va a regalar o releer. El Kindle facilita llevarlo en el móvil, mientras que el audiolibro permite escucharlo sin leer en pantalla.",
+      "texto": "Por culpa de Miss Bridgerton cuenta con tapa dura, Kindle y audiolibro. La edición impresa de Titania tiene 320 páginas, está escrita en castellano y lleva el ISBN 9788410391529. Kindle ofrece el texto en formato digital y el audiolibro permite acceder a la narración mediante audio.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La otra Miss Bridgerton es la comparación más directa por su referencia a Miss Bridgerton y por compartir autora con Por culpa de Miss Bridgerton. Ambas figuran entre las novelas de Julia Quinn, pero son títulos distintos; Por culpa de Miss Bridgerton cuenta con una edición de Titania de 320 páginas y se clasifica como romance histórico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "editorial",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410391697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eb7ac8116d3dd0c5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

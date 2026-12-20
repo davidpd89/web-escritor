@@ -4,31 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que ya conocen a Jack Skellington y disfrutan de las historias de Halloween en formato manga. No encaja con quien busque una novela extensa ni con quien no quiera encontrarse con sustos y ambientes oscuros propios de la Ciudad de Halloween.",
+      "texto": "Jack Skellington y Sally protagonizan esta aventura manga en la Ciudad de Halloween. Kiyoshi Arai y Kei Ishiyama firman el volumen para lectores de ese mundo festivo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Pesadilla antes de Navidad: Mirror Moon (manga) propone una aventura en cómic de 128 páginas situada en la Ciudad de Halloween. El arranque es un extraño sueño de Jack Skellington, que nombra a Sally planificadora oficial de Halloween para concentrarse en su nuevo invento.",
+      "texto": "Un sueño de Jack Skellington sobre llevar el terror a los demás mundos festivos pone en marcha la historia. Sally queda como planificadora oficial de Halloween mientras él crea un nuevo invento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en rústica con solapas, un formato que facilita seguir las viñetas y conservar el ejemplar. Sus 128 páginas lo hacen manejable para leerlo en una sentada o llevarlo en la mochila.",
+      "texto": "128 páginas en rústica con solapas de Planeta Cómic forman la única opción citada, tapa blanda. No constan Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "edicion",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "As Old as Time nº 01: 1 (Disney Manga) comparte la etiqueta Disney Manga en el título. Pesadilla antes de Navidad: Mirror Moon (manga) se centra en Jack Skellington, Sally y la Ciudad de Halloween.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387920753"
       ]
     }
   ],

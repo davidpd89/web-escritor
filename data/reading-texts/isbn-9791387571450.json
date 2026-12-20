@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poemas de lance (Poesía), de Pablo Montoliu Rico, encaja con quien busca poesía en un volumen breve de 72 páginas. Quien espera una novela juvenil con trama continuada encontrará aquí poemas, no una historia narrada por capítulos.",
+      "texto": "Pablo Montoliu Rico reúne Poemas de lance (Poesía) en 72 páginas, clasificado también en novela juvenil y poesía por Loto Azul. La extensión breve y el plural poemas marcan una lectura por piezas, distinta de seguir una trama novelesca.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 72 páginas en tapa blanda se leen de una sentada y se transportan sin peso apenas. Al no figurar otro formato entre los disponibles, el papel es la vía para subrayar y volver a poemas sueltos.",
+      "texto": "72 páginas en tapa blanda forman Poemas de lance (Poesía), de Pablo Montoliu Rico, en Loto Azul. Publicado el 13 de marzo de 2026 en castellano, no tiene Kindle ni tapa dura entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Como la vida: 110 (Los Versos de Cordelia), de Alicia Mariño Espuelas, se compara como poemario breve con Poemas de lance (Poesía). Cambian colección y autoría, de Los Versos de Cordelia a Editorial Loto Azul.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387599430"
       ]
     }
   ],

@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de cómic y humor que quieren seguir la saga de los boniato. No encaja con quien busque solo texto o un álbum infantil muy breve.",
+      "texto": "Benito boniato: La saga de los boniato pertenece al cómic juvenil de humor. La obra de Fresno, Carlos y Luis utiliza el personaje de Benito boniato como referencia de una saga, con una edición de 232 páginas publicada por Fuera Borda.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Benito boniato: La saga de los boniato viene en tapa dura de Fuera Borda, útil para proteger 232 páginas de cómic que se releen y se prestan. La cubierta rígida aguanta mejor mochila y estantería que una blanda del mismo grosor. Como regalo juvenil, se conserva mejor si pasa por varias manos.",
+      "texto": "Las 232 páginas de Benito boniato: La saga de los boniato están encuadernadas en tapa dura. Fuera Borda publica esta edición en castellano, con ISBN 9791387689087 y fecha editorial 2025-06-19.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Benito boniato: Estudia Bachillerato es la comparación más directa con Benito boniato: La saga de los boniato, porque ambos títulos comparten el personaje Benito boniato. El primero identifica el Bachillerato como asunto, mientras que el segundo se presenta como una saga de humor en formato de cómic, firmada por Fresno, Carlos y Luis.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388074158"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "64e8d6b13d695ab4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

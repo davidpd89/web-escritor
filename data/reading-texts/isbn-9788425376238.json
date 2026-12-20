@@ -4,24 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan novelas de intriga donde confluyen el terror y la fantasía. Se aleja de las preferencias de quienes buscan historias realistas o aventuras sin componentes inquietantes.",
+      "texto": "La noche de las marfantas (Novela de intriga) plantea un cruce entre terror, fantasía y aventuras firmado por Joan Roca Navarro. Su extensión de 224 páginas, publicada por Grijalbo el 2026-10-08, concentra la intriga en una lectura contenida.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 224 páginas, una extensión manejable para llevar el libro durante los desplazamientos cotidianos. Su encuadernación favorece una lectura cómoda fuera de casa.",
+      "texto": "Grijalbo edita La noche de las marfantas (Novela de intriga) en tapa blanda con 224 páginas y ISBN 9788425376238. Es la única opción de los formatos disponibles en esta ficha, sin alternativa digital ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "formato_edicion",
+        "numero_paginas",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El instituto de los muertos, de Rubén Benítez Bravo, el título de Joan Roca Navarro comparte el terreno de la intriga y el terror, aunque sin el marco institucional que sugiere ese afín. Con Entre dos fuegos: Un relato épico de terror medieval (Oz Editorial), de Christopher Buehlman, el contraste recae en la escala histórica medieval frente a las 224 páginas de Grijalbo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409937332",
+        "isbn-9788418431197"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "346281b46d1ab4fa",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

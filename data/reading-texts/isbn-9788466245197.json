@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busque historia y religión y espiritualidad recorriendo a los Papas desde San Pedro hasta León XIV, de Luis Tomás Melgar Gil. Sus 456 páginas no encajan con quien quiera una síntesis breve.",
+      "texto": "Desde San Pedro hasta León XIV es el recorrido que anuncia Historia de los Papas, de Luis Tomás Melgar Gil. Son 456 páginas para cubrir ese arco completo, dato central para decidir frente a una historia parcial. Libsa lo publicó el 2025-05-19.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Libsa, que contiene sus 456 páginas en un tomo para consultar en papel y volver a capítulos concretos. Al ser un volumen grueso, resulta más cómodo para mesa o estantería que para llevar a diario. No hay Kindle ni audiolibro entre los formatos disponibles para móvil o escucha.",
+      "texto": "456 páginas en tapa blanda componen Historia de los Papas en la edición de Libsa. Está en castellano, fechada el 2025-05-19, y el título lo identifica con el n.º 29. De Luis Tomás Melgar Gil, la opción recogida es ese volumen impreso.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Concisa historia de la Iglesia (CIENCIA Y FE), de Pedro Xavier Solís Cuadra, comparte el terreno histórico religioso con Historia de los Papas. Luis Tomás Melgar Gil se centra en los Papas desde San Pedro hasta León XIV, no en la Iglesia en conjunto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788470577130"
       ]
     }
   ],

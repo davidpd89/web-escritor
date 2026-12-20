@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No soy Verónica Forqué encaja con lectores interesados en las biografías, las memorias y el mundo artístico. Su orientación biográfica lo distingue de las novelas de ficción y de los manuales dedicados a la práctica artística.",
+      "texto": "Verónica Forqué es el nombre que María Iborra Forqué y Antonio Álamo colocan en negativo en el título. Esa negación marca una lectura biográfica construida contra una identificación previa.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 336 páginas y permite conservar la obra en papel. El formato Kindle resulta más manejable para leer fuera de casa, ajustar la letra o alternar la lectura con otros libros digitales.",
+      "texto": "Vergara reúne 336 páginas en tapa blanda. La versión Kindle también consta entre los formatos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al lado de Efecto Cher: Un relato mitómano de la diosa del pop: 3 (Perseidas), de Daniel María, ambos títulos giran sobre una figura nombrada. Aquí la fórmula es No soy Verónica Forqué; allí, un efecto y un relato mitómano.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399004670"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f12aa887c3db0c58",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

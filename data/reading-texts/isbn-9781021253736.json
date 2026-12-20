@@ -1,32 +1,42 @@
 {
   "id": "isbn-9781021253736",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lecciones De Comercio, Ó Bien De Economía Civil..., de Antonio Genovesi, encaja con quien estudia el comercio y la economía civil desde una perspectiva clásica. Sus 308 páginas se organizan en lecciones. No encaja con quien busque economía aplicada actual o gestión empresarial.",
+      "texto": "Comercio y economía civil son las materias de las lecciones de Antonio Genovesi. El planteamiento en lecciones y sus 308 páginas responden a quien busca una exposición ordenada de ambos asuntos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lecciones De Comercio, Ó Bien De Economía Civil..., de Antonio Genovesi, se ofrece en esta edición de Legare Street Press solo en tapa blanda y en castellano. Con 308 páginas repartidas en lecciones, el volumen se abre por la lección que toque y admite subrayar y anotar en los márgenes. La tapa blanda lo deja como libro de estudio para llevar a clase o a la biblioteca, sin necesidad de buscar otra presentación.",
+      "texto": "Antonio Genovesi se lee aquí en 308 páginas en tapa blanda, en la edición en castellano de Legare Street Press de 2023-07-18. Lecciones De Comercio, Ó Bien De Economía Civil... no tiene alternativa en Kindle ni audiolibro entre los formatos disponibles, de modo que todo el contenido queda en ese único impreso.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comercio Electrónico Empresario Tecnológico trata también el comercio, pero lo acota a lo electrónico y al empresario tecnológico. Lecciones De Comercio, Ó Bien De Economía Civil... abarca además la economía civil en forma de lecciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433016119"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00df284aa3a5f235",
+  "fuente_hash": "a83dc3811d8c2384",
   "origen": "meta-web"
 }

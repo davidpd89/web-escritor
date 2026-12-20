@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía contemporánea interesados en la representación del cuerpo, la feminidad y la ocupación. Su carácter antológico responde a una búsqueda literaria distinta de la de quienes prefieren una novela con una trama continua.",
+      "texto": "Esta antología reunida por Jaafar Al Aluni encaja con lectores de poesía contemporánea interesados en cruzar cuerpo, feminidad y ocupación. La selección reúne voces de poetas palestinas actuales en un volumen de Vaso Roto Ediciones.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 248 páginas de poesía en un volumen que puede transportarse y leerse por sesiones. La cubierta flexible facilita su uso como ejemplar de lectura habitual.",
+      "texto": "Solo en tapa blanda figura esta edición de Vaso Roto Ediciones, con 248 páginas en castellano. Su fecha de publicación registrada es 2026-12-07.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Antología de la poesía taiwanesa contemporánea (Ediciones Especiales) comparte el formato de recopilación poética actual, mientras que Cuerpo, feminidad y ocupación: Antología de poetas palestinas contemporáneas (POESIA) delimita su selección a poetas palestinas contemporáneas. Frente a Romancero de mujeres poetas de la guerra de España: (1936-1939): 5 (España en Armas - Serie Mayor), el volumen de Jaafar Al Aluni no se ancla en el conflicto bélico español de 1936-1939.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419877789",
+        "isbn-9791387745615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "782375d1bd14df87",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

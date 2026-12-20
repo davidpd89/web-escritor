@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en castellano firmada por Paula Díaz Altozano y quiere una lectura breve y concentrada; no encaja con quien espera novela o relato largo. Botánica celeste: 177 (Ærea) tiene 68 páginas y la editorial la incluye en Poesía, por lo que pide tiempo para versos y no para trama.",
+      "texto": "Botánica celeste: 177 (Ærea), de Paula Díaz Altozano, une en su título un vocabulario vegetal y otro celeste. El número 177 y la referencia Ærea lo sitúan dentro de una serie numerada de poesía.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible únicamente en Tapa blanda, con 68 páginas que se prestan al subrayado y a la anotación al margen. La edición de RIL Editores en tapa blanda resulta manejable para llevar y también válida como regalo en papel.",
+      "texto": "Botánica celeste: 177 (Ærea), de Paula Díaz Altozano, reúne 68 páginas en tapa blanda publicadas por RIL Editores. El ISBN 9791388353185 y la fecha 2026-09-21 identifican esta edición en castellano. Es la única presentación disponible, sin tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "isbn13",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arché: 175 (Ærea), de Javier Gato, comparte la referencia Ærea y una numeración próxima, 175 frente a 177. Botánica celeste: 177 (Ærea) se distingue por Paula Díaz Altozano y por un título de dos palabras frente al término único Arché: 175 (Ærea).",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388353154"
       ]
     }
   ],

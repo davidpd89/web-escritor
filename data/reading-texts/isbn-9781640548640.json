@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Spanish - Eureka Math Grade 1 Learn Workbook #1 (Module 1), de Great Minds, encaja con escolares de Grade 1 que empiezan matemáticas en castellano con el módulo 1. Quien busque una novela o un cuento no encontrará aquí ese tipo de lectura.",
+      "texto": "Module 1 abre la secuencia Learn de Grade 1 para quien se incorpora a Eureka Math en castellano desde el principio, antes de cualquier tramo posterior. Great Minds lo numera #1 y lo incluye en Infantil y juvenil. La materia editorial es la ciencia, frente a un álbum o un cuaderno de lectura de ese curso.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "idioma",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es en tapa blanda de Great Minds, en castellano, para el módulo 1 de Grade 1 en sus 278 páginas. Al concentrar un solo módulo, el cuaderno sirve para las primeras semanas del curso y se puede usar cada día en clase y en casa. La tapa blanda deja escribir en cada página y pasar de hoja sin que el volumen resulte rígido para manos pequeñas.",
+      "texto": "278 páginas en rústica forman esa apertura de Grade 1, la de Module 1, con fecha editorial del 15 de marzo de 2021. Great Minds la publica en castellano con ISBN 9781640548640, dentro de Infantil y juvenil. La presentación registrada es Tapa blanda · Great Minds.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "editorial",
+        "isbn13",
+        "categorias",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Spanish - Eureka Math Grade 1 Learn Workbook #4 (Module 6) cierra el recorrido citado de Grade 1 en Module 6. Spanish - Eureka Math Grade 1 Learn Workbook #1 (Module 1) empieza antes, en Module 1.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781640548671"
       ]
     }
   ],

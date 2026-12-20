@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a quienes buscan reflexionar sobre el racismo en México desde el ensayo y el pensamiento sociopolítico. Su temática concreta encaja menos con lectores que prefieren una historia general del país o una narración de ficción.",
+      "texto": "El racismo en México es el tema central de México racista / Racist Mexico, de Federico Navarrete. La obra se sitúa entre el ensayo, la historia y la política, con un título bilingüe que identifica directamente el país y el problema social tratado.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 194 páginas y permite abordar el ensayo en sesiones de lectura relativamente breves. El ejemplar físico facilita el subrayado de argumentos y la recuperación de fragmentos para su posterior reflexión o debate.",
+      "texto": "PRH Grupo Editorial publica México racista / Racist Mexico en tapa blanda, con 194 páginas en castellano. Esta edición de Federico Navarrete lleva el ISBN 9798890987570 y está fechada el 2026-07-07.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Oaxaca sitiada / Oaxaca Under Siege, de Diego Enrique Osorno, comparte con México racista / Racist Mexico el interés por cuestiones sociales y políticas vinculadas a México. La diferencia está en el alcance anunciado: Diego Enrique Osorno centra su título en Oaxaca y una situación de asedio, mientras que Federico Navarrete aborda el racismo referido al conjunto de México.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786073881203"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7148acdae2782b0e",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

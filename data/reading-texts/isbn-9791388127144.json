@@ -1,28 +1,44 @@
 {
   "id": "isbn-9791388127144",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el flamenco y en el trabajo de Israel Galván, Rocío Molina y Andrés Marín. No encaja con quien busque una novela o un manual para aprender a bailar. Sus 216 páginas permiten una lectura centrada en tres trayectorias artísticas concretas.",
+      "texto": "El cuerpo sonoro: Israel Galván, Rocío Molina, Andrés Marín (Flamenco y cultura popular) se centra en el cuerpo y su relación con el sonido dentro del flamenco. Corinne Frayssinet Savy articula el asunto alrededor de Israel Galván, Rocío Molina y Andrés Marín, tres nombres que delimitan el objeto de estudio de esta publicación sobre artes escénicas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato adecuado para leerlo con calma y volver a los pasajes dedicados a cada artista. Sus 216 páginas lo hacen manejable para consultarlo y releerlo por capítulos. No hay edición en Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Athenaica Ediciones publica El cuerpo sonoro: Israel Galván, Rocío Molina, Andrés Marín (Flamenco y cultura popular) en tapa blanda. El volumen de Corinne Frayssinet Savy reúne 216 páginas en castellano y tiene fecha de publicación del 24 de junio de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pregones y flamenco: El cante en los vendedores ambulantes andaluces: 17 (Flamenco y cultura popular), de Rafael Cáceres Feria y Alberto del Campo Tejedor, comparte con El cuerpo sonoro el estudio del flamenco desde sus manifestaciones culturales. La diferencia está en el objeto: el primero relaciona el cante con los vendedores ambulantes andaluces, mientras que Corinne Frayssinet Savy centra su trabajo en el cuerpo sonoro de Israel Galván, Rocío Molina y Andrés Marín.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418239021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "756d6d27f107b20f",
-  "origen": "meta-web"
+  "fuente_hash": "f1eb95517ea1be48",
+  "origen": "copilot-web"
 }

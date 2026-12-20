@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en biografías y memorias y desarrollo personal que prefieren una lectura breve, porque Un viaje al reencuentro, de Pilar Riveros, tiene 70 páginas. Esa extensión se termina en pocos ratos y no exige seguir una historia larga. Quien busque un relato extenso o mucho detalle seguido lo encontrará corto.",
+      "texto": "Pilar Riveros firma Un viaje al reencuentro en 70 páginas, una extensión breve para quien busca un texto corto sobre el reencuentro. Grupo Editorial Círculo Rojo lo publica en castellano.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es ligera para las 70 páginas de Pilar Riveros y fácil de prestar o llevar en una bolsa pequeña. En Kindle, ese mismo texto breve se lee en el móvil sin llevar el ejemplar, útil para ratos sueltos. La elección depende de si se quiere conservar y prestar el papel o leerlo en pantalla.",
+      "texto": "70 páginas componen Un viaje al reencuentro en tapa blanda de Grupo Editorial Círculo Rojo SL. También consta en Kindle, sin audiolibro entre los formatos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El reencuentro será maravilloso: Claves para vivir más allá del duelo comparte la palabra reencuentro en el título con Un viaje al reencuentro. Aquel añade claves para vivir más allá del duelo, un enfoque que no figura en el título de Pilar Riveros.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418045257"
       ]
     }
   ],

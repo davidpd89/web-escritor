@@ -4,35 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Menú del día (Mesa y mantel) se dirige a lectores adultos interesados en la cocina popular española y en el origen cultural de las comidas de diario. Su enfoque combina recetas y contexto gastronómico, por lo que se aleja de los libros dedicados exclusivamente a técnicas culinarias o platos de celebración.",
+      "texto": "Lakshmi Aguirre examina el menú del día como sistema cultural ligado a jornada laboral, economía doméstica y gusto. Adultos que buscan arroz a la cubana, croquetas, pollo al ajillo o flan encuentran recetas populares.",
       "evidencias": [
-        "titulo",
-        "edad_recomendada",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Reúne recetas de platos habituales del menú del día, entre ellos croquetas, arroz a la cubana, pollo al ajillo y flan. A lo largo de 224 páginas, Lakshmi Aguirre también examina cómo esta fórmula de restauración se relaciona con los horarios laborales, el gasto doméstico y las costumbres alimentarias.",
+      "texto": "Primeros, segundos y postres articulan el recorrido por almuerzos en tres pasos. Recetas como arroz a la cubana, croquetas, pollo al ajillo y flan conviven con el análisis de la fórmula de restauración.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite consultar las 224 páginas de Menú del día (Mesa y mantel) en papel y conservar el recetario junto a otros libros de cocina. Kindle ofrece una alternativa digital para llevar las recetas en el móvil o consultarlas sin transportar el volumen físico.",
+      "texto": "Debate edita Menú del día (Mesa y mantel) en tapa dura de 224 páginas y en Kindle. Audiolibro no figura entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "titulo",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Confitería cantábrica (Mesa y mantel) comparte colección y mirada a tradición gastronómica española, centrada en repostería del norte. España a mi manera: Comer, beber y cocinar (Grandes chefs) recopila recetas tradicionales versionadas por José Andrés, sin el menú en tres pasos de Lakshmi Aguirre.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408329473",
+        "isbn-9791388092039"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9e612ce8987cc524",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

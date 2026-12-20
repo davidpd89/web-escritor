@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busque novela histórica y narrativa contemporánea en una extensión contenida, con La aldea escondida: 49 (Narrativa), de Susanna Harutyunyán. Tiene 208 páginas en la edición de Armaenia Editorial de 2025-05-14, también vinculada a historia. No es para quien evite el marco histórico o quiera una novela muy extensa.",
+      "texto": "Susanna Harutyunyán firma La aldea escondida, novela histórica donde el título lo identifica como el n.º 49 de Narrativa. Quien busca una aldea como escenario anunciado tiene ese punto de partida.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa blanda, manejable para sus 208 páginas en lectura en papel. No hay Kindle ni audiolibro entre los formatos disponibles para pantalla o escucha.",
+      "texto": "208 páginas en tapa blanda componen La aldea escondida: 49 (Narrativa), de Susanna Harutyunyán, en Armaenia Editorial. La edición en castellano está fechada el 2025-05-14. Quien lo compra en el formato recogido se lleva ese tomo de Narrativa, sin opción digital indicada.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Laurus: 51 (Narrativa), de Evgene Vodolazkin, comparte la colección Narrativa con La aldea escondida: 49 (Narrativa). Difieren en autor y en el número que cada título muestra dentro de esa serie editorial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418994746"
       ]
     }
   ],

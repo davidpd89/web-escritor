@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apunta a lectores adultos que buscan un ensayo breve sobre El árbitro / The Referee, firmado por Augusto Cruz. No es la opción indicada para quienes prefieren ficción larga o guías ilustradas de reglas.",
+      "texto": "Augusto Cruz firma un volumen de 232 páginas adscrito a ensayo y tiempo libre en Penguin Random House Grupo Editorial. Conviene a quienes buscan reflexión breve en castellano publicada el 2026-12-08.",
       "evidencias": [
-        "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se presenta en tapa blanda, editado por Penguin Random House Grupo Editorial en castellano, con 232 páginas. Es un formato ligero para lectura cotidiana, sin edición en pantalla ni audiolibro.",
+      "texto": "Tapa blanda presenta 232 páginas en la edición de Penguin Random House Grupo Editorial con ISBN 9786073877817. Como alternativa electrónica figura Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "formato_edicion",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El gran teatro del fútbol: Héroes y villanos del deporte que explica nuestro mundo, de Alberto del Campo Tejedor dialoga con El árbitro / The Referee desde la mirada analítica sobre el deporte. A diferencia de Del boxeo (Contemporánea | Narrativa), de Joyce Carol Oates, el texto de Augusto Cruz figura en ensayo y tiempo libre.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466330237",
+        "isbn-9788413843858"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c5b80364f563f15",
+  "fuente_hash": "67b00879bd6b3fdb",
   "origen": "gemini-web"
 }

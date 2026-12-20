@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo que disfrutan de volúmenes extensos y quieren acompañar a Jesus Aller en una reflexión larga sobre libros. No encaja con quien busque una lectura breve o una novela, porque Los libros vivos suma 842 páginas en tapa blanda de KRK Ediciones.",
+      "texto": "Un ensayo de 842 páginas como Los libros vivos exige lectores dispuestos a sostener un recorrido largo de Jesus Aller. La propia ficha editorial lo sitúa entre el ensayo y la narrativa contemporánea, un cruce pensado para quienes toleran la digresión. No es una introducción breve para una primera toma de contacto.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, lo que para 842 páginas de Los libros vivos aligera el peso respecto a una tapa dura. Esa edición de KRK Ediciones se abre con facilidad para tomar notas al margen. El grosor obliga a usar marcapáginas, pero cabe en mochila.",
+      "texto": "KRK Ediciones edita Los libros vivos únicamente en tapa blanda con 842 páginas. Al no contar con alternativa digital en el catálogo, toda la lectura se resuelve en ese volumen en rústica. Su extensión convierte la encuadernación de KRK Ediciones en el factor determinante de manejo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "edicion"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de El don tenebroso: Un ensayo romántico: 52 (Otros títulos), de Lorenzo Luengo, el volumen de Jesus Aller alcanza las 842 páginas en KRK Ediciones. Con Fernando Pessoa: La reconstrucción: 78 (Periplos), de Manuel Moya, comparte la vocación literaria, aunque evita el retrato monográfico de un solo autor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419877765",
+        "isbn-9788419969200"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9d5b854345c5a245",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

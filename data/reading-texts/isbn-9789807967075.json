@@ -4,19 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de los relatos con fantasía y aventuras. Sus 90 páginas reúnen cuentos, así que no encaja con quien busque una novela con un único argumento.",
+      "texto": "Ariel Lier reúne en Rastros de la Ciudad: Y otros cuentos relatos breves con la ciudad en el título principal. Son 90 páginas en Sílfides Editorial, C.a., clasificadas en fantasía y relatos, para leer por cuentos sueltos.",
       "evidencias": [
+        "autores",
         "titulo",
         "numero_paginas",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 90 páginas se leen en pocas sesiones y permiten leer un cuento cada vez. Es la única opción disponible y conviene a quien prefiera un volumen breve y manejable.",
+      "texto": "90 páginas en tapa blanda suma Rastros de la Ciudad: Y otros cuentos, de Ariel Lier, en Sílfides Editorial, C.a. desde el 2022-10-31. Solo consta ese impreso en castellano, sin Kindle.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos...Realidad o Fantasía, de Rosa Fuentes, también anuncia cuentos entre realidad y fantasía. Rastros de la Ciudad: Y otros cuentos pone el acento en la ciudad y lo firma Ariel Lier.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9780359180509"
       ]
     }
   ],

@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La historia de la televisión en España (fuera de colección) encaja con lectores adultos interesados en cómo se ha desarrollado la televisión en España. Manuel Palacio lo desarrolla en 208 páginas en castellano, con un recorrido histórico y no como libro de anécdotas sueltas. Quien busque ficción o una guía de programas actuales queda fuera.",
+      "texto": "La televisión en España es el objeto declarado de La historia de la televisión en España (fuera de colección), de Manuel Palacio. Ese marco nacional y ese medio concreto delimitan la lectura desde el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda de Herder Editorial, con 208 páginas. Ese tamaño permite leerlo seguido o consultar por partes y marcar páginas para volver a un periodo concreto. No consta en Kindle ni en audiolibro entre los formatos disponibles.",
+      "texto": "Herder Editorial publica los 208 folios en tapa blanda. Figura fuera de colección y no suma otro formato en esta edición en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia del cine en España: El nacimiento de una industria cultural (1896-1931): 47 (Hispanoscope) comparte España y un medio audiovisual, pero se centra en el cine y en 1896-1931. Manuel Palacio cambia ese objeto por la televisión en España.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399033120"
       ]
     }
   ],

@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Buscando a Ítaca (Varios) encaja con lectores interesados en el ensayo y la reflexión filosófica que buscan una lectura extensa. Sus 488 páginas lo alejan de las preferencias de quienes buscan una introducción breve a la filosofía o una obra de ficción.",
+      "texto": "Buscando a Ítaca (Varios), de Miguel Ángel Escotet, se sitúa entre el ensayo y la filosofía. Su título utiliza Ítaca como referencia central de una búsqueda, un planteamiento que introduce una dimensión reflexiva. La obra se presenta como un ensayo de orientación filosófica.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación resistente para conservar un ensayo de 488 páginas y consultarlo posteriormente. La edición Kindle facilita la lectura durante desplazamientos sin cargar con el volumen físico y permite ajustar el tamaño de letra.",
+      "texto": "Editorial Planeta publica Buscando a Ítaca (Varios) en tapa dura, con 488 páginas, y también ofrece Kindle. La edición impresa en castellano lleva el ISBN 9788408322283. Ambas opciones corresponden al ensayo de Miguel Ángel Escotet.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mundos por venir: Fragmentos de un texto futuro: 16, de Miguel Ángel Baixauli, comparte con Buscando a Ítaca (Varios), de Miguel Ángel Escotet, una referencia titular a horizontes que trascienden el presente inmediato. La diferencia está en su formulación: Miguel Ángel Baixauli anuncia fragmentos relacionados con un texto futuro, mientras que Miguel Ángel Escotet utiliza la búsqueda de Ítaca como motivo central de su ensayo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412749663"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4a394e8f10aed674",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

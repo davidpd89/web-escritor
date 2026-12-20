@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un texto breve de filosofía sobre el origen del conocimiento moral. De Franz Brentano, con 72 páginas en tapa blanda (bunko). No encaja con quien busca manual práctico extenso o ficción.",
+      "texto": "El origen del conocimiento moral es la cuestión que plantea El origen Del Conocimiento Moral, de Franz Brentano. Su materia se sitúa entre la filosofía y el derecho, con el problema del fundamento del conocimiento moral como referencia principal.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda entre los formatos disponibles, en edición Tapa blanda (Bunko) de Ediciones Olejnik. Con 72 páginas y texto en castellano, es una edición corta de bolsillo que se lee de una sentada y se transporta sin peso. La publicación editorial es del 2026-09-26, útil para llevar a clase o para consulta rápida.",
+      "texto": "El origen Del Conocimiento Moral se publica en una edición de 72 páginas, en tapa blanda de tipo Bunko. Ediciones Olejnik firma esta edición en castellano, fechada el 26 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
+        "titulo",
         "numero_paginas",
+        "edicion",
+        "editorial",
         "idioma",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Filosofia Del Derecho, de Luigi Miraglia, y El origen Del Conocimiento Moral, de Franz Brentano, comparten un terreno de reflexión entre filosofía y derecho. La primera identifica el derecho como objeto filosófico, mientras que Brentano centra el título de su obra en el origen del conocimiento moral.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789564077758"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7079991932319eb1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Madrid, línea 6: 549, de Pilar Bravo de Lallana, es un libro de poesía de 72 páginas publicado por Valparaíso Ediciones, con Madrid y la línea 6 en el título. Quien espere una guía práctica de transporte encontrará lectura literaria breve; quien lea poemas sueltos y busque una referencia urbana en el título tiene un punto de entrada claro.",
+      "texto": "Pilar Bravo de Lallana sitúa Madrid, línea 6: 549 en la capital y en una línea numerada. El 549 cierra un título de poesía de Valparaíso Ediciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "72 páginas en tapa blanda hacen de Madrid, línea 6: 549 un poemario para bolso o mochila, leer piezas sueltas en trayectos cortos y volver a una página marcada sin cargar un libro grueso. Valparaíso Ediciones no ofrece otra presentación, así que para regalarlo o conservarlo la opción es ese volumen breve en papel.",
+      "texto": "72 páginas en tapa blanda forman Madrid, línea 6: 549, de Pilar Bravo de Lallana. Valparaíso Ediciones ofrece solo esa presentación en castellano para este título numerado.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A: 555, de Carla Suhr, comparte el número alto al final del título, 555 frente a 549. Pilar Bravo de Lallana añade Madrid y la línea 6, referencias ausentes en aquel título de una letra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388007361"
       ]
     }
   ],

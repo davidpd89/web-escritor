@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El sabor de la soledad encaja con lectores interesados en las experiencias personales abordadas desde la escritura biográfica. Su título sitúa la soledad como referencia temática, frente a quienes buscan una lectura centrada en acontecimientos históricos o aventuras ficticias.",
+      "texto": "Soledad Jiménez firma El sabor de la soledad, donde nombre y tema se refuerzan. Quien lee biografías y memorias centradas en la soledad como experiencia tiene aquí 218 páginas con ese eje.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El sabor de la soledad ofrece dos opciones de lectura: tapa blanda y Kindle. La edición impresa tiene 218 páginas y permite conservar un ejemplar físico para releer o anotar, mientras que la digital facilita continuar la lectura desde un dispositivo compatible durante los desplazamientos.",
+      "texto": "El sabor de la soledad, de Soledad Jiménez, está en tapa blanda de Editorial Adarve, con 218 páginas, y también en Kindle, ambos en castellano. La fecha editorial del impreso es 2026-10-18 y el audiolibro no aparece entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mar tenía un amargo sabor a lágrimas: Memorias (1937-1945) (Oeste [divulgación & ensayo]), de Syra Alonso Brufau, comparte el sabor como metáfora memorialística. Brufau acota los años 1937-1945; Jiménez concentra el título en la soledad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418567988"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "857ab439f783b31b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea y de ficción, como indica el título Los herederos de la codicia (Novelas ficción). Quien busque no ficción o un libro infantil encontrará otro planteamiento en esta obra de Brugués Mitjans Prunera, de 256 páginas.",
+      "texto": "La codicia y sus posibles consecuencias entre herederos constituyen el conflicto anunciado por Los herederos de la codicia (Novelas ficción), de Brugués Mitjans Prunera. Su clasificación como narrativa contemporánea, junto con la referencia editorial a familia y crianza, sitúa la obra en un ámbito de relaciones personales y familiares. El título vincula directamente la herencia con la codicia.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de RBA Libros es en tapa blanda, ligera para llevar un libro de 256 páginas y leerlo en desplazamientos. Entre los formatos disponibles no figura Kindle ni audiolibro para este título.",
+      "texto": "Los herederos de la codicia (Novelas ficción) se presenta en tapa blanda, con 256 páginas. RBA Libros publica esta edición en castellano de la novela de Brugués Mitjans Prunera. El volumen está identificado con el ISBN 9788411329835.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ama de casa (Narrativa), de Maria Roig, comparte con Los herederos de la codicia (Novelas ficción) su relación con la narrativa centrada en asuntos de la vida personal y familiar. La diferencia está en el foco anunciado por cada título: Brugués Mitjans Prunera plantea la codicia vinculada a los herederos, mientras que Maria Roig sitúa en primer plano la figura del ama de casa. Son puntos de partida distintos dentro de la narrativa sobre relaciones humanas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426424785"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "986c9a633c510fe6",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

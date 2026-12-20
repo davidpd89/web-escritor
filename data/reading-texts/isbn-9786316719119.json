@@ -1,30 +1,41 @@
 {
   "id": "isbn-9786316719119",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿HAY FUTURO!: Liderando desde la incertidumbre, de Gustavo Calveiro, encaja con lectores adultos interesados en economía y en liderar desde la incertidumbre. Quien busque ficción o un manual técnico sobre otra materia no encontrará ese contenido en sus 242 páginas.",
+      "texto": "Gustavo Calveiro plantea el liderazgo desde la incertidumbre en ¿HAY FUTURO!: Liderando desde la incertidumbre. Temas Grupo Editorial lo sitúa en economía y empresa, dirigido por su subtítulo a quien lidera equipos u organizaciones.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para consultar sus 242 páginas en el trabajo o en casa. Al no figurar Kindle ni audiolibro entre los formatos disponibles, la lectura se hace en ese ejemplar en papel.",
+      "texto": "242 páginas en tapa blanda componen la única edición disponible de Temas Grupo Editorial. ¿HAY FUTURO!: Liderando desde la incertidumbre no consta en Kindle ni en audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anticiparse al futuro: Pensamiento estratégico y liderazgo anticipador, de Miquel Lladó, comparte futuro y liderazgo, pero desde el pensamiento estratégico. Gustavo Calveiro pone el acento en liderar desde la incertidumbre.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387813437"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d5e140a474b7f321",
+  "fuente_hash": "fc7ebd2885db6f0e",
   "origen": "meta-web"
 }

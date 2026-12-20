@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Restart After Come Back Home, de Cocomi, encaja con quien lee cómic y novela gráfica en castellano y busca una historia de 210 páginas. No encaja con quien busque una novela sin viñetas o una lectura extensa.",
+      "texto": "Restart After Come Back Home, de Cocomi, combina cómic y novela gráfica con romance según su clasificación. Milky Way Ediciones lo publica en castellano con 210 páginas. El título en inglés anuncia un reinicio tras volver a casa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "editorial",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Restart After Come Back Home se lee con comodidad por sus 210 páginas y por el formato propio de la edición de Milky Way Ediciones. Es la única opción que aparece entre los formatos de este libro.",
+      "texto": "210 páginas en tapa blanda componen Restart After Come Back Home en Milky Way Ediciones. La edición en castellano de Cocomi data del 2021-06-30. Es un volumen gráfico impreso de romance.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma",
+        "autores",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hogar de la brisa y el dragon 02 comparte la idea de hogar con Restart After Come Back Home, pero ya va por el 02. El palacio del omega: La flor de las nieves cambia el hogar por un palacio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388055966",
+        "isbn-9791388055829"
       ]
     }
   ],

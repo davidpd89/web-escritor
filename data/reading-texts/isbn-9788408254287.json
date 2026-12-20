@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788408254287",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien vaya a Costa Rica y quiera una guía de país de 448 páginas para preparar la estancia. Quien busque una escapada breve a una sola ciudad encontrará una cobertura más amplia del país.",
+      "texto": "Costa Rica centra esta guía de Mara Vorhees, Ashley Harrell, Robert Isenberg, Elizabeth Lavis, Alejandra Murillo y Janna Zinzi. Quien prepara un recorrido por ese país encuentra aquí el volumen 9 de Guías de País Lonely Planet, publicado por Geoplaneta en 2024.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Costa Rica 9 (Guías de País Lonely Planet) consta en tapa blanda de Geoplaneta, con 448 páginas para consultar datos del país, marcar lugares y abrir la guía por la zona que interese en cada jornada. Su grosor pide mochila o maleta y se maneja mejor planificando sobre una mesa que consultándola de pie con una sola mano.",
+      "texto": "Geoplaneta publica Costa Rica 9 (Guías de País Lonely Planet) con 448 páginas y encuadernación en tapa blanda. Ese es el único formato recogido para esta edición en castellano.",
       "evidencias": [
         "titulo",
         "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Costa Rica 10: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) trata el mismo país en una entrega posterior de la serie. Frente a ese volumen, Costa Rica 9 (Guías de País Lonely Planet) corresponde a la edición anterior firmada por Mara Vorhees y Ashley Harrell, entre otros autores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408311812"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f0a06238ae0e79c9",
+  "fuente_hash": "ffe877a7cdae0ddb",
   "origen": "meta-web"
 }

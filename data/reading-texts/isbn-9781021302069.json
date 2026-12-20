@@ -4,21 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vida De Don Francisco De Quevedo Villegas..., de Sanchaantonio De, encaja con quien lee biografías y memorias y quiere seguir la vida de Quevedo en clave histórica. Sus 590 páginas no encajan con quien busque una biografía breve o una novela sobre Quevedo.",
+      "texto": "Don Francisco De Quevedo Villegas es el biografiado en esta vida firmada por Sanchaantonio De. El lector sigue una trayectoria personal extensa, no una selección de textos de Quevedo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 590 páginas piden lectura en mesa y se prestan a la consulta por capítulos. Es la única opción disponible, por lo que no hay que decidir entre tapa dura, Kindle o audiolibro.",
+      "texto": "590 páginas alcanza la edición en tapa blanda de Legare Street Press. Ese grosor corresponde a un único formato en castellano.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biografía De Don Santiago De Masarnau... ofrece otra vida individual como término de comparación. Cambia el protagonista: Don Santiago De Masarnau frente a Don Francisco De Quevedo Villegas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021238757"
       ]
     }
   ],

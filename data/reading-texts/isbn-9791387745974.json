@@ -4,21 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Leonor Pataki presenta un poemario de 118 páginas para quien lee poesía en sesiones breves. Quien quiera una novela con argumento continuo o un libro infantil ilustrado deberá mirar hacia otro título.",
+      "texto": "Leonor Pataki firma Una madeja de estambre: 1927, un libro de poesía de 118 páginas publicado por Visor Libros. Quien busca un poemario breve en castellano, identificado por el número 1927 en el título, tiene aquí esa extensión y ese formato.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Una madeja de estambre: 1927, de Leonor Pataki, viene en tapa blanda con 118 páginas, un grosor que cabe en bolso o mochila junto a un cuaderno. Esa ligereza facilita llevarlo para leer poemas sueltos y volver a páginas marcadas, aunque la cubierta flexible se dobla antes si se guarda apretado entre libros grandes.",
+      "texto": "9791387745974 identifica la presentación de Visor Libros en tapa blanda, en castellano y con 118 páginas. Su fecha editorial es 4 de marzo de 2026 y no consta Kindle ni audiolibro para Una madeja de estambre: 1927 de Leonor Pataki.",
       "evidencias": [
+        "isbn13",
+        "editorial",
+        "formatos_disponibles",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion",
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Baluarte: 1303, de Elvira Sastre, comparte con Una madeja de estambre: 1927 el título seguido de un número de cuatro cifras. Se diferencian en la autoría, Elvira Sastre frente a Leonor Pataki, y en ese número, 1303 frente a 1927.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387745332"
       ]
     }
   ],

@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores infantiles interesados en la magia y las aventuras centradas en la amistad. La presencia de criaturas fantásticas y hechizos lo aleja de las preferencias de quienes buscan historias realistas, sin elementos sobrenaturales.",
+      "texto": "Lucas comparte aventura con un troll apartado al que nadie más percibe, mientras una bruja se queda con las canciones de cuna. Paco Cervera Morales pone la amistad y el acto de creer en el centro de Lucas el troll y el hechizo de la bruja.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial",
+        "autores",
         "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 64 páginas en tapa blanda permiten repartir la historia en sesiones cortas de lectura autónoma o acompañada. La extensión reducida y la encuadernación flexible facilitan su manejo durante los momentos de lectura infantil.",
+      "texto": "64 páginas tiene Lucas el troll y el hechizo de la bruja, de Paco Cervera Morales, en tapa blanda de Fabulae. No constan Kindle, audiolibro ni tapa dura para esta edición en castellano. La fecha editorial indicada es 2026-12-08.",
       "evidencias": [
         "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "categorias"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El valle de la bruja (Leyendas de los Dos Reinos) (SERIE NARANJA(+10)), de África Vázquez, también nombra a una bruja, pero dentro de Leyendas de los Dos Reinos. Lucas el troll y el hechizo de la bruja suma un troll exiliado y las canciones de cuna robadas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491225881"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "19b594beb6a8efe7",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en un libro breve, de 98 páginas, firmado por Roberto Vudoyra. Quien prefiera narrativa o un poemario extenso encontrará aquí una propuesta más concentrada.",
+      "texto": "Roberto Vudoyra titula Corte/frecuencia: 652 un libro de poesía de 98 páginas. La barra del título y su brevedad lo presentan para quien elige poesía contemporánea en volumen corto.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, publicada por Valparaíso Ediciones en castellano, con 98 páginas. Para un libro de poesía de Roberto Vudoyra, ese tamaño reducido encaja con leerlo a ratos, abrirlo por un poema suelto y llevarlo en un bolso o una mochila. A cambio, una cubierta flexible de un volumen tan fino se dobla con más facilidad si se guarda entre objetos pesados.",
+      "texto": "Valparaíso Ediciones edita Corte/frecuencia: 652 en tapa blanda, en castellano y con 98 páginas. No consta otra encuadernación entre los formatos disponibles de este libro de Roberto Vudoyra.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "autores"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Artesanía del alma: 602 comparte el número de colección tras los dos puntos con Corte/frecuencia: 652. Elena Piles nombra el alma, mientras que Roberto Vudoyra combina corte y frecuencia en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388007798"
       ]
     }
   ],

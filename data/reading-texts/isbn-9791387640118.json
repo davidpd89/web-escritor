@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antonio Manzini firma 352 páginas de misterio alrededor de Walter Andretti. Quien prefiera romance, fantasía o una lectura muy breve puede buscar otro género.",
+      "texto": "La verdad oculta de Walter Andretti, de Antonio Manzini, se orienta a lectores adultos de misterio interesados en historias articuladas alrededor de una verdad escondida. El título identifica a Walter Andretti como figura central de esa incógnita, aunque no determina su papel en los acontecimientos. Salamandra publica la novela en castellano.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "titulo"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "352 páginas en tapa blanda de Salamandra se transportan mejor que un volumen rígido y se leen bien en trayectos. Entre los formatos disponibles solo figura el papel, por lo que no hay opción de llevarlo en el móvil.",
+      "texto": "La verdad oculta de Walter Andretti cuenta con una edición de 352 páginas en tapa blanda. Salamandra publica el volumen de Antonio Manzini en castellano, con fecha editorial de mayo de 2026. Esta presentación reúne la novela de misterio en un libro impreso.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asesinato en el monte Fuji, de Shizuko Natsuki, comparte con La verdad oculta de Walter Andretti el interés por una incógnita propia de la narrativa de misterio. La diferencia está en el planteamiento anunciado: Shizuko Natsuki identifica un asesinato y un escenario concreto, el monte Fuji, mientras que Antonio Manzini sitúa la atención en una verdad oculta relacionada con Walter Andretti.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387640668"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "26cf3265e3179552",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

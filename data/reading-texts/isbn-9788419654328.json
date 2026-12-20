@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere dedicar tiempo a Miguel de Cervantes y al Quijote en un volumen de 832 páginas. No es la opción para una primera aproximación breve ni para leer en pocos ratos.",
+      "texto": "QUIJOTE Liberado: Mil maneras de abrazar el Quijote, de Miguel de Cervantes, se distingue por ese subtítulo frente a Don Quijote de la Mancha: 1 (Cómic Clásico) citado como afín. Clásicos Liberados lo fecha el 2023-10-18. Quien busque el Quijote bajo la fórmula Liberado y no el cómic numerado lo identifica por título y editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "afines_catalogo",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, y con 832 páginas esa elección tiene consecuencias claras: es un volumen de Clásicos Liberados para leer en casa, consultar por partes y conservar en la estantería. No hay Kindle entre los formatos, así que no existe la opción de llevar QUIJOTE Liberado: Mil maneras de abrazar el Quijote en el móvil. Quien lo quiera para desplazamientos diarios debe contar con el peso y el grosor del ejemplar físico.",
+      "texto": "832 páginas en tapa dura componen QUIJOTE Liberado: Mil maneras de abrazar el Quijote en Clásicos Liberados. La fecha citada es 2023-10-18 y Miguel de Cervantes es el autor. No constan tapa blanda, Kindle ni audiolibro para esta edición.",
       "evidencias": [
+        "numero_paginas",
+        "formato_edicion",
         "titulo",
         "editorial",
-        "edicion",
-        "numero_paginas",
+        "fecha_publicacion",
+        "autores",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Don Quijote de la Mancha (cómic), de Miguel de Cervantes, por el mismo universo y autor. La diferencia está en la extensión y el enfoque: aquí el subtítulo Mil maneras de abrazar el Quijote anuncia un acercamiento amplio, no una versión en cómic.",
+      "texto": "Don Quijote de la Mancha: 1 (Cómic Clásico) anuncia un cómic frente a las 832 páginas de QUIJOTE Liberado. Ambos parten de Miguel de Cervantes, pero solo el afín lleva Cómic Clásico en el título.",
       "evidencias": [
+        "afines_catalogo",
+        "numero_paginas",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387752385",
         "isbn-9788468025384",
-        "isbn-9788408270881",
         "isbn-9788466242851"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1273b701b3d41122",
+  "fuente_hash": "0276a408f04c8d67",
   "origen": "meta-web"
 }

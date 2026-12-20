@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El efecto dominó (Saïda) se dirige a lectores que buscan misterio dentro de la narrativa contemporánea. Con 320 páginas, encaja menos con quienes prefieren historias muy breves o buscan una lectura centrada exclusivamente en el romance.",
+      "texto": "Saïda aparece entre paréntesis en El efecto dominó (Saïda), de Sra Rosario Fernández Zúñiga, clasificado en misterio y narrativa contemporánea. Quien busca misterio en castellano se encuentra con 320 páginas y esa referencia a Saïda como pista principal del título.",
       "evidencias": [
         "titulo",
+        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite abordar sus 320 páginas en un volumen de cubierta flexible. Su extensión admite repartir la lectura entre varias jornadas y llevar el libro fuera de casa sin recurrir a una encuadernación rígida.",
+      "texto": "Amazon KDP publica El efecto dominó (Saïda) únicamente en tapa blanda. Son 320 páginas en la edición de Sra Rosario Fernández Zúñiga, sin Kindle registrado.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caso: El novato: Serie del inspector Paco López, de José Hernández Mondéjar, anuncia una serie con inspector, estructura que El efecto dominó (Saïda) no declara. El secreto de los cipreses, de Vicky Fernández, pone el secreto en primer plano, mientras que aquí manda la imagen del efecto dominó.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399322002",
+        "isbn-9791399239102"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e712cc405f0b056d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

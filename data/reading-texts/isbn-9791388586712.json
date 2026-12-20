@@ -1,30 +1,45 @@
 {
   "id": "isbn-9791388586712",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita el manual de Personal shopper-IMPE008PO, de Elsa Rubio Duce, encuadrado en Economía y empresa y Manuales y formación. No encaja con quien espera un libro de moda o de estilismo narrativo sin estructura de programa IMPE008PO.",
+      "texto": "Personal shopper-IMPE008PO plantea formación sobre esa actividad comercial concreta. Sus 318 páginas de Elsa Rubio Duce dan una extensión amplia frente a manuales codificados más breves.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 318 páginas de Ediciones Playa Blanca ofrecen espacio para contenidos de asesoría y ejercicios del curso. Al ser tapa blanda, se presta al uso diario en formación y a llevarlo a sesiones prácticas.",
+      "texto": "Personal shopper-IMPE008PO, de Elsa Rubio Duce, solo consta en tapa blanda de Ediciones Playa Blanca. Son 318 páginas en castellano, una extensión amplia para un manual codificado, fechadas el 2026-10-15. No hay Kindle ni audiolibro; el ISBN 9791388586712 identifica ese impreso.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "edicion"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Organización de caterings y eventos-HOTR0040 es otro manual de Elsa Rubio Duce sobre un servicio profesional. Personal shopper-IMPE008PO se separa por ocuparse de compras personales, no de caterings ni eventos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388586057"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c49b704448d88676",
+  "fuente_hash": "c11330155adf7c2d",
   "origen": "meta-web"
 }

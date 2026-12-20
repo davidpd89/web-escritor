@@ -4,35 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Comienzos: Libro abierto está dirigido a lectores interesados en la poesía y los relatos reunidos en una obra colectiva. La participación de numerosos autores permite acercarse a distintas firmas dentro de un mismo volumen; no corresponde a quien busque una novela con un único protagonista o una historia desarrollada por una sola voz.",
+      "texto": "Vanessa Montañés, Gloria Gil, Leandro Birri, Águeda Barrón Serra y Andi Blapa abren una lista larga de firmas en Comienzos: Libro abierto. Quien busca voces variadas en piezas breves, con cambios de autoría, tiene aquí esa lectura colectiva de 170 páginas. La Consentida Editorial lo publicó el 2024-02-06.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Comienzos: Libro abierto propone una lectura colectiva vinculada a la poesía y los relatos. Reúne textos firmados por Vanessa Montañés, Gloria Gil, Leandro Birri, Águeda Barrón Serra y otros autores, en un volumen que reúne numerosas firmas en lugar de desarrollar una única obra de autoría individual.",
+      "texto": "Comienzos: Libro abierto se lee por piezas de muchas firmas, entre ellas Vanessa Montañés, Gloria Gil y Leandro Birri. El hilo anunciado es el de los comienzos, con cambios de voz de una aportación a otra en 170 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 170 páginas en un volumen físico de lectura. Es el formato disponible para consultar los textos en papel, volver sobre distintas aportaciones y conservar la obra colectiva en una biblioteca personal.",
+      "texto": "La Consentida Editorial publicó Comienzos: Libro abierto el 2024-02-06 en tapa blanda, con 170 páginas en castellano. Es el único formato disponible para este volumen colectivo encabezado por Vanessa Montañés, Gloria Gil y Leandro Birri. Quien lo lea lo hará en ese impreso de 170 páginas.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "formato_edicion",
+        "numero_paginas",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ELIPSIS: Escribimos desde un rincón que no nombramos: 4 (off) también reúne muchas firmas en un volumen colectivo. Comienzos: Libro abierto se anuncia desde los comienzos; ELIPSIS: Escribimos desde un rincón que no nombramos: 4 (off) se anuncia desde un rincón que no nombramos.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399022209"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ea7765616ac18148",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

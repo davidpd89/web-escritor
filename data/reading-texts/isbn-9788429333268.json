@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788429333268",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La reflexión sobre Dios y la renovación de la fe son el centro de Dios en el centro: Reavivar el fuego de la fe: 332 (Presencia Teologica), de George Augustin. Por su orientación religiosa, encaja con lectores interesados en la espiritualidad y la reflexión teológica, pero no con quienes buscan una novela de ficción o una lectura ajena a las cuestiones de fe.",
+      "texto": "Reavivar el fuego de la fe es la tarea que George Augustin anuncia en Dios en el centro: Reavivar el fuego de la fe: 332 (Presencia Teologica). Religión y espiritualidad es su materia declarada. El número 332 ayuda a situarlo dentro de Presencia Teologica.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 128 páginas de Dios en el centro: Reavivar el fuego de la fe: 332 (Presencia Teologica) se presentan en tapa blanda. Es una edición física en castellano publicada por Editorial SAL Terrae, que permite consultar y releer sus contenidos en papel. Su extensión facilita abordar la lectura por sesiones sin manejar un volumen especialmente largo.",
+      "texto": "128 páginas en tapa blanda y en castellano publica Editorial SAL Terrae de Dios en el centro: Reavivar el fuego de la fe: 332 (Presencia Teologica). George Augustin es el autor de esta entrega numerada. El formato disponible es tapa blanda.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La dinámica de la palabra: La traducción continua como principio de la tradición cristiana: 330 (Presencia Teologica), de Gianluca De Candia, trata la traducción en la tradición cristiana. Dios en el centro, número 332 de la misma serie, se ocupa de reavivar la fe.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788429333237"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd243156fb43a278",
-  "origen": "copilot-web"
+  "fuente_hash": "4f5f0919d9c3b766",
+  "origen": "meta-web"
 }

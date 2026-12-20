@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Del barro a la luz de Raquel Zafra encaja con quien lee biografías y memorias vinculadas a desarrollo personal y busca un testimonio en primera persona. Quien espere manual técnico, ensayo político o novela de fantasía no encaja, porque es un relato de 190 páginas centrado en experiencia vivida.",
+      "texto": "La transformación personal sugerida por el paso del barro a la luz es el tema de Del barro a la luz, de Raquel Zafra. Su vinculación con el desarrollo personal y las biografías y memorias sitúa el libro en el ámbito de las experiencias vitales y los procesos de crecimiento individual.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 190 páginas de Del barro a la luz se llevan fácil y dejan margen para anotaciones, útil para relectura personal. Es el único formato entre los formatos disponibles recogido para este título en el catálogo.",
+      "texto": "Universo 33 edita Del barro a la luz en tapa blanda, con una extensión de 190 páginas en castellano. El volumen está identificado con el ISBN 9791399224870 y su publicación está fechada el 29 de septiembre de 2026.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo aprender a querer (me), de María Victoria Dávila Royo, comparte con Del barro a la luz el interés por el crecimiento personal. Raquel Zafra presenta ese proceso mediante la imagen de pasar del barro a la luz, mientras que María Victoria Dávila Royo centra su título en aprender a quererse. La vida después del ruido (MR Crecimiento personal), de Raquel Bollo, ofrece otra aproximación al cambio vital desde la idea de una etapa posterior al ruido.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388424373",
+        "isbn-9788427055223"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "be5a0f91e869bc5c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

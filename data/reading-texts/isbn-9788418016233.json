@@ -4,24 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere una historia crítica del toreo en 410 páginas, con interés por arte y diseño e historia. No encaja con quien busca ficción taurina o un manual práctico, por su enfoque histórico.",
+      "texto": "Domingo Delgado de la Cámara escribe ENTRE MARTE Y VENUS.: Breve Historia crítica del toreo), con el toreo como asunto histórico. Breve Historia crítica anuncia revisión histórica, no una enciclopedia práctica de la lidia.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda, ENTRE MARTE Y VENUS.: Breve Historia crítica del toreo) de Domingo Delgado de la Cámara suma 410 páginas para lectura en mesa y consulta. Al ser de Editorial Modus Operandi, el formato físico sostiene mejor el volumen para anotaciones.",
+      "texto": "410 páginas suma Editorial Modus Operandi en tapa blanda. ENTRE MARTE Y VENUS.: Breve Historia crítica del toreo) no figura en otro formato disponible.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arte del toreo: Enciclopedia práctica de la lidia y de sus grandes maestros, de Andrés Amorós, comparte el toreo, pero se presenta como enciclopedia práctica. El libro de Domingo Delgado de la Cámara, en cambio, se anuncia como Breve Historia crítica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413847818"
       ]
     }
   ],

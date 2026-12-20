@@ -1,42 +1,43 @@
 {
   "id": "isbn-9788410858626",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales del derecho que cursan o ejercen derecho administrativo y necesitan el segundo volumen de Luis Cosculluela Montaner. No encaja con quien busque una primera aproximación breve, porque Manual de Derecho Administrativo II (Manuales) presupone el recorrido de la materia.",
+      "texto": "Manual de Derecho Administrativo II (Manuales) continúa la secuencia de Luis Cosculluela Montaner tras el volumen I. Quien lo busca ya se mueve en el estudio del Derecho Administrativo y necesita la segunda parte.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato adecuado para trabajar sus 400 páginas con marcas y notas al margen. Esa encuadernación permite consultarlo a lo largo del curso sin depender de una pantalla.",
+      "texto": "Manual de Derecho Administrativo II (Manuales), de Luis Cosculluela Montaner, suma 400 páginas en tapa blanda con Aranzadi. Ese volumen II solo consta en ese formato impreso entre los disponibles, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Manual de Derecho Administrativo I (Manuales), de Luis Cosculluela Montaner, es el volumen previo del mismo autor y la referencia más directa para seguir el orden de la materia. Manual de Derecho Administrativo II (Manuales) continúa ese manual con 400 páginas, así que conviene empezar por el primero si no se ha estudiado antes.",
+      "texto": "Manual de Derecho administrativo 4ª ed. (Manuales universitarios), de Francisco Velasco Caballero y Mercé Darnaculleta Gardella, ofrece otra vía universitaria a la misma materia. Manual de Derecho Administrativo II (Manuales) se distingue por ser la segunda parte de Luis Cosculluela Montaner.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788410858602"
+        "isbn-9788410858602",
+        "isbn-9791388286117"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f311663dfdd00ab",
+  "fuente_hash": "c14580cb4ba0398b",
   "origen": "meta-web"
 }

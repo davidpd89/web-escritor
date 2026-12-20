@@ -4,24 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance y narrativa contemporánea que buscan una novela de Angy Skay. Quien no disfrute de las historias centradas en la relación sentimental no encontrará aquí otro tipo de trama principal.",
+      "texto": "Angy Skay firma Treinta segundos para perderlo todo (Novela) como una novela de romance contemporáneo. Quien sigue ese tipo de historia en Roca Editorial encuentra aquí una obra extensa, sin número de serie en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Roca Editorial en castellano está en tapa blanda, Kindle y audiolibro, así que la elección depende del momento de lectura. La tapa blanda, con 440 páginas, es una novela de extensión amplia para leer con calma en casa. El Kindle permite llevarla entera en el móvil y el audiolibro permite escucharla mientras se hacen otras cosas.",
+      "texto": "440 páginas componen la versión en tapa blanda de Roca Editorial. Kindle y audiolibro completan las opciones para Treinta segundos para perderlo todo (Novela), así que la elección es entre papel, lectura digital o escucha.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "31 días para enamorarte: Cada día, una carta, de Sophie Jomain, comparte el romance organizado alrededor de un plazo, aunque su título anuncia cartas diarias. Treinta segundos para perderlo todo (Novela) concentra su plazo en segundos, frente a los días de Sophie Jomain.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408312604"
       ]
     }
   ],

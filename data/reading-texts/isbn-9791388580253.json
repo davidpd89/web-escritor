@@ -4,27 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Voces y vida, de Miguel Antonio Del Valle Pelaez, encaja con quien prefiere leer relatos breves en sesiones cortas en lugar de una novela larga. Sus 304 páginas permiten avanzar por piezas independientes y retomar la lectura sin perder el hilo. No encaja con quien busca una trama única y continuada de principio a fin.",
+      "texto": "Voces y vida, de Miguel Antonio Del Valle Pelaez, encaja con lectores de relatos que también atienden a cruces con la ciencia ficción y la narrativa contemporánea. Sus 304 páginas editadas por Punto Rojo Libros favorecen la lectura por piezas breves frente a una novela lineal.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Voces y vida, de Miguel Antonio Del Valle Pelaez, solo está disponible en tapa blanda, así que la elección es entre ese ejemplar físico y no tenerlo en otro soporte. Sus 304 páginas lo hacen manejable para llevarlo en el bolso o la mochila y leer un relato en un trayecto. También funciona como ejemplar para prestar o regalar sin depender de un dispositivo.",
+      "texto": "Con 304 páginas en castellano y encuadernación de tapa blanda, la edición de Punto Rojo Libros S.l. es la única opción registrada para Voces y vida, firmada por Miguel Antonio Del Valle Pelaez. La fecha de publicación editorial figura como 2026-10-30 bajo el ISBN 9791388580253. No existen variantes en tapa dura, formato Kindle ni audiolibro en esta ficha.",
       "evidencias": [
+        "formatos_disponibles",
+        "edicion",
         "titulo",
         "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Clima futuro: Antología de ficción climática (Pluma futura), de Víctor Valenzuela, Dioni Arroyo Merino, Francisco Guerrero, Cristina Martínez, María Belén Montoro, Bruno Puelles, María Concepción Regueiro Digón, Miguel Santander comparte el formato coral con Voces y vida, de Miguel Antonio Del Valle Pelaez, aunque aquel reúne múltiples firmas. Cuentos de Miguel de Unamuno, de Miguel de Unamuno ofrece un referente clásico de cuento breve frente a las 304 páginas de este volumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788412382877",
+        "isbn-9788408320739"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ac862f3b0d059d08",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

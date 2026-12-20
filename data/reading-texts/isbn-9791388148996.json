@@ -4,26 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apoptosis encaja con lectores de narrativa contemporánea que disponen de tiempo para abordar una obra extensa. Sus 472 páginas requieren una dedicación mayor que la que buscan quienes prefieren lecturas breves o terminar un libro en pocas sesiones.",
+      "texto": "Ray Martín Llanes firma Apoptosis, catalogada como narrativa contemporánea por Uno Editorial. Sus 472 páginas la colocan en el tramo largo para quien busca una novela extensa en castellano, con publicación fechada el 2026-11-16.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Apoptosis reúne 472 páginas en castellano. Por su extensión, el ejemplar físico resulta adecuado para una lectura repartida en varias jornadas, con la posibilidad de utilizar marcapáginas y señalar fragmentos para recuperarlos más adelante.",
+      "texto": "Uno Editorial publica Apoptosis en tapa blanda, con 472 páginas en castellano. No figura otra encuadernación ni versión en Kindle o audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bedd4aba2ba7bd15",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

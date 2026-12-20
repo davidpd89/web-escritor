@@ -1,32 +1,45 @@
 {
   "id": "isbn-9789508929518",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El proceso simbolico, de Marta B. Guberman, encaja con lectores de psicología interesados en el proceso simbólico dentro del trabajo clínico. Son 92 páginas en tapa blanda, lectura corta y centrada. Quien busque una novela o una guía de ocio no encuentra aquí ese contenido.",
+      "texto": "Profesionales interesados en la dimensión simbólica dentro del trabajo clínico hallan en El proceso simbolico una síntesis concisa de Marta B. Guberman. Su brevedad favorece una lectura focalizada en el marco de la psicología.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única presentación recogida es tapa blanda de Lugar Editorial (argentina), con 92 páginas. Ese formato permite llevarlo en mano y anotarlo con facilidad. No figuran tapa dura, Kindle ni audiolibro entre los formatos disponibles de El proceso simbolico.",
+      "texto": "Noventa y dos páginas conforman el ejemplar en castellano editado por Lugar Editorial (argentina) bajo ISBN 9789508929518. Solo figura Tapa blanda entre los formatos disponibles de El proceso simbolico.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "idioma",
+        "editorial",
+        "isbn13",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La perspectiva relacional en nuestra practica clinica procede del mismo sello, pero El proceso simbolico delimita su argumento en torno a la simbolización con 92 páginas. Frente a El diagnóstico psicoanalítico. Comprender la estructura de la personalidad en el proceso clínico: 288 (Biblioteca de Psicología), esta obra evita el despliegue enciclopédico del diagnóstico estructural.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789508929549",
+        "isbn-9788433032973"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf8c80b178ad1cea",
-  "origen": "meta-web"
+  "fuente_hash": "7ae7318dfe56889b",
+  "origen": "gemini-web"
 }

@@ -1,30 +1,42 @@
 {
   "id": "isbn-9791399068900",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados al rol vinculados a Traveller que buscan un volumen de 288 páginas de Martin J. Dougherty. No encaja con quien busca una novela independiente del juego o lectura infantil.",
+      "texto": "Martin J. Dougherty firma Tras la Garra: 21 (Traveller), dentro de Traveller y con el número 21 en el título. Sugaar Editorial lo clasifica en tiempo libre, no como novela de Traveller.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura, en la edición de Sugaar Editorial, adecuada para un libro de rol de 288 páginas que se consulta sobre la mesa. La cubierta rígida aguanta mejor abrirlo plano, pasarlo entre jugadores y guardarlo junto a otros materiales de Traveller. Si se va a usar en preparación y durante partidas, esa resistencia compensa frente a una tapa blanda más frágil.",
+      "texto": "288 páginas en tapa dura componen Tras la Garra: 21 (Traveller) en Sugaar Editorial. No consta tapa blanda ni Kindle para este volumen.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprende a jugar a rol: con Traveller: 20, de Christopher Griffen y Martin J. Dougherty, precede en numeración a Tras la Garra: 21 (Traveller). El título de Christopher Griffen y Martin J. Dougherty anuncia aprender a jugar a rol; Tras la Garra: 21 (Traveller) anuncia seguir una garra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412890778"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "632dcfc41ebd4522",
+  "fuente_hash": "5e5ddc349b3dc04d",
   "origen": "meta-web"
 }

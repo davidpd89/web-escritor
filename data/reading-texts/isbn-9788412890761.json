@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que buscan una novela de extensión media. La novela de San Jordi: 1 (Comas i Coma), de Màrius Serra, tiene 280 páginas y el título lo identifica como el n.º 1, así que no encaja con quien evita empezar series.",
+      "texto": "Màrius Serra abre Comas i Coma con el número 1 y 280 páginas de misterio. La novela de San Jordi pone a San Jordi en el título de esa primera entrega. Empezar por este volumen es empezar la serie por su inicio numerado.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La novela de San Jordi: 1 (Comas i Coma), de Màrius Serra, consta únicamente en tapa blanda en la edición de Sugaar Editorial. Sus 280 páginas dan un volumen de novela manejable para leer en transporte o fuera de casa. Al ser el título identificado como el n.º 1, la tapa blanda también facilita guardarlo junto a entregas posteriores de la misma serie.",
+      "texto": "Sugaar Editorial fechó el 2025-09-03 la salida en tapa blanda y castellano. El volumen suma 280 páginas con ISBN 9788412890761. No aparecen Kindle, audiolibro ni tapa dura para Comas i Coma en este título.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "isbn13",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El camino del cuco, de Manuel Yebra Fernández, comparte el terreno del misterio con La novela de San Jordi. Màrius Serra añade el número 1 de Comas i Coma y el nombre de San Jordi. Manuel Yebra Fernández, en cambio, titula con un camino y un cuco.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399205091"
       ]
     }
   ],

@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arnaldo de Languedoc encaja con lectores de ficción histórica que buscan una novela extensa. Sus 776 páginas requieren una dedicación mayor que la que busca quien prefiere lecturas breves o relatos independientes.",
+      "texto": "Arnaldo de Languedoc da nombre a esta novela histórica de Marcial Señarís Robles. Son 776 páginas, una extensión larga para seguir a Arnaldo.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene las 776 páginas de la novela en un volumen físico. Las cubiertas flexibles permiten reducir la rigidez del ejemplar durante sesiones prolongadas de lectura, un aspecto relevante en obras de esta extensión.",
+      "texto": "Letras Vivas Editorial publica Arnaldo de Languedoc en tapa blanda, en castellano. Marcial Señarís Robles suma 776 páginas en ese único volumen. Tapa blanda es el formato disponible.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
+        "idioma",
+        "autores",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El León de Berbería sitúa su figura en Berbería, mientras Arnaldo de Languedoc nombra Languedoc. Andanzas en Las Indias del mar Océano desplaza las andanzas a Las Indias del mar Océano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388008351",
+        "isbn-9791388195709"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b2dfc71da77afa8d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

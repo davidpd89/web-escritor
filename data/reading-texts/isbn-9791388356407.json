@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que buscan un libro corto, de 98 páginas, para leer por partes y volver a poemas concretos. El título, La huella del cimarrón: 631, orienta hacia una imagen central más que hacia una trama. No encaja con quien quiera novela, argumento continuo o lectura infantil.",
+      "texto": "Abimael Flores López titula La huella del cimarrón: 631 un libro de poesía de 98 páginas en castellano. La huella y el cimarrón del título dan su imagen central, junto al número 631. Valparaíso Ediciones lo incluye en poesía, no en narrativa histórica.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el único formato y encaja con un poemario fino de 98 páginas que se relee a saltos. Resulta fácil de llevar y de dejar marcado entre lecturas. No ofrece lectura en móvil ni escucha, así que la experiencia queda en papel.",
+      "texto": "Valparaíso Ediciones edita La huella del cimarrón: 631 únicamente en tapa blanda. La edición en castellano reúne 98 páginas, lleva el ISBN 9791388356407 y está fechada el 2026-11-03. No figuran tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "categorias"
+        "idioma",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Artesanía del alma: 602, de Elena Piles, comparte con La huella del cimarrón: 631 la numeración alta en el título, 602 frente a 631. Antología de Flores Marchitas: 20 (Vorágine), de Mariano Lozano-P., se anuncia en cambio como antología.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399232486",
+        "isbn-9791388007798"
       ]
     }
   ],

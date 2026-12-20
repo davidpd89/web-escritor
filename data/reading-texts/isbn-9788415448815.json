@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788415448815",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va dirigido a aficionados al baloncesto que leen sobre talento y estatura, el contraste que anuncia el subtítulo de Álvaro Paricio Carreño. Sus 334 páginas plantean una lectura extensa dentro de una colección de baloncesto para leer, no un álbum breve de fotos. Quien busque ficción, un manual de entrenamiento o una guía rápida de reglas encontrará un planteamiento distinto.",
+      "texto": "Álvaro Paricio Carreño plantea en 334 páginas que el talento no se mide en centímetros. Vencer a Goliat pertenece a Baloncesto para leer y usa a Goliat como imagen del rival mayor. La altura, convertida en medida del talento, es el asunto que anuncia el subtítulo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ediciones JC lo publica en tapa blanda, con 334 páginas, un tomo para leer en casa por capítulos. La cubierta flexible reduce algo el peso, pero la extensión lo hace poco práctico para llevar a diario. Es formato de lectura reposada y de préstamo entre aficionados, más que de consulta rápida en el pabellón.",
+      "texto": "334 páginas en tapa blanda componen Vencer a Goliat, de Álvaro Paricio Carreño, dentro de Baloncesto para leer. Ediciones JC fechó la salida en castellano el 2025-09-01, con ISBN 9788415448815. El subtítulo sobre talento y centímetros queda así en un único volumen impreso, sin Kindle ni audiolibro.",
       "evidencias": [
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El baloncesto y la vida: Recuerdos para el futuro (Baloncesto para leer), de Juan Antonio Corbalán Alfocea, comparte colección con Vencer a Goliat. Álvaro Paricio Carreño pone el foco en talento y centímetros, no en recuerdos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788415448792"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ce75315d8284cd6",
+  "fuente_hash": "3a8012f42e38d8f8",
   "origen": "meta-web"
 }

@@ -1,30 +1,44 @@
 {
   "id": "isbn-9791370476717",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Psicología del trabajo y de las organizaciones, de Miguel Ángel Mañas Rodríguez, Carmen María Salvador Ferrer y Pedro Antonio Díaz Fúnez, encaja con estudiantes y profesionales que estudian el comportamiento en el trabajo y en las organizaciones. Quien busque terapia individual, autoayuda o un libro sobre un trastorno concreto encontrará otro enfoque. Sus 356 páginas indican un texto amplio de referencia para el estudio.",
+      "texto": "Psicología del trabajo y de las organizaciones reúne el enfoque de Miguel Ángel Mañas Rodríguez, Carmen María Salvador Ferrer y Pedro Antonio Díaz Fúnez sobre el comportamiento laboral y organizacional. Su encuadre combina psicología y manuales de formación en un volumen de 356 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Editorial Dykinson, S.l. permite consultar Psicología del trabajo y de las organizaciones como manual de estudio, con marcas y notas al margen. Las 356 páginas piden una lectura por capítulos, más que una lectura seguida de una sentada. Al ser el único formato disponible, conviene valorar su peso y tamaño para el transporte diario.",
+      "texto": "Un volumen de 356 páginas en tapa blanda publica Editorial Dykinson en castellano, con fecha de 2026-11-23. No figuran alternativas digitales ni audiolibro en el catálogo para esta referencia.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Casos clínicos desde las terapias contextuales (Psicología), de Luis Valero Aguayo, Antonio Ruiz García, Davinia María Resurrección Mena, este título se centra en el ámbito laboral y organizacional más que en el recorrido clínico de casos. Con Entrevista en el trabajo social, La (fuera de colección), de Teresa Rossell Poch, Pepita Rodríguez Molinet, comparte la proximidad a entornos de intervención, aunque aquí el eje recae en las organizaciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788436849967",
+        "isbn-9788425439445"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55007aaa46506e2a",
-  "origen": "meta-web"
+  "fuente_hash": "b2db69c24519a0e7",
+  "origen": "gemini-web"
 }

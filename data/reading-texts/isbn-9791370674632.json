@@ -4,19 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos de narrativa contemporánea que buscan una obra de Yuliani Valentina Gómez Cuero de extensión media. Con 212 páginas, no encaja con quien busca un libro infantil, un ensayo o una lectura muy breve.",
+      "texto": "Yuliani Valentina Gómez Cuero firma La Rosa manchada, de 212 páginas en castellano. Grupo Editorial Círculo Rojo lo incluye en ciencia ficción, dato que acompaña a la imagen de la rosa manchada del título. Su fecha editorial es 2026-11-20.",
       "evidencias": [
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa blanda para sus 212 páginas. Es una opción ligera para leer en desplazamientos y para guardar sin ocupar mucho espacio, frente a quien prefiera leer en pantalla.",
+      "texto": "212 páginas impresas reúne La Rosa manchada en tapa blanda. Grupo Editorial Círculo Rojo no ofrece Kindle ni audiolibro para esta edición en castellano de Yuliani Valentina Gómez Cuero. Consta con fecha editorial 2026-11-20.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Marina bajo el cielo de ámsterdam sitúa a Marina bajo un cielo concreto, mientras La Rosa manchada se presenta con una rosa. El día después del silencio pone el foco en un día posterior al silencio, frente a la imagen floral de Yuliani Valentina Gómez Cuero.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370168681",
+        "isbn-9791370674175"
       ]
     }
   ],

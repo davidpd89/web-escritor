@@ -1,30 +1,41 @@
 {
   "id": "isbn-9791388385292",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en acercarse al budismo sin identificarse previamente con esta tradición religiosa. Su relación con la espiritualidad y la autoayuda lo sitúa fuera de las lecturas destinadas exclusivamente al estudio histórico de las religiones.",
+      "texto": "Budismo para no budistas: 52 (Espiritualidad) se dirige por su propio título a quien no se identifica como budista. Juan José Trigás Rodríguez lo firma dentro de religión y espiritualidad.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Mandala Ediciones contiene 180 páginas en castellano. Su extensión permite alternar la lectura continuada con sesiones de reflexión y utilizar el ejemplar físico para subrayar conceptos o incorporar anotaciones personales.",
+      "texto": "Budismo para no budistas: 52 (Espiritualidad) se vende en tapa blanda de Mandala Ediciones, con 180 páginas en castellano. El 52 del título lo sitúa en Espiritualidad y no consta edición digital ni en audio.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Joyas del budismo. comparte el budismo como materia central, con un título que lo presenta como joyas. Budismo para no budistas: 52 (Espiritualidad) se diferencia por dirigirse expresamente a no budistas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788495094933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b720462fd41e615",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e6a42d592da685e8",
+  "origen": "meta-web"
 }

@@ -1,26 +1,46 @@
 {
   "id": "isbn-9791388390036",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con directivos, responsables de equipos y profesionales de recursos humanos interesados en desarrollar sus competencias de liderazgo. Su atención a las relaciones laborales y la dirección de personas lo diferencia de los libros centrados en contabilidad, fiscalidad o análisis económico.",
+      "texto": "César Piqueras Gómez de Albacete se dirige a quienes dirigen equipos y necesitan decidir, motivar e influir mejor. Mandos intermedios y perfiles de recursos humanos figuran entre los destinatarios citados.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Diez capacidades van de pensar de forma estratégica y exponencial a gestionar las emociones propias. Conversaciones desafiantes, empatía y desarrollo del talento ajeno completan el recorrido práctico.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 188 páginas y permite anotar conceptos relacionados con la gestión de equipos para consultarlos en el trabajo. La versión Kindle facilita la lectura durante los desplazamientos y la búsqueda de términos concretos sin transportar el ejemplar físico.",
+      "texto": "188 páginas en tapa blanda de Profit Editorial tienen alternativa en Kindle. Las 10 Habilidades Directivas Que Marcan La Diferencia: Lleva tu liderazgo a un siguiente nivel consta en ambos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El punto clave: Cómo liderar con visión estratégica (Negocios) concentra el liderazgo en la visión estratégica. Aquí son diez habilidades, desde la ética hasta comunicar para influir.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387936570"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa8ac75854e875bf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4244126ccd5b4b6e",
+  "origen": "meta-web"
 }

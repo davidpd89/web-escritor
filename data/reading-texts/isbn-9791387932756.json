@@ -1,27 +1,45 @@
 {
   "id": "isbn-9791387932756",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales de enfermería que trabajan con pacientes con obesidad tratados con agonistas del receptor GLP-1. No encaja con quien busque una guía general de adelgazamiento ni una lectura divulgativa sin base clínica.",
+      "texto": "Revisión sistemática de Luis Javier López Pérez sobre la actuación enfermera ante pacientes con obesidad tratados con agonistas del receptor Glp-1. Sirve a profesionales o estudiantes sanitarios que buscan síntesis clínica de corta extensión.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para consultar sus 50 páginas en el trabajo o en clase. Esa brevedad lo hace práctico como texto de consulta puntual, no como manual extenso de referencia.",
+      "texto": "Intervención Enfermera en Pacientes con Obesidad Tratados con Agonistas del Receptor Glp-1: Revisión Sistemática. consta de 50 páginas en tapa blanda. Grupo Editor RCA SL publica esta edición en castellano el 2026-10-31 sin alternativas digitales.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el marco asistencial y sanitario con Cuidados de enfermería en pacientes críticos con shock hipovolémico, de Daniel Linares Sevilla, José López Vicente, Alejandra Martínez Soto, María Folguerias Pérez, Víctor José Bernal González, Cristina Valdés Salmerón, Annia Moya Boix, César Julián Chozas, pero se ciñe al manejo farmacológico de la obesidad. A diferencia de Activos Innovadores en Dermocosmética: Mecanismo de Acción y Evidencia Científica, de Susana García Lastra, centra su revisión en la práctica enfermera.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387932817",
+        "isbn-9791388402883"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c67ddf32cc19a179",
-  "origen": "meta-web"
+  "fuente_hash": "b2c22a485a045f65",
+  "origen": "gemini-web"
 }

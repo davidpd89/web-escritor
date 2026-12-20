@@ -1,31 +1,50 @@
 {
   "id": "isbn-9788497156899",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manejar la Biblia y leer la Sagrada Escritura es lo que propone Óscar García Aguado en 292 páginas. No encaja con quien busque una novela o un estudio ajeno a la religión y la espiritualidad.",
+      "texto": "Óscar García Aguado enseña a manejar la Biblia para disfrutar y asombrarse con la lectura de la Sagrada Escritura, según el subtítulo. El volumen, de 292 páginas, pertenece a Nueva Evangelización.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Manejar la Biblia es la cuestión práctica que anuncia el título, unida a disfrutar y asombrarse con la lectura de la Sagrada Escritura. Nueva Evangelización da el marco de la colección.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Óscar García Aguado propone aprender a manejar la Biblia y leer la Sagrada Escritura en 292 páginas de religión y espiritualidad, en tapa blanda para tener el libro abierto junto a la Biblia, marcar páginas y consultar apartados en una mesa o en un grupo. No figura Kindle entre los formatos disponibles, así que no hay lectura en el móvil ni búsqueda de una palabra dentro del texto con un toque. Quien estudie con dos libros a la vez y con notas al margen aprovechará el papel. Quien solo lea en pantalla no tendrá alternativa digital en esta ficha.",
+      "texto": "Óscar García Aguado publica en Editorial Ciudad Nueva un volumen de 292 páginas en tapa blanda, fechado el 2026-05-27. Aprende a manejar la Biblia: Para disfrutar y asombrarse con la lectura de la Sagrada Escritura (Nueva Evangelización) está en castellano. No constan Kindle, audiolibro ni otro formato disponible.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La lectura infinita: La Biblia y su interpretación (El mundo de la Biblia) también gira sobre la Biblia, desde su interpretación. Aprende a manejar la Biblia: Para disfrutar y asombrarse con la lectura de la Sagrada Escritura (Nueva Evangelización) pone el acento en aprender a manejarla.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410632714"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "efc6f0a875497aa6",
+  "fuente_hash": "646464c2473c6c35",
   "origen": "meta-web"
 }

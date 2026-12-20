@@ -4,37 +4,59 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en filosofía y religión y espiritualidad, en concreto en la esencia del vedanta que anuncia el título. No encaja con quien busca narrativa o una introducción muy breve, porque tiene 308 páginas.",
+      "texto": "Vedantasara: La esencia del vedanta (Pliegos de Oriente) introduce al lector en el advaita vedanta mediante un tratado filosófico y espiritual de Sadananda Yogindra. Su carácter de manual introductorio, utilizado en monasterios y universidades de la India, permite estudiar los fundamentos de esta tradición adualista.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Editorial Trotta presenta Vedantasara: La esencia del vedanta (Pliegos de Oriente) en una edición bilingüe traducida directamente del sánscrito al castellano. El trabajo utiliza la edición crítica de Jacob, comentarios antiguos, traducciones modernas y enseñanzas orales de maestros tradicionales indios.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El advaita vedanta constituye el eje de Vedantasara: La esencia del vedanta (Pliegos de Oriente), que sintetiza su metafísica y su dimensión espiritual. Sadananda Yogindra desarrolla el ideal del javanmukta, el sabio que reconoce directamente su identidad esencial con el brahman, entendido como lo Absoluto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se tiene el volumen físico de 308 páginas para subrayar y consultar. En Kindle se lleva en el móvil o en un lector y ocupa menos espacio, aunque se pierde el manejo del papel.",
+      "texto": "Vedantasara: La esencia del vedanta (Pliegos de Oriente) puede adquirirse en tapa blanda o Kindle. El volumen físico de Editorial Trotta contiene 308 páginas y tiene fecha de publicación del 25 de enero de 2027; Kindle ofrece la alternativa digital de este tratado de Sadananda Yogindra.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Advaita-Vedanta: Blanco y en botella., de Antonio Plana, porque ambos títulos remiten al vedanta. Se diferencia de Apariencia y vacuidad: 09 (Biblioteca de Sabiduría y Compasión), de Dalai Lama, Thubten Chodron, cuyo título plantea otros conceptos y otra autoría.",
+      "texto": "Bhagavad Gita (edición bilingüe sánscrito-español): con introducción de un profesor de la Universidad de Cambridge comparte con Vedantasara: La esencia del vedanta (Pliegos de Oriente) la presentación bilingüe de un texto de la tradición espiritual india. La diferencia está en el contenido: la obra de Sadananda Yogindra funciona como manual introductorio al advaita vedanta, mientras que la Bhagavad Gita incorpora una introducción académica.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399101379",
-        "isbn-9788495094995"
+        "isbn-9788491050704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89f0dbd00671643e",
-  "origen": "meta-web"
+  "fuente_hash": "c4e43e10c169c9dc",
+  "origen": "copilot-web"
 }

@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una novela corta en castellano; con 176 páginas se lee en pocas sesiones. No encaja con quien busque poesía, ensayo o una trama de misterio histórico.",
+      "texto": "La dependienta (EDICIÓN LUJO), de Sayaka Murata, pertenece a la narrativa contemporánea y presenta una protagonista identificada por su ocupación. Su planteamiento editorial la sitúa entre las novelas de ficción contemporánea, mientras que el título vincula directamente la identidad del personaje con el trabajo de dependienta.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 176 páginas que hacen que la edición de Duomo Ediciones resulte sólida para conservar y regalar. Al ser tapa dura, se maneja bien como ejemplar único en estantería.",
+      "texto": "Duomo Ediciones presenta La dependienta (EDICIÓN LUJO) en tapa dura, con una extensión de 176 páginas en castellano. Esta publicación de Sayaka Murata lleva la denominación EDICIÓN LUJO y está fechada editorialmente el 28 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ella y su gato (EDICIÓN LUJO), de Makoto Shinkai y Naruki Nagakawa, comparte con La dependienta (EDICIÓN LUJO), de Sayaka Murata, la presentación editorial identificada como EDICIÓN LUJO. La primera sitúa en su título la relación entre una persona y su gato, mientras que la segunda identifica a su protagonista mediante su ocupación de dependienta. Ambas pertenecen al ámbito de la narrativa contemporánea del catálogo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387574888"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "465c0fa3e8515319",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un relato en primera persona sobre voluntad y poder personal, firmado por Carilene Cruz Ayala. Resulta menos afín a quien busque una novela o un manual práctico, porque el libro se presenta como testimonio y reflexión.",
+      "texto": "El descubrimiento de la voluntad y del poder personal es el eje de Mi voluntad: El Descubrimiento de Mi Poder, de Carilene Cruz Ayala. Su planteamiento en primera persona y su vinculación con las memorias y la espiritualidad lo sitúan entre las lecturas para adultos interesados en experiencias personales de autoconocimiento.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,21 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es la tapa blanda de Editorial Mundo Latino, publicada el 30 de junio de 2026, con 128 páginas en castellano. Esa brevedad permite leer Mi voluntad: El Descubrimiento de Mi Poder, de Carilene Cruz Ayala, en pocas sesiones y volver a pasajes concretos sin buscar entre un volumen largo. El papel se presta a subrayar y a prestar el ejemplar, y su tamaño lo hace cómodo para leer en casa o fuera de ella.",
+      "texto": "Editorial Mundo Latino publica Mi voluntad: El Descubrimiento de Mi Poder en tapa blanda, con 128 páginas en castellano. Esta edición está identificada con el ISBN 9798905533310 y tiene fecha de publicación editorial del 2026-06-30.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Predestinado?: Dastugue: alumbrando caminos comparte con Mi voluntad: El Descubrimiento de Mi Poder el interés por las experiencias personales relacionadas con el destino y la capacidad de decidir. Valentín Leal plantea la cuestión de la predestinación a través de Dastugue, mientras que Carilene Cruz Ayala sitúa el descubrimiento de la propia voluntad en el centro de su título.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789564242323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "61dceafc939dd332",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

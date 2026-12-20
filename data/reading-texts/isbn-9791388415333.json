@@ -4,30 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía en castellano dispuestos a afrontar 366 páginas en una edición de Círculo Lector. Quienes busquen relatos breves o tramas realistas encontrarán aquí una propuesta distinta.",
+      "texto": "La torre de Édel combina fantasía y conflicto sentimental alrededor de una mujer que debe decidir su futuro matrimonial. Maribel Muñoz González sitúa a Édel ante tres pretendientes y una elección condicionada por un desconocido, mientras un presagio introduce la posibilidad de que su destino esté sometido a fuerzas antiguas.",
       "evidencias": [
-        "categorias",
-        "idioma",
-        "numero_paginas",
-        "editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Édel vive en una sociedad que espera de las mujeres el matrimonio y la maternidad como obligaciones vinculadas a la descendencia. Aunque puede escoger entre tres candidatos, la intervención de un desconocido influye en su porvenir. Durante el desplazamiento hacia su nuevo hogar aparece una señal inquietante que transforma su decisión personal en una cuestión relacionada con el destino y poderes anteriores al mundo conocido.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de 366 páginas resulta manejable para el trayecto diario y cómoda de transportar en esta edición de Círculo Lector en castellano. Es el único formato disponible de La torre de Édel, de Maribel Muñoz González, con fecha de publicación prevista para el 21 de diciembre de 2026. Quienes busquen tapa dura, lectura en Kindle o escucha en audiolibro no disponen de esas opciones en esta ficha.",
+      "texto": "La torre de Édel tiene una edición de 366 páginas en tapa blanda, publicada en castellano por Círculo Lector. El volumen de Maribel Muñoz González lleva el ISBN 9791388415333 y tiene como fecha editorial el 21 de diciembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
         "titulo",
         "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una tempestad para matar un beso: La balada del fuego solar 2 comparte con La torre de Édel el peso del destino en una historia de fantasía. La obra de Julia Dippel parte de un destino que ya se ha pronunciado, mientras que Maribel Muñoz González presenta a Édel ante una elección matrimonial y un presagio que cuestiona su libertad para decidir. De las 5 Eras. 1 Continenthar: Continenthar también vincula el destino con fuerzas extraordinarias, concretamente con las estrellas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410399327",
+        "isbn-9788410920187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec35baf9a593c915",
-  "origen": "gemini-web"
+  "fuente_hash": "46e24a42237b35cc",
+  "origen": "copilot-web"
 }

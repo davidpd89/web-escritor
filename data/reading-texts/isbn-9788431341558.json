@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788431341558",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere apuntes sobre el misterio eucarístico desde la teología católica, con texto breve y estructurado. No encaja con quien busca una novela histórica o un tratado extenso de liturgia comparada.",
+      "texto": "Concebido como apuntes sobre el misterio eucarístico, el volumen de Pablo Blanco Sarto combina formación teológica y estudio guiado. Sus 280 páginas priorizan la sistematización conceptual frente a la narración.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 280 páginas se llevan fácil en mochila y permiten anotaciones al margen. No hay otras opciones, así que la lectura es en papel.",
+      "texto": "Ediciones Universidad de Navarra, S.a. edita este título en tapa blanda con 280 páginas en castellano. El catálogo no incluye otras variantes de formato para la publicación del 2026-08-28.",
       "evidencias": [
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Joseph Ratzinger / Benedicto XVI . Un mapa de sus ideas ( 2ª ed.), de Pablo Blanco Sarto comparte autor y base teológica, aunque opera como cartografía general de ideas y no como apuntes centrados en la eucaristía. Historia de la moral cristiana: Escritura, tradición y reflexión teológica (Astrolabio Religión), de Arturo José Bellocq Montano, Franscisco Javier Insa Gómez trata la tradición doctrinal con un arco moral más amplio.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788422024613",
+        "isbn-9788431341008"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "306b6f6272c3a6b2",
-  "origen": "meta-web"
+  "fuente_hash": "8dcc5eb8be3ea90f",
+  "origen": "gemini-web"
 }

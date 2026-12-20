@@ -1,29 +1,44 @@
 {
   "id": "isbn-9791399057980",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Laura S. González de Araújo plantea ser muchas y una íntima desconocida en narrativa contemporánea de 192 páginas. Quien busque una trama de género muy marcada encontrará una propuesta más interior.",
+      "texto": "Laura S. González de Araújo escribe Ser muchas y una íntima desconocida como ensayo con cercanía a la narrativa contemporánea. El título plantea una identidad plural y a la vez desconocida para la lectora adulta.",
       "evidencias": [
         "autores",
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "192 páginas se leen en tapa blanda de Editorial Dos Bigotes o en Kindle. El papel conviene para marcar pasajes; Kindle, para llevarlo junto a otros libros en el móvil.",
+      "texto": "Editorial Dos Bigotes ofrece Ser muchas y una íntima desconocida en tapa blanda con 192 páginas y también en Kindle. La alternativa es entre el ejemplar impreso y la lectura digital de Laura S. González de Araújo.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Borracha menor, de Sofía Balbuena, sirve como comparación breve de escritura contemporánea en primera persona sugerida por el título. Ser muchas y una íntima desconocida, de Laura S. González de Araújo, se distingue por formular la identidad como muchas y una a la vez.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788417417444"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54dbff9768a56d68",
+  "fuente_hash": "5e765c127cad6a31",
   "origen": "meta-web"
 }

@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de relatos de Bernardo Pérez de Buerres Ramírez que prefieren piezas breves frente a una novela continua. Relatos Para Visitar La Isla Mancera anuncia un lugar concreto en el título y se queda en 150 páginas. No encaja con quien busca poesía ni con quien quiere una trama larga con un único hilo.",
+      "texto": "Bernardo Pérez de Buerres Ramírez reúne relatos vinculados a la Isla Mancera en 150 páginas. Relatos Para Visitar La Isla Mancera se lee por piezas breves, con ese lugar como referencia del título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, cómoda para leer relatos sueltos en casa, en transporte o entre actividades. Con 150 páginas no resulta voluminoso y se puede dejar y retomar sin perder el hilo de una novela. Para regalo es un ejemplar ligero; para anotar márgenes, el papel permite hacerlo directamente.",
+      "texto": "Independently Published lo ofrece en tapa blanda, en castellano. Son 150 páginas para Relatos Para Visitar La Isla Mancera, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Palabras en Sinfonía: Casi Poesía y Relatos comparte autor y mezcla casi poesía con relatos, frente al anclaje en la Isla Mancera de este título. París: Más Allá de los Campos Elíseos: Novo Codex Editions cambia la Isla Mancera por París y los Campos Elíseos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798397217422",
+        "isbn-9798988971177",
+        "isbn-9798846010758"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a362dfa257670aff",
+  "fuente_hash": "312fc5894e65f2fc",
   "origen": "meta-web"
 }

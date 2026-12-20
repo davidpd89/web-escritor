@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la poesía en castellano que buscan incorporar un volumen breve a sus lecturas habituales. Sus 86 páginas ofrecen una alternativa a quienes prefieren el género poético frente a las novelas o los textos de carácter práctico.",
+      "texto": "Edificaciones civiles contraintuitivas: 020 (poesía), de Luis Alemañ, pertenece a una colección identificada expresamente con la poesía. Su título combina referencias a construcciones civiles y a lo contraintuitivo, una asociación conceptual que caracteriza la presentación de esta obra poética.",
       "evidencias": [
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 86 páginas en un volumen de extensión reducida que resulta manejable para alternar la lectura en casa y fuera de ella. El formato físico permite marcar pasajes y regresar a determinadas páginas durante la relectura.",
+      "texto": "Edificaciones civiles contraintuitivas: 020 (poesía) tiene 86 páginas y se publica en tapa blanda. Ediciones Franz presenta este volumen de Luis Alemañ en castellano, con el ISBN 9788412979190; el título lo identifica como el n.º 020.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Andamios invisibles comparte con Edificaciones civiles contraintuitivas: 020 (poesía) el uso de imágenes relacionadas con la construcción dentro de títulos poéticos. Manuel Pinos Quílez recurre a la figura de los andamios y su invisibilidad, mientras Luis Alemañ contrapone las edificaciones civiles con la idea de lo contraintuitivo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410241886"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9ecf4283c9aec406",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

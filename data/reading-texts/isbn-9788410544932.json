@@ -1,33 +1,46 @@
 {
   "id": "isbn-9788410544932",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja en salud y ciencia y quiere conocer los mecanismos terapéuticos de los polifenoles. No encaja con quien busque recetas o consejos generales de alimentación, porque el tema es el mecanismo terapéutico.",
+      "texto": "Los mecanismos terapéuticos de los polifenoles constituyen el objeto de estudio de Mecanismos terapéuticos de los polifenoles. Beatriz Cabrera Sánchez y Eva González del Campo firman una obra situada en el ámbito de la salud y la ciencia. Su temática se centra en los polifenoles desde una perspectiva relacionada con sus mecanismos terapéuticos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Monsalvez2007 S.l., en castellano, con 60 páginas. Esa extensión permite leer completo Mecanismos terapéuticos de los polifenoles, de Beatriz Cabrera Sánchez, Eva González del Campo, en una sesión y volver a un apartado concreto al repasar. En papel se puede subrayar y llevar junto a otros apuntes de salud y ciencia sin cargar con un manual extenso.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "numero_paginas",
         "titulo",
         "autores",
         "categorias",
         "sinopsis_editorial"
       ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Mecanismos terapéuticos de los polifenoles se presenta en tapa blanda y tiene 60 páginas. La edición en castellano corresponde a Monsalvez2007 S.l. y está fechada el 18 de septiembre de 2026. El volumen de Beatriz Cabrera Sánchez y Eva González del Campo lleva el ISBN 9788410544932.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Autoinmunidad: Mecanismos, Fisiopatología y Autoanticuerpos en la práctica clínica comparte con Mecanismos terapéuticos de los polifenoles el interés por los mecanismos relacionados con la salud. La obra de Alicia Hita Ruiz, Cristina Guirao Blázquez y sus coautores se centra en la autoinmunidad y los autoanticuerpos; Beatriz Cabrera Sánchez y Eva González del Campo delimitan su estudio a los polifenoles y sus mecanismos terapéuticos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410545007"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "166bb88f3ca0029a",
-  "origen": "meta-web"
+  "fuente_hash": "e9599bebc35ea961",
+  "origen": "copilot-web"
 }

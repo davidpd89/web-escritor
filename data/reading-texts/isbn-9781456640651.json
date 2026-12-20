@@ -1,28 +1,45 @@
 {
   "id": "isbn-9781456640651",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en religión, alienígenas y sociedades secretas según su propio subtítulo. No encaja con quien busque divulgación científica o una novela de aventuras convencional.",
+      "texto": "Lucifera, Alienígenas, los Illuminati y el Destino de la Humanidad componen el subtítulo de Lucien Mars y definen su mezcla de historia secreta y espiritualidad. Con 380 páginas, desarrolla esa tesis en formato largo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se leen en papel las 380 páginas de Lucien Mars y se marcan los pasajes sobre Lucifera, los alienígenas y los Illuminati que anuncia el título. En Kindle se lleva completo en el móvil, se busca un término concreto y se consulta una parte sin hojear todo el volumen. Para anotar al margen y volver a notas propias, el papel da más juego; para consultar fuera de casa, el formato digital pesa menos.",
+      "texto": "380 páginas en tapa blanda o edición Kindle son las dos opciones de Ebookit.com para La última cosecha, de Lucien Mars, publicada en 2023. El subtítulo sobre Lucifera, Alienígenas y los Illuminati es el mismo en ambas presentaciones en castellano.",
       "evidencias": [
         "numero_paginas",
-        "autores",
+        "formatos_disponibles",
+        "editorial",
         "titulo",
-        "formatos_disponibles"
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor) comparte lo secreto, pero lo aplica a la alquimia y no a Lucifera o los Illuminati. Disipando las Nieblas del Destino: Guía elemental para las artes adivinatorias comunes se orienta a las artes adivinatorias, un uso distinto del relato de Lucien Mars.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388032585",
+        "isbn-9781257376391"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3bfaf59257985b3e",
+  "fuente_hash": "0323cf0f4d615c17",
   "origen": "meta-web"
 }

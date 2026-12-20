@@ -1,31 +1,41 @@
 {
   "id": "isbn-9788419043542",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Petites Luxures y busca un libro de arte sobre primeras veces. No encaja con quien espera un texto narrativo largo, porque son 112 páginas en clave visual.",
+      "texto": "Petites Luxures aparece como autor y en el propio título de El libro de las primeras veces. Petites Luxures (ARTE). Son 112 páginas dentro de la referencia ARTE de Cinco Tintas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura, con 112 páginas, en la edición de Cinco Tintas de El libro de las primeras veces. Petites Luxures (ARTE). Ese formato protege un volumen de arte y diseño pensado para hojear, dejar a la vista y regalar sin que se doble como una tapa blanda. Es el único formato disponible, sin edición digital para verlo en pantalla.",
+      "texto": "Cinco Tintas lo publica en tapa dura, con 112 páginas. No consta otra presentación entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "titulo",
-        "categorias"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Artemisia Gentileschi. Una vida en imágenes (ARTE) comparte la marca ARTE, pero organiza su contenido alrededor de Artemisia Gentileschi. Frida Kahlo. Una vida en imágenes (ARTE) hace lo propio con Frida Kahlo, mientras este título se ordena por las primeras veces.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387934279",
+        "isbn-9791387934262"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "44de90341a956223",
+  "fuente_hash": "8e800a8ea259fb34",
   "origen": "meta-web"
 }

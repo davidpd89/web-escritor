@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788418655593",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ocio y tiempo libre y Ocio y aficiones clasifican la Guía completa para el entrenamiento con Landmine: Aumenta tu fuerza, desarrolla tu masa muscular y mejora tu capacidad funcional, de David Otey y Joe Drake. Sus 272 páginas no sirven a quien busque ficción.",
+      "texto": "David Otey y Joe Drake explican el entrenamiento con Landmine con tres objetivos en el subtítulo: fuerza, masa muscular y capacidad funcional. Es una guía práctica sobre ese sistema concreto, no un programa general sin implemento.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "272 páginas en tapa blanda de Ediciones Tutor forman una guía para consultar antes de entrenar y dejar junto al material sin depender de batería. David Otey y Joe Drake firman un volumen que se abre por una sección, se marca con pestañas y se guarda en una estantería de casa. No hay Kindle entre los formatos disponibles para abrirlo en el móvil en el gimnasio.",
+      "texto": "Ediciones Tutor reúne la guía de entrenamiento con Landmine de David Otey y Joe Drake en un volumen en castellano de 272 páginas en tapa blanda. Su ISBN es 9788418655593 y la fecha de publicación indicada es 2026-02-10. No hay Kindle ni audiolibro entre los formatos disponibles, así que los objetivos de fuerza, masa muscular y capacidad funcional quedan en la edición impresa.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "autores"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ciencia de la escalada y otras mentiras: De la teoría a la realidad, de Gonzalo Riobó Brosse, también trata una práctica física, pero centrada en la escalada. Guía completa para el entrenamiento con Landmine se distingue por nombrar el Landmine y los objetivos de fuerza y masa muscular en su título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498297270"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6c4b49f8360f6d0",
+  "fuente_hash": "00641ee69e05b4bc",
   "origen": "meta-web"
 }

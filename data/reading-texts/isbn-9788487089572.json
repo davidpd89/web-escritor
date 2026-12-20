@@ -1,28 +1,41 @@
 {
   "id": "isbn-9788487089572",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido principalmente a lectores con intereses académicos o profesionales en farmacología y tratamientos farmacológicos. Su especialización en enfermedades cardiovasculares, renales y hematológicas lo distancia de los libros de salud general destinados a lectores sin formación sanitaria.",
+      "texto": "Patologías cardiovasculares, renales y hematológicas delimitan el campo de este manual de farmacología y farmacoterapia. Juan Tamargo Menéndez, Eva Delpón Mosquera y Ricardo Caballeto Collado firman una obra de consulta especializada en esos tres ámbitos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 476 páginas dedicadas a la farmacología y la farmacoterapia de distintos grupos de enfermedades. El soporte impreso permite subrayar conceptos, incorporar marcadores y consultar contenidos durante las sesiones de estudio sin depender de una pantalla.",
+      "texto": "Consejo General de Colegios Oficiales de Farmaceúticos edita el manual en tapa blanda. Son 476 páginas en castellano para Farmacología y farmacoterapia de las patologías cardiovasculares, renales y hematológicas.",
       "evidencias": [
         "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Actualizaciones en procedimientos quirúrgicos oncológicos de cirugía general y del aparato digestivo también se mueve en terreno sanitario especializado. La diferencia está en el foco: cirugía oncológica allí, farmacología y farmacoterapia de patologías cardiovasculares, renales y hematológicas aquí.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370476557"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "873a69a4806fc399",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ea2990f6f4525df3",
+  "origen": "meta-web"
 }

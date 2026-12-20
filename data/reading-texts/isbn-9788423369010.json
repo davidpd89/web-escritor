@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Félix G. Modroño firma Tierra de sueños (Áncora & Delfín) como novela histórica de 448 páginas. Quien busque ensayo histórico sin ficción o una novela contemporánea breve irá a otro título.",
+      "texto": "Félix G. Modroño firma Tierra de sueños (Áncora & Delfín), novela histórica de Ediciones Destino. Quien sigue la colección Áncora & Delfín y busca historia novelada tiene aquí su referencia inmediata.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuatrocientas cuarenta y ocho páginas pesan menos en Kindle para leer fuera de casa. La tapa blanda queda para quien prefiera papel y marcar páginas.",
+      "texto": "Áncora & Delfín da dos salidas a Tierra de sueños de Félix G. Modroño: tapa blanda y Kindle en Ediciones Destino. El papel se identifica con ISBN 9788423369010, fecha 2026-01-14 y 448 páginas en castellano. Esa extensión hace que la elección sea entre un tomo histórico voluminoso y su equivalente Kindle.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma",
+        "isbn13",
+        "categorias",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Malavecina (Áncora & Delfín), de Martí Gironell, comparte colección con Tierra de sueños (Áncora & Delfín), pero cambia de autor y de título. La espada del rey: 3 (Áncora & Delfín), de Jaume Clotet Planas, anuncia además un rey y una espada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423369423",
+        "isbn-9788423370634"
       ]
     }
   ],

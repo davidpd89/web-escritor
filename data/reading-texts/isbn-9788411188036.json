@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788411188036",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la teoría de la fotografía y en los cambios que introduce la tecnología en la imagen. Encaja menos con quienes buscan instrucciones para manejar una cámara o aprender a utilizar herramientas de inteligencia artificial.",
+      "texto": "Enric mira Pastor y Raúl Rodríguez Ferrándiz recorren el paso de la fotografía digital a la inteligencia artificial. Quien siga el debate sobre la “mort de la fotografia” encuentra ese arranque situado a finales de los años huitanta.",
       "evidencias": [
+        "autores",
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 502 páginas dedicadas al estudio de la evolución de la imagen fotográfica. Su formato físico permite marcar pasajes, incorporar notas y volver a los argumentos anteriores durante una lectura de estudio.",
+      "texto": "Enric mira Pastor y Raúl Rodríguez Ferrándiz firman el número 55 de Estètica&Crítica, fechado el 2026-10-26. Publicacions de la Universitat de València lo edita en castellano con 502 páginas en tapa blanda y sin otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "titulo",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diseño asistido por IA: Guía práctica de inteligencia artificial para creativos (TÍTULOS ESPECIALES), de Anna María López López, se anuncia como guía práctica para creativos. La deriva posfotográfica: De la fotografía digital a la inteligencia artificial: 55 (Estètica&Crítica) plantea una deriva histórica y crítica de la imagen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788441552890"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2172b4eda348d32",
-  "origen": "chatgpt-web"
+  "fuente_hash": "567b9b7c9e27baf7",
+  "origen": "meta-web"
 }

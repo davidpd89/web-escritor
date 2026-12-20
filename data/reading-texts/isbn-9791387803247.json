@@ -1,28 +1,46 @@
 {
   "id": "isbn-9791387803247",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes e ingenieros que necesitan analizar y diseñar sistemas discretos y practicar con MATLAB. No encaja con quien busque divulgación general ni una introducción sin matemáticas ni ejercicios.",
+      "texto": "MATLAB® vertebra el trabajo práctico de Control discreto, un manual de 740 páginas orientado a quien estudia o diseña sistemas discretos. Basil Mohammed Al-Hadithi prioriza conceptos esenciales sobre desarrollos matemáticos farragosos e incorpora 160 problemas resueltos paso a paso en esta tercera edición. Encaja con estudiantes de ingeniería y técnicos que buscan validar hipótesis hasta el hardware real.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 740 páginas y sus 160 problemas resueltos piden una lectura de trabajo, con el libro abierto junto al ordenador. Al ser el único formato disponible, es la opción para estudiar y consultar durante el curso.",
+      "texto": "Garceta (texto) edita Control discreto exclusivamente en tapa blanda, con 740 páginas en castellano. El registro de edición indica Tapa blanda · Garceta (texto) y fecha del 27 de noviembre de 2026, sin alternativa digital ni en audio en el catálogo.",
       "evidencias": [
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "«Agentes de IA en acción. Segunda Edición: Flujos de trabajo inteligentes con LLM, MCP, A2A y mucho más (TÍTULOS ESPECIALES)» coincide con Control discreto en el terreno técnico aplicado, pero se centra en flujos de software y agentes. Control discreto, en cambio, recorre la teoría de control discreto y su traslado a hardware real en 740 páginas. Frente a «Fundamentos de ciberseguridad en inteligencia artificial», el enfoque se aparta de la protección ante amenazas digitales.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788490526163",
+        "isbn-9788441553132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6105fd9d80e82d7",
-  "origen": "meta-web"
+  "fuente_hash": "49b4fb2d0fd45f51",
+  "origen": "gemini-web"
 }

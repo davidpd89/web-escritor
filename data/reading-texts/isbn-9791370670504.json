@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una obra de Jose Gamia Sunday de 286 páginas y aceptan entrar en ella sin conocer de antemano su argumento. Quien necesite una sinopsis detallada antes de decidir encontrará poca información en esta ficha.",
+      "texto": "Jose Gamia Sunday titula su libro de fantasía 3 en números arábigos, sin personaje ni lugar en el título. El número es la referencia que lo identifica frente a otros títulos de fantasía del catálogo. Grupo Editorial Círculo Rojo lo publica en castellano el 2026-10-22.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "categorias",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en una edición de Grupo Editorial Círculo Rojo de 286 páginas. Ese formato permite leerlo en casa o fuera y guardarlo en la estantería sin que ocupe tanto como una edición de gran tamaño.",
+      "texto": "3 en números arábigos, de Jose Gamia Sunday, consta en Grupo Editorial Círculo Rojo SL solo en tapa blanda. Tiene 286 páginas en castellano, clasificado en fantasía, con fecha 2026-10-22. Sin Kindle ni audiolibro, la lectura de este título de fantasía queda en ese volumen de 286 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Jinete de Larrola, de Iván Cubero Lopez, nombra a un jinete y a Larrola en su título. 3 en números arábigos, de Jose Gamia Sunday, se identifica por un número y no por un personaje.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370676773"
       ]
     }
   ],

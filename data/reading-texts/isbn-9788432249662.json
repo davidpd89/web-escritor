@@ -4,19 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en política y en un relato en primera persona, como anuncia el título Me crie como un fascista (Los Tres Mundos), de Antonio Maestre. Quien busque ficción o un ensayo sin componente autobiográfico encontrará un enfoque más personal y político.",
+      "texto": "Me crie como un fascista (Los Tres Mundos), de Antonio Maestre, cruza biografías y memorias con ensayo y política y actualidad. Seix Barral lo sitúa en Los Tres Mundos y también en narrativa contemporánea y poder y política. Son 240 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de 240 páginas facilita leerlo en papel y marcar pasajes para volver a ellos. En Kindle se consulta en el móvil en cualquier momento y en audiolibro se sigue escuchando, útil para trayectos o paseos.",
+      "texto": "240 páginas en tapa blanda componen la edición de Seix Barral de Me crie como un fascista (Los Tres Mundos). Kindle y audiolibro constan también para Antonio Maestre en castellano. No figura tapa dura entre los formatos disponibles.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Examen de mi padre (Mapa de las lenguas) (Hispánica), de Jorge Volpi, pone el foco en el padre. Me crie como un fascista (Los Tres Mundos), de Antonio Maestre, lo pone en criarse como un fascista.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420431420"
       ]
     }
   ],

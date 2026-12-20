@@ -1,28 +1,40 @@
 {
   "id": "isbn-9788418255878",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes y profesionales de la edificación interesados en las aplicaciones del álgebra lineal. Su orientación matemática responde a necesidades de formación técnica, más que a la búsqueda de una introducción general a la construcción.",
+      "texto": "Álgebra lineal aplicada a la Edificación, de Cristina Sardón Muñoz, traslada esa materia matemática al ámbito de la edificación. Su extensión de 155 páginas lo sitúa como manual de estudio concentrado en esa aplicación concreta.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 155 páginas en un volumen manejable para llevar a clase o consultar durante el estudio. El soporte impreso permite tomar anotaciones junto a los contenidos matemáticos.",
+      "texto": "Cristina Sardón Muñoz firma un volumen en tapa blanda de 155 páginas. No hay Kindle ni audiolibro entre los formatos de Álgebra lineal aplicada a la Edificación.",
       "evidencias": [
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gestión y verificación de la calidad en la edificación (Grado en Edificación y Doble Grado en Edificación y ADE) comparte el campo de la edificación, pero se centra en la calidad. Álgebra lineal aplicada a la Edificación, en cambio, pone el acento en el álgebra lineal como herramienta de esa disciplina.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418255892"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8809d4415afa40a7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6bb228626e6473a2",
+  "origen": "meta-web"
 }

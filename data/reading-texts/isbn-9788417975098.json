@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de aventuras que quieren seguir a Maqroll el Gaviero en un volumen amplio de Álvaro Mutis, con 656 páginas en tapa dura. Es una lectura para avanzar por empresas y tribulaciones del personaje, no para terminar en una tarde. No encaja con quien busque un libro infantil, una novela breve o una historia cerrada en pocas páginas.",
+      "texto": "Maqroll el Gaviero protagoniza el título de Empresas y tribulaciones de Maqroll el Gaviero: Enterprises and Tribulations of Maqroll El Gaviero (FONDO), de Álvaro Mutis. Sus 656 páginas exigen una lectura larga de aventuras.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, adecuada para conservar un volumen de 656 páginas. Ese formato pesa más que una edición ligera, así que funciona mejor para leer en casa que para llevar a diario.",
+      "texto": "RM reúne Empresas y tribulaciones de Maqroll el Gaviero: Enterprises and Tribulations of Maqroll El Gaviero (FONDO), de Álvaro Mutis, en tapa dura como único formato disponible. Son 656 páginas, una extensión que define esta edición frente a volúmenes parciales de Maqroll el Gaviero. Lleva ISBN 9788417975098, fecha 2019-12-17 y la marca FONDO en el título.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Abdul Bashur, soñador de navíos: 545 (Letras Hispánicas), también de Álvaro Mutis. La diferencia visible está en el personaje nombrado en el título, Maqroll el Gaviero frente a Abdul Bashur.",
+      "texto": "Empresas y tribulaciones de Maqroll el Gaviero I: 1 (Hispánica) y Empresas y tribulaciones de Maqroll el Gaviero II: 2 (Hispánica) reparten el mismo encabezado en dos volúmenes numerados. Abdul Bashur, soñador de navíos: 545 (Letras Hispánicas) cambia el personaje del título a Abdul Bashur.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788420476490",
+        "isbn-9788420476506",
         "isbn-9788437620718"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2974cfe38f9e0d5b",
+  "fuente_hash": "1cc4ff9e23f366a0",
   "origen": "meta-web"
 }

@@ -1,29 +1,48 @@
 {
   "id": "isbn-9788409898039",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Economía y empresa y el trabajo de CIO alrededor de boletines, tal como indica el título Hackers del ceo: Cientos de CIO han elegido los 50 boletines más valorados de la temporada 2025-2026. No encaja con quien busque novela, poesía o memorias personales.",
+      "texto": "Marcelo Castelo Rivas reúne los 50 boletines más valorados de la temporada 2025-2026 según cientos de CIO. Hackers del ceo se clasifica en Economía y empresa, con 278 páginas en castellano. El interés está en esa selección de boletines y en el perfil CIO citado en el subtítulo.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "autores"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 278 páginas sirven para consulta, subrayado y préstamo en equipo. En Kindle, el mismo contenido de Marcelo Castelo Rivas se lleva entero en el móvil para revisar los 50 boletines.",
+      "texto": "278 páginas en tapa blanda y versión en Kindle componen Hackers del ceo de Marcelo Castelo Rivas. La edición en castellano está clasificada en Economía y empresa y fechada el 2026-12-01. El ISBN impreso es 9788409898039.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial",
+        "categorias",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(ADGD352PO) Transformación digital de la empresa, de María José Rivas, nombra transformación digital empresarial frente a los boletines de Marcelo Castelo Rivas. (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital añade gestión del talento.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726",
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "24f8e2736f83c1d7",
+  "fuente_hash": "1829083bd7e13c9b",
   "origen": "meta-web"
 }

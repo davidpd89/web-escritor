@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Para qué sirven las matemáticas?: 1075 (Mayor), de Manuel de León y Ágata Timón, se dirige a lectores adultos interesados en comprender la utilidad de las matemáticas desde la divulgación científica. Sus 128 páginas plantean una lectura de extensión breve; por su orientación divulgativa, se diferencia de un manual de ejercicios o de un tratado matemático especializado.",
+      "texto": "¿Para qué sirven las matemáticas?: 1075 (Mayor) plantea la utilidad de las matemáticas como pregunta central. Manuel de León y Ágata Timón firman un volumen de divulgación científica de 128 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 128 páginas de ¿Para qué sirven las matemáticas?: 1075 (Mayor) pueden leerse en tapa blanda o en Kindle. La edición impresa de Los Libros de la Catarata permite subrayar y consultar el contenido sobre papel, mientras que Kindle facilita llevar el libro en un dispositivo compatible y ajustar la lectura a los desplazamientos.",
+      "texto": "¿Para qué sirven las matemáticas?: 1075 (Mayor) consta en tapa blanda y Kindle. Los Libros de la Catarata publica el impreso con 128 páginas, dentro de Mayor. Su ISBN es 9788410675452.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lenguaje matemático: origen y evolución: 38 (Miradas Matemáticas) se centra en el lenguaje matemático y su evolución. ¿Para qué sirven las matemáticas?: 1075 (Mayor) pregunta por la utilidad de las matemáticas y pertenece a Mayor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410677104"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e503927370aa3f5a",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

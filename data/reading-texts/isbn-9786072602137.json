@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cuentos breves vinculados a la narrativa terapéutica, como indica Memorias de la Loba: Cuentos para Narrativa Terapéutica, de Tessy Reyes Rodríguez. Con 88 páginas, no encaja con quien busque una novela extensa o un manual con ejercicios.",
+      "texto": "Tessy Reyes Rodríguez reúne cuentos planteados para narrativa terapéutica en Memorias de la Loba: Cuentos para Narrativa Terapéutica. Quien busca relatos breves vinculados a la autoayuda encuentra aquí esa combinación, distinta de una novela seguida.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Memorias de la Loba: Cuentos para Narrativa Terapéutica, de Tessy Reyes Rodríguez, se ofrece en tapa blanda de Editorial Musa. Con 88 páginas, permite leer un cuento, cerrar el libro y retomarlo otro día sin el peso de una novela larga, y cabe bien para llevarlo a una sesión o a un viaje corto. Quien prefiera subrayar en pantalla o leer en el móvil no tiene esa vía entre los formatos disponibles, centrados en el ejemplar en papel.",
+      "texto": "Memorias de la Loba: Cuentos para Narrativa Terapéutica, de Tessy Reyes Rodríguez, salió el 4 de febrero de 2025 con Editorial Musa. Su única presentación recogida es la tapa blanda en castellano, de 88 páginas. El ISBN 9786072602137 identifica esa edición breve de relatos.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cuentos completos (CRONICA LATINOAMERICANA), de Diego Angelino, Memorias de la Loba: Cuentos para Narrativa Terapéutica orienta sus cuentos a un uso terapéutico. Ambos trabajan el relato breve, pero el de Tessy Reyes Rodríguez se presenta desde la autoayuda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399109221"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af99dba1eba7072f",
+  "fuente_hash": "dfc42825a80be0f0",
   "origen": "meta-web"
 }

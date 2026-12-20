@@ -1,30 +1,45 @@
 {
   "id": "isbn-9791399108262",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Shravasti Dhammika y quiere leer Un pensamiento del buda para cada dia: Extracto de los sutras del Buda como lectura diaria breve. No encaja con quien busque novela o ensayo histórico, porque el contenido gira en torno a religión y espiritualidad.",
+      "texto": "Shravasti Dhammika reúne extractos de los sutras del Buda bajo la idea de un pensamiento para cada día. Es lectura adulta de religión y espiritualidad, no una biografía continuada. Las 260 páginas se prestan a avanzar por fragmentos breves y volver a ellos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 260 páginas permiten marcar páginas y tener el libro a mano cada día. Es el único formato entre los formatos disponibles de Www.edicionesamara.com para este título.",
+      "texto": "Www.edicionesamara.com lo edita en tapa blanda como único formato disponible. El ISBN 9791399108262 corresponde a esa edición en castellano de 260 páginas. Su fecha editorial es el 30 de marzo de 2027, sin Kindle ni audiolibro.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "isbn13",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Huellas en el polvo: La vida del Buda según las fuentes más antíguas.: 2 (Tradición Theravada) comparte a Shravasti Dhammika y pasa del pensamiento diario a la vida del Buda. Claves de Mormon, de James Warr, cambia de tradición religiosa.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399108217",
+        "isbn-9780557349838"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a96d2293e89ec3fd",
+  "fuente_hash": "32bd104d940ee442",
   "origen": "meta-web"
 }

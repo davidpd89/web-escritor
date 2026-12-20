@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía y misterio en 240 páginas de James Stapleton. Quien prefiera realismo contemporáneo sin elementos de fantasía encontrará aquí una propuesta distinta.",
+      "texto": "Las doce en el Beheaded Ben, de James Stapleton, pone hora y lugar en el título: las doce y el Beheaded Ben. Insólita Editorial lo publica con 240 páginas, fechado el 2023-04-17. Ese escenario nombrado lo distingue de los afines centrados en un detective o un manuscrito.",
       "evidencias": [
+        "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Insólita Editorial es en tapa blanda y reúne 240 páginas de fantasía y misterio de James Stapleton, un tamaño manejable para leer seguido en casa o en trayectos. Quien lo busque para prestar, guardar en la estantería o llevar en una bolsa tiene en esta presentación en papel la opción disponible.",
+      "texto": "240 páginas en tapa blanda forman Las doce en el Beheaded Ben en Insólita Editorial. No constan Kindle ni audiolibro para James Stapleton en este título. La edición citada lleva fecha 2023-04-17.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El detective que tenía mariposas en el estómago (Midian), de Alfredo Álamo Marzo, centra su título en un detective. Las doce en el Beheaded Ben, de James Stapleton, centra el suyo en una hora y en el Beheaded Ben, con 240 páginas en Insólita Editorial. Cambia el foco del personaje al lugar nombrado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788494756542"
       ]
     }
   ],

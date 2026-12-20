@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Misterio y thriller que siguen a Natasha Preston y buscan una historia de Ficción en clave juvenil. No encaja con quien espera guía, ensayo o romance central, porque El acecho (Ficción) se encuadra en misterio y novela juvenil.",
+      "texto": "El acecho (Ficción), de Natasha Preston, pertenece al misterio juvenil y presenta una orientación hacia el suspense y el terror. Su clasificación editorial reúne misterio, terror y aventuras dentro de la novela juvenil. El propio título sitúa el acecho como referencia del conflicto, por lo que apunta a una lectura centrada en la amenaza y la intriga.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "El acecho (Ficción) se ofrece en tapa blanda y Kindle. La edición impresa de Crossbooks reúne 368 páginas en castellano y está identificada con el ISBN 9788408321347. Ambos formatos corresponden a la obra de misterio juvenil de Natasha Preston.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "isbn13",
         "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 368 páginas de Crossbooks funcionan para lectura continuada y préstamo. En Kindle, ese mismo texto de 368 páginas se lleva en el móvil y permite ajustar letra para leer por la noche.",
+      "modulo": "lecturas_afines",
+      "texto": "Cuenta atrás para salvarte: Un misterio romántico con páginas selladas (Ficción crossover), de Emma Colt, comparte con El acecho (Ficción), de Natasha Preston, su vinculación con el misterio y la tensión narrativa. La primera anuncia una cuenta atrás, un componente romántico y páginas selladas; El acecho se presenta como una historia juvenil de misterio con referencias editoriales al terror y las aventuras.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427255876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "14db81a170aeca7a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

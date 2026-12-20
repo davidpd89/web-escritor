@@ -1,28 +1,59 @@
 {
   "id": "isbn-9791399267693",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita De la subvención a la elección: Una reforma económico-fiscal del mecenazgo en España, de Patricia Carrera Arocha, Roxana Nicula Tanase, y trabaja temas de mecenazgo en España. No encaja con quien busca narrativa o una introducción general a la economía, porque son 44 páginas centradas en reforma económico-fiscal.",
+      "texto": "Una propuesta de reforma económico-fiscal del mecenazgo en España define este texto breve de 44 páginas firmado por Patricia Carrera Arocha y Roxana Nicula Tanase. Encaja con lectores de política y actualidad o fiscalidad que buscan un planteamiento acotado sobre incentivos y subvenciones.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El tránsito desde la subvención hacia la elección en el mecenazgo en España vertebra el análisis de Patricia Carrera Arocha y Roxana Nicula Tanase. Fundación para el Avance de la Libertad encuadra el texto en economía y política pública con 44 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda. Con 44 páginas, es una lectura breve que se presta a anotar y a llevar en una carpeta sin añadir peso.",
+      "texto": "Fundación para el Avance de la Libertad publica esta edición en castellano de 44 páginas en tapa blanda el 24 de octubre de 2026. Solo está disponible en Tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Desajustes en el mercado de la vivienda en España: Causas económicas y consecuencias sociales (Monografías), de Carlos Albert Pérez, Eva Benages Candau, Ángel García Jiménez, comparte el marco español, pero aquí el eje es la reforma fiscal del mecenazgo. Con Elección Pública: Un Manual para los Políticamente Sobrios, de John Cobin, conecta por el debate sobre incentivos públicos, con una extensión mucho menor de 44 páginas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419751140",
+        "isbn-9798905937378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b19c88f033904538",
-  "origen": "meta-web"
+  "fuente_hash": "695979380296dfaf",
+  "origen": "gemini-web"
 }

@@ -4,25 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el terror de temática vampírica que buscan una obra de considerable extensión. Sus 748 páginas encajan menos con quienes prefieren historias sobrenaturales breves o lecturas alejadas del terror.",
+      "texto": "Jonathan Green firma Drácula: La maldición del Vampiro: 2 (ACE Gamebooks), cuyo título lo identifica como el n.º 2. Interesa a quien sigue esa serie de gamebooks centrada en Drácula.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 748 páginas en castellano. La extensión del volumen favorece una lectura repartida en varias sesiones, especialmente para quienes prefieren avanzar en casa antes que transportar un libro voluminoso.",
+      "texto": "748 páginas tiene la edición de Celaeno Books en castellano. El formato disponible es tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dracula (De George bess). Edición definitiva (Comic europeo) comparte el personaje de Drácula como centro. Frente a ese volumen, este se presenta como ACE Gamebooks y su título lo identifica como el n.º 2.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467983234"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "df0b61d0e262a377",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

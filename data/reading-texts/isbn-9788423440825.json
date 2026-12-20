@@ -1,30 +1,39 @@
 {
   "id": "isbn-9788423440825",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La selección de acciones con vistas a crear riqueza a largo plazo es el tema de Rompe las reglas: Cómo seleccionar las mejores acciones del futuro y crear riqueza duradera, de David Gardner. Sus 304 páginas se orientan a adultos interesados en la inversión bursátil. Quien busque una introducción general a la economía o un manual de contabilidad encontrará un enfoque distinto, centrado en elegir acciones.",
+      "texto": "Seleccionar acciones del futuro es el cometido que anuncia David Gardner. El objetivo declarado es crear riqueza duradera.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rompe las reglas: Cómo seleccionar las mejores acciones del futuro y crear riqueza duradera ofrece 304 páginas y dos formatos: tapa blanda y Kindle. La edición física permite conservar el volumen para consultas posteriores, mientras que Kindle facilita llevar el contenido en un lector electrónico o dispositivo compatible. La elección afecta al soporte de lectura, no al tema financiero de la obra.",
+      "texto": "Deusto edita Rompe las reglas en tapa blanda, con 304 páginas en total. La alternativa digital disponible para este título es Kindle.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El millonario automático: Un plan poderoso y sencillo para alcanzar la riqueza (Divulgación) propone un plan automático, mientras Rompe las reglas se centra en seleccionar acciones. Ambos buscan riqueza, uno mediante automatización y otro mediante elección de valores.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788403526440"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4732a7ccf1db3d3",
-  "origen": "copilot-web"
+  "fuente_hash": "3fd0669756d9c249",
+  "origen": "meta-web"
 }

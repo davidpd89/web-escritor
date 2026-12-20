@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía que quieren la trilogía completa de Laura Gallego en un estuche. Sus 1664 páginas no encajan con quien busque una sola novela breve o lectura adulta realista.",
+      "texto": "Laura Gallego reúne aquí El bestiario de Axlin, El secreto de Xein y La misión de Rox en un solo estuche. Es la opción juvenil de fantasía para leer la Trilogía Guardianes de la Ciudadela completa y en orden.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, el estuche reúne los tres títulos para conservar y regalar. En Kindle se lleva el conjunto en el lector o el móvil sin cargar con el peso impreso.",
+      "texto": "Montena suma 1664 páginas en tapa dura para los tres volúmenes, con alternativa Kindle. El impreso concentra la trilogía en un estuche; el electrónico evita ese único bloque de 1664 páginas.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El bestiario de Axlin (Guardianes de la Ciudadela 1) (Best Seller | Ficción), de Laura Gallego, que es una parte del conjunto. Frente a Cuatro lunas 4: Sombras de plata, también de Laura Gallego, este estuche reúne una trilogía completa.",
+      "texto": "El bestiario de Axlin (Guardianes de la Ciudadela 1) (Best Seller | Ficción) contiene solo la primera entrega, mientras que este estuche añade El secreto de Xein y La misión de Rox. Cuatro lunas 4: Sombras de plata, también de Laura Gallego, pertenece a otra serie.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791387871598",
+        "isbn-9791387871611",
         "isbn-9788410557703",
-        "isbn-9791387871598"
+        "isbn-9788419169785"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "205e47d768c1bb87",
+  "fuente_hash": "1f5efbf74875b5dc",
   "origen": "meta-web"
 }

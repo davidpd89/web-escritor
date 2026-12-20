@@ -1,10 +1,10 @@
 {
   "id": "isbn-9789564077925",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales del derecho que necesitan un curso sistemático de derecho procesal. Quien busque un manual de consulta rápida o un texto sobre otra rama jurídica no encontrará aquí ese enfoque.",
+      "texto": "Curso De Derecho Procesal, de Eduardo J. Couture, está orientado al estudio y la formación en derecho procesal. Su presentación como curso identifica una finalidad académica vinculada al aprendizaje de esta materia jurídica. El contenido se delimita al ámbito procesal del derecho.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,36 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar a clase y consultar con frecuencia. Sus 404 páginas permiten seguir el curso por temas y repasar cada parte con el libro abierto.",
+      "texto": "Ediciones Olejnik publica Curso De Derecho Procesal en tapa blanda, con 404 páginas y presentación Bunko. La edición en castellano de Eduardo J. Couture lleva el ISBN 9789564077925. El volumen corresponde a la publicación del 11 de junio de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Curso de derecho procesal civil: Tomo IV de los actos procesales y sus efectos, de Alejandro Romero Seguel, comparte con Curso De Derecho Procesal, de Eduardo J. Couture, el planteamiento formativo de un curso jurídico. La diferencia está en la delimitación: Alejandro Romero Seguel identifica el derecho procesal civil y los efectos de los actos procesales, mientras que Eduardo J. Couture presenta un curso de derecho procesal sin esa especialización en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789564076973",
+        "isbn-9789561434387"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd386a06abee22be",
-  "origen": "meta-web"
+  "fuente_hash": "06d52ca617d7019d",
+  "origen": "copilot-web"
 }

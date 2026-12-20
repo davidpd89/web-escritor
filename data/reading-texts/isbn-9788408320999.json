@@ -1,31 +1,45 @@
 {
   "id": "isbn-9788408320999",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para quien prepara una escapada a Viena y quiere una guía de bolsillo. Viena de cerca 2027-2028 (Guías De cerca Lonely Planet), de Becki Enright, tiene 160 páginas y la editorial la incluye en viajes, por lo que no encaja con quien busca una novela o un ensayo sobre la ciudad.",
+      "texto": "Viena de cerca 2027-2028 (Guías De cerca Lonely Planet) está pensada para consultar información turística sobre Viena durante el periodo 2027-2028. Becki Enright firma esta guía de la colección De cerca Lonely Planet, centrada en destinos urbanos. Su enfoque corresponde a la preparación y consulta de información sobre la ciudad.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo solo aparece en Tapa blanda, edición de Geoplaneta. Viena de cerca 2027-2028 (Guías De cerca Lonely Planet), de Becki Enright, tiene 160 páginas y el formato blando reduce peso y volumen para llevarlo en bolsillo o mochila y consultarlo a pie de calle.",
+      "texto": "Viena de cerca 2027-2028 (Guías De cerca Lonely Planet) tiene 160 páginas encuadernadas en tapa blanda. Geoplaneta publica esta guía de Becki Enright en castellano, con fecha editorial de 2026-09-30. El ISBN de la edición es 9788408320999.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Berlín de cerca 7 (Guías De cerca Lonely Planet) comparte con Viena de cerca 2027-2028 (Guías De cerca Lonely Planet) la colección de guías urbanas De cerca Lonely Planet. La diferencia principal es el destino: Berlín en la guía de Andrea Schulte-Peevers y Viena en la de Becki Enright. Esta última identifica expresamente el periodo 2027-2028.",
+      "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408269908"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac4e9b9eec2cb603",
-  "origen": "meta-web"
+  "fuente_hash": "4b3ed3bca518525d",
+  "origen": "copilot-web"
 }

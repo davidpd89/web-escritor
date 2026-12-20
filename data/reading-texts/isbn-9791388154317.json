@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "William Steig plantea El hueso prodigioso (Grandes Álbumes) para el público infantil y familiar que busca un álbum ilustrado. Queda lejos de quienes busquen lecturas técnicas, ensayos o tramas juveniles extensas.",
+      "texto": "El hueso prodigioso (Grandes Álbumes), de William Steig, es un álbum infantil de 40 páginas. Su extensión y la colección Grandes Álbumes marcan una lectura breve para público infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en Tapa dura de El hueso prodigioso (Grandes Álbumes) protege sus 40 páginas frente al manoseo frecuente, la consulta repetida y la lectura compartida en voz alta. Al tratarse de un álbum breve, el lomo rígido facilita abrirlo sobre una mesa o sostenerlo sin doblar los cantos. Publicado por Blackie Little en castellano el 2026-09-09, resulta más adecuado que una rústica ligera para conservar en estantería o regalar a lectores infantiles.",
+      "texto": "El hueso prodigioso (Grandes Álbumes), de William Steig, se publica en tapa dura de Blackie Little. Son 40 páginas en castellano, acordes con su presentación como álbum infantil. No hay Kindle entre los formatos disponibles para esta edición.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
         "idioma",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Barba Azul (Álbumes ilustrados), de Charles Perrault, comparte el formato de álbum ilustrado. El hueso prodigioso (Grandes Álbumes) se diferencia por la autoría de William Steig y por sus 40 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414023372"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fca021e2360a0355",
-  "origen": "gemini-web"
+  "fuente_hash": "50f9ab073bf58202",
+  "origen": "meta-web"
 }

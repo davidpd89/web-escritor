@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para quien busca comedia romántica en manga con protagonista que encadena fracasos amorosos. Akira Momose fracasa en el amor ¡otra vez! núm. 01: 1, de Shinta Harekawa, de 208 páginas, no encaja con quien quiere novela histórica o thriller.",
+      "texto": "Akira Momose fracasa en el amor ¡otra vez! núm. 01: 1, de Shinta Harekawa, abre serie como cómic juvenil de romance y humor. El título lo identifica como el n.º 01, punto de entrada a Akira Momose.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda. Con 208 páginas, el tomo se lee en una o dos sentadas y se guarda junto a otros mangas de la misma serie.",
+      "texto": "Akira Momose fracasa en el amor ¡otra vez! núm. 01: 1, de Shinta Harekawa, sale en tapa blanda de Devir y en castellano. Sus 208 páginas tienen fecha 2026-07-22 y no constan en Kindle ni en audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Akira fracasa en el amor Núm. 02: 2 continúa a Akira Momose fracasa en el amor ¡otra vez! núm. 01: 1 con el mismo autor, Shinta Harekawa. Los problemas de Atami núm. 01: 1 también empieza serie, pero con Atami como nombre central.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370520106",
+        "isbn-9791387885236"
       ]
     }
   ],

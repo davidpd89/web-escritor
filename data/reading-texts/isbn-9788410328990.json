@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo político interesados en pacifismo, ecología y política alternativa, los tres ejes del título de Manuel Sacristán Luzón. No encaja con quien busca ficción ni un manual práctico de activismo paso a paso.",
+      "texto": "Pacifismo, ecología y política alternativa reúne los tres ejes anunciados por Manuel Sacristán Luzón en el título. Quien sigue el pensamiento político y ecologista tiene 284 páginas centradas en esa combinación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda encaja con un ensayo de 284 páginas como Pacifismo, ecología y política alternativa, porque se subraya, se anota en los márgenes y se consulta por apartados. Al no constar otro formato, quien lo compre debe contar con leerlo en papel y transportar un volumen medio, no una edición de bolsillo mínima. Para estudio o club de lectura, esa posibilidad de marcar argumentos concretos resulta más útil que una lectura rápida sin notas.",
+      "texto": "284 páginas componen la tapa blanda de El Viejo Topo para Pacifismo, ecología y política alternativa. La salida de Manuel Sacristán Luzón está fechada el 2025-08-12 y lleva el ISBN 9788410328990. Kindle y audiolibro quedan fuera de los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Baterías, bombas y fronteras: El cambio climático y la extrema derecha: 5 (Regiones Salvajes) conecta clima y política desde otro ángulo. Pacifismo, ecología y política alternativa pone el acento en pacifismo y alternativa política, según su propio título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412710793"
       ]
     }
   ],

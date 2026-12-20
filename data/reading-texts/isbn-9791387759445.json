@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un planeta en común encaja con lectores interesados en la divulgación científica que buscan una lectura de cierta extensión. Sus 466 páginas se alejan de lo que busca quien prefiere una introducción breve a la ciencia o una obra de ficción.",
+      "texto": "Un planeta en común plantea la ciencia desde el planeta compartido que anuncia su título, con Jeronimo Torres Porras como autor. Quien busque divulgación científica en castellano en un volumen largo tiene 466 páginas. No es un libro breve de curiosidades sueltas por extensión.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 466 páginas en un volumen físico. Este formato permite incorporar anotaciones en los márgenes, utilizar marcadores y consultar pasajes concretos durante la lectura.",
+      "texto": "466 páginas en castellano forman Un planeta en común, de Jeronimo Torres Porras, en tapa blanda de Tundra, con ISBN 9791387759445. La fecha editorial recogida es 2026-10-08 y los formatos disponibles se limitan a esa tapa blanda, sin Kindle ni audiolibro. Para un libro de divulgación científica de esta extensión, leerlo implica asumir el volumen impreso completo.",
       "evidencias": [
+        "numero_paginas",
+        "idioma",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b27439a454c92b3f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

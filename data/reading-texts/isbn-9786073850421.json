@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo interesados en la música, como indica el título. No encaja con quien busque ficción ni con quien quiera un tratado largo, porque tiene 160 páginas.",
+      "texto": "De Sopitas plantea en La música que nos define / The Music that Defines Us un ensayo sobre música e identidad. El título bilingüe marca ese cruce entre canciones y definición personal o colectiva.",
       "evidencias": [
-        "categorias",
+        "autores",
         "titulo",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, de Grijalbo, cómodo para leer por capítulos, subrayar y llevarlo a una conversación sobre música. Sus 160 páginas lo hacen apto para ratos sueltos y para regalar sin entregar un volumen pesado. No hay opción de escucha entre los formatos disponibles, así que la lectura es en papel.",
+      "texto": "De Sopitas publica La música que nos define / The Music that Defines Us con Grijalbo en 160 páginas en castellano. La edición disponible es tapa blanda, sin Kindle ni audiolibro para este ensayo sobre música.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La nueva música clásica / New Classical Music, de José Agustín, también usa título bilingüe y pone el foco en la música clásica. La música que nos define / The Music that Defines Us, de De Sopitas, desplaza el interés hacia lo que la música define.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073830430"
       ]
     }
   ],

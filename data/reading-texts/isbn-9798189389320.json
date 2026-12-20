@@ -4,34 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a niños a partir de 9 años que disfrutan del ajedrez, los juegos y las aventuras fantásticas. Su planteamiento narrativo responde a intereses distintos de los de quien busca exclusivamente un manual para aprender las reglas del ajedrez.",
+      "texto": "Niños a partir de 9 años aficionados al ajedrez y a los juegos son el destinatario que el título declara para Arthur Perrier. El título lo identifica como el n.º 2, con una aventura fantástica de 144 páginas adscrita a Fantasía y Aventuras.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El ajedrez funciona como punto de partida de una aventura fantástica que se puede leer de manera autónoma o compartir en familia. La lectura puede combinarse con partidas en un tablero aparte para relacionar el interés por la historia con la práctica del juego.",
+      "texto": "Quedar atrapados en una partida de ajedrez convierte el tablero en espacio de la aventura fantástica. La lectura avanza dentro de esa partida durante 144 páginas, en la entrega que el título marca como 2.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 144 páginas y está escrita en castellano. El formato físico permite al lector infantil llevar el volumen en la mochila, leerlo por su cuenta y recuperar escenas anteriores durante la lectura compartida.",
+      "texto": "Independently Published edita Atrapados en una partida de ajedrez 2 en tapa blanda, con 144 páginas en castellano. No consta Kindle ni audiolibro para esta aventura fantástica de Arthur Perrier.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
         "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Maga Blue 1. Descubre la Magia, de Mireia Aleu, anuncia magia desde su título y su número 1. Atrapados en una partida de ajedrez 2 pone el ajedrez y la edad desde 9 años como rasgos propios.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388217234"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "64e7955de6ecb612",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el pensamiento filosófico y la lectura de ensayo. Su planteamiento se aleja de las preferencias de quienes buscan una historia de ficción o una lectura centrada en la acción narrativa.",
+      "texto": "El beso constituye el asunto central de El delfino, o del beso, de Francesco Patrizi, una obra situada entre la filosofía y el ensayo. Su enfoque temático interesa a lectores que buscan reflexiones filosóficas sobre un gesto humano concreto, dentro de la colección Libros del Tiempo.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 188 páginas en castellano. Su extensión permite manejar el volumen con comodidad, mientras que la encuadernación rígida favorece su conservación para futuras consultas y relecturas.",
+      "texto": "Ediciones Siruela publica El delfino, o del beso: 457 (Libros del Tiempo) en tapa dura, con 188 páginas en castellano. Esta edición de Francesco Patrizi pertenece a Libros del Tiempo, lleva el número 457 y está identificada con el ISBN 9791387688851.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un instante eterno: Filosofía de la longevidad: 117 (Biblioteca de Ensayo / Serie mayor), de Pascal Bruckner, comparte con El delfino, o del beso el tratamiento filosófico de aspectos de la experiencia humana. La diferencia está en el objeto de reflexión: Pascal Bruckner se ocupa de la longevidad, mientras Francesco Patrizi centra su obra en el beso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788418436635"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4962093d1cfd7d4f",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

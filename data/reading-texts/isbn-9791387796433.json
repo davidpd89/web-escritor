@@ -1,30 +1,48 @@
 {
   "id": "isbn-9791387796433",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien siente curiosidad por inversión y quiere conocer formas de pensar, analizar riesgo y mantener disciplina. No es para quien busque un manual de trading técnico con fórmulas cerradas; aquí se habla de hábitos y principios.",
+      "texto": "Warren Buffett, Benjamin Graham, Howard Marks o Joel Greenblatt aparecen entre los 25 grandes maestros reunidos por Tomas Antonio Perez Herrera. Quien siente curiosidad por invertir sin un manual técnico tiene aquí trayectorias y filosofías comparadas.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Riesgo, errores, disciplina e incertidumbre se leen a través de experiencias de inversores históricos. No hay una única fórmula: cada historia interpreta los mercados de otra manera.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 2642 páginas de Profit Editorial piden lectura por bloques y mesa de trabajo para notas. En Kindle, esa misma extensión se lleva entera en el móvil y permite buscar nombres y principios sin cargar el volumen físico.",
+      "texto": "2642 páginas en tapa blanda de Profit Editorial conviven con Kindle. Top Traders: Estrategias, principios y lecciones de 25 grandes maestros de los mercados financieros consta en ambos formatos.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La cartera de Warren Buffett: La estrategia del mejor inversor del mundo se concentra en el focus investing de Buffett. Aquí Buffett es uno entre 25, junto a Richard D. Wyckoff o Jeremy J. Siegel.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791254992012"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ff47fb40caf34ed",
+  "fuente_hash": "5265e0707b253132",
   "origen": "meta-web"
 }

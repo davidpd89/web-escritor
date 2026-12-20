@@ -4,24 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados en las relaciones familiares y los conflictos derivados de aquello que se oculta dentro de una familia. Su planteamiento se aleja de las lecturas centradas en aventuras o mundos imaginarios, al situar la decepción y los secretos familiares en primer plano.",
+      "texto": "Marisa Felipe pone el conflicto en una familia atravesada por una decepción. CASA VALER añade una verdad encubierta a ese núcleo familiar, según su subtítulo completo. Ediciones Risha lo publica como narrativa contemporánea en 276 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
+        "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación rígida para conservar en la biblioteca personal o regalar una obra de 276 páginas. La edición Kindle permite llevar esa misma lectura en un dispositivo electrónico y ajustar el tamaño de letra según las preferencias del lector.",
+      "texto": "Kindle acompaña a la tapa dura en CASA VALER, de Marisa Felipe. El impreso de Ediciones Risha tiene 276 páginas en castellano. La referencia lleva ISBN 9791399046236 y fecha editorial 2026-11-23.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mariposas blancas (Edición Rúbrica), de Carmen Tarodo de Echenique, no anuncia en su título una familia ni una verdad encubierta como CASA VALER. Lo que no era ruido (Matchstories), de Javier Gallardo, también se presenta sin ese subtítulo familiar de Marisa Felipe.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055520",
+        "isbn-9791387638481"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "43ba0a54aaac6189",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

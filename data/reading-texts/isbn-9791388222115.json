@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que quieran entrar desde el inicio en Julia y Los Mortimort - Caja con los libros 1 y 2, con humor, monstruos, magia y aventuras. Reúne los dos primeros títulos de Raquel Díaz Reguera e incorpora ilustraciones a todo color, por lo que sirve tanto para iniciarse como para regalar. Queda lejos de quienes busquen un drama realista, una lectura de tono sobrio o una novela para adultos.",
+      "texto": "Julia, vampiros, zombis y criaturas imposibles forman la familia de Julia y Los Mortimort - Caja con los libros 1 y 2. Raquel Díaz Reguera combina humor, monstruos, magia y aventuras en este conjunto de Montena.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para Julia y Los Mortimort - Caja con los libros 1 y 2. Al tratarse de un cofre de Montena que reúne dos entregas, el estuche físico pesa más en el planteamiento que una lectura ligera de bolsillo.",
+      "texto": "Montena registra tapa dura como único formato para Julia y Los Mortimort - Caja con los libros 1 y 2. El conjunto reúne Una niña POCO muerta y Brujas en la fiesta de pijamas, con ilustraciones a todo color.",
       "evidencias": [
-        "titulo",
         "editorial",
         "formatos_disponibles",
+        "titulo",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Julia y Los Mortimort 8 - La profecía del Dragón azul es una entrega numerada posterior frente a esta caja con los libros 1 y 2. Ambas comparten a Julia y a Raquel Díaz Reguera, pero aquí se entra por el principio de la serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388222351",
+        "isbn-9791388322914"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0040f888c3fe2723",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

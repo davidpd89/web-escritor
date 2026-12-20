@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gianni Mura concentra en Érase una vez el fútbol; historias y sabiduría de un fútbol que no volverá un ensayo breve de 104 páginas dirigido a adultos atraídos por el ocio y las aficiones ligadas al deporte. Quien espere una novela extensa o un manual técnico de entrenamiento no hallará aquí su formato.",
+      "texto": "Gianni Mura reúne historias y sabiduría de un fútbol que no volverá en Érase una vez el fútbol. Quien busca ensayo y ocio en torno a ese fútbol pasado, contado mediante historias, tiene el tono retrospectivo declarado en el subtítulo. Sus 104 páginas lo dejan como una lectura breve sobre ese mundo perdido.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editado en tapa blanda por Libros de Ruta, sus 104 páginas favorecen una lectura ágil en una o dos sesiones y un transporte ligero. Es una edición pensada para estantería o regalo modesto, sin variante Kindle ni audiolibro.",
+      "texto": "Libros de Ruta edita Érase una vez el fútbol; historias y sabiduría de un fútbol que no volverá en tapa blanda y en castellano. Son 104 páginas de Gianni Mura en un único formato disponible, sin Kindle ni audiolibro recogidos. Quien lo quiera tendrá que ir a ese impreso breve de Libros de Ruta.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "formatos_disponibles"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El gran teatro del fútbol: Héroes y villanos del deporte que explica nuestro mundo ordena el fútbol en héroes y villanos, frente a las historias de Gianni Mura. Fútbol por la libertad: 54 (Ensayo) pone la libertad en el título, no un fútbol que no volverá.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413843858",
+        "isbn-9788410435544"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c6ec11a5781db4d1",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

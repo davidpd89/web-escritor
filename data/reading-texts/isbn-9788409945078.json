@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con ojos de niña: Una novela sobre el arte de acompañar, de Javier de María Ortiz, encaja con quien busca narrativa contemporánea centrada en el acompañamiento. Quien no disfrute de novelas de 260 páginas sobre vínculos personales encontrará poco aquí.",
+      "texto": "Con ojos de niña: Una novela sobre el arte de acompañar, de Javier de María Ortiz, se sitúa en la narrativa contemporánea con 260 páginas. Resulta adecuada para quienes prefieren una extensión media centrada en ese enfoque.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,35 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Con ojos de niña: Una novela sobre el arte de acompañar presenta sus 260 páginas en edición de Javier de María Ortiz, cómoda para subrayar y prestar. En Kindle, esas 260 páginas se llevan en el móvil y permiten buscar pasajes y ajustar letra.",
+      "texto": "Javier de María Ortiz figura como editorial de Con ojos de niña: Una novela sobre el arte de acompañar, en una edición de tapa blanda en castellano con 260 páginas fechada el 2026-11-14. Quien busque lectura digital encuentra también el formato Kindle bajo el ISBN 9788409945078, frente a la copia física de Javier de María Ortiz.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formato_edicion",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Entre los títulos afines figuran El sueño de Úrsula, de María Negroni, y Conquistarás la lluvia (Conrad (Novela)), de María Asunción Mateo. El contraste práctico para quien elige reside en que Con ojos de niña: Una novela sobre el arte de acompañar reúne 260 páginas en castellano.",
       "evidencias": [
         "titulo",
+        "afines_catalogo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "idioma"
+      ],
+      "enlaces": [
+        "isbn-9788410356504",
+        "isbn-9788439746669"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "942b4930ab6cf25f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

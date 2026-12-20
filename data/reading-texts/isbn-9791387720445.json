@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo que quieren un texto breve de Omar Jerez, de solo 100 páginas, para leer en pocas sesiones. La edición de Ediciones Whitby lo sitúa en ensayo, no en narrativa ni en una obra de consulta extensa. Quien busque una novela, personajes o un tratado largo encontrará una propuesta corta y ensayística.",
+      "texto": "Muerte de audaces, de Omar Jerez, se presenta como ensayo en 100 páginas de Ediciones Whitby. Quien busca un ensayo breve con la muerte y los audaces en el título tiene aquí esa combinación, publicada el 13 de noviembre de 2025. Su brevedad lo separa de un tratado extenso sobre el mismo asunto.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "autores",
-        "editorial"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo hay tapa blanda de Ediciones Whitby, en castellano, para un ensayo de Omar Jerez de apenas 100 páginas. Esa brevedad hace que la edición impresa sea fácil de llevar en un bolso pequeño, leerla en pocas sesiones y subrayarla sin manejar un tomo grueso. No consta Kindle para leerlo en pantalla ni tapa dura para quien busque una edición de conservación o de regalo.",
+      "texto": "Ediciones Whitby edita Muerte de audaces, de Omar Jerez, solo en tapa blanda y en castellano. Son 100 páginas, con publicación editorial el 13 de noviembre de 2025. No aparecen Kindle ni audiolibro entre los formatos disponibles para este ensayo.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conciencia y más allá: Una investigación que desafía lo que sabemos de la vida y la muerte (No ficción) también pone la muerte en el centro, pero como investigación sobre conciencia. Halloween: La muerte sale de fiesta: 21 la traslada a Halloween y a una fiesta.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466673853",
+        "isbn-9788417645304"
       ]
     }
   ],

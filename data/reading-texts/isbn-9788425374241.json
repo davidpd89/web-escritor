@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Mario Villén que buscan una novela histórica con aventuras y misterio. No encaja con quien quiera una historia centrada solo en el presente, porque la trama se apoya en otro tiempo.",
+      "texto": "El elegido (Novela histórica) combina ficción histórica con elementos de aventura y misterio. Mario Villén firma esta novela, cuyo título introduce la figura de alguien señalado como elegido. Su clasificación editorial reúne la historia, la intriga y las aventuras dentro de una misma propuesta narrativa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,15 +14,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 424 páginas se prestan a la lectura continuada en casa. En Kindle se lleva entero en el móvil sin cargar con el volumen.",
+      "texto": "El elegido (Novela histórica) ofrece tapa blanda y Kindle. La edición impresa de Grijalbo tiene 424 páginas en castellano y está fechada el 18 de junio de 2026. Kindle constituye la alternativa digital de la novela histórica de Mario Villén.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El espía de Gibraltar (Novela histórica) comparte con El elegido (Novela histórica) la combinación de ambientación histórica e intriga. Sergio Mayo identifica en su título a un espía y sitúa la referencia geográfica en Gibraltar, mientras Mario Villén presenta una historia centrada nominalmente en la figura de un elegido. La primera anuncia un conflicto de espionaje y la segunda mantiene una identificación más abierta de su personaje central.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425374425"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "970a2a91a31a4f13",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

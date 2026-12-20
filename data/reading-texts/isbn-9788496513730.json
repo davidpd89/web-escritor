@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las huellas navarras en la historia de un reino. Su enfoque territorial encaja menos con quienes buscan una panorámica de la historia universal o una novela de ambientación histórica.",
+      "texto": "Huellas navarras en la historia de un reino encaja con quienes buscan un relato histórico centrado en la evolución de un reino y en su memoria documental. Begoña Pro Uriarte firma una obra de tono académico y divulgativo sobrio, orientada a lectores interesados en la trayectoria del reino.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 264 páginas en tapa blanda permiten alternar la lectura continuada con consultas posteriores. La edición impresa también facilita señalar pasajes históricos y conservar anotaciones para futuras relecturas.",
+      "texto": "Editorial Mintzoa comercializa este título como Tapa blanda · Editorial Mintzoa, con una extensión de 264 páginas y sin variantes en tapa dura ni e-book. Identificado con el ISBN 9788496513730 y fecha de 2026-11-19, se ofrece en español. La decisión de compra se limita a esa única encuadernación impresa.",
       "evidencias": [
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Ensayo Politico Sobre el Reino de la Nueva-España, que mira hacia la administración virreinal americana, este título concentra su mirada en el ámbito navarro. Con Historia de la esclavitud de los moriscos del reino de granada.: 18 (Biblioteca de Estudios Moriscos) coincide en el interés por las estructuras de un reino, pero cambia el territorio y el episodio histórico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9781036876241",
+        "isbn-9788411186711"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1c23eb73722f0a86",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

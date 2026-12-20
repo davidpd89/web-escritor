@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Unicornia 10 - Una fiesta de pijamas: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia), de Ana Punset, encaja con lectores infantiles que disfrutan de la fantasía y las aventuras en el universo Unicornia. Quien busque una historia independiente puede notar que forma parte de una serie numerada.",
+      "texto": "Una fiesta de pijamas organiza el episodio infantil de Ana Punset. Unicornia 10 - Una fiesta de pijamas: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) forma parte de Universo Unicornia.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,14 +13,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Unicornia 10 - Una fiesta de pijamas: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia), de Ana Punset, solo está en tapa blanda de Montena, en castellano y con 128 páginas. El formato ligero facilita la lectura en sesiones cortas y guardarlo junto a los demás volúmenes. Quien busque tapa dura o lectura digital no encontrará esas opciones para este título.",
+      "texto": "Con fecha 2024-09-05, Montena presenta el volumen 10 en tapa blanda y 128 páginas. La purpurina en la cubierta consta en el título y el ISBN es 9788419975676, sin tapa dura ni audiolibro disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "fecha_publicacion",
         "editorial",
-        "idioma",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Unicornia 2 - Una fiesta del revés: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) también pone una fiesta en el título. Difiere porque aquella fiesta va del revés y esta es de pijamas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418798726"
       ]
     }
   ],

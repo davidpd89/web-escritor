@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea extensa de 478 páginas en torno a familia y crianza, con la marca CAMPOS DE GIRALUNA. No encaja con quien evita novelas largas en tapa dura o prefiere otros géneros.",
+      "texto": "Zenón Aranda construye Emelia (CAMPOS DE GIRALUNA) como una novela de 478 páginas vinculada a CAMPOS DE GIRALUNA. Resulta adecuada para lectores de narrativa contemporánea que siguen tramas extensas con peso en los vínculos domésticos. La editorial Letra Minúscula la sitúa en su catálogo actual.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 478 páginas de Emelia (CAMPOS DE GIRALUNA) aguantan mejor la relectura y el regalo y quedan bien en estantería. En Kindle se lleva entero en el móvil para leer por capítulos sin cargar volumen.",
+      "texto": "Editorial Letra Minúscula edita Emelia (CAMPOS DE GIRALUNA) en Tapa dura de 478 páginas y también en Kindle. La edición física salió el 21 de septiembre de 2026 con ISBN 9788410908062. La opción Kindle replica el título en formato electrónico sin añadir páginas impresas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La felicidad conyugal: Edición con prólogo y notas, de Lev Tolstói, esta obra pertenece a la narrativa contemporánea de Zenón Aranda sin aparato crítico decimonónico. Con Ama de casa (Narrativa), de Maria Roig comparte el interés por la vida cotidiana, aunque con extensión de 478 páginas y encuadernación en tapa dura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788410907904",
+        "isbn-9788426424785"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cb25774e7085317e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

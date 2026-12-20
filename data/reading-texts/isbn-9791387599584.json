@@ -1,26 +1,45 @@
 {
   "id": "isbn-9791387599584",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en recorrer Europa en motocicleta y conocer destinos a través de la literatura de viajes. Se aleja de los intereses de quien busca una novela de ficción o prefiere lecturas centradas en un único destino urbano.",
+      "texto": "Un recorrido en Vespa por el corazón de Europa constituye el asunto de Azul, amarillo, Danubio: Un viaje en Vespa por el corazón de Europa: 232 (Literatura de Cordelia). José Suárez Arias-Cachero vincula el viaje con el Danubio y lo presenta dentro de Literatura de Cordelia. El libro pertenece al ámbito de la literatura de viajes.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 352 páginas y resulta adecuada para conservar el libro en una biblioteca personal. La encuadernación rígida también favorece su uso como regalo frente a la necesidad de llevar un ejemplar ligero durante los desplazamientos.",
+      "texto": "Las 352 páginas de Azul, amarillo, Danubio: Un viaje en Vespa por el corazón de Europa: 232 (Literatura de Cordelia) se presentan en tapa dura. Reino de Cordelia publica esta edición en castellano de José Suárez Arias-Cachero. El volumen lleva el ISBN 9791387599584 y el título lo identifica como el n.º 232 de Literatura de Cordelia.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diarios de viaje (Contemporánea | Narrativa), de Albert Camus, comparte con Azul, amarillo, Danubio: Un viaje en Vespa por el corazón de Europa: 232 (Literatura de Cordelia) el interés por la experiencia viajera presentada como literatura. Albert Camus identifica su obra como diarios de viaje; José Suárez Arias-Cachero delimita la suya a un recorrido en Vespa por Europa relacionado con el Danubio. La diferencia está entre la forma de diario y un itinerario definido por su medio de desplazamiento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466355773"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6825e56825b3177",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1b185ddb32395720",
+  "origen": "copilot-web"
 }

@@ -1,28 +1,57 @@
 {
   "id": "isbn-9788491998778",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en las conexiones entre economía, poder religioso e ideología política. Su enfoque resulta menos adecuado para quienes buscan una introducción a la gestión financiera personal o una lectura centrada en cuestiones de fe.",
+      "texto": "Gareth Gore plantea en Opus: Ingeniería financiera, manipulación de personas y el auge de la extrema derecha en el seno de la Iglesia católica (Divulgación) un examen sobre dinero y poder eclesiástico. Quien busque un acercamiento documental a esos mecanismos encontrará una obra extensa de 496 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Ingeniería financiera, manipulación de personas y el auge de la extrema derecha en el seno de la Iglesia católica articulan el foco temático del volumen. Booket publica esta entrega en castellano desde el 2026-04-15 dentro de los ámbitos de economía y política.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda reúne 496 páginas en un formato pensado para facilitar el transporte. Su extensión permite plantear la lectura en varias sesiones y utilizar el ejemplar físico para subrayar o consultar pasajes.",
+      "texto": "Booket publica Opus: Ingeniería financiera, manipulación de personas y el auge de la extrema derecha en el seno de la Iglesia católica (Divulgación) en libro de bolsillo con 496 páginas. La encuadernación registrada es tapa blanda en español, con ISBN 9788491998778 y fecha de 2026-04-15. En el catálogo no se contemplan versiones en tapa dura, Kindle ni audiolibro para esta ficha.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "edicion",
+        "fecha_publicacion",
         "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Capital excedente. Humanidad desechable capitalismo de muerte, de Andrés Piqueras, este volumen centra el foco en la Iglesia católica y su entramado financiero. Con Buena economía para tiempos difíciles: En busca de mejores soluciones a nuestros mayores problemas (Pensamiento), de Esther Duflo, Abhijit Banerjee comparte el interés económico, aunque aquí pesa la dimensión política e institucional.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788430619832",
+        "isbn-9791387991357"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03c62fed68bdb37d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "532fddbbb6deffde",
+  "origen": "gemini-web"
 }

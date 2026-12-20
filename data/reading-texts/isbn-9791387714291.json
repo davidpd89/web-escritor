@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Fratricida encaja con lectores que buscan narrativa histórica con componentes de aventura y disponen de tiempo para una lectura extensa. Sus 592 páginas lo alejan de quienes prefieren novelas cortas o libros de historia centrados exclusivamente en la exposición de hechos.",
+      "texto": "Javier Pérez Bolet titula El Fratricida una novela histórica de 592 páginas, clasificada también con aventuras y narrativa contemporánea en la edición de Istoría. El fratricidio anunciado marca un conflicto entre hermanos como centro, no una biografía ni un ensayo de época. Con esa extensión, la lectura pide seguir una trama larga de ficción histórica.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege la encuadernación de una novela de 592 páginas y resulta adecuada para conservarla en una biblioteca personal. La edición Kindle permite leer la misma obra durante desplazamientos sin cargar con el volumen físico.",
+      "texto": "Istoría pone El Fratricida en tapa dura con 592 páginas y también en Kindle, sin audiolibro entre los formatos disponibles. El impreso es el tomo en tapa dura de Javier Pérez Bolet en castellano; Kindle reproduce la misma novela histórica de 592 páginas en formato digital. La diferencia práctica está entre ese volumen único y la edición Kindle.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sidi (Hispánica), de Arturo Pérez-Reverte, nombra a una figura histórica en el título, mientras El Fratricida nombra el crimen entre hermanos. Roma contra Roma, de Juan Torres Zalba, anuncia un conflicto interno romano.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387714451",
+        "isbn-9788420435473"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "29c2c87f22aeafea",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

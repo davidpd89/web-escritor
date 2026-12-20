@@ -1,27 +1,40 @@
 {
   "id": "isbn-9788436851915",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a profesionales y estudiantes de logopedia, psicología, pedagogía, pediatría y otras disciplinas relacionadas con el desarrollo del lenguaje. Su enfoque especializado en evaluación, prevención e intervención encaja menos con quienes buscan una introducción divulgativa sobre la adquisición del habla.",
+      "texto": "Logopedas, fonoaudiólogos, docentes, psicólogos y estudiantes de áreas afines hallan en Intervención en trastornos del lenguaje: Lenguaje, comunicación y prácticas preventivas en contextos clínicos y educativos (Psicología) pautas de evaluación, prevención y trabajo sobre el TDL. Víctor M. Acosta Rodríguez y Alejandra Auza cubren la evolución desde la niñez hasta la adolescencia y la adultez.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de 216 páginas facilita el estudio con anotaciones y la consulta de los criterios de evaluación durante la formación profesional. Kindle permite acceder al manual desde dispositivos compatibles y localizar términos relacionados con la intervención lingüística mediante la búsqueda de texto.",
+      "texto": "Ediciones Pirámide reúne 216 páginas en tapa blanda y suma edición en Kindle para este manual. Quienes necesiten anotar o revisar protocolos clínicos cuentan con el volumen impreso, y quienes trabajen con búsquedas rápidas disponen del archivo digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Aprendiendo en movimiento: Guía docente para diseñar e implementar clases físicamente activas a través de la METODOLOGÍA SINERGIA, este título centra su marco en el Trastorno del Desarrollo del Lenguaje y la coordinación clínico-educativa. En contraste con Terapia de procesamiento cognitivo para el TEPT. Un manual completo para el terapeuta: 308 (Biblioteca de Psicología), aborda prevención y detección precoz del lenguaje en contextos hispanohablantes.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788433040145",
+        "isbn-9788497294812"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5bdec55c040e47c7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6148e0382cc4b653",
+  "origen": "gemini-web"
 }

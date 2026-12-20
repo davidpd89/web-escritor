@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles de cómic de aventuras y fantasía que ya conocen a Max Miau. El título lo identifica como el n.º 2, así que no es el punto de entrada si se busca empezar por el principio.",
+      "texto": "John Gallagher pone a Max Miau ante la duda de quedarse sin poderes en esta entrega infantil de Ficción Kids. El título lo identifica como el n.º 2, así que corresponde leerlo después del arranque de la serie.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Molino de 120 páginas. Es un formato impreso manejable para lectura infantil en casa o en el colegio, sin opción Kindle en esta ficha.",
+      "texto": "120 páginas componen el ejemplar de Molino en tapa blanda. No consta versión Kindle para Max Miau 2 - Un superhéroe ¿sin poderes? (Ficción Kids): Un superhéroe sin poderes? / Donuts and Danger en los formatos recogidos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "edicion"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids), de Tui T. Sutherland, comparte formato de novela gráfica infantil y arranque de serie. Difiere en el centro de la historia: una profecía frente al superhéroe gatuno de John Gallagher.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788427223516"
       ]
     }
   ],

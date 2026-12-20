@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hotel París, de Manuel Ballagas, se dirige a lectores interesados en el misterio, el terror y las aventuras. Con 152 páginas, presenta una extensión breve frente a las novelas de varios centenares de páginas. Por su orientación hacia el suspense y el miedo, encaja menos con quienes buscan exclusivamente romance o narrativa cotidiana.",
+      "texto": "Hotel París, de Manuel Ballagas, reúne las referencias de terror, misterio y relatos, además de aventuras en su descripción editorial. Sus 152 páginas ofrecen una extensión relativamente breve para lectores interesados en esos ámbitos. El título sitúa un hotel en el centro de la referencia, pero no identifica el escenario concreto ni los acontecimientos narrados.",
       "evidencias": [
         "titulo",
         "autores",
@@ -15,13 +15,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hotel París se presenta en tapa blanda, en una edición de Lulu.com de 152 páginas. Su extensión facilita llevar el ejemplar en desplazamientos y leerlo sin cargar con un volumen grueso. El formato en papel permite conservarlo físicamente y consultarlo sin depender de una pantalla.",
+      "texto": "Las 152 páginas de Hotel París forman parte de una edición en tapa blanda publicada por Lulu.com. El libro está en castellano, lleva el ISBN 9781312430501 y tiene fecha de publicación del 19 de junio de 2023.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hotel París se relaciona con El guardián de Chamberí: Relatos de terror y misterio, de Christa Stahl, José Ramón Pardo Congel, Nacho Ruiz Hens, Nhora Cárdenas Puyo, Santiago Pérez Viso, Sergio Giraldo Pastrana, Pedro-Emilio Ardila y Primavera Gómez. Ambas referencias comparten terror, misterio y relatos. La diferencia identificable es la autoría: Hotel París figura a nombre de Manuel Ballagas, mientras que El guardián de Chamberí reúne varios autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387643645"
       ]
     }
   ],

@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jesús González Cieza sitúa sus andanzas en Las Indias del mar Océano en 516 páginas de novela histórica y aventuras. Quien prefiera historias breves y actuales notará la distancia de época y extensión.",
+      "texto": "Las Indias del mar Océano son el escenario que anuncia Jesús González Cieza en Andanzas en Las Indias del mar Océano. Es novela histórica y de aventuras, con 516 páginas de recorrido.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "516 páginas en tapa blanda o en Kindle plantean una elección práctica para una novela histórica larga. El papel de Editorial Adarve sirve para leer en casa y prestar el ejemplar; Kindle reduce el peso en desplazamientos. No hay audiolibro entre los formatos recogidos.",
+      "texto": "Editorial Adarve ofrece tapa blanda y Kindle para un texto de 516 páginas. Entre ambas opciones cambia el soporte, pero la extensión de Andanzas en Las Indias del mar Océano es la misma referencia impresa.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "categorias",
-        "editorial"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desterrados de castilla: Aventura, traición y venganza en las Indias, de Antonio Ortega Castro, comparte las Indias como territorio con Andanzas en Las Indias del mar Océano. Antonio Ortega Castro subraya traición y venganza en el subtítulo, mientras Jesús González Cieza destaca las andanzas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410907478"
       ]
     }
   ],

@@ -4,19 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica interesados en los pueblos del mar y en relatos de época de largo recorrido. Quien busque una novela breve o una lectura ligera encontrará aquí un libro de 680 páginas.",
+      "texto": "Luis Villalón sitúa Fuego y bronce. Una epopeya de los pueblos del mar (Novela histórica) en una epopeya de los pueblos del mar. Sus 680 páginas piden un lector dispuesto a una novela histórica larga.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, con 680 páginas. Ese volumen pesa en la lectura continuada, así que conviene leerlo en casa y con sesiones largas antes que llevarlo de un lado a otro.",
+      "texto": "Desperta Ferro Ediciones lo ofrece en tapa blanda, con 680 páginas en castellano. No consta otra opción entre los formatos de Fuego y bronce. Una epopeya de los pueblos del mar (Novela histórica).",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arde Malta (Histórica), de José Manuel Sala Martí, comparte el marco histórico en el título, mientras Fuego y bronce. Una epopeya de los pueblos del mar (Novela histórica) nombra a los pueblos del mar. La diferencia visible está en el escenario anunciado: Malta frente a esos pueblos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387787929"
       ]
     }
   ],

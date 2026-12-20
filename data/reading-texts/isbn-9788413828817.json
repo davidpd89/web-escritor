@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788413828817",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a profesionales de la cardiología y las urgencias, residentes y estudiantes de ciencias de la salud. También contempla la práctica de enfermería y psicología; no es una obra de divulgación general, sino un manual para lectores con formación sanitaria.",
+      "texto": "Los residentes y especialistas que atienden patología cardiovascular aguda encuentran en Cardiología en el área de urgencias un manual coordinado por Juan Carlos Pérez-Alva y Raymundo Ocaranza-Sánchez. También reúne aportaciones de enfermería, psicología y estudiantes de ciencias de la salud, con apartados sobre dispositivos wearable y cardiooncología.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 468 páginas en un volumen dedicado a la consulta de contenidos especializados. Su extensión permite desarrollar diferentes aspectos de la atención cardiovascular, desde el diagnóstico y el tratamiento hasta el pronóstico y el seguimiento.",
+      "texto": "Elsevier publica esta edición en castellano con 468 páginas y encuadernación en tapa blanda. Es el único formato registrado en el catálogo para este título, por lo que no hay alternativa digital ni en cubierta rígida.",
       "evidencias": [
-        "formato_edicion",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Filosofía para médicos (Caja Verde), de Mario Bunge, este volumen se centra en protocolos clínicos y actualizaciones de urgencias como la imagen intracoronaria o la trombectomía percutánea. Comparte el eje sanitario del catálogo, aunque con Terapia de procesamiento cognitivo para el TEPT. Un manual completo para el terapeuta: 308 (Biblioteca de Psicología) difiere en el enfoque terapéutico centrado en el trauma.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788433040145",
+        "isbn-9788425453557"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8d02f256234d22e2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3b2533910b74e91a",
+  "origen": "gemini-web"
 }

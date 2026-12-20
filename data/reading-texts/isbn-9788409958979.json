@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan misterio con aventura en El sótano, de Julio Verdú Baeza, una novela de 252 páginas publicada por Rucio Sello Editorial. La extensión permite una intriga desarrollada sin llegar a un volumen muy largo, útil si se quiere leer en pocos días. No encaja con quien prefiera romance sin intriga, poesía o una lectura infantil.",
+      "texto": "Misterio y aventuras son las dos etiquetas editoriales de El sótano, de Julio Verdú Baeza. Sus 252 páginas ponen el foco en el sótano del título como espacio central de ese misterio.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial",
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Rucio Sello Editorial es en tapa blanda, con 252 páginas, el único formato disponible para El sótano. La cubierta flexible hace cómodo llevar la novela en bolso o mochila y leerla en transporte sin cargar una tapa dura. Si se va a prestar o a guardar como ejemplar de colección, las esquinas quedarán menos protegidas.",
+      "texto": "252 páginas en tapa blanda componen la edición de Rucio Sello Editorial fechada el 2025-05-01. El sótano se publica en castellano y queda clasificado en misterio y aventuras, sin otro formato entre los disponibles.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estás aquí, conmigo comparte catálogo con El sótano, pero su título se dirige a una segunda persona presente. El sótano nombra en cambio un espacio cerrado, coherente con el misterio que le atribuye la editorial.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781471628047"
       ]
     }
   ],

@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en formato corto, sin tramas de género muy marcado. La bahía de las voces, de Alba Díaz López, consta de 120 páginas y la editorial la incluye en narrativa contemporánea. No encaja con quien busque una novela extensa o un libro infantil.",
+      "texto": "La bahía de las voces, de Alba Díaz López, encaja con lectores de narrativa contemporánea que buscan una obra breve de 120 páginas editada por Ajuntament de Calvià. Su extensión contenida la sitúa cerca de quienes prefieren tramas concisas en castellano sin desarrollos extensos.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, que es la edición de Ajuntament de Calvià. Con 120 páginas, es un volumen ligero de llevar y de guardar. Para este título, la tapa blanda resuelve la lectura sin necesidad de otro soporte.",
+      "texto": "Tapa blanda es el único formato registrado para La bahía de las voces, con 120 páginas en la edición de Ajuntament de Calvià publicada el 2026-10-30. No figura edición en tapa dura, Kindle ni audiolibro en esta ficha.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al final de las voces: XLV Premio de Novela Felipe Trigo (Fuera de colección), de Diego Vaya comparte el eco de las voces en el título con La bahía de las voces, de Alba Díaz López. Cada mes de mayo: 222 (Narrativa), de Carmen López también figura como referencia cercana en el catálogo, aunque esta entrega de Ajuntament de Calvià se ciñe a 120 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788419132826",
+        "isbn-9791388263729"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "949b4e15ca253594",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

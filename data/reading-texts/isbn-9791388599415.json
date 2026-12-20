@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que buscan un libro breve, de 126 páginas, firmado por Lucía Ramírez Reina. No encaja con quien espera narrativa o ensayo, porque Amorfosis se presenta dentro de la poesía.",
+      "texto": "Amorfosis es el título único que Lucía Ramírez Reina da a su poemario de 126 páginas. Se incluye en poesía y está en castellano. Quien lea poesía breve contemporánea en extensión contenida puede situarlo por esos datos.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para Amorfosis, de Lucía Ramírez Reina, la elección es la tapa blanda en castellano de Aliar 2015 Ediciones: 126 páginas de poesía en un volumen breve para llevar en bolso o mochila y abrir por cualquier punto sin seguir el orden de una novela. Encaja si se prefiere leer en papel, marcar páginas y prestarlo o regalarlo como ejemplar físico; quien busque leer en el móvil o escuchar tendrá que optar por otro título, porque aquí el formato disponible es ese.",
+      "texto": "Aliar 2015 Ediciones encuaderna Amorfosis en tapa blanda, con 126 páginas. La publicación editorial es de diciembre de 2026. Lucía Ramírez Reina no figura aquí en Kindle ni en audiolibro.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ingrávida también se presenta con un título breve de una palabra, aunque remite a la ingravidez frente a Amorfosis. Cantos de experiencia, de William Blake, anuncia cantos y experiencia, dos términos ausentes del título de Lucía Ramírez Reina.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388599323",
+        "isbn-9788412085464"
       ]
     }
   ],

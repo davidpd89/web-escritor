@@ -1,28 +1,46 @@
 {
   "id": "isbn-9791370404000",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en la actividad jurídica universitaria y la evolución de las clínicas especializadas. Su atención a una trayectoria institucional concreta se ajusta menos a quienes buscan una introducción general al derecho o instrucciones para resolver un litigio particular.",
+      "texto": "Los diez autores encabezados por Carlos Felipe Corro Calderón y Felipe Vial Vial documentan el recorrido de las unidades de asistencia jurídica vinculadas a la Universidad de Chile. El volumen está pensado para consultas de formación y estudio sobre el Derecho aplicado en territorio chileno.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda concentra en 124 páginas el recorrido institucional de las clínicas jurídicas universitarias. Su extensión permite abordar el conjunto en pocas sesiones y transportar el ejemplar para consultas relacionadas con el estudio del derecho.",
+      "texto": "Editorial Tirant Lo Blanch publica esta edición en castellano con 124 páginas y encuadernación en tapa blanda. Su fecha de publicación registrada es 2026-10-08 bajo el ISBN 9791370404000.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Lecciones de Derecho Financiero y Tributario II: 10.ª edición: 252 (Textos docentes), este título centra su foco en las Clínicas Jurídicas Especializadas de la Universidad de Chile en lugar de un temario tributario. Con Desafíos de la seguridad y la criminología en la era global (monografico) comparte el registro especializado de Editorial Tirant Lo Blanch, aunque aquí el eje es el balance de veinte años de práctica clínica.",
+      "evidencias": [
         "titulo",
-        "categorias"
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370117085",
+        "isbn-9791370141615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fbff8317adb60d48",
-  "origen": "chatgpt-web"
+  "fuente_hash": "369b08882ef5a324",
+  "origen": "gemini-web"
 }

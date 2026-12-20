@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere iniciarse en la cata de vinos y busca una guía completa en castellano. No encaja con quien busca recetarios de cocina al uso, porque el libro de Lluís Manel Barba se centra en conocer y degustar vinos y la editorial lo incluye en cocina, tiempo libre.",
+      "texto": "Aprender a catar vinos es el uso declarado de esta guía de Lluís Manel Barba, actualizada en 2021. Quien busca recetas encontrará en cambio un manual de degustación de 152 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 152 páginas en la edición de Grijalbo. Ese formato se maneja bien junto a copas y botellas y sirve como regalo manejable para llevar a una cata.",
+      "texto": "152 páginas en tapa blanda forman la edición de Grijalbo de La cata de vinos: Guía completa para conocer y degustar los vinos. Edición actualizada 2021 (Ocio, entretenimiento y viajes). Esa es la única presentación disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los supervinos 2019: La guía de vinos del supermercado, de Joan C. Martin, acota la selección al supermercado. La cata de vinos: Guía completa para conocer y degustar los vinos. Edición actualizada 2021 (Ocio, entretenimiento y viajes) se ocupa de conocer y degustar los vinos, y Supervinos 2022: Mejor Guía de Vinos de España, de Nuria Poveda, limita su guía a España.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788417302214",
+        "isbn-9788418546075"
       ]
     }
   ],

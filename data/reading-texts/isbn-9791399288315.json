@@ -1,29 +1,44 @@
 {
   "id": "isbn-9791399288315",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Getting TO denmark, luchando contra la corrupción mediante una democracia de calidad: 25 (Monografías) de José Antonio Fernández Ajenjo interesados en poder y política y en el marco jurídico. No encaja con quien busca ficción, porque la obra se encuadra en Poder y política, Manuales y formación, Política y actualidad y Derecho.",
+      "texto": "La corrupción combatida mediante una democracia de calidad centra el trabajo de José Antonio Fernández Ajenjo, volumen 25 de Monografías. Poder y política, política y actualidad y derecho enmarcan un estudio de 215 páginas publicado por Fundación Manuel Giménez Abad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 215 páginas facilitan la consulta y el subrayado como monografía; es el único formato recogido como Tapa blanda para la edición de Fundación Manuel Giménez Abad.",
+      "texto": "Fundación Manuel Giménez Abad edita el texto en tapa blanda y castellano, con 215 páginas. Los formatos disponibles se limitan a esa edición impresa.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "formato_edicion",
+        "idioma",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crisis de la democracia representativa: parlamentarismo y democracia abierta (Exedra) comparte la preocupación por la democracia, aunque la aborda desde el parlamentarismo. Consultoría Política. El marco jurídico de los procesos electorales en España (SIN COLECCION) desplaza el foco a los procesos electorales en España, frente a la corrupción que centra Getting TO denmark.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425921582",
+        "isbn-9788494417979"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f716177f31739db2",
+  "fuente_hash": "d8c037303b553a75",
   "origen": "meta-web"
 }

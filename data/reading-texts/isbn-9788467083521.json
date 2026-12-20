@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca novela histórica de largo recorrido encuentra en Tu risa me hace libre una opción acorde a ese interés, mientras que no encaja con quien prefiere lecturas breves o no ficción. José Antonio Lucero firma esta obra de Editorial Espasa que alcanza las 608 páginas. El volumen exige continuidad y tiempo sostenido.",
+      "texto": "Tu risa me hace libre es novela histórica de José Antonio Lucero en Editorial Espasa. Sus 608 páginas en castellano suponen una lectura larga dentro de la novela histórica. Se distingue de La maestra y La madrina de guerra, también de José Antonio Lucero, por su título en primera persona.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "autores",
         "editorial",
         "numero_paginas",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura y Kindle permiten adaptar Tu risa me hace libre a distintos hábitos de lectura. Con 608 páginas, la tapa dura ofrece mayor presencia para biblioteca o regalo, mientras que Kindle facilita llevar el volumen completo en pantalla. Ninguno de los dos formatos contempla escucha en audio.",
+      "texto": "608 páginas en tapa dura componen Tu risa me hace libre en Editorial Espasa. También consta en Kindle, alternativa a ese volumen impreso en castellano de José Antonio Lucero. No figura tapa blanda entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La maestra (Best Seller | Ficción) comparte autor, José Antonio Lucero, y presentación como ficción. Tu risa me hace libre se titula con una frase en primera persona; La maestra (Best Seller | Ficción) se titula con un oficio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410381919"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b005b070c2bc2839",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

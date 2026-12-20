@@ -4,31 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que buscan misterios familiares, conflictos sociales y personajes enfrentados a las convenciones de su época. Resulta menos afín a quienes prefieren una investigación criminal contemporánea o una historia centrada exclusivamente en el romance.",
+      "texto": "1898 marca la salida de Zoilo y Elisa de Cartagena hacia México huyendo de las revueltas mineras. La desaparición de Zoilo en el transatlántico deja a Elisa investigando el pasado del hombre al que ama.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela histórica con una desaparición como eje del misterio, ambientada a partir de 1898. La investigación personal de Elisa se desarrolla en un contexto de desigualdad social, intereses económicos y restricciones que condicionan la independencia de las mujeres.",
+      "texto": "Ambos lados del Atlántico, minas y ambiciones sostienen una historia de traición, amor y codicia. Elisa afronta sola un mundo que anuncia el fin de una época tras zarpar hacia México.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 416 páginas en la edición de referencia, la tapa dura ofrece una encuadernación más rígida para conservar el ejemplar o regalarlo. La tapa blanda facilita su manejo durante la lectura. Kindle permite llevar la novela en un dispositivo electrónico y ajustar el tamaño de letra.",
+      "texto": "Tapa dura, tapa blanda y Kindle ofrece Ediciones B para Mil mares de distancia (Grandes novelas), de Nacho Sánchez Carrasco, en castellano desde el 2026-11-06. La presentación consignada en tapa blanda suma 416 páginas.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El jardín de las brujas (Grandes novelas) comparte la colección Grandes novelas con Mil mares de distancia (Grandes novelas). Esta última se distingue por Cartagena, México, las revueltas mineras de 1898 y la desaparición de Zoilo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466687232"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eb02bdd4626116ce",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

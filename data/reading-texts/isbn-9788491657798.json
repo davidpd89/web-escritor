@@ -4,24 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia religiosa y, concretamente, en el congreso internacional de 1956 que identifica su título. Su objeto de estudio es más específico que el de una introducción general a la religión o de una lectura centrada en la espiritualidad personal.",
+      "texto": "Quienes estudian la historia vinculada a la religión y la espiritualidad encontrarán en Primer Congreso internacional de asis 1956 una referencia acotada a ese encuentro. Juan Javier Flores Arcas firma el volumen de 204 páginas publicado el 2026-11-01.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Primer Congreso internacional de asis 1956 cuenta con 204 páginas en tapa blanda. La edición física permite alternar la lectura continuada con la consulta puntual de pasajes y la incorporación de anotaciones o marcadores de página.",
+      "texto": "CPL Editorial Centre Pastoral Liturgica fija la presentación de Primer Congreso internacional de asis 1956 en 204 páginas en castellano y encuadernación rústica. El catálogo vincula el ISBN 9788491657798 a esta fecha de 2026-11-01 sin opciones paralelas en tapa dura, audiolibro ni e-book.",
       "evidencias": [
+        "editorial",
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a IV Congreso Internacional de la Bajada de la Virgen (Santa Cruz de La Palma, 5-7 de noviembre de 2026): Libro de actas, Primer Congreso internacional de asis 1956 corresponde a la convocatoria de 1956 y no a una reunión de 2026. Respecto a Historia de la moral cristiana: Escritura, tradición y reflexión teológica (Astrolabio Religión), cambia el marco doctrinal por el registro de un congreso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399234664",
+        "isbn-9791399234671",
+        "isbn-9791399234688",
+        "isbn-9791399234695",
+        "isbn-9788431341008"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7a389be74e84ef38",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

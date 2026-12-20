@@ -1,27 +1,48 @@
 {
   "id": "isbn-9788408218746",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con viajeros que quieren organizar por su cuenta una estancia en Australia y necesitan combinar itinerarios, mapas y consejos prácticos. Su orientación hacia la planificación turística responde a necesidades distintas de las de quienes buscan literatura de viajes o relatos de exploración.",
+      "texto": "Australia es el destino completo de esta guía firmada por un equipo encabezado por Sarah Reid. Quien prepara un viaje largo por el país encuentra rutas, mapas y consejos reunidos en un solo volumen.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Guías de País Lonely Planet define el alcance: todo Australia, con rutas detalladas y mejores experiencias. Los mapas y consejos de expertos completan el enfoque práctico de Geoplaneta.",
+      "evidencias": [
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda facilita manejar una guía de 928 páginas sin añadir el peso de una encuadernación rígida. Por su extensión, resulta especialmente funcional para preparar itinerarios antes de salir y consultar trayectos o mapas durante las distintas etapas del recorrido.",
+      "texto": "928 páginas hacen de Australia 5 un volumen extenso en tapa blanda. Geoplaneta lo publicó el 2025-05-07 dentro de Guías de País Lonely Planet. No figuran tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nueva Zelanda 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) mantiene la misma estructura de guía de país. Cambia el destino, Nueva Zelanda frente a Australia, y parte del equipo autor.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408311904"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1bdd4e91e723ff09",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cb069a9f6321d602",
+  "origen": "meta-web"
 }

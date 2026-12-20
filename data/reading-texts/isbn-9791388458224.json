@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Expandirse se dirige a lectores interesados tanto en la poesía como en los relatos breves. Encaja menos con quienes buscan exclusivamente novelas extensas y prefieren seguir una historia continuada.",
+      "texto": "Noelia A. Jaquero reduce el título a Expandirse, verbo que marca el eje del poemario. Son 101 páginas de poesía publicadas por Talón de Aquiles. Frente a un título descriptivo, aquí la propuesta se reconoce por esa acción única.",
       "evidencias": [
+        "autores",
         "titulo",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de 101 páginas facilita el transporte y la lectura en distintos momentos del día. Es una edición de extensión reducida que permite regresar a determinados pasajes sin manejar un volumen abultado.",
+      "texto": "101 páginas en tapa blanda de Talón de Aquiles forman Expandirse, de Noelia A. Jaquero. Es el único formato disponible. No consta Kindle, tapa dura ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bitácora de un instante, de Miguel Ángel Guinea Cabrera, se presenta como bitácora de un instante. Expandirse nombra una acción, mientras 21 de Marzo, de Natalia Andreea Iurian, se ancla en una fecha.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388519314",
+        "isbn-9791387650452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "094357bd87263cb5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

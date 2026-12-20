@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Cómic y novela gráfica que disfrutan de la Ciencia ficción en formato breve, como propone Solo. pisar sin levantar polvo de Oscar Martín. No encaja con quien busca una novela solo de texto largo sin componente gráfico.",
+      "texto": "Solo. Pisar sin levantar polvo pertenece al cómic de ciencia ficción y está firmado por Oscar Martín. Su combinación de narración gráfica y temática fantástica de base científica sitúa la obra dentro de dos ámbitos que aparecen expresamente en su clasificación editorial.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,35 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa dura, con 96 páginas en la edición de Ominiky. Ese formato sostiene mejor la lectura visual y el regalo que una edición más blanda.",
+      "texto": "Las 96 páginas de Solo. Pisar sin levantar polvo se presentan en tapa dura. Ominiky publica esta edición en castellano del cómic de Oscar Martín, identificada con el ISBN 9791399148817 y fechada el 29 de octubre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1984 (novela gráfica): Basado en la obra de George Orwell comparte con Solo. Pisar sin levantar polvo el formato de narración gráfica y su vinculación con la ciencia ficción. George Orwell, Jean-Christophe Derrien y Rémi Torregrossa figuran en una obra basada expresamente en un texto anterior, mientras que Oscar Martín firma Solo. Pisar sin levantar polvo, publicado como cómic de ciencia ficción por Ominiky.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411615327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a360b53aec70a96a",
-  "origen": "meta-web"
+  "fuente_hash": "7e0ce5cfd3b7b8a2",
+  "origen": "copilot-web"
 }

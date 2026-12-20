@@ -1,29 +1,45 @@
 {
   "id": "isbn-9788410651173",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere pintar costa y paisaje marino a la acuarela con pasos visibles. Marinas a la acuarela. Cómo pintar la costa y el paisaje marino, de Eugenia Gorbacheva, tiene 148 páginas y está en arte y diseño y tiempo libre; no encaja con quien busca novela histórica de mar.",
+      "texto": "Eugenia Gorbacheva enseña a pintar la costa y el paisaje marino en Marinas a la acuarela, con 148 páginas. Hoaki lo sitúa entre ocio y tiempo libre y arte y diseño, centrado en marinas y no en acuarela en general.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda, de Hoaki, sus 148 páginas se abren bien junto a la paleta para copiar ejercicios. Al no estar en Kindle, no se lleva con el móvil manchado de pintura ni se amplían detalles en pantalla.",
+      "texto": "Hoaki publica Marinas a la acuarela. Cómo pintar la costa y el paisaje marino, de Eugenia Gorbacheva, solo en tapa blanda. Tiene 148 páginas en castellano, sin Kindle ni tapa dura para seguir sus marinas en papel.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arborum trazo a trazo: Un manual para crear árboles con acuarela comparte la acuarela con Marinas a la acuarela. Cómo pintar la costa y el paisaje marino. Míriam Sugranyes Coca se centra en árboles, mientras Eugenia Gorbacheva se centra en costa y paisaje marino.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788425235689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8dfb80735950825",
+  "fuente_hash": "3167a8fe99d044c1",
   "origen": "meta-web"
 }

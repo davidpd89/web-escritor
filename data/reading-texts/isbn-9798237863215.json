@@ -1,32 +1,36 @@
 {
   "id": "isbn-9798237863215",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sensaciones Antes De Asesinar se dirige a lectores interesados en la criminología y los mecanismos psicológicos de la conducta homicida. Su planteamiento analítico se aleja de las novelas policiacas y de los relatos criminales centrados en resolver un misterio.",
+      "texto": "Criminología y psicología forense se cruzan en el estudio de la conducta del homicida en serie. Edgar Sehuincho Mamani analiza estados de conciencia alterada en el umbral de la violencia.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne el estudio en 64 páginas. Su extensión permite realizar una lectura concentrada o consultar el contenido en sesiones breves, con la posibilidad de incorporar anotaciones en papel.",
+      "texto": "Edgar Sehuincho Mamani firma también la edición en tapa blanda, en castellano y con 64 páginas. La fecha editorial indicada es 2026-10-28. No hay Kindle ni audiolibro para Sensaciones Antes De Asesinar.",
       "evidencias": [
+        "autores",
+        "editorial",
         "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Caída De Los Fantasmas comparte con Sensaciones Antes De Asesinar la autoría de Edgar Sehuincho Mamani y el interés por la dimensión psicológica de la conducta. Mientras la primera desarrolla estos asuntos mediante una ficción de suspense, la segunda adopta una perspectiva criminológica y forense.",
+      "texto": "La Caída De Los Fantasmas comparte autor, Edgar Sehuincho Mamani, y un interés por la psicología. Aquella es una novela de suspense psicológico, mientras Sensaciones Antes De Asesinar se presenta como estudio criminológico y forense.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9798235701908"
@@ -35,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee67e7962dbbedc1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7d4d73042d200434",
+  "origen": "meta-web"
 }

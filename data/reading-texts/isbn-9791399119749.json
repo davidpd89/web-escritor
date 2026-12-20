@@ -4,19 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan aventuras de fantasía con personajes clásicos. No encaja con quien busque una novela contemporánea o una lectura breve de una sola sentada para adultos.",
+      "texto": "Peter Pan (Clasicos), de James Matthew Barry, llega en una edición infantil de 192 páginas de Gribaudo Kids. La editorial lo agrupa con aventuras, clásicos y fantasía. Es una lectura extensa para ese público, no un cuento breve.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para llevarlo en la mochila o leerlo en casa. Sus 192 páginas lo hacen adecuado para lecturas por capítulos sin que pese demasiado.",
+      "texto": "Gribaudo Kids edita Peter Pan (Clasicos) en tapa blanda y en castellano, con 192 páginas. Es el único formato disponible, sin tapa dura ni Kindle. La publicación editorial es el 20 de mayo de 2026.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Emma Spark 1, la veterinaria de las criaturas mágicas: El dragón atronador (Fantasy), de Abi Elphinstone, abre una serie numerada con una veterinaria. Peter Pan (Clasicos) se presenta como clásico, sin número de serie en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412978285"
       ]
     }
   ],

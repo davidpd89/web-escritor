@@ -4,21 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que prefieren un libro breve de 78 páginas de Pablo de Cuba Soria. Quien busque una novela extensa o de género no encontrará aquí esa extensión.",
-      "evidencias": [
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, muy ligera para las 78 páginas de Monsieur Ferlinguetti, de Pablo de Cuba Soria, y fácil de llevar en cualquier bolso o mochila. El formato físico resulta suficiente para una lectura de una o dos sesiones y para prestarlo después sin depender de un dispositivo. Para conservarlo, su poco grosor hace que se pierda entre volúmenes mayores si se guarda sin orden.",
+      "texto": "Monsieur Ferlinguetti, de Pablo de Cuba Soria, tiene 78 páginas de narrativa contemporánea en castellano. Su extensión breve lo sitúa como una lectura corta de ficción actual, sin el desarrollo propio de una novela extensa.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Blurb publica Monsieur Ferlinguetti en tapa blanda, con 78 páginas. No figuran Kindle ni audiolibro entre los formatos disponibles de esta edición.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     }
   ],

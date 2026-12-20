@@ -1,34 +1,39 @@
 {
   "id": "isbn-9781021217448",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer las meditaciones espirituales de Luis de la Puente en el volumen 1. Quien busque una lectura breve no encontrará ese registro, porque consta de 424 páginas y la editorial lo sitúa en historia, religión y espiritualidad.",
+      "texto": "Meditaciones espirituales de Luis de la Puente, de la Compañia De Jesús, se presentan aquí con el 1 en el título. Quien empieza por ese tomo tiene aquí el punto de entrada numerado.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única presentación es la tapa blanda de Legare Street Press, en castellano y con fecha de publicación 2023-07-18. Con 424 páginas, el volumen 1 de Luis de la Puente se presta a una lectura diaria en casa, con una meditación por sesión y marcas para volver a ella. El papel conviene a quien quiera subrayar y tener el libro siempre a mano, sin depender de la batería ni de una pantalla.",
+      "texto": "424 páginas reúne este tomo en tapa blanda de Legare Street Press. No figura Kindle entre los formatos disponibles para esta edición.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
         "numero_paginas",
-        "autores",
-        "titulo"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Exercicios Espirituales De Retiro... plantea ejercicios de retiro, no meditaciones de Luis de la Puente. Meditaciones Espirituales Del V.p. Luis De La Puente De La Compañia De Jesús, 1... se define por esas meditaciones y por el 1.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021298300"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01e1bb261ca64ec8",
+  "fuente_hash": "b63dc7482124165f",
   "origen": "meta-web"
 }

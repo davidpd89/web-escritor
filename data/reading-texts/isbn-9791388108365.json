@@ -4,45 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tamara Molina abre con Saciar a la bestia - libro 1 una línea clasificada en Fantasía y Romance. El título lo identifica como el libro 1, dato clave antes de empezar.",
+      "texto": "Saciar a la bestia - libro 1 figura como el primer volumen de la serie, según indica su propio título. Tamara Molina publica esta obra bajo el sello Faeris desde el 2026-10-22. El catálogo asocia el título a fantasía, romantasy y romance, con una extensión de 432 páginas.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Faeris lo edita en castellano en tapa blanda con 432 páginas, además de Kindle y audiolibro, con fecha editorial del 2026-10-22 e ISBN 9791388108365. Saciar a la bestia - libro 1, de Tamara Molina, reúne tres formatos y no consta en tapa dura. La elección se reparte entre el impreso de 432 páginas, la descarga Kindle y la escucha en audiolibro.",
+      "texto": "Tapa blanda · Faeris reúne 432 páginas en castellano para Saciar a la bestia - libro 1. El catálogo registra además disponibilidad en Tapa dura, Kindle y Audiolibro. Quien busque el ISBN 9791388108365 encuentra aquí la referencia de la edición impresa publicada en 2026-10-22.",
       "evidencias": [
-        "editorial",
-        "idioma",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "isbn13",
+        "idioma",
         "titulo",
-        "autores"
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando te atrevas a sentir (Novela romántica), también de Tamara Molina, se presenta solo como novela romántica, mientras Donde no puedas encontrarme (Novela) comparte autora sin marca de serie en el título. Saciar a la bestia - libro 1 se clasifica además en Fantasía y Romantasy, junto a Romance. El título lo identifica como el libro 1, frente a esos dos títulos afines sin numeración de serie.",
+      "texto": "Donde no puedas encontrarme (Novela) comparte autora con Saciar a la bestia - libro 1, Tamara Molina, aunque en el catálogo no figura como entrega numerada de esta serie. Alfa, de Ali Hazelwood, y El susurro de las estrellas, de Cristin Williams, aparecen como referentes cercanos en el catálogo sin compartir el sello Faeris.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
-        "categorias"
+        "autores",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9788408326915",
-        "isbn-9791387739614"
+        "isbn-9788419988799",
+        "isbn-9788419988836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0417e4e36dcffd5",
-  "origen": "meta-web"
+  "fuente_hash": "54727ef06177b563",
+  "origen": "gemini-web"
 }

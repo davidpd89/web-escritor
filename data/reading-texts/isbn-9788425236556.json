@@ -1,29 +1,48 @@
 {
   "id": "isbn-9788425236556",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de los cuadernos de juego ligados al arte y al diseño y busca una propuesta breve para resolver en ratos cortos. Con sus 32 páginas, no encaja con quien busque una novela larga ni un manual extenso de arte.",
+      "texto": "Sophie Cure y Aurélien Farina firman Alianzas: Cuaderno de juego: 2 dentro de arte y diseño. El título lo identifica como el n.º 2 de Cuaderno de juego y pone las alianzas como motivo. Son 32 páginas en castellano, de Editorial GG.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con grapado de Editorial GG, un formato ligero para llevar y usar como cuaderno. Sus 32 páginas lo hacen manejable para completar actividades sin cargar con un volumen pesado.",
+      "texto": "Editorial GG presenta Alianzas: Cuaderno de juego: 2 grapado, con 32 páginas en castellano. Sophie Cure y Aurélien Farina firman ese cuaderno breve. Figura en tapa blanda entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "edicion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Constelaciones: Cuaderno de juego: 1 comparte Cuaderno de juego y autoría de Sophie Cure y Aurélien Farina, con constelaciones frente a alianzas. Dolor exquisito (DIALOGOS) cambia el juego por el dolor exquisito.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788425236549",
+        "isbn-9788409828937"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "840857c54146b263",
+  "fuente_hash": "17df7f9976e418c6",
   "origen": "meta-web"
 }

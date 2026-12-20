@@ -4,41 +4,62 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nausicaa Edición Coleccionista (Manga Seinen) se dirige al público adulto interesado en el manga de aventuras y ciencia ficción. Sus 1104 páginas forman una edición extensa en un solo volumen; la identificación seinen la distingue de las publicaciones orientadas al público infantil.",
+      "texto": "Nausicaa Edición Coleccionista (Manga Seinen) está pensada para lectores de manga interesados en la supervivencia humana tras el colapso de una civilización. La historia de Hayao Miyazaki enfrenta a Nausicaä y al Valle del Viento con la expansión de una selva contaminada que amenaza a los reinos supervivientes.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La aventura de Nausicaä combina ciencia ficción y conflicto ambiental en un territorio donde los hongos gigantes desprenden sustancias venenosas. El Valle del Viento, protegido por las corrientes procedentes del océano, constituye uno de los pequeños reinos humanos que subsisten junto a la zona contaminada.",
+      "evidencias": [
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne sus 1104 páginas en un volumen de gran extensión, pensado para conservarse como edición física de colección. Es el formato disponible de esta edición de Planeta Cómic, publicada en castellano.",
+      "modulo": "esta_edicion",
+      "texto": "Nausicaa Edición Coleccionista (Manga Seinen) presenta íntegra la creación de Hayao Miyazaki distribuida en dos tomos. Planeta Cómic prepara esta versión especial en castellano, con 1104 páginas en total y publicación prevista para el 3 de marzo de 2027.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "editorial",
         "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La presentación comercial de Nausicaa Edición Coleccionista (Manga Seinen) es en tapa dura. Esta encuadernación corresponde a los dos volúmenes de la edición especial de Planeta Cómic, que agrupan la obra completa en lugar de presentarla mediante entregas numeradas individuales.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
         "edicion",
-        "idioma"
+        "editorial",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nausicaa nº 07: 7 (Manga Seinen), de Hayao Miyazaki, pertenece a la misma obra y comparte la identificación editorial seinen, aunque corresponde a una entrega individual. Nausicaa nº 05: 5 (Manga Shonen), también de Hayao Miyazaki, permite comparar otra edición de la misma obra, identificada como shonen en lugar de seinen.",
+      "texto": "Nausicaa nº 07: 7 (Manga Seinen) comparte con Nausicaa Edición Coleccionista (Manga Seinen) la historia de Nausicaa creada por Hayao Miyazaki. El título identifica la primera opción como el n.º 7 de una publicación numerada, mientras que la edición coleccionista agrupa la obra completa en dos volúmenes.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388102257",
-        "isbn-9791387919030",
         "isbn-9791388102264"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "785c78566de267d9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fb7a750deabba083",
+  "origen": "copilot-web"
 }

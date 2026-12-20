@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca una lectura corta de 130 páginas sobre Tradición Theravada, en castellano. El monje y la isla serena.: 3 (Tradición Theravada), de Master Maitri, se encuadra en Desarrollo personal y Religión y espiritualidad, no para quien espera novela o manual extenso.",
+      "texto": "En la tradición Theravada, El monje y la isla serena.: 3 (Tradición Theravada) plantea un acercamiento al desarrollo personal y espiritual firmado por Master Maitri. El título lo identifica como el n.º 3 y su publicación data del 2026-10-02 en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
+        "fecha_publicacion",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro está disponible en Tapa blanda, en edición de Www.edicionesamara.com, con 130 páginas que se leen de una sentada. El título lo identifica como el n.º 3, lo que ayuda a seguir el orden de Tradición Theravada.",
+      "texto": "Con 130 páginas, la edición de Www.edicionesamara.com reúne este título bajo encuadernación de tapa blanda. Es la única opción registrada en el catálogo para El monje y la isla serena.: 3 (Tradición Theravada).",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El muro del yo: Prácticas budistas para liberarte del sufrimiento y vivir con serenidad (Crecimiento personal), El monje y la isla serena.: 3 (Tradición Theravada) comparte el enfoque en prácticas budistas, aunque el título lo identifica como el n.º 3. También se vincula con Anatomía del corazón: Compasión budista para transformar tu vida / A Fearless Heart: How the Courage to Be Compassionate Can Transform Our Lives por su orientación hacia la compasión budista.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425371356",
+        "isbn-9786073864572"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1995a30fe7b66cd5",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

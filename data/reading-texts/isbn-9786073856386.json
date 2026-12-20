@@ -4,16 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en los cuentos fantásticos, las situaciones insólitas y los elementos de terror. Su estructura de relatos responde mejor a quienes disfrutan de historias independientes que a quienes buscan una única trama novelesca desarrollada durante todo el volumen.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Ransom Riggs propone una colección de cuentos fantásticos vinculada al universo de El hogar de Miss Peregrine para niños peculiares. La combinación de narrativa juvenil y elementos de terror distingue estos relatos de los cuentos infantiles convencionales.",
+      "texto": "Lectores juveniles atraídos por la fantasía breve hallarán en este libro de Ransom Riggs una colección vinculada al universo de Miss Peregrine. Su estructura en piezas cortas se ajusta a quien prefiere historias cerradas dentro de un mismo ciclo narrativo. Quien espere una novela continua con un único arco argumental notará el formato episódico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -22,19 +13,43 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 224 páginas en castellano. La extensión del volumen y su organización en cuentos permiten alternar sesiones breves de lectura con otras dedicadas a varios relatos consecutivos.",
+      "modulo": "encaje_documentado",
+      "texto": "Relatos fantásticos con tintes sombríos definen Cuentos extraños para niños peculiares / Tales of the Peculiar (Miss Peregrine's Peculiar Children / El hogar de Miss Peregrine para niños peculiares). Publicado por Penguin Random House Grupo Editorial el 23 de septiembre de 2025, figura en Fantasía, Juvenil y Relatos. En la descripción editorial se asocia además a terror, narrativa contemporánea y novela juvenil.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda es la única opción listada para esta edición de Penguin Random House Grupo Editorial. Suma 224 páginas en castellano bajo el ISBN 9786073856386. No constan otras presentaciones en este catálogo.",
+      "evidencias": [
+        "editorial",
         "numero_paginas",
         "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la forma de narración breve Leyendas de Bécquer: Ilustradas por Teresa Guzmán (Biblioteca Infantil y Juvenil), de María Teresa Guzmán Ruiz, con un registro cercano a la tradición fantástica. Once relatos mitológicos y uno más de propina: 1 (Cuatrovientos +12), de Tony Llacay, Montserrat Viladevall ofrece otro conjunto de piezas cortas orientadas a lectores jóvenes. Se aparta de ambos en que Cuentos extraños para niños peculiares / Tales of the Peculiar (Miss Peregrine's Peculiar Children / El hogar de Miss Peregrine para niños peculiares) pertenece al ciclo de Ransom Riggs.",
+      "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410286641",
+        "isbn-9788408099093"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "927fefc16fdaa8e2",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

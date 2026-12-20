@@ -1,33 +1,44 @@
 {
   "id": "isbn-9791399277906",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Escatología, de Johan Carlsén, encaja con lectores de religión y espiritualidad interesados en el tema que da título al libro. Con 168 páginas, quien busque ficción o ensayo secular no lo encontrará aquí.",
+      "texto": "La escatología, rama de la teología dedicada a las realidades últimas, es la materia que identifica Escatología, de Johan Carlsén. Su clasificación editorial corresponde a religión y espiritualidad, por lo que se sitúa en el ámbito de la reflexión religiosa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 168 páginas en edición de Logos Ediciones de Escatología, de Johan Carlsén. Ese volumen de religión y espiritualidad, publicado el 2026-09-26, se maneja bien en papel para subrayar y volver atrás en estudio. Al pesar poco, cabe en bolso y sirve para consulta en grupo sin depender de pantalla.",
+      "texto": "Escatología tiene 168 páginas y se publica en tapa blanda bajo el sello Logos Ediciones. Esta edición está escrita en castellano y lleva fecha de publicación del 26 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El viaje espiritual de tu vida, de Juan E: Piccoli, y Escatología, de Johan Carlsén, comparten el ámbito de la espiritualidad. Sus títulos delimitan enfoques distintos: el primero presenta un recorrido espiritual vinculado a la vida personal, mientras que Escatología identifica una materia teológica centrada en las realidades últimas.",
+      "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "fecha_publicacion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399277968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66fc3ea8e8b9a619",
-  "origen": "meta-web"
+  "fuente_hash": "414f1af13876e461",
+  "origen": "copilot-web"
 }

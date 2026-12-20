@@ -1,45 +1,49 @@
 {
   "id": "isbn-9791388200250",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien ya sigue El pop-rock de los 60' - Capítulo XVI de Daniel Muneta y busca entregas cortas de arte y diseño. No encaja con quien quiere un volumen único y extenso, porque son 70 páginas de un capítulo suelto.",
+      "texto": "El pop-rock de los 60' - Capítulo XVI sitúa a Daniel Muneta en una entrega numerada sobre esa década musical. Quien sigue la serie por capítulos encuentra aquí la pieza identificada como Capítulo XVI.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda, con 70 páginas en esta edición. Ese formato hace que El pop-rock de los 60' - Capítulo XVI sea ligero para transportar y para ordenar en estantería con los demás capítulos.",
+      "texto": "Daniel Muneta entrega el Capítulo XVI de El pop-rock de los 60' en tapa blanda, con 70 páginas. El Séptimo Cielo lo publica en castellano el 2026-12-01 y lo clasifica en Arte y diseño. El ISBN 9791388200250 identifica esta entrega concreta frente a otros capítulos de la serie.",
       "evidencias": [
+        "autores",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al igual que El pop-rock de los 60' - Capítulo I y El pop-rock de los 60' - Capítulo IX, de Daniel Muneta, pertenece a la misma serie de arte y diseño. La diferencia es el número de capítulo: este es el XVI, aquellos son capítulos iniciales.",
+      "texto": "Frente a El pop-rock de los 60' - Capítulo II, también de Daniel Muneta, este volumen cambia el número de capítulo dentro de la misma serie. El pop-rock de los 60' - Capítulo III comparte autor y planteamiento seriado, con otra entrega distinta.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9791388200106",
         "isbn-9791388200113",
         "isbn-9791388200120",
         "isbn-9791388200137",
-        "isbn-9791388200182"
+        "isbn-9791388200182",
+        "isbn-9791388200144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1dbf01e52c34e1e",
+  "fuente_hash": "6fc82854bc9f6176",
   "origen": "meta-web"
 }

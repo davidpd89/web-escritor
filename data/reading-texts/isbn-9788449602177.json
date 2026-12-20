@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788449602177",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Arte y diseño interesados en iconografía y en Historia del Arte a partir de un motivo concreto. Senos de mujeres y diosas: Una iconografía: los enos en la Historia del Arte, de Fernando de Terán Troyano, consta de 204 páginas; quien busque narrativa, novela o guía infantil no encontrará aquí su lectura.",
+      "texto": "Una iconografía de los senos de mujeres y diosas en la Historia del Arte es lo que propone Fernando de Terán Troyano. Quien estudia representación del cuerpo en el arte encuentra aquí un motivo muy delimitado.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda con 204 páginas, útil para consulta y para llevar a clase o al estudio. En tapa blanda permite abrirlo en mesa y tomar notas al margen; no figura en tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Senos de mujeres y diosas, de Fernando de Terán Troyano, consta de 204 páginas en tapa blanda en la edición de Tanais.architecta del 23 de noviembre de 2026. Su ISBN 9788449602177 no tiene equivalente en tapa dura, Kindle o audiolibro.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arte modernista y la arquitectura de Julio Galán Carvajal (1875–1939) (Estudios históricos La Olmeda) estudia a un autor y su época. Fernando de Terán Troyano, en cambio, sigue un motivo iconográfico a través de la Historia del Arte.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387790950"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "19f32a611e1eaccd",
+  "fuente_hash": "ad34665cd567ec47",
   "origen": "meta-web"
 }

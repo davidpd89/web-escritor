@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hugo Mujica firma un poemario breve de 80 páginas para quien lee poesía contemporánea a ratos cortos. Quien necesite trama, personajes o un ensayo argumentado no hallará ese tipo de lectura aquí.",
+      "texto": "Hojas, brisa, luz y sombras componen la imagen del título Las hojas, la brisa y la luz danza las sombras. Hugo Mujica firma este libro de poesía de 80 páginas, identificado con el número 1299.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ochenta páginas en tapa blanda hacen un ejemplar ligero para llevar encima y releer en cualquier pausa. Como objeto de regalo es discreto, más de mano en mano que de mesa de centro.",
+      "texto": "Visor Libros publica Las hojas, la brisa y la luz danza las sombras en tapa blanda, con 80 páginas. No consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Baluarte: 1303, de Elvira Sastre, comparte la numeración cercana a la de Las hojas, la brisa y la luz danza las sombras: 1299. El libro de Hugo Mujica se distingue por la imagen natural de hojas, brisa, luz y sombras de su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387745332"
       ]
     }
   ],

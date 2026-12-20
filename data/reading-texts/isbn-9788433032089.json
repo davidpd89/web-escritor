@@ -1,27 +1,45 @@
 {
   "id": "isbn-9788433032089",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Matemática financiera con hoja de cálculo (Biblioteca de Gestión), de Amaia Apraiz Larragan y Leyre Goitia Berriozabal, encaja con estudiantes y profesionales que trabajan con cálculos financieros en hoja de cálculo. No encaja con quien busque una novela o un ensayo divulgativo sin ejercicios.",
+      "texto": "Matemática financiera con hoja de cálculo (Biblioteca de Gestión) une cálculo financiero y hoja de cálculo, como indica su título. Amaia Apraiz Larragan y Leyre Goitia Berriozabal firman 292 páginas de manual.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato útil para tenerlo abierto junto al ordenador mientras se practica. Sus 292 páginas dan espacio a explicaciones y ejemplos con hoja de cálculo.",
+      "texto": "292 páginas en tapa blanda reúnen Matemática financiera con hoja de cálculo (Biblioteca de Gestión), de Desclée de Brouwer. Amaia Apraiz Larragan y Leyre Goitia Berriozabal firman esta edición en castellano de 2023. La compra se limita al impreso de Biblioteca de Gestión, sin Kindle.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diseño De Organizaciones: 0 (Biblioteca de Gestión), de Marta Álvarez Alday y Macarena Cuenca Amigo, comparte colección con Matemática financiera con hoja de cálculo (Biblioteca de Gestión). Manual De Economía Civil: 0 (Biblioteca de Gestión) se diferencia porque trata economía civil, no cálculo con hoja de cálculo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433030931",
+        "isbn-9788433030948"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a89c2fb20386797d",
+  "fuente_hash": "7357f867746c7332",
   "origen": "meta-web"
 }

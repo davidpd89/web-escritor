@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Artesanía del alma: 602 encaja con lectores que prefieren la poesía a las historias desarrolladas mediante una trama narrativa. Sus 76 páginas permiten distribuir la lectura en sesiones breves y volver sobre determinados pasajes, un planteamiento distinto al de una novela extensa.",
+      "texto": "Artesanía del alma: 602, de Elena Piles, pertenece a la poesía y utiliza la artesanía como imagen para referirse al mundo interior. Su título relaciona el trabajo artesanal con el alma, un planteamiento que sitúa la expresión de la interioridad en el centro de esta obra poética.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 76 páginas de poesía en castellano. Su extensión reducida facilita llevar el libro durante los desplazamientos, mientras que el soporte físico permite marcar pasajes, realizar anotaciones y recuperar fragmentos en sucesivas lecturas.",
+      "texto": "Artesanía del alma: 602 se publica en tapa blanda, con 76 páginas en castellano. Valparaíso Ediciones presenta esta obra de Elena Piles en un volumen de extensión breve, identificado con el número 602 y publicado en julio de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al Otro Lado Del Abismo: 421, de Fran Picón, comparte con Artesanía del alma: 602, de Elena Piles, el uso de imágenes abstractas relacionadas con la experiencia interior. La diferencia está en la metáfora elegida: Fran Picón evoca un abismo y la posibilidad de atravesarlo, mientras que Elena Piles relaciona el alma con un proceso artesanal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399086195"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bd2c2ec940ef7aa5",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

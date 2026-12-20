@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Breve historia de Bizancio: 106, de John Julius Norwich, suma 648 páginas pese al adjetivo del título. Está pensado para quien quiere dedicar tiempo a Bizancio y avanzar por sesiones. Quien busque una síntesis de una tarde o ficción histórica encontrará historia extensa.",
+      "texto": "Bizancio ocupa el centro de la historia de John Julius Norwich, numerada como 106 en Atico de los Libros. Aunque el título dice Breve historia de Bizancio, el desarrollo alcanza 648 páginas. Esa desproporción entre adjetivo y extensión avisa de una lectura histórica de largo recorrido, publicada el 2 de marzo de 2026.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Atico de los Libros lo edita en tapa dura, una encuadernación adecuada para consultar 648 páginas durante meses. También funciona como regalo para quien colecciona historia. Su peso lo hace menos cómodo para llevarlo cada día fuera de casa.",
+      "texto": "648 páginas en tapa dura forman la única presentación de Breve historia de Bizancio: 106. Atico de los Libros la publica en castellano, sin Kindle entre los formatos disponibles. Para localizar esta edición concreta sirve el ISBN 9791387592509.",
       "evidencias": [
+        "titulo",
         "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juana de Castilla: Conspiración, locura y poder en la Castilla renacentista: 109, de Eduardo Juárez Valero, se centra en una figura y en la Castilla renacentista. John Julius Norwich abarca en cambio Bizancio en una historia presentada como breve.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387592523"
       ]
     }
   ],

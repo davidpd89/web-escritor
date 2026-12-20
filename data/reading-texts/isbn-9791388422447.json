@@ -4,23 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica y aventuras dispuestos a seguir una historia extensa de 438 páginas. No encaja igual con quien busque una lectura breve o una novela centrada en el presente.",
+      "texto": "Antes del imperio, Marcus Ulpius Traianus es un niño aristócrata que se mueve entre Colonia Itálica y Carmo junto a Marcia. La lectura se centra en foros, teatros y anfiteatros de la Hispania del siglo I d. C., no en campañas militares.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Juan Chamorro retrata foros, teatros y anfiteatros desde la mirada de un aristócrata que juega con sus amigos. La forja del futuro emperador se cuenta en esa normalidad local de Colonia Itálica y Carmo.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, más ligera para transportar un libro de 438 páginas. Ese formato conviene para leerlo por tandas en casa o de viaje sin el peso añadido de una cubierta rígida.",
+      "texto": "Marcus Ulpius Traianus recorre Colonia Itálica y Carmo en las 438 páginas que Universo de Letras publica en tapa blanda. Juan Chamorro firma Forja de un Emperador en castellano, como único formato y sin Kindle ni audiolibro.",
       "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Santiago en el fin del mundo: El primer camino del Apóstol comparte Hispania y el siglo I como marco. Aquí el centro es Marcus Ulpius Traianus niño en Colonia Itálica, no un apóstol en camino.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410944589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7fd49a2320f7057b",
+  "fuente_hash": "c8a729dbb15facaa",
   "origen": "meta-web"
 }

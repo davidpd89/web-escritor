@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren ordenar su alimentación en torno a la práctica deportiva y prefieren una lectura breve y directa. No encaja con quien busque un manual extenso de entrenamiento o recetas desarrolladas, porque el libro tiene 60 páginas.",
+      "texto": "La relación entre alimentación y actividad deportiva es el centro de Habitos alimentarios y practica deportiva, de Alicia Rascon Lopez. Su orientación combina nutrición y formación, dirigida a adultos interesados en estudiar los hábitos alimentarios dentro del contexto de la práctica deportiva.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Habitos alimentarios y practica deportiva, de Alicia Rascon Lopez, está en tapa blanda, con 60 páginas en castellano, un tamaño que cabe en la mochila del gimnasio y se consulta entre entrenamientos o al preparar la compra. La edición es de Grupo Editor RCA, con publicación el 2026-09-24. Como el único formato disponible es la tapa blanda, quien lo quiera en papel lo lleva así y quien prefiera pantalla o audio tendrá que buscar otra obra.",
+      "texto": "Habitos alimentarios y practica deportiva se presenta en tapa blanda, con 60 páginas. Grupo Editor RCA publica esta edición en castellano de Alicia Rascon Lopez, identificada con el ISBN 9791387932497.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formato_edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estrategias Nutricionales Pre y Post Ejercicio para Optimizar el Rendimiento y la Recuperación Según la Modalidad Deportiva comparte con Habitos alimentarios y practica deportiva el interés por la alimentación vinculada al ejercicio. Laura García-Minguillán García se centra en las estrategias nutricionales anteriores y posteriores al esfuerzo, mientras Alicia Rascon Lopez plantea una aproximación general a los hábitos alimentarios y la práctica deportiva.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387932862"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9c26a84407f0b8f",
-  "origen": "meta-web"
+  "fuente_hash": "e3a532dae6561f9e",
+  "origen": "copilot-web"
 }

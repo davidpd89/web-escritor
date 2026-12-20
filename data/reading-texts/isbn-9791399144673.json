@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de la vida: Crónica de un fabulador encaja con lectores de narrativa contemporánea que buscan una obra de cierta extensión. Sus 366 páginas y la referencia a la fabulación del subtítulo lo sitúan como una opción de lectura literaria frente a quienes buscan una biografía documental.",
+      "texto": "José Arturo Ortega Ibáñez presenta El libro de la vida: Crónica de un fabulador como una crónica centrada en un fabulador. Quien busca narrativa contemporánea con ese eje biográfico y fabulador tiene aquí el asunto anunciado ya en el título.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro de la vida: Crónica de un fabulador se publica en tapa blanda y tiene 366 páginas. La cubierta flexible facilita su transporte y permite distribuir la lectura en varias sesiones sin recurrir a un volumen encuadernado en tapa dura.",
+      "texto": "366 páginas en tapa blanda forman la edición de Editorial Vinatea S.l. de El libro de la vida: Crónica de un fabulador, de José Arturo Ortega Ibáñez. Lleva ISBN 9791399144673 y fecha editorial 2026-10-28. No consta en Kindle ni en audiolibro, así que la compra es esa edición impresa en castellano.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "autores",
+        "isbn13",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónica de la lumbre / Chronicle of the Fire, de Geney Beltrán, comparte con El libro de la vida: Crónica de un fabulador la palabra crónica en el título. Frente a ese volumen, el de José Arturo Ortega Ibáñez se define por la figura del fabulador.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073847940"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a3f4fa01a8551e63",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

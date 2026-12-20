@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El dedal de Stalin: 1, de Jesús García Castrillo, pide un lector adulto dispuesto a seguir 422 páginas en torno a la figura nombrada en el título. Quien prefiera ficción breve o una lectura juvenil y ligera se alejará de este planteamiento.",
+      "texto": "Jesús García Castrillo firma El dedal de Stalin: 1, con 422 páginas entre historia y ensayo. Quien se acerca a Stalin desde un objeto tan concreto como un dedal encuentra aquí ese punto de partida.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 422 páginas, la tapa blanda resulta más manejable para subrayar y transportar que un volumen rígido de igual grosor. Es el formato disponible para esta edición de Edición Punto Didot.",
+      "texto": "422 páginas en tapa blanda componen El dedal de Stalin: 1, de Jesús García Castrillo, en Edición Punto Didot. El título lo identifica como el n.º 1 y la publicación editorial es el 9 de febrero de 2026. No figura Kindle ni audiolibro como formato disponible.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Europeana: Una breve historia del siglo XX: 24 (Serie menor) anuncia una breve historia del siglo XX. El dedal de Stalin: 1 se diferencia por concentrarse en Stalin y en el dedal del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410171947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e860e9c40565fcb",
+  "fuente_hash": "e2bb74bb816aa6f3",
   "origen": "meta-web"
 }

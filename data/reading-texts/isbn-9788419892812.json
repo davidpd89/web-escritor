@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un ensayo sobre fútbol desde la experiencia de verlo y sentirlo, en 162 páginas. No encaja con quien espera una crónica de partidos o una guía práctica de entrenamiento.",
+      "texto": "Ver y sentir el fútbol son los dos verbos de Ver fútbol, sentir el fútbol (Confluencias), de José Luis Ibáñez Salas. Marcial Pons Ediciones de Historia lo incluye en historia, tiempo libre. Son 162 páginas en castellano dentro de Confluencias.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Marcial Pons Ediciones de Historia, así que la decisión no es entre formatos sino si ese acabado encaja con el uso previsto. Con 162 páginas, Ver fútbol, sentir el fútbol (Confluencias) se lleva bien en mochila o bolso y se abre sin rigidez para leer por tramos. Para quien subraya o vuelve a pasajes concretos, la cubierta flexible resulta más práctica que una edición pensada solo para estantería.",
+      "texto": "162 páginas en tapa blanda componen la edición en castellano de Marcial Pons Ediciones de Historia. Es el único formato de Ver fútbol, sentir el fútbol (Confluencias). No constan Kindle, tapa dura ni audiolibro; el ISBN es 9788419892812.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "edicion",
+        "sinopsis_editorial",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fútbol por la libertad: 54 (Ensayo), de Ramon Usall, comparte fútbol y ensayo con Ver fútbol, sentir el fútbol (Confluencias), de José Luis Ibáñez Salas. Uno une fútbol y libertad; el otro, ver y sentir. Antropología del fútbol: La cara oculta del jugador: 18 desplaza el foco hacia el jugador.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410435544",
+        "isbn-9788410043275"
       ]
     }
   ],

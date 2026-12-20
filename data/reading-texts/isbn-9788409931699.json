@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca misterio en novela larga y sostenida. Matar a un jabalí, de Juan Montojo Quadreny, con 618 páginas en tapa blanda, no encaja con quien quiere relatos breves infantiles o fantasía juvenil ligera.",
+      "texto": "618 páginas de misterio separan Matar a un jabalí de una novela breve de intriga. Juan Montojo Quadreny firma una obra extensa cuyo título anuncia una muerte, la del jabalí, como eje nominal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "categorias",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda sus 618 páginas permiten lectura con marcadores y notas al margen. En Kindle, el mismo texto de Juan Montojo Quadreny se lleva completo en el móvil y permite buscar nombres y saltar entre capítulos.",
+      "texto": "618 páginas hacen que la diferencia práctica en Matar a un jabalí sea entre tapa blanda y Kindle. Juan Montojo Quadreny figura también como editorial del impreso en castellano, y no hay tapa dura para esta novela de misterio.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "autores"
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Matar a un rico (Colomba y Dante 4) comparte con Matar a un jabalí el arranque verbal del título y el terreno del misterio. Sandrone Dazieri identifica además a Colomba y Dante y un número de serie, mientras Juan Montojo Quadreny no nombra serie en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410496521"
       ]
     }
   ],

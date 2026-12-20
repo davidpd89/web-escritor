@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ciencia ficción de Enrique Palomo Atance se dirige a lectores dispuestos a afrontar 384 páginas dentro de un conjunto seriado. Quien prefiera relatos breves o una obra independiente sin numeración previa puede encontrar menos afinidad.",
+      "texto": "El título lo identifica como el n.º 76 dentro de La última disidente: Proyecto Alborada: 76 (Cadí), novela de ciencia ficción firmada por Enrique Palomo Atance. Atrae a lectores interesados en entregas seriadas de este marco especulativo editadas por Editorial Nazarí.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 384 páginas en Tapa blanda ofrecen un volumen intermedio para sesiones de lectura continuadas en casa o en desplazamientos. La publicación de Editorial Nazarí S.l. no figura con edición electrónica ni audiolibro en el catálogo.",
+      "texto": "Editorial Nazarí S.l. edita La última disidente: Proyecto Alborada: 76 (Cadí) en tapa blanda con 384 páginas en castellano. Es el único formato registrado en la ficha, con fecha 2026-10-02.",
       "evidencias": [
+        "titulo",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a 2037 Paraíso neuronal: 92 (Sueños de tinta), de Jose Maria de Teresa Nogueras, se inscribe en la serie Proyecto Alborada con numeración 76 bajo el sello Cadí. En comparación con Aventuras en el LitenVerso, de Nino Cipri, mantiene el registro de ciencia ficción con una extensión de 384 páginas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788484655800",
+        "isbn-9788412571752"
       ]
     }
   ],

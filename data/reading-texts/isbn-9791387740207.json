@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Outline, de Michèle Fischels, es cómic y novela gráfica juvenil en 208 páginas, también situado en Narrativa contemporánea. Va dirigido por formato y público a quien lee historias dibujadas y busca una extensión media, ni álbum breve ni tomo enorme. Quien quiera solo texto o una lectura adulta encontrará otro lenguaje y otro destinatario.",
+      "texto": "Outline, de Michèle Fischels, pertenece al cómic y la novela gráfica, con una clasificación que también incluye narrativa juvenil y contemporánea. Sus 208 páginas corresponden a una obra dirigida al público juvenil que busca narrativa desarrollada mediante el lenguaje del cómic.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Michèle Fischels presenta Outline en 208 páginas en castellano, en tapa blanda o Kindle, dentro del cómic y la novela gráfica juvenil. En papel se aprecia la página completa, se vuelve atrás sin tocar pantalla y se presta el tomo a otro lector. En Kindle se lleva en el móvil para leer en huecos cortos, aunque cada viñeta queda condicionada por el tamaño de la pantalla.",
+      "texto": "Reservoir Books publica Outline en tapa blanda, con 208 páginas en castellano. La obra de Michèle Fischels también aparece en formato Kindle, por lo que el catálogo recoge tanto la edición impresa como una alternativa digital.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Outline puede compararse con Moheeb en el aparcamiento, de Clara Lodewick, dentro de una selección de narrativa gráfica. La diferencia identificable está en el enfoque de sus títulos: Outline utiliza un término abstracto, mientras que Moheeb en el aparcamiento sitúa a Moheeb en un espacio concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419393760"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bbd9acc9887a7476",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

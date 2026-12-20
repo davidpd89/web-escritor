@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía breve de Francisco Pozo en castellano y sigue la colección Dabisse Romero. No encaja con quien busca narrativa extensa, porque consta de 72 páginas y la editorial la incluye en poesía.",
+      "texto": "Juntos y extraños, identificado en el título como el n.º 21 de Dabisse Romero, reúne poesía de Francisco Pozo. Editorial Anáfora lo publica en 72 páginas, poemario breve frente a la narrativa extensa.",
       "evidencias": [
-        "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "titulo"
+        "autores",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda con 72 páginas de Juntos y extraños: 21 (Dabisse Romero) de Francisco Pozo. Ese formato mantiene el libro ligero para lectura en cualquier sitio y ocupa poco en la estantería.",
+      "texto": "Editorial Anáfora edita Juntos y extraños: 21 (Dabisse Romero) en tapa blanda. Son 72 páginas en castellano y no consta Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "editorial",
         "titulo",
-        "autores"
+        "formato_edicion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo la condición de forajido, de Francisco Castaño, comparte el territorio poético y cambia la extrañeza compartida por la condición de forajido. Del amor y la amistad, de Francisco José Guillem Lanuza, nombra dos vínculos concretos en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788490022818",
+        "isbn-9791388206580"
       ]
     }
   ],

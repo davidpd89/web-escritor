@@ -1,28 +1,46 @@
 {
   "id": "isbn-9798901559307",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a profesionales, asesores y estudiosos que requieran el texto de Ley Organica de Minas editado por Fundacion Editorial Juridica Venezolana. Quien busque narrativa o un acercamiento panorámico no jurídico tiene en sus 650 páginas un material muy especializado.",
+      "texto": "Ley Organica de Minas centra este volumen jurídico de Allan R Brewer-Carías, clasificado en derecho por Fundacion Editorial Juridica Venezolana. Sus 650 páginas indican un tratamiento extenso de esa ley frente a volúmenes más breves del mismo autor.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "editorial",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa blanda, resulta funcional para tener a mano sus 650 páginas en consultas frecuentes de despacho. No ofrece edición digital ni audiolibro, limitando su uso a lectura en papel.",
+      "texto": "650 páginas en tapa blanda y en castellano componen Ley Organica de Minas, de Allan R Brewer-Carías, clasificado en derecho. Fundacion Editorial Juridica Venezolana lo publicó el 2026-05-14, una extensión que lo sitúa como volumen jurídico extenso sobre esa ley.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "categorias",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ley Organica de Hidrocarburos. Reforma de 2026, de Allan R Brewer-Carías, comparte forma de ley orgánica y cambia de sector. Ley Organica de Minas se diferencia por ocuparse de minas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798901559444"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f680b6af58ccf8c",
-  "origen": "gemini-web"
+  "fuente_hash": "b94ad4ca1d50e8f1",
+  "origen": "meta-web"
 }

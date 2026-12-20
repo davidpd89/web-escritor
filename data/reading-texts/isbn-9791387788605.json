@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Misterio y thriller y sigue la firma de Gigi Waldorf en Escándalo en el Upper East Side (THRILLER). No encaja con quien quiere salir del género de misterio y evita las tramas de thriller.",
+      "texto": "Un escándalo situado en el Upper East Side constituye el punto de partida anunciado por Escándalo en el Upper East Side (THRILLER), de Gigi Waldorf. La obra se presenta como thriller y combina esa identificación con las materias de misterio y aventuras, por lo que se orienta a lectores de ficción de intriga.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "De momento solo consta Tapa dura para Escándalo en el Upper East Side (THRILLER). Sus 384 páginas en tapa dura aguantan mejor el uso continuado y el préstamo.",
+      "texto": "Newton Compton Editores presenta Escándalo en el Upper East Side (THRILLER) en tapa dura, con una extensión de 384 páginas. El libro de Gigi Waldorf está publicado en castellano y corresponde a la edición fechada el 28 de septiembre de 2026.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de la librera (THRILLER) y Escándalo en el Upper East Side (THRILLER) comparten una intriga asociada a un entorno concreto. Valerie Keogh sitúa el secreto en torno a una librera, mientras que Gigi Waldorf vincula el escándalo con el Upper East Side.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387575601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "13070f8f216ef745",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

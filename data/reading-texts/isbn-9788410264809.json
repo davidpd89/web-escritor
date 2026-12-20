@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "MAX reúne en Peter Pank: Edición Integral. (VIBORA COMIX) 172 páginas de cómic y novela gráfica que cruzan fantasía y humor. Quien busque una novela de texto corrido o literatura infantil encontrará un formato gráfico distinto.",
+      "texto": "Peter Pank vuelve en una edición integral de MAX vinculada a VIBORA COMIX, con 172 páginas publicadas por Ediciones la Cúpula. Quien conoce al personaje por ese rótulo, VIBORA COMIX, encuentra aquí el material reunido bajo el nombre Peter Pank: Edición Integral. (VIBORA COMIX). La fecha editorial, 2026-10-08, lo sitúa como recuperación reciente en catálogo, no como una entrega suelta.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa blanda, este tomo de 172 páginas editado por Ediciones la Cúpula permite apreciar las viñetas en papel. Su extensión resulta manejable para guardar en la estantería o regalar a lectores de cómic.",
+      "texto": "Ediciones la Cúpula reúne Peter Pank: Edición Integral. (VIBORA COMIX) en tapa blanda, con 172 páginas en castellano. Aunque el título dice Edición Integral, la encuadernación recogida es blanda y es el único formato disponible. La fecha editorial de 2026-10-08 corresponde a esa presentación de Ediciones la Cúpula, S.l.",
       "evidencias": [
         "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La biblioteca de Turpín, también de MAX, traslada el interés a Turpín y a una biblioteca. Peter Pank: Edición Integral. (VIBORA COMIX) se diferencia por anunciar recopilación integral y por llevar VIBORA COMIX en el propio título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410264021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f6a21d237b078e38",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

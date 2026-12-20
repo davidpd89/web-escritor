@@ -4,34 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien consulta Ensayo, Derecho y Economía y empresa y quiere Monopolios, de Jean Pierre Delilez, en castellano. No encaja con quien busca narrativa o un texto práctico de autoayuda, porque la obra se ubica en derecho.",
+      "texto": "Los monopolios constituyen el objeto de estudio de Monopolios, de Jean Pierre Delilez. La obra se sitúa en la intersección del derecho y la economía, por lo que interesa a lectores adultos que buscan una aproximación a esta forma de concentración del mercado desde ambas disciplinas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 142 páginas en la edición Tapa blanda (Bunko) de Ediciones Olejnik. Ese formato permite subrayado y traslado en mochila sin depender de batería.",
+      "texto": "Monopolios se publica en tapa blanda, con 142 páginas en castellano. Ediciones Olejnik presenta esta obra de Jean Pierre Delilez en una edición identificada como Bunko, fechada el 16 de octubre de 2026 y con el ISBN 9789564077949.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "editorial",
+        "autores",
         "edicion",
-        "editorial"
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Deconstruyendo el problema de la vivienda: Mitos, realidades y políticas para solucionarlo (Deusto), de Josep María Raya, aborda vivienda desde economía y empresa, mientras Monopolios se centra en la figura jurídica del monopolio. No llores más: Los oscuros secretos de Johnson & Johnson (Ensayo), de Gardiner Harris, trata un caso empresarial desde el ensayo, con un recorte más narrativo que el de Delilez.",
+      "texto": "No llores más: Los oscuros secretos de Johnson & Johnson (Ensayo), de Gardiner Harris, comparte con Monopolios el interés por cuestiones relacionadas con las empresas y sus efectos sociales. El primero identifica a Johnson & Johnson como objeto de investigación, mientras que Jean Pierre Delilez centra su obra en los monopolios desde un ámbito vinculado al derecho y la economía.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788423441556",
         "isbn-9791399230017"
       ]
     }
@@ -39,5 +43,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "c44537578878fabb",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

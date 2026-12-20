@@ -4,34 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las implicaciones de la inteligencia artificial y los avances científicos sobre nuestra concepción de la vida. Su planteamiento ensayístico encaja menos con quienes buscan instrucciones para utilizar herramientas informáticas o aprender a programar.",
+      "texto": "Lectores de ciencia y ensayo interesados en la inteligencia artificial encontrarán en Vita: Cómo la inteligencia artificial y la ciencia están redefiniendo lo que entendemos por vida (Ciencia y Tecnología) una obra de 328 páginas. Escrito por Xabi Uribe-Etxebarria y publicado por Debate, se plantea para un público adulto.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La cuestión central es cómo cambia nuestra definición de lo vivo ante el desarrollo científico y tecnológico. Xabi Uribe-Etxebarria aborda la inteligencia artificial desde una perspectiva que relaciona sus avances con preguntas sobre la propia naturaleza de la vida.",
+      "texto": "Cómo la inteligencia artificial y la ciencia redefinen el concepto de vida es el eje que plantea Xabi Uribe-Etxebarria. Publicado por Debate en la fecha 2026-06-04, el libro cruza la divulgación científica con el ensayo a lo largo de 328 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite trabajar sobre las 328 páginas del ensayo mediante subrayados y anotaciones manuscritas. Kindle facilita la búsqueda de términos relacionados con la inteligencia artificial y la recuperación de pasajes concretos desde un dispositivo electrónico.",
+      "texto": "Debate ofrece estas 328 páginas en castellano tanto en tapa blanda como en Kindle. El formato digital en Kindle permite leer el ensayo de Xabi Uribe-Etxebarria en pantalla, mientras que la edición impresa en tapa blanda mantiene la paginación original de la publicación de junio de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En comparación con Las crónicas de IAG: La carrera por la inteligencia artificial general (Crónica y Periodismo), de Kevin Roose, centrado en la carrera por la inteligencia artificial general, Xabi Uribe-Etxebarria analiza cómo la ciencia y esta tecnología redefinen la vida. A diferencia de Palabras y algoritmos: Cómo la inteligencia artificial transformará la escritura (INFORMATICA), de Camilo Chacón Sartori, enfocado en la escritura, Vita: Cómo la inteligencia artificial y la ciencia están redefiniendo lo que entendemos por vida (Ciencia y Tecnología) adopta un ángulo científico más amplio.",
+      "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388092787",
+        "isbn-9788426739551"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c8de689142963b7f",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,31 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan un cómic de fantasía con un misterio inquietante. Jovantore, de Daniel Eichinger, sigue a Rita, una joven que desde su infancia escucha un persistente tic tac en su cabeza. No encaja con quien prefiera una fantasía luminosa ni una aventura sin tensión.",
+      "texto": "Rita escucha desde la infancia un tic tac dentro de su cabeza, y ese síntoma sostiene Jovantore, de Daniel Eichinger. Quien busque fantasía en cómic a partir de una dolencia invisible encuentra aquí ese punto de partida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Jovantore, de Daniel Eichinger, propone una lectura de fantasía centrada en una dolencia invisible. Rita parece una joven normal, pero la atormenta un tictac que esconde algo mucho más oscuro. El interés está en descubrir qué hay detrás de ese sonido.",
+      "texto": "Un tictac persistente convierte una vida aparentemente normal en el centro oscuro del relato. La lectura avanza desde esa percepción interna de Rita, no desde un mundo fantástico presentado de entrada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 336 páginas permiten leer la historia seguida y volver a las viñetas que dan pistas. En Kindle se lleva entero en el móvil para leerlo por tramos. La edición en papel es rústica con solapas.",
+      "texto": "336 páginas en rústica con solapas de Planeta Cómic componen la versión impresa. También consta en Kindle, sin audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "edicion",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dragon Quest: The Adventure of Dai nº 12/25 plantea un asalto a la Tierra de Muerte decidido por Liona y otros reinos, una escala bélica distinta al tic tac íntimo de Rita. Andanzas de una cabeza (BIBLIOTECA DIBUJADA), de Susana Benet Fayos, comparte el foco en la cabeza desde su propio título.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387920852",
+        "isbn-9791399249231"
       ]
     }
   ],

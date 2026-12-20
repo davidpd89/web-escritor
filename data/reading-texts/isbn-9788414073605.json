@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan fábulas, leyendas y mitos, en este caso el de Rómulo y Remo contado por Cristina Núñez Pereira. Con 16 páginas, no encaja con quien busca una novela larga o una historia de fantasía desarrollada en capítulos.",
+      "texto": "Fábulas, leyendas y mitos: Rómulo y Remo, de Cristina Núñez Pereira, está pensado para el público infantil interesado en los relatos mitológicos. La obra se centra en Rómulo y Remo y forma parte de Fábulas, leyendas y mitos, una colección que identifica expresamente el tipo de narraciones que reúne.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fábulas, leyendas y mitos: Rómulo y Remo se ofrece en tapa blanda, en edición grapada de Editorial Luis Vives. Sus 16 páginas lo hacen ligero para llevar en la mochila y para una lectura breve de una sentada.",
+      "texto": "Fábulas, leyendas y mitos: Rómulo y Remo tiene 16 páginas y una encuadernación grapada, dentro de la presentación en tapa blanda. Editorial Luis Vives publica esta edición de Cristina Núñez Pereira en castellano, con fecha del 15 de marzo de 2026.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
         "edicion",
+        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fábulas, leyendas y mitos: Ariadna y el hilo del laberinto, de Ricardo Gómez Gil, pertenece a la misma colección que Fábulas, leyendas y mitos: Rómulo y Remo. Ambas obras acercan relatos mitológicos al público infantil, pero Cristina Núñez Pereira centra su título en Rómulo y Remo, mientras Ricardo Gómez Gil lo hace en Ariadna y el hilo del laberinto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414073629",
+        "isbn-9788414073612",
+        "isbn-9788414073643"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bd192c7854de08d8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

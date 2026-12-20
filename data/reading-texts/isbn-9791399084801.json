@@ -4,21 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de arte y diseño que ya conocen a Zoan o quieren seguir su serie. El título lo identifica como el n.º 8 dentro de Desde los bloques 2, dato a tener en cuenta si se busca empezar por el principio.",
+      "texto": "Zoan continúa con Desde los bloques 2: 8 una serie ya numerada en el título, dentro de arte y diseño. Quien conoce Desde los bloques: 1 puede situar este volumen como el 2, también firmado por Zoan. Son 200 páginas publicadas por Ediciones Fatcap el 2025-10-16.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "afines_catalogo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Desde los bloques 2: 8, de Zoan, se ofrece únicamente en tapa blanda, con 200 páginas en papel. La tapa blanda pesa menos que una edición rígida y se maneja bien para hojear, aunque se dobla con más facilidad en la mochila. Al no constar Kindle, quien lea en pantalla tendrá que pasar al ejemplar físico.",
+      "texto": "Ediciones Fatcap puso en circulación el 2025-10-16 un ejemplar en tapa blanda de 200 páginas. Desde los bloques 2: 8 está en castellano y lleva el 8 tras los dos puntos del título. Para decidir basta contrastar esa extensión con el volumen anterior de Zoan, Desde los bloques: 1.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desde los bloques: 1, de Zoan, es el antecedente directo por título y autoría. Desde el barrio: 7, de Anteno, comparte la fórmula Desde y la numeración, pero cambia el espacio nombrado y la firma.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412070187",
+        "isbn-9788494901362"
       ]
     }
   ],

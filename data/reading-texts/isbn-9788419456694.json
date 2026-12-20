@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vanessa Chan firma La tormenta que desatamos en 400 páginas con misterio y narrativa contemporánea. Quien busque una lectura breve o sin componente de misterio tendrá una novela extensa.",
+      "texto": "La tormenta que desatamos pertenece a la novela histórica y presenta desde su título una referencia a las consecuencias de una acción colectiva. Vanessa Chan firma esta obra, vinculada editorialmente también al misterio y a las relaciones familiares. La combinación sitúa su propuesta entre el pasado narrativo y los conflictos personales.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Salamandra publica en castellano 400 páginas de Vanessa Chan en tapa blanda, Kindle y Audiolibro. El papel resulta manejable en casa y de viaje, sin cubierta rígida que añada peso a un volumen ya grueso. El Kindle lo lleva en el móvil y permite buscar un pasaje, mientras que el Audiolibro sirve para avanzar en trayectos o paseos sin mirar la página.",
+      "texto": "La tormenta que desatamos ofrece tapa blanda, Kindle y audiolibro. La edición impresa de Salamandra tiene 400 páginas en castellano y está fechada el 18 de junio de 2026. Kindle proporciona la alternativa digital y el audiolibro permite acceder mediante escucha a la novela de Vanessa Chan.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cristina, hija de Lavrans: I. La corona (Colección de Literatura Clásica) comparte con La tormenta que desatamos el interés por la ficción de trasfondo histórico y las relaciones personales. Sigrid Undset identifica a Cristina mediante su vínculo familiar con Lavrans y presenta La corona como parte de su título, mientras Vanessa Chan utiliza una tormenta desatada como imagen de consecuencias colectivas. La primera concreta una figura y su filiación; la segunda destaca una acción compartida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786316925572"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "806f8e0894299928",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

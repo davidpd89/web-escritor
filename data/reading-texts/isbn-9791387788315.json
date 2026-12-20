@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio que buscan una historia criminal vinculada al ambiente de una librería. Se aleja de los intereses de quienes prefieren historias sobre libros y literatura sin componentes delictivos.",
+      "texto": "Un cadáver en la librería (THRILLER), de Ellie Alexander, plantea un misterio relacionado con la aparición de un cadáver en una librería. El título establece tanto el elemento criminal como el escenario, por lo que el interés narrativo se sitúa en un posible caso de investigación. La obra pertenece al ámbito del misterio y el thriller.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 320 páginas y resulta adecuada para quienes desean conservar el volumen en su biblioteca personal. Las cubiertas rígidas ofrecen mayor protección durante sucesivas lecturas y permiten presentarlo como regalo.",
+      "texto": "Newton Compton Editores publica Un cadáver en la librería (THRILLER) en tapa dura, con 320 páginas. Esta edición en castellano de Ellie Alexander lleva el ISBN 9791387788315. El volumen pertenece a la línea identificada como THRILLER.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de la librera (THRILLER), de Valerie Keogh, comparte con Un cadáver en la librería (THRILLER), de Ellie Alexander, la relación entre una librería y un misterio. La diferencia está en el conflicto anunciado: Valerie Keogh presenta un secreto asociado a la librera, mientras que Ellie Alexander introduce directamente un cadáver en ese entorno. Ambos títulos sitúan el espacio relacionado con los libros en el centro del misterio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387575601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "adeda11502eb3011",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

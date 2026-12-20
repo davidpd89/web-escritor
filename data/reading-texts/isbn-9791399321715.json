@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una novela de 224 páginas de Guillermo Llorca Freire. Quien prefiera géneros como el misterio, la fantasía o la lectura infantil encontrará aquí una propuesta distinta, centrada en la narrativa actual.",
+      "texto": "Guillermo Llorca Freire sitúa Costa ballena en el terreno del misterio y el thriller, con una extensión contenida de 224 páginas. Quien busque una intriga breve publicada por Publicaciones Arenas encontrará aquí un punto de partida directo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Publicaciones Arenas. Con 224 páginas, es un volumen manejable para llevar y leer fuera de casa sin el peso de una edición en tapa dura.",
+      "texto": "Publicaciones Arenas edita Costa ballena en tapa blanda, el único formato disponible en el catálogo. Reúne 224 páginas en castellano bajo el ISBN 9791399321715.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el catálogo figura junto a En el bosque de abedules, de Francisco Valderas Jara, con el que comparte un enfoque de intriga dentro del mismo escaparate. Frente a 0047. Lo que el río se lleva, de Juan Carlos Martín, el contraste reside en el propio título y en el planteamiento de cada ficha.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410909106",
+        "isbn-9791388065651"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a2b4d47c66f48da",
-  "origen": "meta-web"
+  "fuente_hash": "2601c1ffcb248d1b",
+  "origen": "gemini-web"
 }

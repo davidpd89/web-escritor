@@ -1,27 +1,42 @@
 {
   "id": "isbn-9791388286810",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Derecho interesados en Servio Sulpicio Rufo y en cómo la perspectiva cambia la interpretación jurídica. No encaja con quien busque un manual de derecho vigente, porque su planteamiento gira en torno a una figura y a una reflexión sobre el Derecho.",
+      "texto": "Servio Sulpicio Rufo: o del ajuste de perspectiva en el Derecho (Varios) examina el pensamiento jurídico en torno a esa figura bajo la firma de Javier Paricio Serrano. La obra se adscribe a Derecho y llegó a imprenta el 2026-10-05. Quien busque un estudio breve sobre perspectiva jurídica encuentra aquí el marco principal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer sus 136 páginas de corrido y releer los pasajes que plantean el ajuste de perspectiva. Esa extensión lo hace adecuado para una lectura concentrada y para la consulta en la biblioteca.",
+      "texto": "De 136 páginas en Tapa blanda, este ejemplar de Javier Paricio Serrano se presenta en una única encuadernación rústica. El catálogo vincula la tirada en castellano al código 9791388286810 sin versiones alternativas. Tampoco aparecen ediciones en audiolibro ni en lector digital.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Curso de Derecho de la Unión Europea (Manuales Universitarios), de Daniel Sarmiento, centrado en el ordenamiento comunitario, Servio Sulpicio Rufo: o del ajuste de perspectiva en el Derecho (Varios) gira en torno a una figura histórica y un ajuste de enfoque. Respecto a Errores en la creación y aplicación del derecho (Filosofía y Derecho), de Flavia Carbonell Bellolio, Carolina Fernández Blanco, ambos se mueven en la reflexión jurídica, aunque este volumen delimita su objeto en la perspectiva asociada a Servio Sulpicio Rufo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387913151",
+        "isbn-9791387913342"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67ffbaecb832cda5",
-  "origen": "meta-web"
+  "fuente_hash": "1fa6022c05fd1ab7",
+  "origen": "gemini-web"
 }

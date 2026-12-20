@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Poesía que quieran leer A solas de María Jesús Martínez Ramos. Con 262 páginas en tapa blanda, es una propuesta de lectura pausada y no de narrativa seguida. No encaja con quien busque novela de aventuras o ensayo académico.",
+      "texto": "A solas, de María Jesús Martínez Ramos, pertenece a la poesía y sitúa la soledad como referencia central de su título. Sus 262 páginas configuran un volumen poético extenso, dirigido a lectores interesados en este género y en una propuesta identificada expresamente con la experiencia de estar a solas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La edición en tapa blanda de Editorial Letra Minúscula, con 262 páginas, sirve para tener el libro en papel y anotar. En Kindle, las mismas 262 páginas se llevan enteras en el móvil para leer en trayectos.",
+      "texto": "Editorial Letra Minúscula ofrece A solas en tapa blanda y Kindle. La edición impresa en castellano tiene 262 páginas, mientras que Kindle constituye la alternativa digital del libro de María Jesús Martínez Ramos. Ambos formatos corresponden al mismo título poético.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "edicion"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estoy seguro, pero no siempre, de José María Martín Martínez, permite comparar dos títulos que expresan estados personales mediante formulaciones breves. El de José María Martín Martínez introduce una contradicción entre seguridad y duda, mientras que A solas, de María Jesús Martínez Ramos, sitúa la soledad en primer plano dentro de una obra poética de 262 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410908475"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9fd52064efbbd689",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

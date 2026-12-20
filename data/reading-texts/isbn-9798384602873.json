@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mickey Mouse y sus amigos protagonizan mi primera biblioteca, con 12 libros de carton y 120 páginas en total. No encaja con lectores que ya buscan cuentos largos, porque se presenta como primera biblioteca.",
+      "texto": "Mickey y sus amigos protagonizan esta primera biblioteca pensada para la etapa infantil. El conjunto reúne 12 libros de carton bajo el título Disney: Mickey y sus amigos - los mejores amigos - mi primera biblioteca - 12 libros de carton - PI kids (M1l).",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disney: Mickey y sus amigos - los mejores amigos - mi primera biblioteca - 12 libros de carton - PI kids (M1l) suma 120 páginas en tapa blanda de PI Kids, repartidas entre 12 libros de carton en lugar de un solo volumen. Eso permite entregar un librito cada vez, llevar uno en la bolsa y rotar la lectura sin cargar todo el conjunto, aunque al completo ocupa más espacio y conviene guardarlo junto para no perder piezas.",
+      "texto": "PI Kids publica el conjunto en tapa blanda con 120 páginas en total. Ese es el único formato recogido para esta edición en castellano.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Marvel inicios - mi primera biblioteca - 12 libros de carton - PI kids (M1l) comparte la misma estructura de 12 libros de carton de PI Kids. La diferencia está en los personajes: aquí manda Mickey Mouse frente al universo Marvel de aquel título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9798384602866"
       ]
     }
   ],

@@ -1,0 +1,36 @@
+{
+  "id": "isbn-9788466378970",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Penguin Bolsillo firma esta versión en libro de bolsillo y tapa blanda. Queda en 488 páginas, sin Kindle ni audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Novela de ajedrez (Contemporánea | Narrativa) comparte colección y autor, pero reduce el foco a una novela sobre ajedrez. Momentos estelares de la humanidad (Contemporánea | Narrativa) desplaza el centro hacia la humanidad, no hacia el mundo de ayer del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466378963",
+        "isbn-9788466378987",
+        "isbn-9788495359490"
+      ]
+    }
+  ],
+  "descartados": [
+    "para_quien: «Quien prefiera» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
+    "faltan módulos: para_quien"
+  ],
+  "version": 3,
+  "fuente_hash": "2b3398b2290675a2",
+  "origen": "meta-web"
+}

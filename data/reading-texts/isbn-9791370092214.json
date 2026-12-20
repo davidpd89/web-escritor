@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un clásico de terror y fantasía de Gustav Meyrink con ambiente inquietante y lectura pausada. No encaja con quien prefiera terror gráfico o fantasía ligera de aventuras.",
+      "texto": "Gustav Meyrink es el autor de El Golem (El libro de bolsillo - Literatura), incluido en terror y fantasía. Alianza Editorial lo publica en castellano dentro de El libro de bolsillo - Literatura.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que sostiene bien sus 344 páginas en la relectura y en la estantería. Quien lo lea en casa o lo regale tiene en esa edición la única opción de este libro.",
+      "texto": "344 páginas reúne El Golem (El libro de bolsillo - Literatura) en tapa dura, pese al nombre El libro de bolsillo - Literatura. Alianza Editorial lo publica en castellano con ISBN 9791370092214 y fecha 2026-04-30.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pesadillas y alucinaciones II (Best Seller | Ficción), de Stephen King, comparte el territorio de pesadillas y alucinaciones y lleva el II, frente a El Golem (El libro de bolsillo - Literatura). El coleccionista de sombras: Las crónicas de Blackwood Bay, de José María Ávila Pérez, nombra sombras y Blackwood Bay, mientras Gustav Meyrink nombra al Golem.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9787548515173",
+        "isbn-9788466382243"
       ]
     }
   ],

@@ -4,37 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca La llave II: Los Siete: 2, de Vanessa Aguilar, en castellano y dentro de fantasía. El título lo identifica como el n.º 2 y su edición de 892 páginas en tapa blanda encaja menos para quien no lea sagas largas en este formato.",
+      "texto": "El título lo identifica como el n.º 2, y La llave II: Los Siete: 2 prosigue la obra de Vanessa Aguilar en Ediciones la Llave con 892 páginas. Publicado el 1 de enero de 2027 en castellano, responde a quienes continúan la serie tras el arranque.",
       "evidencias": [
         "titulo",
         "autores",
-        "idioma",
-        "categorias",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda. Con 892 páginas de La Llave, la tapa blanda facilita apoyar el libro y avanzar por tramos, aunque pesa más que una edición breve.",
+      "texto": "Repartido entre Tapa blanda y Kindle, La llave II: Los Siete: 2 alcanza 892 páginas en la edición de La Llave. La variante tapa blanda corresponde al ISBN 9791399342826, y Kindle ofrece la versión digital de esa misma extensión.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a La llave I: Los buscadores de almas: 1, de Vanessa Aguilar, comparte autora y sello de fantasía y editorial La Llave. La llave II: Los Siete: 2 se presenta con 892 páginas en tapa blanda y el título lo identifica como el n.º 2, frente al inicio de la saga del mismo catálogo.",
+      "texto": "En diálogo con La llave I: Los buscadores de almas: 1, de Vanessa Aguilar, este segundo tomo mantiene el mismo universo y editorial. Quien lee nota el cambio de fase argumental al pasar del arranque de la serie a su continuación numerada.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "categorias",
         "titulo",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791399342802"
@@ -43,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e705df49257b4cc3",
-  "origen": "meta-web"
+  "fuente_hash": "d69ac6d2746f2422",
+  "origen": "gemini-web"
 }

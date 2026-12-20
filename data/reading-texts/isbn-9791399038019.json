@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de romance y narrativa contemporánea que eligen Sólo contigo (Actual), de Blanca Túnez, en la edición de Romantic Ediciones. Sus 500 páginas piden tiempo para una novela larga, leída por sesiones. Quien busque una historia breve, poesía o no ficción encontrará aquí otro tipo de lectura.",
+      "texto": "Blanca Túnez escribe Sólo contigo (Actual) dentro del romance, con la marca Actual en el título y 500 páginas de extensión. Romantic Ediciones lo clasifica también junto a la narrativa contemporánea en su presentación editorial, un dato que sitúa la historia en un marco actual y extenso.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
+        "numero_paginas",
         "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sólo contigo (Actual), de Blanca Túnez, está en tapa blanda en la edición de Romantic Ediciones, con 500 páginas. La cubierta blanda aligera un volumen extenso para leerlo en casa o llevarlo en un bolso grande, frente a una tapa dura del mismo grosor. En papel se marca el punto de lectura y se presta al terminar sin depender de una pantalla.",
+      "texto": "Sólo contigo (Actual) llega en tapa blanda con 500 páginas en castellano. Romantic Ediciones lo publicó el 2025-09-25 y los formatos disponibles recogen esa edición impresa de la novela de Blanca Túnez, sin Kindle ni audiolibro añadidos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contigo ni al fin del mundo: [Salud mental & Romance], de Mia Faraday, comparte la palabra Contigo pero la niega y añade salud mental en el subtítulo. Contigo ni en el ascensor (Romántica Contemporánea), de Nyxia S., también juega con la negación y un espacio concreto, el ascensor.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409949373",
+        "isbn-9788408322016"
       ]
     }
   ],

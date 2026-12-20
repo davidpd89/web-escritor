@@ -1,28 +1,40 @@
 {
   "id": "isbn-9788413680828",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Gramática De Dios. Introducción A La Sagrada Escritura: 2 (Buscando entender), de Sonia Ortega Sandeogracias, encaja con quien quiere una primera aproximación a la Sagrada Escritura. No encaja con quien busca un estudio especializado, porque se presenta como introducción en 104 páginas.",
+      "texto": "Sonia Ortega Sandeogracias presenta La Gramática De Dios. Introducción A La Sagrada Escritura: 2 (Buscando entender) como introducción a la Sagrada Escritura. El número 2 y la colección Buscando entender sitúan la lectura dentro de una serie.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 104 páginas permiten leerlo con calma y volver a los pasajes clave durante el estudio. Al ser el único formato disponible, resulta un volumen ligero para llevar a clase o al grupo de lectura.",
+      "texto": "104 páginas en tapa blanda componen la edición de Ediciones Palabra de La Gramática De Dios. Introducción A La Sagrada Escritura: 2 (Buscando entender). No consta versión en Kindle ni en tapa dura para este ISBN.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprende a manejar la Biblia: Para disfrutar y asombrarse con la lectura de la Sagrada Escritura (Nueva Evangelización), de Óscar García Aguado, también gira en torno a la Sagrada Escritura. La Gramática De Dios. Introducción A La Sagrada Escritura: 2 (Buscando entender) se anuncia como introducción y lleva el número 2.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788497156899"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d54d96309228619",
+  "fuente_hash": "d9d7c1c77fac520e",
   "origen": "meta-web"
 }

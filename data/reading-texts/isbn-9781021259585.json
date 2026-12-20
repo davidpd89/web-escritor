@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alborada: Novela Original, de José Quilis, encaja con quien busca narrativa contemporánea en castellano y prefiere una novela de extensión moderada. Sus 184 páginas permiten distinguirla de las obras más extensas del género; resulta menos adecuada para quien busca específicamente poesía, teatro o una lectura de carácter histórico.",
+      "texto": "Alborada: Novela Original, de José Quilis, es una obra de ficción presentada expresamente como novela. Su clasificación dentro de la narrativa contemporánea y su identificación como obra original sitúan la lectura en el terreno de la narrativa novelística.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 184 páginas de Alborada: Novela Original se presentan en tapa blanda, publicada por Legare Street Press. Es una edición física en castellano que permite leer y conservar la novela en papel, con una extensión relativamente contenida para transportarla durante los desplazamientos.",
+      "texto": "Alborada: Novela Original tiene 184 páginas en la edición de tapa blanda de Legare Street Press. El volumen está publicado en castellano, lleva el ISBN 9781021259585 y tiene fecha editorial del 18 de julio de 2023.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El alma de la raza: Novela inédita, de José María Vargas Vila, comparte con Alborada: Novela Original la presentación explícita como novela, aunque su título introduce la cuestión de la raza y el de José Quilis utiliza la imagen de la alborada. La Sembradora del mal: Novela inédita, también de José María Vargas Vila, anuncia el mal como elemento central, mientras que Alborada mantiene una denominación más abierta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021241337",
+        "isbn-9781021299147"
       ]
     }
   ],

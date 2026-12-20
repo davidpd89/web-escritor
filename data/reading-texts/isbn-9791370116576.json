@@ -1,27 +1,43 @@
 {
   "id": "isbn-9791370116576",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien debe encuadrar a una persona en una empresa familiar como colaborador, trabajador por cuenta ajena, socio o administrador. Quien ya tenga claro ese encuadre encontrará casos para contrastarlo, no una guía general de empresa familiar.",
+      "texto": "Empresa familiar y encuadre de trabajadores, socios o administradores: distinguir colaborador de trabajador por cuenta ajena es la cuestión. Departamento de Documentación Iberley la trabaja con casos reales y soluciones.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta únicamente en tapa blanda de Colex, 178 páginas de casos prácticos para encuadrar a colaboradores, trabajadores por cuenta ajena, socios o administradores en empresa familiar. El papel permite anotar junto a cada supuesto qué rasgos empujan hacia un encuadre u otro. Es un libro para resolver casos sobre la mesa, no para hojear en pantalla.",
+      "texto": "178 páginas en tapa blanda plantean casos reales y soluciones para encuadrar a trabajadores, socios o administradores en la empresa familiar. Colex publicó la edición en castellano el 2026-03-03, con ISBN 9791370116576, sin otra versión en formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casos prácticos sobre el despido (Supuestos prácticos) comparte el aprendizaje mediante supuestos y su calificación jurídica. Cambia la pregunta: despido procedente, improcedente o nulo frente a encuadrar a una persona en la empresa familiar.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370116477",
+        "isbn-9791370651749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6f21d52db3285c2",
+  "fuente_hash": "914cf295e035835c",
   "origen": "meta-web"
 }

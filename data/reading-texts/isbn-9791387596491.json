@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de fantasía y narrativa contemporánea que siguen a Matt Haig. No encaja con quien busque realismo sin elemento fantástico, y la novela tiene 336 páginas.",
+      "texto": "El Tren de la Medianoche pertenece a la fantasía con vínculos editoriales con la narrativa contemporánea. Matt Haig firma una novela cuyo título sitúa un tren y la medianoche como referencias centrales, dentro de una obra clasificada expresamente como fantástica.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 336 páginas aguantan mejor la relectura y el regalo. En Kindle se lleva entero en el móvil y en Audiolibro se puede escuchar sin leer en pantalla.",
+      "texto": "El Tren de la Medianoche ofrece tres formatos: tapa dura, Kindle y audiolibro. La edición impresa de Adn Editorial Grupo Anaya tiene 336 páginas; las otras opciones permiten acceder a la obra de Matt Haig como libro electrónico o mediante una versión narrada.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La vida imposible (Novela contemporánea), de Matt Haig, por compartir autoría. También se acerca a La Biblioteca de la Medianoche: La novela gráfica, de Matt Haig, aunque ese título se presenta como novela gráfica y El Tren de la Medianoche como novela.",
+      "texto": "La vida imposible (Novela contemporánea) comparte con El Tren de la Medianoche la autoría de Matt Haig y su relación con la narrativa contemporánea. El Tren de la Medianoche incorpora además una clasificación expresa como fantasía. La Biblioteca de la Medianoche: La novela gráfica presenta otra conexión por la referencia a la medianoche, aunque adopta el formato de novela gráfica y sitúa a Nora en el centro de su planteamiento.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387596521",
-        "isbn-9791387739324"
+        "isbn-9791387739324",
+        "isbn-9791387596521"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c9c74c489e6e449b",
-  "origen": "meta-web"
+  "fuente_hash": "d0194c12d7d682d1",
+  "origen": "copilot-web"
 }

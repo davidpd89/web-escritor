@@ -4,24 +4,60 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de filosofía interesados en Heidegger a través de tres estudios de Arturo Leyte. No encaja con quien busca una introducción general o una lectura breve, porque El mito de la verdad: Tres estudios sobre Heidegger (El libro de bolsillo - Filosofía) suma 424 páginas.",
+      "texto": "Tres estudios de Arturo Leyte sobre Heidegger orientan este volumen hacia lectores familiarizados con la hermenéutica, el idealismo alemán y la estética. Sus 424 páginas examinan el ser, el arte y la técnica sin prometer un panorama único.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Alianza Editorial edita El mito de la verdad: Tres estudios sobre Heidegger (El libro de bolsillo - Filosofía) en castellano con fecha prevista del 11 de febrero de 2027. El registro corresponde al ISBN 9791370093891 y enlaza la serie con el trabajo académico de Arturo Leyte.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "«No-ser y tiempo», «Unos zapatos para la filosofía» y «La odisea de la técnica» articulan el recorrido interpretativo del libro. El enfoque sitúa la verdad antes de su determinación proposicional y revisa su fragilidad a partir de la obra de Van Gogh.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 424 páginas aguantan mejor el estudio continuado, las notas y la relectura. En Kindle se transporta entero para leer y buscar pasajes en el móvil o en un lector electrónico.",
+      "texto": "Tapa dura y Kindle conviven en el catálogo para El mito de la verdad: Tres estudios sobre Heidegger (El libro de bolsillo - Filosofía). La edición impresa de Alianza Editorial alcanza las 424 páginas.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con La estética como si fuera arte: 246 (La balsa de la Medusa) comparte autoría de Arturo Leyte y el cruce entre arte y verdad, aunque este volumen concentra tres calas en Heidegger. En relación con Discurso del método: Obra principal de Descartes sobre la filosofía racionalista del conocimiento. (No Ficción), el contraste está en cuestionar el origen de la verdad frente a un tratado sistemático.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788477745136",
+        "isbn-9791388115882"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a0f8b38dc2ea58e",
-  "origen": "meta-web"
+  "fuente_hash": "bda2150e3d64be52",
+  "origen": "gemini-web"
 }

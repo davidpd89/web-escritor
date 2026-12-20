@@ -1,27 +1,53 @@
 {
   "id": "isbn-9788433876867",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Almudena Zurita Muñoz recopila más de 100 ejercicios resueltos de astrofísica para estudiantes que desean iniciarse en la Física del Cosmos. Quien busque divulgación sin problemas ni cálculo encontrará un libro de práctica.",
+      "texto": "Estudiantes que se inician en la Física del Cosmos tienen en este volumen de Almudena Zurita Muñoz un apoyo centrado en la práctica. Pertenece a Manuales Major y se apoya en el planteamiento de ejercicios resueltos.",
       "evidencias": [
+        "titulo",
         "autores",
-        "titulo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Más de 100 ejercicios resueltos vertebrados como recopilación forman el núcleo de Problemas de astrofísica: más de 100 ejercicios resueltos (una recopilación para estudiantes que desean iniciarse en la Física del Cosmos) (Manuales Major). Sirve para entrenar el cálculo y la resolución de problemas introductorios de astrofísica.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Problemas de astrofísica: más de 100 ejercicios resueltos (una recopilación para estudiantes que desean iniciarse en la Física del Cosmos) (Manuales Major) suma 230 páginas en tapa blanda. El papel permite trabajar con cuaderno al lado, marcar ejercicios y volver a las soluciones; no hay formato en pantalla para consultar en el móvil.",
+      "texto": "Editorial Universidad de Granada publica en tapa blanda este volumen de 230 páginas en castellano para Problemas de astrofísica: más de 100 ejercicios resueltos (una recopilación para estudiantes que desean iniciarse en la Física del Cosmos) (Manuales Major). El registro corresponde a la publicación del 2026-01-05 con ISBN 9788433876867, sin variantes digitales ni de audio. Es la edición de referencia si se necesita trabajar los ejercicios en papel.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Evaluación de programas y política públicas: teoría, metodología y perspectivas actuales (Manuales Major), de Margarita Pérez Sánchez, Francisco Javier Alarcón González comparte colección, aunque cambia por completo el objeto de estudio hacia las políticas públicas. Frente a Ciencia y tecnología de la carne y los productos cárnicos: Con ejercicios prácticos resueltos, de Antonio Madrid Vicente, mantiene la lógica de problemas resueltos pero en astrofísica.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412774740",
+        "isbn-9788433873965"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ac56b8318a83295",
-  "origen": "meta-web"
+  "fuente_hash": "a51d516e6f1407ff",
+  "origen": "gemini-web"
 }

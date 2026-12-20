@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hortaleza y más de 100 años de historia ocupan las 384 páginas de Aquiles Obispo Abad. Fuera de ese interés local, quien busque novela o historia general puede encontrarlo demasiado específico.",
+      "texto": "Aquiles Obispo Abad dedica 384 páginas a Más de 100 años de la historia de Hortaleza. Ediciones la Libreria lo incluye en historia. El arco de más de 100 años y el nombre de Hortaleza delimitan su alcance local y temporal.",
       "evidencias": [
-        "titulo",
+        "autores",
         "numero_paginas",
-        "autores"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Más de 100 años de la historia de Hortaleza, de Aquiles Obispo Abad, llega a 384 páginas en tapa blanda de Ediciones la Libreria, grosor de consulta más que de lectura de bolsillo. En papel se subraya, se presta a quien tenga vínculo con Hortaleza y se guarda como referencia local. Los formatos disponibles se limitan a ese ejemplar, sin Kindle para buscar en pantalla ni audiolibro para escucharlo.",
+      "texto": "384 páginas en tapa blanda componen la única edición registrada de Ediciones la Libreria. Corresponde a Más de 100 años de la historia de Hortaleza, de Aquiles Obispo Abad. No constan Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caminando por Madrid, de Carlos Osorio García de Oteyza, comparte el interés por el pasado madrileño. Más de 100 años de la historia de Hortaleza se limita a Hortaleza y a ese arco temporal de su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788498736021"
       ]
     }
   ],

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien ya conoce El gran Gatsby: Mapa Literario 1913-1922 de F. Scott Fitzgerald y quiere situar la obra en lugares y fechas, porque la editorial lo incluye en clásicos y Guías y referencia. No es una edición de la novela completa, así que no encaja con quien busque leer la ficción íntegra.",
+      "texto": "F. Scott Fitzgerald figura como autor de El gran Gatsby: Mapa Literario 1913-1922, un volumen breve de 40 páginas centrado en el cruce entre cartografía, referencia y viaje. Quien quiera un recorrido acotado al periodo 1913-1922 encuentra aquí un enfoque más documental que narrativo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 40 páginas en edición de Aventuras Literarias. Ese formato breve se consulta como mapa y guía, fácil de llevar en una visita o de usar junto a la novela.",
+      "texto": "Tapa blanda es el único formato disponible en el catálogo para El gran Gatsby: Mapa Literario 1913-1922, editado por Aventuras Literarias. Cuenta con 40 páginas en castellano y fecha de publicación del 2026-11-11.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Gran Gatsby (SEXTO PISO ILUSTRADO), de F. Scott Fitzgerald, Justo Navarro comparte el universo de El gran Gatsby: Mapa Literario 1913-1922 desde una edición ilustrada de la obra. Atenas de cerca 5 (Guías De cerca Lonely Planet), de Alexis Averbuck se acerca en la lógica de guía, pero centra su recorrido en una ciudad concreta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388051050",
+        "isbn-9788408269502"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7c2c3cf6c4f194ce",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

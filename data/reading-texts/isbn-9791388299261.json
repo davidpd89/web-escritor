@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee novela histórica extensa y le interesa una amistad entre Gordón Ordás y Miguel Castaño. No encaja con quien busca una lectura corta, porque alcanza 562 páginas.",
+      "texto": "La amistad entre Gordón Ordás y Miguel Castaño constituye el eje anunciado de El Albéitar, El Tipógrafo Y El Hijo Del Zapatero: Gordón Ordás y Miguel Castaño, una amistad inquebrantable (Narrativa). Miguel Angel Mendoza Nava plantea una novela histórica centrada en la relación entre ambos personajes, con una extensión propia de una narración larga.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda aligera un volumen de 562 páginas sobre Gordón Ordás y Miguel Castaño, aunque sigue siendo un libro para leer apoyado en casa. En transporte se puede llevar en una mochila amplia, pero sostenerlo de pie cansa antes que una novela breve. Para quien lo consulte por partes, la cubierta flexible ayuda a abrirlo sobre la mesa.",
+      "texto": "Las 562 páginas de El Albéitar, El Tipógrafo Y El Hijo Del Zapatero: Gordón Ordás y Miguel Castaño, una amistad inquebrantable (Narrativa) forman un volumen de tapa blanda. Eolas Ediciones lo publica en castellano, con el ISBN 9791388299261 y fecha editorial del 28 de septiembre de 2026.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alfonso Vi Imperator (Narrativa) comparte con El Albéitar, El Tipógrafo Y El Hijo Del Zapatero: Gordón Ordás y Miguel Castaño, una amistad inquebrantable (Narrativa) el interés por personajes identificados mediante nombres propios dentro de una narración histórica. El primero coloca a Alfonso Vi en el título, mientras que Miguel Angel Mendoza Nava centra su obra en la amistad de Gordón Ordás y Miguel Castaño.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388299223"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "572fa7f3b1d87653",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

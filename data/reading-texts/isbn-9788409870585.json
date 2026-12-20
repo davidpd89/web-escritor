@@ -4,23 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en obras situadas entre la narrativa contemporánea y el ensayo. Se aleja de las preferencias de quienes buscan específicamente literatura infantil o manuales prácticos.",
+      "texto": "Daniel Bolmart firma Semillas de naranjo, clasificada en narrativa contemporánea y también vinculada al ensayo en los datos editoriales. Son 266 páginas bajo una imagen titular, las semillas de naranjo, que marca el tono simbólico del libro. Bifizz Books - Biluda Human Tech, S.l. lo publica en castellano el 1 de diciembre de 2026.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 266 páginas para quienes prefieren leer en papel y marcar fragmentos. Kindle permite alternar la lectura entre dispositivos compatibles y ajustar el tamaño de la letra.",
+      "texto": "Bifizz Books - Biluda Human Tech, S.l. ofrece Semillas de naranjo, de Daniel Bolmart, en tapa blanda y en Kindle. El impreso suma 266 páginas en castellano y lleva el ISBN 9788409870585, con fecha editorial del 1 de diciembre de 2026. La decisión es entre ese volumen físico y la edición Kindle, las dos vías recogidas.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un ejercicio de escritura, de Paco Pujante, pone el acto de escribir en el título, frente a la imagen vegetal de Semillas de naranjo. Ambos títulos se comparan como narrativa breve en extensión, pero Daniel Bolmart elige la semilla como metáfora titular.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409938353"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9f5dab898aa872b8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

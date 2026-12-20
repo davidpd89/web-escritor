@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en libros breves, ya que Las fuerzas del Mall: 10, de Carlos Mazarío Torrijos, reúne 84 páginas. Quien busque una novela con trama continuada o un ensayo extenso quedará fuera de esta propuesta.",
+      "texto": "Las fuerzas del Mall: 10 reúne poesía de Carlos Mazarío Torrijos en 84 páginas. El Mall y el número 10 del título dan las dos referencias concretas del volumen. El Garaje Ediciones lo publica para público adulto.",
       "evidencias": [
         "titulo",
+        "categorias",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para Las fuerzas del Mall: 10, de Carlos Mazarío Torrijos, la única opción es la tapa blanda en castellano, así que la elección pasa por si ese soporte encaja con leer poesía a ratos. Con 84 páginas, cabe en un bolso o una mochila, se abre bien para volver sobre un poema concreto y no obliga a cargar con un volumen grueso. Si se va a prestar o releer con frecuencia, conviene cuidar las esquinas y el lomo, porque la cubierta flexible protege menos ante roces y dobleces.",
+      "texto": "84 páginas en tapa blanda forman Las fuerzas del Mall: 10, de Carlos Mazarío Torrijos. El Garaje Ediciones lo publica en castellano el 2026-12-16 como único formato disponible. No consta tapa dura entre las opciones.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El camino del haiku (Literatura), de Carlos Rubio, nombra una forma poética concreta, el haiku, frente al Mall de Carlos Mazarío Torrijos. Entonces y ahora: 40 (Cálamo poesía) se inscribe en Cálamo poesía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410404359",
+        "isbn-9788419964465"
       ]
     }
   ],

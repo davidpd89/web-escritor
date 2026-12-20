@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un árbol: Un regalo desde la raíz al cielo, de Ángeles Quinteros, concentra en 54 páginas un recorrido por un árbol pensado para lectores infantiles y para mirar acompañado. Quien espere una aventura larga con muchos personajes o datos de divulgación para adultos encontrará aquí un libro corto, centrado en una sola planta.",
+      "texto": "Ángeles Quinteros sigue a un árbol desde la raíz al cielo en un libro infantil de ciencia de 54 páginas. Zahorí Books lo publica para mirar ese recorrido completo, de la parte subterránea a la copa. El subtítulo lo presenta como un regalo.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 54 páginas en tapa dura de Zahorí Books aguantan que un niño pase las hojas muchas veces, que se lea en voz alta apoyado en las piernas y que se regale sin que se doble la cubierta. Es un formato de papel para compartir en el momento, no para llevar varios títulos a la vez en un dispositivo.",
+      "texto": "Zahorí Books edita Un árbol en tapa dura, con 54 páginas. No hay Kindle ni tapa blanda entre los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hormigas S.A., de José Manuel Vidal Cordero, centra su título en las hormigas como colectivo. Un árbol: Un regalo desde la raíz al cielo, de Ángeles Quinteros, sigue a un solo árbol entre raíz y cielo. Ambos miran la naturaleza desde un protagonista concreto, animal en un caso y vegetal en el otro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388269189"
       ]
     }
   ],

@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ángeles de Praga / Angels of Prague encaja con lectores interesados en obras históricas vinculadas a esta ciudad. Su enfoque pertenece a la no ficción histórica, frente a las novelas fantásticas que también pueden recurrir a referencias angelicales en sus títulos.",
+      "texto": "Edward Abel Smith firma Ángeles de Praga / Angels of Prague dentro de historia. El título sitúa el interés en Praga, dato que delimita la lectura frente a historias de otros lugares.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 240 páginas en castellano. Su extensión permite distribuir la lectura en varias sesiones y el soporte físico facilita recuperar los pasajes señalados durante la lectura.",
+      "texto": "Con 240 páginas, Penguin Random House Grupo Editorial ofrece tapa blanda y Kindle. Ambas opciones corresponden a Ángeles de Praga / Angels of Prague en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "titulo",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dioses y héroes del México antiguo / Gods and Heroes of Ancient Mexico, de Enrique Florescano, mira al México antiguo, mientras Ángeles de Praga / Angels of Prague nombra Praga. Al día siguiente de la conquista / The Day After the Conquest: Una Historia De Lo Que España Hizo En América/ a History of What Spain Did in the Americas, de Juan Miguel Zunzunegui, se centra en lo que España hizo en América.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073863155",
+        "isbn-9786073864640"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6866164f795faa75",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bbb6bc0274fe1429",
+  "origen": "meta-web"
 }

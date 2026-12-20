@@ -4,31 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance y novela juvenil en castellano, en un volumen breve de 204 páginas en tapa blanda de Libros Indie. No encaja con quien espera ensayo histórico o manual formativo, porque la editorial lo incluye en romance y novela juvenil y su estructura gira en torno al vínculo amoroso.",
+      "texto": "Laura Lastra sitúa A noventa minutos de ti en el cruce de romance y novela juvenil, con un volumen de 204 páginas. Editado por Libros Indie en castellano el 2026-10-01, responde a quienes buscan una historia breve dentro de ese marco.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
         "editorial",
-        "sinopsis_editorial",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 204 páginas que se leen en un fin de semana y se guardan fácil. Ese formato de Libros Indie funciona bien para regalo y para llevarlo en la mochila del instituto.",
+      "texto": "Libros Indie publica A noventa minutos de ti, de Laura Lastra, en una edición de tapa blanda con 204 páginas en castellano. El catálogo registra esta referencia con fecha del 2026-10-01 e ISBN 9791388227592, bajo las etiquetas Romance y Juvenil. Sin tapa dura, e-book ni audiolibro listados, la elección se reduce a ese volumen impreso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alguien nuevo (Serie Alguien 1) (Ficción crossover), de Laura Kneidl figura en el catálogo junto a A noventa minutos de ti, aunque el título de Kneidl pertenece a una serie numerada y el de Lastra no indica entrega. Con 10 citas a ciegas (Ficción), de Ashley Elston comparte el terreno de la ficción catalogada, sin que conste si ambas mantienen el mismo tono juvenil.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427224643",
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f24ddbe79a7f247d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

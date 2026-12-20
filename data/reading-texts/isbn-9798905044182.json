@@ -1,32 +1,42 @@
 {
   "id": "isbn-9798905044182",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien estudia la interpretación constitucional y el control de sentencias por la jurisdicción constitucional con Allan R Brewer-Carías. Son 512 páginas de estudio jurídico encuadrado en derecho, por lo que no encaja con quien busca ficción o divulgación general.",
+      "texto": "Sentencias sometidas a revisión constitucional ocupan el centro del estudio de Allan R Brewer-Carías. Las aproximaciones sucesivas anuncian un examen por etapas de la interpretacion constitucional.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es Tapa blanda de Fundacion Editorial Juridica Venezolana, con 512 páginas de La interpretacion constitucional y la revisión constitucional de sentencias por la jurisdiccion constitucional. Aproximaciones sucesivas a su estudio. de Allan R Brewer-Carías. Ese volumen en tapa blanda permite abrirlo en mesa, subrayar y llevarlo en mochila para consulta, y al ser el único formato listado no hay alternativa en tapa dura o digital para este título.",
+      "texto": "512 páginas en tapa blanda desarrolla Allan R Brewer-Carías su estudio sobre interpretacion constitucional y revisión de sentencias. Fundacion Editorial Juridica Venezolana lo publicó en castellano en 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "autores",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Revista de derecho publico (Venezuela), No. 185186, enero-junio 2026 es una entrega periódica de alcance amplio. Este libro, en cambio, se ciñe a la revisión constitucional de sentencias por la jurisdiccion constitucional.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798905044205"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "69752ff202117b63",
+  "fuente_hash": "75198860f55ec753",
   "origen": "meta-web"
 }

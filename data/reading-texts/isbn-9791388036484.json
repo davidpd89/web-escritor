@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que prefieren volúmenes breves y sesiones de lectura pausadas. Sus 60 páginas ofrecen una experiencia distinta de la novela extensa y se alejan de las preferencias de quienes buscan principalmente una trama narrativa.",
+      "texto": "Apapachar, de Andrea Bravo Camacho, es un poemario en castellano de 60 páginas publicado por Cuatro Hojas. Su extensión lo sitúa entre los libros de poesía que se leen por piezas sueltas, sin seguir una trama de principio a fin. El título, un solo verbo, marca el tono íntimo que cabe esperar frente a un poemario narrativo o histórico.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 60 páginas en un volumen ligero que facilita su transporte y la lectura en distintos lugares. Su formato físico permite marcar los pasajes que el lector desea recuperar durante futuras relecturas.",
+      "texto": "Apapachar se vende en tapa blanda de Cuatro Hojas, con 60 páginas e ISBN 9791388036484. Los formatos disponibles se limitan a esa tapa blanda, sin Kindle ni audiolibro en la ficha. Con 60 páginas, es la edición completa en papel que hay que valorar, no una versión recortada de otra mayor.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
+        "isbn13",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calma desinquieta, de Carmen María Berjano Rodríguez, comparte con Apapachar el formato de poemario breve en Cuatro Hojas. La diferencia visible está en el título: Apapachar nombra un gesto, mientras Calma desinquieta opone calma y desasosiego.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388036637"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a12640d2757aa6fc",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

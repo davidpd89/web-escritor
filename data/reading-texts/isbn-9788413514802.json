@@ -1,29 +1,41 @@
 {
   "id": "isbn-9788413514802",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a estudiantes universitarios, investigadores y lectores interesados en la sociolingüística del español de Almería. Su tratamiento de bibliografía especializada y resultados de investigación lo distancia de los libros introductorios sobre gramática o aprendizaje práctico del idioma.",
+      "texto": "Almería entre 1992 y 2026 es el arco de la investigación sociolingüística que ordena Francisco Joaquín García Marcos. Interesa a quien estudia el español de la capital y su bibliografía dispersa.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 232 páginas en castellano. El soporte impreso permite subrayar, incorporar anotaciones y señalar los apartados de interés durante la consulta de los estudios sociolingüísticos recopilados.",
+      "texto": "Editorial Universidad de Almería publica en tapa blanda las 232 páginas del volumen 81 (HUM) de Francisco Joaquín García Marcos. El estudio ordena la investigación sociolingüística sobre Almería desde 1992 hasta 2026 e incorpora trabajos inéditos. No consta Kindle para Perfiles sociolingüísticos del español de Almería: 81 (HUM).",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "América: pensamiento, sociedad e intercambios.: Miradas desde Extremadura comparte el carácter de monografía de investigación universitaria. Perfiles sociolingüísticos del español de Almería: 81 (HUM) se limita a la sociolingüística almeriense; aquel volumen agrupa estudios sobre América desde Extremadura.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388205538"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2352ad292b847aed",
-  "origen": "chatgpt-web"
+  "fuente_hash": "99adc840947e36da",
+  "origen": "meta-web"
 }

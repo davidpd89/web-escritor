@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía breve en castellano y el trabajo de José Gómez Garrido. No encaja con quien quiere novela extensa, porque Todo ocurrió en el 2000: 60 (Colección Perversa) tiene 98 páginas y la editorial la incluye en poesía.",
+      "texto": "José Gómez Garrido firma el número 60 de Colección Perversa con Todo ocurrió en el 2000 en el título. Quien sigue esa colección de Averso Poesía encuentra aquí su entrega fechada en 2026, con el año 2000 como referencia explícita.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está Tapa blanda, con 98 páginas en la edición de Averso Poesía. Ese volumen ligero se lee en ratos cortos y cabe en cualquier bolsillo.",
+      "texto": "98 páginas componen el volumen de Averso Poesía, encuadernado en tapa blanda. No hay otra presentación para este título de José Gómez Garrido.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Galería de intimidades: 58 (Colección Perversa), de Christian Nieto Tavira, comparte colección y numeración cercana con este 60. Grietas de cristal: 56 (Colección Perversa), de Alba Muñoz Carbonell, también pertenece a Colección Perversa, mientras que aquí el título sitúa el foco en el 2000.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399099171",
+        "isbn-9791399099140"
       ]
     }
   ],

@@ -1,30 +1,40 @@
 {
   "id": "isbn-9788410942516",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Contrato, despido y derechos laborales centran Del contrato al despido: Conoce tus derechos para sobrevivir en la selva laboral, de Juan Manuel Lorente. Quien busque teoría jurídica abstracta o ficción encontrará un enfoque pegado al trabajo.",
+      "texto": "Juan Manuel Lorente recorre el trayecto del contrato al despido explicando derechos laborales. Sus 240 páginas se dirigen a quien necesita orientarse en ese recorrido concreto, de la contratación a la salida.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Del contrato al despido: Conoce tus derechos para sobrevivir en la selva laboral, de Juan Manuel Lorente, suma 240 páginas sobre derecho. Tapa blanda sirve para marcar apartados y consultarlos en casa; Kindle ayuda a buscar términos como contrato o despido en el móvil cuando la duda surge en el trabajo.",
+      "texto": "240 páginas reúne la tapa blanda de La Esfera de los Libros. Del contrato al despido: Conoce tus derechos para sobrevivir en la selva laboral también puede leerse en Kindle.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo calcular el finiquito. Paso a paso: Guía completa sobre el cálculo del finiquito ante despido, baja o fin de contrato, de Departamento de documentación de Iberley, se concentra en el cálculo del finiquito. Derechos y obligaciones laborales de empresas y trabajadores 2026: Modificaciones contractuales, extinción de contratos y despidos, de Daniel Toscani Giménez, amplía el foco a empresas y trabajadores.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370116675",
+        "isbn-9788410315495"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "049e4357247272b7",
+  "fuente_hash": "96421d4551844818",
   "origen": "meta-web"
 }

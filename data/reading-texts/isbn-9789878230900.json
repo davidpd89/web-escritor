@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere entender qué tiene para decirnos hoy el mítico 17 de Octubre a partir de Plaza tomada: ¿Qué tiene para decirnos hoy el mítico 17 de Octubre? (CONTRACORRIENTES), de Alejandro Horowicz. No encaja con quien busca una biografía extensa o un manual general de historia mundial, porque son 168 páginas en tapa blanda centradas en esa fecha argentina.",
+      "texto": "Alejandro Horowicz vuelve sobre el mítico 17 de Octubre y pregunta qué puede decir hoy esa fecha. Plaza tomada aparece en la colección CONTRACORRIENTES de Marea, con 168 páginas. Su lector es adulto y busca ensayo e historia alrededor de una jornada concreta, no una crónica general.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Plaza tomada: ¿Qué tiene para decirnos hoy el mítico 17 de Octubre? (CONTRACORRIENTES) de Alejandro Horowicz tiene 168 páginas en edición de Marea en castellano, útil para subrayar y prestar. En Kindle, el mismo texto de 168 páginas se lleva entero en el móvil y ocupa poco, con la misma fecha de publicación 2027-01-18.",
+      "texto": "Marea ofrece Plaza tomada: ¿Qué tiene para decirnos hoy el mítico 17 de Octubre? (CONTRACORRIENTES) en tapa blanda y también en Kindle. El impreso en castellano consta de 168 páginas. Entre ambos, cambia el soporte, pero no la colección CONTRACORRIENTES que identifica la edición.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pueblo / The People, de Andrés Manuel López Obrador, comparte el interés por lo colectivo que sugiere Plaza tomada. El libro de Alejandro Horowicz se ancla en el 17 de Octubre, mientras que el otro se titula simplemente Pueblo / The People.",
+      "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073951289"
       ]
     }
   ],

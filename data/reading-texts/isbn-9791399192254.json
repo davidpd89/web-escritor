@@ -1,27 +1,42 @@
 {
   "id": "isbn-9791399192254",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja o estudia la ley de propiedad horizontal catalana y necesita respuestas concretas para aplicarla en casos reales. Quien busque una novela, un ensayo general o una introducción al derecho en general no encontrará aquí su lectura.",
+      "texto": "Preguntas y respuestas sobre la ley de propiedad horizontal catalana estructuran el trabajo de Ana Bozalongo Antoñanzas. Alcanza 454 páginas en Sonámbulos Ediciones, centradas en soluciones practicas a esa ley.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para consultar sus 454 páginas en el despacho, en clase o en casa. Su extensión invita a usarlo como obra de consulta, con marcas y notas al margen, más que como lectura seguida de una sentada.",
+      "texto": "Sonámbulos Ediciones S.l. lo edita en tapa blanda y suma 454 páginas. Es el único formato registrado para Soluciones practicas a la ley de propiedad horizontal catalana: Preguntas y respuestas.",
       "evidencias": [
+        "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Impuesto sobre la renta de las Personas Físicas: respuestas y soluciones prácticas comparte el esquema de respuestas y soluciones, pero trata del impuesto sobre la renta y lo firma Francisco Mellado Benavente. Historia del derecho de propiedad, de Paolo Grossi, se acerca por la propiedad, aunque su título anuncia historia y no preguntas y respuestas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788499549217",
+        "isbn-9789564076997"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88245d52bb5c5d24",
+  "fuente_hash": "e5bc57b2504438b4",
   "origen": "meta-web"
 }

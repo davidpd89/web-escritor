@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que se sienten atraídos por un título como El enunciado y la constelación. No encaja con quien busca un manual práctico o una novela de género muy marcado.",
+      "texto": "El enunciado y la constelación, de Franco Félix, pertenece a la narrativa contemporánea y aparece vinculado también al ámbito familiar. El título relaciona dos conceptos distintos, el enunciado y la constelación, dentro de una obra narrativa de 200 páginas destinada a lectores adultos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de El enunciado y la constelación, de Franco Félix, resulta práctica para leer sus 200 páginas en sesiones seguidas en casa o en transporte. El volumen flexible se guarda junto a otras novelas contemporáneas sin ocupar como un tomo duro. Para llevarlo a un club de lectura, se transporta y se marca con facilidad.",
+      "texto": "El enunciado y la constelación tiene 200 páginas y se publica en tapa blanda. Narrativa presenta esta edición de Franco Félix en castellano, identificada con el ISBN 9791388051081 y fechada editorialmente el 28 de septiembre de 2026.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ama de casa (Narrativa) permite comparar dos obras de narrativa contemporánea relacionadas con el ámbito doméstico y familiar. Maria Roig identifica su libro mediante una figura vinculada al hogar, mientras que Franco Félix presenta El enunciado y la constelación con un título conceptual. La diferencia está en el referente anunciado por cada obra.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426424785"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f57ca89a846fab34",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

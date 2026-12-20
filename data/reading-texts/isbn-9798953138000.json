@@ -1,28 +1,46 @@
 {
   "id": "isbn-9798953138000",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una lectura de religión y espiritualidad centrada en los símbolos del Apocalipsis y la escatología bíblica, como plantea Secretos Revelados: Los Símbolos del Apocalipsis y la Escatología Bíblica de Maria O Dorsey y Gabriela Ramie. No encaja con quien espera novela o relato de ficción, porque la obra se inscribe en religión y espiritualidad.",
+      "texto": "Los símbolos del Apocalipsis y la escatología bíblica centran el interés de Maria O Dorsey y Gabriela Ramie. Quien busca interpretación bíblica sobre el fin encuentra ese enfoque ya en el subtítulo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Escatología bíblica es el marco desde el que se leen los símbolos del Apocalipsis. El planteamiento de Secretos Revelados se anuncia como revelación de esos símbolos, en 225 páginas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Secretos Revelados: Los Símbolos del Apocalipsis y la Escatología Bíblica reúne sus 225 páginas en un volumen manejable para subrayar y llevar a reuniones de estudio. Al estar disponible solo en ese formato, no hay alternativa en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "Uriarte Publishing AND Consulting INC edita 225 páginas en tapa blanda. Es el único formato disponible, sin alternativa en Kindle o audiolibro.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La muerte no es el fin: Lo que escatología cristiana puede aportarnos sobre el último gran misterio (Espiritualidad), de Javier Martínez-Pinna, comparte la escatología como tema. Secretos Revelados se concentra en los símbolos del Apocalipsis, mientras que aquel título pone el foco en la muerte.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370204532"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "99dc389b124465bd",
+  "fuente_hash": "5940551c0102c225",
   "origen": "meta-web"
 }

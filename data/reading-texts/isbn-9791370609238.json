@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La voz de mi alma: La pasarela de mi vida, de María Pilar Blasco, encaja con quien lee biografías y memorias en castellano y busca el relato de una vida. Quien prefiera novela de ficción encontrará aquí un planteamiento distinto.",
+      "texto": "María Pilar Blasco firma La voz de mi alma: La pasarela de mi vida dentro de Biografías y memorias. Sus 276 páginas en castellano, editadas por Grupo Editorial Círculo Rojo, giran en torno a su propia vida según anuncia el subtítulo. Quien busca una memoria personal con ese título encuentra aquí su relato.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "idioma",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para sus 276 páginas y cómodo para la lectura continuada. Esa edición en tapa blanda sirve también para regalar sin complicaciones de formato.",
+      "texto": "276 páginas en tapa blanda componen la edición de Grupo Editorial Círculo Rojo. La voz de mi alma no consta en versión digital.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónicas de un Estudiante de Medicina, de Diego De la hoz López, sitúa su relato en la medicina, frente a la pasarela de mi vida de María Pilar Blasco. Chespirito: Sin querer queriendo / I Didn't Mean To, de Roberto Gómez Bolaños, comparte terreno biográfico con protagonista distinto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073811163",
+        "isbn-9791370606954"
       ]
     }
   ],

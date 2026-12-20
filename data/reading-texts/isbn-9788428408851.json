@@ -1,30 +1,46 @@
 {
   "id": "isbn-9788428408851",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Secretos del aire se dirige a lectores interesados en cuestiones religiosas y espirituales. Por su orientación temática, encaja menos con quienes buscan una novela de entretenimiento o una aproximación exclusivamente científica a sus inquietudes.",
+      "texto": "Secretos del aire, de Elias Pascual Ezquerra, pertenece al ámbito de la religión y la espiritualidad. El título sitúa el aire y sus secretos como referencias centrales de la obra. Su clasificación editorial la vincula con cuestiones espirituales.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Secretos del aire se publica en tapa blanda, con 266 páginas en castellano. La encuadernación flexible facilita su manejo durante la lectura personal y permite distribuir el contenido en sesiones dedicadas a la reflexión.",
+      "texto": "Secretos del aire se publica en tapa blanda, con 266 páginas. El Perpetuo Socorro edita este volumen de Elias Pascual Ezquerra en castellano, con fecha del 17 de noviembre de 2026. La edición corresponde a la obra de temática religiosa y espiritual identificada en el catálogo.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "autores",
         "idioma",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Despertar del Oniromante: Manual de Soberanía Astral y la Tierra Extendida comparte con Secretos del aire su vinculación con asuntos espirituales expresados mediante conceptos no materiales. Edgar Barcenas Elias identifica expresamente la soberanía astral y la Tierra Extendida, mientras Elias Pascual Ezquerra utiliza los secretos del aire como referencia. La primera obra se presenta como manual; la segunda adopta un título centrado en un elemento natural.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781971710709"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "728378f53e6f9679",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e36020e56c8f9ce1",
+  "origen": "copilot-web"
 }

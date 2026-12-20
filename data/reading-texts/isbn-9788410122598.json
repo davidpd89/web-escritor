@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De las profundas tinieblas de Tartessos: 9 (La Zambrana) de Juan Gavilán encaja con quien busca ensayo en castellano sobre Tartessos. No encaja con quien quiere ficción histórica novelada o una guía de viaje práctica.",
+      "texto": "Tartessos es la referencia histórica central de De las profundas tinieblas de Tartessos: 9 (La Zambrana), un ensayo de Juan Gavilán. El título vincula esta materia con una imagen de oscuridad que orienta la lectura hacia los aspectos menos conocidos de Tartessos, dentro de la colección La Zambrana.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 326 páginas en edición de El Toro Celeste. Ese formato sostiene bien una lectura de ensayo extensa y permite llevarlo sin el peso de la tapa dura.",
+      "texto": "Las 326 páginas de De las profundas tinieblas de Tartessos: 9 (La Zambrana) se presentan en tapa blanda. El Toro Celeste publica esta edición de Juan Gavilán en castellano, con el ISBN 9788410122598.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antropoliteratura y cubanía (Antropología y estudios culturales) comparte con De las profundas tinieblas de Tartessos: 9 (La Zambrana) el interés por cuestiones vinculadas a la identidad cultural. Miguel Barnet Lanza sitúa su obra en la relación entre literatura y cubanía, mientras que Juan Gavilán toma Tartessos como referencia histórica y cultural de su ensayo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788433876492"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6116a0a1c731b02a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

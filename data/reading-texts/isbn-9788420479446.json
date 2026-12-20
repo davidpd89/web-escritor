@@ -4,19 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arturo Pérez-Reverte sitúa aquí el título lo identifica como el n.º 8 de Las aventuras del capitán Alatriste, dentro de la novela histórica y las aventuras. Conviene a quien ya sigue esa serie y busca continuidad; quien prefiera empezar por el principio o evite la ficción histórica encontrará menos encaje.",
+      "texto": "El título lo identifica como el n.º 8 de Las aventuras del capitán Alatriste, con una misión en París. Arturo Pérez-Reverte sitúa así la entrega dentro de una serie ya iniciada, dato clave antes de empezar por este volumen.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 360 páginas se ofrecen en Tapa blanda y Kindle. El papel facilita retomar la serie y prestarla, mientras que Kindle reduce el peso cuando se lee fuera de casa o se alterna con otros títulos.",
+      "texto": "360 páginas en castellano tiene el impreso en tapa blanda de Misión en París, publicado por Alfaguara el 2025-09-03. Arturo Pérez-Reverte también está disponible en Kindle para esta entrega identificada en el título como Las aventuras del capitán Alatriste 8. Entre tapa blanda y Kindle se agotan los formatos disponibles, sin audiolibro para seguir la serie en audio.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corsarios de Levante / Pirates of the Levant: 6 (Best Seller | Ficción), de Arturo Pérez-Reverte, lleva otro número en el título y remite al Levante. Sidi (Hispánica), del mismo autor, no se presenta como entrega de Las aventuras del capitán Alatriste.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788420435473",
+        "isbn-9788466329194"
       ]
     }
   ],

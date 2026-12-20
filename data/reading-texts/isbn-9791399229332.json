@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere en castellano un thriller largo de 392 páginas para lectura inmersiva. No encaja con quien busca manual práctico o relato breve, porque El expreso de Samara de Manuel De San Juan está clasificado en misterio y thriller por Dokusou Editorial.",
+      "texto": "El expreso de Samara, de Manuel De San Juan, es una novela en castellano de 392 páginas publicada por Dokusou Editorial. La editorial la incluye en narrativa contemporánea. Samara y el expreso del título marcan su referencia central.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 392 páginas que piden marcapáginas y lectura por capítulos. Ese formato de Dokusou Editorial sostiene mejor las sesiones largas que una pantalla pequeña.",
+      "texto": "Dokusou Editorial publica El expreso de Samara en castellano con 392 páginas y fecha editorial de 2026-11-19. Tapa blanda es el único formato disponible para la novela de Manuel De San Juan. El ISBN 9791399229332 identifica esa edición.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando el pasado te alcanza, de Manuel Salado Perez, anuncia el pasado como motor en su título. El expreso de Samara se distingue por ese expreso y por Samara como referencia central.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9780244728427"
       ]
     }
   ],

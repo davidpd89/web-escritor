@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antonio Arteaga firma Anfitrión cero: 17 (Quasar), entre narrativa juvenil y relatos. Sus 144 páginas convienen a lectura juvenil breve; no a quien busca una novela adulta extensa.",
+      "texto": "Antonio Arteaga titula Anfitrión cero el n.º 17 de Quasar, con el cero como dato distintivo del anfitrión. Premium Editorial lo publica en castellano. La fecha editorial es el 16 de abril de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Anfitrión cero: 17 (Quasar), de Antonio Arteaga, tiene 144 páginas en Tapa blanda con Premium Editorial. Su extensión breve lo hace fácil de llevar, prestar y terminar en pocas sesiones. Para lectura juvenil o de relatos, el papel permite saltar entre piezas y marcar las que se quieran releer.",
+      "texto": "Premium Editorial publica Anfitrión cero, de Antonio Arteaga, con ISBN 9788412985993 y 144 páginas en tapa blanda. Quasar y el n.º 17 identifican esta edición en castellano, fechada el 16 de abril de 2026. Kindle y audiolibro no acompañan a este volumen.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "isbn13",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gijón 2085: 47 comparte numeración de colección y horizonte futuro con Anfitrión cero: 17 (Quasar). Rubén González Tuero nombra Gijón y 2085; Antonio Arteaga nombra al anfitrión cero.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419964373"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f4ae928e4fafe8a6",
+  "fuente_hash": "fa2fbf10124595ee",
   "origen": "meta-web"
 }

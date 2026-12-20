@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y busca un libro breve para leer despacio, poema a poema. No encaja con quien busque una novela o un relato largo, porque Flores de cristal, de Eduardo Benítez Romero y Lola Deán Guelbenzu, tiene 162 páginas y la editorial la incluye en poesía.",
+      "texto": "Dos firmas comparten Flores de cristal: Eduardo Benítez Romero y Lola Deán Guelbenzu, en un volumen catalogado como poesía. Bohodón Ediciones lo publica en castellano con 162 páginas, extensión que sitúa la lectura más allá de una plaquette breve y permite seguir la voz de ambos autores en un mismo tomo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para llevarlo encima y leerlo en sesiones cortas. Con 162 páginas, resulta manejable para la relectura y para tenerlo a mano sin que ocupe mucho.",
+      "texto": "9791387719920 identifica el ejemplar impreso de Bohodon, encuadernado en tapa blanda y con 162 páginas. No consta Kindle ni audiolibro entre los formatos disponibles, así que la elección queda reducida a ese volumen en castellano fechado el 2026-11-01.",
       "evidencias": [
+        "isbn13",
+        "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algún día pintaré flores comparte la imagen floral del título Flores de cristal, aunque la formula como una acción futura de pintar. Antología de Flores Marchitas: 20 (Vorágine) se presenta como antología y añade marchitas, frente al cristal de Eduardo Benítez Romero y Lola Deán Guelbenzu.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388255793",
+        "isbn-9791399232486"
       ]
     }
   ],

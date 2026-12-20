@@ -4,39 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige al público juvenil interesado en las aventuras narradas mediante viñetas y en las colecciones de Panini DC. El título lo identifica como el n.º 01, un dato relevante para quienes organizan sus lecturas por entregas, frente a quienes buscan novelas en prosa independientes.",
+      "texto": "Biblioteca los nuevos titanes 01 lleva en el título el número 01, que identifica su posición dentro de la colección. El contenido recupera episodios iniciales de The New Teen Titans, junto con material de DC Comics Presents, para lectores interesados en conocer la etapa de los Nuevos Titanes relacionada con Marv Wolfmann y George Perez.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La etapa de los Nuevos Titanes asociada a los años ochenta constituye el núcleo de Biblioteca los nuevos titanes 01. Esta recopilación incorpora los episodios 1 a 8 de The New Teen Titans y material procedente del número 26 de DC Comics Presents, dentro de las aventuras del Universo DC.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 240 páginas en formato bunko. Su encuadernación flexible facilita el transporte y permite incorporar el volumen a una colección de cómics sin recurrir a una edición de cubierta rígida.",
+      "texto": "Biblioteca los nuevos titanes 01 cuenta con 240 páginas y encuadernación en tapa blanda de tipo Bunko. Panini DC publica el volumen en castellano, con Marv Wolfmann y George Perez como autores y fecha editorial del 17 de diciembre de 2026.",
       "evidencias": [
-        "edicion",
+        "titulo",
         "numero_paginas",
+        "edicion",
+        "editorial",
+        "idioma",
+        "autores",
+        "fecha_publicacion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la participación de George Perez con Biblioteca wonder woman 01 y Biblioteca superman 19. En Biblioteca los nuevos titanes 01 trabaja junto a Marv Wolfmann, mientras que los otros títulos reúnen equipos creativos diferentes y se centran en otros personajes.",
+      "texto": "Biblioteca wonder woman 01 comparte con Biblioteca los nuevos titanes 01 la participación de George Perez y su pertenencia a las recopilaciones de personajes de DC. La diferencia está en el protagonismo: Biblioteca los nuevos titanes 01 recupera aventuras de los Nuevos Titanes, mientras que Biblioteca wonder woman 01 se centra en Wonder Woman.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370582043",
-        "isbn-9791370581251",
-        "isbn-9788410330542"
+        "isbn-9791370581251"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c7461086015c368",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cee8ced260c58f68",
+  "origen": "copilot-web"
 }

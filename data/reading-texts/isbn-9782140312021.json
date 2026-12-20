@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el euskera y en la pregunta de si es lengua indoeuropea, con el enfoque de ensayo de Arnaud Etchamendy, Dominique Davant, Fina Davant y Roger Courtois. No encaja con quien busque un manual de aprendizaje del idioma o una novela.",
+      "texto": "Arnaud Etchamendy, Dominique Davant, Fina Davant y Roger Courtois firman El Euskera: ¿Lengua indoeuropea?, un ensayo de 270 páginas. La pregunta del título delimita el interés: el origen indoeuropeo o no del euskera.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle, con 270 páginas. La tapa blanda sirve para la lectura pausada y la consulta, mientras el Kindle permite llevar el ensayo en el móvil.",
+      "texto": "Arnaud Etchamendy, Dominique Davant, Fina Davant y Roger Courtois ocupan 270 páginas en El Euskera: ¿Lengua indoeuropea?, publicado por Editions L'harmattan el 2023-05-25. Se puede elegir entre el impreso en castellano en tapa blanda y la edición Kindle de ese mismo ensayo.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Códice de Cuauhtitlan: Queja de trece indígenas por maltrato 1568 (Recherches Amériques Latines) se centra en una queja fechada en 1568. El Euskera: ¿Lengua indoeuropea? plantea, en cambio, una pregunta sobre el origen de una lengua.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9782343138619"
       ]
     }
   ],

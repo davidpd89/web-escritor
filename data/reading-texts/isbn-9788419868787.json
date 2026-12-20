@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes de fantasía y romance que acepten seguir una serie en un volumen de 512 páginas. No encaja con quien quiera empezar por el primer libro, porque el título lo identifica como el n.º 2.",
+      "texto": "C.A. Todorova continúa La orden de Hereshia con Venganza de dragones (La orden de Hereshia 2), de 512 páginas. El título lo identifica como el n.º 2 y anuncia dragones y una venganza para quien ya sigue esa orden. Salamandra lo publica en castellano.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, para leer en papel las 512 páginas de este volumen que el título identifica como el n.º 2. El tomo flexible se lleva mejor en una mochila que uno rígido, aunque sigue siendo grueso. Es la opción disponible para quien siga la serie en papel y quiera guardarlo junto al anterior.",
+      "texto": "Salamandra ofrece Venganza de dragones (La orden de Hereshia 2) en tapa blanda, con 512 páginas en castellano. No figuran Kindle ni audiolibro entre los formatos disponibles para esta segunda entrega anunciada. Su fecha de publicación indicada es 2026-09-17.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un lugar sin dioses (Orden de Acheron 1) (Sin límites) abre la Orden de Acheron con su n.º 1. Venganza de dragones (La orden de Hereshia 2) continúa en cambio La orden de Hereshia con su n.º 2.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387741587"
       ]
     }
   ],

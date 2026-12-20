@@ -4,22 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que buscan una lectura larga de Jane Smiley, con 560 páginas para varios días. Quien prefiera relatos breves o narrativa contemporánea ligera puede sentir que La edad dorada le exige más tiempo y paciencia.",
+      "texto": "Jane Smiley firma La edad dorada, clasificada como novela histórica y también vinculada a ensayo y narrativa contemporánea en su registro editorial. Sus 560 páginas exigen una lectura larga y sostenida, no una novela histórica breve. Narrativa la fecha el 18 de mayo de 2026.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 560 páginas de La edad dorada se manejan mejor en casa o en lecturas pausadas. En Kindle, el texto de Jane Smiley se transporta entero en el móvil y evita cargar con un volumen grueso.",
+      "texto": "560 páginas tiene La edad dorada en la edición de Narrativa con ISBN 9788410249967. El ejemplar físico es en tapa blanda y en castellano, fechado el 18 de mayo de 2026. Kindle consta además para esta novela histórica de Jane Smiley.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las mentiras que nos contaron (Narrativa histórica), de Ellen Marie Wiseman, comparte el marco histórico señalado en su título. La edad dorada se distingue por la firma de Jane Smiley y por sus 560 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410481527"
       ]
     }
   ],

@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Demasiado al norte (Premio Mauricio Achar) / Too Far North, de Emiliano Pérez Grovas, encaja con quien busca narrativa contemporánea en castellano y lecturas breves de 184 páginas. No encaja con quien quiere historia o ensayo, porque la editorial lo sitúa en narrativa contemporánea.",
+      "texto": "Emiliano Pérez Grovas firma Demasiado al norte (Premio Mauricio Achar) / Too Far North. El título incluye Premio Mauricio Achar y sitúa la narrativa contemporánea hacia el norte.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La Tapa blanda de Penguin Random House Grupo Editorial con 184 páginas funciona para regalo y estantería; en Kindle se lleva entero en el móvil y permite lectura nocturna sin luz.",
+      "texto": "184 páginas tiene el impreso en tapa blanda de Penguin Random House Grupo Editorial. Kindle es la otra opción registrada para Demasiado al norte (Premio Mauricio Achar) / Too Far North.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónica de la lumbre / Chronicle of the Fire, de Geney Beltrán, nombra la lumbre en su título, frente al norte de Demasiado al norte (Premio Mauricio Achar) / Too Far North. Deuda / Debt, de Karina Sosa, concentra su título en la deuda.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073847940",
+        "isbn-9786073879811"
       ]
     }
   ],

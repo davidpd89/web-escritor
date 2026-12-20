@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la historia antigua y, particularmente, en los orígenes de Roma desde la perspectiva de Tito Livio. Sus 96 páginas permiten acercarse al tema mediante una lectura breve, frente a quienes buscan una historia extensa de la civilización romana o una recreación novelada.",
+      "texto": "Tito Livio firma Los orígenes de Roma (Los secretos de Diotima), un volumen de 96 páginas editado por Guillermo Escolar Editor. Conviene a quien busca una lectura breve sobre los comienzos de Roma dentro de la serie Los secretos de Diotima. Su extensión compacta facilita recorrer el tema en una sesión.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 96 páginas, una extensión cómoda para llevar el libro durante desplazamientos. Su formato físico facilita el subrayado y la anotación de pasajes durante una lectura de estudio o de interés histórico.",
+      "texto": "Guillermo Escolar Editor comercializa Los orígenes de Roma (Los secretos de Diotima) en Tapa blanda con 96 páginas. Consta como fecha de publicación el 21 de septiembre de 2026 y el ISBN 9791387789855. Es la única modalidad recogida en este registro.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de De Iberia a Hispania: Dinámicas de interacción cultural (siglos VIII-I a.C.) (Análisis y crítica), de Manel García Sánchez, Víctor Revilla Calvo, este título se centra en el relato fundacional de Tito Livio con solo 96 páginas. También se separa de La guerra civil española como trauma colectivo: Una exploración histórico-filosófica de su memoria (Análisis y crítica), de Rafael Pérez Baquero por época y enfoque historiográfico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387789640",
+        "isbn-9791387789763"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "207aed20ff529e3f",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -1,40 +1,46 @@
 {
   "id": "isbn-9788419620897",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es una guía para quien quiere centrarse en Tauro dentro del zodiaco, escrita por Astrid Carvel en 128 páginas. No responde a quien busque todos los signos a la vez ni a quien prefiera una novela.",
+      "texto": "Tauro protagoniza la guía de Astrid Carvel dentro de FUERA DE ESCENA, publicada el 10 de noviembre de 2025. El volumen dedica sus 128 páginas a ese signo concreto del zodiaco. Newton Compton Editores lo sitúa en tiempo libre, como consulta monográfica sobre Tauro.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda. Sus 128 páginas hacen un ejemplar ligero, apto para una lectura seguida, para consultas sueltas y para regalar a una persona de Tauro.",
+      "texto": "Tauro aparece en tapa blanda de Newton Compton Editores con 128 páginas en castellano. Kindle completa las opciones para Guía astrológica de Tauro: Todos los secretos de tu signo del zodiaco (FUERA DE ESCENA). Astrid Carvel no tiene aquí edición en tapa dura entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guía astrológica de Capricornio: Todos los secretos de tu signo del zodiaco (FUERA DE ESCENA), de Astrid Carvel, es su comparación más cercana. Comparten autora y enfoque astrológico; cambia el signo al que se dedica cada volumen.",
+      "texto": "Guía astrológica de Escorpio: Todos los secretos de tu signo del zodiaco (FUERA DE ESCENA) aplica el mismo planteamiento de Astrid Carvel a Escorpio. Este otro tomo cambia el objeto de consulta a Tauro.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410359673"
+        "isbn-9788410359703"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e13e95159501bbfc",
+  "fuente_hash": "67883f318fc2bc3f",
   "origen": "meta-web"
 }

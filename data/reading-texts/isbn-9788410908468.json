@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cocina en castellano y quiere explorar alimentación vegana con recetas de viaje. No encaja con quien busca solo nutrición teórica, porque el libro de Luis Guillermo Martínez Bernal está incluido en cocina.",
+      "texto": "Veganos por el mundo, de Luis Guillermo Martínez Bernal, se clasifica en cocina, nutrición y bienestar y ocio y tiempo libre en Editorial Letra Minúscula. El título cruza lo vegano con el mundo, sin nombrar un país concreto, en un volumen de 378 páginas. Esa amplitud lo distingue de un recetario acotado a una sola cocina nacional en su título.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
-        "idioma"
+        "categorias",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 378 páginas sirven como libro de consulta en la cocina y aguantan el uso; en Kindle, las mismas 378 páginas se llevan en el móvil para comprar y cocinar fuera de casa. Al estar en ambos formatos, permite elegir entre papel para la encimera y digital para viajar.",
+      "texto": "378 páginas tiene la tapa blanda de Editorial Letra Minúscula. También consta en Kindle, así que Veganos por el mundo existe en impreso extenso y en digital.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El poder del tupper: Medicina y placer para cada día (Salud y bienestar) centra la comida en el tupper diario, según su título. Veganos por el mundo amplía el marco a lo vegano y a una escala mundial, sin limitarse a un recipiente o a un día.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788448049249"
       ]
     }
   ],

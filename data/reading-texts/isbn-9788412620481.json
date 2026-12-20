@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788412620481",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un anuario de 178 páginas de estudios humanísticos coordinado por Instituto de Estudios Humanísticos de Castilla-La Mancha y Eduardo Rubio Aliaga. No encaja con quien quiere una novela o un manual práctico único, porque reúne estudios de arte y diseño, derecho y economía.",
+      "texto": "Simposium. Anuario de Estudios Humanísticos llega a su entrega 6 de 2026, firmada por Instituto de Estudios Humanísticos de Castilla-La Mancha y Eduardo Rubio Aliaga. Es un anuario de estudios humanísticos, con 178 páginas en esta entrega.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 178 páginas que permiten consultar artículos y anotar referencias. El volumen en tapa blanda resulta manejable para archivo y consulta periódica.",
+      "texto": "Simposium. Anuario de Estudios Humanísticos, en su entrega 6 de 2026, tiene 178 páginas en tapa blanda y está en castellano, con Instituto de Estudios Humanísticos de Castilla-La Mancha y Eduardo Rubio Aliaga como autores. Es el único formato registrado para este anuario. No consta Kindle, tapa dura ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Curso de Derecho Bancario y de los Mercados de Valores (Manuales) se presenta como curso de una materia jurídica concreta, frente al anuario humanístico de Simposium. Anuario de Estudios Humanísticos: Nº 6 2026. Derechos y obligaciones laborales de empresas y trabajadores 2026: Modificaciones contractuales, extinción de contratos y despidos comparte el año 2026 y se centra en lo laboral.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410857230",
+        "isbn-9788410315495"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d8f97421311dd7b",
+  "fuente_hash": "6b6dcdc8ab9069db",
   "origen": "meta-web"
 }

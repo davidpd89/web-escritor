@@ -1,30 +1,42 @@
 {
   "id": "isbn-9791370650063",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a personas afectadas por su inclusión en registros de morosos y a profesionales interesados en los procedimientos jurídicos aplicables a estas situaciones. Su contenido aborda una cuestión concreta de solvencia patrimonial, en lugar de ofrecer una formación general sobre ahorro, inversión o administración de las finanzas personales.",
+      "texto": "Salir de un registro de morosos tras la inclusión en un fichero de solvencia patrimonial es el problema tratado. Departamento de Documentación Iberley analiza los procedimientos a seguir en ese caso.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Colex publica este manual jurídico en tapa blanda, con 112 páginas en castellano. El ejemplar físico permite consultar los procedimientos mientras se trabaja con documentación relacionada con un registro de morosos, incorporar anotaciones y señalar los apartados pertinentes para cada consulta.",
+      "texto": "112 páginas en tapa blanda analizan los procedimientos tras la inclusión en un fichero de solvencia patrimonial para salir de un registro de morosos. Colex publicó la edición en castellano el 2026-09-02, con ISBN 9791370650063, sin alternativa en formatos disponibles.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "titulo",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El procedimiento de inspección tributaria. Paso a paso: Análisis práctico del procedimiento de inspección tributaria comparte estructura procedimental paso a paso. Difiere el escenario: inspección tributaria frente a inclusión en un fichero de solvencia patrimonial.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370116132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45899b2179e7bd27",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9d95365402aab59d",
+  "origen": "meta-web"
 }

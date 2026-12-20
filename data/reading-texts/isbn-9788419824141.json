@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788419824141",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere aprender diseño de videojuegos con base práctica. LEVEL UP! Guía para ser un gran diseñador de videojuegos: 2ª Edición revisada y aumentada (Diseño Multimedia), de Scott Rogers, se dirige a lectores de manuales y formación y arte y diseño. Quien busque ensayo sobre la industria o historia de los juegos no es su público.",
+      "texto": "El diseño de videojuegos es la materia que enseña LEVEL UP! Guía para ser un gran diseñador de videojuegos: 2ª Edición revisada y aumentada (Diseño Multimedia). Scott Rogers firma un manual de formación centrado en esa especialidad, dentro del campo del diseño multimedia.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,26 +13,39 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta es la 2ª Edición revisada y aumentada en castellano, de Parramón, en tapa blanda. Consta de 603 páginas, lo que indica ampliación respecto a una primera edición. La colección Diseño Multimedia la identifica como guía técnica, no como artbook.",
+      "texto": "La 2ª Edición revisada y aumentada de LEVEL UP! incorpora una revisión y ampliación respecto a la versión anterior. Scott Rogers mantiene el diseño de videojuegos como materia central de esta actualización, integrada en Diseño Multimedia.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 603 páginas. Ese volumen en tapa blanda facilita consultar esquemas y volver a capítulos durante un proyecto. Por su extensión, es un manual para tener en mesa de trabajo más que para lectura en movilidad.",
+      "texto": "Las opciones para LEVEL UP! Guía para ser un gran diseñador de videojuegos: 2ª Edición revisada y aumentada (Diseño Multimedia) son tapa blanda y Kindle. Parramón presenta la versión impresa con 603 páginas; Kindle corresponde a la alternativa de lectura digital del manual de Scott Rogers.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diseño asistido por IA: Guía práctica de inteligencia artificial para creativos (TÍTULOS ESPECIALES) comparte con LEVEL UP! Guía para ser un gran diseñador de videojuegos: 2ª Edición revisada y aumentada (Diseño Multimedia) el enfoque formativo aplicado a actividades creativas. Anna María López López trata el uso de inteligencia artificial en el diseño, mientras Scott Rogers centra su manual en la creación de videojuegos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788441552890"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d54abc2686b8955d",
-  "origen": "meta-web"
+  "fuente_hash": "65a2ee7bdb1c0508",
+  "origen": "copilot-web"
 }

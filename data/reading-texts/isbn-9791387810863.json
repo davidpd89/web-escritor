@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance que quieran una novela de Carla Martí de 512 páginas, con tiempo para una historia desarrollada en un solo volumen. También encaja con quien busque una autora distinta dentro del mismo género. No encaja con quien prefiera relatos cortos, novelas breves o lecturas que se terminen en una o dos sesiones.",
+      "texto": "512 páginas de romance firma Carla Martí en Dar el salto, publicado por Contraluz. Su extensión lo sitúa entre las novelas románticas largas del catálogo frente a lecturas breves del mismo género.",
       "evidencias": [
-        "categorias",
+        "numero_paginas",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Dar el salto se lee en papel y se guarda en la estantería con un tomo flexible de 512 páginas. En Kindle esas mismas páginas se llevan en un lector o en el móvil sin cargar el grosor del libro. El papel conviene para leer en casa; la pantalla, para aprovechar trayectos y esperas.",
+      "texto": "Contraluz pone Dar el salto en tapa blanda y en Kindle, sin tapa dura registrada. Carla Martí firma una edición impresa de 512 páginas identificada por 9791387810863. La fecha editorial que consta es 2026-09-17.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juego de dos, de Ali Hazelwood, comparte el terreno romántico con Dar el salto. Carla Martí plantea su historia en 512 páginas, mientras el título afín sugiere una dinámica centrada en dos personas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387810450"
       ]
     }
   ],

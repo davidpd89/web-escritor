@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores infantiles interesados en la fantasía, en un libro de Heena Baek de 80 páginas. Quien busque relatos de animales o humor escolar sin elemento fantástico puede preferir otra lectura.",
+      "texto": "Mermelada de forat (Heena Baek) es el libro infantil de fantasía de Heena Baek en Editorial Kókinos, con 80 páginas. Esa extensión corta lo aleja de las novelas juveniles seriadas y lo deja en lectura infantil breve.",
       "evidencias": [
+        "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa dura de Editorial Kókinos, en castellano, para un libro infantil de fantasía de 80 páginas firmado por Heena Baek. Ese acabado protege las esquinas en la mochila y en la estantería, y aguanta mejor las aperturas repetidas de una lectura compartida que una cubierta flexible. Al no haber edición en tapa blanda ni en digital entre los formatos disponibles, la decisión se reduce a si se quiere ese volumen físico para conservarlo o regalarlo.",
+      "texto": "Mermelada de forat (Heena Baek), de Heena Baek, llega en tapa dura de Editorial Kókinos con 80 páginas en castellano. Fantasía e Infantil y juvenil enmarcan una edición cuyo único formato listado es esa tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mermelada de agujero (Heena Baek), de Heena Baek, es el título gemelo con agujero en vez de forat. Amanda Black 4 - La Campana de Jade (Juan Gómez-Jurado y Bárbara Montes), de Juan Gómez-Jurado, Bárbara Montes, pertenece a una serie numerada, a diferencia del libro de Heena Baek.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387686642",
+        "isbn-9788418688270"
       ]
     }
   ],

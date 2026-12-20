@@ -4,18 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enric Sánchez reúne piezas breves bajo el título Y mientras tanto la vida, en 208 páginas. Quien quiera seguir a unos mismos personajes durante todo el libro no encontrará esa continuidad.",
+      "texto": "Enric Sánchez reúne relatos en 208 páginas, con Diana como editorial. Quien prefiere leer piezas separadas antes que una novela continua encuentra esa estructura en Y mientras tanto la vida (Relatos).",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kindle viene bien para leer una pieza en ratos sueltos sin llevar el volumen. Tapa blanda deja el ejemplar a mano para volver a un texto concreto y prestarlo.",
+      "texto": "Diana ofrece tapa blanda y Kindle para estos 208 páginas de relatos. La decisión es entre el impreso de Diana y la edición digital, sin audiolibro consignado.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los pájaros nunca miran atrás mientras vuelan: La libertad que proviene del desapego (Relatos), de Shiva Ryu, comparte la forma de relatos. Y mientras tanto la vida (Relatos) se diferencia por la firma única de Enric Sánchez y por no llevar el desapego en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411192163"
       ]
     }
   ],

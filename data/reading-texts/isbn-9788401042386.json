@@ -4,23 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores que buscan combinar ficción histórica y misterio en una misma lectura. Sus 448 páginas encajan menos con quienes prefieren obras breves o textos dedicados exclusivamente a la divulgación histórica.",
+      "texto": "La consigna del silencio (Éxitos) combina una investigación religiosa con una conspiración ambientada entre México y Roma. Antonio Texeira parte de la desaparición de un elemento de la imagen de la Virgen de Guadalupe en 1887 para construir un misterio histórico relacionado con documentos del Archivo Secreto Vaticano.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El robo de un objeto religioso en México, en 1887, desencadena el misterio de La consigna del silencio (Éxitos). Antonio Texeira enlaza las pesquisas ordenadas por León XIII con las averiguaciones posteriores de un periodista que recibe papeles confidenciales del Vaticano. La intriga avanza entre operaciones de espionaje, eliminación de documentos y esfuerzos por mantener oculta la verdad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 448 páginas en un volumen de encuadernación flexible. Frente a una encuadernación rígida, este formato facilita el transporte de una obra extensa y su lectura en distintos lugares.",
+      "texto": "Plaza & Janés publica La consigna del silencio (Éxitos) en tapa blanda, con 448 páginas en castellano. La edición de Antonio Texeira está fechada el 2027-02-18 y presenta una novela histórica inspirada en acontecimientos y documentos relacionados con el Archivo Secreto Vaticano.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los libros, el niño y la noche comparte con La consigna del silencio (Éxitos) el uso de documentos y secretos del pasado como motores de una investigación histórica. Kai Meyer construye su misterio alrededor de libros antiguos y un joven sin recuerdos, mientras Antonio Texeira centra el conflicto en la Virgen de Guadalupe, las decisiones de León XIII y los archivos custodiados en Roma.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408333531"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f2ab4672f6340d1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c865a309f7eb71f6",
+  "origen": "copilot-web"
 }

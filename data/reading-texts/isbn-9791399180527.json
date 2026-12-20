@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien lee poesía en castellano y prefiere un volumen algo más extenso, de 132 páginas, de Pura Salceda. Quien busque una novela, un manual o una lectura infantil encontrará un planteamiento distinto en este libro.",
+      "texto": "Pura Salceda publica No círculo / en el círculo en In-verso Ediciones de Poesía. Sus 132 páginas dan un poemario más extenso que un cuaderno breve, clasificado en poesía.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, suficiente para manejar sus 132 páginas y leerlo en casa o de viaje. La cubierta flexible ayuda a abrirlo y retomarlo por partes, algo útil en un libro de poemas de esta extensión.",
+      "texto": "132 páginas en tapa blanda forman No círculo / en el círculo. In-verso Ediciones de Poesía no lo ofrece en otro formato entre los disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cúmulos de plutonio, de Felipe Sérvulo, comparte el estante poético, pero su título recurre a plutonio frente al círculo de Pura Salceda. La diferencia visible está en la imagen que cada título pone al frente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412680003"
       ]
     }
   ],

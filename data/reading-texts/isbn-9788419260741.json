@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de fantasía y aventuras que aceptan mundos extraños, prisioneros y ciudades pirata. No encaja con quien busca una lectura breve o ligera, porque suma 768 páginas y un cargamento humano camino del exilio.",
+      "texto": "Segundo volumen de la trilogía Bas-Lag es La cicatriz, de China Miéville, tras La estación de la calle Perdido. Bellis Coldwine, lingüista, viaja entre prisioneros y esclavos camino del exilio.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es el segundo volumen de la trilogía Bas-Lag, con Bellis Coldwine huyendo de un castigo entre prisioneros y esclavos. La búsqueda de una isla y de una bestia marina convive con Armada, una ciudad que surca los océanos.",
+      "texto": "Armada, ciudad pirata que surca los océanos y está regida por Los Amantes, recibe a los supervivientes de un barco sitiado. La búsqueda apunta a una isla, una bestia marina y una herida en la realidad.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee el volumen físico de 768 páginas, voluminoso para transportar a diario. En Kindle, esa extensión se lleva en el móvil y facilita retomar la lectura en trayectos.",
+      "texto": "Nova publica La cicatriz (Bas-Lag 2), de China Miéville, con 768 páginas en castellano, el segundo volumen de Bas-Lag. Consta en tapa blanda y en Kindle, una diferencia práctica ante un tomo tan extenso sobre Armada y Bellis Coldwine.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La estación de la calle Perdido (Bas-Lag 1), de China Miéville, es la primera parte de Bas-Lag. La cicatriz (Bas-Lag 2) desplaza la acción a un buque, a Armada y a Bellis Coldwine.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419260321"
       ]
     }
   ],

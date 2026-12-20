@@ -1,28 +1,42 @@
 {
   "id": "isbn-9798384561019",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que desean incorporar la reflexión religiosa a su rutina diaria mediante un diario devocional. Su planteamiento se aleja de la lectura de entretenimiento y del estudio exclusivamente académico de la religión.",
+      "texto": "Henry T Blackaby y Richard Blackaby proponen un diario devocional día a día, Mi Experiencia Con Dios Día a Día: Diario Devocional. El formato de diario marca una lectura repartida por días.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de 384 páginas está pensada para un uso habitual como diario devocional. La cubierta rígida protege las páginas del desgaste asociado a las consultas diarias y proporciona una superficie de apoyo al escribir. Por su extensión y encuadernación, resulta más adecuada para mantenerla junto al espacio habitual de oración o reflexión que para transportarla a diario.",
+      "texto": "384 páginas en tapa dura componen Mi Experiencia Con Dios Día a Día: Diario Devocional, de Henry T Blackaby y Richard Blackaby. B&h Espanol fecha la edición el 2027-05-01. Esa extensión acompaña el planteamiento de diario día a día que anuncia el título.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor en tres CUERDA: Devocional Cristiano para recién casados comparte la forma devocional cristiana. Hope Titaty lo dirige a recién casados; Henry T Blackaby y Richard Blackaby lo plantean como diario día a día.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781300330196"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84d005a8b956c159",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ddf29a03994e67c5",
+  "origen": "meta-web"
 }

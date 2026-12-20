@@ -1,37 +1,37 @@
 {
   "id": "isbn-9788410290785",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carolina Pimenta. Copias originales / Original Copies se orienta a quienes buscan publicaciones de arte y diseño firmadas por Carolina Pimenta. Sus 392 páginas permiten una consulta extensa; por su clasificación temática, encaja menos con quien busca una novela de ficción o una guía práctica de aprendizaje.",
+      "texto": "La obra de Carolina Pimenta es el interés principal al que responde Carolina Pimenta. Copias originales / Original Copies. Su inclusión en el ámbito del arte y el diseño la sitúa entre las publicaciones para lectores adultos interesados en el trabajo de esta autora y en ediciones dedicadas a la creación artística.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 392 páginas de Carolina Pimenta. Copias originales / Original Copies se presentan en tapa blanda, en una edición de RM en castellano. Es un volumen físico que permite consultar y volver a distintas partes del libro sin depender de un dispositivo electrónico.",
+      "texto": "Las 392 páginas de Carolina Pimenta. Copias originales / Original Copies se presentan en tapa blanda. RM publica esta edición en castellano, identificada con el ISBN 9788410290785 y fechada el 11 de noviembre de 2026.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Carolina Pimenta. Copias originales / Original Copies comparte el ámbito del arte y el diseño con 100 historias breves sobre diseño, de Cristóbal Páez. La diferencia está en la propuesta identificada por cada título: el segundo anuncia historias breves sobre diseño, mientras que el primero presenta un trabajo firmado por Carolina Pimenta y tiene 392 páginas.",
+      "texto": "100 historias breves sobre diseño, de Cristóbal Páez, comparte con Carolina Pimenta. Copias originales / Original Copies su vinculación con el diseño y la creación artística. La primera obra anuncia una estructura de relatos breves sobre diseño, mientras la publicación de Carolina Pimenta se identifica con una autora concreta y con el concepto de copias originales.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788419555601"
@@ -40,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "996db6864dd3bc5b",
+  "fuente_hash": "3ba00f59636a757b",
   "origen": "copilot-web"
 }

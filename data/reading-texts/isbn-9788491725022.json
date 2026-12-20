@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea de la mano de William A. Douglass. Con 400 páginas en tapa blanda, pide lector que sostenga novela larga. Quien busque infantil o cómic no encaja.",
+      "texto": "William A. Douglass sitúa su narrativa contemporánea en el hotel-casino Starlight, que da título al libro. Ilargia - Narrativa lo numera como 55 dentro de la colección, sin que el título indique orden de lectura de una saga. Pamiela Argitaletxea lo publica en castellano el 2026-10-22.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El hotel-casino Starlight: 55 (Ilargia - Narrativa) solo está en Tapa blanda en Pamiela Argitaletxea. Con 400 páginas, es un volumen de narrativa contemporánea para lectura continuada sin el peso de la tapa dura. Se lleva en bolsa y se abre cómodo para sesiones largas de William A. Douglass.",
+      "texto": "El hotel-casino Starlight: 55 (Ilargia - Narrativa), de William A. Douglass, sale en Pamiela Argitaletxea solo en tapa blanda. Son 400 páginas en castellano de narrativa contemporánea, con publicación el 2026-10-22 y número 55 en Ilargia - Narrativa. Es el impreso más extenso de este grupo y no tiene Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ayer no más (Contemporánea), de Andrés Trapiello, marca su tiempo en el ayer del título. El hotel-casino Starlight: 55 (Ilargia - Narrativa), de William A. Douglass, marca en cambio un lugar, el hotel-casino Starlight.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788423347148"
       ]
     }
   ],

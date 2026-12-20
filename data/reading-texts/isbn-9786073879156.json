@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una obra de misterio vinculada a la narrativa contemporánea y quieren acercarse a Élmer Mendoza. Por su orientación literaria, responde mejor a quienes disfrutan de la ficción de intriga que a quienes buscan una lectura centrada exclusivamente en el romance o la fantasía.",
+      "texto": "El amante de Janis Joplin / Janis Joplin's Lover, de Élmer Mendoza, combina misterio y narrativa contemporánea en 296 páginas. Encaja con lectores interesados en intriga de extensión media dentro de la trayectoria del autor.",
       "evidencias": [
+        "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 296 páginas en papel y retomar la lectura mediante un marcapáginas. La edición Kindle facilita llevar el texto completo en el móvil o en un lector electrónico, mientras que el audiolibro permite seguir la narración durante desplazamientos o actividades que requieren tener las manos libres.",
+      "texto": "Tapa blanda, Kindle y audiolibro componen la oferta de Penguin Random House Grupo Editorial para las 296 páginas de esta novela, fechada el 2027-04-06. El catálogo permite optar entre lectura impresa, electrónica o sonora.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Balas de plata / Silver Bullets, de Élmer Mendoza reúne otro título del autor en el catálogo, y La prueba del ácido / The Acid Test, de Élmer Mendoza suma una entrega adicional de su bibliografía. Cada volumen plantea un argumento y una extensión propios dentro de esa serie de obras.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073861656",
+        "isbn-9786073861663"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "af30ce18936bd07c",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

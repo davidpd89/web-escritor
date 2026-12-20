@@ -4,23 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere conocer a Carmen Laforet a través de su propia voz, con el trabajo de Agustín Cerezales. No encaja con quien busque solo una novela de Carmen Laforet o una biografía breve.",
+      "texto": "El libro de Carmen Laforet: Vista por sí misma (Imago Mundi) se centra en Carmen Laforet desde una perspectiva biográfica vinculada a su propia voz. Agustín Cerezales y Carmen Laforet figuran como autores de esta obra, que combina su clasificación biográfica con referencias al ensayo y los relatos.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 504 páginas aguantan mejor la consulta y el regalo; en Kindle se lleva entero en el móvil. La tapa dura conviene para tenerlo a mano en la estantería, el Kindle para leerlo en desplazamientos.",
+      "texto": "El libro de Carmen Laforet: Vista por sí misma (Imago Mundi) puede elegirse en tapa dura o Kindle. La edición impresa de Ediciones Destino tiene 504 páginas en castellano, mientras que Kindle ofrece la versión digital. Publicado el 2021-09-22, el volumen lleva el ISBN 9788423359844.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nada: Prólogo de Elvira Lindo comparte con El libro de Carmen Laforet: Vista por sí misma (Imago Mundi) la presencia de Carmen Laforet como autora. La diferencia está en el objeto de lectura: Nada es una obra literaria presentada con prólogo de Elvira Lindo, mientras que El libro de Carmen Laforet se centra en la propia escritora desde una perspectiva biográfica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423361502"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4b1205d98bb0366b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

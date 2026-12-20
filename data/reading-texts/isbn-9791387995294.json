@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que buscan terror y ciencia ficción en un volumen corto. Quien espere una novela tradicional en prosa no encontrará aquí ese formato, aunque el título sea Mi familia gorila, de Ichiro Lijima.",
+      "texto": "Ichiro Lijima convierte la convivencia con un gorila en el centro de Mi familia gorila, contado en viñetas por Diabolo Ediciones. El contraste entre lo doméstico que anuncia familia y lo insólito del gorila marca el tono de sus 218 páginas.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
+        "autores",
         "titulo",
-        "autores"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en edición bunko de Diabolo Ediciones. Con 218 páginas, ese formato se maneja bien para la lectura de viñetas y para guardar el volumen en la estantería.",
+      "texto": "Bunko marca la presentación en tapa blanda de Mi familia gorila, de Ichiro Lijima, con 218 páginas en castellano. Diabolo Ediciones la publica el 30 de abril de 2026 y no suma Kindle ni audiolibro. La elección queda entre esa edición bunko o ninguna otra citada.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "editorial"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "In Utero: Una novela gráfica de ciencia ficción y horror sobre monstruos, amistad y supervivencia. (Cómic), de Chris Grooch, nombra monstruos y supervivencia, mientras Mi familia gorila parte de un vínculo familiar. Tokyo ghoul, 13 (Nuevo precio ), de Sui Ishida, marca un número 13 que el tomo de Ichiro Lijima no muestra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418266379",
+        "isbn-9788467986105"
       ]
     }
   ],

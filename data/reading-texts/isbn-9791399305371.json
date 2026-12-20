@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Flores del destino se dirige a quienes disfrutan de la poesía en castellano y prefieren alternar la lectura con momentos de reflexión. Sus 104 páginas permiten distribuir la lectura en sesiones breves, aunque pertenece a un género distinto del que buscan quienes prefieren novelas de argumento continuado.",
+      "texto": "Beatriz Parra Martínez reúne en Flores del destino un conjunto poético breve de 104 páginas. Encaja con lectores habituales de poesía en castellano que prefieren libros contenidos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Flores del destino en tapa blanda tiene 104 páginas. Su extensión reducida y encuadernación flexible facilitan llevarla fuera de casa, mientras que el formato impreso permite marcar versos y recuperar pasajes durante posteriores lecturas.",
+      "texto": "Puerta Granada edita Flores del destino, de Beatriz Parra Martínez, solo en tapa blanda y en castellano, sin versiones en tapa dura, Kindle o audiolibro. El volumen reúne 104 páginas (ISBN 9791399305371) en un único formato impreso registrado. Quien busque este poemario en el catálogo no tiene alternativa de lectura electrónica ni de audio frente a la rústica de 104 páginas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "idioma",
+        "isbn13",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Pasan vencejos: Antología poética de granada (1964-2026), Flores del destino no se presenta como antología panorámica de varias décadas. Respecto a En tus pies llevas la sal, mantiene el registro lírico en castellano con una autoría distinta.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399305340",
+        "isbn-9791399305302"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f69394daa7355f4f",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

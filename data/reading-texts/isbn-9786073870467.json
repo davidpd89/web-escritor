@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en los genios del mundial 2026 y en un volumen breve de 168 páginas. No encaja con quien busque la historia completa de los mundiales o una lectura de ficción.",
+      "texto": "El Mundial de 2026 constituye el tema de Genios del mundial 2026 / The Geniuses of the 2026 World Cup, de Alberto Lati. El título sitúa el interés en las figuras destacadas de esa competición futbolística, dentro de una obra relacionada con el ocio y los contenidos biográficos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Genios del mundial 2026 / The Geniuses of the 2026 World Cup, de Alberto Lati, se ofrece solo en tapa blanda, con 168 páginas y edición de Penguin Random House Grupo Editorial. Es un formato ligero para leer antes o durante el torneo, llevarlo encima y hojearlo por figuras concretas sin cargar un volumen grande. La cubierta flexible facilita abrirlo en cualquier parte y retomarlo en esperas o trayectos cortos; si se quiere guardar como recuerdo rígido del mundial 2026, esta edición no da esa protección de tapa dura.",
+      "texto": "Genios del mundial 2026 / The Geniuses of the 2026 World Cup se publica en tapa blanda y tiene 168 páginas. Penguin Random House Grupo Editorial presenta esta edición en castellano, fechada el 16 de junio de 2026. El volumen está dedicado al Mundial de 2026, tal como indica su título bilingüe.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La apasionante historia de los mundiales / The Exciting History of the World Cups, también de Alberto Lati, comparte con Genios del mundial 2026 / The Geniuses of the 2026 World Cup el fútbol mundialista como asunto principal. La diferencia es el alcance: el primero anuncia una historia de los mundiales en plural, mientras que el segundo se concentra en las figuras del Mundial de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073862011"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ba61f784c02253a7",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

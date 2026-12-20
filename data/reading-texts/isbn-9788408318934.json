@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nosotros en la luna (Novela) pertenece al romance contemporáneo de Alice Kellen y está planteada para lectores de narrativa sentimental. Con 480 páginas, ofrece una extensión mayor que la de una novela breve, por lo que encaja con quien busca dedicar tiempo a una historia romántica. No responde a las expectativas de quien prefiera fantasía, terror o una lectura centrada en la acción.",
+      "texto": "Alice Kellen sitúa Nosotros en la luna (Novela) en el romance contemporáneo, con 480 páginas. Es una novela extensa de Booket, no un relato breve de la autora.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El formato de bolsillo de Booket reúne las 480 páginas de Nosotros en la luna (Novela) en una edición física de tapa blanda. Kindle permite leerla en pantalla sin transportar el volumen y el audiolibro ofrece la posibilidad de escucharla. El bolsillo responde al uso de un libro impreso para llevar, mientras que las otras opciones evitan depender de sus páginas físicas.",
+      "texto": "Tres vías constan para Nosotros en la luna (Novela): tapa blanda, Kindle y audiolibro. El impreso de Booket es libro de bolsillo, tiene 480 páginas y lleva ISBN 9788408318934. La fecha indicada para esa presentación es 2026-04-01.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "editorial",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Quedará el amor (Novela), de Alice Kellen, comparte autora y marco de novela romántica con Nosotros en la luna (Novela). Donde todo brilla (Novela), también de Alice Kellen, sirve para comparar otro título suyo sin cambiar de firma.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408318927",
+        "isbn-9788408283850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "804e9d2fcb5c4b54",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

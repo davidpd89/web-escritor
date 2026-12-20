@@ -1,29 +1,41 @@
 {
   "id": "isbn-9788430122868",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La castidad, su práctica y su relación con la sanación personal constituyen el tema de Castidad: Qué es, cómo se vive, cómo nos sana: 48 (Nueva Alianza minor), de Giuseppe Forlai. Encaja con lectores adultos interesados en la reflexión religiosa y espiritual. No está orientado a quienes buscan una novela romántica o un estudio de sexualidad desligado de la espiritualidad.",
+      "texto": "Giuseppe Forlai pregunta qué es la castidad, cómo se vive y cómo nos sana. Castidad: Qué es, cómo se vive, cómo nos sana: 48 (Nueva Alianza minor) tiene 128 páginas de religión y espiritualidad adulta.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 128 páginas de Castidad: Qué es, cómo se vive, cómo nos sana: 48 (Nueva Alianza minor) se publican en tapa blanda. Su extensión permite abordar la lectura por sesiones y volver a los apartados relacionados con la práctica de la castidad. La edición física de Ediciones Sígueme facilita consultar el texto y realizar anotaciones durante su estudio.",
+      "texto": "Ediciones Sígueme edita Castidad: Qué es, cómo se vive, cómo nos sana: 48 (Nueva Alianza minor) en tapa blanda, con 128 páginas. Los formatos disponibles no incluyen Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No te hagas daño a ti mismo: 2 (Nueva Alianza minor) comparte la colección Nueva Alianza minor y un imperativo de cuidado personal. Castidad: Qué es, cómo se vive, cómo nos sana: 48 (Nueva Alianza minor) se concentra en la castidad, no en no hacerse daño.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788430122851"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f3baff222d9faf3c",
-  "origen": "copilot-web"
+  "fuente_hash": "2f203270f7711f54",
+  "origen": "meta-web"
 }

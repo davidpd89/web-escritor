@@ -4,14 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la autonomía femenina, la identidad intelectual y los conflictos entre las aspiraciones individuales y las expectativas sociales. Su atención al malestar interior de las mujeres la distancia de las novelas buscadas principalmente por la acción o la aventura.",
+      "texto": "Mary Wollstonecraft retrata en Mary a la mujer intelectual y alienada que intenta seguir su propio camino. La ficción deja ver su visión de sí como mujer joven y su sensación de estancamiento en un mundo femenino claustrofóbico. Nórdica Libros lo publica en 140 páginas.",
       "evidencias": [
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Mary propone una lectura introspectiva sobre las limitaciones sociales impuestas a las mujeres que aspiran a desarrollar una vida intelectual propia. La ficción incorpora elementos autobiográficos de Mary Wollstonecraft, especialmente su percepción de las restricciones asociadas a los modelos femeninos de su entorno.",
+      "texto": "Ficción con importante carácter autobiográfico define a Mary, de Mary Wollstonecraft. La desdicha ante los modelos femeninos ofrecidos y el intento de seguir un camino propio sostienen el retrato. William Godwin es citado en la presentación editorial por los sentimientos reales y sublimes.",
       "evidencias": [
         "titulo",
         "autores",
@@ -20,16 +24,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de 140 páginas ofrece un volumen breve que permite subrayar y anotar las reflexiones de la novela. La versión Kindle facilita su lectura en dispositivos compatibles y permite ajustar el tamaño de la letra a las preferencias del lector.",
+      "texto": "140 páginas en tapa blanda y versión Kindle ofrece Nórdica Libros para Mary. La edición en castellano de Mary Wollstonecraft tiene fecha 2026-08-31. La elección es entre el impreso en tapa blanda y el Kindle.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susana y los viejos (Compactos) se presenta como novela coral sobre familia, deseo y doble moral. Mary, en cambio, concentra el foco en la mujer intelectual y alienada de Mary Wollstonecraft.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433952011"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "97ee4e37813386ba",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

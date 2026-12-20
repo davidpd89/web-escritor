@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791370601850",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores curiosos por la física que prefieren notas y relatos de aula, porque De Copérnico a Hawking notas y relatos de la física en el aula: Dejad que la física fluya, de Jose Vicente Vera Franco, tiene 184 páginas. También puede interesar a quien enseña o estudia ciencia y busca ejemplos narrados. No encaja con quien busque un tratado exhaustivo o un manual de ejercicios.",
+      "texto": "De Copérnico a Hawking notas y relatos de la física en el aula: Dejad que la física fluya, de Jose Vicente Vera Franco, se orienta a quienes estudian o enseñan física. El título relaciona las aportaciones de Copérnico y Hawking con notas y relatos situados en el aula. Su enfoque corresponde a la formación científica y al tratamiento educativo de la física.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, en edición de Grupo Editorial Círculo Rojo. Ese formato resulta práctico para llevar un libro de 184 páginas al aula o a la lectura diaria. Su encuadernación ligera facilita consultarlo por capítulos y retomar los relatos.",
+      "texto": "Las 184 páginas de De Copérnico a Hawking notas y relatos de la física en el aula: Dejad que la física fluya se presentan en tapa blanda. Grupo Editorial Círculo Rojo publica esta edición en castellano. El volumen reúne bajo ese título las notas y los relatos sobre física en el aula de Jose Vicente Vera Franco.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Elaboración de quesos: Con ejercicios prácticos resueltos y con la ayuda de la Inteligencia Artificial, de Antonio Madrid Vicente, comparte con De Copérnico a Hawking notas y relatos de la física en el aula: Dejad que la física fluya su orientación hacia el aprendizaje de una materia especializada. La diferencia está en el método anunciado: el primero incorpora ejercicios resueltos y ayuda de la Inteligencia Artificial, mientras que el segundo utiliza notas y relatos relacionados con la física en el aula.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399213195"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "93d2f18095188cca",
-  "origen": "meta-web"
+  "fuente_hash": "ef0a1dcc9aa15b86",
+  "origen": "copilot-web"
 }

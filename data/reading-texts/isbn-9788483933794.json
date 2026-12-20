@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miguel Garrido de Vega firma 152 páginas bajo un título nocturno, La noche líquida. Quien evite lo inquietante o busque una novela larga con un solo arco no encaja con esta propuesta.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La noche líquida, de Miguel Garrido de Vega, ocupa 152 páginas en Tapa blanda de Páginas de Espuma, extensión cómoda para dosificar por noches y cerrar el libro entre piezas sin perder un arco único. No figura versión digital, de modo que la lectura queda en papel, con la ventaja de dejarlo a medias y retomarlo por la marca.",
+      "texto": "Miguel Garrido de Vega publica relatos de terror en 152 páginas, dentro de Voces / Literatura. Quien busca terror en piezas breves, y no una novela larga, tiene esa combinación en La noche líquida: 383 (Voces / Literatura).",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Páginas de Espuma sitúa La noche líquida: 383 (Voces / Literatura) el 2026-02-11, en castellano y en tapa blanda. Miguel Garrido de Vega suma 152 páginas de relatos en esa única edición impresa. No constan Kindle ni audiolibro para el número 383 de Voces / Literatura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo cielos oscuros: Relatos de folk horror aragoneses, de Mariano Aspas, comparte relatos y horror con marca aragonesa en el título. La noche líquida: 383 (Voces / Literatura) se distingue por la colección Voces / Literatura y la firma de Miguel Garrido de Vega.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409926169"
       ]
     }
   ],

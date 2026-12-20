@@ -1,27 +1,44 @@
 {
   "id": "isbn-9788498528787",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores con interés por la danza y las manifestaciones artísticas. Sus 75 páginas encajan con quienes buscan una lectura cultural breve, frente a quienes prefieren estudios extensos sobre una disciplina.",
+      "texto": "Danza es el asunto único del libro de Elena Macías y Deli Sánchez, resuelto en 75 páginas. Esa brevedad lo separa de un tratado extenso de arte y diseño y lo acerca a una aproximación corta a la disciplina. Editora Regional de Extremadura lo publica en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 75 páginas, la edición en tapa blanda resulta manejable para llevarla fuera de casa. Su extensión permite completar la lectura en pocas sesiones y conservar el ejemplar sin ocupar demasiado espacio.",
+      "texto": "Editora Regional de Extremadura edita 75 páginas en tapa blanda. No aparecen Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Banksy: I want to be what you saw in me (MISCELANEAS) se centra en Banksy, frente a la danza de Elena Macías y Deli Sánchez. Esto es lo verdadero, por su título, plantea una afirmación general y no una disciplina artística concreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788498528947",
+        "isbn-9789509509504"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a83fd23c9993c509",
-  "origen": "chatgpt-web"
+  "fuente_hash": "aac5268153bf8f3a",
+  "origen": "meta-web"
 }

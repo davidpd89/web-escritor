@@ -1,30 +1,46 @@
 {
   "id": "isbn-9789563573374",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Cartografías de la educación artística, de Alejandra Orbeta, un manual sobre educación artística desde la perspectiva de historia, arte y diseño. No encaja con quien espera una novela o un relato breve, porque consta de 288 páginas y está planteado como cartografía formativa.",
+      "texto": "Alejandra Orbeta estudia la educación artística en Cartografías de la educación artística. Ediciones Universidad Alberto Hurtado lo sitúa en un ámbito universitario, con 288 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda dentro de los formatos listados. Con sus 288 páginas, la tapa blanda resulta manejable para subrayar y llevar a clase, y mantiene el formato de Ediciones Universidad Alberto Hurtado.",
+      "texto": "Ediciones Universidad Alberto Hurtado edita Cartografías de la educación artística en tapa blanda, con 288 páginas en castellano. El ISBN 9789563573374 identifica la presentación del libro de Alejandra Orbeta, fechada el 2022-04-01.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Humanismo, Arte Y Música: Formación Y Transformación A Través De La Belleza: 5 (Ciencias de la Educación) también une arte y formación, aunque añade música y belleza. Apuntes de diseño de interiores: Principios básicos de escalas, espacios, colores y más se orienta al diseño de interiores, no a la educación artística.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387860677",
+        "isbn-9789587713718"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b8a95d145b1207e",
+  "fuente_hash": "68272dcc0ff81fd5",
   "origen": "meta-web"
 }

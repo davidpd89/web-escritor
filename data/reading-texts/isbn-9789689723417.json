@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Desarrollo personal que quieran trabajar la rumiación sobre el pasado a partir de Si el hubiera no existe entonces ¿¡por qué me c#ing@ tanto!? de Rosa Elena Betancourt Carrillo. No encaja con quien busque ficción o un texto académico de psicología.",
+      "texto": "El malestar asociado a pensar en lo que podría haber ocurrido es el punto de partida de Si el hubiera no existe entonces ¿¡por qué me c#ing@ tanto!?, de Rosa Elena Betancourt Carrillo. Su enfoque de desarrollo personal interesa a lectores adultos que buscan reflexiones sobre el arrepentimiento y las decisiones pasadas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda con 192 páginas, según la edición de Arzola Aguilar Sixto Apolonio. Ese formato resulta cómodo para leer con anotaciones y llevarlo de un lado a otro.",
+      "texto": "Si el hubiera no existe entonces ¿¡por qué me c#ing@ tanto!? se presenta en tapa blanda, con 192 páginas. Arzola Aguilar Sixto Apolonio publica esta edición en castellano de Rosa Elena Betancourt Carrillo, identificada con el ISBN 9789689723417.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Me hablo bonito: Frases de inspiración para tratarme con cariño y vivir en abundancia plena comparte con Si el hubiera no existe entonces ¿¡por qué me c#ing@ tanto!? el interés por la relación que una persona mantiene consigo misma. Martha Salamanca propone frases de inspiración centradas en el trato personal, mientras Rosa Elena Betancourt Carrillo plantea una reflexión sobre el peso de lo que pudo haber sucedido.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786076973592"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8bb97ff14871e257",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

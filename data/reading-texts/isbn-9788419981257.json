@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las memorias familiares contadas mediante el lenguaje del cómic. El periodo comprendido entre 1986 y 1994 que figura en el título delimita su marco temporal, frente a las lecturas de ficción gráfica sin componente biográfico.",
+      "texto": "El árabe del futuro. Yo, Fadi, el hermano robado 1 (1986-1994), de Riad Sattouf, combina narración gráfica y contenido biográfico. El título identifica a Fadi como figura central y delimita el periodo entre 1986 y 1994. También lo identifica como el n.º 1, una referencia para quienes buscan el comienzo de esta narración.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 144 páginas en castellano y permite recorrer las composiciones gráficas sobre papel. El formato Kindle evita transportar el ejemplar físico, aunque una pantalla pequeña puede dificultar la lectura de las viñetas y sus detalles.",
+      "texto": "El árabe del futuro. Yo, Fadi, el hermano robado 1 (1986-1994) tiene 144 páginas en tapa blanda y también figura en Kindle. Salamandra publica la edición impresa en castellano. La extensión corresponde al volumen de Riad Sattouf identificado con el periodo 1986-1994.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
         "idioma",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuatro poetas en guerra (novela gráfica), de Ian Gibson, Quique Palomo, comparte con El árabe del futuro. Yo, Fadi, el hermano robado 1 (1986-1994) la combinación de narración gráfica y referencias biográficas o históricas. La diferencia está en el foco: Ian Gibson y Quique Palomo presentan a cuatro poetas en un contexto bélico, mientras que Riad Sattouf centra su obra en Fadi y en el periodo 1986-1994.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411615310"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1c4801cdd4e13969",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles interesados en las aventuras y en sus primeras lecturas de clásicos literarios. Sus 96 páginas ofrecen una extensión contenida para quienes todavía no disfrutan de las novelas largas; encaja menos con quienes buscan una edición íntegra de la obra original.",
+      "texto": "La adaptación de Aurora Molina presenta Susaeta - La isla del tesoro (Nuevos clásicos juveniles) como una lectura breve de 96 páginas centrada en la aventura clásica. Encaja con lectores infantiles que buscan una versión acotada de la historia sin el despliegue de una edición extensa. Su brevedad la separa de quienes prefieren aproximaciones más largas al relato.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura resulta práctica para conservar esta adaptación en una biblioteca infantil y protegerla durante las relecturas. Con 96 páginas, también permite regalar un clásico en una edición de extensión reducida.",
+      "texto": "Susaeta Ediciones publica esta edición en tapa dura de 96 páginas con fecha 2026-10-08. Es la única opción recogida en el catálogo para este título, sin variante en rústica ni soporte electrónico.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - La isla misteriosa comparte el espacio insular y el sello de Susaeta Ediciones, pero esta entrega se apoya en la adaptación de Aurora Molina en lugar de la de Consuelo Delgado. Frente a Susaeta - Colmillo Blanco (Nuevos clásicos juveniles), el foco deja el protagonismo animal para situarse en la travesía de la isla.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370342647"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f664f87d6b22ef65",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

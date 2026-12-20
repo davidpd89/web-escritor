@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca teatro clásico de humor y conoce a Alfred Jarry, y con lectores de Todo Ubú: 7 (Artes escénicas) interesados en el ciclo de Ubú. No encaja con quien espera narrativa contemporánea al uso, porque la obra pertenece a las artes escénicas.",
+      "texto": "Todo Ubú reúne a Ubú bajo el nombre de Alfred Jarry y el 7 de Artes escénicas. Son 512 páginas, una extensión que marca el carácter recopilatorio anunciado por Todo. Quien busque a Ubú reunido en Artes escénicas tiene aquí ese volumen concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Con sus 512 páginas, la edición de Pepitas de calabaza se maneja bien para anotar y transportar, y resulta práctica para tener el texto completo a mano en ensayos.",
+      "texto": "Pepitas de calabaza edita en castellano Todo Ubú: 7 (Artes escénicas), de Alfred Jarry, en tapa blanda. El volumen reúne 512 páginas y se clasifica entre clásicos, humor y teatro, con publicación el 2026-08-26. Para este 7 de Artes escénicas, el formato registrado es el impreso en tapa blanda.",
       "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tres sombreros de copa (Serie roja(+14)), de Miguel Mihura, se identifica por los tres sombreros de copa. Todo Ubú: 7 (Artes escénicas), de Alfred Jarry, se identifica por reunir a Ubú en Artes escénicas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420470238"
       ]
     }
   ],

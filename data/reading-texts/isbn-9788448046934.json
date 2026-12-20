@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos que buscan un libro de cocina amplio firmado por Angelita Alfaro Vidorreta. El gran libro de Angelita Alfaro (Cocina) suma 576 páginas, una extensión propia de un recetario para consultar con calma. Quien necesite solo recetas infantiles o platos de un único ingrediente tendrá opciones más acotadas en el catálogo.",
+      "texto": "Angelita Alfaro Vidorreta firma El gran libro de Angelita Alfaro (Cocina), un volumen que lleva su nombre en el título y la materia entre paréntesis. Libros Cúpula lo publica con 576 páginas, una extensión de gran libro para quien busque cocina ligada expresamente a Angelita Alfaro.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite tener las 576 páginas abiertas en la cocina y volver a una receta sin depender de una pantalla. En Kindle resulta más ligero de mover entre la compra y la encimera, aunque la consulta visual cambia. Para regalo o uso frecuente en casa, el papel ofrece una presencia más estable.",
+      "texto": "576 páginas en tapa blanda es la presentación impresa de Libros Cúpula para El gran libro de Angelita Alfaro (Cocina). También consta en Kindle, de modo que Angelita Alfaro Vidorreta puede consultarse en el volumen impreso o en digital.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cookies sin drama, de Gisela Cruz Prim, se centra en cookies según su título. El gran libro de Angelita Alfaro (Cocina) se presenta, en cambio, como volumen general ligado a Angelita Alfaro Vidorreta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467080964"
       ]
     }
   ],

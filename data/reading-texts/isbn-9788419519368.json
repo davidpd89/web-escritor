@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que quieran conocer la obra de Ana Gregorio Cano en un volumen de 114 páginas en castellano. El título, Mecanografía desde el corazón (POESIA), anuncia un enfoque personal y el propio género poético. Quien busque una novela, un ensayo o una antología de varios autores encontrará un libro de una sola autora.",
+      "texto": "Ana Gregorio Cano une mecanografía y corazón en un poemario de 114 páginas. Quien lee poesía y se fija en la imagen que organiza el título encuentra aquí esa combinación, reforzada por POESIA entre paréntesis. Editorial La Calle lo publicó el 2025-10-17.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mecanografía desde el corazón (POESIA), de Ana Gregorio Cano, está disponible solo en tapa blanda. La edición de Editorial La Calle suma 114 páginas en castellano, un formato ligero para llevarlo, releer poemas sueltos y marcar páginas. No hay versión digital para leerlo en el móvil.",
+      "texto": "Editorial La Calle fechó el 2025-10-17 esta edición en tapa blanda de Ana Gregorio Cano. Mecanografía desde el corazón (POESIA) tiene 114 páginas en castellano. La decisión se reduce a ese poemario impreso de 114 páginas, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
+        "autores",
+        "titulo",
         "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando habla mi corazón, de Ricardo Arroyo Alberto, comparte el corazón como centro del título, sin la mecanografía de Ana Gregorio Cano. Con miedo, sin certezas, de Antonio Ruiz García, desplaza el eje hacia el miedo y la incertidumbre.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419519344",
+        "isbn-9791387999254"
       ]
     }
   ],

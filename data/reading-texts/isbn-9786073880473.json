@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tu mejor versión / The Accomplished Woman está dirigido a lectores adultos interesados en el desarrollo personal y la autoayuda, con relación también al ámbito económico. No pertenece a la ficción narrativa ni a los manuales infantiles.",
+      "texto": "Christina Tracy Stein cruza desarrollo personal y ámbito económico en una edición bilingüe de título doble. Orientada a quienes buscan marcos de trabajo sobre hábitos y metas profesionales.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tu mejor versión / The Accomplished Woman se presenta en tapa blanda, con 256 páginas en castellano. La edición de Penguin Random House Grupo Editorial permite consultar el contenido en papel y regresar a apartados concretos durante la lectura.",
+      "texto": "Penguin Random House Grupo Editorial reparte sus 256 páginas entre tapa blanda, Kindle y audiolibro, con fecha de publicación 2027-02-16. El audiolibro resulta útil para la escucha continua, mientras la tapa blanda y el Kindle permiten revisar el título bilingüe con mayor pausa.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Piensa en grande / Think Big: For an Extraordinary Life coincide en el planteamiento de metas y en el formato de título doble, pero Tu mejor versión / The Accomplished Woman acota el recorrido a una propuesta de crecimiento individual. Respecto a Control, evita el enfoque centrado exclusivamente en la gestión operativa para mantener el eje de desarrollo personal.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786073877695",
+        "isbn-9786073872492"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c6095d1969080e4c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5a020f9f5dfc4c8e",
+  "origen": "gemini-web"
 }

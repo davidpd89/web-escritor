@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en castellano de María José Navia y sigue la colección Biblioteca Breve de Seix Barral. No encaja con quien quiera cómic, guía práctica o lectura infantil, porque su encuadre editorial es narrativa contemporánea y familia y crianza.",
+      "texto": "El cielo sobre las nubes (Biblioteca Breve), de María José Navia, es narrativa contemporánea de Seix Barral. La ficha lo relaciona también con familia y crianza, dato que orienta sobre su materia. Son 312 páginas en castellano dentro de Biblioteca Breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda en Seix Barral, con 312 páginas que dan una lectura de fondo para casa. Al no estar en otros formatos en esta edición, se lee y se guarda como volumen único de la Biblioteca Breve.",
+      "texto": "312 páginas en tapa blanda forman El cielo sobre las nubes (Biblioteca Breve). Seix Barral publica en castellano esta obra de María José Navia, sin Kindle recogido. La colección Biblioteca Breve identifica esta presentación.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Madre de corazón atómico (Biblioteca Breve) comparte colección Biblioteca Breve y un título de imagen doméstica. María José Navia mira al cielo sobre las nubes; Agustín Fernández Mallo nombra a una madre de corazón atómico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788432243608"
       ]
     }
   ],

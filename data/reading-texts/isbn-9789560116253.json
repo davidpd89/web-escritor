@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dos payadores encaja con lectores adultos interesados en el cómic y la novela gráfica y en los payadores como materia. No encaja con quien busque una novela histórica sin imágenes ni con quien prefiera un ensayo sobre la payada.",
+      "texto": "Dos payadores, de Vicho Plaza, pertenece al ámbito del cómic y la novela gráfica, con una clasificación que también lo vincula a la novela histórica. El título sitúa a dos payadores como referencia central de la obra, dentro de una propuesta narrativa gráfica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 182 páginas se prestan a la lectura de la obra de Vicho Plaza con atención a la imagen. Al ser el único formato disponible, la edición de RIL Editores en castellano es la opción para esa lectura.",
+      "texto": "Las 182 páginas de Dos payadores corresponden a una edición en tapa blanda de RIL Editores. El volumen está publicado en castellano, lleva el ISBN 9789560116253 y tiene fecha editorial de enero de 2024.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "autores",
+        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jugadoras, de Facundo Gómez Romero, comparte con Dos payadores, de Vicho Plaza, la identificación de un grupo de personajes mediante su actividad, aunque cambia los payadores por jugadoras. American Paranoia ¡Arde, Hollywood, arde! (NOVELA GRAFICA), de Hervé Bourhis, ofrece una comparación por el formato gráfico, pero sitúa Hollywood como referencia central, mientras que Vicho Plaza destaca a los payadores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388454127",
+        "isbn-9788410264779"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ac60b407519176c5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

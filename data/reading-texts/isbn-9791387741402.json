@@ -4,19 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan fantasía y romance en una novela larga de 544 páginas. Quien prefiera una lectura corta o sin componente romántico tiene aquí una propuesta extensa y distinta.",
+      "texto": "Controla la tormenta. Reclama tu destino resume el conflicto que anuncia Storm Breaker, de Nisha J. Tuli. Alfaguara lo publica como fantasía juvenil en la colección Sin límites, con 544 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Alfaguara es en tapa blanda y llega a 544 páginas, así que la cubierta flexible ayuda a abrirlo y a leerlo apoyado sin forzar el lomo como en tapa dura. A cambio es un libro grueso para la mochila, y conviene proteger las esquinas si se va a llevar a diario.",
+      "texto": "Alfaguara publica Storm Breaker en tapa blanda, con 544 páginas en castellano. No consta Kindle ni audiolibro entre los formatos disponibles de esta edición Sin límites.",
       "evidencias": [
         "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Skyshade (Lightlark 3) (Sin límites) comparte colección Sin límites y se identifica como tercer volumen de Lightlark. Storm Breaker, de Nisha J. Tuli, se presenta con la tormenta y el destino en su subtítulo, sin número de serie en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419191021"
       ]
     }
   ],

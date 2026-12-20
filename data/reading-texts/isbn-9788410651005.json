@@ -1,32 +1,44 @@
 {
   "id": "isbn-9788410651005",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lorna Yabsley aborda trucos e ideas de grandes maestros contemporáneos de la fotografía en 176 páginas. Quien ya hace fotos y quiere ideas ajenas tiene materia directa; quien busque narrativa o historia de la fotografía encontrará otro enfoque.",
+      "texto": "Fotografía Creativa. Descubre los trucos e ideas de los grandes maestros contemporáneos. se centra en recursos e ideas de maestros contemporáneos, como plantea Lorna Yabsley en el título. Son 176 páginas de consulta práctica sobre fotografía.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "176 páginas en tapa blanda de Hoaki recogen los trucos e ideas de Lorna Yabsley sobre maestros contemporáneos. Ese grosor permite abrirlo junto a la cámara, dejarlo en la mesa de trabajo y volver a una idea concreta sin apartar mucho espacio. Al ser el único formato disponible, la consulta será siempre sobre el ejemplar en papel.",
+      "texto": "176 páginas en tapa blanda componen Fotografía Creativa. Descubre los trucos e ideas de los grandes maestros contemporáneos., de Lorna Yabsley, en Hoaki. La fecha de publicación es 2026-02-20. No aparece Kindle ni audiolibro entre los formatos disponibles para este libro de arte y diseño.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Maestros de la fotografía. Paul Nicklen. Cómo fotografío la naturaleza también mira a un maestro, pero limitado a la naturaleza y a Paul Nicklen. Fotografía consciente. Una práctica meditativa para capturar instantes únicos cambia el enfoque hacia lo meditativo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410651159",
+        "isbn-9788410651135"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54880af5f922e44c",
+  "fuente_hash": "194e75d2856aaa47",
   "origen": "meta-web"
 }

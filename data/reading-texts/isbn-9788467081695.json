@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores adultos de poesía que quieran acercarse a Karlos Ramos en un volumen breve. El buscador de metales (ESPASAesPOESÍA) suma 104 páginas; no encaja con quien busque una novela o un relato continuado.",
+      "texto": "El buscador de metales, de Karlos Ramos, pertenece a ESPASAesPOESÍA y se clasifica en poesía. Editorial Espasa lo publica en 104 páginas, una extensión breve para situarlo dentro de esa colección poética.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Editorial Espasa permite leer los poemas en papel y volver a páginas concretas con facilidad. En Kindle se transporta en el móvil, aunque la disposición visual de cada poema depende del tamaño de pantalla elegido.",
+      "texto": "Editorial Espasa ofrece El buscador de metales en tapa blanda y en Kindle. La edición impresa en castellano tiene 104 páginas y forma parte de ESPASAesPOESÍA, frente a la alternativa digital en Kindle.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mientras duela (ESPASAesPOESÍA), de Defreds, comparte colección poética con El buscador de metales. Karlos Ramos titula desde el buscador de metales; Defreds, desde el dolor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467081671"
       ]
     }
   ],

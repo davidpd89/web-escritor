@@ -4,45 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y busca un libro breve de 166 páginas firmado por Miguel Pertíñez Díaz. No encaja con quien espera narrativa o ensayo, porque Tomillo y laurel aparece catalogado en poesía y su edición es de Punto Rojo Editorial.",
+      "texto": "Tomillo y laurel está pensado para lectores de poesía en castellano que busquen un poemario breve de 166 páginas. Miguel Pertíñez Díaz publica este libro con Punto Rojo Libros en octubre de 2026.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "editorial"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa blanda, con 166 páginas de Tomillo y laurel para subrayar, guardar en estantería y prestar. Ese formato de Punto Rojo Editorial permite conservar el ejemplar sin depender de batería ni de aplicaciones.",
+      "texto": "Tapa blanda es la encuadernación de Tomillo y laurel, con 166 páginas y registro ISBN 9791388580024. La cubierta figura como Punto Rojo Editorial y el sello de publicación como Punto Rojo Libros.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "isbn13",
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte estante con (B)andadas, de David Rejas Plazas, porque ambos se presentan como poesía de autor contemporáneo en castellano, aunque Tomillo y laurel lleva la firma de Miguel Pertíñez Díaz. Con 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en el género poético, pero se diferencia por sus 166 páginas editadas por Punto Rojo Editorial bajo un único proyecto.",
+      "texto": "Bitácora de un instante se acerca en su condición de libro poético en español con título de tono contemplativo. A diferencia de la pieza de Miguel Ángel Guinea Cabrera, este volumen de Miguel Pertíñez Díaz reúne 166 páginas bajo el sello Punto Rojo Libros.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "isbn-9780244159801",
+        "isbn-9791387650452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9352c514c056c32f",
-  "origen": "meta-web"
+  "fuente_hash": "ef50fc98051d454d",
+  "origen": "gemini-web"
 }

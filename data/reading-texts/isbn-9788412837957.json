@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de relatos que prefieren piezas breves frente a una novela única de Juncal Baeza. No encaja con quien busca no ficción o una trama continuada, porque Lo imaginado se clasifica como relatos.",
+      "texto": "Lo imaginado, de Juncal Baeza, está clasificado en Relatos y Editorial Dieciséis lo fecha el 2025-03-04. Sus 272 páginas dan extensión de volumen narrativo, pero la clasificación no es de novela. Encaja con la búsqueda de relatos de Juncal Baeza, no con una historia única anunciada como tal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Editorial Dieciséis, publicada el 2025-03-04, sin edición en Kindle para leer en el móvil. Sus 272 páginas de relatos de Juncal Baeza permiten avanzar pieza a pieza en transporte, cerrando el libro al terminar cada texto sin perder el hilo de una novela larga. La cubierta flexible reduce el bulto frente a una tapa dura, aunque se marca más si se lleva a diario en el bolso.",
+      "texto": "Editorial Dieciséis registra una sola vía, tapa blanda de 272 páginas con ISBN 9788412837957. La fecha editorial es 2025-03-04 y no aparece Kindle para Lo imaginado. Tampoco se lista audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
+        "formatos_disponibles",
         "numero_paginas",
-        "categorias",
-        "autores"
+        "isbn13",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inventario de siembra, de Thaïs Gamaza, se compara como otro título breve de narrativa del catálogo. Lo imaginado es de Juncal Baeza y está clasificado en Relatos; Inventario de siembra lleva la firma de Thaïs Gamaza.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412837988"
       ]
     }
   ],

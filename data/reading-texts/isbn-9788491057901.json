@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca filosofía y religión y espiritualidad en 136 páginas tiene aquí a Lao-Tse en castellano. Quien espera una novela o una explicación extensa encontrará un texto breve de otro tipo.",
+      "texto": "El libro del Tao, de Lao-Tse, llega en libro de bolsillo de Penguin Clásicos, con 136 páginas en castellano. Su extensión breve lo diferencia de un tratado extenso sobre el taoísmo.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
+        "edicion",
+        "editorial",
+        "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro del Tao, de Lao-Tse, llega en tapa blanda y libro de bolsillo con 136 páginas. Ese tamaño facilita llevarlo a diario, abrirlo por fragmentos y releerlo sin un volumen grueso. La compra se decide por esa edición física en castellano.",
+      "texto": "El libro del Tao, de Lao-Tse, es un libro de bolsillo de Penguin Clásicos con 136 páginas en tapa blanda y en castellano. Publicado el 30 de abril de 2026, no se ofrece en Kindle, así que la elección se limita a esa edición impresa.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
         "edicion",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tao Te Ching: 1 (Clásicos Libres) comparte autor, Lao-Tse, pero pertenece a Clásicos Libres frente al libro de bolsillo de Penguin Clásicos. Bhagavad Gita (edición bilingüe sánscrito-español): con introducción de un profesor de la Universidad de Cambridge cambia el taoísmo por una edición bilingüe sánscrito-español.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "edicion",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467084498",
+        "isbn-9791370199005",
+        "isbn-9788491050704"
       ]
     }
   ],

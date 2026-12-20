@@ -1,26 +1,48 @@
 {
   "id": "isbn-9788427734319",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes, investigadores y profesionales vinculados con la educación y el ámbito penitenciario, además de responsables de políticas públicas en estas materias. Encaja menos con quienes buscan testimonios autobiográficos sobre la vida carcelaria o una narración de carácter judicial.",
+      "texto": "Investigadores, profesionales, estudiantes y responsables de políticas penitenciarias y educativas son los destinatarios nombrados. Diego Galán-Casado, Ana Lisbona Bañuelos y María García-Pérez Calabuig firman el planteamiento.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Derecho a la educación, educación social, educación básica y universidad en prisión ocupan capítulos del libro. Módulos de respeto, deporte, transición y reinserción completan el recorrido interdisciplinar.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta los contenidos en un volumen de 208 páginas que puede utilizarse como material de estudio y consulta profesional. El formato impreso permite anotar conceptos, señalar apartados y trabajar sobre los capítulos dedicados a diferentes ámbitos educativos.",
+      "texto": "Narcea Ediciones lo saca en tapa blanda con 208 páginas sobre educación en prisión. No hay otro formato disponible para los capítulos de universidad, deporte, módulos de respeto y reinserción.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contra el estigma: Realidades y propuestas socioeducativas: 21 (Guías para la formación) comparte a Diego Galán-Casado y el enfoque socioeducativo. La prisión como entorno educativo se concentra en convivencia, universidad, deporte y reinserción dentro del contexto penitenciario.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427733572"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd877c282704d6b2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "51038150e09ed446",
+  "origen": "meta-web"
 }

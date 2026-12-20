@@ -4,22 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos aficionados al fútbol y a la historia de un equipo, en un volumen de 416 páginas de Eneko Carrillo Caminos. Quien busque ficción o un resumen breve encontrará una obra extensa de no ficción.",
+      "texto": "Asturies como equipo es el eje de Identidad CLAS: Cuando Asturies fue un equipo (Silveria), de Eneko Carrillo Caminos. Quien sigue el fútbol asturiano y su identidad colectiva encuentra aquí ese caso concreto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Identidad CLAS: Cuando Asturies fue un equipo (Silveria) viene en tapa blanda de Hoja de Lata, pero sus 416 páginas piden espacio. Funciona mejor como libro de consulta y lectura en casa para seguir la historia del equipo con calma. Llevarlo a diario es posible en mochila, aunque los formatos disponibles no ofrecen una versión ligera para pantalla.",
+      "texto": "Hoja de Lata lo edita en tapa blanda con 416 páginas y sin otro formato. Es un volumen extenso de Silveria, pensado como libro impreso único.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, también reconstruye identidad de un club. La diferencia está en el foco: Rayo centenario frente a Asturies cuando fue un equipo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418735479"
       ]
     }
   ],

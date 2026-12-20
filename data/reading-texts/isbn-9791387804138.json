@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791387804138",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con jugadores interesados en la historia de PlayStation, tanto por nostalgia como por curiosidad acerca de la evolución del videojuego. Su enfoque retrospectivo resulta distinto del de una guía destinada a superar niveles o completar partidas.",
+      "texto": "PlayStation 1 y sus 150 mejores juegos son el centro de El legado de PlayStation. El recorrido incluye títulos como Crash Bandicoot, Resident Evil y Final Fantasy VII con análisis, testimonios, contexto histórico e imágenes.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
@@ -12,16 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de 232 páginas y gran formato favorece la consulta de las imágenes y el uso como libro de colección. La edición Kindle permite llevar la obra en dispositivos compatibles y leerla sin transportar el volumen físico.",
+      "texto": "Random Cómic publica el volumen en tapa dura y gran formato, con 232 páginas. También consta Kindle, frente a ese impreso con cientos de imágenes sobre PlayStation.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Half-life. La nueva generación del shooter | Colección Videojuegos Legendarios | Libro XXXVIII se concentra en un shooter concreto. Pack III God of War Colección Videojuegos reúne dos libros de una saga de PlayStation, mientras que El legado de PlayStation selecciona 150 juegos de la consola.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410574748"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f098e91e452848ee",
-  "origen": "chatgpt-web"
+  "fuente_hash": "127e1f0a994f1bc7",
+  "origen": "meta-web"
 }

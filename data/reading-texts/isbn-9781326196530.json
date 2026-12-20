@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va dirigido a lectores adultos de narrativa contemporánea. El subtítulo sitúa el recorrido de Buenos Aires a Madrid, un dato útil para quien busca historias entre esos dos lugares.",
+      "texto": "De Buenos Aires a Madrid anuncia el trayecto de El sendero del deber, de Francisco Javier Jiménez Martínez. Es narrativa contemporánea de 252 páginas en castellano. Lulu Press lo publicó el 2025-08-23.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Lulu Press es en tapa blanda y suma 252 páginas, una extensión media de novela contemporánea. Se lleva bien en desplazamientos y se abre sin la rigidez de un tomo duro, útil para leer en tren o en esperas. Para guardarlo en casa ocupa poco, aunque no tiene la protección extra de una cubierta rígida si se presta mucho.",
+      "texto": "252 páginas en tapa blanda reúne El sendero del deber: De Buenos Aires a Madrid en Lulu Press. La edición en castellano tiene fecha 2025-08-23. No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fuego y azufre es el afín directo por compartir autor, Francisco Javier Jiménez Martínez. La diferencia visible está en el título: uno nombra Buenos Aires y Madrid y el otro no nombra lugares.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781326840068"
       ]
     }
   ],

@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mexico en su historia 4 tomos encaja con lectores interesados en profundizar en la historia mexicana y su dimensión jurídica. Sus 1992 páginas responden a una búsqueda de amplitud temática más que a la necesidad de una introducción breve o una lectura ocasional.",
+      "texto": "Mexico en su historia 4 tomos abarca la historia de Mexico en 4 tomos. Elisa Speckman Guerra firma un conjunto de 1992 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda comprende 1992 páginas repartidas en 4 tomos. Esta distribución permite manejar cada volumen por separado durante la lectura, facilita las consultas parciales y evita tener que transportar toda la obra a la vez.",
+      "texto": "Tirant Humanidades reúne Mexico en su historia 4 tomos en tapa blanda. El total asciende a 1992 páginas.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El sistema de salud mexicano, un siglo de evolución (Monografías Maior -México-) acota su historia a un siglo del sistema de salud mexicano. Mexico en su historia 4 tomos, en cambio, plantea la historia de Mexico en 4 tomos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370594756"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "99e4c4fedf73a4af",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en relatos de identidad y tránsito personal en clave contemporánea; De niño a mujer, de Miguel R., consta de 220 páginas. No encaja con quien busca ensayo académico o una trama ajena a la experiencia personal.",
+      "texto": "De niño a mujer anuncia en su propio título el paso de niño a mujer, firmado por Miguel R. dentro de narrativa contemporánea. Quien busque una novela en castellano centrada en ese tránsito tiene 220 páginas. No lleva marca de serie ni número de entrega.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 220 páginas, resulta manejable para una lectura de fin de semana y para anotar. En Kindle queda disponible en el móvil y permite ajustar el tamaño de letra sin aumentar volumen.",
+      "texto": "220 páginas en tapa blanda forman el impreso en castellano de Editorial La Calle para De niño a mujer. También puede leerse en Kindle, sin audiolibro entre los formatos disponibles. La fecha editorial de la edición de Miguel R. es 2026-10-08.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "idioma",
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando una mujer se levanta/ When a Woman Rises, de Christine Eber, presenta a una mujer que se levanta y lo dice también en inglés en el título. De niño a mujer, de Miguel R., presenta un recorrido previo: llegar a ser mujer desde la niñez. Una imagen es de levantarse y la otra de transformarse a lo largo del tiempo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781947627864"
       ]
     }
   ],

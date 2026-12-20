@@ -4,7 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en español la autobiografía de Dante Medina titulada Esta gringa que ves: nació en México y no habla inglés. ... en femenino, contada al femenino y en edición bilingüe. No encaja con quien espera una novela histórica o un manual de familia y crianza al uso, aunque la editorial la sitúe también ahí.",
+      "texto": "Quienes buscan relatos autobiográficos centrados en la lengua y el origen encuentran aquí un testimonio de Dante Medina. Su título alude a una vida entre México y el inglés, con una edición bilingüe publicada por Ronca Editore.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La identidad bilingüe y la memoria familiar articulan esta obra de Dante Medina. En el texto editorial aparece vinculada también a familia y crianza, narrativa contemporánea y novela histórica.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,28 +23,32 @@
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Trata la identidad de una gringa nacida en México que no habla inglés, desde una mirada autobiográfica femenina. El volumen de Dante Medina, de 166 páginas, se encuadra en Biografías y memorias y presenta esa experiencia en formato bilingüe.",
+      "modulo": "que_formato_elegir",
+      "texto": "Ronca Editore edita este volumen en tapa blanda con 166 páginas en castellano. La fecha de publicación registrada es 2026-09-18 y no figura alternativa digital ni en audio en esta ficha.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formato_edicion",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda entre los formatos disponibles, con 166 páginas en edición de Ronca Editore. Ese cartón blando se lleva en bolsa, permite subrayar y funciona para lectura seguida, sin versión en Kindle ni audiolibro.",
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El lugar (Andanzas), este título comparte el registro autobiográfico y el peso de la memoria íntima. Se diferencia de El niño del establo de Auschwitz por centrarse en el cruce lingüístico entre México y el inglés en lugar de la experiencia concentracionaria.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788490668016",
+        "isbn-9788467083491"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9cbad094d1584ae6",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

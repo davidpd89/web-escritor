@@ -4,15 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la literatura de viajes, las experiencias personales y la difusión religiosa. Su contenido se aleja de las guías turísticas destinadas a organizar desplazamientos, pues el propósito del protagonista es extender el conocimiento de las Sagradas Escrituras.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "George Borrow aborda la difusión de las Sagradas Escrituras en España desde la experiencia del viajero. Los desplazamientos, las aventuras y los episodios de encarcelamiento vinculan el relato personal con la actividad religiosa.",
+      "texto": "Quienes se interesan por la crónica decimonónica y el relato de viaje con componente autobiográfico tienen en La Biblia en España: o viajes, aventuras y prisiones de un inglés en su intento de propagar por la península las Sagradas Escrituras: 12 (Los Viajeros) una obra de George Borrow. Combina memoria personal e itinerario peninsular para lectores atraídos por el testimonio histórico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -20,18 +12,41 @@
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "El relato sigue los desplazamientos, lances y detenciones de un viajero inglés empeñado en difundir las Sagradas Escrituras por la península. Editorial Renacimiento lo incorpora como el número 12 de Los Viajeros, con fecha del 16 de marzo de 2026.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial Renacimiento contiene 624 páginas en castellano. Por su extensión, permite plantear una lectura repartida en varias sesiones y conservar el volumen físico para consultar episodios concretos.",
+      "texto": "Tapa blanda de 624 páginas en castellano es la única opción de este ejemplar de Editorial Renacimiento, publicado el 16 de marzo de 2026 dentro de Los Viajeros. No hay alternativa en tapa dura, Kindle ni audiolibro en el catálogo para La Biblia en España: o viajes, aventuras y prisiones de un inglés en su intento de propagar por la península las Sagradas Escrituras: 12 (Los Viajeros). Su extensión extensa convierte la encuadernación rústica en la referencia directa para decidir la compra.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La Biblia En España; Volume 1, de George Borrow, Manuel Azaña, esta entrega corresponde al número 12 de Los Viajeros en lugar de un primer volumen. Respecto a Cartas desde Estambul: 3 (Meridianos), de Lady Mary Wortley Montagu, contrasta el relato de viajes, aventuras y prisiones peninsulares con la forma epistolar.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021292759",
+        "isbn-9791399142549"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4292cf227e528a90",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

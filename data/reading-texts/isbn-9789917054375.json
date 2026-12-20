@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan terror en las 244 páginas de La Oveja Negra, de Ricardo Salvador, en castellano y en una extensión que permite una lectura seguida sin llegar a una novela muy larga. Quien evite el terror, busque lectura infantil o prefiera otro género encontrará aquí un planteamiento distinto. También encaja con quien quiere probar a Ricardo Salvador en un solo volumen antes de buscar otros títulos suyos.",
+      "texto": "Ricardo Salvador titula La Oveja Negra una obra de 244 páginas publicada por Lng LLC. Quien busque una lectura breve en extensión, dentro del terror catalogado para este título, tiene aquí ese marco concreto de autor y paginación.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La Oveja Negra se maneja bien con sus 244 páginas para leer en casa, en el sofá o fuera, y queda como ejemplar físico para prestar. En Kindle se lleva en el móvil, ocupa menos en viajes y permite continuar sin transportar el libro de Ricardo Salvador. Si se lee sobre todo de noche en casa, el papel evita depender de la pantalla.",
+      "texto": "244 páginas separan el impreso en tapa blanda de La Oveja Negra, de Ricardo Salvador, de su versión Kindle en Lng LLC. Ambas constan en castellano con fecha 2025-07-01 e ISBN 9789917054375 para la edición en tapa blanda, sin audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Luz negra, de Pedro Berruezo, comparte con La Oveja Negra el juego cromático del título y un solo autor al frente. Se diferencian en la imagen central que anuncia cada nombre: una oveja frente a una luz, con Ricardo Salvador firmando la primera.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445019917"
       ]
     }
   ],

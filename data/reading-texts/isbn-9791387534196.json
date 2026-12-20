@@ -1,33 +1,38 @@
 {
   "id": "isbn-9791387534196",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en psicología y en cómo nos engañamos a nosotros mismos, como anuncia el subtítulo de Ramón Nogueras Pérez. Es una lectura de no ficción para quien quiere revisar creencias propias, no una novela ni un libro centrado en pareja. Quien busque ficción, autoayuda práctica inmediata o un tema ajeno al autoengaño encontrará otro enfoque.",
+      "texto": "Cómo nos engañamos a nosotros mismos es la pregunta central de Ramón Nogueras Pérez en Por qué creemos en mierdas, de 296 páginas. Kailas Editorial lo incluye en ciencia, ensayo y psicología, así que encaja con quien busque ese enfoque y no el tema de pareja de Cuando zarpa el amor.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, en la edición de Kailas Editorial de 296 páginas. El papel conviene para subrayar ideas y volver a pasajes concretos de un libro de psicología. No hay Kindle ni audiolibro entre los formatos disponibles, por lo que quien prefiera buscar texto en pantalla o escucharlo tendrá que conformarse con la edición impresa.",
+      "texto": "296 páginas en tapa blanda de Kailas Editorial forman la única opción citada, con fecha 2025-10-23. No constan Kindle ni audiolibro para Por qué creemos en mierdas: Cómo nos engañamos a nosotros mismos. Es el volumen impreso en castellano de Ramón Nogueras Pérez.",
       "evidencias": [
-        "editorial",
-        "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando zarpa el amor (vamos y hundimos el barco): Cómo nos enamoramos y por qué nos desenamoramos, también de Ramón Nogueras Pérez, se centra en enamorarse y desenamorarse. Por qué creemos en mierdas: Cómo nos engañamos a nosotros mismos pone el foco en el autoengaño.",
+      "texto": "Cuando zarpa el amor (vamos y hundimos el barco): Cómo nos enamoramos y por qué nos desenamoramos, también de Ramón Nogueras Pérez, se centra en parejas. Este otro título se centra en cómo nos engañamos a nosotros mismos.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387534370"
@@ -36,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "20b22e41b3b0deba",
+  "fuente_hash": "0eb2dd4116d7f7d1",
   "origen": "meta-web"
 }

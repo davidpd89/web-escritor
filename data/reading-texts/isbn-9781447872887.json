@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción que aceptan novelas largas, de 580 páginas, de Nigel Stubley. No encaja con quien busque una lectura breve o realista sin componente especulativo.",
+      "texto": "580 páginas dan a Semillero de Tierra, de Nigel Stubley, el peso de una lectura larga de ciencia ficción. La editorial también lo sitúa entre ensayo y relatos, una mezcla que conviene tener presente antes de empezar.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Lulu Press en tapa blanda es la única vía para leer las 580 páginas de Semillero de Tierra, un volumen de ciencia ficción que conviene leer apoyado y por tramos para no forzar el lomo. La cubierta flexible aligera algo el conjunto frente a una tapa dura, pero sigue siendo un libro grueso para llevar a diario en la mochila. Sin edición digital, no se puede trasladar esa extensión al móvil ni ajustar la letra en pantalla.",
+      "texto": "580 páginas hacen de Semillero de Tierra un volumen grueso dentro de su única presentación en tapa blanda. Lulu Press lo publicó en castellano el 24 de enero de 2023, con el ISBN 9781447872887 y la firma de Nigel Stubley. Al no constar Kindle, la lectura de esas 580 páginas queda ligada a esa edición impresa.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
         "titulo",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de Ciencia Ficción: 2, de Howard Phillips Lovecraft, anuncia cuentos en su propio título. Semillero de Tierra se presenta en cambio como un volumen de 580 páginas de Nigel Stubley, con la Tierra como imagen central.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412917857"
       ]
     }
   ],

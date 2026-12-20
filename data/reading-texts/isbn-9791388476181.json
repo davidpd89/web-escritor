@@ -1,34 +1,35 @@
 {
   "id": "isbn-9791388476181",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para quien sigue la obra musical de Eme Moragues y busca la entrega del jazz; el título lo identifica como Vol. XLI + el jazz - VIII. No va para quien busca un tratado extenso de jazz, pues son 71 páginas dentro de arte y diseño.",
+      "texto": "Octava parte del jazz, el Vol. XLI sigue la subserie de Eme Moragues dentro de Arte y diseño. El VIII final permite ubicarlo tras las siete partes anteriores, en la edición de El Séptimo Cielo del 2026-10-01. Quien lo busque debe combinar XLI con el jazz - VIII.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo en Tapa blanda, con 71 páginas en castellano editada por El Séptimo Cielo. La tapa blanda lo hace ligero para tenerlo a mano junto a los demás volúmenes de jazz de la serie.",
+      "texto": "71 páginas compone la tapa blanda publicada por El Séptimo Cielo. Para el jazz - VIII solo consta esa edición.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Obra musical eme moragues: Vol VIII + Franz Schubert, de Eme Moragues, comparte autor y pertenencia a arte y diseño, pero este XLI se centra en el jazz y no en Schubert. Con Obra musical eme moragues: Vol. I + ludwig van Beethoven, de Eme Moragues, coincide en ser volumen breve en tapa blanda de la misma serie y difiere en el estilo musical abordado.",
+      "texto": "Al compararlo con Obra musical eme moragues: Vol. III + Johann Sebastian Bach, se repite la serie de Eme Moragues. Cambia el criterio del título: Johann Sebastian Bach en uno y el jazz - VIII en el otro.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388200526",
@@ -41,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f74ca556e928f84",
+  "fuente_hash": "3fe628208224bd9f",
   "origen": "meta-web"
 }

@@ -1,28 +1,41 @@
 {
   "id": "isbn-9788433040046",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para quien acompaña a otros en contextos exigentes y quiere cuidarse. Es Guia de cuidado de profesionales que trabajan en contextos: 85 (Serendipity Maior), de Cecilia Gelpí Arroyo, ubicado en Psicología y Manuales y formación. No encaja con quien busca teoría general sin aplicación profesional.",
+      "texto": "Cecilia Gelpí Arroyo escribe para profesionales que trabajan en contextos, según el propio título Guia de cuidado de profesionales que trabajan en contextos: 85 (Serendipity Maior). El cuidado de esos profesionales es el asunto central, no el tratamiento de pacientes.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción recogida es Tapa blanda. Con 184 páginas cabe en la mochila de trabajo y permite anotar protocolos al margen. La edición es Tapa blanda · Desclée de Brouwer.",
+      "texto": "Serendipity Maior acoge el número 85 en una edición de Desclée de Brouwer en tapa blanda. Son 184 páginas y no consta otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual práctico de escritura expresiva para profesionales: 293 (Biblioteca de Psicología), de Lucía Etxebarria de Asteinza, también se dirige a profesionales, pero su asunto es la escritura expresiva. Principios y estrategias DBT para el tratamiento multidisciplinar de los trastornos de la alimentación.: 300 (Biblioteca de Psicología) comparte Biblioteca de Psicología y se centra en trastornos de la alimentación, frente al cuidado de profesionales de Cecilia Gelpí Arroyo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433039644",
+        "isbn-9788433039958"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7eababfc8a68c720",
+  "fuente_hash": "780e02e237e87a5a",
   "origen": "meta-web"
 }

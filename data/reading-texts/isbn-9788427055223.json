@@ -4,19 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan un libro de crecimiento personal escrito desde la experiencia de Raquel Bollo. No encaja con quien busque una novela, porque la editorial lo incluye en autoayuda y biografías y memorias.",
+      "texto": "Raquel Bollo firma La vida después del ruido, dentro de MR Crecimiento personal. El título plantea una etapa posterior al ruido, en un libro de 208 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 208 páginas resultan manejables para leerlo en casa o llevarlo en el bolso. En Kindle se lleva entero en el móvil y permite retomar la lectura en cualquier momento.",
+      "texto": "208 páginas reúne la edición en tapa blanda de Ediciones Martínez Roca. La vida después del ruido (MR Crecimiento personal) también se ofrece en Kindle.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lista para la vida (Lo más visto), de Alba Carrillo, comparte el terreno del crecimiento personal con otro planteamiento en el título. El límite te lo pones tú (Crecimiento personal), de Alex Roca Campillo, pone el acento en el límite personal, no en la vida después del ruido.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419650269",
+        "isbn-9788425356841"
       ]
     }
   ],

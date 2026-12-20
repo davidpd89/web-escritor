@@ -1,28 +1,39 @@
 {
   "id": "isbn-9781506538402",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con médicos, educadores y especialistas que necesitan un manual específico sobre diabetes. No encaja con quien busca divulgación general, porque Realidad de la Diabetes: La solución está en tus manos Para médicos, educadores y especialistas en el área está planteado para profesionales del área.",
+      "texto": "Dr. Mario Eduardo Martinez Sánchez se dirige en el subtítulo a médicos, educadores y especialistas en el área de la diabetes. Realidad de la Diabetes: La solución está en tus manos Para médicos, educadores y especialistas en el área declara ese público profesional.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 210 páginas sirven para consulta, anotación y préstamo entre profesionales. En Kindle, el mismo texto de Realidad de la Diabetes: La solución está en tus manos Para médicos, educadores y especialistas en el área se lleva en el móvil y se puede consultar en la propia consulta.",
+      "texto": "Palibrio publica Realidad de la Diabetes: La solución está en tus manos Para médicos, educadores y especialistas en el área en tapa blanda y también en Kindle. La versión impresa suma 210 páginas, mientras que la digital prescinde de esa encuadernación.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Planeación para el Desarrollo Municipal: (Manual), de Dr. Rafael Martínez Vela, también se presenta como manual, pero de desarrollo municipal. Realidad de la Diabetes: La solución está en tus manos Para médicos, educadores y especialistas en el área se acota a la diabetes y a sus especialistas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781506538631"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a443852d1515d899",
+  "fuente_hash": "6c1cac9ec4be8e18",
   "origen": "meta-web"
 }

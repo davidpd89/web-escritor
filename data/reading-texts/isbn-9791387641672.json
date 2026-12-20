@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jessica Francis Keane firma Fonseca, novela histórica de 246 páginas. Quien busque ficción situada en el pasado tiene una extensión media; quien prefiera ambientación actual encontrará otro tipo de novela.",
+      "texto": "Jessica Francis Keane titula su novela Fonseca, con un solo nombre propio al frente y sin subtítulo que explique el tema. Sus 246 páginas la presentan como narrativa contemporánea de extensión media publicada por Impedimenta.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fonseca, de Jessica Francis Keane, tiene 246 páginas y está disponible en tapa blanda y Kindle. Kindle conviene para leer esta novela histórica en desplazamientos o de noche sin cargar el ejemplar. La tapa blanda encaja mejor si se piensa prestar, regalar o guardar el libro junto a otras novelas históricas.",
+      "texto": "Impedimenta publica Fonseca, de Jessica Francis Keane, con 246 páginas en tapa blanda. Kindle figura también entre los formatos disponibles, así que se puede elegir entre impreso y pantalla.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Física de la tristeza, de Gueorgui Gospodínov, comparte un título breve y conceptual. Fonseca, de Jessica Francis Keane, se apoya en un nombre propio, mientras que Física de la tristeza se apoya en una emoción nombrada directamente.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387641634"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "452367f1e3d87930",
+  "fuente_hash": "5f7be4c630b5edaf",
   "origen": "meta-web"
 }

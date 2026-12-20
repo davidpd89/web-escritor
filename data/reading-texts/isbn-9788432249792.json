@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Leonera (Novela), de Fernando León de Aranoa, se presenta con 192 páginas y en relatos, pese a la palabra novela del título. Encaja con quien lee por piezas cortas y quiere cerrar una historia en un rato; quien busque una única trama larga y continuada encontrará una estructura fragmentada.",
+      "texto": "Fernando León de Aranoa firma Leonera (Novela), publicado por Booket para lectores adultos. Sus 192 páginas y la palabra Leonera como título único definen una lectura breve frente a novelas más extensas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Leonera (Novela), de Fernando León de Aranoa, reúne 192 páginas de relatos en tapa blanda, como libro de bolsillo, y en Kindle. El papel cabe para leer una pieza en un trayecto corto y marcar páginas; Kindle traslada esa misma lectura por relatos al móvil, sin llevar el ejemplar encima.",
+      "texto": "Fernando León de Aranoa aparece en Booket como libro de bolsillo con Leonera (Novela), ISBN 9788432249792. El ejemplar en castellano reúne 192 páginas en tapa blanda y fecha 2026-05-13. La alternativa consignada es Kindle, sin audiolibro.",
+      "evidencias": [
+        "autores",
+        "editorial",
+        "edicion",
+        "titulo",
+        "isbn13",
+        "idioma",
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El brazo marchito y otros relatos, de Thomas Hardy, anuncia varios relatos en el título, mientras Leonera (Novela) se presenta como novela. Relatos de mar y tierra (Contemporánea | Narrativa), de Álvaro Mutis, sitúa sus piezas entre mar y tierra, un marco ausente del título de Fernando León de Aranoa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "formatos_disponibles",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491053866",
+        "isbn-9788483465318"
       ]
     }
   ],

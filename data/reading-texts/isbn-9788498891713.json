@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que busquen una novela de M. John Harrison de 320 páginas, sin la extensión de una saga larga. También encaja con quien quiera un volumen único en tapa dura para leer y conservar. No encaja con quien prefiera romance, narrativa realista o una lectura infantil.",
+      "texto": "M. John Harrison firma Luz: 130, una obra de ciencia ficción de 320 páginas publicada por Alamut. El n.º 130 del título identifica esta entrega dentro de su numeración. Está en castellano y su fecha de publicación indicada es 2026-09-17.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Alamut publica Luz: 130 en tapa dura. Sus 320 páginas no figuran en tapa blanda, Kindle ni audiolibro.",
+      "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, formato que protege sus 320 páginas si se va a conservar, releer o regalar. La cubierta rígida da más presencia en la estantería que una flexible. A cambio, resulta menos ligera para llevar a diario que un tomo blando o una pantalla.",
+      "modulo": "lecturas_afines",
+      "texto": "Accelerando: 122, de Charles Stross, lleva el n.º 122 en el título. Luz: 130, de M. John Harrison, lleva el n.º 130, suma 320 páginas y cambia de autor frente a Accelerando: 122. Ambas entregas se identifican por esa numeración visible junto al título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788498891621"
       ]
     }
   ],

@@ -4,23 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la combinación de ficción histórica y misterio que buscan una novela de extensión moderada. Sus 206 páginas se ajustan menos a quienes prefieren sagas históricas de gran extensión o estudios documentales sobre acontecimientos reales.",
+      "texto": "Argel da nombre a La dama roja de Argel, la novela de Fran Cortina publicada por Editorial Letra Minúscula. Sus 206 páginas sitúan la lectura en una extensión breve dentro de la narrativa histórica y de misterio.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 206 páginas, una extensión que facilita repartir la lectura en varias sesiones sin manejar un volumen demasiado grueso. El formato físico permite conservar el ejemplar, prestarlo o regalarlo después de terminar la novela.",
+      "texto": "9788410909113 es el ISBN de la versión blanda en castellano de La dama roja de Argel. Editorial Letra Minúscula la fecha el 2026-11-24 y le asigna 206 páginas. Kindle, audiolibro y tapa dura quedan fuera de los formatos registrados para Fran Cortina.",
       "evidencias": [
+        "isbn13",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cielo rojo sobre Glasgow (Serie Joseph Gunner 1) (Andanzas) también une un color y una ciudad en el título, aunque Alan Parks lo identifica como inicio de la Serie Joseph Gunner. La dama roja de Argel, de Fran Cortina, no lleva numeración de serie en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788411077958"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2603541a3afa3add",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

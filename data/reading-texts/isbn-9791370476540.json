@@ -1,39 +1,45 @@
 {
   "id": "isbn-9791370476540",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el ámbito jurídico, económico y profesional de los medios digitales. No resulta adecuado para quienes buscan ficción o divulgación ligera de entretenimiento, dado su enfoque técnico y su extensión de 370 páginas.",
+      "texto": "Lorea Narvaiza Cantin examina los retos de los medios de comunicación periodísticos. El marco es el mundo digital, señalado en el propio título. Editorial Dykinson publica el análisis en 370 páginas en castellano.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, una opción práctica para consultar en escritorio o llevar a clase. Sus 370 páginas en castellano permiten anotar referencias sin depender de batería.",
-      "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "titulo",
+        "editorial",
         "numero_paginas",
         "idioma"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "370 páginas en tapa blanda forman la referencia de Editorial Dykinson, S.l. No figura Kindle para Retos de los medios de comunicación periodísticos en el mundo digital. El ISBN registrado es 9791370476540, fechado el 2026-11-23.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "titulo",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se sitúa cerca de Curso de Derecho Bancario y de los Mercados de Valores (Manuales), de Francisco Uria Fernandez, por su orientación formativa y jurídica. A diferencia de ese manual centrado en mercados financieros, Retos de los medios de comunicación periodísticos en el mundo digital aborda el entorno de la prensa.",
+      "texto": "Curso de Derecho Bancario y de los Mercados de Valores (Manuales), de Francisco Uria Fernandez, se presenta como curso y manual de derecho bancario frente a los medios periodísticos digitales. Curso de seguridad social: Para curiosos y opositores, de Rosana Nuro, también es curso, pero de seguridad social.",
       "evidencias": [
         "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410857230"
+        "isbn-9788410857230",
+        "isbn-9788411239424"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c27a14698ebf1625",
-  "origen": "gemini-web"
+  "fuente_hash": "b206c31371f9c973",
+  "origen": "meta-web"
 }

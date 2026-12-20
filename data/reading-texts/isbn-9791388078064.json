@@ -1,27 +1,39 @@
 {
   "id": "isbn-9791388078064",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja el beneficio de justicia gratuita y las costas del procedimiento, tema que anuncia el título de Jaime Font de Mora Rullán y Patricio Arribas Atienza. Sus 300 páginas lo sitúan como obra jurídica especializada, no como lectura general sobre tribunales.",
+      "texto": "Justicia gratuita y costas del procedimiento son los dos asuntos de Beneficio de justicia gratuita y costas del procedimiento. Firman Jaime Font de Mora Rullán y Patricio Arribas Atienza.",
       "evidencias": [
         "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La LEY ofrece tapa blanda y Kindle para este título. El impreso de Jaime Font de Mora Rullán y Patricio Arribas Atienza suma 300 páginas.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
         "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 300 páginas se consultan y se anotan sobre la mesa con comodidad para volver a un apartado concreto. En Kindle, el mismo texto se lleva en el móvil o el lector electrónico cuando la consulta surge fuera del despacho.",
+      "modulo": "lecturas_afines",
+      "texto": "Estudio práctico del procedimiento de la Ley del Jurado (Monografía) comparte materia procedimental con Beneficio de justicia gratuita y costas del procedimiento. Ley del Jurado frente a justicia gratuita y costas marca la diferencia.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410857087"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6b9aa382a385286",
+  "fuente_hash": "77bed2896044d60a",
   "origen": "meta-web"
 }

@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Caos adolescente (CUENTOS PARA ALARGAR-LA-VIDA) se dirige a lectores jóvenes interesados en la adolescencia desde una perspectiva humorística y psicológica. Su planteamiento se aleja de las preferencias de quienes buscan exclusivamente aventuras juveniles o ficción fantástica.",
+      "texto": "Caos adolescente (CUENTOS PARA ALARGAR-LA-VIDA), de María José Narváez López, se dirige a lectores interesados en relatos juveniles con tono de humor. Las etiquetas de Narrativa juvenil y Humor conviven con una publicación de Babidi-bu Libros fechada el 2026-11-16. Quien busque una novela extensa o un tratado académico encontrará aquí una propuesta breve centrada en cuentos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "edicion",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 82 páginas en tapa blanda, la edición en castellano permite alternar la lectura con otras actividades cotidianas. El soporte físico facilita señalar fragmentos relacionados con la adolescencia y recuperarlos posteriormente para comentarlos en familia.",
+      "texto": "Tapa blanda es la única opción registrada para Caos adolescente (CUENTOS PARA ALARGAR-LA-VIDA), con 82 páginas en castellano. La ficha de Babidi-bu Libros no incorpora edición Kindle ni audiolibro entre sus formatos disponibles. Todo el recorrido de lectura queda fijado en esas 82 páginas impresas.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "numero_paginas",
         "idioma",
-        "titulo"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de La Corona de Hielo (Mundodisco 35) (Best Seller | Ficción), de Terry Pratchett, que se apoya en una entrega numerada de Mundodisco, Caos adolescente (CUENTOS PARA ALARGAR-LA-VIDA) reúne piezas cortas en torno a la adolescencia. Con Los mitos eternos: Incluye: Hades, el dios menos malo; Hércules, el héroe que no quiso serlo; Sísifo, el hombre que engañó a la muerte; Breve bestiario de la mitología griega (Novela), de Pol Gise, comparte el peso de la ficción, aunque cambia la mitología griega por el humor juvenil.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788490622759",
+        "isbn-9791387869625"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "daab9a86c16c105f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6d218e58c05f5c8b",
+  "origen": "gemini-web"
 }

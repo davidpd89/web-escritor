@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788491656517",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "encaja con lectores adultos interesados en la liturgia como signo e instrumento de salvacion, en el planteamiento de Angel Cordovilla y Damian G Astigueta. sus 160 páginas lo hacen apto para estudio personal o para preparar una sesión con otras personas. no encaja con quien busca ficción, una lectura devocional sin teología o un texto infantil.",
+      "texto": "Angel Cordovilla y Damian G Astigueta escriben La liturgia Signo e instrumento de salvacion (Cuadernos phase). Su eje, según el título, es la liturgia como signo e instrumento de salvacion.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "solo consta en tapa blanda, en la edición de CPL Editorial Centre Pastoral Liturgica, con 160 páginas. ese tamaño facilita llevarlo a una sesión de estudio, subrayarlo y consultarlo fuera de casa. no consta una opción digital entre los formatos disponibles, así que quien lea en pantalla tendrá que usar el papel.",
+      "texto": "CPL Editorial Centre Pastoral Liturgica lo publica en tapa blanda y en castellano, dentro de Cuadernos phase. La liturgia Signo e instrumento de salvacion (Cuadernos phase) tiene 160 páginas, sin Kindle ni audiolibro citados. Su fecha es 2024-11-01 y su ISBN, 9788491656517.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vivir como Iglesia: vivir la liturgia: 116 (Celebrar), de Rodolf Puigdollers i Noblom, también pone la liturgia en el título. La liturgia Signo e instrumento de salvacion (Cuadernos phase) se diferencia por formularla como signo e instrumento de salvacion.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788491657774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd6533294c10c724",
+  "fuente_hash": "d9ae6781a757adcc",
   "origen": "meta-web"
 }

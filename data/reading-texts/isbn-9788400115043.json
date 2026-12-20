@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Plotino es el autor de Una antología de textos (Clásicos del Pensamiento), con 441 páginas. Interesa a quien estudia filosofía antigua en textos seleccionados; quien busque una introducción divulgativa breve encontrará una antología extensa.",
+      "texto": "Plotino es el autor de Una antología de textos (Clásicos del Pensamiento), dentro de Clásicos del Pensamiento. La forma de antología permite acercarse a sus textos reunidos en un solo volumen de 441 páginas.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "441 páginas en tapa dura aguantan mejor la consulta repetida de Una antología de textos (Clásicos del Pensamiento). Consejo Superior de Investigaciones Científicas lo ofrece en ese formato, sin opción blanda ni digital en esta ficha.",
+      "texto": "441 páginas en tapa dura forman Una antología de textos (Clásicos del Pensamiento), de Plotino. Consejo Superior de Investigaciones Científicas lo publicó en castellano el 27 de diciembre de 2025. No consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tres escritos esotéricos (Clásicos - Clásicos del Pensamiento) comparte el marco de Clásicos del Pensamiento con Una antología de textos (Clásicos del Pensamiento). Cambia la forma: tres escritos esotéricos frente a una antología de textos de Plotino.",
+      "evidencias": [
         "titulo",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430949892"
       ]
     }
   ],

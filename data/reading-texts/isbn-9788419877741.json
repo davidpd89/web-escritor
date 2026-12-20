@@ -4,31 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Biografías y memorias e Historia interesados en el siglo XX y en el antifranquismo. Ernestina González, un pulso antifranquista: 58 (España en Armas), de Ana María Díaz Marcos, con 352 páginas, no encaja con quien busque ficción o manual breve.",
+      "texto": "Lectores de biografías del siglo XX encuentran a Ernestina González en el libro de Ana María Díaz Marcos. Ediciones Espuela de Plata lo incluye en España en Armas. Sus 352 páginas en castellano anuncian una trayectoria contada con detalle.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la trayectoria de Ernestina González en el contexto del pulso antifranquista. El enfoque es biográfico y histórico, dentro de la colección España en Armas, publicado por Ediciones Espuela de Plata.",
+      "texto": "Un pulso antifranquista resume la posición de Ernestina González que recorre el volumen. Es el n.º 58 de España en Armas, según el título. Ana María Díaz Marcos firma esta biografía clasificada también en historia.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 352 páginas. Ese formato de Ediciones Espuela de Plata permite una lectura continuada y resulta manejable para consulta, sin la fragmentación de una lectura en pantalla.",
+      "texto": "352 páginas en tapa blanda forman la edición de Ediciones Espuela de Plata de Ernestina González, un pulso antifranquista: 58 (España en Armas). No consta otro formato.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo la sombra del Vesubio: Vida de Plinio: 120 (Biblioteca de Ensayo / Serie mayor), de Daisy Dunn, también sigue una vida, la de Plinio, frente a Ernestina González. Dante: 427, de Alessandro Barbero, se centra en Dante.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418708459",
+        "isbn-9788418370489"
       ]
     }
   ],

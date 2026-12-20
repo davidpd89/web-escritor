@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que siguen a Jacobo Grinberg-Zylberbaum y quieren su planteamiento sobre la teoría sintérgica en 128 páginas. No es una introducción a la filosofía general, sino un texto centrado en la propuesta del autor.",
+      "texto": "Jacobo Grinberg-Zylberbaum centra La teoría sintérgica / The Synergistic Theory en la teoría que da título al volumen. Sus 128 páginas lo sitúan como una exposición breve dentro de ciencia, psicología y ensayo, según la clasificación editorial citada.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La teoría sintérgica (Edición Tapa Dura ) / The Synergistic Theory de Jacobo Grinberg-Zylberbaum figura solo en Tapa dura, con 128 páginas, en edición de Penguin Random House Grupo Editorial. La encuadernación rígida sostiene mejor una lectura de consulta de 128 páginas que se abre y cierra con frecuencia.",
+      "texto": "Penguin Random House Grupo Editorial publica estos 128 folios únicamente en tapa dura. No figura Kindle ni audiolibro entre los formatos disponibles para esta edición en castellano.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Misticismo indígena / Indigenous Mysticism comparte autor, Jacobo Grinberg-Zylberbaum, pero su título apunta al misticismo indígena frente a la teoría sintérgica de este volumen. El doble / The Double también es de Jacobo Grinberg-Zylberbaum y se distingue por centrar el título en el doble.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073874298",
+        "isbn-9786073877428"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd9f6368d2d0a7fc",
+  "fuente_hash": "6bb43fef555dd0e9",
   "origen": "meta-web"
 }

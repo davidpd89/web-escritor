@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Donde duermen los inviernos encaja con lectores adultos de poesía que quieren conocer a Soledad González Vaquero en un volumen de 168 páginas, publicado por Suseya Ediciones el 2024-12-09. No encaja con quien busca una novela, un relato continuado o una antología de varios autores.",
+      "texto": "Donde duermen los inviernos, de Soledad González Vaquero, se publicó el 2024-12-09 en Suseya Ediciones con 168 páginas. Quien busque una lectura en castellano construida alrededor de la imagen de los inviernos que duermen encuentra ese eje ya en el título, desarrollado a lo largo de un volumen extenso.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
+        "fecha_publicacion",
         "editorial",
-        "fecha_publicacion"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única edición es la de Suseya Ediciones en tapa blanda, con 168 páginas. Es la opción para leer poesía en papel, llevarla en el bolso y volver a poemas sueltos sin cargar un volumen rígido.",
+      "texto": "Suseya Ediciones fechó el 2024-12-09 las 168 páginas en tapa blanda de Donde duermen los inviernos. Soledad González Vaquero se lee en esa edición impresa en castellano, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "editorial",
-        "formatos_disponibles",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatomía de un adiós, de Ruth Iglesias Villafáñez, organiza su título alrededor de un adiós. Inventario del tránsito, de Jorge Enrique González Pacheco, usa la forma de inventario, mientras Donde duermen los inviernos se apoya en la estación y el sueño.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412878820",
+        "isbn-9791399297522"
       ]
     }
   ],

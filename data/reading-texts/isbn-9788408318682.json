@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que quieren seguir a María Dueñas en una obra de 544 páginas. Quien busque una lectura corta encontrará en Por si un día volvemos (Biblioteca María Dueñas) una extensión considerable.",
+      "texto": "Biblioteca María Dueñas acoge Por si un día volvemos, novela histórica de 544 páginas de María Dueñas. Quien siga a la autora encuentra aquí su nombre como colección, no solo como firma.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 544 páginas se leen en papel en formato de bolsillo, más ligero que una cubierta rígida. En Kindle se evita el grosor y en audiolibro se puede escuchar sin mirar la página.",
+      "texto": "Booket registra Por si un día volvemos (Biblioteca María Dueñas) junto a tapa dura, tapa blanda, Kindle y audiolibro. La edición de Booket es libro de bolsillo con 544 páginas, distinta de la tapa dura.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La biblioteca de la niebla (Novela histórica), de Kai Meyer, comparte el rótulo de novela histórica con Por si un día volvemos (Biblioteca María Dueñas). La cena secreta (Biblioteca Javier Sierra), de Javier Sierra, usa también una biblioteca con nombre de autor, pero cambia María Dueñas por Javier Sierra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408323419",
+        "isbn-9788408325796"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f738446eba0cf5d",
+  "fuente_hash": "3729b7f20c36d9d6",
   "origen": "meta-web"
 }

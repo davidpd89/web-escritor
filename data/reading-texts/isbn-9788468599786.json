@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los ucranianos en España interesa a lectores que buscan información sobre la presencia ucraniana en el contexto español desde una perspectiva histórica y social. Su temática se sitúa entre la historia y la política, por lo que encaja con quien estudia las relaciones entre países y sus comunidades, no con quien busca ficción o una guía turística.",
+      "texto": "Los ucranianos en España, de Santiago Petschen, se clasifica en historia y política y actualidad en Bubok Publishing. España es el marco del título y la fecha editorial es 2026-12-18, posterior a Los ucranianos en Madrid.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 230 páginas para leer y consultar en papel. Kindle permite acceder al contenido desde un móvil, tableta o lector electrónico y prescindir del volumen físico; son las dos modalidades disponibles para Los ucranianos en España.",
+      "texto": "230 páginas forman Los ucranianos en España, disponible en tapa blanda y Kindle. Bubok Publishing publica la edición en castellano en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los ucranianos en Madrid comparte autor y población nombrada, con Madrid como marco del título. Los ucranianos en España cambia ese marco urbano por España, así que su alcance territorial anunciado es mayor.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468590080"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6f3af6088763f608",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

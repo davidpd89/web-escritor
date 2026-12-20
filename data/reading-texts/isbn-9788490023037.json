@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que leen poesía y prefieren un libro breve que se puede leer en una sentada. No encaja con quien busca narrativa o un poemario extenso, porque Estrecho, de Manuel Alejandro Del Rosario, tiene 68 páginas y pertenece a poesía.",
+      "texto": "Manuel Alejandro Del Rosario firma Estrecho dentro de Poesía, sin número de volumen ni indicación de serie en el título. La ficha lo sitúa en castellano bajo el sello Hiperión, frente a propuestas afines como Esmaltes y camafeos, de Théophile Gautier o En ruta sin cobertura, de María del Rosario Martín Muñoz. Resulta adecuado para quien busca un poemario breve y autónomo en el catálogo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "idioma",
+        "editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato acorde con un libro de 68 páginas que se lee y se relee con facilidad. Su tamaño reducido lo hace cómodo para llevarlo en el bolso o la mochila y leerlo fuera de casa.",
+      "texto": "Sesenta y ocho páginas integran Estrecho en Tapa blanda, la única modalidad recogida. Hiperión edita este volumen fechado el 2026-11-05.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Esmaltes y camafeos, de Théophile Gautier: Esmaltes y camafeos, de Theophile Gautier contrasta con Estrecho por su extensión mucho mayor frente a las 68 páginas de Manuel Alejandro Del Rosario. En ruta sin cobertura, de María del Rosario Martín Muñoz mantiene el vínculo de lectura poética con un título de planteamiento distinto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388226267",
+        "isbn-9788490022979"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1c1d315aecd8578f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

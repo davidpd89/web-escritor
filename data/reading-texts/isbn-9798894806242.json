@@ -4,35 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la obra de José del Rey Fajardo S.J. y en el pensamiento histórico y religioso reunido por Allan R Brewer-Carías. No es la opción más directa para quien busca narrativa de ficción o una introducción breve, dado que reúne discursos y homilías en 622 páginas.",
+      "texto": "José del Rey Fajardo S.J. es el centro de este volumen de Allan R Brewer-Carías, pensado para quien sigue su obra y sus discursos. Reúne 622 páginas, una extensión de consulta y lectura pausada.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El volumen gira en torno al humanismo en la producción de José del Rey Fajardo S.J. a través de discursos y homilías. El enfoque combina el registro histórico con la reflexión doctrinal y ensayística bajo la edición de Editorial Juridica Venezolana Inter.",
+      "texto": "Humanismo, discursos y homilías marcan el eje anunciado en HUMANISMO en la obra de José del Rey Fajardo S.J. Discursos y Homilías. El enfoque parte de esa obra concreta, no de una exposición general sobre humanismo.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para consultar un volumen de 622 páginas en estantería o escritorio. No cuenta con edición digital ni audiolibro, por lo que no se adapta a quien prioriza la lectura en el móvil o la escucha.",
+      "texto": "Editorial Juridica Venezolana Inter publicó HUMANISMO en la obra de José del Rey Fajardo S.J. Discursos y Homilías el 2024-10-08 en tapa blanda. Esa es la única opción entre los formatos disponibles, con 622 páginas en castellano. Quien lo busque en Kindle o audiolibro no lo encontrará en esos formatos dentro de esta ficha.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho constitucional comparado. Tomo XVII. Colección Tratado de Derecho Constitucional comparte autor, Allan R Brewer-Carías, y carácter de estudio extenso. Aquí el objeto es José del Rey Fajardo S.J. y sus homilías; allí, el derecho constitucional comparado.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798896925132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c836064123a75067",
-  "origen": "gemini-web"
+  "fuente_hash": "f1b6ddbc027f1afc",
+  "origen": "meta-web"
 }

@@ -1,32 +1,46 @@
 {
   "id": "isbn-9781312593763",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crónicas de Yehoshua - Mateo en Hebreo, de Avdiel Ben Oved, encaja con quien lee sobre religión y espiritualidad y quiere un libro extenso en castellano. Quien busque ficción contemporánea encontrará aquí un texto de otro ámbito.",
+      "texto": "Crónicas de Yehoshua - Mateo en Hebreo se centra en una materia religiosa vinculada a Yehoshua y Mateo en hebreo. Avdiel Ben Oved firma este volumen de religión y espiritualidad, cuyo título señala expresamente el marco hebreo de su contenido.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Crónicas de Yehoshua - Mateo en Hebreo, de Avdiel Ben Oved, solo está disponible en tapa blanda, en una edición de 382 páginas en castellano. Como es un libro de religión y espiritualidad para consultar y releer pasajes, el papel permite marcar páginas y volver atrás sin depender de la pantalla. Su extensión pide leerlo en casa, en sesiones tranquilas, más que en trayectos cortos.",
+      "texto": "Crónicas de Yehoshua - Mateo en Hebreo reúne 382 páginas en tapa blanda. Lulu Press publicó esta edición en castellano el 2021-08-19, con ISBN 9781312593763. El volumen presenta la obra de Avdiel Ben Oved bajo una única encuadernación impresa.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
         "idioma",
-        "categorias"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia Cronologica Del Pueblo Hebreo De Su Religion Y Gobierno Politico: Historia Sagrada De La Vida Pasion Muerte Y Resureccion De Jesuchristo ...... comparte con Crónicas de Yehoshua - Mateo en Hebreo el interés por la tradición religiosa hebrea. Josep Rigual plantea una historia cronológica que incorpora religión, gobierno y vida de Jesuchristo, mientras que Avdiel Ben Oved delimita su obra a Yehoshua y Mateo en hebreo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021256386"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "06275c3165a2bb3e",
-  "origen": "meta-web"
+  "fuente_hash": "0e145bf9d2fa0b30",
+  "origen": "copilot-web"
 }

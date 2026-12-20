@@ -4,24 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a bebés desde los 0 años y a adultos interesados en acompañar sus primeras experiencias con los libros. Su finalidad es estimular los sentidos mediante un primer acercamiento visual, en lugar de ofrecer una narración extensa para niños que ya leen de forma autónoma.",
+      "texto": "Entre los 0 y los 3 años, Buenas noches, mundo: Un libro para estimular los sentidos, de Hannah Eliot, introduce la rutina de acostarse mediante una experiencia sensorial. La luna, las estrellas y la despedida de papá y mamá forman parte de una secuencia pensada para familiarizar al bebé con el momento de dormir.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Levantar solapas de fieltro, tocar distintas superficies y mirarse en el espejo son las acciones que propone Buenas noches, mundo. La interacción acompaña una escena de despedida antes de acostarse, con la luna y las estrellas como referencias visuales. Las solapas permiten ejercitar la coordinación entre ojos y manos.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura consta de 16 páginas, una extensión adecuada para sesiones breves de lectura compartida con bebés. La cubierta rígida ofrece mayor resistencia a la manipulación repetida que una encuadernación flexible.",
+      "texto": "Buenas noches, mundo se presenta en tapa dura de 16 páginas, editada en castellano por Editorial Bruño. El libro de Hannah Eliot incorpora solapas de fieltro, texturas y un espejo dentro de la colección IMAGINARIOS (PRIMEROS DICCIONARIOS VISUALES).",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "idioma",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¡Buenas noches, Panda! (Castellano - A PARTIR DE 0 AÑOS - MANIPULATIVOS (LIBROS PARA TOCAR Y JUGAR), POP-UPS - Otros libros) comparte con Buenas noches, mundo la temática nocturna y la interacción física. Katie Button propone buscar animales mediante una linterna y una lámina transparente; Hannah Eliot utiliza solapas de fieltro, texturas y un espejo para acompañar la rutina de acostarse.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788469646847"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c06bafa2d8203017",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a70704105a95d8eb",
+  "origen": "copilot-web"
 }

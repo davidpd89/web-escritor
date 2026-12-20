@@ -1,30 +1,40 @@
 {
   "id": "isbn-9788408300564",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara una ruta por los castillos del Loira y quiere una guía de viajes de Geoplaneta de 128 páginas. Firman Alexis Averbuck, Oliver Berry, Jean-Bernard Carillet y Gregor Clark, un equipo propio de guía práctica. No es para quien busca ficción o una guía de otro destino.",
+      "texto": "Los castillos del Loira delimitan esta guía En ruta de Lonely Planet, firmada por Alexis Averbuck, Oliver Berry, Jean-Bernard Carillet y Gregor Clark. Sus 128 páginas concentran el recorrido en esa zona de castillos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el único formato disponible y se adapta a consultar 128 páginas durante el viaje, abrirlo sobre una mesa y marcar rutas. No consta versión digital para llevar en el móvil ni para buscar en pantalla. En ruta, el papel evita depender de batería, aunque ocupa espacio en la mochila.",
+      "texto": "Geoplaneta publica En ruta por los castillos del Loira 2 (Guías En ruta Lonely Planet) en tapa blanda. El volumen suma 128 páginas y no registra edición en Kindle ni en audiolibro.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "París de cerca 8: Todo lo imprescindible para una escapada: rutas a pie, mapas y los mejores lugares (Guías De cerca Lonely Planet) comparte autores como Alexis Averbuck y Jean-Bernard Carillet. La diferencia es el territorio: París frente a los castillos del Loira de En ruta por los castillos del Loira 2 (Guías En ruta Lonely Planet).",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408316336"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4cb57ed270bac42",
+  "fuente_hash": "e8b02b7743d6b77f",
   "origen": "meta-web"
 }

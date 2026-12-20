@@ -4,34 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea atraídos por historias de adolescencia, desapariciones y vínculos entre memoria y mito en los años noventa. No se ajusta a quien busque tramas centradas en un único género o sin elementos simbólicos.",
+      "texto": "León, en plena adolescencia, busca a su padre desaparecido en Rotunda a principios de los años noventa. Carmen, su abuela, Benilde, Esmael y Noel acompañan sus preguntas sobre desear a otro chico. La Sibeca observa ese proceso desde la niebla.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El peso de la niebla, de Isaias Fanlo, sitúa la acción en Rotunda, una ciudad de interior marcada por la tierra seca y los recuerdos a comienzos de los años noventa. Tras la desaparición sin rastro de su padre, el adolescente León busca respuestas junto a su abuela Carmen, sus amigos Benilde y Esmael y su vecino Noel, bajo la mirada de la Sibeca, una enorme lechuza.",
+      "texto": "Presente y pasado se superponen en Rotunda, ciudad de interior rodeada de tierra seca. Historia y memoria se confunden con mitos mientras León pregunta por su padre. La Sibeca, lechuza enorme, busca a su próxima víctima entre esa niebla.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, editada por Plata en 2026-11-03, sus 384 páginas ofrecen una edición física de tamaño intermedio para leer en papel o regalar. En Kindle resulta práctica para leer en el móvil o en el lector electrónico sin abultar en el equipaje.",
+      "texto": "Plata pone El peso de la niebla en tapa blanda de 384 páginas y en Kindle. Isaias Fanlo sitúa en ambas a León buscando a su padre desaparecido en Rotunda a principios de los años noventa. Carmen, Benilde, Esmael y Noel lo acompañan mientras la Sibeca observa y sus preguntas sobre el deseo se mezclan con memoria y mitos.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un pájaro herido (Andanzas), de Aki Shimazaki, trata la adolescencia como tránsito hacia descubrimientos. El peso de la niebla añade la desaparición del padre de León y la presencia de la Sibeca en Rotunda.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411078405"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3fc770880db11c4e",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer El Diablo Cojuelo en la nueva versión castellana de Alain René Le Sage, dentro de los clásicos. Quien busque una novela actual no encontrará ese registro, porque la editorial lo incluye en clásicos, narrativa contemporánea y consta de 340 páginas.",
+      "texto": "120 grabados en madera y 2 láminas en acero acompañan El Diablo Cojuelo en esta nueva versión castellana de Alain René Le Sage. Quien busca esa obra ilustrada por una sociedad de artistas tiene aquí esos datos en portada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Legare Street Press. Con 340 páginas, es una edición manejable para leer en casa y seguir la historia sin el peso de un volumen de lujo.",
+      "texto": "340 páginas tiene esta edición de lujo en tapa blanda de Legare Street Press, con 120 grabados en madera anunciados. No figura otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Don Quijote de la Mancha se presenta con ese título breve, sin grabados anunciados. El Diablo Cojuelo: Nueva Version Castellana. Edicion De Lujo, Von 120 Grabados En Madera Y 2 Hermosísimas Láminas En Acero, Por Una Sociedad De Artistas... destaca en cambio su aparato ilustrado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788423353385",
+        "isbn-9788468025384"
       ]
     }
   ],

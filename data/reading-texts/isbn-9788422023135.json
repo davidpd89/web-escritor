@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788422023135",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una mirada desde Ávila: 260 (POPULAR) encaja con quien busque religión y espiritualidad en un volumen de Ricardo Blazquez publicado en 2023. Sus 328 páginas piden una lectura pausada, más de consulta o reflexión que de avance rápido. Quien prefiera ficción, humor gráfico o un libro breve encontrará aquí otro asunto y otra extensión.",
+      "texto": "Ricardo Blazquez firma Una mirada desde Ávila: 260 (POPULAR), dentro de religión y espiritualidad. Ávila da el punto de partida nombrado en el título para esa mirada de 328 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "autores",
-        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, en edición de Biblioteca Autores Cristianos, con 328 páginas. Ese formato facilita subrayar, doblar una esquina o llevarlo en una bolsa sin el peso de una tapa dura. Para leer en pantalla, la lista de formatos recoge solo el ejemplar físico.",
+      "texto": "Biblioteca Autores Cristianos publica Una mirada desde Ávila: 260 (POPULAR) en tapa blanda. Son 328 páginas en castellano y los formatos disponibles recoge solo esa encuadernación.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas de Juan: 35 (COMPRENDER LA PALABRA), de Ignacio Rojas Galvez, se centra en Juan según su título, mientras Una mirada desde Ávila: 260 (POPULAR) parte de Ávila. Comparten el ámbito de religión y espiritualidad con objetos nombrados distintos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788422022589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7ed25b6b6276888",
+  "fuente_hash": "138f39e47d82c732",
   "origen": "meta-web"
 }

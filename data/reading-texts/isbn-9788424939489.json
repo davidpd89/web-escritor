@@ -4,41 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca filosofía de Aristóteles con eje político, en un volumen de 496 páginas editado por Gredos. No encaja con quien quiera una lectura breve o un texto centrado en el alma o en la amistad.",
+      "texto": "Política. Aristóteles: 036 pertenece al pensamiento político de Aristóteles y se presenta como una obra de filosofía clásica. Gredos publica el texto en castellano, en un volumen de 496 páginas identificado con el número 036.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura se sostiene un volumen de 496 páginas para leer y consultar en casa. En Kindle se evita cargar ese peso y se lee en pantalla.",
-      "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "categorias",
+        "editorial",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con Física porque ambos son de Aristóteles y comparten autor y terreno filosófico. Se diferencia por el eje político que anuncia este título y por las 496 páginas de esta edición en tapa dura.",
+      "modulo": "que_formato_elegir",
+      "texto": "Política. Aristóteles: 036 puede elegirse en tapa dura o Kindle. El volumen de Gredos tiene 496 páginas en su edición impresa, mientras Kindle constituye la alternativa digital de esta obra de Aristóteles.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "categorias",
         "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Política (Clásicos) permite comparar otra presentación de la obra política de Aristóteles con Política. Aristóteles: 036. Ambos títulos remiten al mismo ámbito de su filosofía, pero el segundo identifica expresamente el número 036 y corresponde a la edición de Gredos en tapa dura, con 496 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "editorial",
+        "edicion",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791387896652"
+        "isbn-9791387833497"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3f28afb6b8b33453",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,36 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan fantasía y aventuras en un volumen de extensión considerable. Sus 522 páginas se ajustan menos a quienes prefieren lecturas breves o buscan historias ajenas al género fantástico.",
+      "texto": "CELESTIALES SAGA -: Edición Especial, firmada por Joe Paz, responde a quienes buscan una obra extensa de fantasía y aventuras en castellano. Sus 522 páginas la sitúan en el tramo largo del catálogo, sin indicación de saga numerada en el título.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El título identifica esta publicación como una edición especial de la obra de Joe Paz. Publicada por Lulu Press en junio de 2025, reúne 522 páginas en castellano con encuadernación en tapa blanda.",
+      "texto": "Lulu Press publica esta Edición Especial en español con fecha del 2025-06-05 y código ISBN 9781300169611. Reúne 522 páginas bajo encuadernación de tapa blanda, identificada como Tapa blanda · Lulu Press.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "edicion",
         "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 522 páginas en un volumen físico con cubierta flexible. Su extensión favorece una lectura repartida en varias sesiones, tanto en casa como fuera de ella.",
+      "texto": "Tapa blanda es el único formato registrado para CELESTIALES SAGA -: Edición Especial en este catálogo. Con 522 páginas y sello de Lulu Press, toda la lectura se concentra en ese volumen impreso.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arzan Cuernoscuro (Valkiria), de Nacho Ruiz Hens comparte el terreno de la ficción extensa con Joe Paz, mientras Cuentos desde el Reino Peligroso (NE en rústica) (Biblioteca J. R. R. Tolkien) reúne piezas breves de varios responsables. Frente a esas referencias, CELESTIALES SAGA -: Edición Especial se presenta como una edición especial unitaria de 522 páginas en Lulu Press.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788412825152",
+        "isbn-9788445019467"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7fe6095bf87d1c04",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía y aventuras que quieren Héspero, de Lic Daniela Olivares Arteaga, en una novela de 236 páginas. No encaja con quien busque narrativa realista adulta, un libro infantil ilustrado o relatos breves.",
+      "texto": "Lic Daniela Olivares Arteaga firma Héspero, novela juvenil de aventuras y fantasía de 236 páginas. Editorial Sociedad Lunar la publicó el 13 de mayo de 2024, también clasificada como narrativa contemporánea.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Sociedad Lunar es en tapa blanda y suma 236 páginas en castellano. En papel resulta manejable para leer a diario y llevar en la mochila, aunque no consta en Kindle ni en audiolibro para avanzar en pantalla o escuchando.",
+      "texto": "236 páginas en tapa blanda forman Héspero, de Lic Daniela Olivares Arteaga, publicado por Editorial Sociedad Lunar el 13 de mayo de 2024. La edición en castellano de esta novela juvenil de aventuras y fantasía no tiene alternativa recogida en Kindle ni audiolibro.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acero y magia 1 - El aprendiz de Argéntea anuncia magia y un aprendiz en Argéntea, con numeración de serie. Héspero no lleva número en el título y se presenta como novela juvenil de fantasía y aventuras.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387517175"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7fe1ddc2b332c26",
+  "fuente_hash": "99552e911e08cc2b",
   "origen": "meta-web"
 }

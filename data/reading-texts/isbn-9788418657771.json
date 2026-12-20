@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que prefieren una extensión de 264 páginas. Quien busque fantasía, misterio o una novela histórica no encontrará ese planteamiento en El cielo abierto (Hespérides), de Phil Camino.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El cielo abierto (Hespérides), de Phil Camino, solo consta en tapa blanda en la edición de La Huerta Grande. Sus 264 páginas dan un volumen manejable para llevar en una bolsa o mochila y leer fuera de casa sin cargar un libro grueso. Al no figurar Kindle ni audiolibro, la lectura queda ligada a este ejemplar en papel.",
+      "texto": "Phil Camino firma El cielo abierto (Hespérides), narrativa contemporánea de La Huerta Grande fechada el 2025-06-11. El volumen tiene 264 páginas en castellano. Hespérides es la colección que lo enmarca editorialmente.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "categorias",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La Huerta Grande registra tapa blanda como única presentación, con 264 páginas. La fecha asociada es 2025-06-11 y el idioma, castellano. No aparece Kindle para El cielo abierto (Hespérides).",
+      "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo se filma un unicornio (Las Hespérides), de Emilio Belmonte, comparte Las Hespérides con El cielo abierto (Hespérides). Cambian autor y motivo del título, Phil Camino frente a Emilio Belmonte.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418657863"
       ]
     }
   ],

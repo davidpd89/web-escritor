@@ -4,53 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que quieren volver a Romancero gitano (edición especial) (Best Seller | Ediciones Conmemorativas) en un volumen breve. No encaja con quien busca novela o relato en prosa.",
+      "texto": "Romancero gitano (edición especial) (Best Seller | Ediciones Conmemorativas) permite leer la obra poética de Federico García Lorca en una publicación de Penguin Bolsillo. Su identificación como edición especial resulta relevante para lectores interesados en una presentación editorial concreta de este poemario.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta es la edición especial de Penguin Bolsillo en tapa dura, publicada el 2026-02-12, con 144 páginas. Se distingue de otras de bolsillo por el formato rígido y por presentarse dentro de Best Seller | Ediciones Conmemorativas.",
+      "texto": "El ISBN 9788466388207 identifica la publicación de Romancero gitano (edición especial) (Best Seller | Ediciones Conmemorativas) fechada el 12 de febrero de 2026. Ambos datos permiten distinguir bibliográficamente este volumen de Federico García Lorca de otras publicaciones que comparten el título Romancero gitano.",
       "evidencias": [
-        "edicion",
-        "editorial",
+        "titulo",
+        "autores",
+        "isbn13",
         "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "titulo"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura en Penguin Bolsillo, con 144 páginas de Romancero gitano (edición especial) (Best Seller | Ediciones Conmemorativas). La cubierta rígida protege el poemario de Federico García Lorca para relectura y para tenerlo a mano en estantería.",
+      "texto": "Las 144 páginas de Romancero gitano (edición especial) (Best Seller | Ediciones Conmemorativas) se presentan en tapa dura. Penguin Bolsillo ofrece esta edición en castellano con esa encuadernación, dentro de su línea de publicaciones conmemorativas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
         "numero_paginas",
-        "titulo",
-        "autores",
-        "formato_edicion"
+        "edicion",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Llanto por Ignacio Sanchez Mejias y Llanto por Ignacio Sánchez Mejías: (edición glosada): 47 (el paseo central), ambos de Federico García Lorca, Romancero gitano reúne el ciclo gitano completo mientras los otros se concentran en un solo llanto. Comparado con Manos de primavera: Antología poética, coincide en antologar a Lorca, pero esta edición especial ofrece un libro unitario y no una selección temática.",
+      "texto": "Poema del Cante Jondo; Romancero gitano (Centenario Generación del 27) reúne dos obras poéticas de Federico García Lorca, mientras Romancero gitano (edición especial) (Best Seller | Ediciones Conmemorativas) se dedica al segundo título. Romancero gitano: 1 (Literatura ilustrada) ofrece otra presentación del mismo poemario, vinculada también a Ricardo Cavolo.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791370330590",
-        "isbn-9788419188632",
-        "isbn-9788417671419"
+        "isbn-9788437601144",
+        "isbn-9788446035350",
+        "isbn-9788417858407"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c114eda7e2b986f9",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,23 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la experiencia de estudiar medicina desde una perspectiva personal. Su carácter memorialístico responde a intereses distintos de los de quien necesita un manual académico para preparar asignaturas médicas.",
+      "texto": "La experiencia de un estudiante de Medicina constituye el asunto de Crónicas de un Estudiante de Medicina, de Diego De la hoz López. La obra está clasificada como biografías y memorias, con una vinculación editorial adicional al ámbito científico. Su título identifica una perspectiva centrada en la etapa de formación médica.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite manejar con comodidad sus 250 páginas durante sesiones de lectura cotidianas. Es una encuadernación práctica para transportar el ejemplar y realizar anotaciones personales en papel.",
+      "texto": "Crónicas de un Estudiante de Medicina tiene 250 páginas en tapa blanda. Grupo Editorial Círculo Rojo publica esta edición en castellano de Diego De la hoz López, identificada mediante el ISBN 9791370606954. El volumen pertenece al ámbito de las biografías y memorias.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Equilibrio de la Chispa: vivir con Epilepsia, TCA, TDAH y TLP, de Virginia Beatriz Corral Fernández, comparte con Crónicas de un Estudiante de Medicina la relación entre experiencias personales y cuestiones médicas. Virginia Beatriz Corral Fernández identifica distintas condiciones de salud como eje de su obra; Diego De la hoz López centra sus crónicas en la experiencia de estudiar Medicina. La diferencia está entre vivir con determinadas condiciones y relatar una etapa de formación médica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370671068"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "812037975084f251",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

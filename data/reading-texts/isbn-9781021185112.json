@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la historia de las Indias, las islas y la tierra firme del mar Océano. Sus 674 páginas y su identificación como tomo de una obra más amplia lo sitúan en el terreno de la lectura histórica extensa. Encaja menos con quien busca una introducción breve al tema o una narración de ficción.",
+      "texto": "El tomo segundo de la segunda parte de Historia General Y Natural De Las Indias, Islas Y Tierrafirme Del Mar Océano corresponde al tercero de la obra. Su identificación como parte de una historia general y natural de las Indias permite situarlo dentro de una lectura histórica extensa, organizada en varios tomos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra se ocupa de la historia general y natural de las Indias, las islas y la tierra firme del mar Océano. El título combina una dimensión histórica con otra dedicada al mundo natural, sin limitar su ámbito a un territorio concreto. También identifica este volumen como el segundo tomo de la segunda parte y el tercero del conjunto de la obra.",
+      "texto": "Las Indias, sus islas y la tierra firme del Mar Océano constituyen el ámbito geográfico de esta historia general y natural. El título presenta una perspectiva que reúne ambas dimensiones, la histórica y la natural, dentro de la obra atribuida a Gonzalo Fernández de Oviedo Y Valdés y Amador de Los Ríos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Legare Street Press está disponible en tapa blanda y tiene 674 páginas. Es un volumen físico extenso, por lo que conviene tener en cuenta su tamaño de lectura al transportarlo o consultarlo fuera de casa. El formato permite utilizar marcadores para localizar pasajes y retomar consultas sin depender de un dispositivo electrónico.",
+      "texto": "Las 674 páginas de este volumen se presentan en tapa blanda, en una edición en castellano de Legare Street Press. Publicada el 18 de julio de 2023, lleva el ISBN 9781021185112 y corresponde al tomo segundo de la segunda parte, tercero de la obra.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Brevísima Relación De La Destruición [Sic] De Las Indias coincide con Historia General Y Natural De Las Indias, Islas Y Tierrafirme Del Mar Océano en su ámbito americano. La obra de Bartolomé Las de Casas y André Saint-Lu se centra, desde su propio título, en la destrucción de las Indias, mientras que la de Gonzalo Fernández de Oviedo Y Valdés y Amador de Los Ríos anuncia una historia general y natural distribuida en tomos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021169068"
       ]
     }
   ],

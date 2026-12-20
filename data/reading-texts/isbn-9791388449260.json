@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores habituales de novela histórica que buscan una obra de cierta extensión para repartir en varias sesiones. Sus 378 páginas se alejan de lo que busca quien prefiere relatos históricos breves o ensayos centrados en la exposición de acontecimientos reales.",
+      "texto": "Roberto Lombardero Guanes firma El manuscrito de las montañas como novela histórica. Quien busca ficción de época con un manuscrito como elemento titular tiene ahí el punto de partida.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Avant Editorial contiene 378 páginas en castellano. Su encuadernación resulta práctica para alternar la lectura en casa con los desplazamientos, especialmente si se prefiere un ejemplar físico frente a la lectura en pantalla.",
+      "texto": "378 páginas en tapa blanda publica Avant Editorial en castellano. El manuscrito de las montañas, novela histórica de Roberto Lombardero Guanes, se ofrece en ese tomo impreso. Es la única edición registrada entre sus formatos disponibles.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El manuscrito de las almas (Novela), de Rubén Cordón, comparte el manuscrito en el título, pero no se presenta como novela histórica. Dion, el esclavo apunta a un protagonista esclavo, frente a las montañas que nombran la novela de Roberto Lombardero Guanes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388449420",
+        "isbn-9791387629779"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8b95b1a5962300b5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

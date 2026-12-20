@@ -1,28 +1,48 @@
 {
   "id": "isbn-9788408311829",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con viajeros que preparan un recorrido por Asia central y necesitan rutas detalladas, mapas y consejos de expertos. No encaja con quien busca una novela sobre el destino ni una lectura de sobremesa sin plan de viaje.",
+      "texto": "Mark Elliott, Anna Kaminski, Stephen Lioy y Bradley Mayhew firman Asia central 2 en Guías de País Lonely Planet. Quien prepara rutas por Asia central cuenta con 440 páginas de mapas y consejos de expertos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Rutas detalladas, experiencias, mapas y consejos de expertos forman el contenido anunciado. Asia central 2 pertenece a Guías de País Lonely Planet, según el título completo.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para consultar en ruta. Sus 440 páginas reúnen rutas, experiencias, mapas y consejos en un solo volumen para llevar en el viaje.",
+      "texto": "Geoplaneta edita Asia central 2 en tapa blanda, con 440 páginas. No aparece Kindle entre los formatos disponibles de esta guía.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bélgica y Luxemburgo 6: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet), de Mélissa Monaco, Mark Elliott y Helena Smith, repite estructura y colección. Asia central 2 cambia el destino y suma a Anna Kaminski, Stephen Lioy y Bradley Mayhew.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408323273"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd558e69b825c05b",
+  "fuente_hash": "05c191d2d1e1944a",
   "origen": "meta-web"
 }

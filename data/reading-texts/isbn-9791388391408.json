@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca poesía en castellano en formato corto: Obeliscos, de Javier Mansilla Calderón, tiene 62 páginas y se lee en una sentada. No encaja si esperas una novela juvenil con trama continuada, aunque la editorial lo catalogue también ahí.",
+      "texto": "Javier Mansilla Calderón firma Obeliscos, incluido en Poesía por Editorial Cuadranta. Sus 62 páginas en castellano delimitan un poemario breve, fechado el 2026-10-15. Quien decide por extensión y género tiene esos dos datos antes que cualquier tema concreto del título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, la edición de Editorial Cuadranta en tapa blanda. Con 62 páginas es ligero para llevar a clase, subrayar y regalar en mano; al no haber Kindle ni audiolibro, no hay versión para móvil o escucha.",
+      "texto": "62 páginas componen el ejemplar de Editorial Cuadranta en tapa blanda. Es el único formato disponible para Obeliscos, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Azul calado, de Joaquín Martín Quirosa, se sitúa junto a Obeliscos entre títulos breves de poesía del catálogo. Cambia la autoría y la imagen del título: calado frente a obeliscos, con Javier Mansilla Calderón firmando este volumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388202926"
       ]
     }
   ],

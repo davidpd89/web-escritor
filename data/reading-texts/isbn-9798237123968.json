@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan la historia de Robert Lewandowski en un volumen breve de 128 páginas, dentro de Orgullo Blaugrana. No encaja con quien busca una biografía extensa o un libro de otro deporte, porque el título centra el contenido en ese futbolista.",
+      "texto": "Robert Lewandowski protagoniza La historia de Robert Lewandowski: 18 (Orgullo Blaugrana), de Leo Arroyo. Es una biografía integrada en Orgullo Blaugrana.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Lince es en tapa blanda y tiene 128 páginas, un tamaño manejable para leer de una sentada o regalar. No consta Kindle ni audiolibro, así que la lectura queda ligada al ejemplar en papel.",
+      "texto": "Lince encuaderna en tapa blanda las 128 páginas en castellano de Leo Arroyo. El título lo identifica como el n.º 18 de Orgullo Blaugrana y la publicación editorial es de diciembre de 2026. La opción recogida es el tomo impreso en tapa blanda. Ese número permite situarlo junto a las demás entregas de la colección.",
       "evidencias": [
         "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La historia de Wojciech Szcz¿sny: 17 (Orgullo Blaugrana) comparte autor, colección y planteamiento biográfico, cambiando al protagonista. 12 canastas: 1 (Autor) se anuncia desde las canastas, un terreno distinto al de Robert Lewandowski.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798235178793",
+        "isbn-9791387719883"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "672eedae1b46cec1",
+  "fuente_hash": "56cb7e18e46039b2",
   "origen": "meta-web"
 }

@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen biografías vinculadas a la música y quieren conocer nombres que quedaron atrás. No encaja con quien busca un manual técnico musical, porque Lápidas blancas: Nombres que la música dejó está en Biografías y memorias y Arte y diseño.",
+      "texto": "Juanjo Blasco «Panamá» reúne en Lápidas blancas: Nombres que la música dejó perfiles ligados a la música bajo el sello Frecuencia Libros. La edición salió el 2026-10-21 con 192 páginas en castellano.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lápidas blancas: Nombres que la música dejó, de Juanjo Blasco «Panamá», está en Tapa blanda, 192 páginas, edición de Frecuencia Libros del 2026-10-21. Con esa extensión se lee en dos o tres trayectos y permite consultar un nombre concreto sin cargar con un tomo grande. La tapa blanda facilita subrayar discografía y referencias.",
+      "texto": "Lápidas blancas: Nombres que la música dejó llega en Tapa blanda por Frecuencia Libros, identificada como Tapa blanda · Frecuencia Libros y compuesta por 192 páginas en castellano. Su ficha fija el ISBN 9791399116823 y la fecha de publicación 2026-10-21. Quedan fuera de este catálogo las opciones en tapa dura, Kindle y audiolibro.",
       "evidencias": [
         "titulo",
-        "autores",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "fecha_publicacion",
-        "edicion"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Cómo cambiar tu vida con Sorolla (Ensayo), de César Suárez, centrado en pintura, Lápidas blancas: Nombres que la música dejó se apoya en nombres de la música. Frente a Big Time: la gran vida de Perico Vidal: 138, de Marcos Ordóñez, comparte el interés por trayectorias singulares pero acota su repertorio a figuras musicales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426418005",
+        "isbn-9788410178847"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "12af3f2184655b8d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en cocina y en un ensayo de Pau Arenós, con 408 páginas para leer por partes. No encaja con quien busque un recetario breve o una novela, porque el título lo presenta como Ensayo.",
+      "texto": "Bocabulario (Ensayo), de Pau Arenós, se mueve entre cocina, guías y referencia y ocio, con el ensayo marcado en el propio título. Quien busca leer sobre gastronomía, más que seguir recetas paso a paso, tiene aquí esa orientación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se maneja mejor en casa y se puede dejar junto a otros libros de cocina; en Kindle se llevan las 408 páginas en el móvil o en un lector. La elección depende de si se prefiere papel para consultar o pantalla para transportar.",
+      "texto": "Planeta Gastro lo editó el 2026-03-11 en castellano: rústica de 408 páginas o Kindle. Para un libro de consulta gastronómica de ese tamaño, el soporte decide cómo se hojea Bocabulario (Ensayo).",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atlas mundial del café: Exploración, análisis y disfrute del café, del grano a la elaboración (GASTRONOMIA), de James Hoffmann, se centra solo en el café frente al planteamiento de Bocabulario (Ensayo). Guía Melendo del champagne 2026-2027, de Jordi Melendo García, acota su tema al champagne.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410456242",
+        "isbn-9791387934064"
       ]
     }
   ],

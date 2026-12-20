@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Modules 5 & 6 de Grade 5 forman Spanish - Eureka Math - Grade 5 Student Edition Book #3 (Modules 5 & 6), de Great Minds. Sus 338 páginas lo sitúan en ese tramo del curso en castellano.",
+      "texto": "Modules 5 & 6 sitúan este volumen en la parte final indicada para Grade 5 Student Edition Book #3. Spanish - Eureka Math - Grade 5 Student Edition Book #3 (Modules 5 & 6), de Great Minds, está en castellano. Con 338 páginas, es un bloque amplio para cerrar ese tramo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Spanish - Eureka Math - Grade 1 Student Edition Book #4 (Modules 5 & 6), de Great Minds, comparte Modules 5 & 6, pero es Book #4 de Grade 1. Aquí esos módulos aparecen en Grade 5 como Book #3. La coincidencia está en el tramo, no en el curso.",
-      "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
-      ],
-      "enlaces": [
-        "isbn-9781683862017"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para sus 338 páginas y para el trabajo escolar continuado. La edición de Great Minds en castellano está pensada para el uso en clase. Al ser el único formato, la elección es esa edición en papel.",
+      "texto": "338 páginas alcanza el Book #3 de Grade 5, encuadernado en tapa blanda. No aparece Kindle entre los formatos de esta Student Edition.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Spanish - Eureka Math - Grade 1 Student Edition Book #4 (Modules 5 & 6) trabaja los mismos módulos en Grade 1. Spanish - Eureka Math - Grade 3 Student Edition Book #3 (Modules 4 & 5) coincide en Book #3 con otro curso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781683862017",
+        "isbn-9781683862109"
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "a5e8d12304fabafe",
   "origen": "meta-web"

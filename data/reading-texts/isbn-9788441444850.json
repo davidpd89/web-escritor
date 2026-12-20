@@ -4,34 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue historia de Flandes y biografías de mujeres con poder político. No encaja con quien busca ficción histórica novelada o un repertorio genealógico sin contexto.",
+      "texto": "José Ignacio Benavides reúne en Póquer de damas. Las mujeres que rigieron el destino de Flandes (Crónicas de la historia) un acercamiento histórico a figuras femeninas vinculadas a ese territorio. Publicado por Editorial Edaf el 13 de febrero de 2026, responde a quienes buscan crónicas centradas en el poder en Flandes. Quien espere una biografía de un único personaje o ficción novelada no hallará ese planteamiento.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata el papel de las mujeres que rigieron el destino de Flandes, dentro de Crónicas de la historia. El trabajo de José Ignacio Benavides se presenta como historia con base biográfica, y la editorial lo incluye en biografías y memorias, historia.",
+      "texto": "Las mujeres que rigieron el destino de Flandes articulan el eje de estas crónicas firmadas por José Ignacio Benavides. La obra se sitúa en la intersección de historia y semblanzas en 320 páginas en castellano. El título remite a un conjunto de cuatro figuras («Póquer de damas») sin detallar en la ficha cronologías adicionales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 320 páginas permiten una lectura continuada sin peso excesivo. La edición de Editorial Edaf en tapa blanda se adapta a la consulta y al transporte en una lectura de historia.",
+      "texto": "Tapa blanda · Editorial Edaf edita este volumen de 320 páginas en castellano con fecha del 13 de febrero de 2026. Tapa blanda es el único formato disponible en el catálogo. No constan ediciones en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "edicion",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la sombra de Quetzalcóatl / In the Shadow of Quetzalcoatl: Zelia Nuttall and the Search For Mexico's Ancient Civilizations, de Merilee Grindle, coincide con Póquer de damas. Las mujeres que rigieron el destino de Flandes (Crónicas de la historia) en el interés por figuras femeninas ligadas al pasado. La diferencia radica en el ámbito geográfico y el formato de crónica coral sobre Flandes frente al estudio centrado en Zelia Nuttall. Con Apuntes sobre México (fuera de colección), de Conde Harry Kessler, no comparte el foco en el gobierno de Flandes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073865951",
+        "isbn-9788425440397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "be867b42bc5585a1",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

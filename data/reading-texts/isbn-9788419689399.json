@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que prefieren libros breves, porque De trigo y musgo: 36 (El Kilómetro Nueve) tiene 104 páginas. No encaja con quien busca una novela larga o un texto de no ficción, ya que es obra de Anari Alberdi en clave narrativa.",
+      "texto": "Anari Alberdi titula De trigo y musgo: 36 (El Kilómetro Nueve) una narrativa contemporánea de 104 páginas. Quien busca una novela breve identificada por el trigo y el musgo, y ubicada como n.º 36 en El Kilómetro Nueve, tiene esas coordenadas antes de empezar. La extensión corta marca también el tipo de lectura que propone Los Aciertos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, suficiente para una lectura de 104 páginas en papel y para guardarlo sin ocupar mucho espacio. Es la edición de Los Aciertos recogida para este título.",
+      "texto": "Los Aciertos edita De trigo y musgo: 36 (El Kilómetro Nueve) en tapa blanda y en castellano, con 104 páginas. Anari Alberdi queda en ese impreso breve como único formato disponible, sin Kindle ni audiolibro recogidos. La elección se reduce a ese volumen de Los Aciertos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo no ser vista: 35 (El Kilómetro Nueve) comparte El Kilómetro Nueve y precede en numeración, con el 35 frente al 36 de Anari Alberdi. Atentado (Narrativa (Circe)) nombra un atentado, imagen distinta a trigo y musgo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419689382",
+        "isbn-9788477653288"
       ]
     }
   ],

@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue cómic y novela gráfica de aventuras del oeste con Tito Faraci, Horacio Altuna. No encaja con quien evita el formato historieta, porque la editorial lo incluye en cómic y novela gráfica y consta de 232 páginas.",
+      "texto": "Red Junction es el escenario que nombra Tex. Infierno en Red Junction: 5, de Tito Faraci y Horacio Altuna. El título lo identifica como el n.º 5, dato a tener en cuenta dentro de Tex.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 232 páginas de Tex. Infierno en Red Junction: 5 de Laramie Ediciones facilitan la lectura por entregas y el archivo en estantería de cómic. Al ser el único formato disponible, concentra la edición en castellano del 10 de diciembre de 2026.",
+      "texto": "Tex. Infierno en Red Junction: 5, de Tito Faraci y Horacio Altuna, llega en tapa blanda de Laramie Ediciones con 232 páginas y fecha 2026-12-10. El impreso en castellano es el único formato disponible, sin tapa dura ni Kindle recogidos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
         "editorial",
-        "fecha_publicacion"
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tex: ¡Doc!: 4 comparte personaje y numeración cercana, con el título identificándolo como el n.º 4 frente al n.º 5 de Tex. Infierno en Red Junction: 5. Buck Jones: 1 (GRAN OESTE) cambia Tex por Buck Jones y se presenta como n.º 1 en su título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412858471",
+        "isbn-9791399115697"
       ]
     }
   ],

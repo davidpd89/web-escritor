@@ -1,42 +1,46 @@
 {
   "id": "isbn-9783907227305",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la espiritualidad religiosa y, particularmente, en los escritos de Marcel Van. Su planteamiento responde a una búsqueda de textos para la reflexión personal, más que al interés por una novela de ficción o una lectura exclusivamente recreativa.",
+      "texto": "Los escritos espirituales de Marcel Van constituyen el contenido central de El Amor me conoce: Marcel Van, escritos espirituales, de Marie Michel. La obra se orienta a lectores interesados en la espiritualidad a través de textos vinculados a una figura religiosa concreta, con el amor como referencia destacada en el título.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 334 páginas de temática espiritual en castellano. Su extensión permite distribuir la lectura en sesiones sucesivas, mientras que el ejemplar físico admite marcadores y anotaciones para recuperar determinados pasajes durante la reflexión personal.",
+      "texto": "El Amor me conoce: Marcel Van, escritos espirituales se publica en tapa blanda, con 334 páginas en castellano. Lumen Cordium edita este volumen de Marie Michel dedicado a los escritos espirituales de Marcel Van. La presentación corresponde a una edición impresa de temática religiosa.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Amor me conoce: Marcel Van, escritos espirituales comparte autoría y figura central con El niño del amanecer: Marcel Van, cartas, también de Marie Michel. Ambos títulos permiten aproximarse a Marcel Van mediante textos de distinta naturaleza: el primero se centra en sus escritos espirituales y el segundo en su correspondencia.",
+      "texto": "El amor no puede morir: Marcel Van, la vida: Vol. 1 y El Amor me conoce: Marcel Van, escritos espirituales comparten a Marcel Van como figura central y a Marie Michel como autora. El primero presenta su vida y el título lo identifica como el n.º 1, mientras que el segundo se concentra en sus escritos espirituales. El niño del amanecer: Marcel Van, cartas ofrece otra aproximación mediante su correspondencia.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
+        "isbn-9783907227190",
         "isbn-9783907227312"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e68a31ae423437ed",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3fda91c8f32cd2d3",
+  "origen": "copilot-web"
 }

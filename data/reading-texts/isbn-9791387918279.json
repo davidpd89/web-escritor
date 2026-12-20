@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eku Takeshima firma el volumen que el título lo identifica como el n.º 09 de un manga yuri. Con 148 páginas y romance juvenil, encaja con quien sigue la serie; empezar aquí sin los anteriores deja la historia avanzada.",
+      "texto": "El título lo identifica como el n.º 09 de Whispering you a Love Song, dentro de Manga Yuri. Eku Takeshima firma un volumen clasificado en romance, juvenil y cómic y novela gráfica, pensado para seguir la serie en orden.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Planeta Cómic publica Whispering you a Love Song nº 09: 9 (Manga Yuri), de Eku Takeshima, en tapa blanda con 148 páginas. Ese tamaño encaja en una colección de manga en estantería, se sostiene bien para leer viñetas en una sentada y se transporta sin el peso de un tomo recopilatorio. Como solo consta tapa blanda, no sirve para quien colecciona en digital o prefiere ampliar páginas en tableta; la continuidad de la serie quedará en papel.",
+      "texto": "148 páginas en tapa blanda forman el tomo de Planeta Cómic. Es el único formato disponible, sin Kindle entre las opciones.",
       "evidencias": [
+        "numero_paginas",
         "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Whispering you a Love Song nº 10 continúa la numeración de este n.º 09 de Eku Takeshima. Café Liebe nº 12 (Manga Yuri) comparte la etiqueta Manga Yuri, pero pertenece a otra serie y a otro autor, Miman.",
+      "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388101434",
+        "isbn-9791387921880"
       ]
     }
   ],

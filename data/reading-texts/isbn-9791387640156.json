@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cassada encaja con lectores que buscan narrativa contemporánea con elementos de aventuras en una obra de 224 páginas. Se aleja de los intereses de quienes prefieren lecturas especializadas en historia, divulgación o conocimientos prácticos.",
+      "texto": "Cassada, de James Salter, se mueve entre narrativa contemporánea y aventuras según Salamandra. Sus 224 páginas lo sitúan como lectura breve frente a novelas más extensas de esas mismas líneas. La fecha editorial es el 21 de mayo de 2026 y la edición es en castellano.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Salamandra reúne 224 páginas en castellano. Su encuadernación flexible permite llevar el libro durante los desplazamientos cotidianos y conservar un ejemplar físico sin recurrir a una edición de mayor extensión.",
+      "texto": "Salamandra publica Cassada en tapa blanda, con 224 páginas. Tapa blanda es el único formato citado para la edición en castellano.",
       "evidencias": [
         "editorial",
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aquí cazaron indios, de James Galvin, comparte nombre de pila con James Salter y un título de acción pasada. Cassada nombra solo Cassada, sin el verbo de caza que lleva aquel título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399108842"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8b5dbbf169a7cb0f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

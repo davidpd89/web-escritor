@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Joseph Conrad y 168 páginas sitúan La línea de sombra entre clásicos y narrativa contemporánea. Quien busque una novedad de autor actual o una novela muy extensa encontrará un clásico breve de otro tiempo.",
+      "texto": "Joseph Conrad firma La línea de sombra: CLXXX, una lectura breve de aventuras en 168 páginas. Interesa a quien busca un clásico de extensión contenida, con el título identificado por CLXXX dentro de Alba Editorial.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La línea de sombra: CLXXX, de Joseph Conrad, tiene 168 páginas en tapa dura y versión en Kindle. La edición rígida da presencia a un clásico breve pensado para guardarlo o regalarlo; el Kindle elimina el volumen y lo deja disponible en el móvil. Quien solo quiera leerlo una vez en desplazamientos no necesita cargar el tomo.",
+      "texto": "Alba Editorial ofrece La línea de sombra: CLXXX, de Joseph Conrad, en tapa dura y en Kindle. El impreso suma 168 páginas en castellano y se identifica con el ISBN 9788411782319. La fecha editorial consignada es 2026-03-25, dato que distingue esta presentación de otras ediciones de Joseph Conrad.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El corazón de las tinieblas (Literaturas), también de Joseph Conrad, permite comparar dos títulos del mismo autor. Amy Foster: 22 (Serie menor) comparte esa autoría, mientras La línea de sombra: CLXXX se presenta con otra numeración en el título.",
+      "texto": "El corazón de las tinieblas (Literaturas) comparte autor, Joseph Conrad, con La línea de sombra: CLXXX. Los duelistas / El duelo: 290 (Teatro) también es de Joseph Conrad, pero centra su disputa entre Armand d'Hubert y Gabriel Feraud, tenientes de húsares del ejército de Napoleón.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788410171756",
-        "isbn-9788420477312"
+        "isbn-9788420477312",
+        "isbn-9788410060401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc2c6ef7c1571aed",
+  "fuente_hash": "9fa98488d969755e",
   "origen": "meta-web"
 }

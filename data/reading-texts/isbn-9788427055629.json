@@ -4,36 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novela romántica contemporánea sobre dejar de sentirse invisible y atreverse a ser vista. No encaja con quien prefiera intriga o novela histórica, porque la historia gira en torno a Emma y a un ritual de manifestación en una noche de verano.",
+      "texto": "Quien busque una novela romántica con componente de deseo y rituales de manifestación sigue en Encantada de olvidarte el giro de Emma, marcada por la timidez y el papel de eterna amiga. Anna Holland construye el relato alrededor de las consecuencias de pedir ser vista en una noche de verano.",
       "evidencias": [
-        "sinopsis_editorial",
+        "titulo",
+        "autores",
         "categorias",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Encantada de olvidarte propone una novela romántica de cambio personal: Emma, tímida e insegura, prueba un ritual para atraer aquello que más desea. La lectura une el deseo de dejar de pasar desapercibida con la llegada del amor cuando menos se espera.",
+      "texto": "Un ritual de manifestación en una noche de verano desencadena el giro de Emma, hasta entonces tímida, insegura y reducida al papel de amiga. El relato se desarrolla como novela romántica centrada en el deseo de ser vista.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La versión en tapa blanda, en rústica con solapas, tiene 432 páginas y se presta a una lectura seguida en casa o en vacaciones, con un ejemplar fácil de sostener y de marcar. La edición es en castellano, la publica Ediciones Martínez Roca y su fecha de publicación es 2026-09-09. En Kindle, esas mismas 432 páginas se llevan enteras en el móvil, lo que ayuda a retomar la lectura en trayectos cortos sin cargar con el ejemplar.",
+      "texto": "Ediciones Martínez Roca ofrece Encantada de olvidarte en tapa blanda, en rústica con solapas de 432 páginas, y también en Kindle. La edición digital evita el volumen físico de 432 páginas, mientras que la impresa mantiene el acabado de solapas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "idioma",
+        "titulo",
         "editorial",
-        "fecha_publicacion"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Amor en pole position (Dirty Air 3), de Lauren Asher, centrada en el circuito de la Fórmula 1, la propuesta de Anna Holland sitúa el detonante en un ritual de manifestación. Frente a Donde duermen las sombras, de Andrea Ornos, se apoya en el enredo romántico cotidiano más que en el cruce de dimensiones.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055674",
+        "isbn-9788427055605"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a9f4af9c20b54e0c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

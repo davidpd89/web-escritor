@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre enrietos anda el verso, de José Luis España Sánchez, Alexis Díaz Pimienta, encaja con lectores que buscan Poesía en castellano en formato breve. No encaja con quien espera novela o ensayo extenso, porque es un volumen poético de 164 páginas.",
+      "texto": "El verso es el elemento literario que identifica Entre enrietos anda el verso, de José Luis España Sánchez y Alexis Díaz Pimienta. La obra pertenece al género poético y se presenta como una publicación en castellano de Suseya Ediciones. Su título sitúa la expresión en verso en el centro de la propuesta.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entre enrietos anda el verso, de José Luis España Sánchez, Alexis Díaz Pimienta, solo consta en Tapa blanda de Suseya Ediciones en castellano. Con 164 páginas y publicación de 2026-10-05, se lee en ratos cortos y se guarda fácil en bolso. La tapa blanda permite marcar poemas y llevarlo a lecturas o recitales.",
+      "texto": "Entre enrietos anda el verso tiene 164 páginas en tapa blanda. Suseya Ediciones publica esta edición en castellano de José Luis España Sánchez y Alexis Díaz Pimienta. El volumen está identificado mediante el ISBN 9791399246926 y pertenece al ámbito de la poesía.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apuntes de españa en verso: Poemario de un español, de Emiliano Martín, comparte con Entre enrietos anda el verso la referencia explícita al verso y su pertenencia a la poesía. Emiliano Martín presenta su obra como un poemario relacionado con España; José Luis España Sánchez y Alexis Díaz Pimienta sitúan el verso en una expresión que incorpora los enrietos. La comparación distingue una orientación temática nacional de otra centrada en una formulación sobre el propio verso.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781458302489"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2d1f80b5f8e596d4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

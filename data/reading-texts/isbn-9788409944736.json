@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de desarrollo personal y de religión y espiritualidad interesados en el liderazgo de Jesús a través de los Evangelios. Es un texto de Manolo Cámara de 225 páginas centrado en principios cristianos. No encaja con quien busca ficción o un estudio histórico sin enfoque devocional.",
+      "texto": "Lectores interesados en examinar los Evangelios de la Biblia desde la noción de liderazgo encuentran en JESUCRISTO LÍDER!!!: El liderazgo de Jesús: Principios Cristianos, Cualidades y Valores para seguir su Ejemplo a través de los Evangelios de la Biblia una propuesta de Manolo Cámara. El volumen reúne principios cristianos, cualidades y valores asociados a esa figura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle. La tapa blanda de 225 páginas facilita el subrayado y el uso en grupo; el Kindle permite llevar el texto en el móvil y consultar los Evangelios citados durante la lectura.",
+      "texto": "Manolo Cámara edita este título en tapa blanda con 225 páginas y con disponibilidad en Kindle. La edición en castellano figura con fecha 2026-11-08.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Auténtico: El Viaje Hacia Tu Verdadero Ser, de Yoelvin Andres Molina, centrado en un recorrido introspectivo personal, este libro ancla su lectura en los Evangelios. Con El mejor líder de la historia, de Lucas Leys, comparte el cruce entre liderazgo y fe, aunque aquí se mantiene la autoedición de Manolo Cámara.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9781735229089",
+        "isbn-9780829776614"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2e7aabcea209b3c4",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

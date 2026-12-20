@@ -1,27 +1,45 @@
 {
   "id": "isbn-9791370275693",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja la responsabilidad social corporativa dentro de una acción formativa identificada como ADGG072PO. Sus 392 páginas piden una lectura de estudio continuada, así que no encaja con quien busca una introducción breve o una novela sobre empresa.",
+      "texto": "El código ADGG072PO vincula esta obra de Aránzazu Rodríguez Jover con la formación práctica sobre responsabilidad social corporativa. Publicada por IC Editorial el 4 de diciembre de 2026, se dirige a quienes buscan un temario de economía aplicada. Sus 392 páginas ofrecen una base concreta para estudiar cómo las organizaciones integran este ámbito.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de IC Editorial. Con 392 páginas es un volumen para subrayar, llevar a clase o consultar sobre la mesa, sin alternativa en Kindle ni en audiolibro entre los formatos disponibles.",
+      "texto": "IC Editorial comercializa Responsabilidad social corporativa. ADGG072PO en tapa blanda, con 392 páginas en castellano. El ISBN 9791370275693 identifica esta única edición impresa del catálogo. No figuran variantes digitales ni de audio asociadas a la ficha.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con (MF0238_3) Gestión de recursos humanos, de Izaskum Sagastume comparte el enfoque de formación técnica vinculada a códigos profesionales y a la gestión interna. Coinciden en tratar procesos organizativos desde un manual estructurado. Se separan en que este volumen se centra en la responsabilidad social corporativa, mientras el otro aborda los recursos humanos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388573231"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "05e69b908d865e63",
-  "origen": "meta-web"
+  "fuente_hash": "e30fcbbc50640a90",
+  "origen": "gemini-web"
 }

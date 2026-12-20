@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores atraídos por las biografías, las memorias y la historia en español, firmadas por Víctor Chamorro calzón. No es la elección adecuada para quien busca manuales técnicos o relatos de ciencia ficción.",
+      "texto": "Sin Raíces, de Víctor Chamorro calzón, reúne biografías y memorias con historia en 274 páginas. Quien busca un relato de vida ligado a ese marco histórico tiene aquí esa combinación, sin formato de novela.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sin Raíces está disponible en tapa blanda, con 274 páginas publicadas por Vizarco Editorial. Es un formato cómodo para lectura continuada en papel, sin edición electrónica ni audiolibro en la ficha.",
+      "texto": "274 páginas en tapa blanda forman el volumen de Sin Raíces publicado por Vizarco Editorial. Víctor Chamorro calzón aparece así en un único formato impreso, en castellano. No hay Kindle ni audiolibro entre las opciones de esta edición de biografías y memorias e historia.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Brianda de Villavicencio: Retrato de una viuda y su tiempo: 8 (Biografías AH), centrado en Brianda de Villavicencio, Sin Raíces se presenta sin un protagonista nombrado en el título. Ambos se mueven entre biografía e historia, pero el de Silvia María Pérez González acota una figura y su tiempo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410064287"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "87046719e7192331",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

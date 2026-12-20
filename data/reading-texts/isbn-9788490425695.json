@@ -1,28 +1,41 @@
 {
   "id": "isbn-9788490425695",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de economía interesados en la historia, el contexto y el futuro de Canarias que anuncia el título. Quien no busque un tema económico y territorial concreto, firmado por Salvador Miranda Calderín y José Andrés Dorta Velázquez, lo usará menos.",
+      "texto": "Salvador Miranda Calderín y José Andrés Dorta Velázquez recorren historia, contexto y futuro del REF en Canarias. El volumen, número 9 de Cátedra del REF, interesa a quien sigue la fiscalidad canaria con perspectiva histórica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda suma 352 páginas, un volumen de estudio para consultar por capítulos y subrayar. Para trabajo continuado conviene tenerlo junto a otros materiales de economía y derecho.",
+      "texto": "352 páginas en tapa blanda forman La constante evolución del REF: Historia, contexto y futuro de Canarias: 9 (Cátedra del REF). Salvador Miranda Calderín y José Andrés Dorta Velázquez lo publican con Universidad de las Palmas de Gran Canaria el 2025-07-08, sin Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La fiscalidad en canarias III: Ref y singularidades fiscales: 3 (Paradigmas) también trata el Ref y las singularidades fiscales de Canarias. La constante evolución del REF se diferencia por ordenar el tema como historia, contexto y futuro dentro de Cátedra del REF.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399112948"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29cfb6cb89ac15a6",
+  "fuente_hash": "603369256aaa6bc1",
   "origen": "meta-web"
 }

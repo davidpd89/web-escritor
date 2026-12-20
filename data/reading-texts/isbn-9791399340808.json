@@ -4,27 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se ajusta a quien lee poesía breve y busca piezas recogidas en 112 páginas. Quien espere una trama argumental o un manual explicativo quedará fuera de su registro. Raquicida publica este volumen en castellano.",
+      "texto": "Volver a mí: apuntes para volver a casa trata la autoestima, los vínculos afectivos y la tendencia a cuestionarse constantemente las propias decisiones. Raquicida organiza el contenido en seis etapas y combina escritura personal con actividades que requieren la participación del lector.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las seis etapas de Volver a mí: apuntes para volver a casa alternan reflexiones sobre inseguridades, relaciones sentimentales fallidas y diálogo interior. Raquicida incorpora preguntas, listas, ejercicios breves y espacios destinados a escribir respuestas. La estructura permite volver sobre las anotaciones personales y observar cómo han cambiado con el tiempo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción registrada es tapa blanda de Postdata Ediciones, cómoda para lecturas pausadas y para regalar sin pretensiones de biblioteca monumental. Sus 112 páginas facilitan llevarlo encima. No figura en tapa dura, Kindle ni audiolibro.",
+      "texto": "Volver a mí: apuntes para volver a casa se publica en tapa blanda, con 112 páginas en castellano bajo el sello Postdata Ediciones. El volumen incluye espacios para escribir, tachar y subrayar, además de preguntas y ejercicios. Esta edición de Raquicida lleva el ISBN 9791399340808 y tiene como fecha editorial el 26 de diciembre de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "numero_paginas",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas del desamor comparte con Volver a mí: apuntes para volver a casa el tratamiento íntimo de las relaciones sentimentales y sus consecuencias emocionales. Mariam Bustos estructura su obra como un diario formado por cartas que nunca se enviaron, mientras que Raquicida organiza la suya en seis etapas con preguntas, ejercicios y espacios para la intervención del lector.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388356346"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91248759f59a5a7a",
-  "origen": "gemini-web"
+  "fuente_hash": "a43b1b165ffc89eb",
+  "origen": "copilot-web"
 }

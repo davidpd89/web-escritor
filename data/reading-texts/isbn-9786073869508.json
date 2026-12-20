@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que busquen un romance de Azra Reed, de 352 páginas, publicado por Montena. No encaja con quien busque un romance adulto extenso o una novela con otro género principal.",
+      "texto": "Valentina da título a la novela de Azra Reed, centrada en ese nombre propio. Con 352 páginas y romance juvenil como marco, es una lectura de personaje antes que de caso o de mundo.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, ligera para llevar y leer en varias sesiones por sus 352 páginas. También resulta adecuada para regalar dentro de una colección juvenil de Montena.",
+      "texto": "Montena asigna a Valentina el ISBN 9786073869508, en castellano y encuadernado en rústica. Son 352 páginas en la salida fechada el 23 de junio de 2026. La compra queda limitada a ese ejemplar impreso, sin tapa dura, Kindle o audiolibro asociados.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "isbn13",
+        "idioma",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor sin riendas (Lo más visto) nombra el amor sin riendas, mientras Valentina se presenta solo con el nombre de su protagonista. Black & Blue: No debí retarlo (Lo más visto) introduce un reto en el subtítulo que aquí no aparece.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387724054",
+        "isbn-9791387724153"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c93869c0920e79c3",
+  "fuente_hash": "a4116fb1b178c073",
   "origen": "meta-web"
 }

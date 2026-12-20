@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una lectura breve de fantasía y aventuras en castellano, de esas que se terminan en una o dos sentadas. No encaja con quien quiere una novela larga con un mundo desarrollado a lo largo de muchas páginas.",
+      "texto": "La sombra de Tir nä Lyr: 31 (Disovery), de Edurado Iriarte Gahete, se encuadra en aventuras, fantasía y narrativa contemporánea. El Transbordador lo publica en castellano el 2026-04-23, con solo 106 páginas. Esa brevedad dentro de Disovery lo diferencia de una fantasía extensa en varios volúmenes.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 106 páginas lo hacen fácil de llevar y de leer del tirón. Al ser el único formato disponible, la decisión se limita a ese ejemplar en papel de El Transbordador.",
+      "texto": "El Transbordador publica La sombra de Tir nä Lyr: 31 (Disovery) en tapa blanda de 106 páginas. La fecha editorial es el 2026-04-23 y el idioma, castellano. No constan Kindle ni audiolibro, así que el número 31 de Disovery se compra en ese impreso.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acero y magia 1 - El aprendiz de Argéntea, de Carlos Rubio Palao, comparte fantasía con La sombra de Tir nä Lyr: 31 (Disovery). Uno anuncia un aprendiz en Argéntea; el otro, la sombra de Tir nä Lyr en 106 páginas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387517175"
       ]
     }
   ],

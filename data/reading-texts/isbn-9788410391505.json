@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marta Santés firma Una vez en diciembre, romance de 448 páginas para quien busca una historia larga de ese género. Quien prefiera misterio, fantasía o un libro breve queda fuera de esta propuesta.",
+      "texto": "Una vez en diciembre coloca a Marta Santés en el romance de Titania con una novela de 448 páginas, fechada el 17 de marzo de 2026. El título sitúa la historia en diciembre, dato central para quien busca romance ligado a ese mes. Su extensión la separa de una lectura romántica breve de la misma autora.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "448 páginas pesan menos en Kindle que en Tapa blanda, y Una vez en diciembre consta en ambos formatos. El papel sirve para guardar o regalar el ejemplar y Kindle para leerlo en el móvil.",
+      "texto": "Titania ofrece Una vez en diciembre en tapa blanda y en Kindle. El impreso suma 448 páginas; la otra vía es la lectura digital de la novela de Marta Santés.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las brujas de Belie, de Marta Santés, comparte autora pero se anuncia con una familia de brujas. Amor en la tormenta (Colección Titania NOVELA), de Paz Fanlo, mantiene el entorno Titania con otra firma romántica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388001222",
+        "isbn-9791388058882"
       ]
     }
   ],

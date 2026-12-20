@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miyuki Miyabe firma una novela de misterio de 384 páginas para quien disfruta de intrigas con alguien moviendo los hilos. Quien prefiera romance o una lectura juvenil breve encontrará otro registro.",
+      "texto": "La mano que mueve los hilos, de Miyuki Miyabe, pertenece a la narrativa de misterio y thriller. Su título introduce la idea de alguien que controla acontecimientos desde una posición oculta, un motivo relacionado con la manipulación. La obra se presenta como ficción de intriga, con esa imagen como principal referencia temática.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La mano que mueve los hilos, de Miyuki Miyabe, tiene 384 páginas en tapa blanda, único formato disponible. Es un volumen para leer en casa con calma, marcar sospechas a lápiz y prestarlo cuando se termine. Quien suela leer misterio en Kindle tendrá que adaptarse aquí al papel.",
+      "texto": "Salamandra publica La mano que mueve los hilos en tapa blanda, con 384 páginas. Esta edición en castellano de Miyuki Miyabe lleva el ISBN 9791387640934. El volumen corresponde a la publicación de Salamandra del 11 de junio de 2026.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo cazar a tu asesino, de Bella Mackie, comparte con La mano que mueve los hilos, de Miyuki Miyabe, el interés por la intriga relacionada con acciones ocultas. La diferencia está en el conflicto anunciado: Bella Mackie plantea la búsqueda de un asesino, mientras que Miyuki Miyabe utiliza la imagen de una mano que controla los hilos. El primer título apunta a una persecución; el segundo, a la manipulación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410257382"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "da1bb7008988a01d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

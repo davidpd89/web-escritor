@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una guía sobre libros y remedios literarios, firmada por Ella Berthoud y Susan Elderkin. Quien prefiera una novela o una lectura breve debe contar con sus 430 páginas.",
+      "texto": "Ella Berthoud y Susan Elderkin proponen curarnos con libros en Manual de remedios literarios. Funciona como guía de remedios literarios, no como una novela ni como un ensayo sobre un solo autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Manual de remedios literarios: Cómo curarnos con libros: 98 (El Ojo del Tiempo), de Ella Berthoud y Susan Elderkin, viene en tapa blanda en la edición de Ediciones Siruela. Con 430 páginas, funciona como libro de consulta en casa: abrir por una entrada, marcar páginas y volver cuando haga falta. Para trayectos cortos resulta menos cómodo que un volumen breve, porque su uso natural es por partes y no de una sentada.",
+      "texto": "Ediciones Siruela edita Manual de remedios literarios: Cómo curarnos con libros: 98 (El Ojo del Tiempo) en tapa blanda. El volumen tiene 430 páginas en castellano y no figura en Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cine sin palabras: 118 Películas mudas imprescindibles ordena referencias de cine mudo. Manual de remedios literarios: Cómo curarnos con libros: 98 (El Ojo del Tiempo) ordena en cambio remedios hechos con libros.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412835687"
       ]
     }
   ],

@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la expresión poética de la derrota. Sus 48 páginas permiten abordar el poemario en sesiones breves, frente a quienes buscan una narración extensa con una trama desarrollada.",
+      "texto": "Omar Medina convierte una ciudad radiante y una batalla perdida en el eje de Pasajes de la ciudad radiante: Poemario sobre una batalla perdida. Son 48 páginas de poesía en castellano publicadas por Ediquid. La batalla perdida, no el dormir, marca este poemario breve de Omar Medina.",
       "evidencias": [
+        "autores",
         "titulo",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 48 páginas en un volumen breve que permite releer y señalar versos sobre el papel. La edición Kindle facilita alternar la lectura de poemas con otras obras digitales y recuperar pasajes desde el móvil.",
+      "texto": "Ediquid ofrece a Omar Medina en tapa blanda y Kindle para su ciudad radiante. El poemario impreso sobre una batalla perdida suma 48 páginas en castellano. Kindle deja esos pasajes poéticos sin el volumen de 48 páginas.",
       "evidencias": [
+        "editorial",
+        "autores",
+        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La piel soñando: Poemario sobre dormir y despertar, también de Omar Medina, comparte autor y forma de poemario temático. Pasajes de la ciudad radiante: Poemario sobre una batalla perdida cambia el motivo al de una batalla perdida y una ciudad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789564242118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "460d58ecdd2d5ed1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

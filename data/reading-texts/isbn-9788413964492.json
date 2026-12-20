@@ -1,27 +1,49 @@
 {
   "id": "isbn-9788413964492",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la arquitectura de Valencia y en el dibujo como forma de mirarla, con textos breves y 80 páginas de recorrido visual. Quien busque una novela, una guía turística al uso o un manual general de dibujo no encontrará aquí ese planteamiento.",
+      "texto": "Valencia dibujada desde su arquitectura ordena Valencia a trazos: expresión poligráfica arquitectónica. El volumen se dirige a quien mira la ciudad mediante el trazo y la representación gráfica de sus edificios.",
+      "evidencias": [
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Valencia se recorre a trazos mediante su arquitectura en las 80 páginas de Valencia a trazos: expresión poligráfica arquitectónica. Juan Serra Lluch firma el volumen junto a Torres Barchino, publicado por Universitat Politècnica de València.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "categorias"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para llevarlo durante un paseo y consultar sus 80 páginas sobre la marcha. Su extensión corta lo hace manejable para una lectura en una sola sentada y para releerlo por fragmentos.",
+      "texto": "80 páginas en tapa blanda forman Valencia a trazos: expresión poligráfica arquitectónica, de Universitat Politècnica de València. Es el único formato citado para este recorrido gráfico por la arquitectura de Valencia.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fallas de cartón. Materiales, procesos y técnicas tradicionales (ARTEfactum) comparte el interés material valenciano, pero se ocupa de las Fallas y el cartón frente a la arquitectura dibujada. Historia de la construcción. Origen y consolidación de una disciplina. Homenaje al profesor Santiago Huerta (Institucional) amplía el foco a una disciplina entera.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788413963716",
+        "isbn-9788413964683"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "944cee952c220d27",
+  "fuente_hash": "ffb1a96d478836bd",
   "origen": "meta-web"
 }

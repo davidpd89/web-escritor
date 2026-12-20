@@ -1,31 +1,44 @@
 {
   "id": "isbn-9791388206818",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Geopolítica, politica exterior, hipocresia y politica internacional: desmentelan el orden y su sistema jurídico internacional, de Ibrahima Traore, encaja con quien busca poder y política y derecho con foco en política internacional. Quien busque una novela o un manual técnico de otra materia no encaja aquí, porque la editorial lo incluye en derecho, poder y política y consta de 300 páginas de ensayo.",
+      "texto": "Geopolítica, politica exterior, hipocresia y politica internacional: desmentelan el orden y su sistema jurídico internacional, de Ibrahima Traore, examina el orden internacional y su entramado jurídico desde la política exterior. Se extiende a lo largo de 300 páginas editadas por Avant Editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Geopolítica, politica exterior, hipocresia y politica internacional: desmentelan el orden y su sistema jurídico internacional, de Ibrahima Traore, está en Tapa blanda. Con 300 páginas, esa edición permite anotar márgenes y volver atrás con facilidad, útil para una lectura de consulta y estudio.",
+      "texto": "Avant Editorial edita Geopolítica, politica exterior, hipocresia y politica internacional: desmentelan el orden y su sistema jurídico internacional en tapa blanda, con 300 páginas y ISBN 9791388206818. No figura edición en Kindle ni audiolibro dentro de sus formatos disponibles.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "autores",
+        "formato_edicion",
         "numero_paginas",
+        "isbn13",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de \"Mientras el Imperio siga ahí\" (Una conversación): 46, de Carl Schmitt, planteado como conversación, Geopolítica, politica exterior, hipocresia y politica internacional: desmentelan el orden y su sistema jurídico internacional se estructura como crítica del sistema jurídico internacional. Frente a Género y derechos humanos, de Andrés GARCÍA INDA, desplaza el eje hacia la geopolítica y la política exterior.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788484651178",
+        "isbn-9788419188359"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8be05e66b821976",
-  "origen": "meta-web"
+  "fuente_hash": "f5576f5bf79c4455",
+  "origen": "gemini-web"
 }

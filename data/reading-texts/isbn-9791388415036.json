@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de aventuras y humor en cómic, público al que se dirige El extraño periplo de Lucas de andrade de Pepe Macías. No encaja con quien busca novela de aventuras sin ilustración, porque la obra es cómic y tiene 150 páginas.",
+      "texto": "Las aventuras de Lucas de andrade constituyen el asunto de El extraño periplo de Lucas de andrade, de Pepe Macías. La obra combina aventura y humor dentro del cómic y la novela gráfica, con un personaje identificado en el propio título como centro del recorrido narrativo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura en edición de Serendipia Editorial, con 150 páginas que resisten mejor el uso y el préstamo. Sin tapa blanda ni digital en los formatos disponibles, esa es la edición a considerar si se quiere conservar el dibujo.",
+      "texto": "El extraño periplo de Lucas de andrade tiene 150 páginas y se presenta en tapa dura. Serendipia Editorial publica esta edición de Pepe Macías en castellano el 17 de septiembre de 2026, con el ISBN 9791388415036.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Astérix y los normandos. Edición especial, de René Goscinny, comparte con El extraño periplo de Lucas de andrade el planteamiento de aventura y humor en una obra gráfica. El primero identifica a Astérix y a los normandos como referentes de su historia, mientras que Pepe Macías centra su título en el periplo de Lucas de andrade.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788469646472"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "40e0775500cc73e4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

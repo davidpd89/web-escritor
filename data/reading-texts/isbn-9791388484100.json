@@ -4,27 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ghost Writer de Akari Kajimoto encaja con lectores de Cómic y novela gráfica que buscan romance con Fantasía y Romantasy en formato largo. Al constar de 640 páginas en un solo tomo, no encaja con quien prefiere lecturas breves o antologías cortas.",
+      "texto": "La crisis de Tsugumi Higurashi, un joven escritor que regresa a la vivienda abandonada donde creció, constituye el punto de partida de Ghost Writer. La obra de Akari Kajimoto combina esa experiencia personal con elementos de fantasía y romance, dentro del cómic juvenil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El regreso de Tsugumi Higurashi al hogar familiar articula la historia de Ghost Writer. Akari Kajimoto parte de una crisis personal surgida un año después del debut literario del protagonista y sitúa la narración en una vivienda abandonada, dentro de una obra clasificada como fantasía y romance.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ghost Writer solo está en Tapa blanda, con 640 páginas en la edición de Moztros Producciones SL. Al reunir la historia en un único volumen, permite avanzar sin cambios de tomo y conservarlo completo en la estantería.",
+      "texto": "Ghost Writer reúne 640 páginas en una edición de tapa blanda publicada en castellano. Moztros Producciones SL edita la obra de Akari Kajimoto con fecha del 17 de diciembre de 2026.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "idioma",
+        "edicion",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hogar de la brisa y el dragon 02 permite establecer una comparación temática con Ghost Writer por la presencia del hogar en sus planteamientos, aunque la obra de Akari Kajimoto concreta ese regreso en la crisis de Tsugumi Higurashi. El país donde el dragón hace llover nº 01: 1 (Manhwa) ofrece otra referencia de narrativa gráfica fantástica, mientras Ghost Writer combina esa vertiente con el romance y la experiencia de un joven escritor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388055966",
+        "isbn-9791387920722"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ff1ae1f2503f3e2",
-  "origen": "meta-web"
+  "fuente_hash": "bfba6f9b790e9002",
+  "origen": "copilot-web"
 }

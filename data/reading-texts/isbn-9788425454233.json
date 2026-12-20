@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788425454233",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrapados en el miedo: Fobias y ansiedad (fuera de colección) de Manuel Villegas encaja con lectores interesados en psicología que quieren entender fobias y ansiedad desde el ensayo. No encaja con quien busque manual clínico con protocolos o una novela sobre miedo.",
+      "texto": "Las fobias y la ansiedad son los dos asuntos principales de Atrapados en el miedo: Fobias y ansiedad (fuera de colección). Manuel Villegas aborda el miedo desde el campo de la psicología, por lo que la obra se relaciona con el interés por comprender estas manifestaciones y su dimensión psicológica.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,19 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Atrapados en el miedo: Fobias y ansiedad (fuera de colección) de Manuel Villegas está en Tapa blanda, edición de Herder Editorial en castellano. Sus 224 páginas permiten lectura seguida en pocos días y anotaciones al margen sin abrirse como un manual de gran formato. Esa extensión lo hace cómodo para llevar a terapia, a clase o en el bolso.",
+      "texto": "Atrapados en el miedo: Fobias y ansiedad (fuera de colección) tiene una edición de 224 páginas en tapa blanda. Herder Editorial publica el volumen en castellano, con el ISBN 9788425454233 y fecha editorial del 28 de septiembre de 2026.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Miedo, pánico, fobias (fuera de colección) comparte con Atrapados en el miedo: Fobias y ansiedad (fuera de colección) el estudio de las respuestas psicológicas relacionadas con el miedo. Giorgio Nardone incluye expresamente el pánico entre los asuntos de su libro, mientras que Manuel Villegas destaca la ansiedad junto a las fobias. Ambos pertenecen a publicaciones identificadas como fuera de colección.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425454837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28aaefdb9606b9e6",
-  "origen": "meta-web"
+  "fuente_hash": "d6e5a1e40ef95ccd",
+  "origen": "copilot-web"
 }

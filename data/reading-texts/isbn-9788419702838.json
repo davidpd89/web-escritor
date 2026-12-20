@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Olivia Hayle construye Juego de mentiras como romance de 480 páginas, para quien disfruta de una relación desarrollada con calma. Quien busque una lectura breve o evite el romance tendrá una extensión considerable en contra.",
+      "texto": "Juego de mentiras, de Olivia Hayle, se presenta como una novela romántica vinculada editorialmente a la ficción juvenil. El título introduce las mentiras como elemento temático y sitúa la obra entre las lecturas sentimentales que incorporan el engaño como referencia.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "480 páginas se notan en la mano en tapa blanda, aunque esa edición se presta y se deja en la mesilla sin problema. En Kindle, el mismo texto pesa lo que pesa el lector y se lee bien en trayectos largos.",
+      "texto": "Juego de mentiras ofrece tapa blanda y Kindle. La edición impresa de Chic reúne 480 páginas en castellano, mientras Kindle constituye la alternativa digital de la novela de Olivia Hayle.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Danza de mentiras, de Brittney Arena, comparte con Juego de mentiras, de Olivia Hayle, la presencia del engaño como elemento anunciado desde el título. La primera relaciona las mentiras con una danza, mientras la segunda las presenta como un juego dentro de una obra clasificada como romance.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410116252"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b4575433dc04fa13",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

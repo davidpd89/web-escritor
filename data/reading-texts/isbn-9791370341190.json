@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El fútbol es el tema central de Susaeta - Gran atlas de fútbol (Deportes de élite), de Manuela Román. Se trata de un libro infantil de 96 páginas relacionado con la consulta y el conocimiento de este deporte. Encaja con niños interesados en aprender sobre fútbol mediante un atlas, pero no con quienes buscan una novela deportiva protagonizada por personajes ficticios.",
+      "texto": "El fútbol como atlas guía Susaeta - Gran atlas de fútbol (Deportes de élite), de Manuela Román, para público infantil. Su planteamiento es de consulta visual sobre el deporte, dentro de Deportes de élite.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Susaeta - Gran atlas de fútbol (Deportes de élite) se presenta en tapa dura y tiene 96 páginas. Susaeta Ediciones publica esta versión física en castellano, adecuada para colocar en una estantería y consultar directamente sus contenidos sobre fútbol. La encuadernación rígida también permite utilizarlo como libro de consulta habitual y conservarlo como regalo.",
+      "texto": "Manuela Román firma Susaeta - Gran atlas de fútbol (Deportes de élite) en una edición de Susaeta Ediciones fechada el 19 de mayo de 2026. Son 96 páginas en tapa dura y en castellano, con ISBN 9791370341190. Kindle y audiolibro quedan fuera de sus formatos registrados.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
+        "isbn13",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los récords del fútbol contados por los Futbolísimos, de Varios autores, también pone el fútbol en el centro. Susaeta - Gran atlas de fútbol (Deportes de élite) se diferencia porque Manuela Román lo plantea como atlas y no como récords contados por los Futbolísimos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410558762"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "df6a6d02b5190afe",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

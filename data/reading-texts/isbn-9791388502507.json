@@ -1,26 +1,41 @@
 {
   "id": "isbn-9791388502507",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja el aprendizaje de la lectura en alumnado TEA en primer ciclo de primaria y busca una propuesta de intervención concreta. No encaja con quien busque una novela o una lectura general sobre educación, porque el libro de María Isabel Berbegall Llidó se centra en esa etapa y en ese alumnado.",
+      "texto": "María Isabel Berbegall Llidó propone una intervención para el aprendizaje de la lectura en alumnado TEA. El destinatario escolar queda acotado al primer ciclo de primaria en el propio título.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato manejable para consultar la propuesta en el aula o en casa. Con 80 páginas, se lleva con facilidad y se puede anotar o marcar sin el peso de un volumen mayor.",
+      "texto": "Palmito Books lo edita en tapa blanda, con 80 páginas en castellano. No figuran Kindle ni audiolibro para esta propuesta de María Isabel Berbegall Llidó.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El aprendizaje de la lectoescritura en Educación Infantil. Recursos que pueden facilitar su adquisición: las TIC y la PDI, de María Chumillas Pérez, se sitúa en Educación Infantil y nombra las TIC y la PDI. Este libro, en cambio, se centra en alumnado TEA y en primer ciclo de primaria.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388535024"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "11f626ac9b5cec74",
+  "fuente_hash": "75b46ac2d2c40c96",
   "origen": "meta-web"
 }

@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 7 de la colección de cómics de Lars Jansson, pensada para quienes disfrutan del humor, la fantasía y la viñeta. Quien busque prosa extensa o un relato ajeno a este universo gráfico lo notará en sus 96 páginas.",
+      "texto": "MUMIN 7 - La colección completa de cómics de Lars Jansson reúne cómics de Lars Jansson con Tove Jansson como coautora. Quien sigue la colección completa llega aquí al volumen identificado con el 7 en el título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura protege las 96 páginas ilustradas de Tove Jansson y Lars Jansson frente al manejo repetido o el regalo. Es el formato disponible para esta entrega sin versión de bolsillo ni de audio.",
+      "texto": "96 páginas en tapa dura, en castellano, publica Salamandra para MUMIN 7 - La colección completa de cómics de Lars Jansson, de Tove Jansson y Lars Jansson, con fecha de publicación 2026-06-04. El Kindle ofrece la versión digital de este volumen de cómics frente al álbum impreso en tapa dura. No hay tapa blanda entre los formatos disponibles, así que en papel la única encuadernación es la tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Notas desde una isla: 62 (Tour de force), de Tove Jansson, este volumen reúne tiras de cómic con firma compartida en lugar de centrarse solo en ese texto. Con Babs nº 01: 1 (Humor), de Garth Ennis, Jacen Burrows, Andy Troy, Lee Loughridge, se distingue por el tono y la autoría.",
+      "texto": "Notas desde una isla: 62 (Tour de force) también lleva la firma de Tove Jansson, pero se sitúa en una cabaña en un islote rocoso del golfo de Finlandia. MUMIN 7 - La colección completa de cómics de Lars Jansson, en cambio, es recopilación de cómics.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399173185",
-        "isbn-9791388101274"
+        "isbn-9791399173185"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7196faa8fec6fd2d",
-  "origen": "gemini-web"
+  "fuente_hash": "8848f5900b10e05d",
+  "origen": "meta-web"
 }

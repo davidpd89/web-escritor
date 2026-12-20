@@ -4,21 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una obra breve, de 112 páginas, firmada por Véronique Olmi. No encaja con quien busque cómic, literatura infantil o una novela extensa para varias semanas.",
+      "texto": "Véronique Olmi titula Orilla del mar una obra de 112 páginas publicada por Editorial Contraseña. La orilla del título fija un espacio costero como referencia y la brevedad permite leerla como una pieza concentrada. Frente a novelas extensas, su escala queda definida por esas 112 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, adecuada para leer sus 112 páginas en desplazamientos y guardarla sin ocupar mucho espacio. Es el único formato de esta edición de Editorial Contraseña, así que no hay alternativa en tapa dura o digital entre las opciones indicadas.",
+      "texto": "Editorial Contraseña ofrece Orilla del mar, de Véronique Olmi, en tapa blanda como único formato. La edición en castellano consta de 112 páginas y lleva el ISBN 9788412856781. Su fecha editorial es 2026-03-25, sin Kindle disponible.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Andar, de Thomas Bernhard, reduce su título a un verbo, frente a Orilla del mar, de Véronique Olmi. Bestias (SIN COLECCION), de Joyce Carol Oates, pone las bestias en el título, mientras Olmi se queda con la orilla y 112 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788412856750",
+        "isbn-9788412421538"
       ]
     }
   ],

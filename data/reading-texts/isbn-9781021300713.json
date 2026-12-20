@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en formas breves y quiere conocer los sonetos de A Melián Lafinur. Sonetos Y Triolets, con 78 páginas, no conviene a quien busque una novela o una antología extensa.",
+      "texto": "A Melián Lafinur reúne en Sonetos Y Triolets dos formas poéticas nombradas sin rodeos en el título. Quien lee poesía buscando sonetos y también triolets tiene aquí ambas en un mismo libro en castellano, clasificado en poesía.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la única opción y se adapta bien a un libro de 78 páginas para leer por poemas. La edición de Legare Street Press permite llevarlo encima y releer los textos favoritos.",
+      "texto": "78 páginas forman Sonetos Y Triolets de A Melián Lafinur, un poemario breve frente a los volúmenes de historia del mismo sello. Legare Street Press lo publicó el 2023-07-18 en tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sonetos... de Miguel Sánchez Pesquera se limita en el título a los sonetos, mientras Sonetos Y Triolets suma además los triolets. Cantos Pastorales... de Alexander Pope cambia el anuncio formal por cantos pastorales, otro tipo de composición poética.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021257963",
+        "isbn-9781021290861"
       ]
     }
   ],

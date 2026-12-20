@@ -4,34 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores aficionados a la historia del fútbol europeo y a los acontecimientos deportivos que trascienden el resultado de un partido. Su concentración en una conquista continental concreta lo diferencia de los manuales de entrenamiento o técnica futbolística.",
+      "texto": "Interesa a lectores atraídos por la crónica deportiva cruzada con la historia del bloque del Este. Steaua 86. La balada roja de Ceaucescu: Crónica de la primera Copa de Europa ganada por un equipo del bloque del Este y de la derrota más dolorosa del Barça (Fútbol), de Julio Ocampo Fortuna, condensa el relato en 136 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra examina la conquista de la Copa de Europa por un club procedente del bloque del Este. Julio Ocampo Fortuna adopta el formato de crónica para abordar tanto la victoria del Steaua como la derrota del Barça, dos perspectivas del mismo acontecimiento deportivo.",
+      "texto": "El enfoque gira en torno a la primera Copa de Europa conquistada por un club del bloque del Este y a la derrota del Barça que el título sitúa como la más dolorosa. Publicado por Libros de Ruta el 2026-05-26 en castellano, vincula fútbol y contexto político.",
       "evidencias": [
         "titulo",
-        "autores"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece una crónica futbolística de 136 páginas en castellano, adecuada para llevar de viaje o leer en trayectos habituales. Su extensión y concentración en un acontecimiento deportivo concreto permiten completar la lectura en pocas sesiones sin abordar una historia general del fútbol europeo. Como regalo, su temática tiene especial relación con los aficionados al Barça y con quienes se interesan por la conquista de la Copa de Europa por un equipo del bloque del Este.",
+      "texto": "Libros de Ruta publica Steaua 86. La balada roja de Ceaucescu únicamente en Tapa blanda, con una extensión de 136 páginas en castellano. Esta crónica de Julio Ocampo Fortuna corresponde al ISBN 9791387955328 y salió el 2026-05-26 sin edición en digital ni en tapa dura.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "titulo",
-        "categorias"
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de La pelota es nuestra: El estilo del Barça: un siglo construyendo una manera de jugar (No ficción), de Martí Perarnau, centrada en la evolución estilística del club, aquí el foco recae en un partido y un régimen concreto. Respecto a La forja de la gloria: Breve historia del Real Madrid contada por un filósofo aficionado al fútbol (NO FICCIÓN), de Antonio Escohotado, Jesús Bengoechea, no comparte rivalidad española sino el cruce entre fútbol y memoria histórica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467064001",
+        "isbn-9791388139307"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8e75314fde2a303a",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

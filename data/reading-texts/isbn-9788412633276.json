@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía con romance que aceptan una novela de 312 páginas de Laura G. W. Messer. Quien evite lo fantástico o busque una lectura realista contemporánea quedará fuera de su propuesta.",
+      "texto": "Laura G. W. Messer firma Piel de fuego, fantasía con romance en 312 páginas. LiterUp Ediciones lo presenta fuera de una serie numerada en el título.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
         "numero_paginas",
-        "autores"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, adecuada para leer en casa o llevar en una bolsa sin el volumen de una edición rígida. Sus 312 páginas mantienen un tamaño intermedio para lectura seguida.",
+      "texto": "312 páginas en tapa blanda forman la presentación de LiterUp Ediciones para Piel de fuego. El ISBN es 9788412633276 y la fecha editorial, 2024-09-23. No figuran Kindle ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Lamento de la Sirena, de Libertad Delgado Rodríguez, pone una sirena en el título frente al fuego de Piel de fuego. Feral (Matchstories Romance Paranormal), de Nira Strauss, explicita el romance paranormal en su propio título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412633207",
+        "isbn-9788427055186"
       ]
     }
   ],

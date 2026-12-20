@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historia de amor inesperada Vol. 4, de PIBI, encaja con quien sigue una serie romántica en cómic y novela gráfica y ya conoce los volúmenes previos. Sus 256 páginas en tapa blanda piden continuidad; quien busque una historia autoconclusiva en prosa no la encontrará aquí.",
+      "texto": "El título Historia de amor inesperada Vol. 4 identifica este libro como el volumen 4 de la obra de PIBI. Se trata de una historia romántica presentada en formato de cómic o novela gráfica, por lo que combina una trama sentimental con narración visual.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Historia de amor inesperada Vol. 4 ofrece 256 páginas manejables de Tsubaki para llevar en bolsa y leer a ratos. El título lo identifica como el n.º 4, por lo que el formato ligero facilita guardar la colección ordenada en estantería.",
+      "texto": "Historia de amor inesperada Vol. 4 se publica en tapa blanda, con 256 páginas. Tsubaki firma esta edición en castellano, fechada el 17 de septiembre de 2026 e identificada con el ISBN 9791388074912.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "editorial",
-        "edicion"
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia de amor inesperada Vol. 5, de PIBI, continúa la misma historia romántica y presenta a Tae-jun y Won-young ante una nueva oportunidad para su relación. La diferencia es la numeración: Historia de amor inesperada Vol. 4 lleva el número 4 en el título, mientras que el volumen 5 identifica una entrega posterior centrada en la continuidad de ese vínculo sentimental.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388441332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3799d6988f0351ba",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

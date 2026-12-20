@@ -1,28 +1,42 @@
 {
   "id": "isbn-9781021230553",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tratado Elemental Del Derecho De Obligaciones Según El Libro Iv Del Código Civil Español..., de Julio Otero Y Valentín, encaja con quien estudia el derecho de obligaciones según el libro IV del Código Civil español. Sus 532 páginas ofrecen un tratado elemental para el estudio. No encaja con quien busque jurisprudencia actual o derecho comparado.",
+      "texto": "Obligaciones según el Libro Iv del Código Civil Español: ese es el objeto del tratado elemental de Julio Otero Y Valentín. Sus 532 páginas indican un desarrollo extenso de esa parte del código.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda. Con 532 páginas, es un volumen de estudio para la mesa y la consulta continuada. La tapa blanda facilita marcar los apartados del tratado y volver a ellos.",
+      "texto": "532 páginas en tapa blanda contienen el Tratado Elemental Del Derecho De Obligaciones Según El Libro Iv Del Código Civil Español... de Julio Otero Y Valentín. Legare Street Press lo edita en castellano el 2023-07-18 y no consta en Kindle ni audiolibro, así que la consulta del Libro Iv queda en ese impreso extenso.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tratado Del Contrato De Aseguracion O Seguros comparte la forma de tratado jurídico sobre una materia contractual. Aquí el centro son las obligaciones según el Libro Iv del Código Civil Español, no un contrato de seguros.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021229274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5349bd7f30bf6b22",
+  "fuente_hash": "982a991298f0a2c5",
   "origen": "meta-web"
 }

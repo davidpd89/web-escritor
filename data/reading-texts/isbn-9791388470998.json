@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Los hijos de Leonardo, de Ángel López Bajón, como novela histórica de 548 páginas. Esa extensión pide varias sesiones y encaja con lectores que reservan tiempo a libros largos de época. Quien prefiera ambientación actual o terminar en dos tardes encontrará aquí una lectura más larga.",
+      "texto": "Ángel López Bajón firma Los hijos de Leonardo, una novela histórica de extensión amplia con 548 páginas. Responde a quienes buscan ficción ambientada en el pasado con desarrollo prolongado.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Autografía es en tapa blanda y alcanza 548 páginas. En papel se puede marcar el avance, volver a capítulos anteriores y dejarlo en mesilla entre sesiones. Por grosor, resulta más de lectura en casa que de llevar a diario en un bolso pequeño.",
+      "texto": "Editorial Autografía distribuye Los hijos de Leonardo en tapa blanda y castellano, con 548 páginas. No figura edición en tapa dura ni soporte digital entre los formatos disponibles.",
       "evidencias": [
         "editorial",
+        "titulo",
         "formatos_disponibles",
+        "idioma",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blanca de Davalillo, de Jesús María López-Davalillo, López de Torre: Blanca de Davalillo, de Jesús María López-Davalillo, López de Torre. comparte el marco de novela histórica, aunque con otro foco cronológico y territorial. Contra Cruzada: Una novela histórica y bélica sobre el conflicto en Medio Oriente y la radicalización yihadista, de Guillermo Calderón López: Contra Cruzada: Una novela histórica y bélica sobre el conflicto en Medio Oriente y la radicalización yihadista, de Guillermo Calderón López. se inclina hacia el conflicto bélico contemporáneo, lejos del planteamiento de Ángel López Bajón.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388445316",
+        "isbn-9786072994287"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eba27e7b6d99a3be",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

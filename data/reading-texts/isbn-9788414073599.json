@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que se acercan a Robin Hood en un cuadernillo de solo 12 páginas. Quien busque una novela de aventuras desarrollada necesitará una extensión mayor que esta.",
+      "texto": "Robin Hood protagoniza Fábulas, leyendas y mitos: Las aventuras de Robin Hood, de Cristina Benito Sánchez. Quien busca aventuras infantiles en un cuadernillo de 12 páginas tiene aquí ese personaje.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fábulas, leyendas y mitos: Las aventuras de Robin Hood, de Cristina Benito Sánchez, viene en edición grapada de Editorial Luis Vives, con 12 páginas en castellano. Es un cuadernillo breve, manejable para una lectura compartida corta y para llevarlo junto a otros títulos de Fábulas, leyendas y mitos sin cargar un libro grueso. Quien busque tapa dura, Kindle o audiolibro no tiene esa alternativa en los formatos disponibles.",
+      "texto": "Robin Hood llega en un grapado de Editorial Luis Vives de solo 12 páginas, en castellano y fechado el 15 de marzo de 2026. Fábulas, leyendas y mitos: Las aventuras de Robin Hood, de Cristina Benito Sánchez, consta como tapa blanda. No aparecen Kindle ni audiolibro entre las opciones.",
       "evidencias": [
         "titulo",
-        "autores",
         "edicion",
         "editorial",
         "numero_paginas",
         "idioma",
+        "fecha_publicacion",
+        "autores",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fábulas, leyendas y mitos: La creación del Sol y de la Luna comparte cabecera y autora, Cristina Benito Sánchez. Fábulas, leyendas y mitos: Las aventuras de Robin Hood cambia el mito de origen por las aventuras de Robin Hood.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788414073629"
       ]
     }
   ],

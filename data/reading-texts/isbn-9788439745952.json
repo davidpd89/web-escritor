@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una vida buscando se dirige a lectores habituales de narrativa contemporánea que buscan una obra de extensión media. Sus 312 páginas encajan menos con quienes prefieren relatos breves o buscan específicamente una lectura de género fantástico.",
+      "texto": "Una vida en busca de algo, sin objeto declarado, es el planteamiento titular de Kae Tempest. Conviene a quien acepta entrar en una novela desde esa indeterminación inicial.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 312 páginas en papel y conservar el ejemplar en la biblioteca personal. La edición Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de letra sin transportar el volumen físico.",
+      "texto": "Random House lo publica con 312 páginas en tapa blanda. Kindle aparece como formato alternativo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cometas en el cielo / The Kite Runner, de Khaled Hosseini, el contraste titular es claro. Tempest nombra una vida buscando; Hosseini, cometas en el cielo, con título también en inglés.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073865692"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d4b9a7bc1525ccd0",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

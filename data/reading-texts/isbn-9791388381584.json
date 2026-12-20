@@ -4,38 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de Biografías y memorias y Ensayo que se acercan a un texto de Pedro Sevilla en la Biblioteca de la Memoria, Serie Menor. Con 228 páginas, no encaja con quien busca una novela de ficción o un manual práctico paso a paso.",
+      "texto": "El pueblo, ya sabéis: 161 (Biblioteca de la Memoria, Serie Menor) reúne recuerdos de Pedro Sevilla vinculados a Arcos de la Frontera. La obra retrata las celebraciones tradicionales y los espacios donde transcurrieron su infancia, juventud y vida adulta, combinando memoria personal y descripción de la localidad.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Pedro Sevilla organiza sus recuerdos de Arcos de la Frontera en dos partes diferenciadas. La primera recorre la Navidad, el verano, la Feria y la Semana Santa; la segunda incorpora fotografías para evocar calles y habitantes de la localidad. El título procede de un poema de Julio Mariscal, cuya relación con el autor aporta una dimensión de homenaje literario.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, ligera para sus 228 páginas y cómoda para leer fuera de casa. Al ser el único formato de los formatos disponibles, la decisión es leerlo en papel, con un ejemplar fácil de transportar.",
+      "texto": "Las 228 páginas de El pueblo, ya sabéis: 161 (Biblioteca de la Memoria, Serie Menor) están encuadernadas en tapa blanda. Editorial Renacimiento publica esta edición en castellano, dentro de Biblioteca de la Memoria, Serie Menor, con fotografías que acompañan los recuerdos de Pedro Sevilla.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Walden: La vida en los bosques (NARRATIVA), de Henry David Thoreau, por el vínculo con la memoria y la reflexión personal. Frente a Mi vida: instrucciones de uso (Best Seller | Ficción), de Marian Keyes, este título de Pedro Sevilla se sitúa en Biografías y memorias y Ensayo, no en ficción.",
+      "texto": "Liberty en la mar y en la tierra: Relatos de mar y tierra: travesías de una mujer navegante en busca de nuevos horizontes y sueños (Serie Liberty) comparte con El pueblo, ya sabéis: 161 (Biblioteca de la Memoria, Serie Menor) el uso de experiencias personales para construir un relato de lugares y vivencias. Pepa Fernandez Lastra se centra en travesías marítimas y terrestres, mientras Pedro Sevilla reconstruye su vínculo con Arcos de la Frontera mediante recuerdos y fotografías.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466343138",
-        "isbn-9788411724524"
+        "isbn-9788409957262"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2cd62c3e1e1eab3",
-  "origen": "meta-web"
+  "fuente_hash": "b0f4138868588e54",
+  "origen": "copilot-web"
 }

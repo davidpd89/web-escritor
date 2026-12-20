@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil y juvenil interesado en visitar un museo y en temas de divulgación científica. Quien busque una historia de ficción con personajes tendrá menos encaje con Arboretum: Visita Nuestro Museo.",
+      "texto": "Arboretum: Visita Nuestro Museo, de Tony Kirkham, acerca el mundo de los árboles al público infantil mediante una propuesta presentada como visita a un museo. Su orientación hacia la divulgación científica lo sitúa entre las publicaciones infantiles dedicadas al conocimiento de la naturaleza.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa dura, con 112 páginas en un volumen resistente para hojear Arboretum: Visita Nuestro Museo en casa, en clase o durante una consulta repetida. Ese formato ayuda a conservarlo si lo manipulan lectores infantiles y juveniles, y también lo hace más adecuado para regalarlo que un cuadernillo flexible.",
+      "texto": "El Chico Amarillo publicó Arboretum: Visita Nuestro Museo en tapa dura, con una extensión de 112 páginas. Esta edición en castellano de la obra de Tony Kirkham lleva fecha editorial 2022-11-07.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El espacio (A ver, a ver), de Anna MILBOURNE, comparte con Arboretum: Visita Nuestro Museo la orientación hacia el conocimiento científico para el público infantil. La diferencia está en el objeto de estudio: Tony Kirkham presenta un museo dedicado a los árboles, mientras que Anna MILBOURNE centra su publicación en el espacio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781474908047"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2dabf12d95af852b",
-  "origen": "meta-web"
+  "fuente_hash": "c1174578f2605441",
+  "origen": "copilot-web"
 }

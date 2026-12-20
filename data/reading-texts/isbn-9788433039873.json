@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788433039873",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aaron T. Beck encabeza un equipo de seis autores en Terapia cognitiva de la depresion (Biblioteca de psicologia): 297, con 480 páginas. Su terreno es la psicología aplicada a la depresión, no la autoayuda breve ni la narrativa.",
+      "texto": "Aaron T. Beck encabeza un equipo de seis autores en Terapia cognitiva de la depresion (Biblioteca de psicologia): 297. Sus 480 páginas lo sitúan como manual de psicología para formación profesional adulta.",
       "evidencias": [
         "autores",
         "titulo",
@@ -14,16 +14,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "480 páginas de consulta se manejan en tapa blanda sobre una mesa, marcando capítulos para volver a ellos. Desclée de Brouwer no ofrece otro formato disponible.",
+      "texto": "Desclée de Brouwer publica Terapia cognitiva de la depresion (Biblioteca de psicologia): 297 en tapa blanda. El volumen tiene 480 páginas y no consta en Kindle ni en audiolibro.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La confianza en psicoterapia: 282 (Biblioteca de Psicología) comparte colección y ámbito psicoterapéutico. Terapia cognitiva de la depresion (Biblioteca de psicologia): 297 se limita a la terapia cognitiva y a la depresion, mientras aquel título se centra en la confianza.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433032775"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29731aceb31315b4",
+  "fuente_hash": "17666b87392fa9ce",
   "origen": "meta-web"
 }

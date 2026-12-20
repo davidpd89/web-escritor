@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de historias de amor contemporáneas y busca una novela de Silvia Sáez en castellano de 440 páginas. No encaja con quien necesita un manual técnico o un ensayo, porque es una narración centrada en relaciones personales.",
+      "texto": "Silvia Sáez titula su novela Querida Srta. Santa Clausura, publicada por Roca Editorial. Con 440 páginas, quien busca romance extenso con ese guiño navideño en el título tiene aquí esos datos.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 440 páginas se leen cómodas en casa y quedan bien para regalo. Al estar solo en ese formato, no hay opción Kindle ni audiolibro para elegir.",
+      "texto": "440 páginas suma Roca Editorial en tapa blanda para Querida Srta. Santa Clausura (Novela). No consta Kindle ni audiolibro entre los formatos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Navidades (in)voluntarias: Una comedia romántica navideña feel-good de grumpy x sunshine y magia inesperada, de Silvia Dela, comparte marco romántico y referencia estacional en el título. Difiere al anunciarse como comedia romántica, frente al título epistolar Querida Srta. Santa Clausura (Novela) de Silvia Sáez.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409921010"
       ]
     }
   ],

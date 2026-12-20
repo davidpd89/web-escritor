@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a quienes siguen el ajedrez y las historias de precocidad en este ámbito, menos indicada para lectores que busquen ficción o guías de aperturas. Faustino Oro. Descubriendo a un prodigio, de Jorge Rosito, cuenta con 192 páginas. Quien no sienta curiosidad por el perfil biográfico del protagonista puede pasar de largo.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Editorial la Casa del Ajedrez reúne 192 páginas fáciles de sostener en lectura continuada o consulta puntual. Como regalo, Faustino Oro. Descubriendo a un prodigio funciona bien para aficionados al tablero que prefieran el papel.",
+      "texto": "Jorge Rosito centra Faustino Oro. Descubriendo a un prodigio en el perfil biográfico de un ajedrecista asociado a la ocio y aficiones. Publicado por Editorial la Casa del Ajedrez el 2026-11-16, reúne 192 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Con 192 páginas, Faustino Oro. Descubriendo a un prodigio figura en el catálogo bajo Tapa blanda · Editorial la Casa del Ajedrez. Es la única opción recogida para el ISBN 9791399289244.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "isbn13",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Campeones sin corona, de Akiba Rubinstein, este título comparte el enfoque sobre figuras del ajedrez, aunque aquí el eje recae en Faustino Oro. A diferencia de C'est Le Dakar: Historias de un periodista en la carrera más dura del mundo, de Mario Galán, el foco no está en el automovilismo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399289237",
+        "isbn-9791370633912"
       ]
     }
   ],

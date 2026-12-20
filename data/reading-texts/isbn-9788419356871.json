@@ -4,19 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia histología y necesita el volumen II para seguir el temario. No encaja con quien busca una lectura general sobre el cuerpo, porque Histologia volumen II es un manual de 387 páginas.",
+      "texto": "Ms. Garcia Gomez de las Heras aparece como autora de Histologia volumen II. El título lo identifica como volumen II de histología.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato que facilita llevar las 387 páginas a clase y subrayar durante el estudio. Quien prefiera una edición rígida para conservarla en la estantería no tiene aquí esa opción.",
+      "texto": "Marban edita en castellano Histologia volumen II con 387 páginas en tapa blanda. Ms. Garcia Gomez de las Heras aparece como autora del volumen II. Tapa blanda figura como único formato disponible.",
       "evidencias": [
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Efectividad del tratamiento del dolor lumbar mediante gimnasia abdominal hipopresiva, de Alicia Mata Gómez y Paula Pérez García, evalúa un tratamiento para el dolor lumbar. Histologia volumen II, en cambio, se anuncia por materia y volumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419356840",
+        "isbn-9791388608506"
       ]
     }
   ],

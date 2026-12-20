@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las biografías de figuras vinculadas a la espiritualidad y al estudio de la conciencia. Su enfoque biográfico encaja menos con quienes buscan un manual de ejercicios de desarrollo personal.",
+      "texto": "David R. Hawkins protagoniza El hombre que creó el mapa de la conciencia: La vida y el legado de David R. Hawkins. El subtítulo anuncia vida y legado, no una obra firmada como tratado. Sus 252 páginas dan espacio a ese recorrido biográfico.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 252 páginas y permite alternar la lectura continuada con sesiones más breves. Es un formato manejable para transportar el ejemplar y marcar pasajes durante la lectura.",
+      "texto": "Grano de Mostaza, Ediciones el lo presenta en encuadernación blanda con 252 páginas. Es el único formato disponible para esta edición en castellano.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carmen Hernández. Notas biográficas: 134 (MAIOR), de Aquilino Cayuela, también pone una vida concreta en el título. Aquí el protagonista es David R. Hawkins y el eje es el mapa de la conciencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788422022046"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dd1abfb6fb4d73ca",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

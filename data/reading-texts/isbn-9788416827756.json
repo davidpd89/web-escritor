@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a los intereses de lectores que prefieren las recopilaciones de cuentos a las novelas con una trama continuada. Sus 512 páginas permiten distribuir la lectura en distintas sesiones, algo menos adecuado para quien busca seguir una única historia extensa.",
+      "texto": "Antología de cuentos reunida por Toni Bernardino bajo el sello Olmak Trade. En el catálogo figura como Relatos y la editorial la vincula también con historia, un cruce pensado para quienes buscan piezas breves con trasfondo histórico.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 512 páginas de cuentos en castellano. Por su extensión y estructura recopilatoria, permite alternar la lectura continuada en casa con sesiones dedicadas a relatos individuales.",
+      "texto": "Los mejores cuentos universales: 11 (UNIVERSO) se ofrece en tapa blanda con 512 páginas en castellano. Esta edición de Olmak Trade, S.l. lleva fecha del 2026-10-31 y no incorpora otras variantes en el catálogo.",
       "evidencias": [
         "titulo",
-        "categorias",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el formato de antología breve con Antes de los dieciocho. Antología de cuentos (Contemporánea), de Varios autores, aunque aquí el foco se desplaza hacia el registro histórico señalado por la editorial. Frente a Cuentos de la Alhambra: 82 (NUEVA FONTANA), de Washington Irving, reúne piezas de distintas procedencias en lugar de centrarse en un solo enclave.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788416827787",
+        "isbn-9788408309819"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ecb71a13c0aca2ad",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

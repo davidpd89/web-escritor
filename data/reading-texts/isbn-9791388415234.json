@@ -4,32 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan romance y fantasía en formato gráfico, con un matrimonio impuesto y un heredero al trono de por medio. Quien prefiera una historia sin magia ni criaturas feéricas encontrará aquí bruma, desapariciones y un lago helado.",
+      "texto": "Un matrimonio impuesto para salvar a la familia de Victoria Holstein sitúa esta novela gráfica en el terreno del romance juvenil con tensión cortesana. El reencuentro con el heredero al trono y los rumores de criaturas feéricas sostienen el drama principal. Encaja con lectores que buscan intrigas de palacio y fantasía breve en viñetas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura breve de romantasy gráfico: Victoria Holstein debe elegir entre salvar a su familia mediante un matrimonio impuesto o seguir su deseo. Bailes, miradas prohibidas, bosques encantados y traición sostienen el conflicto en 80 páginas.",
+      "texto": "Como cómic de fantasía y romance, el argumento cruza el deber dinástico con una bruma que altera el ducado. Las desapariciones y el folclore de lagos helados funcionan como contrapunto a los bailes y alianzas. Es una lectura centrada en el dilema sentimental bajo presión política más que en una epopeya extensa.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 80 páginas quedan mejor protegidas para releerlo o regalarlo. En Kindle se lleva en el móvil o en un lector electrónico y se lee sin cargar con el volumen físico.",
+      "texto": "Serendipia Editorial edita el título en tapa dura con 80 páginas y lo distribuye también en tapa blanda y Kindle. La tirada de referencia reúne la historia en un formato corto de 80 páginas fechado el 2026-11-12. La alternativa en rústica y el archivo electrónico mantienen el mismo recuento de páginas indicado.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a The Remarried Empress nº 03: 3 (Manhwa), comparte el cruce entre matrimonios calculados, secretos de corte y tensión romántica. Se separan en el alcance y el escenario: La canción del fiordo concentra su historia en 80 páginas y un ducado envuelto en bruma, frente a la entrega de Alphatart ambientada en un palacio.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388102387"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8da0b58a8493c5c",
-  "origen": "meta-web"
+  "fuente_hash": "1076c8a9c322f18e",
+  "origen": "gemini-web"
 }

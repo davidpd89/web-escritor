@@ -4,38 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan recetas fáciles para comer bien en casa, como anuncia el título de Anna Recetas Fáciles. Quien busque cocina infantil o un recetario de un solo ingrediente encontrará un planteamiento más general.",
+      "texto": "Anna Recetas Fáciles dirige este recetario a un público doméstico que busca preparaciones sencillas y un tono directo de cocina cotidiana. La autoría de Anna Recetas Fáciles se traduce en 352 páginas editadas por Editorial Espasa en castellano. Su enfoque práctico conecta con el tiempo libre en casa a partir del 2026-09-16.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Reúne en 352 páginas la propuesta de Anna Recetas Fáciles para comer bien con recetas fáciles, en una edición en castellano de Editorial Espasa. Está pensado como recetario de consulta en casa, dentro de la cocina y el tiempo libre, para quien quiere resolver comidas sin complicarse. Su extensión permite tenerlo como referencia habitual y no solo para una ocasión concreta.",
+      "texto": "Comer bien con Anna Recetas Fáciles reúne propuestas culinarias en una edición en castellano de Editorial Espasa. La ficha indica 352 páginas y fecha de publicación 2026-09-16. Sirve como consulta doméstica vinculada a la cocina cotidiana.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
+        "idioma",
         "editorial",
-        "sinopsis_editorial",
-        "categorias"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, la edición de Editorial Espasa tiene 352 páginas y aguanta mejor el uso repetido junto a la encimera, además de prestarse al regalo. En Kindle, las recetas de Anna Recetas Fáciles se consultan en el móvil o en un lector al hacer la compra o al cocinar fuera de casa. Para dejarlo fijo en la cocina encaja el papel; para llevarlo encima, el digital.",
+      "texto": "Kindle y tapa dura son los formatos disponibles para Comer bien con Anna Recetas Fáciles. La edición impresa corresponde a Tapa dura · Editorial Espasa con 352 páginas. Su ISBN 9788467083071 identifica el registro en español.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
+        "edicion",
         "numero_paginas",
-        "editorial",
-        "autores",
-        "titulo"
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo que nos gusta comer: recetas clásicas y fáciles del chef Thomas Straker para cocinar en casa con productos de temporada, platos deliciosos y técnicas sencillas. (GASTRONOMIA), de Thomas Straker comparte la vocación casera y accesible, aunque enfatiza el producto de temporada. Comer y esas cosas: Recetas diferentes para salir de lo de siempre (Lo más visto), de Paula Gonu se orienta a variar platos habituales con otro enfoque de autor.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419043832",
+        "isbn-9788410050822"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ccad299698a3f903",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

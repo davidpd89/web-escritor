@@ -1,10 +1,10 @@
 {
   "id": "isbn-9789564242286",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita una guía directa sobre recubrimientos anticorrosivos de la mano de Gerardo Reyes López. No encaja con quien busca novela o fiscalidad, porque El libro del pintor. El mejor acompañante: Guía efectiva para recubrimientos anticorrosivos pertenece a Economía y empresa y Manuales y formación.",
+      "texto": "Los recubrimientos anticorrosivos son la materia que enseña El libro del pintor. El mejor acompañante: Guía efectiva para recubrimientos anticorrosivos. Gerardo Reyes López centra esta guía de formación en una técnica concreta de protección contra la corrosión, vinculada al trabajo de pintura y aplicación de recubrimientos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 82 páginas funcionan como manual de bolsillo para llevar a obra y consultar a pie de tajo. En Kindle, El libro del pintor. El mejor acompañante: Guía efectiva para recubrimientos anticorrosivos queda en el móvil para búsquedas rápidas sin cargar peso.",
+      "texto": "Ediquid ofrece El libro del pintor. El mejor acompañante: Guía efectiva para recubrimientos anticorrosivos en tapa blanda y Kindle. La edición impresa tiene 82 páginas y está publicada en castellano; Kindle constituye la alternativa digital para acceder al contenido de esta guía técnica.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Álgebra Lineal y Sistemas Dinámicos: para Administración y Dirección de Empresas, de Alberto Augusto Álvarez López, también se centra en conocimientos técnicos aplicados a una actividad profesional. Su contenido matemático se orienta a la administración y dirección de empresas, mientras que El libro del pintor. El mejor acompañante: Guía efectiva para recubrimientos anticorrosivos, de Gerardo Reyes López, trata específicamente los recubrimientos anticorrosivos empleados en pintura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410409750"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5dd054c33d55cd53",
-  "origen": "meta-web"
+  "fuente_hash": "43e7576b8ea565af",
+  "origen": "copilot-web"
 }

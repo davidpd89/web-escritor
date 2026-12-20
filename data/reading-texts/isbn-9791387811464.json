@@ -1,29 +1,44 @@
 {
   "id": "isbn-9791387811464",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El arte de escribir en 20 lecciones (Manuales), de Antoine Albalat, encaja con quien quiere un manual para practicar la escritura, más cercano a poesía y ensayo según la editorial. No encaja con quien busca novela o relato y no un libro de aprendizaje estructurado.",
+      "texto": "20 lecciones ordenan El arte de escribir en 20 lecciones (Manuales), de Antoine Albalat, en Editorial Berenice. Es un manual de escritura de 240 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda; sus 240 páginas permiten avanzar lección a lección y tenerlo abierto sobre la mesa mientras se escribe. El arte de escribir en 20 lecciones (Manuales) en este formato resulta práctico para anotar y consultar.",
+      "texto": "Editorial Berenice edita El arte de escribir en 20 lecciones (Manuales) en tapa blanda, con 240 páginas. No figura edición en Kindle para Antoine Albalat en los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprende a escribir: Métodos, disciplinas y talentos de los grandes autores contemporáneos (Lengua y Comunicación), de Álvaro Colomer, comparte el aprendizaje de la escritura con El arte de escribir en 20 lecciones (Manuales). Álvaro Colomer anuncia métodos de autores contemporáneos; Antoine Albalat organiza su propuesta en 20 lecciones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410214484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a984fc1358e48339",
+  "fuente_hash": "d8cf32e624b019a3",
   "origen": "meta-web"
 }

@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Laberinto del Quetzal / The Labyrinth of the Quetzal se orienta al público infantil y juvenil interesado en historias de aventuras. Sus 352 páginas lo sitúan entre las lecturas de cierta extensión, por lo que se aleja de los cuentos breves y de los primeros libros destinados a aprender a leer.",
+      "texto": "Karla Arenas Valenti coloca un laberinto y un quetzal en el título de El Laberinto del Quetzal / The Labyrinth of the Quetzal. Sus 352 páginas dan una aventura extensa para público infantil.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Laberinto del Quetzal / The Labyrinth of the Quetzal está disponible en tapa blanda, con 352 páginas en castellano. La encuadernación flexible permite llevarlo en la mochila y leerlo en distintos lugares; por su extensión, también admite repartir la lectura en varias sesiones.",
+      "texto": "352 páginas tiene El Laberinto del Quetzal / The Labyrinth of the Quetzal, de Karla Arenas Valenti, en tapa blanda. Vintage Espanol fecha esta edición en castellano el 2027-05-04. La lista de formatos no recoge Kindle ni tapa dura.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dinosaurios Al Atardecer (Novela Gráfica) / Dinosaurs Before Dark (Graphic Novel) (Magic Tree House Novela Gráfica) comparte aventura infantil con título bilingüe. Mary Pope Osborne lo presenta como novela gráfica; El Laberinto del Quetzal no lleva esa indicación en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798890989642"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2a24161129f23f4b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

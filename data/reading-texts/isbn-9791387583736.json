@@ -1,27 +1,48 @@
 {
   "id": "isbn-9791387583736",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren entender la arquitectura de Gaudí a través de dos edificios concretos, el Palacio Episcopal de Astorga y la Casa Botines de León. Quien busque una biografía general o una guía de viaje encontrará aquí un análisis arquitectónico de Rodrigo Almonacid Canseco, no un recorrido divulgativo.",
+      "texto": "Rodrigo Almonacid Canseco analiza dos edificios de Gaudí, el Palacio Episcopal de Astorga y la Casa Botines de León. Quien siga la arquitectura de Gaudí fuera de esos dos encargos concretos encuentra aquí un estudio acotado.",
+      "evidencias": [
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Palacio Episcopal de Astorga y Casa Botines de León son los dos objetos del análisis arquitectónico de Rodrigo Almonacid Canseco. Ambos edificios de Gaudí se estudian en un mismo volumen, el 6 de Arquitecturas. El enfoque es arquitectónico y se limita a esos dos encargos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para consultar sus 236 páginas con calma y marcar pasajes. Sirve tanto para la lectura seguida como para volver a un edificio concreto cuando se prepara una visita.",
+      "texto": "236 páginas en tapa blanda publica Publicaciones Universidad de León para el análisis de Rodrigo Almonacid Canseco. Dentro quedan el Palacio Episcopal de Astorga y la Casa Botines de León, ambos de Gaudí. No consta Kindle ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Luis Aparicio Guisasola (1899-1981). Edificios leoneses de la década de 1930: 5 (Arquitecturas) precede a este volumen en la misma colección y también mira edificios leoneses. La diferencia es el arquitecto estudiado, Gaudí frente a Luis Aparicio Guisasola.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387583361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7cfef743a9496fdf",
+  "fuente_hash": "3362e1e2b8cae2cc",
   "origen": "meta-web"
 }

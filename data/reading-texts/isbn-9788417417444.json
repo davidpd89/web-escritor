@@ -1,33 +1,36 @@
 {
   "id": "isbn-9788417417444",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan narrativa contemporánea breve, en 168 páginas, de Sofía Balbuena. Quien prefiera novelas extensas o de género marcado puede quedarse con ganas de más desarrollo.",
+      "texto": "Sofía Balbuena escribe Borracha menor entre ensayo y narrativa contemporánea según Caballo de Troya, con salida el 2024-05-09. El título breve y directo sitúa la experiencia personal en primer plano, también recogida entre biografías y memorias. Esa mezcla de memoria y ensayo define su encaje lector.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "titulo",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Borracha menor en tapa blanda suma 168 páginas, así que se lleva en un bolso pequeño, se lee en casa sin apoyar un tomo grueso y se presta con facilidad. En Kindle se abre en el móvil en colas, trayectos o esperas, sin cargar el ejemplar de Sofía Balbuena. Quien subraye o quiera verlo en la estantería elegirá papel; quien lea en ratos sueltos, pantalla.",
+      "texto": "168 páginas reúne Caballo de Troya en tapa blanda. Borracha menor también puede leerse en Kindle.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Gente sin paz (Conversaciones), donde también figura Sofía Balbuena junto a Daniel Saldaña París y Sabina Urraca. Frente a ese título compartido, Borracha menor es una obra firmada solo por Sofía Balbuena.",
+      "texto": "Gente sin paz (Conversaciones), de Daniel Saldaña París, Sofía Balbuena, Sabina Urraca, reúne voces en conversación. Borracha menor concentra la voz en Sofía Balbuena y en su título personal.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791399109719"
@@ -36,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c79a75a92ddab608",
+  "fuente_hash": "f3ae68f15510ca2b",
   "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de Terror que buscan El Cielo de la Selva / What the Forest Devours, de Elaine Vilar Madruga. Encaja con quien sigue a la autora y la narrativa contemporánea de 352 páginas; no encaja con quien quiere ensayo o poesía.",
+      "texto": "El Cielo de la Selva / What the Forest Devours se dirige a quienes siguen la narrativa de Elaine Vilar Madruga con un título bilingüe en su enunciado. Sus 352 páginas plantean un desarrollo extenso en castellano.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 352 páginas, edición de Vintage Espanol. Ese formato resiste la relectura y se lleva bien en mochila; no figuran tapa dura, Kindle o audiolibro entre los formatos disponibles.",
+      "texto": "Vintage Espanol publica El Cielo de la Selva / What the Forest Devours en tapa blanda con 352 páginas. Es la única opción recogida en el catálogo para esta obra, fechada el 2026-10-20.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Las tarántulas: 41 (Letra Bastarda), de Elaine Vilar Madruga comparte autoría y pulso sombrío, mientras que El Cielo de la Selva / What the Forest Devours alcanza las 352 páginas. Respecto a Otros Mundos / Other Worlds Than These (Talisman), de Stephen King, Peter Straub, coincide en el cruce de títulos en inglés y español, con una extensión cerrada en un solo volumen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399098419",
+        "isbn-9798890988775"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d28bed8318c8a096",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

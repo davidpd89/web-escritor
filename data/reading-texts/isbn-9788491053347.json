@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El gran Meaulnes, de Alain Fournier, encaja con lectores juveniles de narrativa que aceptan una novela de 304 páginas leída por sesiones. No encaja con quien busca una lectura infantil breve ni con quien quiere una novela adulta de género. Su extensión pide constancia, no una sola tarde.",
+      "texto": "Alain Fournier firma El gran Meaulnes, incluido por Penguin Clásicos en clásicos, narrativa contemporánea y novela juvenil. Su extensión de 304 páginas lo sitúa como novela completa, no como relato breve.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda como libro de bolsillo de 304 páginas, práctico para llevar a clase o en transporte si la mochila tiene espacio. No hay alternativa en pantalla en esta ficha, así que la lectura es en papel. Conviene proteger la cubierta flexible si va entre cuadernos.",
+      "texto": "304 páginas en libro de bolsillo en tapa blanda componen la edición de Penguin Clásicos de El gran Meaulnes. Alain Fournier se publica en castellano con fecha de 2022-02-26 e ISBN 9788491053347. Kindle no aparece entre las opciones recogidas para ese volumen.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "titulo"
+        "edicion",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Brooklyn (Contemporánea | Narrativa), de Colm Tóibín, pone un lugar, Brooklyn, en el título, mientras Alain Fournier nombra a Meaulnes. El rey pálido (Contemporánea | Narrativa), de David Foster Wallace, comparte colección, pero su título describe a un rey pálido.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788499890487",
+        "isbn-9788499899688"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a352bb78d8cf98fa",
+  "fuente_hash": "ce8d0bbff37fe805",
   "origen": "meta-web"
 }

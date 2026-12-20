@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee novela gráfica y también biografías y memorias, en El día más largo: 1 (Novela gráfica), de Mario Barrachina, con 152 páginas. El título lo identifica como el n.º 1, así que sirve para empezar por el principio si se sigue la serie. No encaja con quien busca solo prosa, una novela histórica larga o un álbum infantil breve.",
+      "texto": "Mario Barrachina firma El día más largo: 1 (Novela gráfica) como apertura numerada en formato gráfico. Su vínculo con biografías y memorias orienta la lectura hacia una vida o un episodio real contado en viñetas.",
       "evidencias": [
-        "categorias",
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, un formato que protege mejor las páginas ilustradas. Sus 152 páginas se prestan a relectura y a regalo.",
+      "texto": "Planeta Cómic publica El día más largo: 1 (Novela gráfica) en tapa dura. El álbum tiene 152 páginas en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fotógrafos de guerra (Novela gráfica) también adopta la novela gráfica y anuncia fotógrafos en un contexto bélico. El día más largo: 1 (Novela gráfica) concentra su título en una jornada y lleva el número 1.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411619707"
       ]
     }
   ],

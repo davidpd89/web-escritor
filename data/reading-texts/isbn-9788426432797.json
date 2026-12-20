@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ken Greenhall firma Elizabeth (Narrativa), una propuesta de terror y misterio de 200 páginas para público adulto. Quien prefiera evitar el terror o busque una novela histórica extensa tiene aquí un género y una extensión que no coinciden con eso.",
+      "texto": "Terror y misterio coinciden en la clasificación editorial de Elizabeth (Narrativa), de Ken Greenhall, junto a narrativa contemporánea. Sus 200 páginas en Lumen lo dejan como una lectura breve centrada en el nombre Elizabeth, sin marca de serie en el título.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "200 páginas caben en tapa blanda de Lumen, un formato manejable para llevar y para leer en trayectos. Al ser el único formato disponible, la elección queda entre ese ejemplar impreso y esperar a otra edición.",
+      "texto": "Datada el 2026-01-08, la salida de Lumen en castellano encuaderna en tapa blanda las 200 páginas de Elizabeth (Narrativa), con ISBN 9788426432797. No se recoge Kindle ni audiolibro, de modo que Ken Greenhall solo consta aquí en ese impreso.",
       "evidencias": [
-        "numero_paginas",
+        "fecha_publicacion",
+        "editorial",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "titulo",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carcoma, de Layla Martínez, nombra un deterioro en una sola palabra. Elizabeth (Narrativa), de Ken Greenhall, en cambio, se anuncia con un nombre propio y con la marca Narrativa entre paréntesis.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788494704376"
       ]
     }
   ],

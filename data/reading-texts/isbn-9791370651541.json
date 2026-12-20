@@ -1,28 +1,39 @@
 {
   "id": "isbn-9791370651541",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a las necesidades de contribuyentes y profesionales que deben cuestionar el valor de referencia catastral de un inmueble. Su enfoque procedimental encaja menos con quienes buscan una introducción general al mercado inmobiliario.",
+      "texto": "Valor de referencia catastral e impugnación son la consulta concreta, con diferencias frente al valor catastral. Plazos, pruebas y resoluciones forman parte del recorrido anunciado.",
       "evidencias": [
         "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 112 páginas y funciona como volumen de consulta sobre impugnaciones. El soporte físico permite señalar los plazos, los requisitos probatorios y los casos prácticos relacionados con cada procedimiento.",
+      "texto": "112 páginas componen esta edición de Colex en tapa blanda. Es un volumen corto centrado solo en impugnar el valor de referencia catastral.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La prescripción de la deuda tributaria. Paso a paso: Reglas de cómputo, causas de interrupción y situaciones problemáticas comparte el terreno tributario y los plazos. Aquel trata la prescripción de la deuda, este la impugnación del valor de referencia catastral.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370651282"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f46646adbc6bcdb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b4d735d95b1ed9f7",
+  "origen": "meta-web"
 }

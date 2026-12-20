@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para lectores de novela histórica dispuestos a sostener una obra de 968 páginas. Quien prefiera lecturas breves o tramas ajenas al pasado madrileño requerirá otro tipo de título.",
+      "texto": "Antonio Gómez Rufo recorre Madrid a través de los siglos en Madrid (edición actualizada): Relato de una gran ciudad a través de los siglos (Histórica). Quien busca una novela histórica centrada en una ciudad y no en un solo reinado tiene aquí ese arco largo.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "autores",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ofrece Tapa blanda, Kindle y Audiolibro para Madrid (edición actualizada): Relato de una gran ciudad a través de los siglos (Histórica). Con 968 páginas, Kindle evita el peso en desplazamientos, Audiolibro permite la escucha y Tapa blanda conserva la presencia en estantería.",
+      "texto": "968 páginas en tapa blanda de Ediciones B marcan la extensión de Madrid (edición actualizada): Relato de una gran ciudad a través de los siglos (Histórica). Hay además Kindle y audiolibro, tres vías para una novela de casi mil páginas.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El anillo de Boabdil comparte el terreno de la novela histórica, con Boabdil en el título. Madrid (edición actualizada): Relato de una gran ciudad a través de los siglos (Histórica) pone el centro en Madrid y en varios siglos, no en un personaje nombrado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399180701"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6b20405d82984f96",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

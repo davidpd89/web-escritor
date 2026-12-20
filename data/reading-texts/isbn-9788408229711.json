@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Navidad marca este título de Osito Tito, pensado para público infantil y resuelto en solo 10 páginas. Encaja peor si se busca un cuento navideño extenso o una lectura para niños que ya siguen textos largos sin apoyo visual.",
+      "texto": "Osito Tito celebra la Navidad en un libro infantil de Benji Davies. Sus 10 páginas en libro de cartón apuntan a primeros lectores que aún manipulan el volumen.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Sus 10 páginas de cartón se pasan una a una, con el adulto nombrando lo que aparece y dejando que el niño manipule el libro. La brevedad permite repetir la lectura completa varias veces en una misma sesión.",
-      "evidencias": [
+        "autores",
         "numero_paginas",
         "edicion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con tapa dura y estructura de libro de cartón, esta edición de 10 páginas está pensada para manos pequeñas y uso repetido. No consta otra alternativa entre los formatos disponibles, así que la elección se reduce a si ese manejo directo es lo que se busca.",
+      "modulo": "como_se_utiliza",
+      "texto": "Cartón y 10 páginas hacen de Osito Tito. ¡Feliz Navidad! un libro para pasar hojas resistentes con niños pequeños. Timun Mas Infantil lo publica como libro de cartón, no como álbum de papel fino.",
       "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "10 páginas en tapa dura registran la única opción, pese a describirse como libro de cartón. Osito Tito. ¡Feliz Navidad! no consta en Kindle ni en audiolibro.",
+      "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "edicion",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Osito Tito. ¡Vamos al zoo! lleva al mismo personaje al zoo, frente a la Navidad de este título. Osito Tito. Bomberos al rescate cambia la fiesta por los bomberos, manteniendo a Benji Davies.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408158080",
+        "isbn-9788408128342"
       ]
     }
   ],

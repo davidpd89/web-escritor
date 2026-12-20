@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de desarrollo personal que buscan un texto breve de 242 páginas para ordenar hábitos y decisiones. No encaja con quien espera un manual técnico o una obra de ficción, porque la editorial lo incluye en autoayuda, familia y crianza.",
+      "texto": "Escrito por Cisco García, Sigue adelante: Vive una vida de la que estés orgulloso encaja con quien busca reflexiones de desarrollo personal centradas en la actitud cotidiana. La edición de Francisco García Vena reúne 242 páginas en castellano sin fijar un tramo infantil ni juvenil.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle, con 242 páginas. La tapa blanda de Francisco García Vena sirve para subrayar y prestar, con cuerpo suficiente para llevar anotaciones. En Kindle se lleva entero en el móvil y permite retomar capítulos breves entre tareas, útil para un texto de autoayuda, familia y crianza.",
+      "texto": "Entre Tapa blanda y Kindle, la edición impresa de Francisco García Vena fija el recorrido en 242 páginas en castellano. El formato digital de Kindle comparte el mismo título de Cisco García sin sumar paginación impresa en la ficha.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Casi siempre me caigo bien: Guía práctica y cuaderno de trabajo para superar la inseguridad y reconstruir tu autoestima, de Maria Romar comparte el enfoque de crecimiento interior, aunque aquel plantea un cuaderno de trabajo y Sigue adelante: Vive una vida de la que estés orgulloso reúne 242 páginas de Cisco García. Frente a No te preocupes, estoy bien., de Gustavo Marcelo Carnelutto, mantiene un título afirmativo en castellano con desarrollo directo del autor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409954193",
+        "isbn-9788409962297"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b95e74ce61f6fd0d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

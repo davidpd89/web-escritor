@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos dispuestos a afrontar 1376 páginas centradas en Wyatt Gwyon, un pintor que copia a maestros flamencos. No encaja igual con quien busca una novela corta o una trama de avance rápido.",
+      "texto": "Wyatt Gwyon, pintor incapaz de crear nada original, protagoniza Los reconocimientos, de William Gaddis. Copia minuciosamente a los maestros flamencos en el siglo XX, entre restauración y clasicismo.",
       "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La lectura gira en torno a un artista incapaz de crear algo original que entrega su vida a reproducir obras ajenas. William Gaddis sitúa ese conflicto en el siglo XX, cuando el arte aparece desplazado y vaciado.",
+      "texto": "Primera novela de William Gaddis, Los reconocimientos se sitúa antes de Pynchon, DeLillo y David Foster Wallace. Su ambición narrativa gira sobre arte, préstamo y una realidad construida desde la copia.",
       "evidencias": [
         "autores",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, pero sus 1376 páginas forman un volumen voluminoso para transportar a diario. Resulta más práctico leerlo en casa, por sesiones, que llevarlo en un bolso pequeño.",
+      "texto": "1376 páginas en tapa blanda forman Los reconocimientos, de William Gaddis, una extensión que condiciona cualquier elección de formato. Narrativa figura como editorial, con fecha 2026-11-02, ISBN 9791388051135 y sin Kindle ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El rey pálido (Contemporánea | Narrativa), de David Foster Wallace, dialoga por linaje con Los reconocimientos, presentado como anterior a David Foster Wallace. William Gaddis centra su novela en Wyatt Gwyon y la copia de maestros flamencos.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788499899688"
       ]
     }
   ],

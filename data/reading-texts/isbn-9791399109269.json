@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ana Paula Maia firma 128 páginas clasificadas en terror, con un título que contrapone la tierra y lo que hay debajo. Quien evite ese género o busque una novela larga y luminosa parte de una preferencia contraria.",
+      "texto": "Ana Paula Maia firma Así en la tierra como debajo de la tierra, catalogada en terror y resuelta en 128 páginas. La brevedad marca la experiencia frente a novelas de terror más extensas, con Eterna Cadencia como editorial.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Así en la tierra como debajo de la tierra, de Ana Paula Maia, tiene 128 páginas en tapa blanda y también en Kindle. El papel permite prestarlo y ver de un vistazo cuánto queda para el final; el Kindle lo deja en el móvil para leerlo en huecos cortos sin cargar otro objeto. En una extensión tan breve, la elección depende más del préstamo que del peso.",
+      "texto": "Kindle acompaña a la tapa blanda entre los formatos disponibles de Eterna Cadencia. La referencia impresa es de 128 páginas, así que la elección queda entre ese volumen breve y su versión digital.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Drácula (CLÁSICOS - Clásicos a Medida), de Bram Stoker, aporta el referente clásico frente a Ana Paula Maia. Nana de sombras, de Marina Tena Tena, comparte el campo del terror, mientras Así en la tierra como debajo de la tierra se concentra en 128 páginas.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788469833322",
+        "isbn-9791388074530"
       ]
     }
   ],

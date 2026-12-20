@@ -1,36 +1,46 @@
 {
   "id": "isbn-9791370610166",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita El Derecho frente al Poder (Monografías) de Miguel Ángel López Lozano para estudio de teoría jurídica y relación entre derecho y poder. No encaja con quien busca código comentado o narrativa, porque es una monografía de 200 páginas en derecho.",
+      "texto": "La relación entre las normas jurídicas y el ejercicio del poder constituye el asunto de El Derecho frente al Poder (Monografías). Miguel Ángel López Lozano sitúa esa confrontación en el centro de una obra especializada en derecho, dirigida a quienes estudian los vínculos entre el ordenamiento jurídico y las estructuras de poder.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Derecho frente al Poder (Monografías) de Miguel Ángel López Lozano se publica en Tapa dura con 200 páginas, edición de Aranzadi en castellano con fecha 2026-09-28. La tapa dura de 200 páginas resiste uso frecuente en mesa y estantería y mantiene el bloque firme. Para estudio breve incluido en derecho, ese formato protege mejor el ejemplar que la blanda.",
+      "texto": "El Derecho frente al Poder (Monografías) tiene una edición de 200 páginas en tapa dura. Aranzadi publica el volumen de Miguel Ángel López Lozano en castellano, con el ISBN 9791370610166 y fecha editorial del 28 de septiembre de 2026.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El poder transformador del Derecho de la Unión Europea y su impacto en el Derecho Procesal Nacional (Estudios) comparte con El Derecho frente al Poder (Monografías) el interés por la capacidad del derecho para condicionar estructuras y decisiones. Juan Jorge Piernas López examina transformaciones concretas de la jurisdicción, la mediación y el arbitraje en el ordenamiento español; Miguel Ángel López Lozano plantea una relación más general entre derecho y poder.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410858640"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa3ff2f7b50a7d3a",
-  "origen": "meta-web"
+  "fuente_hash": "2d0f5fbd853cddc9",
+  "origen": "copilot-web"
 }

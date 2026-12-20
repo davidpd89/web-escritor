@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Farsante: Una historia queer en la Falange combina historia y una experiencia queer anunciada en el título. Quien busque una novela de época sin base histórica encontrará un volumen de 184 páginas centrado en ese cruce.",
+      "texto": "Andrea Momoitio San Martín cuenta en Farsante: Una historia queer en la Falange (NARRATIVA) una historia queer situada en la Falange. Son 184 páginas que Libros del Ko, S.l.l. incluye en ensayo. Quien lee historia sobre identidad queer dentro de la Falange tiene aquí ese cruce concreto.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "184 páginas de Farsante: Una historia queer en la Falange en tapa blanda dan una lectura histórica breve, cómoda para llevar, anotar y comentar sin un volumen grueso. Para quien lo lea en trayectos, el papel permite retomar el hilo histórico marcando páginas con facilidad. Quien prefiera buscar nombres dentro del texto no encontrará edición digital entre los formatos disponibles.",
+      "texto": "184 páginas en tapa blanda publica Libros del Ko, S.l.l. de Farsante: Una historia queer en la Falange (NARRATIVA). La edición en castellano es del 9 de marzo de 2026. Los formatos disponibles se reducen a esa tapa blanda de 184 páginas.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ernestina González, un pulso antifranquista: 58 (España en Armas) comparte el marco antifranquista, aunque sigue a Ernestina González. Amistades inversas: El farmacólogo Rafael Méndez entre Juan Negrín y Manuel Fraga: 6 (Alexis Ravelo. Ficción, Memoria y Ensayo) se diferencia por situar a Rafael Méndez entre dos nombres.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419877741",
+        "isbn-9788490425961"
       ]
     }
   ],

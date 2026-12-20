@@ -1,44 +1,45 @@
 {
   "id": "isbn-9791370274023",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara el certificado SSC_C_003_3B y necesita SSC_A_3104_03. Realización de operaciones de limpieza de paredes, ventanas, puertas, suelos y alfombras. SSC_C_003_3B de Elsa Rubio Duce, con 128 páginas en castellano. No encaja con quien busca novela o ensayo general, porque la editorial lo incluye en economía y tiempo libre.",
+      "texto": "SSC_A_3104_03 enumera paredes, ventanas, puertas, suelos y alfombras como superficies de limpieza. Elsa Rubio Duce trata esas operaciones en 128 páginas dentro de SSC_C_003_3B. IC Editorial lo fecha el 2026-09-21.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 128 páginas de IC Editorial se usan en el aula o en el puesto y permiten marcar procedimientos. En Kindle se consulta desde el móvil durante la tarea; ambos están recogidos.",
+      "texto": "IC Editorial da a elegir tapa blanda o Kindle para SSC_A_3104_03. El impreso tiene 128 páginas en castellano y fecha 2026-09-21. El ISBN 9791370274023 identifica la edición en tapa blanda.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con SSC_A_3104_04. Realización de operaciones de limpieza de superficies acristaladas. SSC_C_003_3B, de Elsa Rubio Duce, este volumen trata paredes, ventanas, puertas, suelos y alfombras y no solo acristaladas. Frente a Personal shopper-IMPE008PO, de Elsa Rubio Duce, comparte autora y editorial, pero cambia de familia profesional.",
+      "texto": "SSC_A_3104_04. Realización de operaciones de limpieza de superficies acristaladas. SSC_C_003_3B continúa la misma serie de limpieza que SSC_A_3104_03. La diferencia está en las superficies: acristaladas frente a paredes, ventanas, puertas, suelos y alfombras.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "autores",
-        "editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388586712",
         "isbn-9791370273910"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a04c101480e78c8c",
+  "fuente_hash": "874f44453eb39fd7",
   "origen": "meta-web"
 }

@@ -1,29 +1,41 @@
 {
   "id": "isbn-9788497157032",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en religión y espiritualidad que quieran el título Ser Iglesia en el mundo de hoy: 22 (Ekklesia, senderos de comunión) de Christian Hennecke, Andrew Gimenez Recepción, Francisco Adarve y Jens-Martin Kruse. No encaja con quien busca devocionales personales o historia de cofradías concretas.",
+      "texto": "Christian Hennecke, Andrew Gimenez Recepción, Francisco Adarve y Jens-Martin Kruse orientan Ser Iglesia en el mundo de hoy: 22 (Ekklesia, senderos de comunión) hacia lectores atentos a la vida eclesial contemporánea. Integra el número 22 de la serie Ekklesia, senderos de comunión y suma 158 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El volumen aborda el papel de la Iglesia en el presente desde una perspectiva eclesiológica vinculada a la comunión. Editorial Ciudad Nueva lo editó en castellano con fecha 2026-09-09.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda. Con 158 páginas, la edición de Editorial Ciudad Nueva en tapa blanda resulta cómoda para lectura seguida y para anotar.",
+      "texto": "La ficha dispone únicamente de Tapa blanda, editada por Editorial Ciudad Nueva con el ISBN 9788497157032. Conserva 158 páginas en castellano según la mención Tapa blanda · Editorial Ciudad Nueva.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e1ba5fa49c8db684",
-  "origen": "meta-web"
+  "fuente_hash": "12132c43c569f7c7",
+  "origen": "gemini-web"
 }

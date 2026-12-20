@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a público juvenil aficionado al romance y a la narrativa contemporánea en una extensión contenida de 148 páginas. Quienes busquen no ficción, ensayo técnico o sagas extensas encontrarán aquí una propuesta distinta.",
+      "texto": "Cartas a Marlena. De niebla y luz, de Alexandra Bertran Rabat, combina romance y narrativa juvenil. La referencia a las cartas introduce la correspondencia como elemento destacado del título, junto con el contraste entre niebla y luz. Editorial Cuadranta publica esta obra dentro del ámbito de la ficción juvenil y contemporánea.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Cuadranta publica esta obra únicamente en tapa blanda, práctica para llevar en mochila o regalar en formato impreso sencillo. Sus 148 páginas permiten leerla de una vez sin contar con opción Kindle ni audiolibro.",
+      "texto": "Cartas a Marlena. De niebla y luz tiene 148 páginas en tapa blanda. Editorial Cuadranta publica esta edición en castellano, firmada por Alexandra Bertran Rabat. El volumen impreso reúne la obra romántica juvenil identificada por su referencia a las cartas dirigidas a Marlena.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "31 días para enamorarte: Cada día, una carta, de Sophie Jomain, comparte con Cartas a Marlena. De niebla y luz la asociación entre correspondencia y relaciones sentimentales. La diferencia está en la estructura anunciada: Sophie Jomain presenta una carta diaria durante 31 días, mientras que Alexandra Bertran Rabat sitúa a Marlena como destinataria en el título de su obra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7a152324ca4b3c5a",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

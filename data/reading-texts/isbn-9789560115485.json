@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las aventuras de Tim Conderoga, de Hugo Krauss Rotter, se encuadra en la narrativa de aventuras y cuenta con 206 páginas. Su planteamiento encaja con quien busca una obra narrativa centrada en las peripecias de un personaje, antes que con lectores interesados en ensayos o manuales. La extensión permite abordar el libro sin afrontar una novela especialmente larga.",
+      "texto": "Las aventuras de Tim Conderoga presenta una narración articulada alrededor de las aventuras del personaje que da nombre al libro. Hugo Krauss Rotter sitúa a Tim Conderoga en el centro de una obra de 206 páginas, identificada por su título y clasificación con la narrativa de aventuras.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,13 +14,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 206 páginas, Las aventuras de Tim Conderoga se presenta en tapa blanda, en una edición de RIL Editores. Es un volumen físico de extensión intermedia que puede transportarse para leer fuera de casa y guardarse en una biblioteca de narrativa. La encuadernación permite mantener una copia impresa de las aventuras escritas por Hugo Krauss Rotter.",
+      "texto": "Las aventuras de Tim Conderoga se presenta en tapa blanda, con una extensión de 206 páginas. La edición de RIL Editores está publicada en castellano desde enero de 2024 y se identifica mediante el ISBN 9789560115485.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "autores"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aventuras de Huckeleberry Finn: 1 (Clásica) comparte con Las aventuras de Tim Conderoga una presentación narrativa centrada en las aventuras de un personaje identificado por su nombre. Mark Twain firma el primero, incluido en la colección Clásica, mientras que Hugo Krauss Rotter presenta las peripecias de Tim Conderoga en un volumen publicado por RIL Editores. La diferencia identificable está en sus protagonistas y en la edición.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467023350"
       ]
     }
   ],

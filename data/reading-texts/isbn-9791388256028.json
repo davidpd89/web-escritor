@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alas (Trampantojo) se dirige al público infantil que disfruta de las lecturas breves relacionadas con el humor. Sus 40 páginas encajan menos con quienes buscan una narración extensa para leer durante varias jornadas.",
+      "texto": "Sandra Castaño Cruz titula Alas este libro de la colección Trampantojo, con solo 40 páginas. Esa extensión corresponde a una lectura infantil breve, no a una novela por capítulos.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 40 páginas en castellano. Su extensión permite organizar sesiones cortas de lectura compartida, mientras que la cubierta rígida protege el ejemplar durante las consultas repetidas.",
+      "texto": "Thule edita Alas (Trampantojo) en tapa dura de 40 páginas. Es el único formato indicado para esta edición de Sandra Castaño Cruz.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Emilio y Margot 4 ¡Gracias monstruos!, de Anne Didier y Olivier Muller, se identifica como cuarto volumen con monstruos. Alas (Trampantojo), de Sandra Castaño Cruz, se presenta como un título suelto de 40 páginas centrado en unas alas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788419183422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ed87746836d513ae",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

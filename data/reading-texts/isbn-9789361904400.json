@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan teatro de Fernando de Rojas en castellano. Quien prefiera narrativa contemporánea o una lectura infantil encontrará otro tono y otra forma en La Celestina.",
+      "texto": "Fernando de Rojas firma La Celestina, clasificada en teatro y presentada en 348 páginas. Quien quiera acercarse a esa obra en castellano encuentra aquí una edición extensa, no una versión abreviada por extensión.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, la edición de Pages Planet Publishing de La Celestina, con 348 páginas, aguanta mejor la relectura, el préstamo y el regalo. En Kindle se lleva entero en el móvil y se puede consultar sin cargar el volumen en castellano. La elección es entre conservar el objeto físico de Fernando de Rojas o priorizar portabilidad.",
+      "texto": "Pages Planet Publishing ofrece tapa dura y Kindle para las 348 páginas de La Celestina. La elección queda entre el volumen impreso de esa editorial y la lectura digital del mismo título.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "autores",
-        "idioma"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casa de muñecas / Hedda Gabler: Edición con prólogo y notas, de Henrik Ibsen, reúne dos piezas con aparato de prólogo y notas. La casa de Bernarda Alba (Contemporánea | Narrativa), de Federico García Lorca, aporta otro título teatral, mientras La Celestina se presenta sola y sin ese subtítulo editorial.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416827961",
+        "isbn-9788410907652",
+        "isbn-9788466337854"
       ]
     }
   ],

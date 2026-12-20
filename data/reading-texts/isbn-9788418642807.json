@@ -4,35 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en la historia antigua y los asentamientos protohistóricos de Ceuta. Su delimitación geográfica y temporal lo separa de las historias generales que recorren numerosas épocas y territorios.",
+      "texto": "Ceuta y su asentamiento protohistórico centran el trabajo de Fernando Villada Paredes sobre fenicios e indígenas a orillas del Estrecho. El subtítulo sitúa la revisión veinte años después.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Fenicios e indígenas a orillas del Estrecho: El asentamiento protohistórico de Ceuta veinte años después centra su atención en un asentamiento antiguo y en las poblaciones mencionadas en el título. La referencia a veinte años después introduce una perspectiva retrospectiva sobre ese objeto de estudio, desarrollada en 270 páginas.",
+      "texto": "Fenicios e indígenas comparten el foco a orillas del Estrecho, con el asentamiento protohistórico de Ceuta como caso. Instituto de Estudios Ceutíes lo incluye en historia dentro de sus 270 páginas.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición del Instituto de Estudios Ceutíes se presenta en tapa blanda, con 270 páginas en castellano. Es un volumen físico para consultar un estudio histórico centrado en el asentamiento protohistórico de Ceuta.",
+      "texto": "270 páginas en tapa blanda componen la opción del Instituto de Estudios Ceutíes, fechada el 2026-10-22. Es el único formato disponible para el estudio de Fernando Villada Paredes sobre el asentamiento protohistórico de Ceuta.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia arquitectónica del Santuario y Real Sitio de Covadonga estudia un santuario concreto, mientras este volumen mira un asentamiento protohistórico de Ceuta. Ambos se acercan a un lugar delimitado, pero uno trata arquitectura y el otro fenicios e indígenas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399227925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4f810744dcdef0ca",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

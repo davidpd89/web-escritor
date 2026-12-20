@@ -1,30 +1,32 @@
 {
   "id": "isbn-9788403526419",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a aficionados a los acertijos que quieren participar activamente en la resolución de un caso criminal ficticio. Sus más de 70 desafíos lo alejan de la lectura convencional de una novela policiaca, en la que resolver los enigmas no constituye una actividad expresa del lector.",
+      "texto": "Un asesinato en el pueblo sirve de hilo a El club del Misterio 1 - Asesinato en el pueblo: Más de 70 acertijos y un caso por resolver (Inspiración). Dr. Gareth Moore lo organiza con más de 70 acertijos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y repasar los acertijos distribuidos a lo largo de sus 232 páginas. El soporte físico facilita mantener el libro sobre una mesa mientras se toman notas aparte o se contrastan posibles soluciones al caso.",
+      "texto": "El asesinato en el pueblo de Dr. Gareth Moore se edita en Aguilar en tapa blanda, con 232 páginas. El club del Misterio 1 - Asesinato en el pueblo: Más de 70 acertijos y un caso por resolver (Inspiración) aparece en castellano y con ese único formato entre los disponibles.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Misterios cute & cozy: 25 casos adorables para resolver (Libro interactivo) comparte con este libro la resolución de enigmas mediante la participación del lector. Mientras aquel reúne 25 casos, la obra de Dr. Gareth Moore concentra más de 70 acertijos en una única investigación sobre un asesinato.",
+      "texto": "Misterios cute & cozy: 25 casos adorables para resolver (Libro interactivo) reparte la resolución en 25 casos, mientras este concentra más de 70 acertijos en un asesinato en el pueblo. La diferencia está en un caso único frente a casos breves.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -34,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d9c8821d61ad2b0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "008df2fa6e1023ed",
+  "origen": "meta-web"
 }

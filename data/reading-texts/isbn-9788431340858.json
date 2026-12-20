@@ -4,33 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con lectores interesados en la reflexión filosófica aplicada al trabajo y a la vida económica. No encaja con quien busca recetas operativas de gestión inmediata ni divulgación breve.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Plantea los fundamentos filosóficos del trabajo en el primer volumen de Ut Operaretur. La incansable reflexión sobre el trabajo (Vol. I): Fundamentos filosóficos (Empresa y Humanismo). Lo firman Germán Scalzo Molina, Javier Ignacio Pinto Garay y Alejandra Novoa Echaurren.",
+      "texto": "Germán Scalzo Molina, Javier Ignacio Pinto Garay y Alejandra Novoa Echaurren firman el Vol. I de Ut Operaretur. Quien busca los fundamentos filosóficos del trabajo encuentra aquí esa primera parte, dentro de Empresa y Humanismo.",
       "evidencias": [
         "titulo",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa blanda con 328 páginas en castellano, resulta manejable para subrayar y seguir argumentos conceptuales. La edición corre a cargo de Ediciones Universidad de Navarra, S.a.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Ut Operaretur abre con los fundamentos filosóficos de una reflexión sobre el trabajo, antes de las perspectivas contemporáneas del Vol. II. Germán Scalzo Molina, Javier Ignacio Pinto Garay y Alejandra Novoa Echaurren lo sitúan en Empresa y Humanismo, entre filosofía y economía.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Ut Operaretur. La incansable reflexión sobre el trabajo (Vol. I) sale en 2026 solo en tapa blanda, con Ediciones Universidad de Navarra, S.a. Son 328 páginas en castellano para los fundamentos filosóficos firmados por Germán Scalzo Molina, Javier Ignacio Pinto Garay y Alejandra Novoa Echaurren. No hay Kindle ni audiolibro con ISBN 9788431340858.",
+      "evidencias": [
+        "titulo",
+        "fecha_publicacion",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ut Operaretur. La incansable reflexión sobre el trabajo (Vol. II): Perspectivas contemporáneas (Empresa y Humanismo) continúa el mismo proyecto con otro enfoque. Este Vol. I se queda en los fundamentos filosóficos, mientras el Vol. II anuncia perspectivas contemporáneas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788431340865"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3d31ccefc1be2fce",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

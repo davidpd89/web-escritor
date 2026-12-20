@@ -1,29 +1,39 @@
 {
   "id": "isbn-9791370273279",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "AGA_A_3051_01. Preparación del terreno para la implantación de material vegetal. AGA_C_001_3B de Ana Paula Schimith Barbosa encaja con quien inicia el certificado AGA_C_001_3B y necesita la base de suelo. No encaja con lector de narrativa o fiscalidad, porque es un texto de Manuales y formación técnico.",
+      "texto": "Ana Paula Schimith Barbosa prepara el terreno para implantar material vegetal en AGA_A_3051_01. Preparación del terreno para la implantación de material vegetal. AGA_C_001_3B. Es la unidad inicial que sugiere el código AGA_A_3051_01 dentro de AGA_C_001_3B.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 136 páginas de AGA_A_3051_01. Preparación del terreno para la implantación de material vegetal. AGA_C_001_3B facilitan el subrayado en el aula. En Kindle, el libro de IC Editorial se lleva en el móvil al terreno para revisar pasos.",
+      "texto": "136 páginas ofrece IC Editorial en tapa blanda y en Kindle. No aparece tapa dura entre los formatos disponibles de AGA_A_3051_01. Preparación del terreno para la implantación de material vegetal. AGA_C_001_3B.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "AGA_A_3051_02. Recepción del material vegetal. AGA_C_001_3B continúa el material vegetal y el código AGA_C_001_3B. La diferencia está en recibir ese material frente a preparar antes el terreno.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370273859"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a34405464503070d",
+  "fuente_hash": "980318fd0105d8d4",
   "origen": "meta-web"
 }

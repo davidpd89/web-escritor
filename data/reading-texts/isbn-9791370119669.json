@@ -1,29 +1,41 @@
 {
   "id": "isbn-9791370119669",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja o estudia Derecho y quiere seguir el planteamiento de Alfredo Rodríguez del Blanco sobre la inteligencia artificial ante las garantías del proceso penal. No encaja con quien busca ficción o una introducción general a la tecnología sin base jurídica.",
+      "texto": "¿Hacia una justicia algorítmica? examina la inteligencia artificial ante las garantías del proceso penal. Alfredo Rodríguez del Blanco desarrolla esa cuestión jurídica en 354 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda dentro de los formatos disponibles, con 354 páginas en edición de Colex. Ese soporte permite subrayar, marcar y consultar el monográfico con calma.",
+      "texto": "Colex presenta esta monografía en tapa blanda, con 354 páginas en castellano. No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gobernanza algorítmica de la justicia y el delito en el marco europeo de la IA comparte el cruce entre inteligencia artificial y justicia. ¿Hacia una justicia algorítmica? acota el problema a las garantías del proceso penal.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370610340"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6ddc5158c735b9e",
+  "fuente_hash": "e3753a9c45650451",
   "origen": "meta-web"
 }

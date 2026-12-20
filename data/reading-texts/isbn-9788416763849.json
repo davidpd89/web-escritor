@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en un cómic de Mauro Falchetti vinculado a Kafka; Diario de un desaparecido. Quien busque una biografía solo en prosa encontrará aquí 152 páginas en formato gráfico.",
+      "texto": "Mauro Falchetti firma Kafka; Diario de un desaparecido. Kafka y el diario de un desaparecido dan el eje biográfico anunciado en el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de La Otra H es en tapa blanda y suma 152 páginas en cómic y novela gráfica de Mauro Falchetti, así que se lleva en la mochila y se lee sin el peso de un álbum mayor. Para regalar a un lector juvenil o para guardarlo en papel, esta es la presentación disponible.",
+      "texto": "152 páginas reúne Kafka; Diario de un desaparecido en tapa blanda. La Otra H es la editorial de esa presentación única citada. Mauro Falchetti firma el volumen de 152 páginas.",
       "evidencias": [
+        "titulo",
         "autores",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "categorias",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Einstein en el país de Kafka también sitúa a Kafka en su título, junto a Einstein. Mauro Falchetti titula el suyo Kafka; Diario de un desaparecido, mientras Ken Krimstein firma Einstein en el país de Kafka.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418621178"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e0d5ccb3cc0a825",
+  "fuente_hash": "e9a8e20d3a363e17",
   "origen": "meta-web"
 }

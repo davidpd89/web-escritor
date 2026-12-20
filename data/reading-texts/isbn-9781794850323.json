@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca ciencia ficción en castellano y acepta una lectura de 384 páginas de Cris Del Viento. El título Dragonflies: Nada es lo que parece anuncia engaño en las apariencias. No encaja con quien prefiera libros breves o narrativa contemporánea sin ese componente.",
+      "texto": "Cris Del Viento titula Dragonflies: Nada es lo que parece esta obra de misterio y ciencia ficción de 384 páginas. Quien busca ese cruce de géneros tiene aquí el aviso de que nada es lo que parece.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
         "autores",
-        "titulo"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción es tapa blanda de Lulu.com, con 384 páginas. La cubierta flexible reduce el peso frente a una edición rígida y permite llevarlo para avanzar por partes. Para leer en casa durante varias sesiones, el ejemplar físico marca bien el progreso.",
+      "texto": "Lulu.com publica Dragonflies: Nada es lo que parece en tapa blanda con 384 páginas. Es el único formato recogido para Cris Del Viento.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Horizontes de Banda Ancha: un Thriller Tecnológico, de Marcelo Palacios, anuncia un thriller tecnológico. Dragonflies: Nada es lo que parece, de Cris Del Viento, combina misterio y ciencia ficción sin nombrar tecnología en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9798231331055"
       ]
     }
   ],

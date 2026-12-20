@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un mago en la corte, de Alba Quintas, reúne fantasía y romance para público juvenil en 176 páginas. Quien busque una novela adulta extensa o sin componente romántico encontrará otra cosa.",
+      "texto": "Alba Quintas sitúa a un mago en la corte en una obra de fantasía, romance y novela juvenil. Sus 176 páginas quedan por debajo de una extensión larga dentro de ese cruce.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "176 páginas en tapa blanda hacen manejable esta edición de Editorial Casals para llevarla a diario. No consta otra opción entre los formatos disponibles, así que la elección es esa edición física.",
+      "texto": "Editorial Casals publica Un mago en la corte en tapa blanda, con fecha 2026-02-01. Son 176 páginas en castellano y es el único formato disponible, sin Kindle ni tapa dura en la lista. Para Alba Quintas, la referencia física es ese volumen blando de Editorial Casals.",
       "evidencias": [
+        "editorial",
+        "edicion",
+        "titulo",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hija de la tierra (Historias de Cathalian 1) (Sin límites), de Andrea Longarela, comparte terreno fantástico con Un mago en la corte y añade serie numerada en el título. La impostora (NARRATIVA GENERAL), de Alba Quintas, coincide en autoría, pero su título nombra a una impostora frente al mago de la corte.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387595463",
+        "isbn-9788419507402"
       ]
     }
   ],

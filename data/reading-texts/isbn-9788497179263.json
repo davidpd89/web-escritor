@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un diario de guerra de Venerio Rico Payá centra Fuera de su sitio: Diario de guerra de Venerio Rico Payá (Monografías), de Glicerio Sánchez Recio. Quien busque ficción bélica o una historia general encontrará aquí un documento concreto en 186 páginas.",
+      "texto": "Fuera de su sitio recupera el Diario de guerra de Venerio Rico Payá en la colección Monografías, con firma de Glicerio Sánchez Recio. Su lugar entre biografías y memorias e historia lo orienta a quien busca un testimonio personal de guerra editado por Publicaciones de la Universidad de Alicante.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "186 páginas en tapa blanda forman un volumen manejable para leer y consultar con notas. Para conservarlo en una biblioteca de historia, su cubierta flexible pide cuidado.",
+      "texto": "186 páginas en tapa blanda forman Fuera de su sitio: Diario de guerra de Venerio Rico Payá (Monografías). Publicaciones de la Universidad de Alicante lo edita en castellano en ese único formato impreso.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apuntes sobre México (fuera de colección), de Conde Harry Kessler, comparte la forma de apunte personal frente al diario de Venerio Rico Payá. Fuera de su sitio se diferencia porque su título lo define como diario de guerra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425440397"
       ]
     }
   ],

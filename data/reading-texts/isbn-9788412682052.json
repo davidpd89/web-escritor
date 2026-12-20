@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ciencia ficción y aventuras de Albert Franquesa Valcárcel en 368 páginas, una novela de extensión media-larga. Sirve para quien quiere desarrollo y no un relato breve de género. Queda lejos de quien prefiera lecturas de menos de doscientas páginas o se aleje de la ciencia ficción.",
+      "texto": "Albert Franquesa Valcárcel sitúa Estación Catorce con el número 25 en el título. Quien busca fantasía, aventuras o ciencia ficción en Insólita Editorial encuentra esas clasificaciones asociadas.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Estación Catorce: 25 suma 368 páginas, un grosor de mochila más que de bolsillo. El papel conviene para leer en casa, prestar o subrayar sin depender de pantalla. Para trayectos diarios ocupa sitio, aunque sigue siendo más ligero que una tapa dura comparable.",
+      "texto": "368 páginas en tapa blanda tiene Estación Catorce: 25 en Insólita Editorial, publicado el 2024-03-11. Albert Franquesa Valcárcel queda en ese impreso identificado como Tapa blanda · Insólita Editorial, único formato disponible.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónicas de un viaje por la Atlántida, de Héctor Belmar Garrido, comparte el desplazamiento a un lugar singular anunciado en el título. Albert Franquesa Valcárcel nombra una estación, frente a la Atlántida de Héctor Belmar Garrido.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388449482"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1de0040154052ac5",
+  "fuente_hash": "409c5b6ed4f7eaa5",
   "origen": "meta-web"
 }

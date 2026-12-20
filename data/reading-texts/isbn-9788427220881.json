@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y aventuras que ya siguen sagas, porque el título lo identifica como el n.º 2 y forma parte de Corazón de hielo 2 - Huida de Aurora (Ficción Kids), de Jamie Littler. No encaja con quien busque una historia autoconclusiva corta sin criaturas ni mundo fantástico.",
+      "texto": "Jamie Littler continúa Corazón de hielo con el título Corazón de hielo 2 - Huida de Aurora (Ficción Kids), que lo identifica como el n.º 2. Las 480 páginas y la fantasía infantil piden haber leído antes la entrega anterior.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura en Molino, con 480 páginas que resisten mejor el trasiego de mochila y la relectura. Ese volumen se nota en peso, por lo que conviene valorar dónde se va a leer.",
+      "texto": "Molino publicó Corazón de hielo 2 - Huida de Aurora (Ficción Kids) en tapa dura. Son 480 páginas en castellano, sin edición en tapa blanda registrada.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Max Marea 2 - El faro del pirata Capicaries (Ficción Kids), de José Carlos Andrés, también es un n.º 2 dentro de Ficción Kids. Corazón de hielo 2 - Huida de Aurora (Ficción Kids) se clasifica en fantasía y aventuras, con Aurora en el subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427255913"
       ]
     }
   ],

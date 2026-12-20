@@ -1,32 +1,37 @@
 {
   "id": "isbn-9788411024785",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuada para estudiantes, técnicos o lectores interesados en manuales y formación sobre acuicultura marina sostenible. No encaja con quien busque entretenimiento narrativo ni panoramas generales sin orientación formativa. Está firmada por Erik Simões y editada por Fundación Universitaria Iberoamericana.",
+      "texto": "Tecnología en acuicultura marina orientada a la sostenibilidad es la materia que enseña Erik Simões. Quien se forme en acuicultura encontrará ese objetivo sostenible en el subtítulo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible únicamente en tapa dura, sus 264 páginas ofrecen un cuerpo sólido para anotar, consultar sobre la mesa o conservar como referencia técnica. Es una opción resistente para regalo profesional o dotación docente. No dispone de tapa blanda, Kindle ni audiolibro.",
+      "texto": "Tecnología en Acuicultura Marina: Hacia una Acuicultura Sostenible ocupa 264 páginas en tapa dura en Fundación Universitaria Iberoamericana. Erik Simões lo publica en castellano el 17 de noviembre de 2026, y no hay tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su único título afín en el catálogo es La Tierra Dinámica, de Erik Simões, con quien comparte autor y marco editorial de Fundación Universitaria Iberoamericana. Se diferencian en el enfoque: Tecnología en Acuicultura Marina: Hacia una Acuicultura Sostenible prioriza la aplicación técnica y formativa, mientras la otra obra se orienta a la divulgación.",
+      "texto": "La Tierra Dinámica, de Erik Simões, comparte autor con este manual, pero su título apunta a la Tierra en conjunto. Tecnología en Acuicultura Marina: Hacia una Acuicultura Sostenible, clasificado en manuales y formación, se concentra en un sector productivo concreto, la acuicultura marina, y en su sostenibilidad a lo largo de 264 páginas en Fundación Universitaria Iberoamericana.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias",
+        "numero_paginas",
         "editorial"
       ],
       "enlaces": [
@@ -36,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0381acdb8dc27e01",
-  "origen": "gemini-web"
+  "fuente_hash": "d1898a33927def24",
+  "origen": "meta-web"
 }

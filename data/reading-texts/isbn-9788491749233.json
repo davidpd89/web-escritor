@@ -4,21 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de Cómic y novela gráfica con gusto por Fantasía y Aventuras, de 208 páginas. Encaja con público juvenil que sigue a Conor McCreery y V.V. Glass; no encaja con quien busca novela sin imágenes o manual técnico.",
+      "texto": "Una bruja presentada como la última da título a este cómic infantil juvenil de Conor McCreery y V.V. Glass. Planeta Cómic lo publica dentro de esa línea de lectura gráfica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La tapa blanda de 208 páginas conserva el dibujo a doble página y sirve para colección y regalo; en Kindle se lleva entero en el móvil y permite lectura en cualquier sitio.",
+      "texto": "208 páginas tiene la versión en tapa blanda de Planeta Cómic. También consta Kindle como alternativa digital.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Wynd nº 03: Libro 3: El Trono en el Cielo (Cómic infantil juvenil) comparte línea de cómic infantil juvenil. Su título lo identifica como Libro 3, mientras La última bruja se presenta sin numeración de serie.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411611565"
       ]
     }
   ],

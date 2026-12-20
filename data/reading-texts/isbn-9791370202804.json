@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el boxeo y en relatos históricos sobre deporte. Sus 216 páginas plantean una lectura de no ficción centrada en ese ámbito, no una novela. Quien busque ficción o un manual de entrenamiento encontrará un enfoque distinto, orientado a historias del boxeo.",
+      "texto": "Historias de la historia del boxeo, de Jorge Lera, reúne relatos del pasado del boxeo en 216 páginas de Almuzara. La clasificación lo sitúa en historia y ocio y aficiones, con fecha del 17 de marzo de 2026. Atiende a quien quiere episodios históricos del ring antes que crónica de actualidad.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 216 páginas se prestan a leer por capítulos en casa y a prestarlo o regalarlo en papel. En Kindle se lleva en el móvil o en un lector electrónico sin cargar con el volumen. La elección depende de si se prefiere subrayar y hojear en papel o consultar historias sueltas fuera de casa.",
+      "texto": "Jorge Lera aparece en Almuzara en tapa blanda y en Kindle con Historias de la historia del boxeo. El impreso suma 216 páginas en castellano, fechado el 17 de marzo de 2026, para estos relatos de historia del boxeo. La alternativa digital mantiene el mismo contenido sin el tomo en tapa blanda.",
       "evidencias": [
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Balón de Estado: Geopolítica, propaganda y diplomacia deportiva en la historia de los Mundiales, de Paula Lopez, también une deporte e historia, pero en los Mundiales de fútbol. Historias de la historia del boxeo se queda en el ring y en sus relatos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370674731"
       ]
     }
   ],

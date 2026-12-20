@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cubre las expectativas de lectores de desarrollo personal que prefieran un volumen ilustrado de 144 páginas firmado por Inmaculada Puebla. No convencerá a quien busque investigación académica densa o narrativa de ficción.",
+      "texto": "Manual ilustrado para humanos despistados: Volumen II: 01 (Desarrollo Personal), de Inmaculada Puebla, pertenece al ámbito de la autoayuda. El título presenta la obra como un manual ilustrado y la identifica mediante Volumen II: 01. Su planteamiento editorial se dirige al desarrollo personal desde una denominación que incorpora el despiste como referencia.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible únicamente en tapa blanda, Manual ilustrado para humanos despistados: Volumen II: 01 (Desarrollo Personal) reúne 144 páginas en Letrame. Es práctico para hojear en ratos sueltos o regalar en formato ligero, sin edición digital ni audio.",
+      "texto": "Manual ilustrado para humanos despistados: Volumen II: 01 (Desarrollo Personal) contiene 144 páginas en tapa blanda. Letrame publica esta edición de Inmaculada Puebla en castellano, con fecha editorial de 2026-09-30. El ejemplar está identificado con el ISBN 9791370632748.",
       "evidencias": [
         "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desarrollo personal para ovejas negras: El manual para personas imperfectas comparte con Manual ilustrado para humanos despistados: Volumen II: 01 (Desarrollo Personal) el formato declarado de manual y una referencia a las imperfecciones personales. Pablo Pérez Pastor utiliza la expresión ovejas negras y personas imperfectas, mientras que Inmaculada Puebla presenta un manual ilustrado para humanos despistados. Ambos títulos sitúan esas características personales en el centro de su planteamiento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388038204"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b3eda9f8e38d279d",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

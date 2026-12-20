@@ -1,32 +1,43 @@
 {
   "id": "isbn-9781021267962",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Etnografia Filipina Los Mayoyaos La Raza Ifugao, de Fr Mrp Bnenaventura Campa, encaja con quien lee historia y ensayo sobre los mayoyaos y la raza ifugao. Sus 172 páginas lo alejan de quien busque una novela o un manual de formación general.",
+      "texto": "Fr Mrp Bnenaventura Campa describe a los mayoyaos y la raza ifugao en Etnografia Filipina Los Mayoyaos La Raza Ifugao. Son 172 páginas de lectura adulta sobre ese grupo filipino concreto, con la etnografía como enfoque anunciado en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Etnografia Filipina Los Mayoyaos La Raza Ifugao, de Fr Mrp Bnenaventura Campa, solo aparece en tapa blanda de Legare Street Press. Sus 172 páginas en castellano permiten leer la etnografía completa en pocas sesiones y consultar descripciones concretas de los mayoyaos y la raza ifugao. Esta ficha no lista Kindle ni audiolibro.",
+      "texto": "Etnografia Filipina Los Mayoyaos La Raza Ifugao, de Fr Mrp Bnenaventura Campa, tiene 172 páginas en tapa blanda. Es la edición de Legare Street Press del 2023-07-18, en castellano, y el único formato disponible.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ensayo De Una Flora Fanerogámica Gallega Ampliada Con Indicaciones Acerca De Los Usos Médicos De Las Especies Que Se Describen... describe especies vegetales gallegas. Etnografia Filipina Los Mayoyaos La Raza Ifugao se centra en un grupo humano filipino, no en flora.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021221469"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66ca962c2cde24d5",
+  "fuente_hash": "21a524525a375f1c",
   "origen": "meta-web"
 }

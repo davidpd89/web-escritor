@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de narrativa contemporánea que buscan una primera aproximación breve a la escritura de Anne Serre. Con 64 páginas, encaja menos con quienes desean una novela extensa que les acompañe durante varias jornadas de lectura.",
+      "texto": "Anne Serre publica El loco (Minilecturas), narrativa contemporánea de 64 páginas en la colección Minilecturas. El título se concentra en una sola figura, el loco, y la extensión confirma una lectura muy breve. Quien busque una novela larga de Anne Serre encontrará aquí el formato contrario.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "numero_paginas"
@@ -13,15 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 64 páginas en un volumen ligero, fácil de transportar y conservar como parte de una colección literaria. Kindle ofrece una alternativa para leer en el móvil o en un lector electrónico sin añadir otro ejemplar físico a la biblioteca.",
+      "texto": "Nórdica Libros ofrece El loco (Minilecturas), de Anne Serre, en tapa blanda con 64 páginas y también en Kindle. La edición impresa está en castellano y fechada el 2026-09-07. La elección es entre ese volumen breve de Minilecturas o su versión digital.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Film hablado (Minilecturas), de Irène Némirovsky, comparte la colección Minilecturas con El loco (Minilecturas), aunque su título remite a un film hablado. Invierno (Otras Latitudes), de Ali Smith, pertenece a Otras Latitudes y nombra una estación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387563806",
+        "isbn-9788418451256"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bd0cea11fce1ea7d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

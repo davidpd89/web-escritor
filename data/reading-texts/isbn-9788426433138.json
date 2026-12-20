@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que prefieren relatos y una extensión de 168 páginas. Quien busque una novela larga de Harper Lee encontrará aquí un formato más breve.",
+      "texto": "La tierra del dulce porvenir (Narrativa), de Harper Lee, reúne relatos en Lumen con 168 páginas. Dentro de Narrativa, esa extensión breve y la forma de relatos lo separan de una novela larga de Harper Lee.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 168 páginas forman un volumen ligero para llevar. En Kindle se puede leer en el móvil o en un lector electrónico sin cargar el ejemplar.",
+      "texto": "Lumen ofrece La tierra del dulce porvenir (Narrativa), de Harper Lee, en tapa blanda de 168 páginas y también en Kindle. La elección es entre el volumen en papel de Narrativa y la edición digital de los mismos relatos.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Matar a un ruiseñor (Narrativa), de Harper Lee, comparte autora y colección Narrativa con La tierra del dulce porvenir (Narrativa). La diferencia está en la forma: este título se clasifica como relatos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788426433152"
       ]
     }
   ],

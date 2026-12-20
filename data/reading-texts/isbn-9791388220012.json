@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere encontrar el libro adecuado para cada capítulo de su vida, siguiendo la propuesta de Molly Masters. La forma de Guías ilustradas invita a hojear, comparar opciones y elegir según el momento personal. No encaja con quien busca una novela para leer de principio a fin o un tratado de psicología clínica.",
+      "texto": "Biblioterapia, de Molly Masters, plantea elegir un libro según el capítulo vital que se esté atravesando. Su encuadre en Guías ilustradas y en autoayuda, psicología y salud lo sitúa en la recomendación lectora aplicada al bienestar personal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 288 páginas se prestan a hojear, marcar recomendaciones y consultar la guía como un libro de mesa. En Kindle se lleva entero en el móvil y permite buscar un capítulo concreto cuando surge la necesidad. Para regalar a una persona lectora, la tapa blanda muestra mejor las ilustraciones.",
+      "texto": "288 páginas componen la versión de Lunwerg Editores en tapa blanda. También consta en Kindle, de modo que la elección es entre ese volumen impreso de Guías ilustradas y su lectura digital.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando la vida nos duele: Construir la salud mental y recuperar la felicidad (Crecimiento personal), de Jaume Funes, comparte el terreno de la salud mental. Biblioterapia se diferencia porque su eje es emparejar libros con momentos de la vida, mientras que el título de Jaume Funes anuncia construir salud mental y recuperar la felicidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425364341"
       ]
     }
   ],

@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las aventuras de Victoria, de Jasiana Alves da Silva, encaja con lectores infantiles que prefieren aventuras breves con una protagonista que da nombre al libro. Sus 64 páginas lo hacen manejable para lecturas cortas y para quienes se inician en libros de aventuras. Quien busque una novela larga o una trama adulta no lo encontrará aquí.",
+      "texto": "Las aventuras de Victoria pone a Victoria al frente de una aventura de 64 páginas. Jasiana Alves da Silva lo firma dentro de aventuras e infantil y juvenil. Diversidad Literaria lo publica en castellano para ese público.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar el libro en la mochila y leerlo fuera de casa. Sus 64 páginas se terminan en pocas sesiones y el ejemplar se guarda sin ocupar mucho sitio. Sirve también como regalo sencillo para un lector infantil que empieza con las aventuras.",
+      "texto": "Diversidad Literaria publica solo tapa blanda, con 64 páginas. No figura Kindle entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Academia Unicornio. El Lago Destellos: Narrativa 2 sitúa la aventura en una academia y un lago. Las aventuras de Victoria se anuncia desde su protagonista, sin academia en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408314684"
       ]
     }
   ],

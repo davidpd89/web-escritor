@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Biografías y memorias que quieran un testimonio en primera persona sobre ansiedad, como Confesiones de una mente ansiosa de Magdalena Willi. No encaja con quien busque manual clínico, novela o ensayo histórico.",
+      "texto": "Confesiones de una mente ansiosa gira en torno a la introspección autobiográfica de Magdalena Willi. Resulta coherente para lectores interesados en memorias breves de 198 páginas centradas en el malestar psíquico.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 198 páginas dan un volumen breve para anotar y releer. En Kindle, el libro de Grupo Editorial Libero se lleva entero en el móvil para lectura fragmentada.",
+      "texto": "Grupo Editorial Libero edita Confesiones de una mente ansiosa en tapa blanda con 198 páginas y ofrece también edición Kindle. El catálogo identifica la edición impresa como Tapa blanda · Grupo Editorial Libero en idioma español, bajo el ISBN 9789877589108. La alternativa digital en Kindle permite elegir entre copia física de 198 páginas o lectura electrónica sin cambiar de título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dialoga con Los lugares que dejamos, de Juanlu Ruiz, en el peso de la memoria íntima, pero Confesiones de una mente ansiosa concentra el foco en la experiencia interior de Magdalena Willi. Con Una oveja negra al poder. Confesiones e intimidades de Pepe Mujica (Ed. Actualizada) / A Black Sheep in Power: Confessions and Intimacies of Pepe ... Confessions and Intimacies of Pepe Mujica, de Andrés Danza, Ernesto Tulbovitz, la distancia está en el perfil público y político del retratado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370675745",
+        "isbn-9786073863957"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "48d2420b2ed19727",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

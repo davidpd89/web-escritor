@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren acercarse a Cyril Connolly a través de una selección amplia. Sus 1016 páginas lo alejan de quien busca una lectura breve o una novela con una trama única.",
+      "texto": "Cyril Connolly queda reunido en Obra selecta (Narrativa), una selección de 1016 páginas publicada por Lumen. La editorial la incluye en ensayo, aunque la colección se llama Narrativa. Su extensión la convierte en una lectura de conjunto sobre el autor, no en un solo texto aislado.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Obra selecta (Narrativa) solo consta en tapa blanda de Lumen, y sus 1016 páginas piden atril, mesa o estantería cercana más que mochila diaria. Es formato de consulta por partes y de relectura en casa; quien necesite leer a Cyril Connolly en trayectos tendrá que cargar con un volumen grueso.",
+      "texto": "1016 páginas en tapa blanda es el formato de Obra selecta (Narrativa), de Cyril Connolly, en Lumen. La edición en castellano está fechada el 2024-05-23 y lleva el ISBN 9788426426697. No consta una versión en Kindle para este volumen de ensayo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "editorial",
         "numero_paginas",
-        "autores"
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arte de leer: Ensayos literarios (Narrativa), de W. H. Auden, comparte con Obra selecta (Narrativa) la marca Narrativa y el terreno del ensayo literario. Una es una selección de Cyril Connolly y la otra se anuncia como ensayos sobre el arte de leer.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426426260"
       ]
     }
   ],

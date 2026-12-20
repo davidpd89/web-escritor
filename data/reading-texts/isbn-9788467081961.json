@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La historia militar de la Guerra Civil española constituye el asunto central de España en armas: Una historia militar de la Guerra Civil española, de E. R. Hooton. Sus 472 páginas se orientan a lectores adultos interesados en historia, conflictos armados y política del siglo XX; no responde a la búsqueda de una novela bélica de ficción.",
+      "texto": "E. R. Hooton escribe una historia militar de la Guerra Civil española en 472 páginas. Quien quiere el conflicto abordado desde lo militar, y no desde la memoria, tiene aquí ese enfoque.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "España en armas: Una historia militar de la Guerra Civil española ofrece 472 páginas en tapa blanda y también está disponible en Kindle. El ejemplar físico de Editorial Espasa permite consultarlo y conservarlo en papel; Kindle facilita transportar una obra extensa y leerla en el móvil sin cargar con el volumen.",
+      "texto": "Editorial Espasa presenta España en armas: Una historia militar de la Guerra Civil española en tapa blanda y en Kindle. El volumen impreso alcanza 472 páginas.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La guerra civil española: Una historia global comparte el conflicto, pero anuncia una historia global. España en armas: Una historia militar de la Guerra Civil española acota el enfoque a lo militar, mientras La guerra civil española como trauma colectivo: Una exploración histórico-filosófica de su memoria (Análisis y crítica) lo lleva a la memoria.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387789763",
+        "isbn-9791387605803"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "26c6230976e255e7",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

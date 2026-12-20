@@ -4,36 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos escritos por varios autores y reunidos en un volumen de 421 páginas. No encaja con quien quiera seguir a una sola voz narrativa durante todo el libro.",
+      "texto": "Cruces negras: La España oscura reúne una propuesta de relatos de terror vinculada a España. La participación de Tony Jiménez, David Hidalgo Ramos, Beatriz T. Sánchez y Nieves Guijarro Briones, entre otras firmas, la orienta hacia lectores adultos interesados en la narrativa oscura de autoría colectiva.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato manejable para leer por partes y marcar relatos. Sus 421 páginas hacen que pese más que un bolsillo breve, aunque se dobla y se guarda con facilidad.",
+      "texto": "Cruces negras: La España oscura reúne 421 páginas en un volumen de tapa blanda, una extensión considerable para una recopilación de relatos de terror. Independently Published firma esta edición en castellano, publicada en 2018, que agrupa textos de autores como Tony Jiménez, David Hidalgo Ramos y Beatriz T. Sánchez.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a En compañía de monstruos. Bestiario sobrenatural por reunir a varios autores, entre ellos Beatriz T. Sánchez y Nieves Guijarro Briones. Se diferencia en el planteamiento que anuncia cada título, centrado aquí en una España oscura.",
+      "texto": "ATLAS NEGRO: Compendio de un infierno arrasado: 1 (Saga Radiata) comparte con Cruces negras: La España oscura la participación de numerosos autores y una temática anunciada mediante imágenes oscuras. ATLAS NEGRO se presenta como un compendio asociado a Saga Radiata; Cruces negras figura como una recopilación de relatos independiente, sin identificación de saga en su título.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399038194"
+        "isbn-9788412604238"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "beead29e9fb36cec",
-  "origen": "meta-web"
+  "fuente_hash": "5aae4894eb98a9b9",
+  "origen": "copilot-web"
 }

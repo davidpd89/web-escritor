@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de relatos de viaje y de testimonios de quienes se atreven, contados por A la Volé. No encaja con quien busca una novela de ficción o un manual técnico de viaje.",
+      "texto": "Los que se atreven, de A la Volé, se sitúa en el ámbito de las biografías y memorias, con vínculos editoriales con el ensayo, el tiempo libre y los viajes. Su clasificación reúne el interés por las experiencias personales con materias relacionadas con las actividades de ocio y los desplazamientos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle; la tapa blanda, con 456 páginas, aguanta la relectura y permite marcar rutas. En Kindle se lleva entero en el móvil y facilita la lectura en trayectos.",
+      "texto": "Los que se atreven se publica en tapa blanda y también figura en formato Kindle. La edición impresa de Uno Editorial reúne 456 páginas en castellano y lleva fecha editorial del 29 de septiembre de 2026; Kindle constituye la alternativa digital de la misma obra de A la Volé.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El juego de los grandes. Tomo 1: Mi diario: 01 (Aventura), de Ramón Martínez, ofrece un punto de comparación con Los que se atreven por su vinculación con las experiencias personales y la aventura. El título de Ramón Martínez identifica expresamente un diario y un primer tomo, mientras que la obra de A la Volé se presenta bajo el título Los que se atreven y reúne materias de memorias, viajes y tiempo libre.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370293246"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3ad70dcaffb99a03",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

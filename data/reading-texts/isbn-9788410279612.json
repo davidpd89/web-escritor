@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la poesía en castellano y en obras de extensión reducida. Sus 64 páginas ofrecen una alternativa a quienes prefieren la lectura poética frente a la narrativa extensa.",
+      "texto": "Elena Cobos Ruiz firma La yedra, un libro de poesía de 64 páginas. Quien busca un poemario breve en castellano encuentra aquí esa extensión y ese género. Lo publica Calixto Torres Perales, dato útil para distinguir esta edición de otros poemarios con títulos vegetales.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La yedra, de Elena Cobos Ruiz, se presenta en tapa blanda, una encuadernación ligera para quienes acostumbran a leer fuera de casa. Sus 64 páginas de poesía en castellano permiten alternar sesiones breves de lectura con relecturas más pausadas. El soporte en papel también facilita subrayar versos y añadir anotaciones personales.",
+      "texto": "Calixto Torres Perales publica La yedra, de Elena Cobos Ruiz, en tapa blanda y en castellano. Son 64 páginas de poesía, sin Kindle ni audiolibro entre los formatos disponibles. La edición lleva el ISBN 9788410279612 y fecha de publicación 2026-11-04.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
         "formatos_disponibles",
+        "idioma",
         "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con lo que queda, de Calixto Torres, comparte vecindad editorial con La yedra. La diferencia visible está en la autoría: Elena Cobos Ruiz frente a Calixto Torres, y en títulos que apuntan a imágenes distintas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410279650"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "29e9e387a90d229e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

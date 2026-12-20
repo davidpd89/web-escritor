@@ -1,38 +1,41 @@
 {
   "id": "isbn-9791259579003",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para aficionados a los rompecabezas, los enigmas criminales y los juegos de deducción, tanto individuales como compartidos. Su componente manipulativo y la necesidad de analizar pruebas lo diferencian de una novela policíaca destinada únicamente a la lectura.",
+      "texto": "Quien busca resolver un asesinato montando un puzle encuentra aquí el laberinto de dama Obsidiana con Detective Lógico. Puede resolverse en solitario, compitiendo contra otros detectives o colaborando en equipo.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física en tapa dura incorpora un puzle de 500 piezas y un cuaderno con tablas para organizar las deducciones. Su uso requiere una superficie donde montar el rompecabezas y permite plantear la investigación como actividad individual, competitiva o cooperativa.",
+      "texto": "Magazzini Salani lo presenta en tapa dura como caja con un puzle de 500 piezas. El cuaderno de detective con tablas de deducción forma parte del uso, y no consta Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
+        "edicion",
         "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Merry Murdle la autoría de G. T. Karber, el protagonismo del Detective Lógico y la investigación de asesinatos. Mientras aquel título presenta varios crímenes durante las fiestas, este concentra la actividad en un caso asociado a un rompecabezas de 500 piezas y un laberinto.",
+      "texto": "Merry Murdle mantiene a Detective Lógico, pero traslada los asesinatos a unas fiestas tranquilas interrumpidas. Murdle: Muchos más crímenes por resolver: 100 acertijos nuevos para agudizar tu lógica y desenmascarar al asesino (Voces de hoy) se apoya en acertijos, mientras Laberinto letal exige montar el puzle sin imagen completa de guía.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388279324"
+        "isbn-9791388279324",
+        "isbn-9791387869953"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6591b90efa066bd0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cf3d108e65032bab",
+  "origen": "meta-web"
 }

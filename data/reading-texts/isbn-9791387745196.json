@@ -1,32 +1,34 @@
 {
   "id": "isbn-9791387745196",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien investiga cómo se reescribieron novelas al español entre 1769 y 1845 y le interesa el paso de la Ilustración al Romanticismo. No encaja con quien busca ficción original o lectura ligera, porque es un estudio de De Enrique Wanton a Ramón López Soler de Javier Muñoz de Morales Galiana.",
+      "texto": "Entre la Ilustración y el Romanticismo, de 1769 a 1845, Javier Muñoz de Morales Galiana estudia las refundaciones novelescas al español. El arco De Enrique Wanton a Ramón López Soler delimita un trabajo filológico e histórico-literario muy concreto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 464 páginas de desarrollo académico. Ese formato facilita subrayar y consultar notas a lo largo del volumen editado por Visor Libros.",
+      "texto": "De Enrique Wanton a Ramón López Soler suma 464 páginas en tapa blanda de Visor Libros, como número 319 de Biblioteca Filológica Hispana. Javier Muñoz de Morales Galiana publica ese estudio en castellano únicamente en ese impreso, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Caballero En Plaza, comparte autoría de Javier Muñoz de Morales Galiana y enfoque sobre literatura hispánica, pero De Enrique Wanton a Ramón López Soler se centra en refundaciones novelescas de 1769-1845. Para quien ya leyó el otro, aquí encuentra marco histórico más amplio y aparato filológico.",
+      "texto": "Caballero En Plaza, de Javier Muñoz de Morales Galiana, comparte autoría con este estudio. La diferencia está en el objeto anunciado: De Enrique Wanton a Ramón López Soler precisa periodo, 1769-1845, y refundaciones novelescas al español.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788419901194"
@@ -35,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a5e391982cac8ea",
+  "fuente_hash": "d68e8bc947944629",
   "origen": "meta-web"
 }

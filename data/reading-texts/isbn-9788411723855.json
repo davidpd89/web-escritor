@@ -1,29 +1,41 @@
 {
   "id": "isbn-9788411723855",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Abraham Abulafia centra estas 240 páginas en la tradición cabalística y judaica, un terreno pensado para lectores atraídos por la mística y el pensamiento religioso. No resulta apropiado para quien espere una introducción casual o un relato de ficción convencional. Exige paciencia con conceptos doctrinales y simbólicos.",
+      "texto": "Abraham Abulafia firma El libro del deseo - sefer hajeshek (Cábala y judaísmo), pensado para quien busca un texto cabalístico y no una introducción general. El subtítulo sitúa el contenido en la Cábala y el judaísmo, sin desplazarlo hacia la autoayuda espiritual.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición del catálogo llega únicamente en tapa blanda de Ediciones Obelisco, práctica para anotar pasajes a lo largo de sus 240 páginas. Carece de formato Kindle o audiolibro, así que no encaja con la lectura en el móvil ni con la escucha continua. Para regalar, es una opción sobria orientada a lectores temáticos.",
+      "texto": "Ediciones Obelisco publica estos 240 páginas únicamente en tapa blanda. No consta versión en Kindle ni en audiolibro entre los formatos disponibles para El libro del deseo - sefer hajeshek (Cábala y judaísmo).",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los libros de Enoc (Esoterismo), de Anónimo, comparte el interés por textos religiosos antiguos, mientras que Abraham Abulafia se centra en la Cábala. Los grandes iniciados. La historia secreta de las religiones: 1 (Tabla esmeralda), de Édouard Schuré, amplía el foco a varias religiones frente al marco judío de este título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411723695",
+        "isbn-9791387586867"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07a5aefbfee2e22b",
-  "origen": "gemini-web"
+  "fuente_hash": "d1974ec5e31d4992",
+  "origen": "meta-web"
 }

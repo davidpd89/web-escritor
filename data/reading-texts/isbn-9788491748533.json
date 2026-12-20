@@ -4,19 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue el manga josei de Akiko Higashimura y quiere continuar la serie en su quinta entrega. El título lo identifica como el n.º 05/09, por lo que conviene conocer las entregas anteriores. Quien busque empezar desde cero encontrará aquí un tomo de mitad de serie.",
+      "texto": "Tokyo Girls nº 05/09: 5 (Manga Josei) es el título que lo identifica como el n.º 5 de la serie de Akiko Higashimura. Quien viene de los tomos anteriores encuentra aquí la continuación numerada en Manga Josei.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato habitual para manga de 184 páginas. La tapa blanda se lleva con facilidad y se presta a leer la entrega en una sentada. Para coleccionar, el formato mantiene la serie uniforme en la estantería.",
+      "texto": "184 páginas en tapa blanda forman el tomo publicado por Planeta Cómic en castellano. Esa encuadernación es la única recogida.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tokyo Girls nº 04/09: 4 (Manga Josei) es el tomo inmediatamente anterior por numeración, frente a Tokyo Girls II nº 06: 6 (Manga Josei), que va después. Princess Jellyfish nº 04/09 (Manga Josei) comparte autora y colección, pero cambia de serie.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387780357",
+        "isbn-9788491748526",
+        "isbn-9788411612425"
       ]
     }
   ],

@@ -1,42 +1,44 @@
 {
   "id": "isbn-9791388074349",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca el apartado visual de El tarot del romantasy. Artbook de las cartas, de Ana Pérez, más que una historia seguida. Sus 112 páginas se centran en las cartas; quien quiera leer una novela de romantasy encontrará otro tipo de libro.",
+      "texto": "Ana Pérez reúne en El tarot del romantasy. Artbook de las cartas un volumen centrado en las cartas, no un manual de uso. Su encaje está en quien busca el componente visual del tarot vinculado al romantasy.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Plan B Publicaciones es en tapa dura, sin Kindle ni tapa blanda entre los formatos disponibles. Para El tarot del romantasy. Artbook de las cartas, de Ana Pérez, eso importa porque sus 112 páginas se consultan hojeando las cartas, no leyéndolas de corrido. La cubierta rígida protege mejor ese uso repetido y también el ejemplar si se compra para regalar a alguien que colecciona tarot.",
+      "texto": "Ana Pérez presenta su artbook de las cartas en un volumen de 112 páginas con tapa dura. Plan B Publicaciones lo edita en castellano el 1 de abril de 2026 como El tarot del romantasy. No consta versión en tapa blanda, Kindle o audiolibro.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es TAROT ROMANTASY. Manual y cartas, también de Ana Pérez, porque comparte tarot y autoría. Este volumen se presenta como artbook de las cartas, mientras que el otro título anuncia además un manual.",
+      "texto": "TAROT ROMANTASY. Manual y cartas, también de Ana Pérez, une manual y cartas frente al planteamiento de artbook de este título. Natura fugit, de Jesús María Lazkano, comparte el terreno artístico sin el eje del tarot ni del romantasy.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388074332"
+        "isbn-9791388074332",
+        "isbn-9788480818674"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73a51ade55c7cb78",
+  "fuente_hash": "45993decec6d6ee9",
   "origen": "meta-web"
 }

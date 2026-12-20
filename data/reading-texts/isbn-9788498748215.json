@@ -1,39 +1,42 @@
 {
   "id": "isbn-9788498748215",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados al ganchillo que desean confeccionar bolsos y complementos utilizando rafia. Sus 22 proyectos responden a un interés por la elaboración de objetos textiles, frente a quienes buscan una lectura teórica sobre diseño o historia de las artes decorativas.",
+      "texto": "Bolsos y accesorios de rafia reúne 22 proyectos tejidos a ganchillo firmados por Little Lion. Quien trabaje rafia a ganchillo encuentra el contenido delimitado por ese material y por piezas como bolsos y accesorios, en 80 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de los 22 proyectos en un ejemplar físico de 80 páginas. Este formato facilita tener el libro junto a los materiales de ganchillo y volver a consultarlo durante la elaboración de los bolsos y accesorios.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "80 páginas en tapa blanda de Editorial el Drac contienen los 22 proyectos de rafia a ganchillo de Little Lion. No consta Kindle ni tapa dura para seguir esos proyectos en otro formato.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con Aprende a dibujar personajes en 50 modelos. Guías de dibujo paso a paso, de Niels Roman, en su orientación hacia la práctica creativa. La diferencia está en la actividad propuesta: Little Lion trabaja la confección de accesorios de rafia mediante ganchillo, mientras que Niels Roman se centra en el dibujo de personajes.",
+      "texto": "Tú también puedes coser: Guía fácil para aprender a coser a máquina desde 0. Incluye proyectos y técnicas paso a paso para principiantes también propone proyectos, pero de costura a máquina y no de rafia a ganchillo. Guía práctica para dibujar mandalas: 30 proyectos paso a paso a todo color para descubrir la magia meditativa de dibujar repitiendo patrones cambia el ganchillo por el dibujo.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410650664"
+        "isbn-9788498748062",
+        "isbn-9788409930777"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e80db07bd158500",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ac177f1e27b4db6f",
+  "origen": "meta-web"
 }

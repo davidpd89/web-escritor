@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de cómic interesados en Anne Frank, con Ari Folman y Lena Guberman como autores. No encaja con quien busque solo texto sin dibujos o una lectura infantil ligera.",
+      "texto": "Ari Folman y Lena Guberman firman Dónde está Anne Frank (Best Seller | Ficción), un cómic juvenil sobre Anne Frank. Sus 168 páginas lo hacen un volumen gráfico breve frente a una novela en prosa.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 168 páginas dibujadas sobre Anne Frank se protegen mejor para relectura, préstamo y regalo a un lector juvenil. En Kindle se lleva en el móvil, aunque las viñetas se ven en pantalla y pierden el tamaño del papel. Para apreciar el dibujo encaja el ejemplar físico; para leerlo fuera de casa, la pantalla.",
+      "texto": "168 páginas en tapa dura forman Dónde está Anne Frank (Best Seller | Ficción), de Ari Folman y Lena Guberman. Penguin Bolsillo, con fecha 2021-09-16, añade Kindle al impreso en castellano de este cómic juvenil.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El diario de Anne Frank (novela gráfica) (Best Seller | Ficción), de Anne Frank, comparte protagonista y formato gráfico. Dónde está Anne Frank (Best Seller | Ficción) lleva en cambio las firmas de Ari Folman y Lena Guberman y formula una pregunta en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466358460"
       ]
     }
   ],

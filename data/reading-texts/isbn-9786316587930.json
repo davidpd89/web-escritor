@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los huérfanos de Rainshadow encaja con lectores de fantasía que buscan dedicar varias sesiones a una misma obra. Sus 576 páginas requieren una dedicación mayor que la que buscan quienes prefieren relatos fantásticos breves o lecturas de poca extensión.",
+      "texto": "Los huérfanos de Rainshadow, de Naomi Ishiguro, es fantasía de 576 páginas. Esa extensión marca una lectura larga, centrada en Rainshadow y en sus huérfanos desde el propio título.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 576 páginas de Los huérfanos de Rainshadow forman un volumen físico de considerable extensión para leer en casa o incorporar a una biblioteca personal. La edición Kindle permite llevar la obra completa en un dispositivo electrónico, ajustar el tamaño de letra y evitar transportar el ejemplar impreso.",
+      "texto": "Los huérfanos de Rainshadow, de Naomi Ishiguro, tiene dos vías con Umbriel: tapa blanda y Kindle. El impreso suma 576 páginas en castellano, una extensión que hace del volumen en tapa blanda la opción voluminosa frente a la lectura digital. No hay audiolibro entre los formatos disponibles para esas 576 páginas de fantasía.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ciudad fracturada, de Kate Golden, pone el conflicto en una ciudad, mientras Los huérfanos de Rainshadow lo pone en un grupo de huérfanos. El invernadero encantado, de Sarah Beth Durst, anuncia un espacio encantado; aquí el nombre propio que ordena el mundo es Rainshadow.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387749217",
+        "isbn-9791387749194"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c00cbb8827566d1b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

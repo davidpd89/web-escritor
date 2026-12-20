@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Señoras en bicicleta: 73 (Avanzado) encaja con lectores jóvenes interesados en la dimensión histórica de las actividades de ocio y en la presencia femenina en el ciclismo. Su planteamiento ensayístico se distingue de una novela juvenil o de un manual de entrenamiento deportivo.",
+      "texto": "Señoras en bicicleta: 73 (Avanzado) reúne a Ana Bulnes Fraga, Raquel C. Pico y María Ramos Domínguez. Sushi Books lo clasifica en ensayo y tiempo libre, con la bicicleta como tema nombrado.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 166 páginas y permite realizar anotaciones durante la lectura o utilizar el libro en actividades educativas. Kindle facilita la consulta desde dispositivos electrónicos y permite ajustar la presentación del texto.",
+      "texto": "Señoras en bicicleta: 73 (Avanzado) está en tapa blanda y en Kindle. Sushi Books edita el impreso con 166 páginas en castellano, firmado por Ana Bulnes Fraga, Raquel C. Pico y María Ramos Domínguez. La versión Kindle corresponde a la misma obra de ensayo y tiempo libre.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Melón con jamón: Crónica sentimental de un país al sol (Voces de hoy) comparte mirada sobre costumbres cotidianas. Aquí el objeto es la bicicleta y firman Ana Bulnes Fraga, Raquel C. Pico y María Ramos Domínguez; allí el título anuncia crónica sentimental.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387869786"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "93f8d6128163fe0c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

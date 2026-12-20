@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a lectores que buscan poesía breve y no encaja con quien prefiere narrativa extensa o trama lineal. Cimbra: 1318 reúne 118 páginas firmadas por Fabio Morábito y publicadas por Visor Libros. Si el lector busca prosa argumental o manuales técnicos, el formato poético queda lejos de ese interés.",
+      "texto": "Cimbra: 1318 es un volumen de poesía de Fabio Morábito editado por Visor Libros. Tiene 118 páginas en castellano y un título de una sola palabra, Cimbra, seguido de la numeración 1318. Quien lea poesía contemporánea en libro breve tiene aquí esa referencia concreta.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "autores",
         "editorial",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato disponible para Cimbra: 1318 en este catálogo. Sus 118 páginas resultan ligeras para llevar en mochila o leer de una sentada. No incluye edición en tapa dura ni soporte digital o de audio.",
+      "texto": "Visor Libros publica Cimbra: 1318 en tapa blanda, con 118 páginas. Es la única presentación recogida para este libro de poesía de Fabio Morábito en castellano. No figura Kindle ni tapa dura.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Baluarte: 1303, de Elvira Sastre, comparte con Cimbra: 1318 una titulación de una sola palabra y numeración próxima. Fabio Morábito firma Cimbra: 1318, volumen de poesía de 118 páginas en Visor Libros. La diferencia visible está en la palabra y la autoría: Baluarte de Elvira Sastre frente a Cimbra de Fabio Morábito.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387745332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "666a8f64c62058b0",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -1,27 +1,44 @@
 {
   "id": "isbn-9789999348874",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales sanitarios y estudiantes interesados en la relación entre la artritis idiopática juvenil y la salud ocular. Su enfoque específico sobre pacientes sin diagnóstico de ojo seco lo aleja de las lecturas generales sobre enfermedades reumatológicas o cuidados de la vista.",
+      "texto": "La calidad de la superficie ocular en pacientes con artritis idiopática juvenil sin diagnóstico de ojo seco es el asunto específico que estudia Oscar Gibrán López Sánchez. El enfoque sanitario y la delimitación de los pacientes sitúan esta publicación en el ámbito de la investigación clínica, especialmente relevante para quienes estudian la relación entre enfermedades sistémicas y salud ocular.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 42 páginas en un volumen breve, manejable para consultas académicas. El soporte impreso permite subrayar términos especializados y añadir anotaciones durante el estudio.",
+      "texto": "Las 42 páginas de Calidad de Superficie Ocular en Pacientes con Artritis Idiopática Juvenil: Sin Diagnóstico de Ojo Seco forman un volumen breve en tapa blanda. Eliva Press publica esta edición en castellano, con ISBN 9789999348874 y fecha editorial del 10 de julio de 2026.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calidad de vida y hábitos saludables de mujeres en la peri y posmenopausia en dos zonas básicas de salud de Tenerife. comparte con el trabajo de Oscar Gibrán López Sánchez el estudio de cuestiones sanitarias en poblaciones delimitadas. La diferencia está en el objeto: el primero trata hábitos y calidad de vida durante la peri y posmenopausia, mientras el segundo examina la superficie ocular en pacientes con artritis idiopática juvenil sin diagnóstico de ojo seco.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388485879"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b8cc381861bc894",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b54adc6c7863a15b",
+  "origen": "copilot-web"
 }

@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien disfruta con Indiana Jones y quiere separar cine de historia de la arqueología. La arqueología legendaria de Indiana Jones (Enigma), de Manuel Jesús Segado-Uceda, entra en Historia y Arte y diseño. No encaja con quien busca una novela de aventuras o una biografía del personaje.",
+      "texto": "La arqueología vinculada a Indiana Jones constituye el asunto de La arqueología legendaria de Indiana Jones (Enigma). Manuel Jesús Segado-Uceda aborda esa relación desde una obra que Almuzara sitúa en los ámbitos del ensayo, la historia y el arte, por lo que su planteamiento es de no ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La Tapa blanda, con 224 páginas, sirve para lectura con imágenes y notas. En Kindle se lleva entero en el móvil y permite búsquedas rápidas dentro del ensayo.",
+      "texto": "La arqueología legendaria de Indiana Jones (Enigma) ofrece dos formatos: tapa blanda y Kindle. El volumen impreso de Almuzara tiene 224 páginas en castellano; Kindle es la alternativa digital incluida entre las presentaciones de este mismo título.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fantasmas de Pompeya: Un viaje al neoclásico (Ensayo), de Manuel Gregorio González, permite comparar dos aproximaciones culturales al pasado. La arqueología legendaria de Indiana Jones (Enigma), de Manuel Jesús Segado-Uceda, toma como referencia a Indiana Jones y la arqueología, mientras que Fantasmas de Pompeya: Un viaje al neoclásico (Ensayo) sitúa su asunto en Pompeya y el neoclasicismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388127274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "815eaaa06598cc99",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

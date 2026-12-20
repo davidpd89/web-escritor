@@ -1,32 +1,35 @@
 {
   "id": "isbn-9791387752477",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien ya domina el sudoku y busca retos de nivel experto para resolver con calma. Sus 320 páginas ofrecen material para muchas sesiones sin repetir los mismos tableros. No encaja con quien está empezando, porque el título lo presenta como sudoku experto y no como iniciación.",
+      "texto": "Sudoku experto con chispa (Cuadrados de diversión), de Any puzzle Media, se anuncia para el nivel experto en el propio título. Editorial Alma lo publica en Cuadrados de diversión, con 320 páginas de sudokus.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato pensado para resolver con lápiz sobre las 320 páginas. Resulta cómodo para llevarlo de viaje y retomarlo en cualquier momento. Quien prefiera resolver en el móvil deberá buscar otra opción, porque no hay edición Kindle en los formatos disponibles.",
-      "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autor y colección con Sudoku light para relajarse (XL) (Cuadrados XL), de Any puzzle Media, así que el juego es el mismo y cambia la exigencia. Este volumen se dirige a quien busca sudoku experto, mientras el otro se presenta como sudoku light para relajarse. La elección depende de si se quiere un reto intenso o una sesión tranquila.",
+      "modulo": "que_formato_elegir",
+      "texto": "Las 320 páginas de Sudoku experto con chispa (Cuadrados de diversión) salen en tapa blanda con Editorial Alma. Any puzzle Media firma esta única presentación recogida entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sudoku light para relajarse (XL) (Cuadrados XL), de Any puzzle Media, comparte autoría y el sudoku como actividad. La diferencia central es el nivel: experto con chispa en Cuadrados de diversión frente a light para relajarse en Cuadrados XL.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791387752491"
@@ -35,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df29a811499b0ee2",
+  "fuente_hash": "59ab33a473f9d44d",
   "origen": "meta-web"
 }

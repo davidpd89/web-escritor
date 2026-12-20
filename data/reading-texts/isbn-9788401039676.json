@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quienes disfrutan de la fantasía con misterio en un entorno cotidiano y de las historias breves de 208 páginas. Quien busque una saga extensa o una novela sin elementos fantásticos no lo encontrará aquí.",
+      "texto": "Cho-eun Park coloca un taller de los dulces sueños en el centro de El taller de los dulces sueños (Éxitos), una novela de fantasía de 208 páginas. Plaza & Janés la incluye también en misterio y narrativa contemporánea, según su clasificación editorial. Quien busca fantasía contemporánea en una extensión media, sin serie numerada en el título, tiene aquí esa combinación.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar sus 208 páginas en el bolso y leer en trayectos. Su extensión permite terminarlo en pocos días sin cargar con un volumen pesado.",
+      "texto": "208 páginas en tapa blanda o versión Kindle ofrece Plaza & Janés para El taller de los dulces sueños (Éxitos), de Cho-eun Park. La edición en castellano está fechada el 21 de mayo de 2026 y se encuadra en Éxitos. El audiolibro no aparece entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hotel Dear Grace: ¿Qué estarías dispuesto a olvidar para ser feliz? (GRANDES ÉXITOS DE ASIA), de Min Ian, plantea olvidar para ser feliz desde un hotel. Cho-eun Park plantea su fantasía desde un taller de los dulces sueños.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410427570"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d45eabc4b0341bac",
+  "fuente_hash": "c130ff17f0dc932d",
   "origen": "meta-web"
 }

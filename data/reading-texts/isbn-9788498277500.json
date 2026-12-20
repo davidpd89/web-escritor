@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores jóvenes interesados en la poesía y dispuestos a dedicar tiempo a una colección extensa de versos. Sus 382 páginas ofrecen un recorrido más prolongado que el de un poemario breve y encajan menos con quienes buscan una narración de acontecimientos consecutivos.",
+      "texto": "S-t técnica mixta: (colección de poemas), de Aldo Sanz, se extiende hasta 382 páginas en Editorial Dilema. Esa cifra convierte la colección en una recopilación amplia en castellano, alejada del poemario breve de unas decenas de páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 382 páginas de poesía en castellano. Por su extensión, el ejemplar físico permite distribuir la lectura en distintas sesiones, señalar poemas concretos y recuperar fragmentos mediante marcapáginas sin depender de un dispositivo electrónico.",
+      "texto": "Editorial Dilema publica S-t técnica mixta: (colección de poemas) en tapa blanda, con 382 páginas en castellano. Aldo Sanz firma ese único impreso entre los formatos disponibles, sin Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poemas de lance (Poesía), de Pablo Montoliu Rico, comparte la colección de poemas como forma. S-t técnica mixta se diferencia por el título técnica mixta y por sus 382 páginas frente a Poemas de lance.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387571450"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "efb8f53084ce1857",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

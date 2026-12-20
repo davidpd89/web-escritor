@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan la voz de Perumal Murugan en una novela de 240 páginas. Quien espera un relato juvenil o una lectura ligera de género no encontrará aquí ese planteamiento.",
+      "texto": "Perumal Murugan firma Mitad mujer: 55 (Narrativa), una obra de narrativa contemporánea de 240 páginas. Su título sitúa a una mujer en el centro y el número 55 identifica el volumen dentro de Narrativa.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en la edición de Armaenia Editorial con 240 páginas. Ese formato resulta cómodo para una lectura seguida en casa o en trayectos y se guarda sin problema en la estantería.",
+      "texto": "240 páginas en tapa blanda forman la edición en castellano de Armaenia Editorial para Mitad mujer: 55 (Narrativa), de Perumal Murugan. El ISBN 9788418994678 y la fecha 2026-04-29 identifican esa presentación dentro de Narrativa. No consta Kindle ni audiolibro, así que la compra se reduce a ese impreso flexible de 240 páginas.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "editorial",
+        "titulo",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El lienzo blanco: 47 (Narrativa), de Antanas Skema, comparte colección numerada con Mitad mujer: 55 (Narrativa), aunque cambia el 47 por el 55 y el autor. Hic sunt leones: 50 (Narrativa), de Katerina Poladjan, también pertenece a Narrativa y se distingue por su título en latín frente a la referencia a una mujer.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418994500",
+        "isbn-9788418994654"
       ]
     }
   ],

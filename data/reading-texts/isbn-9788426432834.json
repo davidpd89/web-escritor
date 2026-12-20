@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Londres (Narrativa), de Virginia Woolf, encaja con quien busca una lectura breve relacionada con los viajes y la ciudad de Londres. Sus 96 páginas permiten distinguirla de obras de mayor extensión; por su clasificación editorial, no es la opción más ajustada para quien busca específicamente una novela de fantasía o un manual práctico.",
+      "texto": "Londres (Narrativa) se centra en la ciudad de Londres desde una obra vinculada a la literatura de viajes. Virginia Woolf firma este volumen de 96 páginas, publicado por Lumen. Su temática corresponde a lectores adultos interesados en la representación literaria de la ciudad.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 96 páginas de Londres (Narrativa) se presentan en tapa blanda, en una edición de Lumen publicada el 29 de enero de 2025. Es un volumen físico de extensión reducida, que permite leer la obra en papel sin recurrir a un dispositivo electrónico.",
+      "texto": "Londres (Narrativa) tiene 96 páginas en tapa blanda. Lumen publicó esta edición de Virginia Woolf en castellano en enero de 2025, con ISBN 9788426432834. El volumen reúne la obra dedicada a Londres en esa encuadernación.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "fecha_publicacion"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La marca en la pared (Otras Latitudes) permite comparar Londres (Narrativa) con otra obra de Virginia Woolf que utiliza una referencia espacial en su título. Londres identifica una ciudad, mientras que La marca en la pared señala un elemento concreto del entorno. La diferencia para el lector está en la escala del asunto anunciado: un espacio urbano frente a un detalle localizado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387922764"
       ]
     }
   ],

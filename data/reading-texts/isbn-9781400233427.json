@@ -1,40 +1,50 @@
 {
   "id": "isbn-9781400233427",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca el libro de C. S. Lewis de 192 páginas en tapa blanda sobre la oración. No es para quien quiere fantasía narrativa, porque es un volumen de 192 páginas centrado en espiritualidad.",
+      "texto": "Lewis dedica reflexiones y ensayos a cómo orar en Cómo orar: Reflexiones y ensayos, dentro de religión y espiritualidad. Grupo Nelson publica 192 páginas en castellano, con fecha editorial del 2022-05-03.",
       "evidencias": [
         "autores",
+        "titulo",
+        "categorias",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los formatos disponibles son Tapa blanda y Kindle, de Grupo Nelson. Con 192 páginas, la tapa blanda facilita anotar y el Kindle permite consultar en cualquier sitio.",
+      "texto": "Kindle se suma a la tapa blanda de Grupo Nelson para Cómo orar: Reflexiones y ensayos, de Lewis. El impreso suma 192 páginas en castellano, lleva el ISBN 9781400233427 y está fechado el 2022-05-03.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Los milagros: Cuando lo eterno irrumpe en lo natural, también de C. S. Lewis, ambos comparten religión y espiritualidad y edición en tapa blanda. Con Una Pena en Observacion, del mismo autor, mantiene el enfoque reflexivo y cambia la oración por el duelo.",
+      "texto": "Los milagros: Cuando lo eterno irrumpe en lo natural, también de C. S. Lewis, desplaza el tema de la oración a los milagros. La abolición del hombre: El peligro del progreso sin principios plantea el progreso sin principios, otro asunto distinto.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781400351442",
-        "isbn-9780061140075"
+        "isbn-9781400351466"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dcd6394982c3f1e8",
+  "fuente_hash": "b4801d17b6aa3d05",
   "origen": "meta-web"
 }

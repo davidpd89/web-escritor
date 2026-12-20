@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores desde primeros cursos que siguen a Ana Punset y quieren Unicornia 17 - Un concierto de estrellas: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia). Son 128 páginas de Fantasía y Aventuras en tapa blanda, por lo que no encaja con quien busca una novela larga sin elementos mágicos.",
+      "texto": "Un concierto de estrellas centra Unicornia 17 de Ana Punset, identificado por el título como el n.º 17. Montena lo incluye en fantasía, aventuras e infantil dentro de Universo Unicornia.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 128 páginas y cubierta con purpurina señalada en el título. Ese formato ligero cabe en la mochila y permite lectura autónoma sin peso, y el título lo identifica como el n.º 17.",
+      "texto": "Unicornia 17 - Un concierto de estrellas consta en tapa blanda con 128 páginas y fecha 2026-09-10. Montena edita a Ana Punset en castellano, con purpurina en la cubierta dentro de Universo Unicornia. 9791387972967 no recoge Kindle como alternativa.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "isbn13",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Unicornia 15 - Una cabaña misteriosa: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) comparte Universo Unicornia con el concierto de estrellas. Ana Punset sustituye el concierto por una cabaña misteriosa en ese otro episodio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387724290"
       ]
     }
   ],

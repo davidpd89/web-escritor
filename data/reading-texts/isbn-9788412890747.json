@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en diseñar juegos y en el planteamiento radical que anuncia el subtítulo de Mary Flanagan. No encaja con quien busca un juego para jugar, sino un ensayo de 360 páginas.",
+      "texto": "Diseñar juegos de forma radical es el planteamiento de Critical Play: Una forma radical de diseñar juegos. Mary Flanagan lo desarrolla en 360 páginas entre ciencia y ensayo.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa blanda de Sugaar Editorial, en castellano, para las 360 páginas de Critical Play: Una forma radical de diseñar juegos de Mary Flanagan. En papel resulta útil para consultar apartados, anotar ideas y volver a un pasaje con separadores mientras se trabaja. No hay Kindle entre los formatos disponibles, de modo que no se puede llevar en el móvil ni buscar una palabra al momento.",
+      "texto": "360 páginas en tapa blanda componen Critical Play: Una forma radical de diseñar juegos, de Mary Flanagan. Sugaar Editorial lo editó en castellano en 2024 como única presentación recogida, sin Kindle ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La inteligencia artificial y el fin del arte (Salto de Fondo) también interroga una práctica creativa, pero desde la inteligencia artificial y el arte. Critical Play: Una forma radical de diseñar juegos se centra en diseñar juegos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425452208"
       ]
     }
   ],

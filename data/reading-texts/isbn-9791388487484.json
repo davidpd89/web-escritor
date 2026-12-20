@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bug ego vol. 04 encaja con lectores de cómic con humor y fantasía. El título lo identifica como el n.º 04, así que quien empiece desde cero puede preferir buscar volúmenes anteriores.",
+      "texto": "Bug ego vol. 04, firmado por One Kiyoko y SHITARA, encaja con lectores de cómic que buscan humor y fantasía en un volumen breve. Con 200 páginas publicadas por Editorial Ivrea el 2026-10-22, el título indica que es una cuarta entrega dentro de su numeración.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bug ego vol. 04, de One Kiyoko y SHITARA, consta en tapa blanda en edición bunko de Editorial Ivrea. Ese formato de tomo manejable encaja para llevarlo en la mochila, leerlo en trayectos y colocarlo junto a otros volúmenes de la serie. Con 200 páginas, no es un cuadernillo suelto: da para una sesión completa de lectura de cómic sin cargar un álbum grande.",
+      "texto": "Dos cientos páginas en encuadernación bunko componen la edición de Editorial Ivrea para Bug ego vol. 04. El catálogo registra únicamente tapa blanda, con ISBN 9791388487484 y publicación fechada el 2026-10-22.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Konosuba 11, de Masahito Watari, donde el protagonista es un hikikomori aficionado al manga y los videojuegos, Bug ego vol. 04 llega en formato bunko de Editorial Ivrea con One Kiyoko y SHITARA. En comparación con Iruma-Kun, En el Instituto Demoniaco 19, de Osamu Nishi, este volumen centra su ficha en el tramo de 200 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "edicion",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388487972",
+        "isbn-9791388450389"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f794bf5dbe20212a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

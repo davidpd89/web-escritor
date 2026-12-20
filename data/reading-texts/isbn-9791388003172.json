@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Misterio y thriller que siguen Cómic y novela gráfica en formato serie. No encaja con quien busca novela sin imágenes o relato infantil, por tema y por pertenecer a una saga de detective.",
+      "texto": "Hard Case Crime identifica en el título esta entrega como Ms. Tree 3, un cómic de misterio de Max Allan Collins y Terry Beatty. Quien llegue sin los números anteriores debe saber que Un plato frío se presenta como tercer volumen.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,12 +13,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 240 páginas se manejan con comodidad para lectura continuada de viñetas y se guardan fácil en balda. Al estar solo en Tapa blanda, es la opción para lectura y transporte de esta edición de Cartem Cómics.",
+      "texto": "240 páginas en tapa blanda componen la edición de Cartem Cómics de Un plato frío, dentro de Hard Case Crime. No figura Kindle ni audiolibro, por lo que este cómic de Max Allan Collins y Terry Beatty se lee en el volumen impreso.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "editorial",
+        "titulo",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Every Last One 2, de Gary Chudleigh y Daniel Coloma, también lleva un número en el título, el 2, frente al 3 de Ms. Tree 3. Un plato frío (Hard Case Crime). La noche de los gatos, de Sebastià Cabot, sitúa su título en una noche con gatos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388003288",
+        "isbn-9791388003202"
       ]
     }
   ],

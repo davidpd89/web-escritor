@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A través de 224 páginas, Ana Pérez Ballesta responde a dudas habituales de salud y bienestar desde la divulgación científica. Quien busque ficción narrativa o un manual técnico especializado encontrará aquí un enfoque distinto.",
+      "texto": "Las personas interesadas en comprender mejor las explicaciones que reciben durante una consulta médica constituyen el público de Ana Pérez Ballesta. Su planteamiento parte de las cuestiones de salud que pueden quedar pendientes por la falta de tiempo del médico.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Al estar disponible únicamente en tapa blanda, el volumen de Larousse se consulta en papel para subrayar o repasar sus 224 páginas. Su formato físico facilita tenerlo a mano en casa o entregarlo como regalo.",
+      "texto": "Larousse presenta Doctora, una pregunta: Todo lo que tu médico no tiene tiempo de contarte en un volumen de 224 páginas. La publicación en castellano de octubre de 2026 tiene encuadernación en tapa blanda.",
       "evidencias": [
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inteligencia nutricional: La ciencia de cómo los alimentos nos nutren y nos dañan comparte con el libro de Ana Pérez Ballesta la intención de acercar conocimientos sanitarios al público general, pero concentra su atención en la alimentación. Activa tus mitocondrias: El secreto para una vida más longeva delimita su contenido a las mitocondrias y su relación con la longevidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387520939",
+        "isbn-9788413442747"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8d68991315f5a71c",
-  "origen": "gemini-web"
+  "origen": "chatgpt-web"
 }

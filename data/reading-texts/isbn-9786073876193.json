@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea de Susana Corcuera que prefieren una novela corta de 168 páginas con foco familiar. No es una guía de familia y crianza, aunque la editorial la incluya también en ese apartado.",
+      "texto": "Susana Corcuera titula Esos huesos bajo la Ceiba / Those Bones Under the Ceiba una narrativa contemporánea breve. Quien busca una novela de 168 páginas con la Ceiba en el título encuentra aquí esa imagen central.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, Kindle y Audiolibro, con 168 páginas en la edición en tapa blanda. La Tapa blanda sirve para lectura lineal; el Kindle deja todo en el móvil y el Audiolibro permite retomarla mientras se hace otra cosa.",
+      "texto": "Penguin Random House Grupo Editorial ofrece Esos huesos bajo la Ceiba / Those Bones Under the Ceiba en tapa blanda, Kindle y audiolibro. La edición impresa tiene 168 páginas en castellano.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Santita del agua clara / Saint of the Clear Water, de Laura Baeza, comparte título bilingüe con Esos huesos bajo la Ceiba / Those Bones Under the Ceiba. Uno nombra agua clara y el otro huesos bajo la Ceiba, en 168 páginas de Susana Corcuera.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9786073879460"
       ]
     }
   ],

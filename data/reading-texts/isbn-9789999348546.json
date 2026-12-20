@@ -1,27 +1,44 @@
 {
   "id": "isbn-9789999348546",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la formación para el cuidado de personas mayores dependientes, especialmente desde la perspectiva de la dignidad durante la vejez. Su enfoque andragógico y su atención al contexto del Ecuador lo alejan de las lecturas recreativas y de los manuales generales sobre envejecimiento.",
+      "texto": "El cuidado de personas mayores dependientes desde la andragogía es el tema de El Arte y la Ciencia del Cuidado del Adulto Mayor Dependiente: Un enfoque Andragógico para Dignificar la Longevidad en el Ecuador. María Magaly Scott Alava sitúa el trabajo en Ecuador y lo vincula con la formación de adultos aplicada al cuidado durante la longevidad.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 56 páginas y permite abordar el tema en un volumen breve y manejable. Su extensión facilita tanto la lectura completa como las consultas posteriores durante actividades de formación relacionadas con el cuidado de personas mayores.",
+      "texto": "Las 56 páginas del trabajo de María Magaly Scott Alava corresponden a una publicación de Eliva Press con encuadernación en tapa blanda. El volumen está editado en castellano, con fecha 2026-07-07 e ISBN 9789999348546.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "autores",
+        "editorial",
+        "formato_edicion",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Selenio: Un enfoque interdisciplinario desde la química hasta la salud, de Maria Carolina Talio, comparte con El Arte y la Ciencia del Cuidado del Adulto Mayor Dependiente: Un enfoque Andragógico para Dignificar la Longevidad en el Ecuador el tratamiento especializado de cuestiones relacionadas con la salud. Maria Carolina Talio aborda el selenio desde la química, mientras que María Magaly Scott Alava se centra en el cuidado de personas mayores dependientes mediante un enfoque andragógico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786630235371"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db9184c026c355fe",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c64a6f180a7cee42",
+  "origen": "copilot-web"
 }

@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novela donde el romance convive con la aventura. El título lo identifica como el n.º 1 de Reinas al mando, un planteamiento menos ajustado a quienes prefieren relatos románticos breves o lecturas de no ficción.",
+      "texto": "Reinas al mando empieza aquí: el título identifica Mariposa: Reinas al mando 1 (Ficción) como el n.º 1. Lexie Axelson firma una novela de 424 páginas, pensada como puerta de entrada a la serie.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 424 páginas y permite conservar un ejemplar físico del libro. Por su extensión, Kindle reduce el peso que supone transportarlo y permite retomar la lectura desde distintos dispositivos compatibles.",
+      "texto": "Crossbooks reparte Mariposa: Reinas al mando 1 (Ficción) entre tapa blanda y Kindle. La referencia impresa suma 424 páginas y su fecha editorial es el 20 de mayo de 2026. El audiolibro queda fuera de esa pareja de opciones.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mariposa (Reinas 1) / Mariposa (Queens Command 1) presenta el mismo inicio de Lexie Axelson con otro título bilingüe. Bad Ash 1. Saltan chispas (Ficción), de Alina Not, también abre serie, pero con otra protagonista y otro universo.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073946254",
+        "isbn-9788408243274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c0b46c68a2582b43",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cien mil millones de poemas: XXV aniversario, de Jean-François Martin, es poesía en solo 38 páginas. El XXV aniversario del título lo sitúa como edición señalada por esa cifra. Quien espere una antología gruesa o narrativa continua encontrará un volumen breve.",
+      "texto": "Jean-François Martin firma Cien mil millones de poemas: XXV aniversario, un título que juega con una cifra imposible de poemas. Su extensión breve marca una lectura poética concentrada en pocas páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Demipage lo encuaderna en tapa dura pese a sus 38 páginas. Esa presentación lo orienta a conservarlo, regalarlo o dejarlo visible en una estantería. Para llevar poesía en el bolsillo a diario, la tapa dura resulta menos flexible.",
+      "texto": "Demipage ofrece Cien mil millones de poemas: XXV aniversario únicamente en tapa dura, con 38 páginas en castellano. La fecha editorial es el 2 de marzo de 2026. Quien busque tapa blanda, Kindle o audiolibro no encontrará esas opciones para esta edición de Jean-François Martin.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poemas de lance (Poesía), de Pablo Montoliu Rico, comparte el terreno poético con Cien mil millones de poemas: XXV aniversario. El de Jean-François Martin se distingue por el XXV aniversario que lleva en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387571450"
       ]
     }
   ],

@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve para acercar la paleontología y los dinosaurios a lectores infantiles y juveniles con apoyo visual, y no encaja con quien busca ficción o desarrollo técnico avanzado. Francesc Gascó reúne el contenido en 160 páginas bajo el sello Montena. Resulta manejable para consultas puntuales en casa o en el aula.",
+      "texto": "Francesc Gascó presenta Eurekamente - La paleontología: Descubre los dinosaurios, fósiles y mucho más (No ficción ilustrados) para público infantil. Dinosaurios y fósiles son el centro, en un libro ilustrado de no ficción.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Eurekamente - La paleontología: Descubre los dinosaurios, fósiles y mucho más (No ficción ilustrados), de Francesc Gascó, sale en Montena en tapa blanda. Sus 160 páginas ilustradas no tienen versión en tapa dura, Kindle ni audiolibro entre los formatos citados.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 160 páginas facilitan el manejo en manos jóvenes y el transporte en mochila. Montena fija su publicación en castellano para el 18 de marzo de 2027. Al no contar con Kindle ni audiolibro, depende del ejemplar impreso para consultar sus ilustraciones.",
+      "modulo": "lecturas_afines",
+      "texto": "Extinguiéndonos, también de Francesc Gascó, no lleva la marca de no ficción ilustrados en el título. Construye y descubre dinosaurios y reptiles voladores (Actividades y destrezas), de David Comerón, Laura Pablo, Michael Benton, propone construir, mientras Eurekamente - La paleontología: Descubre los dinosaurios, fósiles y mucho más (No ficción ilustrados) se presenta como paleontología ilustrada.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788492917464",
+        "isbn-9788428569545"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c91ed59f01024931",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

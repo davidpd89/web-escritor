@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a Antoni Gaudí sobre arquitectura en un texto breve de la Serie Great Ideas. No encaja con quien busque un libro ilustrado de obras ni un estudio extenso sobre su trabajo.",
+      "texto": "Sobre arquitectura (Serie Great Ideas) se centra en el pensamiento sobre la arquitectura desde el ámbito del arte y el diseño. Antoni Gaudí firma esta obra de carácter ensayístico, publicada dentro de Serie Great Ideas, que sitúa la reflexión arquitectónica como su asunto principal.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 104 páginas, un volumen corto para leer en pocas sesiones y releer pasajes concretos. Su tamaño lo hace fácil de llevar y de regalar junto a otro libro de la serie.",
+      "texto": "Sobre arquitectura (Serie Great Ideas) ofrece tapa blanda y Kindle. La edición impresa de Taurus tiene 104 páginas y está publicada en castellano, con fecha del 18 de junio de 2026. Kindle constituye la alternativa digital de esta obra de Antoni Gaudí integrada en Serie Great Ideas.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Haciendo espacio: Por una arquitectura feminista (GENERAL) comparte con Sobre arquitectura (Serie Great Ideas) el interés por reflexionar sobre la arquitectura más allá de sus aspectos constructivos. Grupo Matrix introduce una perspectiva feminista en su propuesta, mientras Antoni Gaudí presenta una reflexión general sobre arquitectura dentro de Serie Great Ideas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387872960"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4c4be6362699c820",
-  "origen": "meta-web"
+  "fuente_hash": "7aefc6f10a6987a6",
+  "origen": "copilot-web"
 }

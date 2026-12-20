@@ -1,30 +1,42 @@
 {
   "id": "isbn-9788410856202",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La nulidad de los contratos del sector público por causa penal (Monografías) se centra en la relación entre contratación pública, invalidez contractual y Derecho penal. Sus 270 páginas, firmadas por Ignacio Rodriguez de la Riva, apuntan a lectores adultos interesados en una cuestión jurídica delimitada. No responde a quien busca una introducción general a los contratos privados.",
+      "texto": "Ignacio Rodriguez de la Riva examina la nulidad de contratos del sector público cuando interviene causa penal. Su encaje está en la contratación pública leída desde sus efectos penales, dentro de la colección Monografías.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 270 páginas se presentan en tapa blanda, bajo el sello Aranzadi. Este formato permite consultar el volumen en papel y señalar los pasajes relevantes durante el estudio de la nulidad contractual por causa penal. Por su extensión, resulta más manejable que los tratados jurídicos de varios volúmenes.",
+      "texto": "270 páginas en tapa blanda componen la edición de Aranzadi de La nulidad de los contratos del sector público por causa penal (Monografías). Salió el 28 de febrero de 2026 en castellano y no tiene alternativa en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inteligencia Artificial y contratación pública (Monografías) comparte el terreno de la contratación pública, pero pone el foco en la inteligencia artificial. Aquí el problema es la nulidad por causa penal, mientras Manual de Compliance Penal (Monografías) se orienta al cumplimiento penal.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410855496",
+        "isbn-9788410856813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14060fdeb68caa37",
-  "origen": "copilot-web"
+  "fuente_hash": "e5882911805fb59d",
+  "origen": "meta-web"
 }

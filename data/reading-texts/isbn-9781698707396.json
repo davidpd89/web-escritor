@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lo que pienso de ti: What I Think of You, de Blasopal, encaja con lectores adultos que disfrutan de la poesía breve y de los textos para leer despacio. Quien busque una novela con trama continua o un libro infantil encontrará otra propuesta.",
+      "texto": "Blasopal titula su poemario Lo que pienso de ti: What I Think of You, con el título también en inglés. La edición en castellano tiene 126 páginas, una extensión contenida para leer poesía por piezas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "idioma",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lo que pienso de ti: What I Think of You, de Blasopal, circula en tapa blanda de Trafford Publishing, con 126 páginas de poemas que se prestan a leer pocos textos cada vez. En tapa blanda se hojea bien para volver a un poema concreto y marcarlo. En Kindle, el texto completo cabe en el móvil para leerlo en ratos cortos y releerlo sin llevar el ejemplar.",
+      "texto": "Trafford Publishing ofrece Lo que pienso de ti: What I Think of You en tapa blanda y en Kindle. El impreso de referencia reúne 126 páginas, dato que permite comparar el volumen físico con la versión digital.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desde mi universo: Poemas y poemínimos del alma, de Omar Estrella Escudero, anuncia poemas desde el subtítulo, como Lo que pienso de ti: What I Think of You se clasifica en poesía. La diferencia visible está en el título bilingüe de Blasopal frente a la referencia al universo y al alma de Omar Estrella Escudero.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781637656228"
       ]
     }
   ],

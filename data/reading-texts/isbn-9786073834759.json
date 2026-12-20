@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca recetas clean y un enfoque de alimentación saludable, con Dr. ALEJANDRO JUNGER como autor. No encaja con quien busca cocina sin ese planteamiento, porque el título anuncia más de 200 recetas en inglés.",
+      "texto": "Dr. ALEJANDRO JUNGER reúne en Comidas clean / Clean Eats más de 200 recetas vinculadas a recuperar el equilibrio natural del cuerpo. Cocina y nutrición y bienestar definen su encuadre.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Debolsillo es en tapa blanda y suma 368 páginas de Dr. ALEJANDRO JUNGER, dentro de Cocina y Nutrición y bienestar. En papel se apoya en la encimera, se marca una receta entre las más de 200 anunciadas en el título y se consultan cantidades mientras se cocina. Por su grosor, funciona mejor como recetario de cocina que como libro para llevar a diario.",
+      "texto": "Debolsillo ofrece Comidas clean / Clean Eats en tapa blanda y en Kindle, sin audiolibro recogido. La edición impresa citada alcanza 368 páginas en castellano y data del 2024-03-19, frente a la lectura digital del mismo recetario.",
       "evidencias": [
+        "titulo",
         "editorial",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mis mejores recetas antiinflamatorias: 90 recetas rápidas y fáciles para una vida saludable comparte el recetario orientado a la salud. María Pérez Espín reúne 90 recetas antiinflamatorias; Dr. ALEJANDRO JUNGER anuncia más de 200 recetas clean.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "titulo"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387724504"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59c62ac087d2ff37",
+  "fuente_hash": "e9c50e8ba62c290d",
   "origen": "meta-web"
 }

@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Emma Pei Yin escribe novela histórica y de aventuras en 384 páginas, para quien lee ficción de época con recorrido largo. Quien prefiera un relato contemporáneo breve o una historia infantil tendrá que mirar hacia otro estante.",
+      "texto": "Emma Pei Yin sitúa Cuando las mujeres dormidas despiertan (NOVELA HISTÓRICA Y AVENTURAS) en el despertar de mujeres dormidas que anuncia el título. Son 384 páginas dentro de NOVELA HISTÓRICA Y AVENTURAS.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "384 páginas pesan menos en tapa blanda que en una edición rígida equivalente, algo práctico para leer fuera de casa. Es el único formato disponible, así que la elección pasa por asumir el papel o esperar a otra edición.",
+      "texto": "Quaterni publica Cuando las mujeres dormidas despiertan (NOVELA HISTÓRICA Y AVENTURAS) únicamente en tapa blanda. La novela alcanza 384 páginas y no aparece en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ocho mujeres y una guerra también pone a varias mujeres en el centro del título. Cuando las mujeres dormidas despiertan (NOVELA HISTÓRICA Y AVENTURAS), de Emma Pei Yin, formula su conflicto como un despertar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387661106"
       ]
     }
   ],

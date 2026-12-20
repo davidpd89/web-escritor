@@ -1,31 +1,34 @@
 {
   "id": "isbn-9786319080773",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "M(art)keting para artistas.: El arte de hacerse visible sin traicionarse, de Florencia Deleo, encaja con artistas que quieren darse a conocer sin renunciar a su criterio. Su enfoque une economía y arte y diseño, así que no encaja con quien busca solo técnica artística o solo teoría de empresa.",
+      "texto": "Florencia Deleo escribe para artistas que quieren hacerse visibles sin traicionarse, como indica el subtítulo de M(art)keting para artistas. El enfoque cruza economía y empresa con arte y diseño en 130 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, de Editorial Revista Poética. Con 130 páginas, se lleva con facilidad en la mochila o el bolso y se consulta junto al trabajo en el taller o el estudio.",
+      "texto": "M(art)keting para artistas consta solo en tapa blanda de Editorial Revista Poética. La edición en castellano reúne 130 páginas y salió el 16 de abril de 2026. No figura Kindle ni audiolibro como alternativa.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La transformación creativa: Una guía de viaje para aprender a vivir de tu pasión creativa, de Ío Bru, comparte el punto de partida de vivir de la creación propia. M(art)keting para artistas.: El arte de hacerse visible sin traicionarse, de Florencia Deleo, se centra más en la visibilidad, mientras el otro pone el acento en el recorrido personal.",
+      "texto": "La transformación creativa: Una guía de viaje para aprender a vivir de tu pasión creativa, de Ío Bru, comparte la preocupación por vivir de la creación. M(art)keting para artistas concreta esa cuestión en hacerse visible sin traicionarse, según su subtítulo.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ca536d4760f1642",
+  "fuente_hash": "e261dca2b14c78e9",
   "origen": "meta-web"
 }

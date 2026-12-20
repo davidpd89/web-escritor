@@ -4,25 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Instantes de luz de Carmen Granero Fernández que buscan poesía breve en castellano. No encaja con quien espera novela o ensayo, porque el libro se incluye en Poesía y consta de 114 páginas.",
+      "texto": "Instantes de luz reúne poesía de Carmen Granero Fernández en 114 páginas. Editorial Tirano Banderas lo clasifica en poesía y lo publica en castellano. El título apunta a instantes y luz, no a una trama continuada.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Instantes de luz de Carmen Granero Fernández circula en tapa blanda de Editorial Tirano Banderas con 114 páginas en castellano. Ese soporte conserva el salto de verso y permite subrayar sin reflejos de pantalla. Con esa extensión breve, se lleva en bolso, se regala y se relee en ratos cortos.",
+      "texto": "Editorial Tirano Banderas lo edita en tapa blanda de 114 páginas, sin otro formato. Esa es la presentación disponible.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "editorial",
         "formatos_disponibles",
-        "idioma",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Belleza opresiva (Poesía), de Carmen Alcalde Garriga, une belleza y opresión en el título. Calma desinquieta, de Carmen María Berjano Rodríguez, combina calma con un término inventado en el título. Instantes de luz se distingue por nombrar luz e instantes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388292125",
+        "isbn-9791388036637"
       ]
     }
   ],

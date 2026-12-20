@@ -1,28 +1,43 @@
 {
   "id": "isbn-9791370476960",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de arquitectura y urbanismo interesados en género y en la ordenación residencial abierta que proponen Irene Ros-Martín y Fermina Garrido López. No encaja con quien busca una novela o una guía práctica de construcción, porque Ágora Viva: Arquitectura y género en la ordenación residencial abierta: vivienda, interbloque y vecindarios activos es un estudio específico.",
+      "texto": "Irene Ros-Martín y Fermina Garrido López estudian arquitectura y género en la ordenación residencial abierta en Ágora Viva. Vivienda, interbloque y vecindarios activos delimitan un público técnico interesado en urbanismo residencial.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 138 páginas, se lee y transporta con facilidad para consulta en estudio o en biblioteca. Al ser el único formato disponible, prima la ligereza y la posibilidad de anotar sin lastimar un lomo rígido.",
+      "texto": "Editorial Dykinson publica Ágora Viva en tapa blanda, con 138 páginas en castellano. No consta otro formato entre los disponibles para esta obra de Irene Ros-Martín y Fermina Garrido López.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Construcción para no técnicos: de propietario a abogado o comercial: Todo lo que necesitas saber sobre ingeniería y arquitectura básica para no depender de terceros se dirige expresamente a no técnicos, frente al enfoque especializado de Ágora Viva en vivienda e interbloque. Propiedad, arte y utilidad social. Tratado de lo tangible y lo sublime plantea un tratado sobre propiedad y arte, no sobre vecindarios activos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781967167739",
+        "isbn-9791388286131"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "661a148f89aa282c",
+  "fuente_hash": "e4b24faa743fb2aa",
   "origen": "meta-web"
 }

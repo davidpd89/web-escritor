@@ -1,32 +1,31 @@
 {
   "id": "isbn-9791388200687",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la obra musical de Eme Moragues y en la figura de count basie. Su temática artística queda alejada de los intereses de quienes buscan una novela o una lectura de ficción.",
+      "texto": "count basie titula el Vol. XXIV de Obra musical eme moragues, firmado por Eme Moragues y clasificado en Arte y diseño. Quien busca ese nombre lo localiza en la veintena de la serie, en la edición de El Séptimo Cielo del 2026-10-01. La grafía count basie, en minúsculas, es la del título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de El Séptimo Cielo contiene 71 páginas en castellano y permite consultar la obra musical en papel sin depender de un dispositivo electrónico. Su extensión reducida facilita llevarla a sesiones de estudio musical y mantenerla abierta durante la consulta. Para quienes reúnen los distintos volúmenes de Eme Moragues, la edición física también permite ordenar la colección por numeración y localizar cada referencia musical.",
+      "texto": "71 páginas en tapa blanda edita El Séptimo Cielo para count basie. No figura una alternativa en Kindle o audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "afines_catalogo"
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y colección musical con Obra musical eme moragues: Vol VIII + Franz Schubert y Obra musical eme moragues: Vol. III + Johann Sebastian Bach. La diferencia entre estos volúmenes reside en las figuras musicales que identifican sus respectivos títulos.",
+      "texto": "Obra musical eme moragues: Vol. I + ludwig van Beethoven comparte autor y numeración romana con este Vol. XXIV. La distancia entre ambos está en el nombre del título, ludwig van Beethoven frente a count basie.",
       "evidencias": [
         "titulo",
         "autores",
@@ -43,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c9df3022b16abf17",
-  "origen": "chatgpt-web"
+  "fuente_hash": "621cd19588a8d643",
+  "origen": "meta-web"
 }

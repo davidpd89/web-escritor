@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en Chamartín a través de un álbum de fotos de 216 páginas. Quien busque una novela o un texto sin peso visual encontrará una propuesta centrada en imágenes.",
+      "texto": "Chamartín. Albúm de fotos, de Carlos Rodriguez Zapata, se centra en Chamartín mediante una propuesta de álbum fotográfico. Interesa a lectores que buscan aproximarse a la historia de este lugar a través de imágenes. Su clasificación reúne historia y arte, mientras que el título destaca expresamente el carácter fotográfico de la obra.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Chamartín. Albúm de fotos se hojea en papel con las imágenes a la vista y sus 216 páginas abiertas para detenerse en cada fotografía. El formato físico conviene a quien quiere comparar fotos seguidas sin ampliar en pantalla. Es el único formato disponible, sin tapa dura ni edición digital.",
+      "texto": "Chamartín. Albúm de fotos cuenta con 216 páginas en tapa blanda. Temporae Libros publica esta edición en castellano, firmada por Carlos Rodriguez Zapata. El volumen impreso lleva el ISBN 9788415801825 y está fechado el 8 de septiembre de 2026.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arganzuela: Atocha Delicias Legazpi, de José María Sánchez Molledo, Nicolás Ferrando, comparte con Chamartín. Albúm de fotos el interés por lugares concretos y su identidad territorial. La diferencia está en el ámbito anunciado: José María Sánchez Molledo y Nicolás Ferrando reúnen Atocha, Delicias y Legazpi, mientras que Carlos Rodriguez Zapata se concentra en Chamartín mediante un álbum fotográfico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788415801788"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4ded8a8486b68510",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

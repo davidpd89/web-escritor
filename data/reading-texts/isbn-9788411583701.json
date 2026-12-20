@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Beatrice Alemagna firma un álbum infantil de 44 páginas dentro de Biblioteca Beatrice Alemagna. Encaja en lectura compartida en familia y no en quien busque una novela larga o un libro de actividades.",
+      "texto": "Beatrice Alemagna plantea ¿Cuál de los dos? (Biblioteca Beatrice Alemagna) como una elección entre dos opciones, en 44 páginas de Combel Editorial. La editorial lo incluye en relatos, infantil y familia y crianza. Esa triple ubicación ayuda a decidir si se busca cuento infantil o lectura compartida en familia.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "44 páginas en tapa dura de Combel Editorial aguantan mejor el uso repetido con niños y el paso de manos. Es la única opción disponible, pensada para hojear en casa más que para llevar en una pantalla.",
+      "texto": "Combel Editorial publica ¿Cuál de los dos? (Biblioteca Beatrice Alemagna) en tapa dura de 44 páginas, en castellano. La fecha editorial es el 3 de marzo de 2026. No hay tapa blanda ni formato digital consignados para Beatrice Alemagna.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los abrazos mágicos (Lemos), de Susana Peix Cruz, comparte público infantil con ¿Cuál de los dos? (Biblioteca Beatrice Alemagna). Este se reconoce por la colección Biblioteca Beatrice Alemagna y su pregunta inicial.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788482897943"
       ]
     }
   ],

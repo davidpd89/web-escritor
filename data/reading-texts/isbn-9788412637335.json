@@ -1,34 +1,37 @@
 {
   "id": "isbn-9788412637335",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea, arte y diseño y novela histórica interesados en Juana I. Con 144 páginas, no encaja con quien busca una obra muy breve o un texto infantil.",
+      "texto": "Juana I ocupa el centro de Juana I, reina sonámbula, de Errikarta Rodríguez y Eduardo Blázquez Mateos. El libro se mueve entre arte y diseño, narrativa contemporánea y novela histórica en 144 páginas.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
         "titulo",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece solo en tapa blanda, en la edición de Editorial Amarante, sin alternativa en tapa dura ni en pantalla dentro de los formatos disponibles. Sus 144 páginas dan un libro manejable para leer fuera de casa, guardar en una estantería pequeña y transportar a diario. Para regalo conviene saber que la cubierta es flexible, no rígida.",
+      "texto": "144 páginas tiene Juana I, reina sonámbula en tapa blanda, publicado por Editorial Amarante en febrero de 2023. Errikarta Rodríguez y Eduardo Blázquez Mateos firman esta edición en castellano, única presentación recogida.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Las lágrimas de Julieta, de Errikarta Rodríguez y Eduardo Blázquez Mateos, por compartir autoría. Frente a ese título, este se centra en Juana I y alcanza 144 páginas.",
+      "texto": "Las lágrimas de Julieta reúne a Errikarta Rodríguez y Eduardo Blázquez Mateos, pero su título apunta a Julieta. Juana I, reina sonámbula desplaza el protagonismo nominal hacia Juana I y la condición de reina sonámbula.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788412543766"
@@ -37,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5477b2c9171374f6",
+  "fuente_hash": "64a2b60f99c319d8",
   "origen": "meta-web"
 }

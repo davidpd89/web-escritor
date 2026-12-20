@@ -1,43 +1,45 @@
 {
   "id": "isbn-9788426742582",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la creación visual, los escenarios imaginarios y la obra artística de Heikala. Su planteamiento como libro de arte responde a intereses distintos de los de quien busca una novela fantástica o una narración protagonizada por personajes ficticios.",
+      "texto": "Reinos de la imaginación es el territorio que Heikala presenta en El arte de Heikala: reinos de la imaginación (ARTBOOKS). Marcombo lo incluye en arte y diseño y lo publica en 168 páginas. Quien busque obra gráfica de Heikala tiene aquí un volumen centrado en su arte, no una historia con protagonistas y desenlace.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne 168 páginas en castellano y proporciona una cubierta rígida para proteger el volumen durante su conservación y consulta. Es un formato adecuado para examinar una obra artística sobre una mesa, regresar a determinadas páginas o incorporarla a una colección de libros de arte.",
+      "texto": "168 páginas en tapa dura es la única presentación de Marcombo para El arte de Heikala: reinos de la imaginación (ARTBOOKS), de Heikala. La edición en castellano tiene publicación editorial 2026-10-22. No hay tapa blanda ni Kindle entre los formatos disponibles para consultar esas 168 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "L'art de Heikala: regnes de la imaginació (ARTBOOKS) comparte autora, temática artística y colección con esta publicación. La diferencia principal para el lector es lingüística: el título de la edición afín está en catalán, mientras el volumen de Marcombo aquí presentado está editado en castellano.",
+      "texto": "Aprende a dibujar fantasía (ARTBOOKS) comparte colección y territorio fantástico, pero su título anuncia aprendizaje del dibujo. El arte de Heikala: reinos de la imaginación (ARTBOOKS) se centra en la obra de Heikala.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "editorial",
-        "idioma"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788426742599"
+        "isbn-9788426739780"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dce7ff903c0c29ce",
-  "origen": "chatgpt-web"
+  "fuente_hash": "abcd0303f52183fc",
+  "origen": "meta-web"
 }

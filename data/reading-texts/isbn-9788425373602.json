@@ -1,32 +1,41 @@
 {
   "id": "isbn-9788425373602",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amor está dirigido a adultos que buscan ejercicios periódicos para trabajar la comunicación, la atención y el cuidado dentro de una relación de pareja. Patri Psicóloga y Yolanda Cuevas organizan su propuesta alrededor de una práctica semanal aplicable a la convivencia cotidiana. No responde al planteamiento de una novela romántica ni al de un estudio académico centrado en teorías psicológicas.",
+      "texto": "Amor está pensado para parejas adultas que quieren trabajar su relación mediante una actividad semanal. Patri Psicóloga y Yolanda Cuevas centran las propuestas en recuperar la atención mutua, mejorar la comunicación y mantener el cuidado del vínculo durante la rutina cotidiana.",
       "evidencias": [
         "titulo",
         "autores",
         "edad_recomendada",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La escucha, la manera de hablarse y la atención recíproca son los principales aspectos que trabajan Patri Psicóloga y Yolanda Cuevas. Su enfoque consiste en introducir una práctica de cuidado de pareja cada semana del año, con atención a las dificultades que generan el cansancio y las obligaciones diarias.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Amor está disponible en tapa dura, Kindle y audiolibro, con distintas formas de seguir sus propuestas semanales. La edición impresa de 224 páginas permite volver físicamente a cada práctica; Kindle facilita consultar el contenido desde un dispositivo compatible. El audiolibro ofrece una alternativa de escucha para recorrer las actividades sin depender de la lectura en papel o pantalla.",
+      "texto": "Amor tiene una edición de Grijalbo en tapa dura de 224 páginas, además de versiones Kindle y audiolibro. Los tres formatos permiten acceder a las propuestas semanales de Patri Psicóloga y Yolanda Cuevas; las 224 páginas corresponden al volumen impreso en castellano.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
-        "edicion",
         "formatos_disponibles",
+        "idioma",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amor y Autocuidado: 52 semanas para cuidar de ti (Best Seller | No Ficción) comparten autoría de Patri Psicóloga y Yolanda Cuevas y una organización basada en prácticas semanales. Amor traslada ese trabajo al vínculo de pareja, mientras que Autocuidado: 52 semanas para cuidar de ti (Best Seller | No Ficción) se centra en el cuidado personal. Diez maneras de cargarte tu relación de pareja: ...y muchas soluciones para vivir felices juntos (Psicología) también aborda las relaciones, pero desde los problemas que pueden deteriorarlas.",
+      "texto": "Autocuidado: 52 semanas para cuidar de ti (Best Seller | No Ficción) comparte con Amor la autoría de Patri Psicóloga y Yolanda Cuevas y la organización del cuidado mediante actividades semanales. Autocuidado centra ese trabajo en la relación con uno mismo, mientras Amor traslada la práctica a la pareja, especialmente a la comunicación y la atención mutua.",
       "evidencias": [
         "titulo",
         "autores",
@@ -34,13 +43,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466396721",
-        "isbn-9788425358302"
+        "isbn-9788466396721"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e740cc11f717e6b4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b2dd8572522eb4de",
+  "origen": "copilot-web"
 }

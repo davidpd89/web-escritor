@@ -4,24 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores que disfrutan de las historias donde coinciden el misterio y las relaciones sentimentales. Por su combinación temática y sus 476 páginas, se aleja de quienes prefieren relatos breves o lecturas exclusivamente románticas.",
+      "texto": "Sara Traver y Tatiana Salgado firman 27 Fragmentos, misterio y thriller de 476 páginas. El número del título y la idea de fragmentos anuncian una estructura por piezas en una novela extensa.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 476 páginas en papel y conservar un ejemplar físico de la obra. El formato Kindle reduce el peso que supone transportar un volumen de esa extensión y facilita alternar sesiones de lectura en distintos lugares.",
+      "texto": "27 Fragmentos, de Sara Traver y Tatiana Salgado, está en Lick The Page tanto en tapa blanda como en Kindle. El impreso en castellano alcanza 476 páginas, con ISBN 9791399342208 y fecha del 2026-11-30, una extensión considerable para este misterio y thriller que conviene tener presente al elegir papel. La opción Kindle recoge el mismo título sin ese volumen impreso de 476 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "idioma",
         "numero_paginas",
-        "formatos_disponibles"
+        "isbn13",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abismos, de Esland Amodeo, titula con una sola palabra, frente a los 27 Fragmentos numerados de Sara Traver y Tatiana Salgado. Sustancias incompletas / Unfinished Substances presenta título bilingüe, mientras que esta novela se anuncia solo en castellano y por fragmentos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073857352",
+        "isbn-9781445231983"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4faac2e8cfadcc8a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

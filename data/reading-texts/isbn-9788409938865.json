@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788409938865",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan poniendo a prueba su capacidad de deducción e intentando identificar al responsable de un misterio. Los 50 retos anunciados en el título plantean una participación activa, distinta de la lectura convencional de una novela policiaca.",
+      "texto": "Cincuenta retos de deducción policial reúne Cross in a Box: 50 retos en los que descubrir al culpable, firmado por Ramona Casamán. Su planteamiento gira en torno a localizar al responsable de cada caso dentro de un formato breve de 154 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda distribuye sus 50 retos a lo largo de 154 páginas en castellano. El soporte físico permite consultar las páginas anteriores durante la resolución y tomar anotaciones directamente sobre el papel, además de repartir los desafíos entre distintas sesiones.",
+      "texto": "Un volumen en tapa blanda publicado por Ramona Casamán el 2026-11-02 conforma la única opción registrada para Cross in a Box: 50 retos en los que descubrir al culpable. Reúne 154 páginas en castellano bajo el ISBN 9788409938865.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "titulo"
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Con ganas de ganarte. Retos y regalos para parejas., de Big Bee Bee, este título comparte el enfoque de pruebas cerradas pero cambia la dinámica de pareja por enigmas centrados en hallar culpables. También se separa de Construye tu Dragón gigante en 3D (Aprender, jugar y descubrir), de David Hawcock, al priorizar la deducción sobre el montaje tridimensional.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781915270948",
+        "isbn-9788428569293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c48314640582016",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cc150316bdb8c737",
+  "origen": "gemini-web"
 }

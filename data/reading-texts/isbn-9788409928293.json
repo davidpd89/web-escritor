@@ -1,28 +1,39 @@
 {
   "id": "isbn-9788409928293",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien convive con perro y quiere entender el vínculo más allá de la conducta, con enfoque de tiempo libre. No encaja con quien busca una novela o un manual de adiestramiento centrado solo en obediencia.",
+      "texto": "Comprender al perro más allá de la conducta es la propuesta de Ismael Flores Acero en El poder del vínculo: Comprender al perro más allá de la conducta. El vínculo, no solo la conducta, ocupa el centro del título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 206 páginas de El poder del vínculo: Comprender al perro más allá de la conducta se consultan bien en casa junto al animal. En Kindle queda a mano en el móvil para releer pautas durante el paseo.",
+      "texto": "206 páginas tiene la edición en tapa blanda, y también existe Kindle. Esos dos formatos son los disponibles para este libro de Ismael Flores Acero.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "7 errores en la relación con tu perro: Conciencia, vínculo y salud en la convivencia con los animales comparte el vínculo, pero lo organiza en siete errores. El libro que tu perro quiere que leas: Una guía para conocer, entender y respetar a tu compañero canino (Estilo de vida) se presenta como guía, frente al enfoque en comprender más allá de la conducta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419619822",
+        "isbn-9788425366154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ae810f718272b60",
+  "fuente_hash": "fa471a4fcdc96ad1",
   "origen": "meta-web"
 }

@@ -1,40 +1,42 @@
 {
   "id": "isbn-9791399202724",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia del pensamiento económico y las controversias en torno a El Capital de Marx. Su perspectiva económica, filosófica y política se aleja de los libros centrados en la gestión empresarial o las finanzas personales.",
+      "texto": "Quienes rastrean los debates en torno a la obra de Marx hallan en El Capital de Marx: breve historia de una larga controversia un recorrido de 163 páginas. Fahd Boundi Chraki articula el texto en el cruce entre la economía, la filosofía y el poder.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite consultar sus 163 páginas en un volumen de extensión reducida. Es un formato manejable para alternar la lectura con la toma de apuntes o trasladar el ejemplar entre distintos lugares de estudio.",
+      "texto": "Ecobook - Editorial del Economista publica El Capital de Marx: breve historia de una larga controversia en Tapa blanda con 163 páginas. La ficha no registra versiones en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y temática económica con El desarrollo desigual del capitalismo: Ensayos desde la crítica de la economía política. Mientras aquel reúne aportaciones de varios autores sobre el capitalismo, Fahd Boundi Chraki firma aquí una obra individual centrada en la historia de una controversia concreta del pensamiento económico.",
+      "texto": "Frente a El desarrollo desigual del capitalismo: Ensayos desde la crítica de la economía política, de Xabier Arrizabalo Montoro, Fahd Boundi Chraki, Sergio Cámara Izquierdo, Marcelo Dias Carcanholo, Juan Pablo Mateo Tomé, Javier Murillo Arroyo, Elena Pérez Lagüela, Alfredo del Río Casasola, Mario del Rosal Crespo, este libro adopta una extensión contenida de 163 páginas centrada en la controversia histórica. A diferencia de A toda máquina: China y la gran carrera por el futuro, de Dan Wang, no examina la competencia tecnológica contemporánea.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788412849387"
+        "isbn-9788412849387",
+        "isbn-9788410424470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "530bf5cf58d0ad97",
-  "origen": "chatgpt-web"
+  "fuente_hash": "231fe57b258ff1ab",
+  "origen": "gemini-web"
 }

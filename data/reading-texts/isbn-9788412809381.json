@@ -1,31 +1,43 @@
 {
   "id": "isbn-9788412809381",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee sobre Suecia y Finlandia en forma de cartas, como anuncia el título. Begoña Martín Lara firma 216 páginas; quien busque una guía práctica de destinos encontrará un planteamiento distinto.",
+      "texto": "Suecia y Finlandia se recorren aquí mediante cartas, según el título Cartas de Suecia y Finlandia (VIA POSTAL) de Begoña Martín Lara. Quien busque una aproximación epistolar a esos dos países encuentra esa forma ya declarada en la cubierta.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Menoslobos es en tapa blanda y es el único formato disponible, con 216 páginas que se llevan bien en una bolsa de viaje. El papel permite marcar cartas, lugares de Suecia y Finlandia y volver a ellos al preparar una ruta o releer. Quien lea solo en pantalla tendrá que asumir el ejemplar físico de Begoña Martín Lara.",
+      "texto": "Menoslobos reúne Cartas de Suecia y Finlandia (VIA POSTAL), de Begoña Martín Lara, en un volumen en tapa blanda. Son 216 páginas en castellano, con fecha 2025-09-20. Los formatos disponibles se limitan a esa edición impresa de VIA POSTAL.",
       "evidencias": [
         "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas desde Sevilla comparte la forma epistolar, pero cambia el destino por Sevilla y figura con Varios autores. El gran bazar del ferrocarril (Literaturas), de Paul Theroux, desplaza el eje hacia el ferrocarril que nombra su título, frente a Suecia y Finlandia.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399142853",
+        "isbn-9788420432533"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d65109c602ddf3a",
+  "fuente_hash": "34cae8bd2fe65f73",
   "origen": "meta-web"
 }

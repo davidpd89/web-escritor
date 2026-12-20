@@ -1,40 +1,56 @@
 {
   "id": "isbn-9788410651074",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a diseñadores, artistas y aficionados al color que buscan referencias visuales procedentes de la naturaleza. Encaja menos con quienes desean estudiar la zoología desde una perspectiva científica, pues su interés principal es la aplicación creativa de las combinaciones cromáticas de los animales.",
+      "texto": "Ruedas cromáticas, códigos CMYK y RGB y fichas de color orientan Animales, paletas de color, de Lauren Wager, hacia diseñadores, artistas y fotógrafos. Con 264 páginas, resulta útil para quienes buscan recursos aplicables a encargos creativos antes que una obra zoológica tradicional.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 264 páginas de referencias cromáticas y visuales. El formato físico permite consultar las combinaciones de colores mientras se trabaja en proyectos artísticos o de diseño, sin depender de una pantalla.",
-      "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte con Animales y Descubro y aprendo. La naturaleza el interés por el mundo natural. Mientras el primero reúne cuentos ilustrados y el segundo plantea una exploración de la naturaleza, Animales, paletas de color utiliza la diversidad cromática de las especies como recurso para la creación artística.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Insectos, aves y criaturas marinas aportan las combinaciones cromáticas que Lauren Wager traduce en paneles para arte, diseño, moda y fotografía. Hoaki lo publica en castellano con un enfoque práctico de consulta visual y cuarto trabajo de la autora.",
+      "evidencias": [
+        "autores",
+        "editorial",
+        "idioma",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda es la edición catalogada para Animales, paletas de color, con 264 páginas editadas por Hoaki en castellano. No constan versiones alternativas en la ficha, por lo que todo el muestrario depende de este volumen impreso.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Descubro y aprendo. La naturaleza, de YOYO comparte el interés por el mundo natural, pero adopta un registro de iniciación básica lejos de los códigos CMYK y RGB. Animales humanos nº 03, de Takuya Okada incluye la palabra animales en su título, aunque se trata de un thriller en una granja sin relación con el repertorio cromático de Lauren Wager.",
+      "evidencias": [
+        "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370341589",
+        "isbn-9791388103537",
         "isbn-9788408313779"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0abf51d441e3bdd1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "aaeb56f9848ddb85",
+  "origen": "gemini-web"
 }

@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los secretos y su posible peso en una trama histórica definen el interés inicial de La losa de un secreto (Novela), de Jerónimo Farré. Sus 320 páginas encajan con lectores de novela histórica que también buscan elementos de misterio. Quien prefiera una investigación policial contemporánea sin componente histórico encontrará una orientación temática diferente.",
+      "texto": "Jerónimo Farré firma La losa de un secreto (Novela), incluida en novela histórica y también en misterio y thriller. Son 320 páginas donde el título ya anuncia un secreto bajo una losa.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "sinopsis_editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 320 páginas de La losa de un secreto (Novela) pueden leerse en tapa blanda o en Kindle. La edición física de Almuzara permite conservar la novela en papel y pasar las páginas directamente; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el volumen. La elección depende de si se prioriza el ejemplar impreso o la comodidad de la lectura digital.",
+      "texto": "Almuzara da a elegir entre tapa blanda y Kindle para La losa de un secreto (Novela), fechada el 2026-03-24. El impreso en castellano suma 320 páginas y no hay audiolibro entre las opciones.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "titulo",
+        "fecha_publicacion",
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El anillo de Boabdil, de Antonio de Rosa, pone un objeto y el nombre Boabdil en el título. La losa de un secreto (Novela) pone una losa y un secreto, mientras El pintor de los muertos, de Antonio Puente Mayor, centra su título en un pintor y los muertos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399180701",
+        "isbn-9788491897026"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7e4d1e5bfa59a98f",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

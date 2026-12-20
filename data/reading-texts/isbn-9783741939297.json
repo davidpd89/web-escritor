@@ -1,29 +1,45 @@
 {
   "id": "isbn-9783741939297",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en arte y diseño y en la figura de Berthe morisot, a quien el título sitúa en LOS GRANDES MAESTROS DEL ARTE. Tiene 192 páginas y está firmado por Joséphine Bindé. Quien busque un panorama de varios artistas encontrará aquí un volumen centrado en un solo nombre.",
+      "texto": "Berthe morisot concentra la entrega de Joséphine Bindé en LOS GRANDES MAESTROS DEL ARTE. Quien busca seguir a una sola artista, y no un panorama de varios nombres, tiene aquí 192 páginas dedicadas a ella. Konemann lo sitúa en arte y diseño, en castellano.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, en una edición de Konemann de 192 páginas. La encuadernación rígida protege mejor el volumen si se consulta a menudo o se regala. Su extensión permite leerlo y hojearlo en casa sin el peso de un tomo mucho mayor.",
+      "texto": "192 páginas en tapa dura forman la única edición de Konemann para el Berthe morisot de Joséphine Bindé. Está en castellano y su fecha editorial es el 17 de marzo de 2026. No se ofrece en Kindle ni en audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "J.B Camille Corot (LOS GRANDES MAESTROS DEL ARTE) comparte colección y formato monográfico, con otro artista como eje. Max Liebermann (LOS GRANDES MAESTROS DEL ARTE) conserva esa estructura y cambia el protagonista.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9783741939228",
+        "isbn-9783741939426"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e33025861654319f",
+  "fuente_hash": "ad31665046594261",
   "origen": "meta-web"
 }

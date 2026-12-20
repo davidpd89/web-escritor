@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere en castellano una lectura corta sobre riqueza, Kaizen y gestión firmada por Hermanas Diosdado. Son 136 páginas incluidas en economía, ensayo, no una novela ni un tratado extenso.",
+      "texto": "Hermanas Diosdado vinculan riqueza, Kaizen y ley del stop en El pulso de la riqueza; Kaizen y la ley del stop (Fuera de colección). Almuzarauniversidad lo incluye en Fuera de colección.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Únicamente está en tapa blanda en castellano, en la edición de Almuzarauniversidad con 136 páginas. Al ser un volumen breve de 136 páginas, la tapa blanda facilita marcar la ley del stop y llevarlo a reuniones.",
+      "texto": "Almuzarauniversidad publica el volumen en tapa blanda. Son 136 páginas en castellano, sin otro formato registrado.",
       "evidencias": [
-        "formatos_disponibles",
-        "idioma",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El millonario automático: Un plan poderoso y sencillo para alcanzar la riqueza plantea un plan para llegar a la riqueza. El pulso de la riqueza; Kaizen y la ley del stop (Fuera de colección) articula su planteamiento con Kaizen y con la ley del stop.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788403526440"
       ]
     }
   ],

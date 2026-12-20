@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Leticia Sala Bufill escribe 160 páginas sobre skincare, bótox, miedo a envejecer y linaje femenino. Quien busque una guía de belleza paso a paso encontrará un ensayo sobre esas presiones y herencias.",
+      "texto": "Leticia Sala Bufill aborda skincare, bótox, miedo a envejecer y linaje femenino en Dame veneno que quiero vivir: Skincare, bótox, miedo a envejecer y linaje femenino. Editorial Anagrama lo publica para lectores adultos en 160 páginas.",
       "evidencias": [
         "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dame veneno que quiero vivir: Skincare, bótox, miedo a envejecer y linaje femenino, de Leticia Sala Bufill, ocupa 160 páginas en tapa blanda y Kindle. Esa brevedad hace el papel fácil de llevar y subrayar en pocas sesiones; Kindle permite leerlo en el móvil en esperas sin sumar un libro a la bolsa.",
+      "texto": "160 páginas tiene la versión en tapa blanda de Editorial Anagrama, y también existe Kindle. La alternativa digital no cambia el contenido anunciado en el subtítulo sobre skincare y bótox.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo los videojuegos están cambiando el mundo, de Marijam Didzgalvyte, también examina un fenómeno contemporáneo, pero centrado en videojuegos. Dame veneno que quiero vivir: Skincare, bótox, miedo a envejecer y linaje femenino se diferencia por unir estética, envejecimiento y linaje femenino.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786316532831"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40084be9ad6a3f5c",
+  "fuente_hash": "c0bbfa735c3f7a08",
   "origen": "meta-web"
 }

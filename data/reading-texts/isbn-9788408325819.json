@@ -1,43 +1,46 @@
 {
   "id": "isbn-9788408325819",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en las singularidades históricas y espirituales de España. Su planteamiento ensayístico responde a una curiosidad cultural distinta de la búsqueda de una novela de ficción o una guía turística convencional.",
+      "texto": "Biblioteca Javier Sierra acoge La España extraña (Biblioteca Javier Sierra), firmado a dos manos por Javier Sierra y Jesús Callejo. Sus 400 páginas se clasifican entre religión y espiritualidad y viajes, con España como territorio nombrado.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda reúne 400 páginas en un formato pensado para facilitar el transporte. Permite alternar la lectura en casa con las consultas durante desplazamientos, además de señalar pasajes de interés sobre historia y espiritualidad.",
+      "texto": "Booket lo presenta como libro de bolsillo de 400 páginas, en castellano y fechado el 2026-09-16, dentro de Biblioteca Javier Sierra. La España extraña (Biblioteca Javier Sierra), de Javier Sierra y Jesús Callejo, consta en tapa blanda. No aparece Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y colección con El fuego invisible (Biblioteca Javier Sierra) y El plan maestro (Biblioteca Javier Sierra). La particularidad de esta obra es la participación de Jesús Callejo junto a Javier Sierra y su orientación ensayística hacia cuestiones históricas y espirituales.",
+      "texto": "El fuego invisible (Biblioteca Javier Sierra) comparte colección y autor, Javier Sierra. La España extraña (Biblioteca Javier Sierra) suma a Jesús Callejo y pone España en el título.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408293880",
-        "isbn-9788408325789"
+        "isbn-9788408293880"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "27a8ec123fd74f68",
-  "origen": "chatgpt-web"
+  "fuente_hash": "db184a599b17e339",
+  "origen": "meta-web"
 }

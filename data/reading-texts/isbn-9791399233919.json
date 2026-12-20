@@ -4,27 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca biografías y memorias extensas y quiere dedicar tiempo a un testimonio en primera persona. No encaja con quien prefiere lecturas breves, porque Memorias de una idealista (EL JARDIN DE EPICURO) consta de 1200 páginas.",
+      "texto": "Malwida von Meysenbug firma Memorias de una idealista (EL JARDIN DE EPICURO), un volumen de 1200 páginas en castellano. Encaja con lectores de biografías y memorias dispuestos a afrontar una obra extensa que la editorial sitúa también en ensayo.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 1200 páginas, un volumen que pide lectura por tramos y apoyo en mesa. Lo firma Malwida von Meysenbug en edición en castellano de Hermida Editores, S.l.",
+      "texto": "Mil doscientas páginas en tapa blanda forman la edición de Memorias de una idealista (EL JARDIN DE EPICURO) de Malwida von Meysenbug y Hermida Editores, S.l. El registro indica el ISBN 9791399233919, fecha 2026-10-26 y castellano, sin edición en tapa dura ni electrónica. Para decidir, conviene contar con un tomo impreso de gran volumen desde el primer capítulo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "autores",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Diario (HISTORIAS INOLVIDABLES), de Anne Frank, centrado en la anotación cotidiana, el texto de Malwida von Meysenbug adopta la forma de memorias retrospectivas de gran extensión. Frente a El convento: Cómo fui y volví del infierno (Testimonios de vida), de Kamila González, se orienta a un testimonio vital de largo aliento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387788148",
+        "isbn-9791388220036"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6c8876b077128c3f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

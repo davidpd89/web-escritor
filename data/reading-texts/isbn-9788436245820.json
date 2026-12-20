@@ -1,27 +1,43 @@
 {
   "id": "isbn-9788436245820",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales que necesitan una unidad didáctica sobre control adaptativo predictivo experto, con 533 páginas. Quien busque divulgación general o ficción no encontrará aquí ese nivel de especialización.",
+      "texto": "Metodología, diseño y aplicación del control adaptativo predictivo experto forman el eje del manual de Juan Manuel Martín Sánchez y José Rodellar Benedé. Su marca UNIDAD DIDÁCTICA lo sitúa en un uso formativo, con un desarrollo extenso de 533 páginas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, pese a sus 533 páginas, por lo que conviene apoyarlo al estudiar durante sesiones largas. El formato físico facilita marcar páginas y consultar apartados concretos.",
+      "texto": "533 páginas en tapa blanda forman la UNIDAD DIDÁCTICA de Juan Manuel Martín Sánchez y José Rodellar Benedé publicada por Uned el 2025-07-01. Control adaptativo predictivo experto se ofrece solo en ese impreso en castellano, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Simulación y control cinemático de un robot manipulador KUKA AGILUS también trabaja el control, pero aplicado a un robot manipulador concreto. Frente a ese caso centrado en KUKA AGILUS, Control adaptativo predictivo experto plantea metodología y diseño con alcance general, según anuncia su subtítulo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388502125"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82f8a7a7b8f8e150",
+  "fuente_hash": "69d34cf9bcca840c",
   "origen": "meta-web"
 }

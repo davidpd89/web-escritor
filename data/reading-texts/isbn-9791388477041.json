@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción que buscan una lectura breve de Nayara Miranda Rodríguez. Sus 76 páginas dejan fuera a quien espera una novela extensa o un desarrollo largo.",
+      "texto": "Ecos del mañana, de Nayara Miranda Rodríguez, se clasifica como ciencia ficción y utiliza el futuro como referencia principal de su título. La descripción editorial también vincula la obra con los relatos y la narrativa contemporánea. Esa combinación sitúa su propuesta entre la ficción especulativa y las formas narrativas breves.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ecos del mañana, de Nayara Miranda Rodríguez, se ofrece en tapa blanda en la edición de Editorial Numancia. Con 76 páginas, es un ejemplar ligero para leer en trayectos, llevar en un bolso pequeño o terminar en pocas sesiones. Quien prefiera leer en el móvil no tiene aquí opción de Kindle entre los formatos disponibles.",
+      "texto": "Ecos del mañana cuenta con 76 páginas en tapa blanda. Editorial Numancia publica esta edición en castellano. La extensión corresponde a un volumen breve de Nayara Miranda Rodríguez, clasificado como ciencia ficción.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agente del tiempo, de Brenda Peynado, comparte con Ecos del mañana una referencia temporal que orienta la lectura hacia la ficción especulativa. La diferencia está en el planteamiento anunciado: Agente del tiempo identifica una figura vinculada al tiempo, mientras que Ecos del mañana presenta una referencia al futuro y a sus ecos. Ambos títulos sitúan el tiempo en el centro de su identidad narrativa.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412931457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dd39bc26b1b4abd6",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

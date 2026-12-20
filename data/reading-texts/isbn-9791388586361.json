@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791388586361",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien inicia FMEM0004 y necesita fundamentos de robótica con Elsa Rubio Duce. No encaja con quien busca novela o divulgación sin objetivo formativo, porque Fundamentos de robótica-FMEM0004 está en manuales y formación.",
+      "texto": "Robótica desde sus fundamentos, con código FMEM0004, plantea Elsa Rubio Duce en 218 páginas. Lo toma quien empieza a formarse en robótica y necesita la base antes de especializarse.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 218 páginas de Fundamentos de robótica-FMEM0004 permiten estudiar con esquemas y anotaciones a mano. Es el único formato disponible en Ediciones Playa Blanca.",
+      "texto": "218 páginas en tapa blanda edita Ediciones Playa Blanca para Fundamentos de robótica-FMEM0004. Elsa Rubio Duce firma la edición en castellano, publicada el 2026-10-15. FMEM0004 no figura en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Monitorización agrícola e IOT-AGAU45 también acerca tecnología a un oficio, pero en agricultura. FMEM0004 se queda en fundamentos de robótica, sin aplicarlos a un sector concreto en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388586330"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cef711580085003d",
+  "fuente_hash": "8030ea3824f82436",
   "origen": "meta-web"
 }

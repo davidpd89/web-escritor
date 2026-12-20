@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las 224 páginas de Virginia Woolf se dirigen a lectores adultos interesados en los clásicos narrativos. Quien busque un diario, unas memorias o una lectura infantil encontrará aquí otro planteamiento.",
+      "texto": "La señora Dalloway (VINTAGE) corresponde a lectores adultos interesados en los clásicos de la narrativa contemporánea. Virginia Woolf firma esta obra, cuyo título identifica a la señora Dalloway como figura central de referencia. La edición pertenece a VINTAGE y consta de 224 páginas.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Newton Compton Editores lo publica en tapa dura, una presentación más resistente para conservar o regalar sus 224 páginas. En Kindle, el mismo texto se puede llevar en el móvil o en el lector electrónico.",
+      "texto": "La señora Dalloway (VINTAGE) ofrece tapa dura y Kindle. La edición impresa de Newton Compton Editores tiene 224 páginas y está publicada en castellano desde julio de 2026. Su ISBN es 9791387788810.",
       "evidencias": [
-        "editorial",
-        "edicion",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Orlando (Contemporánea | Narrativa) comparte con La señora Dalloway (VINTAGE) la pertenencia a la narrativa de Virginia Woolf y la identificación de una figura mediante el título. Orlando presenta un nombre propio, mientras que La señora Dalloway incorpora un tratamiento y un apellido. La segunda se publica en la edición VINTAGE de Newton Compton Editores, con 224 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788490623831"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f9eff75634bc801c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

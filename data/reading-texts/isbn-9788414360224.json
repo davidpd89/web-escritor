@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que disfrutan de las aventuras sobrenaturales, las sociedades secretas y los conflictos familiares. La presencia de amenazas y decisiones con consecuencias graves puede resultar menos adecuada para quienes buscan una fantasía ligera y desenfadada.",
+      "texto": "Metty debe unirse a la Liga de las Sombras antes de la próxima luna llena para proteger el secreto de los Jones en Nuevo Londres. El título lo identifica como el n.º 2 y como narrativa juvenil de Philippa Leathley.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación resistente para conservar y releer sus 312 páginas. La edición Kindle facilita continuar la aventura durante los desplazamientos sin cargar con el volumen físico.",
+      "texto": "312 páginas separan la tapa dura del Kindle en Metty Jones y la brújula sombría, de Philippa Leathley. Anaya Infantil y Juvenil publica la edición impresa en castellano, mientras el Kindle ofrece la misma entrega identificada en el título como Libro 2. No consta audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abril Abremundos 2 - El laberinto de las ilusiones, de Mar Benegas, comparte misión mágica y condición de segunda entrega. Anna Kadabra. El Gran Libro de Anna Kadabra. El despertar de las brujas: 1, de Pedro Mañas y David Sierra Listón, gira en torno a brujas y al club de la Luna Llena.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410298163",
+        "isbn-9788408328933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ee3e01488b6e55f6",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

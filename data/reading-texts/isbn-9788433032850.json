@@ -1,30 +1,42 @@
 {
   "id": "isbn-9788433032850",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en liderazgo y empresa y en gestionar lo importante, según el título de Amadeo Farías. No encaja con quien busque ficción o un tema ajeno a la gestión.",
+      "texto": "Gestionar lo importante resume el encargo de los 11 mandamientos del gestor superviviente de Amadeo Farías. El título lo identifica como el n.º 1 de Liderazgo y empresa. Son 320 páginas para quien trabaja en gestión y busca criterios de prioridad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, en la edición de Desclée de Brouwer, con 320 páginas, dentro de Liderazgo y empresa. El papel facilita subrayar y consultar los 11 mandamientos de Amadeo Farías durante el trabajo, con notas al margen si se usa como libro de consulta. Es un tomo para tener a mano en el escritorio más que para leer en pantalla.",
+      "texto": "320 páginas en tapa blanda reúne Desclée de Brouwer en Los 11 mandamientos del gestor superviviente. Gestionar lo importante: 1 (Liderazgo y empresa). La edición en castellano tiene fecha 2024-11-13 y no hay otro formato disponible.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Este no es un libro de liderazgo (Liderazgo y empresa): 0 comparte colección con Los 11 mandamientos del gestor superviviente. Gestionar lo importante: 1 (Liderazgo y empresa). La diferencia está en el planteamiento: mandamientos para gestionar frente a una negación del liderazgo como punto de partida.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433039712"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8932f6bae7bff70e",
+  "fuente_hash": "7fca36ac0940266d",
   "origen": "meta-web"
 }

@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para público infantil y para lectura compartida en casa, con un adulto acompañando Te quiero tanto (Joyas de Asia), de Saeko Inui. Con 40 páginas, no encaja con quien busque un libro juvenil largo o lectura autónoma extensa, sino con quien quiera un álbum breve para leer de una vez.",
+      "texto": "Te quiero tanto (Joyas de Asia), de Saeko Inui, es un título infantil de Blackie Little con 40 páginas. La colección Joyas de Asia y esa extensión breve lo colocan entre los álbumes cortos para primeros lectores, en castellano.",
       "evidencias": [
-        "sinopsis_editorial",
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Blackie Little es en tapa dura. Para un libro infantil de 40 páginas como Te quiero tanto (Joyas de Asia), esa encuadernación aguanta mejor el uso repetido, el paso de manos pequeñas y el regalo que una tapa blanda.",
+      "texto": "Te quiero tanto (Joyas de Asia), de Saeko Inui, se publica el 2025-10-22 en tapa dura de Blackie Little, con 40 páginas en castellano. Al ser un título infantil breve de Joyas de Asia, la decisión no es entre encuadernaciones: los formatos disponibles se limitan a ese álbum en tapa dura, sin tapa blanda ni Kindle.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "sinopsis_editorial",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hueso prodigioso (Grandes Álbumes), de William Steig, comparte el formato de álbum infantil breve. Te quiero tanto (Joyas de Asia) se diferencia por pertenecer a Joyas de Asia y por la autoría de Saeko Inui.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388154317"
       ]
     }
   ],

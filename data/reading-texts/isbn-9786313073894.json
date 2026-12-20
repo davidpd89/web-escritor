@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dinosaurios (\"Arcolores\") pone el tema en el título y la serie Arcolores marca la colección de Gato de Hojalata. Son 32 páginas, una extensión corta para una primera lectura sobre dinosaurios. Lo firman Varios autores.",
+      "texto": "Dinosaurios (\"Arcolores\") está destinado al público infantil interesado en los dinosaurios y en los libros de actividades. La obra de Varios autores pertenece a Arcolores y combina esa temática prehistórica con su clasificación en ocio y aficiones, dentro de la oferta infantil de Gato de Hojalata.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "numero_paginas",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Gato de Hojalata lo presenta en encuadernación en espiral, recogido como tapa blanda, con 32 páginas en castellano. La fecha editorial es 2026-11-12 y la referencia numérica es 9786313073894. Esa espiral distingue la edición de un álbum cosido.",
+      "texto": "Gato de Hojalata presenta Dinosaurios (\"Arcolores\") con encuadernación en espiral y 32 páginas en castellano. La edición figura también entre los formatos disponibles como tapa blanda y tiene fecha de publicación 2026-11-12. La encuadernación en espiral es la característica física específica de esta presentación.",
       "evidencias": [
+        "titulo",
         "editorial",
         "edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial",
+        "idioma",
         "fecha_publicacion",
-        "isbn13"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La isla de los misterios (Sociedad secreta de superlistos): 201 acertijos para poner a prueba tu ingenio (No ficción ilustrados) permite comparar dos propuestas infantiles vinculadas al ocio y las actividades. Dinosaurios (\"Arcolores\") toma como tema los dinosaurios, mientras que el otro título plantea una colección de acertijos ambientada alrededor de una isla misteriosa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420440095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "435a4f432b6b2c10",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

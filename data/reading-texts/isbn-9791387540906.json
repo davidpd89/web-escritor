@@ -1,41 +1,31 @@
 {
   "id": "isbn-9791387540906",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la depresión y en cómo se reconocen sus síntomas esenciales, que es el asunto que anuncia el subtítulo. No encaja con quien busque una novela, un manual de autoayuda general o una lectura infantil, porque Jesús Ramos Brieva plantea un texto de 208 páginas sobre diagnóstico.",
+      "texto": "Los síntomas esenciales para diagnosticar depresión son el núcleo que el subtítulo atribuye a La urdimbre melancólica, de Jesús Ramos Brieva. Psicología, ensayo y ciencia lo enmarcan, con 208 páginas dedicadas a ese diagnóstico y no a una terapia concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, en una edición de Ediuno de 208 páginas. Ese formato resulta manejable para estudiar, anotar y consultar por partes, aunque una cubierta flexible protege menos el ejemplar si se usa con frecuencia.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Puede compararse con El despertar de la Conciencia (No ficción), de Jacobo Grinberg-Zylberbaum, por tratarse también de no ficción sobre la mente. La diferencia es el foco: La urdimbre melancólica: (los síntomas esenciales para diagnosticar depresión) se limita a la depresión y su diagnóstico, mientras que el otro título anuncia la conciencia como tema.",
+      "modulo": "que_formato_elegir",
+      "texto": "208 páginas en tapa blanda tiene La urdimbre melancólica en la edición en castellano de Ediuno. Su publicación editorial es el 11 de diciembre de 2026 y no aparece en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
-        "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791387905538"
+        "editorial",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "680d2590f5034aab",
+  "fuente_hash": "f0a7fb2268ecd185",
   "origen": "meta-web"
 }

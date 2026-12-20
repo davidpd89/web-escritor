@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un ensayo sobre pedagogía y quiere leer a María Acaso y Pedagogías Invisibles en 224 páginas. No encaja con quien busca narrativa o un manual técnico de ejercicios.",
+      "texto": "La contraposición entre esfuerzo y dedicación en la educación es el eje de Contra el esfuerzo: Por una pedagogía de la dedicación. María Acaso y Pedagogías Invisibles plantean un ensayo para adultos interesados en revisar los conceptos que orientan las prácticas educativas.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 224 páginas de Ediciones Paidós se llevan y subrayan con facilidad; en Kindle, el mismo texto de Contra el esfuerzo: Por una pedagogía de la dedicación se lleva entero en el móvil para consultas rápidas.",
+      "texto": "Contra el esfuerzo: Por una pedagogía de la dedicación se ofrece en tapa blanda y Kindle. La edición impresa de Ediciones Paidós consta de 224 páginas en castellano y lleva el ISBN 9788449345777; Kindle es la alternativa electrónica del ensayo de María Acaso y Pedagogías Invisibles.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Deshacer el género (Biblioteca Judith Butler) comparte con Contra el esfuerzo: Por una pedagogía de la dedicación el cuestionamiento de conceptos establecidos. Judith Butler centra su reflexión en el género, mientras María Acaso y Pedagogías Invisibles trasladan esa revisión crítica al ámbito educativo mediante la oposición entre esfuerzo y dedicación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788449345470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d6904576cdba6543",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

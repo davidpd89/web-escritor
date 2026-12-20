@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encrucijadas (Best Seller | Ficción) encaja con quien quiera narrativa contemporánea extensa de Jonathan Franzen, con 640 páginas. También toca religión y espiritualidad, así que pide tiempo y atención a un volumen grueso. Quien busque una lectura breve, poesía o un cómic encontrará otra extensión y otro género.",
+      "texto": "Encrucijadas (Best Seller | Ficción) corresponde a lectores adultos interesados en narrativa contemporánea con elementos familiares y religiosos. Jonathan Franzen firma una obra de 640 páginas cuya clasificación temática relaciona la ficción con cuestiones de familia y espiritualidad. El título introduce la idea de decisiones o caminos que se cruzan.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
+        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda da el volumen físico de 640 páginas, en edición de Penguin Bolsillo, para leer en casa y marcar páginas. El Kindle evita cargar ese grosor y permite llevar la novela en un dispositivo durante viajes o trayectos. La decisión práctica es entre papel voluminoso y lectura ligera en pantalla.",
+      "texto": "Encrucijadas (Best Seller | Ficción) ofrece tapa blanda y Kindle. La edición de Penguin Bolsillo es un libro de bolsillo de 640 páginas, publicado en castellano en enero de 2024. Su ISBN es 9788466375467 y Kindle figura como alternativa digital.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gilead- rústica (Narrativa) permite comparar Encrucijadas (Best Seller | Ficción) con otra obra vinculada a la narrativa y a cuestiones espirituales. Marilynne Robinson firma el primer título, presentado expresamente en edición rústica, mientras que Jonathan Franzen aparece en Penguin Bolsillo con una novela clasificada también dentro de religión y espiritualidad. La diferencia editorial está en sus respectivas presentaciones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "edicion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388236761"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2578c4ef96aa63cb",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

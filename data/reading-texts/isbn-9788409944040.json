@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788409944040",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que se plantean si su rutina es la mejor y quieren comparar números antes de elegir. Sus 128 páginas no encajan con quien busca una obra extensa o de ficción.",
+      "texto": "Tres números por comparar marcan el enfoque de La mejor rutina. ¿Seguro?: Hay tres números que deberías comparar antes de elegir, obra de Pablo Gumucio del Pozo. Quien busque revisar hábitos cotidianos con un planteamiento numérico encontrará aquí su base.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo hay tapa blanda, en la edición de Pablo Gumucio del Pozo. Sus 128 páginas se leen de corrido, pero el papel ayuda si se quieren anotar al lado los tres números que el título propone comparar antes de elegir rutina y volver a ellos después.",
+      "texto": "Tapa blanda con 128 páginas define el ejemplar de Pablo Gumucio del Pozo identificado con ISBN 9788409944040 en castellano. El catálogo no recoge edición digital ni audiolibro para este título. Conviene tener en cuenta ese único soporte impreso antes de decidir.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con ganas de ganarte. Retos y regalos para parejas.: Libro de retos en pareja: 50 juegos y 10 vales regalo para competir, reír y salir de la rutina plantea dinámicas lúdicas cerradas, mientras que La mejor rutina. ¿Seguro?: Hay tres números que deberías comparar antes de elegir gira en torno a la revisión de rutinas. Construye tu Dragón gigante en 3D (Aprender, jugar y descubrir) añade un componente manipulativo ausente en la propuesta de Pablo Gumucio del Pozo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781915270948",
+        "isbn-9788428569293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c82fc37917b8c302",
-  "origen": "meta-web"
+  "fuente_hash": "1fe1c231638ea0d4",
+  "origen": "gemini-web"
 }

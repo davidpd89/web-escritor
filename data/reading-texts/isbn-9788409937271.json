@@ -1,41 +1,42 @@
 {
   "id": "isbn-9788409937271",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan entender la nueva ley europea de ciberseguridad (CRA) desde un enfoque que incluye a un inversor. Quien espere una obra general de ciencia o una lectura narrativa encontrará en cambio un texto breve y temático, de 100 páginas, firmado por Sr Edel Díaz Llerena.",
+      "texto": "CRA son las siglas que acompañan a la nueva ley europea de ciberseguridad explicada por Sr Edel Díaz Llerena con un inversor. Derecho y ciencia son sus clasificaciones editoriales, y sus 100 páginas apuntan a una explicación breve de esa norma europea.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en una edición de 100 páginas pensada para consultar y transportar sin el peso de un volumen extenso. Ese formato facilita subrayar y llevarlo a reuniones o desplazamientos, aunque ofrece menos rigidez para conservarlo como ejemplar de referencia.",
+      "texto": "Ciberseguro por ley ocupa 100 páginas en tapa blanda, en castellano, bajo el sello Edel Díaz Llerena. Está fechado el 11 de diciembre de 2026 y no tiene edición en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Memento Sostenibilidad. NEIS simplificadas (revisión 2026), de Lefebvre, porque ambos abordan marcos normativos europeos recientes. La diferencia está en el objeto: Ciberseguro por ley: La nueva ley europea de ciberseguridad (CRA), explicada con un inversor se centra en ciberseguridad, mientras que el otro título remite a sostenibilidad y a las NEIS.",
+      "texto": "Comentarios al Reglamento Europeo de Inteligencia Artificial también comenta normativa europea, en su caso sobre inteligencia artificial. Este libro se limita a la ley europea de ciberseguridad (CRA) y la explica con un inversor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388366437"
+        "isbn-9791388078798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55054f71c0454666",
+  "fuente_hash": "cd958e2b7c100dfa",
   "origen": "meta-web"
 }

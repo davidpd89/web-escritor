@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La soledad sonora, de Pedro Ortega Ulloa, encaja con quien lee religión y espiritualidad y biografías y memorias en formato corto. Son 207 páginas, lectura abordable para quien busca reflexión espiritual sin novela larga. No encaja si buscas manual doctrinal o ficción histórica.",
+      "texto": "La soledad sonora pertenece al ámbito de las lecturas de reflexión religiosa y espiritual. Pedro Ortega Ulloa presenta su aportación desde el ensayo, un enfoque de interés para quienes buscan textos reflexivos sobre la espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figuran Tapa blanda y Kindle. La tapa blanda de Editorial Letra Minúscula sirve para tener las 207 páginas a mano y regalar; el Kindle permite llevar el texto en el móvil y ajustar letra.",
+      "texto": "La soledad sonora permite elegir entre el volumen impreso en tapa blanda y el formato digital Kindle. Las 207 páginas corresponden específicamente a la edición impresa en castellano de Editorial Letra Minúscula. El ISBN 9788410908192 identifica esa presentación del ensayo religioso y espiritual de Pedro Ortega Ulloa.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El ojo del mundo: La vida de Buda (Sabiduría perenne) comparte con La soledad sonora el ámbito temático de la espiritualidad. El primero presenta un enfoque biográfico centrado en Buda, mientras que el volumen de Pedro Ortega Ulloa pertenece al ensayo espiritual.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411214803"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1a917c2e6e211bf2",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con abuelos y familia que quieren recetas sencillas para nietos que empiezan a cocinar solos. Recetario para mis nietecitos independientes / Cookbook for My Independent Grandkids, de Abue Angie, no encaja con quien busca cocina técnica o repertorio profesional.",
+      "texto": "La cocina para nietos que empiezan a desenvolverse de forma independiente es el planteamiento de Recetario para mis nietecitos independientes / Cookbook for My Independent Grandkids. Abue Angie presenta un libro de recetas cuyo título vincula la preparación de comidas con una etapa de autonomía personal.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 120 páginas, de Penguin Random House Grupo Editorial, se maneja bien en la encimera y se puede prestar. Su extensión corta permite usarlo por recetas sueltas sin cargar mucho peso.",
+      "texto": "Las 120 páginas de Recetario para mis nietecitos independientes / Cookbook for My Independent Grandkids corresponden a una edición en tapa blanda de Penguin Random House Grupo Editorial. El recetario de Abue Angie también figura en Kindle, como alternativa digital al volumen impreso en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cocina con Paola / Cook with Paola: 40 Recetas Faciles Y Deliciosas comparte con Recetario para mis nietecitos independientes / Cookbook for My Independent Grandkids su organización alrededor de recetas de cocina. Paola Rey anuncia una selección de 40 preparaciones fáciles, mientras que Abue Angie orienta su recetario hacia los nietos que comienzan una vida independiente.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786287634749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58b9b90ce19f2efe",
-  "origen": "meta-web"
+  "fuente_hash": "89639fdf12cd602c",
+  "origen": "copilot-web"
 }

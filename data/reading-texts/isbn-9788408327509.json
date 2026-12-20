@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Trilogía Berlín: Incluye Últimos días en Berlín + Victoria + La sospecha de Sofía (Novela) está dirigido a lectores adultos interesados en la novela histórica y el misterio. Reúne tres obras de Paloma Sánchez-Garnica en una edición de 1772 páginas. No encaja con quien busque una novela independiente y breve, ya que se trata de un conjunto de tres títulos.",
+      "texto": "Últimos días en Berlín, Victoria y La sospecha de Sofía forman el Estuche Trilogía Berlín de Paloma Sánchez-Garnica. Sus 1772 páginas reúnen las tres novelas para quien quiere la trilogía completa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Este estuche se ofrece en tapa blanda, en edición de bolsillo de Booket. Sus 1772 páginas corresponden al conjunto de Últimos días en Berlín, Victoria y La sospecha de Sofía, por lo que permite reunir las tres novelas en una misma compra. El formato resulta práctico para regalar la trilogía completa o conservar sus títulos juntos.",
+      "texto": "Booket publica el Estuche Trilogía Berlín en tapa blanda como libro de bolsillo de 1772 páginas. No constan Kindle ni audiolibro entre los formatos disponibles del estuche de Paloma Sánchez-Garnica.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "editorial"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las tres heridas: Edición limitada a precio especial (Colección Especial) es una novela suelta de Paloma Sánchez-Garnica en Colección Especial. Estuche Trilogía Berlín: Incluye Últimos días en Berlín + Victoria + La sospecha de Sofía (Novela) reúne tres títulos en un solo estuche.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408319757",
+        "isbn-9788408319894"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a3a89eff97cd1109",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

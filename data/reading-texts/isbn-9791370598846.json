@@ -1,29 +1,46 @@
 {
   "id": "isbn-9791370598846",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca manuales y formación sobre derecho y poder y política, con un volumen extenso de 626 páginas de Luis Miguel González de la Garza y Antonio Garrigues Walker. No encaja con quien espera ficción o ensayo ligero, porque la edición de Editorial Tirant Lo Blanch lo sitúa en ciencia y derecho.",
+      "texto": "Luis Miguel González de la Garza y Antonio Garrigues Walker reúnen en 626 páginas un estudio extenso sobre calidad democrática e inteligencia artificial antropomófrica. Su cruce entre poder, política y marco jurídico encaja con lectores que busquen tratados amplios de alcance institucional. Editorial Tirant Lo Blanch lo publicó el 2026-10-23.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 626 páginas piden lectura por capítulos y apoyo para consulta, formato habitual de la colección Alternativa. Al ser el único, es el que sirve para subrayar, marcar y tener a mano en mesa de estudio.",
+      "texto": "Editorial Tirant Lo Blanch edita este título en tapa blanda con un volumen de 626 páginas. El catálogo no recoge alternativas digitales ni en tapa dura para el ISBN 9791370598846.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Neurodatos, privacidad contextual e indisponibilidad neurocognitiva: Teoría de la disponibilidad jurídica de la operación neurocognitiva: inferencia, ... constitucional para una sociedad tecnológica, de Luis Miguel González de la Garza, Antonio Garrigues Walker comparte autores y reflexión tecnológica con enfoque jurídico. Regeneración de órganos constitucionales y separación de poderes: 35, de Andrés ARNALDOS, Fidel CADENA SERRANO, José Miguel CASTILLO CALVÍN, en cambio, concentra el debate en la estructura de los órganos constitucionales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370477738",
+        "isbn-9788417892814"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3fee7ed11ca92361",
-  "origen": "meta-web"
+  "fuente_hash": "fc233320f4849862",
+  "origen": "gemini-web"
 }

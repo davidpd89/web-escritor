@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de romance que quieren una novela de Kirsty Greenwood de 424 páginas, Mi amor entre páginas, con tiempo para desarrollar la relación. Quien busque una historia corta, misterio como eje o una lectura de una tarde encontrará aquí una extensión mayor y un centro claramente romántico.",
+      "texto": "Kirsty Greenwood sitúa el amor entre páginas ya desde el título Mi amor entre páginas. Contraluz lo publica en romance, con 424 páginas que dan espacio a una historia amorosa extensa.",
       "evidencias": [
-        "categorias",
         "autores",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Contraluz se lee en papel, se presta y queda en la estantería, aunque sus 424 páginas ya forman un tomo grueso. En Kindle se evita ese peso y se puede leer en el móvil en trayectos, con la letra ajustable para sesiones largas.",
+      "texto": "Contraluz ofrece Mi amor entre páginas en tapa blanda y en Kindle. La edición impresa, en castellano, consta de 424 páginas; la digital es la otra vía de lectura del mismo título.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "idioma",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A siete años de ti, de Ashley Poston, también vincula amor y tiempo en su título, con un salto de siete años. Mi amor entre páginas, de Kirsty Greenwood, desplaza ese vínculo a las páginas, como anuncia su propio título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410391154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5cf0d59cdc6f5f17",
+  "fuente_hash": "fef4f7e2754f0f33",
   "origen": "meta-web"
 }

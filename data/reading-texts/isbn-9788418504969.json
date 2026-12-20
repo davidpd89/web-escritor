@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orienta a lectores de narrativa contemporánea que prefieren propuestas de editorial independiente como Candaya, y no encaja con quien busca géneros de evasión como fantasía o ciencia ficción. La ficha de José Antonio Garriga Vela se limita a datos editoriales básicos sin adelantar argumento ni franja de edad. Quien necesite un gancho temático explícito antes de comprar encontrará pocas pistas.",
+      "texto": "Responde a lectores de narrativa contemporánea en castellano interesados en la obra de José Antonio Garriga Vela. Muntaner, 38: 113 lleva fecha de publicación 2026-11-16 y el título lo identifica como el n.º 113.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Muntaner, 38: 113 reúne 202 páginas en un formato práctico para lectura cotidiana y desplazamientos. No dispone de tapa dura, edición Kindle ni audiolibro en este catálogo.",
+      "texto": "Muntaner, 38: 113, obra de José Antonio Garriga Vela, se presenta en tapa blanda con 202 páginas, una medida intermedia dentro del catálogo. Candaya la edita en castellano con fecha 2026-11-16 y ISBN 9788418504969. No constan ediciones alternativas en tapa dura, lectura digital ni audio.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guarda cercanía numérica de catálogo con Caer bajo tierra: 106 y con Arterial: 105, además de compartir apellido de autor con Casinos del sur, de Jesús Garriga Reverter. Frente a esos títulos del catálogo, Muntaner, 38: 113 se sitúa en el sello Candaya con 202 páginas.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418504860",
+        "isbn-9788418504877",
+        "isbn-9781387260355"
       ]
     }
   ],

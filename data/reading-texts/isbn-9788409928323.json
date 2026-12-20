@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien quiere ensayo en castellano sobre cine y religión con Irreductible. El cristo de Pasolini de Agostino Molteni. Quien busque novela o manual práctico no encaja, porque la editorial lo incluye en ensayo y son 158 páginas.",
+      "texto": "Pasolini y su cristo son el centro del ensayo de Agostino Molteni en Hereditas Book. Irreductible. El cristo de Pasolini suma 158 páginas en castellano y consta también en Religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda: Irreductible. El cristo de Pasolini de Agostino Molteni suma 158 páginas en edición de Hereditas Book en castellano. Al ser una edición corta en tapa blanda, cabe en el bolso y permite subrayar referencias de ensayo y volver a ellas sin depender del móvil.",
+      "texto": "Agostino Molteni publica Irreductible. El cristo de Pasolini en Hereditas Book el 2026-11-19, con 158 páginas en castellano y tapa blanda. El ensayo sobre Pasolini no consta en Kindle, audiolibro ni tapa dura.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Católicos sin Cristo Rechazar a los inmigrantes es impropio de cristianos (Diáspora) aborda inmigración y catolicismo. Irreductible. El cristo de Pasolini, ensayo de Agostino Molteni de 158 páginas, se concentra en Pasolini.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
         "numero_paginas",
-        "editorial",
-        "formato_edicion",
-        "formatos_disponibles",
-        "idioma"
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370386320"
       ]
     }
   ],

@@ -1,31 +1,44 @@
 {
   "id": "isbn-9791387540531",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fisiología del aparato digestivo (Textos Universitarios) se orienta a estudiantes universitarios y lectores que necesitan estudiar el funcionamiento del sistema digestivo. Sus 184 páginas y su carácter de texto universitario lo sitúan en la formación especializada, no en la divulgación general ni en la lectura recreativa.",
+      "texto": "Textos Universitarios reúne aquí la fisiología del aparato digestivo en un volumen de Irene Crespo Gómez, Cristina Tomás-Zapico y Antonio Fueyo Silva. Su planteamiento es el de un manual de ciencia, centrado en ese sistema concreto y no en una panorámica general del cuerpo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fisiología del aparato digestivo (Textos Universitarios) reúne 184 páginas en tapa blanda, un formato físico para estudiar, subrayar y consultar apartados durante el trabajo académico. La edición de Ediuno está en castellano y permite conservar el texto como material de consulta sobre fisiología digestiva.",
+      "texto": "184 páginas en tapa blanda forman la edición de Ediuno de Fisiología del aparato digestivo (Textos Universitarios), publicada el 27 de enero de 2026. Irene Crespo Gómez, Cristina Tomás-Zapico y Antonio Fueyo Silva firman este volumen en castellano, registrado solo en ese formato impreso.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Actualizaciones en procedimientos quirúrgicos oncológicos de cirugía general y del aparato digestivo comparte el territorio del aparato digestivo, pero desde la cirugía oncológica de Eduardo Ferrero Herrero. Frente a ese enfoque quirúrgico, el título de Irene Crespo Gómez, Cristina Tomás-Zapico y Antonio Fueyo Silva se sitúa en la fisiología y en Textos Universitarios.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370476557"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "130e7fe4f91183c6",
-  "origen": "copilot-web"
+  "fuente_hash": "8dfd1b8f84a5b633",
+  "origen": "meta-web"
 }

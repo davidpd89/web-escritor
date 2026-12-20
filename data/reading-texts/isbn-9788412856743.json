@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La niña a la que le gustaban demasiado las cerillas, de Gaétan Soucy, encaja con lectores adultos de narrativa contemporánea. Su extensión de 180 páginas no encaja con quien busque una novela muy larga.",
+      "texto": "Gaétan Soucy centra el título en una niña y en las cerillas, en una narrativa contemporánea de 180 páginas. Esa imagen concreta marca el tono antes que cualquier clasificación amplia.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, en la edición en castellano de Editorial Contraseña, con 180 páginas. Para La niña a la que le gustaban demasiado las cerillas, de Gaétan Soucy, ese formato ligero se lleva en el bolso o en una mochila y se lee fuera de casa sin cargar un volumen rígido. Quien prefiera pantalla no tiene aquí alternativa en Kindle, de modo que la lectura queda ligada al papel.",
+      "texto": "Editorial Contraseña publica La niña a la que le gustaban demasiado las cerillas, de Gaétan Soucy, en tapa blanda. El volumen tiene 180 páginas en castellano y fecha de 2025-03-26. No ofrece alternativa en Kindle ni en audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas",
         "titulo",
         "autores",
-        "idioma"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Andar, de Thomas Bernhard, reduce el título a una acción, mientras La niña a la que le gustaban demasiado las cerillas describe a su protagonista y su fijación. Vestido de novia, de Socorro Venegas, comparte el objeto cotidiano en el título, pero cambia cerillas por vestido.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412856750",
+        "isbn-9788412856767"
       ]
     }
   ],

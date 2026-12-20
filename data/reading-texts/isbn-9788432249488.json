@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Clara Usón firma Las fieras (Novela), una ficción actual de 384 páginas donde el poder y la política pesan en el conflicto. Quien prefiera romance juvenil o mundos de fantasía encontrará aquí un tono adulto y un escenario pegado a lo real.",
+      "texto": "Clara Usón firma Las fieras (Novela), narrativa contemporánea vinculada también a poder y política. Quien busca una novela de 384 páginas con ese cruce entre ficción y poder tiene aquí la propuesta de Booket.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "384 páginas en tapa blanda, en edición de bolsillo, se prestan a lectura diaria y transporte sin peso excesivo. Para conservarlo muchos años, la cubierta flexible pide más cuidado que una encuadernación rígida.",
+      "texto": "Booket presenta Las fieras (Novela) como libro de bolsillo, en tapa blanda según los formatos disponibles. La edición de Clara Usón tiene 384 páginas.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
+        "edicion",
         "formatos_disponibles",
-        "edicion"
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Días salvajes (Novela), de David Jiménez, comparte la marca (Novela) con Las fieras (Novela). Se diferencian en la autoría, David Jiménez frente a Clara Usón, y en el título, días salvajes frente a fieras.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408304487"
       ]
     }
   ],

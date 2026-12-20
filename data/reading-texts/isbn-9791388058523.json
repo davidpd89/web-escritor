@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dalmau Costa Villegas firma Pequeña historia universal del mundo, entre relatos y fantasía. Conviene a quien lee piezas breves con imaginación; quien prefiera historia académica del mundo encontrará ficción, no un manual.",
+      "texto": "Dalmau Costa Villegas titula su libro Pequeña historia universal del mundo, con 128 páginas de relatos. Quien busca una historia universal contada en formato breve y narrativo tiene ese contraste entre lo universal y lo pequeño.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "128 páginas en tapa blanda dan a Pequeña historia universal del mundo, de Dalmau Costa Villegas, un volumen corto de relatos y fantasía para leer por piezas. Se transporta sin esfuerzo y permite cerrar el libro entre textos sin perder continuidad. Para trayectos o esperas, ese tamaño breve resulta más práctico que una antología gruesa.",
+      "texto": "128 páginas en tapa blanda componen Pequeña historia universal del mundo, de Dalmau Costa Villegas, publicado por Aliar 2015 Ediciones el 29 de enero de 2026. La edición en castellano se limita a esa encuadernación, sin tapa dura, Kindle ni audiolibro entre los formatos disponibles para estos relatos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El diablo que murmura en mi oído: Relatos mordaces para lectores malvados también se anuncia como relatos, con un diablo en el título. Pequeña historia universal del mundo se orienta en cambio al mundo entero como materia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412923728"
       ]
     }
   ],

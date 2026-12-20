@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791388023569",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la moda y el diseño y quiere conocer la historia de Hermès Birkin en un volumen breve de 144 páginas. No encaja con quien busca una novela o un manual práctico, porque el libro de Chiara Pasqualetti Johnson se centra en un referente de estilo.",
+      "texto": "Hermès Birkin (REFERENTES DE ESTILO), de Chiara Pasqualetti Johnson, se ocupa de Hermès Birkin como referente singular dentro de Arte y diseño. Sus 144 páginas mantienen el foco en ese objeto, no en una panorámica de la moda.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 144 páginas se conservan bien en la estantería y se hojean con comodidad como volumen ilustrado de consulta. Es el único formato disponible, así que la decisión es llevar este ejemplar o elegir otro título de la misma colección.",
+      "texto": "144 páginas en tapa dura forman el volumen de Blume sobre Hermès Birkin, publicado el 2026-10-13. Los formatos disponibles recogen únicamente esa tapa dura de REFERENTES DE ESTILO.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "editorial",
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Moda. Conceptos, diseñadores y estilos amplía el asunto a conceptos, diseñadores y estilos en general. Hermès Birkin (REFERENTES DE ESTILO) concentra en cambio su atención en un único referente, el que da título al libro de Chiara Pasqualetti Johnson.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b672f4844b3bc76",
+  "fuente_hash": "c714ba4698e26b23",
   "origen": "meta-web"
 }

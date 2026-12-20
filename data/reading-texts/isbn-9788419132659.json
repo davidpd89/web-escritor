@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca nueva poesía española reunida en un volumen amplio, de 384 páginas, vinculado a Juan Marqués. No encaja con quien quiere un único poemario breve o una novela.",
+      "texto": "El tiempo está cambiando: Nueva poesía española (VANDALIA), de Juan Marqués, se incluye en relatos y poesía según la clasificación editorial. Nueva poesía española es el alcance declarado en el subtítulo, dentro de VANDALIA. Sus 384 páginas marcan un volumen amplio fechado el 2025-09-17.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite hojear y marcar un volumen de 384 páginas en papel. El Kindle facilita llevar esa misma extensión en el móvil y consultar poemas sueltos fuera de casa.",
+      "texto": "Fundación José Manuel Lara publica El tiempo está cambiando: Nueva poesía española (VANDALIA) en tapa blanda de 384 páginas y en Kindle. Juan Marqués firma esta edición fechada el 2025-09-17, con ISBN 9788419132659 para el impreso. Kindle queda como alternativa a las 384 páginas de VANDALIA.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De un adiós permanente (VANDALIA), de Jacobo Cortines, comparte VANDALIA y un título de despedida. Dime el regreso (VANDALIA), de Jordi Doce, también está en VANDALIA, con el regreso como centro.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419132802",
+        "isbn-9788419132932"
       ]
     }
   ],

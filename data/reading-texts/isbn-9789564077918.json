@@ -1,33 +1,46 @@
 {
   "id": "isbn-9789564077918",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de derecho que buscan un estudio breve sobre extinción del acto administrativo, con 90 páginas en castellano en tapa blanda (bunko). No encaja con quien busque narrativa o divulgación general, porque Mecanismos Anormales De Extincion Del Acto Administrativo de Cristian M. Sepulveda Videla es un texto jurídico.",
+      "texto": "Acto administrativo y su extinción anormal ocupan Mecanismos Anormales De Extincion Del Acto Administrativo, de Cristian M. Sepulveda Videla. Es derecho administrativo en 90 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formato_edicion",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo en Tapa blanda entre los formatos disponibles, edición de Ediciones Olejnik de 2026-10-27. Con 90 páginas en formato bunko, resulta ligero para consulta en despacho y fácil de transportar.",
+      "texto": "90 páginas en tapa blanda (Bunko) forman Mecanismos Anormales De Extincion Del Acto Administrativo, de Cristian M. Sepulveda Videla. Ediciones Olejnik lo fecha el 2026-10-27, ISBN 9789564077918. No consta en Kindle ni en audiolibro para este texto de derecho.",
       "evidencias": [
-        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "titulo",
+        "autores",
         "editorial",
         "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion"
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Integridad Patrimonial, Extincion De Dominio Y Compliance, de Emilio J. Urbina Mendoza, comparte la extinción como término jurídico. Allí se trata de dominio y compliance; aquí, del acto administrativo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789564078052"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "658fe94527d377d6",
+  "fuente_hash": "4ced3d7006267054",
   "origen": "meta-web"
 }

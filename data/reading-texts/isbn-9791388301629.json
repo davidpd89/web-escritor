@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Más allá de las palabras encaja con quienes disfrutan de la poesía en castellano y buscan lecturas de extensión contenida. Sus 72 páginas ofrecen una alternativa a los volúmenes extensos, aunque pertenece a un género distinto del que buscan los aficionados a la narrativa de aventuras.",
+      "texto": "L. Fernando Sáenz de Miera Pastor titula Más allá de las palabras un poemario de 72 páginas publicado por Talón de Aquiles. La poesía se anuncia desde ese desplazamiento respecto a las palabras. Su extensión lo mantiene como lectura breve y concentrada en el título.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 72 páginas, la edición en tapa blanda ocupa poco espacio y se presta a la lectura fuera de casa. Su extensión también facilita volver sobre los textos y realizar anotaciones en el ejemplar físico.",
+      "texto": "Talón de Aquiles edita Más allá de las palabras en tapa blanda de 72 páginas. Ese impreso de L. Fernando Sáenz de Miera Pastor es el único formato disponible. No figura Kindle ni tapa dura.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo referente al alma, de Carla Laredo, sitúa el alma en el título. Más allá de las palabras pone el foco en las palabras, y La luz del sol en el fondo del mar, de Víctor Riaza Pastor, en una imagen marina.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387999216",
+        "isbn-9791388122132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8ca2f3a9ab75358a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

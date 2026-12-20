@@ -1,29 +1,56 @@
 {
   "id": "isbn-9788428576109",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores cristianos que quieran revisar prejuicios, privilegios y la obsesión por ser los primeros. No encaja con quien busque una novela o un estudio bíblico puramente técnico.",
+      "texto": "Las apariencias engañan, de Quique Fernández Manzano, se centra en la interpretación cristiana de las desigualdades sociales a partir de la parábola de Mt 20,1-16. Su lectura está orientada a adultos interesados en relacionar la Biblia con cuestiones como los privilegios, el reconocimiento personal y la exclusión. El texto combina reflexión religiosa, testimonios y propuestas de compromiso cristiano.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las apariencias engañan: La parábola de “los últimos serán los primeros y los primeros serán los últimos” (Mashal), de Quique Fernández Manzano, viene en tapa blanda con 282 páginas. El papel encaja con su uso por capítulos, para anotar junto a Mt 20,1-16 y llevarlo a un grupo que comente prejuicios y privilegios. No hay otra edición entre los formatos disponibles para elegir pantalla o escucha.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El contraste entre quienes llegan primero y quienes llegan últimos sirve a Quique Fernández Manzano para examinar la justicia, la gratuidad y el amor de Dios. Las apariencias engañan relaciona la parábola de Mt 20,1-16 con los prejuicios sociales y la exclusión. Cada capítulo plantea cuestiones de escucha, esperanza y compromiso desde una perspectiva cristiana.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Editorial San Pablo publica Las apariencias engañan: La parábola de “los últimos serán los primeros y los primeros serán los últimos” (Mashal) en tapa blanda. La edición en castellano tiene 282 páginas, corresponde al ISBN 9788428576109 y está fechada el 16 de noviembre de 2026.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Dios que se entrega: El Reino de la gratuidad (Caminos XL), de Vicente Borragán Mata, y Las apariencias engañan comparten una visión cristiana que cuestiona la idea de merecer el favor divino mediante los propios logros. Vicente Borragán Mata centra su planteamiento en la gracia como don gratuito; Quique Fernández Manzano utiliza el relato evangélico de los jornaleros para examinar las jerarquías sociales, los privilegios y la acogida de quienes quedan marginados.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428576123"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f96e65254b37ac59",
-  "origen": "meta-web"
+  "fuente_hash": "6ea289807d9e783d",
+  "origen": "copilot-web"
 }

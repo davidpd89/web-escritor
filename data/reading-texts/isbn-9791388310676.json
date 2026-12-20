@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía infantil que buscan textos breves firmados por Bruno Francés Giménez y Noedibujao. Son 88 páginas editadas por Babidi-bú, por lo que quien espere novela extensa o ensayo no lo encontrará aquí.",
+      "texto": "Versos infantiles en clave sobrenatural pensados para quienes buscan poesía breve con humor fuera de lo común. Bruno Francés Giménez y Noedibujao firman Poesías k-nallitas. Revoltillos infantiles casi sobrenaturales: 0 (Suricatos Poems) dentro de una propuesta que combina poesía y lectura infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 88 páginas. Ese formato resulta manejable para manos pequeñas y para llevarlo al colegio, con menos peso que otras ediciones.",
+      "texto": "Ochenta y ocho páginas en rústica reúne Babidi-bú en la única edición disponible de Poesías k-nallitas. Revoltillos infantiles casi sobrenaturales: 0 (Suricatos Poems). La publicación fechada el 2026-09-21 con ISBN 9791388310676 se ofrece exclusivamente en tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Donde termina el camino / Where the Sidewalk Ends: Poems & Drawings, de Shel Silverstein, aquí el foco está en el giro sobrenatural de Bruno Francés Giménez y Noedibujao más que en el repertorio clásico en inglés. Con AMA a Ese Perro / Love That Dog, de Sharon Creech comparte el terreno poético accesible, aunque este volumen se articula como entrega inicial numerada en 0.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073951548",
+        "isbn-9798901230138"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1459dff565f5eb9b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

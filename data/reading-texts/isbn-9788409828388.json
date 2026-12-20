@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 2 de la Serie Otoño y como fantasía épica para público joven. Quien no haya leído la parte anterior o busque una historia autoconclusiva breve parte con desventaja ante sus 479 páginas.",
+      "texto": "A. J. Manga continúa la Serie Otoño con Ecos de Otoño Parte II: El sonido del Silencio (Serie Otoño, Vol. 2) Saga de fantasía épica en español. El título lo identifica como el n.º 2, dentro de una saga de fantasía épica juvenil.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "479 páginas de Ecos de Otoño Parte II: El sonido del Silencio (Serie Otoño, Vol. 2) Saga de fantasía épica en español pesan menos en Kindle y se leen en el móvil o en un lector electrónico. La tapa blanda de Hexenwort Editorial queda para quien prefiera papel, marcar páginas y seguir la serie en la estantería. Para viajar, el formato digital evita cargar un volumen grueso.",
+      "texto": "Hexenwort Editorial suma Kindle a la tapa blanda de 479 páginas de Ecos de Otoño Parte II: El sonido del Silencio (Serie Otoño, Vol. 2) Saga de fantasía épica en español. No consta audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La caída del sol: Crónicas Áureas Volumen 1, de Alan Lapastora Tomás, abre sus Crónicas Áureas en el Volumen 1, mientras Ecos de Otoño Parte II continúa la Serie Otoño. Acero y magia 1 - El aprendiz de Argéntea, de Carlos Rubio Palao, también numera su entrega con el 1 y pone el aprendizaje en el subtítulo, frente al sonido del Silencio que anuncia Ecos de Otoño Parte II.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387868864",
+        "isbn-9791387517175"
       ]
     }
   ],

@@ -1,44 +1,45 @@
 {
   "id": "isbn-9788410024298",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca arte y diseño en fotografía, con Judith Prat como una de las firmas y 96 páginas en La Fábrica Editorial. Encaja con quien quiere mirar imágenes y consultar el volumen por partes. No encaja con quien espera una novela al uso o un texto largo sin componente visual.",
+      "texto": "Judith Prat y Alana S. Portero firman Brujas. (FOTOGRAFIA), un libro de arte y diseño de 96 páginas. La indicación FOTOGRAFIA del título marca el peso de la imagen frente a una novela sobre brujas.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "autores",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, adecuada para proteger un libro de fotografía de 96 páginas y hojearlo sobre mesa. También se presta mejor a regalo y a conservación que una cubierta flexible. No hay formato digital para verlo en pantalla según los formatos disponibles.",
-      "evidencias": [
-        "formatos_disponibles",
-        "titulo",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "96 páginas en tapa dura componen Brujas. (FOTOGRAFIA), de Judith Prat y Alana S. Portero, en La Fábrica Editorial. La fecha registrada es 2025-03-26 y el idioma es castellano. No figura tapa blanda, Kindle ni audiolibro, así que la elección se reduce a ese volumen fotográfico impreso.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La mala costumbre (Biblioteca Breve) comparte una de las firmas de este libro, según los títulos afines. Aquí también firma Judith Prat y el título indica fotografía, con 96 páginas. La comparación separa un volumen visual de arte y diseño frente a otro título de la misma firma compartida.",
+      "texto": "Cosamala, de Alana S. Portero, también gira en torno a brujas, pero su descripción habla de una novela gótica y un crimen real de la guerra civil. Brujas. (FOTOGRAFIA) se separa por el formato fotográfico y por la coautoría de Judith Prat.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788432242120"
+        "isbn-9788432251436"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3166ff4e757616d",
+  "fuente_hash": "19cb749ea5192f68",
   "origen": "meta-web"
 }

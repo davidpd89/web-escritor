@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos que busquen ficción literaria dentro de la narrativa contemporánea. Todo arde (Best Seller | Ficción), de Nuria Barrios, cuenta con 304 páginas y una edición de bolsillo, por lo que se ajusta a quien prefiera una novela de extensión intermedia frente a una obra de consulta, un manual o un volumen especialmente largo.",
+      "texto": "Todo arde (Best Seller | Ficción), de Nuria Barrios, pertenece a la narrativa contemporánea para adultos. Su inclusión en Best Seller | Ficción identifica la línea editorial de esta publicación, centrada en narrativa literaria contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda reúne las 304 páginas de Todo arde (Best Seller | Ficción) en un volumen pensado para transportar y leer en papel. Kindle permite llevar la misma obra en formato digital sin cargar con el libro físico. La edición impresa corresponde a Penguin Bolsillo y está publicada en castellano.",
+      "texto": "Todo arde (Best Seller | Ficción) puede adquirirse en tapa blanda o Kindle. La edición impresa de Penguin Bolsillo tiene 304 páginas y se presenta como libro de bolsillo en castellano; Kindle es la alternativa digital de esta obra de Nuria Barrios.",
       "evidencias": [
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
+        "formatos_disponibles",
+        "edicion",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ay, William (Best Seller | Ficción), de Elizabeth Strout, comparte con Todo arde (Best Seller | Ficción) su pertenencia a la línea Best Seller | Ficción y su presentación como narrativa literaria. La diferencia identificable está en el enfoque anunciado por los títulos: Elizabeth Strout introduce una referencia personal a William, mientras que Nuria Barrios utiliza la imagen de algo que arde.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466364133"
       ]
     }
   ],

@@ -4,33 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en las historietas humorísticas y en personajes que reflejan emociones reconocibles. La presencia de robots responde a una propuesta de identificación personal más que a una exploración técnica de la robótica.",
+      "texto": "Salmarina pone a RAM y ROM, dos robotitos sin edad, a reaccionar con emociones humanas en clave de humor. Las situaciones buscan que quien lee se reconozca en esos gestos pese a tratarse de robots.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La propuesta combina narración gráfica y humor mediante personajes robóticos que experimentan sentimientos humanos. Las situaciones representadas buscan establecer una conexión entre las experiencias de estos personajes y las del lector.",
+      "texto": "El humor se construye en viñetas alrededor de RAM y ROM y de lo que sienten como si fueran personas. El título lo identifica como el 10 de Viñetas, dentro de la serie de Salmarina.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 220 páginas de narración gráfica. El soporte impreso permite recorrer las viñetas en su disposición original y alternar sesiones de lectura con consultas posteriores de las páginas.",
+      "texto": "Bod - Books On Demand edita en castellano una tapa blanda de 220 páginas, fechada el 2026-11-11. Las viñetas de humor de RAM y ROM firmadas por Salmarina no tienen otro formato disponible.",
       "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias",
-        "titulo"
+        "fecha_publicacion",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los tranquilos días de yano, vol. 10 comparte el número 10 en el título. Viñetas 10: Robots RAM & ROM se distingue por sus dos robotitos con emociones humanas y humor de reconocimiento.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388495144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ac6cd57ff91d12c6",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

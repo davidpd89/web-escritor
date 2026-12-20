@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en los clásicos literarios de temática amorosa y en la narrativa romántica vinculada a la fantasía. Encaja menos con quienes buscan exclusivamente historias de amor contemporáneas o lecturas alejadas del componente fantástico.",
+      "texto": "El amor entre Tristán e Isolda es el eje de Tristán e Isolda (Clásicos románticos), de Joseph Bédier, una obra vinculada a la tradición del romance clásico. Su planteamiento reúne una relación sentimental y elementos fantásticos, dentro de una narración que RBA Libros publica en la colección Clásicos románticos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una edición física de 200 páginas adecuada para conservar en la biblioteca personal o regalar. La versión Kindle permite leer la obra en dispositivos compatibles, ajustar el tamaño de letra y llevarla sin ocupar espacio físico.",
+      "texto": "Tristán e Isolda (Clásicos románticos) ofrece tapa dura y Kindle. La edición de RBA Libros en tapa dura tiene 200 páginas y corresponde al ISBN 9791370311391; Kindle permite acceder a la obra de Joseph Bédier en formato digital.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adversaria del villano comparte con Tristán e Isolda (Clásicos románticos) su vinculación a la ficción romántica con elementos fantásticos. La obra de Hannah Nicole Maehrer identifica a un villano y una figura adversaria como referencias del conflicto, mientras que la de Joseph Bédier se centra en Tristán e Isolda y pertenece a la tradición de los clásicos románticos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388108327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2d738d88904b9343",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

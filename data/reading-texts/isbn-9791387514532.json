@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La chica que se perdió Almodóvar de Beatriz Chinchón encaja con quien lee narrativa contemporánea en castellano y sigue referencias culturales actuales. Con 218 páginas, propone una lectura de ficción sin aparato histórico ni fantástico; puede no encajar con quien busca ensayo, memorias o cómic.",
+      "texto": "Almodóvar aparece en el título de la novela de Beatriz Chinchón, La chica que se perdió Almodóvar. Acen la sitúa en narrativa contemporánea. El texto ocupa 218 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 218 páginas sirven para lectura continuada y préstamo; en Kindle se lleva completo en el móvil y permite ajustar letra y búsquedas. Los dos están entre los formatos disponibles de esta edición de Acen, por lo que la elección depende del soporte preferido.",
+      "texto": "218 páginas tiene el impreso en tapa blanda de Acen. También hay Kindle para La chica que se perdió Almodóvar, de Beatriz Chinchón. El ISBN registrado es 9791387514532, fechado el 2026-11-23.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "titulo",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El león de marzo núm. 03: 3, de Chica Umino, forma parte de una numeración que La chica que se perdió Almodóvar no presenta. El león de marzo núm. 18, también de Chica Umino, mantiene esa serie numerada frente al título único de Beatriz Chinchón.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387885359",
+        "isbn-9791387885731"
       ]
     }
   ],

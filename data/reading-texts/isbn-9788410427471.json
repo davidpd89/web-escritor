@@ -1,42 +1,45 @@
 {
   "id": "isbn-9788410427471",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la filosofía, el ensayo y la espiritualidad desde la mirada de Thich Nhat Hanh. No encaja con quien busque una biografía extensa o un manual práctico, porque Monje, el (Nueva biblioteca THICH NHAT HANH) tiene 144 páginas y un enfoque reflexivo.",
+      "texto": "Thich Nhat Hanh firma Monje, el (Nueva biblioteca THICH NHAT HANH) dentro de su biblioteca de espiritualidad. Con 144 páginas, se lee como una obra breve centrada en la figura del monje que nombra el título.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción disponible es la tapa blanda, ligera para un libro de 144 páginas que se presta a la lectura pausada y a la relectura. Su tamaño lo hace fácil de llevar y de tener junto a otros títulos de la misma biblioteca.",
+      "texto": "144 páginas en tapa blanda forman la edición en castellano de Neko Books fechada el 2026-05-06. El ISBN 9788410427471 corresponde a ese único formato, sin Kindle ni audiolibro. La referencia Nueva biblioteca THICH NHAT HANH queda así ligada al ejemplar impreso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y colección con Milagro de mindfulness, el (Nueva biblioteca THICH NHAT HANH), de Thich Nhat Hanh, aunque este último se centra en el mindfulness y Monje, el aborda la vida monástica. También se relaciona con Reencarnación (Sabiduría perenne), de Thich Nhat Hanh, por su tema espiritual, pero pertenece a otra colección y plantea otra cuestión.",
+      "texto": "Milagro de mindfulness, el (Nueva biblioteca THICH NHAT HANH) pertenece a la misma biblioteca de Thich Nhat Hanh. La diferencia está en el foco: mindfulness frente al monje que da título a esta obra.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411214766",
         "isbn-9788410427457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "68059b41b40d8284",
+  "fuente_hash": "aa3261272149bc4e",
   "origen": "meta-web"
 }

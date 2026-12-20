@@ -4,25 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A la noche se dirige a lectores de poesía que buscan una obra de extensión reducida. Sus 76 páginas permiten dedicarle sesiones breves de lectura, aunque su género se aleja de las preferencias de quienes buscan una trama novelesca.",
+      "texto": "A la noche es una obra poética de Ugo Foscolo cuyo título sitúa la noche como referencia central. Se presenta en castellano dentro del catálogo de Editorial Comares y responde al interés por la poesía de este autor.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 76 páginas, la edición en tapa blanda resulta manejable para llevar fuera de casa. Su extensión permite alternar la lectura de poesía con otras obras sin necesidad de transportar un volumen grueso.",
+      "texto": "A la noche, de Ugo Foscolo, se ofrece en tapa blanda, en un volumen de 76 páginas publicado por Editorial Comares. La edición está en castellano y pertenece al catálogo de poesía de la editorial. Su publicación está fechada el 2026-12-01 y se identifica mediante el ISBN 9791370332082.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "categorias",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al silencio de la noche: Y otros poemas comparte con A la noche la presencia de la noche como motivo poético. Emiliano Martín anuncia en su título varios poemas y destaca el silencio nocturno, mientras Ugo Foscolo presenta una obra titulada directamente A la noche, sin otros temas añadidos en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781300719113"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3f663cde30042920",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

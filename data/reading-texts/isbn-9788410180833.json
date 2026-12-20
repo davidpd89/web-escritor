@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de biografías y memorias que prefieren un libro contenido, de 210 páginas. Quien busque una novela o un relato de ficción no encontrará eso en Memorias de un nieto confuso, de Máximo Pradera Sánchez.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Memorias de un nieto confuso, de Máximo Pradera Sánchez, está en tapa blanda y en Kindle, sin audiolibro entre los formatos disponibles. La tapa blanda de Navona Editorial, con 210 páginas, se lleva sin mucho peso y se puede prestar o regalar como ejemplar físico. En Kindle ocupa sitio en el móvil, permite ampliar la letra y seguir leyendo sin cargar el libro, aunque se pierde el objeto para subrayar a mano o dejarlo en la estantería.",
+      "texto": "Memorias de un nieto confuso, de Máximo Pradera Sánchez, se anuncia desde el título como memorias contadas por un nieto. Navona Editorial lo publica en 210 páginas y la clasificación lo sitúa en biografías y memorias, aunque también se incluye en ensayo.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Memorias de un nieto confuso, de Máximo Pradera Sánchez, sale en Navona Editorial en tapa blanda y en Kindle. La edición impresa en castellano tiene 210 páginas, así que la comparación es entre ese volumen de memorias en papel y la misma obra en Kindle, sin audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sueño con tsunamis: Crónicas desde el abismo, de Joaquín Sánchez Mariño, comparte la escritura en primera persona de las crónicas. Memorias de un nieto confuso se centra en el vínculo de nieto; el otro título, en tsunamis.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399176414"
       ]
     }
   ],

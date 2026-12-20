@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Transicion (es): Fotografías 1972-1980: 1, de Manel Armengol, reúne fotografías de 1972-1980 en 241 páginas de Sílex Ediciones. Interesa a quien quiera mirar imágenes de esos años y hojearlas con calma. Quien busque solo texto o ficción encontrará un libro centrado en imágenes.",
+      "texto": "Transicion (es): Fotografías 1972-1980: 1, de Manel Armengol, reúne fotografías delimitadas por los años 1972 y 1980. Sílex Ediciones lo clasifica en Historia y Arte y diseño, y la editorial lo incluye en arte y diseño, con 241 páginas. El número 1 del título y la fecha 2026-02-11 lo presentan como volumen fotográfico numerado sobre ese periodo.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "241 páginas en tapa blanda de Sílex Ediciones permiten hojear las fotografías de 1972-1980 en papel con un volumen manejable. Sirve para consultarlo sobre una mesa y volver a una imagen concreta. Es el formato disponible.",
+      "texto": "241 páginas en tapa blanda de Sílex Ediciones, ISBN 9791387694326, reúnen las Fotografías 1972-1980 de Manel Armengol. La edición en castellano del 2026-02-11 no suma Kindle ni audiolibro.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
+        "isbn13",
+        "titulo",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cine en Canarias: Actividad fílmica y transformaciones sociales en el último cuarto del siglo XX, de Domingo Sola Antequera, estudia transformaciones sociales desde el cine en Canarias. Transicion (es): Fotografías 1972-1980: 1 trabaja con fotografías de 1972-1980, no con actividad fílmica.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388205118"
       ]
     }
   ],

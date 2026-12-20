@@ -4,27 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Narrativa contemporánea que buscan una novela de 304 páginas en castellano firmada por Anna Mallamo. No encaja si busca poesía, ensayo o relato breve, porque De las sombras me encargo yo: 3007 (Territorios) es narrativa larga de Ned Ediciones.",
+      "texto": "De las sombras me encargo yo: 3007 (Territorios), de Anna Mallamo, pertenece a la narrativa contemporánea en castellano. La obra aparece vinculada a Territorios y cuenta con 304 páginas, por lo que su identificación editorial permite situarla dentro de esa línea narrativa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 304 páginas pesan poco y se abren con facilidad para lectura seguida. En Kindle, De las sombras me encargo yo: 3007 (Territorios) se lleva completo en el móvil y permite buscar texto y ajustar letra.",
+      "texto": "De las sombras me encargo yo: 3007 (Territorios) puede elegirse en tapa blanda o Kindle. La edición impresa de Ned Ediciones tiene 304 páginas y corresponde al ISBN 9791387967314; Kindle ofrece la alternativa de lectura digital de esta obra de Anna Mallamo.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "isbn13",
+        "autores"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "34ab7fbde32b99f0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

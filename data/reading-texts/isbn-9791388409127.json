@@ -1,28 +1,40 @@
 {
   "id": "isbn-9791388409127",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Derecho penal económico aplicado a la corrupción deportiva articula la obra de Jesús Di Filippe, orientada a especialistas y lectores adultos con interés en análisis comparado entre España y Latinoamérica. No encaja con quienes buscan divulgación ligera, narrativa o consulta casual.",
+      "texto": "Jesús Di Filippe analiza La corrupción deportiva en el marco del Derecho penal económico: Análisis comparado España-Latinoamérica: 40. España-Latinoamérica marca el alcance comparado y el deporte delimita el sector.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Únicamente en tapa blanda se ofrece esta edición de 356 páginas de J.m. Bosch Editor. Su extensión la hace idónea para estudio jurídico y consulta en escritorio, aunque no dispone de edición electrónica ni sonora.",
+      "texto": "J.m. Bosch Editor lo edita en tapa blanda con 356 páginas. El número 40 del título acompaña a esa única presentación disponible.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Actuación conjunta en la agresión sexual: Análisis dogmático y comparado del artículo 180.1.1ª del Código Penal, de Víctor Rodríguez Alonso, también es análisis comparado, pero sobre agresión sexual y un artículo concreto. La prueba en el proceso penal. Análisis jurídico-procesal: 60 (Ética, Justicia y Proceso), de Montserrat López Melero, se diferencia por ocuparse de la prueba procesal.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370475949",
+        "isbn-9791370474454"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a694a98d2de48d4d",
-  "origen": "gemini-web"
+  "fuente_hash": "b1afdc001718214d",
+  "origen": "meta-web"
 }

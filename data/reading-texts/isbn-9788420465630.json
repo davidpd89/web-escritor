@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cien cuyes (Premio Alfaguara de novela 2023) (Hispánica), de Gustavo Rodríguez, encaja con quien busca narrativa contemporánea con presencia de la familia y de la historia. No encaja con quien espere un relato breve y ligero, porque desarrolla su historia en 264 páginas.",
+      "texto": "Premio Alfaguara de novela 2023 acompaña a Cien cuyes en el propio título, dentro de Hispánica. Gustavo Rodríguez es el autor citado por Alfaguara para esta novela de 264 páginas. Quien busque al ganador identificado por ese año y esa colección lo distingue así de otros Hispánica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer sus 264 páginas en casa o fuera de ella. Esa edición única simplifica la decisión: no hay que elegir entre tapa dura, Kindle o audiolibro.",
+      "texto": "264 páginas en tapa blanda forman Cien cuyes en Alfaguara, publicado el 2023-03-23. Hispánica identifica la colección en el título de Gustavo Rodríguez. Ni Kindle ni audiolibro figuran entre los formatos citados.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los alemanes (Premio Alfaguara de novela 2024) (Best Seller | Ficción), de Sergio del Molino, comparte el Premio Alfaguara citado en el título. Cien cuyes corresponde a 2023 y Los alemanes a 2024, con autores distintos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466378451"
       ]
     }
   ],

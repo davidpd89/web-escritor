@@ -1,41 +1,43 @@
 {
   "id": "isbn-9788410359970",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca información astrológica sobre Leo en una guía breve de Astrid Carvel. Sus 128 páginas se centran en ese signo, así que no sustituye a un libro general del zodiaco.",
+      "texto": "Leo da título a Guía astrológica de Leo: Todos los secretos de tu signo del zodiaco (FUERA DE ESCENA), de Astrid Carvel. Su lectura se limita a ese signo dentro de FUERA DE ESCENA.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Newton Compton Editores reúne 128 páginas sobre Leo en un volumen ligero para consultar, marcar y regalar a una persona de Leo. En Kindle la guía se lleva en el móvil y se abre en cualquier rato libre sin cargar el ejemplar. Papel para entregar o dejar en casa; pantalla para llevarla encima.",
+      "texto": "Leo, en la guía de Astrid Carvel para FUERA DE ESCENA, se vende en tapa blanda de Newton Compton Editores y en Kindle. La versión impresa, en castellano y fechada el 2025-11-10, tiene 128 páginas e ISBN 9788410359970. Quien quiera audiolibro no lo encontrará entre los formatos registrados.",
       "evidencias": [
         "titulo",
+        "autores",
+        "formatos_disponibles",
         "editorial",
+        "idioma",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Guía astrológica de Escorpio: Todos los secretos de tu signo del zodiaco (FUERA DE ESCENA), también firmada por Astrid Carvel. La semejanza está en el enfoque por signo; la diferencia, en Leo frente a Escorpio.",
+      "texto": "Guía astrológica de Libra: Todos los secretos de tu signo del zodiaco (FUERA DE ESCENA), de Astrid Carvel, repite el esquema de un signo por volumen. Aquí el signo es Leo; en el título afín, Libra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410359703"
+        "isbn-9788410359727"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a10e9d21af432f9a",
+  "fuente_hash": "c2633ddf703de837",
   "origen": "meta-web"
 }

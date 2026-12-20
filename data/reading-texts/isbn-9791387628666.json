@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que prefieren un cuaderno muy breve, de 20 páginas, para leer de una sentada o releer por partes. Quien busque narrativa, una historia seguida o un volumen extenso no encontrará eso en En distancias a aquel globo (Premis Universitat de València d'Escriptura de Creació).",
+      "texto": "David Patón Pérez reúne en En distancias a aquel globo un poemario vinculado en el título a los Premis Universitat de València d'Escriptura de Creació. Poesía es su clasificación y solo tiene 20 páginas, una extensión de plaquette.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "autores",
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, acorde con un libro de solo 20 páginas que se lleva sin esfuerzo. Es un formato práctico para consultarlo, subrayarlo o regalarlo como pieza breve de poesía.",
+      "texto": "Grapado es la presentación que describe la edición de Edicions 96 S.l. para En distancias a aquel globo, con 20 páginas en castellano. El formato disponible figura como tapa blanda, con fecha del 11 de diciembre de 2026 y sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En tus pies llevas la sal, de Nino Pérez Calero, comparte estantería poética con En distancias a aquel globo. Su imagen es la sal en los pies; la de David Patón Pérez, las distancias a un globo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399305340"
       ]
     }
   ],

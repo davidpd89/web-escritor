@@ -1,51 +1,57 @@
 {
   "id": "isbn-9791387752767",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a aficionados a los pasatiempos de deducción que buscan ejercicios de nivel 4 dentro de una escala de 10 niveles. Responde a un interés por el razonamiento lógico, distinto del de quienes buscan practicar operaciones matemáticas.",
+      "texto": "Cien pasatiempos de dificultad intermedia reúne Sudokus Originales Nikoli Nivel 4 (Sudokus Nikoli), un cuarto escalón dentro de una colección de diez niveles. Encaja con quien prefiere la deducción y la observación frente al cálculo rápido y busca una práctica sostenida de NIKOLI.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El volumen de Editorial Alma contiene 160 páginas con 100 sudokus, una guía de resolución y cincuenta curiosidades sobre Japón. La cubierta incorpora una ilustración de Kazuhisa Uragami y el contenido incluye una introducción histórica al pasatiempo.",
+      "texto": "Una cubierta ilustrada por Kazuhisa Uragami distingue este volumen de Editorial Alma, que suma a los 100 sudokus una breve historia del pasatiempo. También incorpora una guía estratégica de resolución y cincuenta curiosidades sobre Japón.",
       "evidencias": [
         "editorial",
-        "numero_paginas",
+        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite completar directamente sobre el papel las cuadrículas distribuidas a lo largo de sus 160 páginas. El formato físico facilita el uso del lápiz y la corrección de anotaciones durante la resolución.",
+      "texto": "Editorial Alma edita Sudokus Originales Nikoli Nivel 4 (Sudokus Nikoli) en tapa blanda y castellano, con 160 páginas. Solo figura este formato en el catálogo, con fecha de publicación 2026-11-04.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sudokus Originales Nikoli Nivel 1 (Sudokus Nikoli) y Sudokus Originales Nikoli Nivel 8 (Sudokus Nikoli) pertenecen a la misma colección de NIKOLI. El primero plantea una dificultad inferior a la de este volumen de nivel 4, mientras que el segundo corresponde a un grado más avanzado.",
+      "texto": "Frente a Sudokus Originales Nikoli Nivel 1 (Sudokus Nikoli) y Sudokus Originales Nikoli Nivel 8 (Sudokus Nikoli), de NIKOLI, mantiene el mismo planteamiento de lógica manual pero se sitúa en un peldaño intermedio. A diferencia de Murdoku (edición especial SORTEO), de Manuel Garand, no mezcla las cuadrículas con tramas detectivescas ni asesinatos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387752750",
-        "isbn-9791387752774"
+        "isbn-9791387752774",
+        "isbn-9791388279386"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "80637c0055f627f3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "078a0e6531b82b52",
+  "origen": "gemini-web"
 }

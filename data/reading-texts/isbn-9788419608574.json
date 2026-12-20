@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien tenga curiosidad por la ciencia y prefiera un libro breve, de 140 páginas, para una primera aproximación. Quien busque un tratado extenso o un manual especializado encontrará aquí un texto divulgativo y corto.",
+      "texto": "Sin aletas no hay paraíso, firmado por Natalia Rodríguez Ruiz, orienta su lectura hacia quienes buscan ciencia accesible centrada en el mar. Su extensión de 140 páginas permite recorrer el planteamiento de la autora sin rodeos técnicos. Q-book Cultura Integral lo sitúa dentro de la divulgación científica publicada el 2026-10-20.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato manejable para sus 140 páginas y cómodo para leer en casa o fuera. Su extensión lo hace fácil de terminar en pocos días.",
+      "texto": "Únicamente figura Tapa blanda para este ejemplar de 140 páginas, editado en castellano por Q-book Cultura Integral, S.l. El catálogo no recoge variantes digitales ni encuadernaciones alternativas para Sin aletas no hay paraíso.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Dormir para vivir: La ciencia del descanso en la era del cansancio, de Alfredo Rodríguez-Muñoz, el título de Natalia Rodríguez Ruiz desplaza el foco desde el sueño humano hacia la materia de Sin aletas no hay paraíso. Con El poder de cooperar, de José Manuel Rodríguez Gimeno, comparte un enfoque de divulgación breve, aunque cambia el eje temático hacia la cooperación.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387534271",
+        "isbn-9788410386808"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1de4bd6d751b189e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Líneas fantasma (Los pequeños salvajes) se sitúa en lectura infantil y juvenil, con un título que sugiere presencias fantasma. Quien busque un álbum breve para primeros lectores encontrará 224 páginas de narrativa.",
+      "texto": "Líneas fantasma (Los pequeños salvajes), de Katya Balen, une lectura infantil y terror. Sus 224 páginas lo alejan del cuento breve y lo acercan a una novela para leer por capítulos.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "224 páginas de Líneas fantasma (Los pequeños salvajes) en tapa blanda forman una novela infantil y juvenil transportable para leer en casa, en el colegio o de viaje. Para lectoras y lectores que leen por capítulos, el papel permite marcar el punto y retomar la historia sin depender de una pantalla. Al no constar otro formato, regalarlo o prestarlo pasa por el ejemplar físico.",
+      "texto": "Líneas fantasma (Los pequeños salvajes), de Katya Balen, se publica en tapa blanda con Errata naturae. Las 224 páginas en castellano lo sitúan como novela infantil extensa dentro de Los pequeños salvajes. Kindle y audiolibro no aparecen para esta edición de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto del bosque de Wildoak (Los pequeños salvajes), de C. C. Harrington, comparte colección con Líneas fantasma (Los pequeños salvajes). Emilio y Margot 3 Un jaleo monstruoso, de Anne Didier y Olivier Muller, cambia el escenario a un jaleo monstruoso y lleva el número 3 en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387597481",
+        "isbn-9788419183262"
       ]
     }
   ],

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388328121",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren entender la polarización política en España sin quedarse en el enfrentamiento. No encaja con quien busque ficción o consignas partidistas, porque Aurken Sierra Iso y Jordi Rodríguez Virgili analizan causas y posibles salidas.",
+      "texto": "20 años de polarización política en España es el arco que examinan Aurken Sierra Iso y Jordi Rodríguez Virgili. Parlamento, titulares y sobremesas familiares aparecen como escenarios de ese desacuerdo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -12,18 +12,38 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, un formato ligero para subrayar ideas sobre partidos, medios y fracturas territoriales. Sus 176 páginas permiten leerlo en pocas sesiones y llevarlo a diario sin que ocupe mucho. Encaja así con quien quiera terminar pronto el análisis de Aurken Sierra Iso y Jordi Rodríguez Virgili y volver luego a pasajes concretos.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Partidos que buscan el choque, medios que lo recompensan y grietas económicas y territoriales explican la hostilidad descrita. El análisis separa la discrepancia propia de una democracia de la discordia que deteriora la convivencia en España.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "176 páginas en tapa blanda contienen el análisis de Aurken Sierra Iso y Jordi Rodríguez Virgili sobre 20 años de polarización en España. Ciudadela Libros lo edita en castellano como único formato listado. Kindle y audiolibro quedan fuera de las opciones.",
+      "evidencias": [
         "numero_paginas",
         "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Política en España: historia, instituciones, ciudadanos, partidos selecciona obra de José Ramón Montero sobre la democracia española. Nosotros o ellos: 20 años de polarización política en España acota el problema a la hostilidad entre bloques durante 20 años.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425921292"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21b3aec03b34ed19",
+  "fuente_hash": "1f598ec15ced7781",
   "origen": "meta-web"
 }

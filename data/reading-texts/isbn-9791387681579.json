@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dominio encaja con lectores que buscan combinar fantasía y aventuras en una lectura de cierta extensión. Sus 372 páginas requieren una dedicación mayor que una narración breve y responden a gustos distintos de quienes prefieren historias estrictamente realistas.",
+      "texto": "Dominio, de Olalla Suárez Ladero, entra en fantasía y aventuras según Malas Artes. Sus 372 páginas lo colocan entre las novelas extensas de ese terreno, con una sola palabra, dominio, como título que anticipa el conflicto de poder.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "sinopsis_editorial",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dominio cuenta con una edición de 372 páginas en tapa blanda publicada por Malas Artes. La cubierta flexible favorece el transporte de una obra de esta extensión y permite repartir la lectura entre sesiones en casa y durante los desplazamientos.",
+      "texto": "Malas Artes lo publica únicamente en tapa blanda, sin otra opción entre los formatos disponibles. El volumen reúne 372 páginas en castellano, con fecha de publicación editorial del 2026-11-01.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El señor del cormorán nombra a un señor y un cormorán, frente a la palabra única Dominio. Todo el diablo. Nada de adornos pone al diablo en el título, un foco distinto del dominio que anuncia Olalla Suárez Ladero.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419579713",
+        "isbn-9791387681586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1a65a2164dd08609",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "MENTIROSOS: Liars se sitúa en la narrativa contemporánea y lo firma Sarah Manguso. Quien busque género fantástico o una lectura juvenil encontrará una novela actual de 256 páginas.",
+      "texto": "Sarah Manguso aparece como autora de MENTIROSOS: Liars: 185, narrativa contemporánea en Ediciones Alpha Decay. El título bilingüe, MENTIROSOS y Liars, marca el tema de la mentira desde la cubierta.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "256 páginas de MENTIROSOS: Liars en tapa blanda dan una novela de narrativa contemporánea de peso medio, cómoda para leer en papel y prestar después. Para quien la lea en casa o en trayectos cortos, el ejemplar físico no exige lector electrónico ni aplicación. Quien acostumbre a llevar varias novelas en el móvil tendrá que hacer sitio a este volumen, porque no consta formato digital.",
+      "texto": "MENTIROSOS: Liars: 185, de Sarah Manguso, llega en tapa blanda con Ediciones Alpha Decay. Son 256 páginas en castellano, con el 185 incluido en el propio título. No hay Kindle ni audiolibro entre los formatos disponibles de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atentado (Narrativa (Circe)), de Amélie Nothomb, sugiere un conflicto distinto al de los mentirosos del título de Sarah Manguso. A veinte años, Luz: 582 (Nuevos Tiempos), de Elsa Osorio, introduce una distancia temporal de veinte años que MENTIROSOS: Liars: 185 no anuncia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388032738",
+        "isbn-9788477653288"
       ]
     }
   ],

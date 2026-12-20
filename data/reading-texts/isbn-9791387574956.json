@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes prefieran una novela extensa de Laurie Lico Albanese tienen aquí 432 páginas en Duomo Ediciones; queda lejos de quien busque lecturas rápidas o divulgación técnica. Su publicación en castellano data del 13 de abril de 2026.",
+      "texto": "Belleza dorada (NEFELIBATA), de Laurie Lico Albanese, se incluye en narrativa contemporánea y familia y crianza. Sus 432 páginas y la colección NEFELIBATA sitúan la novela en un terreno familiar, distinto a una trama de época anunciada en el título.",
       "evidencias": [
+        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Belleza dorada (NEFELIBATA) combina tapa blanda y Kindle, lo que permite elegir entre el ejemplar de 432 páginas de Duomo Ediciones o la lectura en pantalla. No dispone de tapa dura ni audiolibro, de modo que para regalar en mesa pesa más el papel y para viajar, el lector electrónico.",
+      "texto": "Duomo Ediciones reparte Belleza dorada (NEFELIBATA), de Laurie Lico Albanese, entre tapa blanda y Kindle. La impresa consta de 432 páginas en castellano, salió el 13 de abril de 2026 y lleva isbn13 9791387574956. Kindle es la otra opción recogida para esta novela de la colección NEFELIBATA.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La desconocida del retrato (NEFELIBATA) comparte la colección NEFELIBATA y pone un retrato en el título, frente a la belleza dorada de Laurie Lico Albanese. El secreto de Villa Carlotta (Ediciones B) sitúa su secreto en Villa Carlotta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410346789",
+        "isbn-9788466683722"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dea6a9edd89a9faf",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

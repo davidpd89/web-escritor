@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica y aventuras que quieren una lectura larga sobre Sertorio. Sus 848 páginas piden tiempo y constancia, así que no encaja con quien busque una novela breve o una introducción rápida al periodo.",
+      "texto": "Sertorio, el elegido de la diosa blanca (NARRATIVA HISTÓRICA), de Javier Negrete, se orienta a lectores de novela histórica y aventuras interesados en la figura de Sertorio. El título vincula al personaje con una diosa blanca, mientras que su clasificación sitúa la narración dentro de la ficción histórica.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 848 páginas aguantan mejor la lectura larga y la conservación en la estantería. En Kindle se lleva entero en el móvil y evita cargar un volumen tan extenso fuera de casa.",
+      "texto": "Sertorio, el elegido de la diosa blanca (NARRATIVA HISTÓRICA) ofrece tapa dura y Kindle. La edición física de Harpercollins tiene 848 páginas y está publicada en castellano en 2026. Kindle constituye la alternativa digital para leer esta misma obra, mientras que las 848 páginas corresponden al volumen de tapa dura.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Salamina: 1 (Novela histórica), de Javier Negrete, comparte con Sertorio, el elegido de la diosa blanca (NARRATIVA HISTÓRICA) su orientación hacia la ficción histórica. La diferencia está en el referente principal: Salamina identifica un lugar, mientras que Sertorio, el elegido de la diosa blanca (NARRATIVA HISTÓRICA) centra su título en un personaje y su relación con una diosa blanca. Además, el título de Salamina: 1 (Novela histórica) lo identifica como el n.º 1.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467032130"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7d7e3ed7c6ae8624",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

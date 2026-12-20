@@ -4,19 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que disfrutan del misterio y la ciencia ficción en una edición integral. Su extensión y su etiqueta Seinen lo orientan a lectores adultos acostumbrados a historias gráficas largas. No encaja con quien busque una novela sin imágenes o una lectura infantil.",
+      "texto": "Leviatán (edición integral) (Seinen), de Shiro Kuroi, reúne misterio y ciencia ficción en formato de cómic. Distrito Manga lo presenta como edición integral, no como un tomo suelto de serie abierta.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que sostiene bien las 540 páginas de esta edición integral. En casa se lee con comodidad y se conserva mejor en la estantería que un volumen blando. Su peso y tamaño lo hacen menos práctico para leer de pie o en trayectos cortos.",
+      "texto": "540 páginas en tapa dura componen Leviatán (edición integral) (Seinen). Distrito Manga ofrece esa encuadernación como formato disponible.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El incidente Darwin 8 (Seinen), de Shun Umezawa, comparte la marca Seinen con Leviatán (edición integral) (Seinen), pero su título lo numera como entrega 8. Yon Vol. 1, de Camille Broutin, sitúa su conflicto en un internado para señoritas, un escenario escolar distinto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410305953",
+        "isbn-9791388484063",
+        "isbn-9791388484070"
       ]
     }
   ],

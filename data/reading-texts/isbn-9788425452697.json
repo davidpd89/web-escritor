@@ -1,35 +1,44 @@
 {
   "id": "isbn-9788425452697",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carmen Burkhalter ofrece en El evangelio de una mujer: Una lectura de Marcos una lectura de Marcos en 176 páginas, editada por Herder Editorial. Se sitúa en religión y espiritualidad, no en ficción narrativa. Quien busque una novela, un manual práctico o un tema ajeno a Marcos encontrará aquí otro enfoque.",
+      "texto": "El evangelio de una mujer: Una lectura de Marcos, de Carmen Burkhalter, se clasifica en religión y espiritualidad. Herder Editorial lo publicó el 2026-04-06 con 176 páginas en castellano, centrado según el subtítulo en una lectura de Marcos.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
+        "autores",
         "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "176 páginas en tapa blanda de Herder Editorial, en castellano y con publicación editorial el 6 de abril de 2026, permiten subrayar y volver a pasajes de El evangelio de una mujer: Una lectura de Marcos con marcas en papel. En Kindle, el mismo libro de religión y espiritualidad se lleva en el móvil o en un lector para consultar fuera de casa sin cargar el ejemplar. La decisión práctica es trabajar sobre el papel o priorizar llevarlo encima en pantalla.",
+      "texto": "Herder Editorial ofrece El evangelio de una mujer: Una lectura de Marcos en tapa blanda y en Kindle. El impreso suma 176 páginas; Kindle es la vía digital para el texto de Carmen Burkhalter.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contar a Jesús (EL POZO DE SIQUEM): Lectura orante de 24 textos del evangelio: 503 (El Pozo de Siquén), de Dolores Aleixandre, también trabaja textos del evangelio, pero anuncia 24 textos y lectura orante. El evangelio de una mujer: Una lectura de Marcos se concentra en Marcos según su subtítulo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788429333107"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "39b25d87ab3a6425",
+  "fuente_hash": "dbf791d4dd96a21e",
   "origen": "meta-web"
 }

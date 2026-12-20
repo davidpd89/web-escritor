@@ -1,27 +1,45 @@
 {
   "id": "isbn-9788422024590",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en los fundamentos intelectuales de la fe cristiana y en el estudio especializado de la teología. Su orientación teórica se aleja de las lecturas devocionales centradas en la oración cotidiana.",
+      "texto": "Joseph Ratzinger reúne en Obras completas IX/1 textos sobre teoría del conocimiento teológico y principios de construcción de la teología, orientados a quien estudia la fe como ciencia. Con 736 páginas, exige una lectura doctrinal sostenida.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 736 páginas y permite trabajar directamente sobre el texto mediante anotaciones y subrayados. Por su extensión y contenido teórico, admite una lectura pausada y consultas durante el estudio.",
+      "texto": "Tapa blanda es la edición registrada para Obras completas IX/1, un volumen de 736 páginas publicado por BAC el 2026-11-06. No consta alternativa en tapa dura, Kindle o audiolibro dentro de los datos de la ficha.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El \"Yo\" de Jesús. Claves de la cristología teológica de Joseph Ratzinger, de Gabino Uribarri Bilbao comparte el marco teológico de Obras completas IX/1, pero acota el estudio a la cristología. El Pentateuco: Introducción a los cinco primeros libros de la Biblia (Estudios Bíblicos), de Joseph Blenkinsopp orienta la lectura hacia la exégesis introductoria.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788422024682",
+        "isbn-9788410632752"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c663eb11094dee3c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6338e5a7ab572f50",
+  "origen": "gemini-web"
 }

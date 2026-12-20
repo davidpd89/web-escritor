@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791399029369",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de política y actualidad interesados en el reto geopolítico del agua, de Javier del Valle. Quien busque narrativa o autoayuda no encaja con sus 280 páginas.",
+      "texto": "Javier del Valle plantea el agua como reto geopolítico de los próximos años, un enfoque de ensayo político. Quien busca ese cruce entre recurso y poder tiene aquí 280 páginas centradas en los conflictos del agua.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,15 +14,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee y se anota en papel; en Kindle se transportan las 280 páginas sin peso. No consta audiolibro para seguirlo escuchando.",
+      "texto": "Editorial Rosamerón ofrece tapa blanda y Kindle para sus 280 páginas. La elección queda entre el ejemplar impreso de esa extensión y la versión Kindle del mismo título de Javier del Valle.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De la guerra cognitiva (La Cuestión Democrática), de Eric Calcagno, también aborda un conflicto contemporáneo desde el ensayo, pero su objeto no es el agua. Ciudad de valores: Ciudad, ciudadanía y valores democráticos: 11 (Ciudad 2030), de Roberto San Salvador del Valle, desplaza el foco hacia la ciudad y la ciudadanía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410675407",
+        "isbn-9789878994550"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "99ce9f21fb72d5b1",
+  "fuente_hash": "2c6186aa975fe1dd",
   "origen": "meta-web"
 }

@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Terror y Ciencia ficción en una novela corta de 217 páginas, como Zen´no: 19 (Tar) de Karen Andrea Reyes. No encaja con quien quiere humor, cómic y novela gráfica o una guía práctica, porque su foco es el terror en formato novela.",
+      "texto": "Karen Andrea Reyes firma Zen´no: 19 (Tar), clasificado en terror y ciencia ficción. El número 19 y la mención Tar en el título lo sitúan dentro de una secuencia identificada así.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Zen´no: 19 (Tar) reúne sus 217 páginas en un volumen compacto que se lee de una sentada y se guarda fácil en la mesita. Entre los formatos disponibles, la tapa blanda facilita la lectura continuada sin depender de batería.",
+      "texto": "Orciny Press publica Zen´no: 19 (Tar) en tapa blanda, con 217 páginas en castellano y fecha editorial 2023-04-14. Karen Andrea Reyes firma esa edición blanda, única recogida en los formatos disponibles. El dato para decidir es esa extensión de 217 páginas en tapa blanda.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La casa de arenas movedizas: 2 (Midian), de Carlton Mellick III, también lleva numeración de serie, pero pertenece a Midian y no a Tar. Cuentos de Ciencia Ficción: 2, de Howard Phillips Lovecraft, se presenta como cuentos, mientras Zen´no: 19 (Tar) se identifica por su número dentro de Tar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412387964",
+        "isbn-9788412917857"
       ]
     }
   ],

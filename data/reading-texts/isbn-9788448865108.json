@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Abuelitas, el n.º 3 según el título, se presenta como historia para regalar a una abuela dentro de los cuentos de Bluey. Sus 24 páginas en tapa dura apuntan a lectura compartida breve, no a juego manipulativo. Quien busca actividades, sonidos o una trama larga tendrá poco recorrido aquí.",
+      "texto": "Abuelitas pone a la abuela en el centro de un cuento de Bluey identificado como el 3 dentro de Cuentos infantiles, con una historia anunciada como tierna y divertida en el subtítulo. Sus 24 páginas lo dejan como lectura infantil muy breve, distinta de un recopilatorio, y Beascoa lo publicó el 31 de agosto de 2023.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 24 páginas se prestan al regalo en tapa dura, con presencia física para entregar a una abuela. En Kindle queda como lectura breve en pantalla, sin objeto que envolver.",
+      "texto": "Beascoa ofrece Abuelitas en tapa dura y también en Kindle. La versión impresa de referencia tiene 24 páginas.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bluey. Un cuento - Con amor de Bluey (Cuentos infantiles) mantiene el cuento único de la misma colección, mientras Abuelitas se orienta a la abuela. Bluey. Un cuento - A dormir (Cuentos infantiles) cambia ese foco familiar por el momento de dormir que anuncia su título.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788448869991",
+        "isbn-9788448865115"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66450f6759959415",
+  "fuente_hash": "f632b978455b9a4d",
   "origen": "meta-web"
 }

@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que disfruta de la Navidad en formato de libro de adviento. Quien busque lectura juvenil o una historia sin vínculo navideño encontrará aquí 196 páginas centradas en una Navidad encantada.",
+      "texto": "Natacha Godeau propone Una Navidad encantada (Libro de adviento) para lectura infantil vinculada al adviento navideño. Sus 196 páginas y su inclusión entre los clásicos lo alejan del álbum breve de pocas páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 196 páginas se manejan con facilidad durante el adviento y se guardan con otros libros infantiles. Es el formato disponible para esta edición de Natacha Godeau.",
+      "texto": "Una Navidad encantada (Libro de adviento), de Natacha Godeau, sale con Ediciones SM en tapa blanda. La edición infantil en castellano suma 196 páginas, está fechada el 2026-10-15 y lleva el ISBN 9788410555518. No hay versión Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Navidad del bosque (Libro de adviento) comparte formato de adviento y Navidad con Una Navidad encantada (Libro de adviento). Claire Renaud sitúa la suya en el bosque, mientras Natacha Godeau califica la suya de encantada en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410555501"
       ]
     }
   ],

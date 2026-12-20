@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de misterios y aventuras breves, aquí con el joven Sherlock Tópez en una noche misteriosa. No encaja con quien busque una lectura extensa, porque tiene 31 páginas.",
+      "texto": "Una noche misteriosa pone en marcha el caso de El joven Sherlock Tópez y la noche misteriosa: 13 (Ala Delta - Serie Naranja). Lola Núñez y Rocío Antón lo dirigen a lectores infantiles de misterio.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, fácil de transportar para leer fuera de casa. Sus 31 páginas hacen que el ejemplar sea fino y ligero frente a libros infantiles más voluminosos.",
+      "texto": "Lola Núñez y Rocío Antón aparecen en un volumen de 31 páginas en tapa blanda y en castellano, publicado por Editorial Luis Vives. El joven Sherlock Tópez y la noche misteriosa: 13 (Ala Delta - Serie Naranja) consta solo en ese formato. El 13 y la Serie Naranja identifican su lugar dentro de Ala Delta.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Eva y Oso Holmes: El caso de la flor desaparecida (Los misterios de Eva y Oso Holmes) comparte el esquema de caso infantil con detective en el título. Kristyna Litten plantea una flor desaparecida, mientras Lola Núñez y Rocío Antón parten de una noche misteriosa.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788414065471"
       ]
     }
   ],

@@ -1,31 +1,53 @@
 {
   "id": "isbn-9788408175568",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para viajeros que preparan el sur del continente con detalle. Sur de África 3: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos de Anthony Ham y otros autores tiene 792 páginas; no es ficción ni libro de cocina.",
+      "texto": "Sur de África 3 reúne 792 páginas de Geoplaneta con rutas detalladas, mapas y consejos de expertos. Anthony Ham y James Bainbridge encabezan el equipo de una guía regional publicada en 2017. Es para preparar un recorrido por el sur de África, no por un único país.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Rutas detalladas, las mejores experiencias, mapas y consejos de expertos anuncia el subtítulo de Sur de África 3. El título lo identifica como el n.º 3 y delimita el sur de África.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Existe en Tapa blanda y Kindle, con 792 páginas en castellano, edición de Geoplaneta. La blanda sirve como atlas de consulta con rutas detalladas, las mejores experiencias, mapas y consejos de expertos para Sur de África. El Kindle aligera mucho el peso en viaje largo y facilita buscar un parque o ciudad.",
+      "texto": "792 páginas en tapa blanda de Geoplaneta componen Sur de África 3, publicado en 2017 con rutas detalladas, mapas y consejos de expertos. Kindle acompaña al impreso de Anthony Ham y James Bainbridge en castellano. No figura tapa dura ni audiolibro entre los formatos de esta guía regional.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Perú 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) comparte rutas y mapas, pero cambia Sur de África por Perú. El Transiberiano 1: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) sustituye la región por un recorrido ferroviario.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408307228",
+        "isbn-9788408184584"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f49dafa921c58f53",
+  "fuente_hash": "536a74b5b49ee1ed",
   "origen": "meta-web"
 }

@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía y quiere acercarse a Théophile Gautier en castellano. Con 386 páginas, ofrece una lectura amplia de poemas, menos adecuada para quien busque una narración en prosa.",
+      "texto": "Poesía de Théophile Gautier reúne Esmaltes y camafeos para quienes buscan versos en castellano dentro de esta tradición. El título no indica número de serie y su registro en el catálogo corresponde a Poesía.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 386 páginas. Ese formato permite leerlo por poemas y retomarlo con facilidad, aunque el volumen resulta más pesado que una antología breve.",
+      "texto": "Trescientas ochenta y seis páginas compone la edición de Esmaltes y camafeos en Tapa blanda. Hiperión figura como editorial de esta entrega publicada el 2026-11-05, sin otras opciones.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El vampiro, de John William Polidori, Théophile Gautier: El vampiro, de John William Polidori, Théophile Gautier coincide con Esmaltes y camafeos en la firma de Théophile Gautier, aunque cambia el registro hacia la narrativa. Bajo la condición de forajido, de Francisco Castaño comparte el terreno poético con una voz distinta a la del autor francés.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410908314",
+        "isbn-9788490022818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "15f6a7a91a6c6977",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

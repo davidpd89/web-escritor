@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En los celestes mástiles del tiempo (Los Tres Mundos), de José Manuel Caballero Bonald, encaja con lectores que leen poesía y buscan un libro de 256 páginas para leer despacio. Su lugar está en la poesía contemporánea en castellano. Quien busque una novela con trama seguida encontrará otra forma de lectura.",
+      "texto": "José Manuel Caballero Bonald firma En los celestes mástiles del tiempo (Los Tres Mundos), clasificado en poesía. El tiempo y los celestes mástiles dan imagen al título en 256 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 256 páginas resultan cómodas para llevar el libro y leerlo por partes. Es la única opción entre los formatos disponibles para esta edición de Seix Barral. Sirve tanto para la lectura en casa como fuera de ella.",
+      "texto": "Seix Barral ofrece En los celestes mástiles del tiempo (Los Tres Mundos) en tapa blanda y en Kindle. El impreso de José Manuel Caballero Bonald suma 256 páginas, con isbn13 9788432249891. La fecha editorial de la edición en castellano es el 13 de mayo de 2026.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Somos el tiempo que nos queda. Obra poética completa (Contemporánea), de José Manuel Caballero Bonald, comparte autor y la palabra tiempo en el título. En los celestes mástiles del tiempo (Los Tres Mundos) se presenta en Los Tres Mundos, frente a la obra poética completa de aquel.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432251214"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "edc8dd65d4f5b9b0",
+  "fuente_hash": "6c4809e9a014cf96",
   "origen": "meta-web"
 }

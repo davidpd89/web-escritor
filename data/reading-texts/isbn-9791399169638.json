@@ -1,29 +1,47 @@
 {
   "id": "isbn-9791399169638",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien fotografía con flash y busca una guía práctica como Sin miedo al flash. La guía definitiva: Edición renovada y actualizada (FotoRuta) de Jose Antonio Fernández Salas. Con 280 páginas y enfoque de arte y diseño, no encaja con quien quiere solo teoría general sin aplicación al flash.",
+      "texto": "Jose Antonio Fernández Salas firma una guía técnica de 280 páginas enfocada en el uso del flash dentro de la colección FotoRuta. Resulta útil para quien busca formación práctica en fotografía con una referencia renovada y actualizada editada por Jdej Editores. Su planteamiento responde a quienes ya trabajan con encuadres y buscan resolver el control de luz en este volumen.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 280 páginas de Jdej Editores. Ese formato deja abrir el libro junto a la cámara y anotar ajustes; al tener 280 páginas, es manejable para consulta en localizaciones.",
+      "texto": "Jdej Editores publica esta edición en castellano bajo el ISBN 9791399169638 con 280 páginas en tapa blanda. Es la única opción de lectura registrada en el catálogo para Sin miedo al flash. La guía definitiva: Edición renovada y actualizada (FotoRuta). Su fecha de publicación editorial corresponde al 2026-10-07.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma",
+        "isbn13",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Historia arquitectónica del Santuario y Real Sitio de Covadonga, de Antonio González-Capitel Martínez, este título centra su enfoque en la técnica del flash más que en el patrimonio monumental. Con Arquitectura: \"Cuadernos de apuntes\": 5 (Monografías), de José Seguí Pérez, comparte el interés visual de la edición, aunque aquí el eje es la práctica fotográfica de Jose Antonio Fernández Salas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388247361",
+        "isbn-9791399227925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "65e9bb706364e992",
-  "origen": "meta-web"
+  "fuente_hash": "dca24a1a8dccbdec",
+  "origen": "gemini-web"
 }

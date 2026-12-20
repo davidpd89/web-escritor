@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788410857797",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o ejerce en derecho mercantil y necesita los principios de la materia en un manual de Aranzadi. Quien busque una novela, un relato divulgativo o una primera aproximación ligera al derecho no encontrará aquí ese enfoque.",
+      "texto": "Sanchez Calero Fernando expone Principios de Derecho Mercantil (Tomo I) (Manuales) como primera parte del estudio mercantil. Sus 512 páginas en Aranzadi y la mención Tomo I lo sitúan antes de una continuación, dentro de Manuales y en derecho.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 512 páginas resultan manejables para llevarlo a clase, al despacho o a la biblioteca y consultarlo con frecuencia. Al ser el único formato disponible, la elección se centra en ese ejemplar en papel.",
+      "texto": "512 páginas tiene Principios de Derecho Mercantil (Tomo I) (Manuales), de Sanchez Calero Fernando, en tapa blanda de Aranzadi. Los formatos disponibles se reducen a ese Tomo I impreso, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho mercantil y administraciones públicas (GRADO) cruza Derecho mercantil con administraciones públicas. Principios de Derecho Mercantil (Tomo I) (Manuales) se ordena como principios generales en un primer tomo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788436282795"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e9f82df06f8ad4b",
+  "fuente_hash": "a9c8c4985b0bb0fb",
   "origen": "meta-web"
 }

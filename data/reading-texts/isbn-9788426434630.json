@@ -4,25 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de misterio que buscan una obra de narrativa contemporánea. Sus 400 páginas plantean una lectura de extensión superior a la de un relato breve y encajan menos con quienes buscan resolver acertijos independientes o realizar actividades detectivescas infantiles.",
+      "texto": "No es ella (Narrativa) desarrolla un misterio familiar alrededor de un doble asesinato y la desaparición de una menor. Mary Kubica sitúa a Courtney Gray ante la muerte de su hermano y su cuñada, mientras las sospechas sobre Reese y los secretos del pueblo complican la investigación.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La aparición de dos cadáveres en una cabaña junto al lago desencadena la investigación de No es ella (Narrativa). Courtney Gray encuentra a su sobrino Wyatt dormido y comprueba que Reese ha desaparecido. Mary Kubica construye la incertidumbre alrededor del posible papel de la joven en los asesinatos y de las contradicciones que surgen entre los familiares y los habitantes del pueblo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lumen publica la obra en tapa blanda, con una extensión de 400 páginas. La cubierta flexible permite transportar el ejemplar sin añadir el volumen de una encuadernación rígida y utilizarlo tanto en casa como durante los desplazamientos.",
+      "texto": "Lumen publica No es ella (Narrativa) en tapa blanda, con 400 páginas en castellano. Esta edición de Mary Kubica, fechada el 2027-02-18, contiene una investigación sobre asesinatos familiares y una desaparición ocurridos durante unas vacaciones junto a un lago.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asesinos en la niebla comparte con No es ella (Narrativa) una investigación marcada por las dudas sobre una muerte cercana a la protagonista. En la obra de José Luis Córdoba, Rosa cuestiona que el fallecimiento de su pareja fuera accidental; Mary Kubica parte de dos asesinatos confirmados y añade la desaparición de Reese, cuya posible implicación altera las sospechas familiares.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410983427"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee9945de728ef5eb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6f24787ca0be8e14",
+  "origen": "copilot-web"
 }

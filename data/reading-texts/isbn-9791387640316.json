@@ -4,35 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la fantasía sobrenatural vinculada al duelo, los recuerdos familiares y las oportunidades de reconciliación. Su conflicto se desarrolla alrededor de los vínculos emocionales y los asuntos pendientes de los difuntos, en lugar de las batallas o las amenazas de alcance épico.",
+      "texto": "Con una trama de fantasía centrada en la memoria familiar, la novela de Lee Onhwa apunta a lectores adultos atraídos por enigmas alrededor de una pastelería heredada. Sus dos horas de apertura nocturna y el trato con espíritus plantean un misterio doméstico antes que una pesquisa policial.",
       "evidencias": [
+        "titulo",
+        "autores",
         "edad_recomendada",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina fantasía sobrenatural y misterio familiar dentro de un entorno cotidiano dedicado a la elaboración de dulces tradicionales. Los sabores funcionan como vínculos entre los espíritus y sus recuerdos, mientras la protagonista reconstruye su relación con la abuela fallecida a través del negocio heredado.",
+      "texto": "La misteriosa pastelería de medianoche mezcla elementos fantásticos y de intriga en torno a Hwawoldang, donde Yeon-hwa elabora dulces tradicionales para ánimas que intentan cerrar sus cuentas antes del ciclo siguiente. Un gato negro acompaña la indagación sobre el legado de su abuela.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda con solapas de Salamandra reúne 240 páginas en un volumen físico que permite marcar los encuentros con los distintos espíritus y las revelaciones familiares. Kindle facilita alternar la lectura entre dispositivos electrónicos. El audiolibro permite seguir esas historias durante actividades cotidianas sin utilizar una pantalla.",
+      "texto": "Salamandra publica este título en tapa blanda con solapas y 240 páginas, además de contar con ediciones en Kindle y audiolibro. Quienes prefieran seguir la trama en movimiento disponen de audio y lectura digital, mientras el volumen impreso reúne la extensión breve de la obra.",
       "evidencias": [
-        "edicion",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La alquimia de los secretos, de Stephanie Garber, que parte de una clase de folclore y leyendas urbanas, aquí el eje recae en recetas vinculadas a vidas pasadas dentro de un local concreto. Con El libro de las horas perdidas: Libro del año (Éxitos literarios), de Hayley Gelfuso, comparte el peso de la memoria, aunque el giro sobrenatural de Lee Onhwa se concentra en los encargos nocturnos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388136450",
+        "isbn-9791388001390"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fed8a49b7ea9c17d",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

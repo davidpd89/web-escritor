@@ -1,32 +1,43 @@
 {
   "id": "isbn-9781021244154",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere aprender las nociones de taxidermia desde el manual de Bassas Juan Grau. No encaja con quien busque un libro de historia natural sin instrucciones, porque Nociones de taxidermia se presenta como manual de tiempo libre.",
+      "texto": "Taxidermia es la materia única de Nociones de taxidermia, de Bassas Juan Grau. Quien busca nociones sobre esa práctica tiene un texto breve de 152 páginas, sin el alcance de un tratado sobre animales en general.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción listada es la tapa blanda de Legare Street Press, en castellano, con 152 páginas y fecha de publicación de 2023-07-18. Con esa extensión, Nociones de taxidermia se consulta junto a la mesa de trabajo y se abre por la noción que se necesita en cada momento. El formato ligero deja las manos libres para el trabajo manual y facilita llevar el manual al taller o al aula.",
+      "texto": "152 páginas en tapa blanda reúne Nociones de taxidermia, de Bassas Juan Grau, en la edición de Legare Street Press del 2023-07-18. Está en castellano y es el único formato disponible, un volumen breve para un texto de nociones y no un tratado extenso.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "fecha_publicacion",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Catálogo De Las Aves Observadas En Andalucía, la diferencia está en el objeto: aquí manda la taxidermia y allí un catálogo de aves de Andalucía. Los dos se ocupan de animales, pero uno nombra una técnica y el otro una enumeración por territorio.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021273239"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b9ff3d936d3d34ac",
+  "fuente_hash": "fc773e7d6d1c0c5f",
   "origen": "meta-web"
 }

@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Desarrollo personal y autoayuda en formato corto. Conquista tu gran vida / Conquer Your Great Life, de Rorro Echávez, tiene 208 páginas, por lo que no encaja con quien quiere novela, ensayo académico o recetario.",
+      "texto": "La búsqueda de cambios en la propia vida constituye el interés central del público de Rorro Echávez. Conquista tu gran vida / Conquer Your Great Life pertenece al ámbito de la autoayuda y plantea desde su título una perspectiva de superación personal.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Conquista tu gran vida / Conquer Your Great Life, de Rorro Echávez, en este catálogo solo figura en Tapa blanda. Son 208 páginas en castellano, edición de Penguin Random House Grupo Editorial con fecha 2026-09-22, dentro de Desarrollo personal. Ese volumen permite subrayar, llevar en mochila y retomar por capítulos sin depender de otro formato.",
+      "texto": "El volumen de Rorro Echávez tiene 208 páginas y se comercializa en tapa blanda. Penguin Random House Grupo Editorial publica el contenido en castellano, pese a que el título también incorpora su traducción inglesa.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agotamiento digital. Reglas simples para recuperar tu vida / Digital Exhaustion: Simple Rules for Reclaiming Your Life comparte con Rorro Echávez el interés por introducir cambios personales, pero centra su atención en el desgaste asociado al entorno digital. Anatomía del corazón: Compasión budista para transformar tu vida / A Fearless Heart: How the Courage to Be Compassionate Can Transform Our Lives plantea esa transformación desde la compasión budista, con un enfoque temático más delimitado.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786073866927",
+        "isbn-9786073864572"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1ee510b03c0f9ca3",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

@@ -4,31 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores curiosos por la historia universal, la navegación y la arqueología submarina en tono divulgativo. No responde a quien busque un manual técnico de buceo ni un estudio académico centrado en una única época.",
+      "texto": "Doce naufragios ordenan la historia que cuenta David Gibbins, arqueólogo submarino. Quien busque barcos, cargas y tripulaciones desde tiempos de la reina Nefertiti hasta la Segunda Guerra Mundial seguirá ese hilo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "David Gibbins analiza doce barcos hundidos en distintas épocas, desde una nave de la etapa de Nefertiti hasta el pecio de Belitung, el HMS Terror y el HMS Gairsoppa. Mediante estos hallazgos subacuáticos, el libro explica cómo evolucionaron el comercio, las migraciones, la guerra y las religiones.",
-      "evidencias": [
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en Tapa blanda de 420 páginas se adapta a una lectura pausada en casa y aguanta bien en estantería para regalo. En Kindle permite leer esa misma extensión en el móvil o en la tableta sin cargar con el volumen.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Un mercante griego con ánforas de vino hacia Atenas, el pecio de Belitung y el HMS Terror en el Ártico figuran entre los casos. Migraciones, guerras, comercio y exploración conectan los doce descubrimientos.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Shackleton Books publica el recorrido de David Gibbins en tapa blanda, con 420 páginas. Kindle aparece también para La historia del mundo en 12 naufragios.",
+      "evidencias": [
+        "editorial",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antigua Grecia (Civilizaciones antiguas) (Enciclopedia visual) recorre más de tres mil años de historia y cultura griega en formato visual. David Gibbins organiza su relato en doce naufragios, del barco de tiempos de Nefertiti al HMS Gairsoppa.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9780241837610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "68cb9f36b1aab399",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

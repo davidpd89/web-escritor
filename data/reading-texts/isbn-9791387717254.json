@@ -1,31 +1,44 @@
 {
   "id": "isbn-9791387717254",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a quienes buscan lectura extensa en psicología y manuales o formación sobre el autismo, sin ajustarse a quienes prefieran una novela o un resumen de bolsillo. Florencia María Sanabria reúne 440 páginas en No todo es autismo: 100 razones para mirar más allá bajo el sello Universo de Letras. El volumen pide dedicación sostenida por su metraje.",
+      "texto": "100 razones para mirar más allá estructura la propuesta de Florencia María Sanabria sobre el autismo. No todo es autismo: 100 razones para mirar más allá se dirige a quien cuestiona una explicación única.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle cubren dos usos distintos para las 440 páginas de No todo es autismo: 100 razones para mirar más allá. La edición impresa de Universo de Letras facilita anotar y hojear, mientras que Kindle permite llevar el texto en dispositivos compatibles sin cargar el tomo. No se ofrecen tapa dura ni audiolibro.",
+      "texto": "440 páginas tiene No todo es autismo: 100 razones para mirar más allá, de Florencia María Sanabria, en Universo de Letras. Se ofrece en tapa blanda y en Kindle, en castellano, con fecha 2026-03-19. Las 100 razones del subtítulo se reparten en ese volumen extenso o en su versión Kindle.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El segundo cerebro del niño, también de Florencia María Sanabria, desplaza el foco al niño y a ese segundo cerebro. Autismo: Fundamentos básicos: 8 (Desarrollos Diferentes) se presenta como fundamentos básicos frente a las 100 razones de este título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388241468",
+        "isbn-9788410409422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7bf09131b1195da",
-  "origen": "gemini-web"
+  "fuente_hash": "cd1ad09b9b7e743e",
+  "origen": "meta-web"
 }

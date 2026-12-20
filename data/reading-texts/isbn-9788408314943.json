@@ -4,41 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A los 3 años se orienta este primer busca y encuentra ambientado en la escuela, firmado por Varios autores. Planeta Junior lo publica en castellano como libro infantil de 20 páginas, fechado el 15 de julio de 2026.",
+      "texto": "A partir de los 3 años, Mi primer busca y encuentra. En la escuela. 3 años (Varios), de Varios autores, plantea una actividad infantil de búsqueda ambientada en la escuela. Su propuesta se centra en localizar elementos relacionados con ese entorno, mediante el formato de busca y encuentra.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "En la escuela hay que localizar lo que pide cada página de este primer busca y encuentra para 3 años. La actividad se desarrolla en 20 páginas y el escenario escolar da el contexto de cada búsqueda.",
+      "texto": "Buscar y encontrar elementos de la escuela es la actividad que propone Mi primer busca y encuentra. En la escuela. 3 años (Varios). El juego consiste en observar las páginas y localizar los elementos representados, siguiendo la dinámica de búsqueda indicada en el título.",
       "evidencias": [
-        "titulo",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 20 páginas de cartón permiten que el niño participe pasando las hojas y señalando los elementos que encuentra. La encuadernación rígida resulta funcional para repetir las actividades de búsqueda visual y compartir el libro con un adulto.",
+      "texto": "Mi primer busca y encuentra. En la escuela. 3 años (Varios) tiene 20 páginas y se presenta como libro de cartón de Planeta Junior. La encuadernación figura como tapa dura, dentro de una edición infantil centrada en las actividades de búsqueda.",
       "evidencias": [
         "titulo",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "formato_edicion",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Dónde está la caca?, de Varios autores, comparte con Mi primer busca y encuentra. En la escuela. 3 años (Varios) la mecánica de localizar elementos. El primero propone buscar caquitas por el mundo, mientras que el segundo concentra la búsqueda en el entorno escolar y señala los 3 años en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408323006"
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "2396380a1feb94a6",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,29 +1,58 @@
 {
   "id": "isbn-9791388586163",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca el manual Técnicas administrativas-ADGG077PO de Borja Gómez Sanz para formarse en tareas de oficina. No encaja con quien espera una novela o ensayo divulgativo, porque es un texto encuadrado en Economía y empresa y Manuales y formación.",
+      "texto": "Quienes preparan o revisan contenidos vinculados al código ADGG077PO cuentan con Técnicas administrativas-ADGG077PO como material de estudio. Borja Gómez Sanz reúne en 226 páginas una referencia de trabajo editada por Ediciones Playa Blanca.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Ediciones Playa Blanca estructura Técnicas administrativas-ADGG077PO en 226 páginas en castellano para consulta y formación administrativa. La publicación figura con fecha del 15 de octubre de 2026.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición circula en Tapa blanda de Ediciones Playa Blanca, publicada el 2026-10-15. Sus 226 páginas se manejan bien como manual de consulta en el aula y permiten anotaciones sin el peso de una edición más voluminosa.",
+      "texto": "Ediciones Playa Blanca distribuye Técnicas administrativas-ADGG077PO en tapa blanda con 226 páginas. El ISBN 9791388586163 corresponde a esta edición en castellano fechada el 15 de octubre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "isbn13",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Técnicas de proceso de venta y postventa-COMT097PO reúne contenidos formativos con código de curso, pero se orienta al circuito comercial en vez de al trabajo de Técnicas administrativas-ADGG077PO. Análisis de la rentabilidad en los establecimientos hoteleros-ADGD08, de José Antonio Vela Martín enfoca el control económico de un sector concreto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388586187",
+        "isbn-9791388586446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "39d5901f39a3b1be",
-  "origen": "meta-web"
+  "fuente_hash": "337f1e0c7edc9d51",
+  "origen": "gemini-web"
 }

@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca biografías y memorias centradas en los inicios de Bill Gates, como anuncia Código fuente: Mis inicios (Obras diversas). Con 368 páginas, no encaja con quien busque ficción o un ensayo breve sobre tecnología.",
+      "texto": "Mis inicios sitúa a Bill Gates como centro de Código fuente, dentro de Obras diversas. La lectura interesa a quien busca el relato de sus comienzos en 368 páginas, no un tratado sobre clima.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 368 páginas quedan mejor protegidas para conservar o regalar. En Kindle se lleva en el móvil, y el audiolibro permite escucharlo sin leer en pantalla.",
+      "texto": "Código fuente en Plaza & Janés tiene 368 páginas en tapa dura. Kindle y Audiolibro amplían las opciones más allá de esa edición impresa.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo evitar un desastre climático: Las soluciones que ya tenemos y los avances que aún necesitamos (Obras diversas) también lleva la firma de Bill Gates. Aquel título se orienta al desastre climático, mientras Código fuente: Mis inicios se centra en los inicios de su autor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788401025167"
       ]
     }
   ],

@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea breve en castellano y quiere una lectura de una sentada. No encaja con quien necesita novela larga o cómic, porque Ánforas de Nacho Acevedo Ruz consta de 72 páginas en tapa blanda y la editorial la incluye en narrativa contemporánea.",
+      "texto": "Ánforas, de Nacho Acevedo Ruz, se queda en 72 páginas de narrativa contemporánea. Esa brevedad y el objeto clásico del título definen una lectura corta frente a la novela extensa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 72 páginas en castellano. Al ser breve, se lee de una vez, se lleva en el bolsillo y se presta sin peso.",
+      "texto": "Editorial Nazarí publica Ánforas en tapa blanda, con 72 páginas. No hay otro formato recogido para el libro de Nacho Acevedo Ruz.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Umbral, de Jaime Acevedo Altamira, comparte con Ánforas un título de una sola palabra y un apellido, Acevedo, en la autoría. 0047. Lo que el río se lleva, de Juan Carlos Martín, se diferencia por su título numerado y fluvial frente al objeto que nombra Ánforas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388385490",
+        "isbn-9788410909106"
       ]
     }
   ],

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Cómo estoy?: Un fotolibro de emociones: 2 (La Liebre de Marzo), de George Ancona, encaja con niñas y niños que están aprendiendo a poner nombre a lo que sienten, con lectura acompañada. No encaja con quien busque un cuento con trama o instrucciones sobre cómo sentirse, porque ofrece fotografías y un texto mínimo para mirar y conversar.",
+      "texto": "Fotografías de gestos y situaciones cotidianas sostienen este álbum de George Ancona para poner nombre a emociones sin consignas cerradas. El título lo identifica como el n.º 2 de La Liebre de Marzo, pensado para lectura compartida con infancia.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, con 40 páginas, un formato resistente para pasar las fotografías una y otra vez y para la lectura compartida. Su brevedad lo hace manejable para manos pequeñas y para volver a las imágenes que más llamen la atención.",
+      "texto": "Galimatazo Editorial reúne 40 páginas en tapa dura como único formato disponible en castellano. La encuadernación rígida acompaña el pase de páginas fotográfico en una obra de extensión corta.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a El gallo Valentín y la bufanda de Delia: 0 (Chanquetes), el volumen de George Ancona prescinde de trama argumental y se apoya en retratos documentales. Frente a Mandalas Mix, no propone patrones geométricos repetitivos sino escenas humanas para interpretar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388050343",
+        "isbn-9788410695849"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fa301ca2a22c951c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

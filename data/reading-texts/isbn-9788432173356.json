@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oración de la lluvia (Poesía. Adonáis), de Carmen María López, se lee en 72 páginas de poesía publicadas por Ediciones Rialp. Quien espere prosa, una historia seguida o un ensayo con argumentos no encontrará aquí ese tipo de texto.",
+      "texto": "Carmen María López titula Oración de la lluvia su libro de Poesía. Adonáis, publicado por Ediciones Rialp en castellano. Tiene 72 páginas y la editorial lo incluye en poesía. La publicación data del 2 de marzo de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
+        "idioma",
         "numero_paginas",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "72 páginas hacen de la tapa blanda un poemario breve para llevar encima y releer en ratos cortos. Kindle permite abrir Oración de la lluvia en el móvil sin el volumen físico, útil si se lee fuera de casa.",
+      "texto": "72 páginas suma Oración de la lluvia en tapa blanda de Ediciones Rialp S.a., dentro de Poesía. Adonáis, y también está en Kindle. La edición en castellano se publicó el 2 de marzo de 2026. No consta audiolibro ni tapa dura.",
       "evidencias": [
         "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "titulo"
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poliquetos (Poesía. Adonáis), de Jorge Ortega Marcos, comparte colección con Oración de la lluvia. La diferencia está en autora y título: Carmen María López frente a Jorge Ortega Marcos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788432173387"
       ]
     }
   ],

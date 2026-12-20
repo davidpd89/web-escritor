@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue el trabajo de Ana Vanesa Serrano Soriano y con lectores de ensayo interesados en el colectivo que nombra El libro de los casi 300 prevencionistas. No encaja con quien busca narrativa o manual técnico, porque la editorial lo incluye en ensayo.",
+      "texto": "Ana Vanesa Serrano Soriano reúne en 278 páginas un ensayo centrado en la figura de los prevencionistas, con un enfoque cercano a la práctica y al oficio. Resulta pertinente para profesionales o interesados en la prevención laboral que busquen un texto monográfico en español.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "titulo",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 278 páginas en edición de Cuatro Hojas. Ese formato facilita subrayar y transportar el volumen de Cuatro Hojas sin funda adicional.",
+      "texto": "Cuatro Hojas publica este título el 17 de octubre de 2026 únicamente en tapa blanda, con 278 páginas en castellano. Sin edición digital ni en tapa dura en el catálogo, la única opción disponible es el formato rústico de la editorial.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Cuatro fronteras: Una reinterpretación de la geopolítica europea, de Sergi Lara, que gira en torno a la geopolítica, El libro de los casi 300 prevencionistas concentra su mirada en un colectivo profesional específico. Tampoco comparte el eje de Duelo e inteligencia artificial (A los cuatro vientos): 123, de José Carlos Bermejo Higuera, pese a convivir en el mismo catálogo.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788417951665",
+        "isbn-9788433039545"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fdf99f3dfe1d10d4",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las memorias y el desarrollo personal que buscan una lectura de extensión reducida. Sus 120 páginas encajan menos con quienes prefieren una biografía extensa o una obra de ficción.",
+      "texto": "Fernando Santana publica Renacer desde dentro II, segunda parte anunciada en el propio título. Sus 120 páginas se clasifican en biografías y memorias y en desarrollo personal. Editorial Autografía lo edita en castellano con fecha 2026-11-27.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 120 páginas en castellano. Su extensión permite repartir la lectura en sesiones breves y llevar el ejemplar durante los desplazamientos habituales sin cargar con un volumen extenso.",
+      "texto": "Editorial Autografía lo publica en tapa blanda, con 120 páginas en castellano. No aparece otro formato entre los disponibles.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Que nadie calle tu verdad pone el acento en decir una verdad, mientras que Renacer desde dentro II anuncia una segunda parte. Aprendiendo a crecer desde la magia interior formula el crecimiento desde la magia interior, un enfoque distinto del renacer del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788415956426",
+        "isbn-9791399265217"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d30433fb2769c7c9",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

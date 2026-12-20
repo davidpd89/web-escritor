@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan narrativa contemporánea en castellano en formato breve, con 139 páginas. No encaja con quien espera poesía o ensayo extenso, porque Y ahora, vivir de Vanesa Clavero Bote lo incluye la editorial en narrativa contemporánea.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Y ahora, vivir de Vanesa Clavero Bote se publica en tapa blanda en castellano, con 139 páginas en edición de Vanesa Clavero Bote. Esa extensión cabe en un bolso, se termina en un par de tardes y deja un lomo fino en la estantería. Al contar solo con tapa blanda, no hay alternativa en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "Ciento treinta y nueve páginas de narrativa contemporánea definen Y ahora, vivir, de Vanesa Clavero Bote, pensada para quien busca una ficción actual de metraje contenido. El texto prioriza la brevedad frente a novelas extensas del mismo registro.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda es el único formato de Y ahora, vivir, publicado por Vanesa Clavero Bote con 139 páginas en castellano. Esta edición fechada el 2026-11-11 concentra el texto en un volumen impreso sin versión electrónica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Basta con vivir (Áncora & Delfín), de Carmen Amoraga, se vincula a Y ahora, vivir en el catálogo por compartir el motivo vital en su título. Para quien lee, la propuesta de Vanesa Clavero Bote se mide en 139 páginas frente a la trayectoria de Carmen Amoraga.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423352876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bab3585a0dedd81f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

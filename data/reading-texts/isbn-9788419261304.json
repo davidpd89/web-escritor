@@ -1,30 +1,42 @@
 {
   "id": "isbn-9788419261304",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en arte y diseño y en la autoría de Thom Yorke y Stanley Donwood. Sus 312 páginas lo alejan de quien busque una novela breve o un libro infantil.",
+      "texto": "Thom Yorke y Stanley Donwood firman El miedo acecha al territorio, clasificado en arte y diseño. Sus 312 páginas lo alejan del libro de arte breve de consulta rápida.",
       "evidencias": [
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Realidades en tapa blanda presenta El miedo acecha al territorio en 312 páginas de arte y diseño que se hojean con más facilidad que en una edición rígida del mismo grosor. El papel conviene para detenerse en cada página y volver atrás sin depender de una pantalla, aunque la cubierta flexible se marca antes al transportarlo. No hay formato digital, por lo que no se puede consultar en el móvil ni ampliar detalles en pantalla.",
+      "texto": "Realidades publica El miedo acecha al territorio en tapa blanda. Son 312 páginas en castellano, sin Kindle en esta ficha.",
       "evidencias": [
         "editorial",
-        "formatos_disponibles",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dibujar la revuelta: Sátira radical en París y Nueva York (1901-1922): 20 (El Nadir gráfica), de René Parra Lambíes, también une imagen y contexto histórico, con París y Nueva York en el título. Bestiario Yokai: Aprende a dibujar seres terroríficos y encantadores de la mitología japonesa. (DIBUJAR Y PINTAR), de Lance Red, se diferencia porque enseña a dibujar frente al trabajo de Thom Yorke y Stanley Donwood.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789464991710",
+        "isbn-9788494440069"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b97ada6aae28ad38",
+  "fuente_hash": "e48109e2d45db913",
   "origen": "meta-web"
 }

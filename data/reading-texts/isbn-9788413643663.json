@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de historia y derecho interesados en el Código de Hammurabi: 26 (Biblioteca de Ciencias Bíblicas y Orientales), de Hammurabi y Patricia Bou Pérez. Quien busque una novela histórica o un código vigente no lo encontrará aquí; es una edición de 232 páginas de Editorial Trotta.",
+      "texto": "Código de Hammurabi: 26 (Biblioteca de Ciencias Bíblicas y Orientales) encaja con lectores que consultan textos normativos en castellano dentro de Historia y Derecho. Hammurabi y Patricia Bou Pérez firman esta entrega numerada como 26 en la colección. Sus 232 páginas en Editorial Trotta se prestan a una lectura sostenida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa dura, con 232 páginas editadas por Editorial Trotta. La tapa dura protege mejor el volumen para consulta repetida y para biblioteca.",
+      "texto": "Editorial Trotta publica este título en tapa dura con 232 páginas y fecha del 2026-09-21. Solo consta esa encuadernación entre los formatos disponibles de Código de Hammurabi: 26 (Biblioteca de Ciencias Bíblicas y Orientales). No hay alternativa en tapa blanda ni digital en este catálogo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Los internacionalistas: Un plan revolucionario que proscribió la guerra y reinventó el mundo: 21 (Biblioteca de literatura y derechos humanos berg institute), de Oona A. Hathaway, Scott J. Shapiro, comparte el interés por la evolución normativa. A diferencia de esa obra centrada en el derecho internacional moderno, aquí el foco recae en un código antiguo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412673784"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "998d82d85b2ef3da",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

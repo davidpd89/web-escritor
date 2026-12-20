@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A por el mundial 2026, de Iker Biguri, encaja con lectores infantiles a los que les gusta el fútbol y el tiempo libre ligado al mundial. No encaja con quien busque una historia larga de ficción, porque es un libro breve de 48 páginas.",
+      "texto": "A por el mundial 2026 se dirige al público infantil interesado en el fútbol y el tiempo libre. Iker Biguri lo firma en 48 páginas, una extensión corta para lectores que empiezan con libros de ocio.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Edicións Do Cumio en castellano. Con 48 páginas, es un libro corto que se termina en una sesión y se guarda sin ocupar sitio en la mochila. Esa ligereza lo hace práctico para llevar al campo, al viaje o al colegio y para regalar sin pensar en el peso.",
+      "texto": "A por el mundial 2026 llega en tapa blanda de Edicións Do Cumio, sin versión en tapa dura ni digital. Son 48 páginas en castellano para un libro infantil de ocio y tiempo libre. La fecha editorial recogida es el 16 de abril de 2026.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "edicion",
+        "numero_paginas",
         "idioma",
-        "formato_edicion"
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Copa Mundial de la FIFA 2026: La guía oficial (Lo más visto), de Jesús Cañadas, trata el mismo mundial que A por el mundial 2026. La diferencia está en el planteamiento: guía oficial frente a un libro infantil de 48 páginas de Iker Biguri.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387973117"
       ]
     }
   ],

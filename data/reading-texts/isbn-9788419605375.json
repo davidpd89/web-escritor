@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica contemporánea que siguen a Candela Sierra y buscan una nueva edición de 148 páginas. No encaja con quien espera una novela solo en texto o una serie manga numerada, porque Rotunda - Nueva edición: Nueva edición (Magnánimos) se presenta como obra gráfica.",
+      "texto": "Candela Sierra presenta Rotunda - Nueva edición: Nueva edición (Magnánimos) como cómic y narrativa contemporánea. Quien busca esa nueva edición en Andana Gráfica, con 148 páginas, tiene aquí el volumen de la colección Magnánimos.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, una opción ligera para leer sus 148 páginas y llevarla fuera de casa. Para relectura frecuente conviene tratarla con más cuidado que una edición en tapa dura.",
+      "texto": "Rotunda - Nueva edición: Nueva edición (Magnánimos), de Candela Sierra, suma 148 páginas en tapa blanda y en castellano. Andana Gráfica lo fecha el 5 de marzo de 2026 con ISBN 9788419605375, sin otra presentación registrada.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El león de marzo núm. 03: 3, de Chica Umino, es un volumen numerado de serie frente a Rotunda - Nueva edición: Nueva edición (Magnánimos). Comparten el terreno del cómic afín, pero este se anuncia como nueva edición y el de Chica Umino como núm. 03.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387885359"
       ]
     }
   ],

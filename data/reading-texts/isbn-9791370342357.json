@@ -4,40 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve para el público infantil que busca un primer acercamiento a los animales de la granja con Equipo Susaeta. Quienes busquen tramas complejas o contenidos para lectores mayores no encontrarán aquí su registro.",
+      "texto": "Animales de la granja, de Equipo Susaeta, se anuncia para público infantil con un tema único y reconocible desde la cubierta. Sus 10 páginas en libro de cartón lo colocan entre las primeras lecturas de reconocimiento de animales. Susaeta Ediciones lo publicó en castellano el 2026-03-12.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "categorias",
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Animales de la granja se presenta como un libro de cartón de 10 páginas editado por Susaeta Ediciones. Su extensión reducida y soporte rígido facilitan la consulta directa en manos pequeñas.",
+      "texto": "Diez páginas de cartón se recorren señalando los animales de la granja que anuncia el título. Equipo Susaeta concentra el uso en mirar y nombrar, sin una historia larga que seguir.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
         "numero_paginas",
-        "editorial"
+        "edicion",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Animales de la granja llega únicamente en Tapa dura, con una encuadernación en libro de cartón preparada para el trote diario de manos infantiles. Sus 10 páginas rígidas en castellano, de Equipo Susaeta y publicadas por Susaeta Ediciones, se pasan sin doblarse y tienen consistencia para regalo. No cuenta con edición para leer en el móvil ni versión en audiolibro.",
+      "texto": "Susaeta Ediciones lo presenta como libro de cartón y los formatos disponibles lo registran en tapa dura, sin Kindle ni audiolibro. Son 10 páginas en castellano para Animales de la granja, de Equipo Susaeta. La fecha editorial es 2026-03-12, dato útil para distinguir esta edición breve de otros títulos de Equipo Susaeta.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En la granja de Pepito comparte la granja y a Equipo Susaeta, pero añade a Pepito como referencia concreta. Construye un robot (Construye en 3D) se diferencia porque propone construir un robot en 3D, no mirar animales.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
         "autores",
-        "editorial",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370344641",
+        "isbn-9791370341756"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5f91f310be71f44f",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -1,30 +1,54 @@
 {
   "id": "isbn-9788408206590",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara una escapada a Oxford y los Cotswolds y busca rutas a pie y mapas en castellano. No encaja con quien quiere novela o una guía de país extensa, porque es una guía De cerca de 160 páginas de Greg Ward y Catherine Le Nevez incluida en viajes.",
+      "texto": "Quienes organizan una escapada corta a Oxford y los Cotswolds cuentan en Oxford y los Cotswolds De cerca 1: Todo lo imprescindible para una escapada: rutas a pie, mapas y los mejores lugares (Guías De cerca Lonely Planet) con 160 páginas. Su brevedad encaja con estancias centradas en rutas a pie y puntos clave.",
       "evidencias": [
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Rutas a pie, mapas y lugares destacados articulan esta guía de Editorial Planeta publicada el 1 de octubre de 2019. Firman la obra Greg Ward y Catherine Le Nevez dentro de Guías De cerca Lonely Planet.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 160 páginas editadas por Editorial Planeta. Con ese peso cabe en el bolsillo del abrigo y se abre bien para seguir los mapas sobre la marcha.",
+      "texto": "Tapa blanda es la única encuadernación registrada para Oxford y los Cotswolds De cerca 1: Todo lo imprescindible para una escapada: rutas a pie, mapas y los mejores lugares (Guías De cerca Lonely Planet), con 160 páginas en castellano. El catálogo de Editorial Planeta lo identifica con el ISBN 9788408206590 y fecha del 1 de octubre de 2019. Para este ISBN no figura edición Kindle ni tapa dura, por lo que la decisión se limita a adquirir o no el ejemplar impreso.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "idioma",
         "editorial",
-        "formato_edicion"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Róterdam de Cerca 1: Todo lo imprescindible para una escapada: rutas a pie, mapas y los mejores lugares (Guías De cerca Lonely Planet) replica el formato de escapada breve y la firma de Catherine Le Nevez, pero traslada el destino fuera de Oxford y los Cotswolds De cerca 1: Todo lo imprescindible para una escapada: rutas a pie, mapas y los mejores lugares (Guías De cerca Lonely Planet). París 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Ciudad Lonely Planet) cambia a una escala urbana distinta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408306191",
+        "isbn-9788408260837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b64c1bcab17a308",
-  "origen": "meta-web"
+  "fuente_hash": "5353f21d640d2242",
+  "origen": "gemini-web"
 }

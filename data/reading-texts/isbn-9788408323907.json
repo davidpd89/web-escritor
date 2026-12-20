@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que siguen el romance y la narrativa contemporánea y quieren la historia completa de Dirty Diana en un solo pack. Quien busque una novela corta o una historia independiente puede preferir empezar por un volumen suelto antes de afrontar 1056 páginas.",
+      "texto": "Pack Dirty Diana (Novela), de Jen Besser y Shana Feste, pertenece al romance contemporáneo y se presenta como un pack vinculado a Dirty Diana. Su clasificación editorial también lo relaciona con la familia y la crianza, por lo que incorpora referencias temáticas a las relaciones personales y familiares.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda como libro de bolsillo de Booket, con 1056 páginas que reúnen la serie en un solo volumen. Esa presentación conviene para tener toda la historia junta en casa, aunque pesa más que cada entrega por separado.",
+      "texto": "Booket presenta Pack Dirty Diana (Novela) como libro de bolsillo en tapa blanda, con 1056 páginas. Esta publicación en castellano de Jen Besser y Shana Feste está identificada mediante el ISBN 9788408323907.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "edicion"
+        "titulo",
+        "edicion",
+        "formato_edicion",
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dirty Diana. El despertar: Esta podría ser tu historia de amor: 1 (Novela) y Dirty Diana. La pasión: 2 (Novela) comparten con Pack Dirty Diana (Novela) la autoría de Jen Besser y Shana Feste y la identificación Dirty Diana. La diferencia está en la presentación: los títulos individuales se identifican como el n.º 1 y el n.º 2, mientras que Pack Dirty Diana (Novela) se comercializa como pack de la misma línea romántica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408323686",
+        "isbn-9788408323693"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3c2f4a9293f1c339",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

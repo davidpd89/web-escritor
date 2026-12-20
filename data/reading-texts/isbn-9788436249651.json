@@ -1,34 +1,45 @@
 {
   "id": "isbn-9788436249651",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antonio José López Peinado, María Elena Pérez Mayoral y María Luisa Rojas Cervantes firman un manual de grado sobre compuestos de coordinación y organometálicos, con 383 páginas. Quien busque divulgación general o ficción encontrará un texto universitario de ciencia.",
+      "texto": "Los compuestos de coordinación y organometálicos constituyen la materia de Introducción a los compuestos de coordinación y organometálicos (GRADO). Antonio José López Peinado, María Elena Pérez Mayoral y María Luisa Rojas Cervantes presentan un manual universitario identificado como GRADO, dirigido a estudiantes que necesitan una introducción académica a estos compuestos químicos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Introducción a los compuestos de coordinación y organometálicos (GRADO), de Antonio José López Peinado, María Elena Pérez Mayoral y María Luisa Rojas Cervantes, alcanza 383 páginas de manual universitario. La tapa blanda de Uned permite estudiar con el libro abierto, subrayar fórmulas y llevarlo a tutorías o a la biblioteca; es el único formato disponible, así que el trabajo diario es sobre papel.",
+      "texto": "Introducción a los compuestos de coordinación y organometálicos (GRADO) cuenta con 383 páginas en tapa blanda. Uned publica esta edición en castellano, firmada por Antonio José López Peinado, María Elena Pérez Mayoral y María Luisa Rojas Cervantes. El volumen está fechado en enero de 2026 y lleva la identificación GRADO.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Introducción a Python comparte con Introducción a los compuestos de coordinación y organometálicos (GRADO) su planteamiento introductorio hacia una materia técnica. Alejandro Molina Zarca, María Teresa Martínez Inglés, José Antonio López Pastor y Jordi Ortiz Murillo se centran en el lenguaje de programación Python, mientras que Antonio José López Peinado, María Elena Pérez Mayoral y María Luisa Rojas Cervantes abordan compuestos químicos. La diferencia está en la disciplina que introduce cada manual.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494495250"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d8c7a9cb62fc3a6",
-  "origen": "meta-web"
+  "fuente_hash": "cd15135690b55d58",
+  "origen": "copilot-web"
 }

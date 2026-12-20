@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de poesía que siguen a Pier Paolo Pasolini y quieren una antología amplia en castellano, como La insomne felicidad. Antología poética- rústica (POESÍA). Encaja con quien busca un volumen de fondo para lectura intermitente; no encaja con quien espera narrativa o ensayo.",
+      "texto": "Pier Paolo Pasolini reúne aquí una Antología poética de 640 páginas, publicada por Galaxia Gutenberg en castellano. La extensión marca la diferencia: no es un poemario breve, sino un volumen antológico para leer a Pier Paolo Pasolini con amplitud. La fecha editorial recogida es 2026-09-30.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 640 páginas que hacen de La insomne felicidad. Antología poética- rústica (POESÍA) un tomo de consulta y relectura. En ese formato se maneja como libro de estantería para marcar poemas y volver sobre ellos.",
+      "texto": "Galaxia Gutenberg publica las 640 páginas de La insomne felicidad en tapa blanda, con fecha 2026-09-30. Es un volumen grueso en castellano y no consta en Kindle ni en audiolibro entre los formatos disponibles. Quien lo elija asume, por tanto, esa única presentación impresa de la Antología poética de Pier Paolo Pasolini.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No pudimos ser amables. Antología poética (1916-1956) (POESÍA) también es una antología, pero de Bertolt Brecht y con fechas en el título. Antologia Poetica-Machado, de Antonio Machado, ofrece el contraste de otro autor antologado frente a Pier Paolo Pasolini.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419392329",
+        "isbn-9788476401552",
+        "isbn-9788477894421"
       ]
     }
   ],

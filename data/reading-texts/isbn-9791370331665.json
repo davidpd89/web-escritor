@@ -4,23 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El noreste iberico en transicion encaja con lectores interesados en la historia regional y los procesos de transformación histórica. Su delimitación geográfica lo aleja de las lecturas que buscan una visión general de la historia peninsular o una narración de ficción.",
+      "texto": "El noreste iberico en transicion, de Luis Velasco Martinez y Julio Prada Rodriguez, interesa a lectores que estudian los procesos históricos de cambio en el noreste ibérico. El ámbito geográfico y la idea de transición delimitan su planteamiento, vinculado tanto a la historia como a la formación académica. Editorial Comares publica la obra en castellano.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 264 páginas en un volumen manejable para la lectura y la consulta. El formato impreso permite marcar pasajes y añadir anotaciones durante el estudio.",
+      "texto": "El noreste iberico en transicion cuenta con 264 páginas en tapa blanda. Editorial Comares publica esta edición en castellano, con fecha de publicación del 2026-09-01. El volumen de Luis Velasco Martinez y Julio Prada Rodriguez lleva el ISBN 9791370331665.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Baria III. Los inicios de la Edad del Hierro en el Sureste de Iberia: La excavación arqueológica de Cortijo Riquelme-La Huertecica en la cuenca baja ... Gallardos, Almería): 344 (Fuera de colección), de Jose Luis López Castro, comparte con El noreste iberico en transicion el estudio histórico de territorios ibéricos. El primero se centra en el sureste y en una excavación de la Edad del Hierro; el segundo toma el noreste ibérico y sus procesos de transición como objeto de estudio.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413514147"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a6769a7ec5b9a477",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

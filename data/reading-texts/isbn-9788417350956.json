@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Frida khalo aparece en el título de Cuaderno frida khalo, publicado por Boncahier. Sus 144 páginas y su inclusión en tiempo libre lo definen como cuaderno temático de Varios autores.",
+      "texto": "Cuaderno frida khalo se vincula al interés por frida khalo y por los cuadernos de temática artística. Boncahier lo presenta dentro de su oferta de ocio, con una referencia personal específica que permite distinguirlo de los títulos dedicados a corrientes como el cubismo o el surrealismo.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "numero_paginas",
         "categorias",
-        "autores"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Boncahier para Cuaderno frida khalo es en tapa blanda y no consta otra. Reúne 144 páginas en castellano bajo esa encuadernación.",
+      "texto": "Cuaderno frida khalo cuenta con una edición de Boncahier en tapa blanda y castellano. El volumen contiene 144 páginas, está atribuido a Varios autores y lleva fecha de publicación 2026-10-01. Su presentación corresponde a un cuaderno de ocio identificado con esa referencia artística.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuaderno inspiracion gaudi comparte con Cuaderno frida khalo la elección de una figura artística como referencia principal. El título dedicado a gaudi introduce expresamente la idea de inspiración, mientras que Cuaderno frida khalo utiliza directamente el nombre de su referente. Ambos forman parte de los cuadernos de Boncahier atribuidos a Varios autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417350963"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "22ad0612cbd12c15",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

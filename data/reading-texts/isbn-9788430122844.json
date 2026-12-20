@@ -1,32 +1,50 @@
 {
   "id": "isbn-9788430122844",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca religión y espiritualidad y un vocabulario de la vida interior, como anuncia el subtítulo. No es para quien espera narrativa, porque Enzo Bianchi presenta un texto de 192 páginas sobre palabras de la espiritualidad.",
+      "texto": "Quienes buscan un léxico centrado en la vida interior y la espiritualidad hallan en Enzo Bianchi una obra vinculada a la colección Nueva Alianza. Su estructura responde a un recorrido conceptual más que a una narración continua.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa blanda de Ediciones Sígueme para las 192 páginas de Palabras de la vida interior: Lessico della vita interiore. Le parole della spiritualità: 198 (Nueva Alianza), de Enzo Bianchi. El papel facilita leer por palabras o pasajes, marcarlos y volver a ellos en un grupo de lectura sobre religión y espiritualidad. No figura Kindle, así que quien quiera consultarlo en el móvil no tiene esa opción en esta edición.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El vocabulario de la espiritualidad y la vida interior guía Palabras de la vida interior: Lessico della vita interiore. Le parole della spiritualità: 198 (Nueva Alianza). El planteamiento adopta la forma de léxico temático en castellano.",
       "evidencias": [
         "titulo",
-        "autores",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Ediciones Sígueme, S. A. ofrece esta entrega en tapa blanda con 192 páginas. El catálogo no recoge edición en tapa dura, Kindle ni audiolibro.",
+      "evidencias": [
         "editorial",
         "numero_paginas",
-        "categorias",
+        "formato_edicion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Palabra de Dios cada día - 2027: 194 (Nueva Alianza), de Vincenzo Paglia comparte colección y ámbito espiritual, aunque se organiza como seguimiento diario y no como léxico. Frente a Castidad: Qué es, cómo se vive, cómo nos sana: 48 (Nueva Alianza minor), de Giuseppe Forlai, amplía el espectro de términos en vez de acotar un solo concepto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430122868",
+        "isbn-9788430123186"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7ab5d686bedaa245",
-  "origen": "meta-web"
+  "fuente_hash": "37657de45e48ffce",
+  "origen": "gemini-web"
 }

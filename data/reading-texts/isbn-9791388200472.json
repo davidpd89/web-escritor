@@ -1,45 +1,46 @@
 {
   "id": "isbn-9791388200472",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores con interés por Johann Sebastian Bach y la obra musical de Eme Moragues. Su temática se ajusta a quienes buscan publicaciones sobre música antes que lecturas narrativas de entretenimiento.",
+      "texto": "Johann Sebastian Bach da nombre al Vol. III de Eme Moragues. La lectura encaja en el recorrido por compositores de la serie, con un volumen breve centrado en ese nombre.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 63 páginas, la edición en tapa blanda ofrece un volumen breve en castellano. Su escaso grosor facilita guardarlo junto a otras publicaciones musicales o transportarlo para consultarlo fuera de casa.",
+      "texto": "63 páginas reúne El Séptimo Cielo en tapa blanda para el Vol. III dedicado a Johann Sebastian Bach. Es un volumen corto en castellano, con fecha editorial 2026-10-01, y no consta en Kindle ni en audiolibro. Quien coleccione la serie de Eme Moragues lo suma, por tanto, en esa única presentación impresa.",
       "evidencias": [
         "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "idioma",
-        "titulo"
+        "titulo",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Obra musical eme moragues: Vol. II + Franz Joseph haydn y Obra musical eme moragues: Vol. IV + Georg Friedrich Händel comparten autoría y planteamiento temático musical. Cada volumen se distingue por la figura que acompaña a la obra de Eme Moragues en su título.",
+      "texto": "Obra musical eme moragues: Vol. IV + Georg Friedrich Händel sigue en numeración a este Vol. III. Ambos comparten serie y autor, pero cambian el compositor del título: Georg Friedrich Händel frente a Johann Sebastian Bach.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9791388200533",
         "isbn-9791388200526",
         "isbn-9791388200458",
         "isbn-9791388200465",
-        "isbn-9791388200489",
-        "isbn-9791388200533"
+        "isbn-9791388200489"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b709695e0c70205a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a6be2c50e70e9b7d",
+  "origen": "meta-web"
 }

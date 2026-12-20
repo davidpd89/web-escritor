@@ -4,29 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Poesía breve en castellano de Andres Martiin Dominguez; Despoblados suma 80 páginas y la editorial la incluye en narrativa contemporánea. No encaja si buscas novela larga o manual práctico, porque es un poemario en tapa blanda.",
+      "texto": "Despoblados, de Andres Martiin Dominguez, se presenta como una obra de poesía de 80 páginas. Editorial Juglar también la sitúa en el ámbito de la narrativa contemporánea, por lo que su clasificación reúne una referencia poética y otra narrativa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Despoblados solo está en Tapa blanda, con 80 páginas en edición de Editorial Juglar. Ese formato permite llevarlo, subrayarlo y guardarlo sin funda; al no haber otras ediciones, concentra lectura, regalo y relectura.",
+      "texto": "Despoblados, de Andres Martiin Dominguez, cuenta con una edición de 80 páginas en tapa blanda, publicada por Editorial Juglar. El poemario está editado en castellano y se identifica con el ISBN 9788412839456, correspondiente a esta presentación impresa.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Eva e a maza, de Francisco Alvarez Koki, comparte con Despoblados, de Andres Martiin Dominguez, su pertenencia al ámbito poético y su publicación por Editorial Juglar. Despoblados reúne 80 páginas y se identifica mediante un título que remite a espacios deshabitados; Eva e a maza presenta desde su título una referencia distinta, centrada en Eva y la maza.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788412775679"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9a11bf3e29d31a71",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

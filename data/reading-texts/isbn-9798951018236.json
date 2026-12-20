@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Envalic: Un sitio mágico donde el aluminio se convirtío en mi vida el relato en primera persona de una vida laboral vinculada a un lugar concreto, como indica su inclusión en Biografías y memorias. No encaja con quien espera una novela o un manual técnico sobre el material.",
+      "texto": "Articulado en torno al vínculo personal con el aluminio, Envalic: Un sitio mágico donde el aluminio se convirtío en mi vida, de Richard Araujo, encaja con quien busca memorias centradas en un oficio o espacio. Sus 229 páginas en castellano priorizan el testimonio individual frente al tratado industrial. Quien espere ficción fantástica o un manual técnico hallará otro registro.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 229 páginas de Envalic: Un sitio mágico donde el aluminio se convirtío en mi vida hacen un volumen manejable para lectura seguida y para regalo personal. En Kindle queda recogido entero para consultarlo en el móvil.",
+      "texto": "Disponible en tapa blanda y Kindle, Envalic: Un sitio mágico donde el aluminio se convirtío en mi vida ofrece 229 páginas en la edición impresa de Editorial Landin. La versión en papel fija el paginado en castellano, mientras que Kindle aporta acceso digital directo. El catálogo agrupa ambas opciones bajo este ISBN.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Andrea. Memorias con nombre de mujer, de Maria Rosa Pérez Pérez, Envalic: Un sitio mágico donde el aluminio se convirtío en mi vida comparte la forma memorialista en primera persona. Con Blas de lezo. Monumento a un héroe (Memorias de una ayudante de taller), de Amanda González Jiménez, se acerca al cruce entre memoria y taller. La separación respecto a ambos títulos reside en que aquí el eje es la trayectoria vinculada al aluminio en Envalic.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388580529",
+        "isbn-9788412472370"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2b019bdfa3c2f521",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hepta. Libro IV, de Pilar Zapata Bosch, encaja con quien busca relatos en castellano y lecturas breves de 175 páginas. Si no te interesan los relatos, no encaja contigo.",
+      "texto": "Hepta. Libro IV corresponde a la línea de relatos firmada por Pilar Zapata Bosch y publicada por Bubok Publishing. Su extensión de 175 páginas y la indicación de «Libro IV» en el título apuntan a quienes siguen una serie de piezas breves en castellano.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hepta. Libro IV está en Tapa blanda con 175 páginas de Bubok Publishing. Ese formato permite leerlo en ratos cortos y llevarlo sin peso.",
+      "texto": "Bubok Publishing edita Hepta. Libro IV en tapa blanda con 175 páginas e ISBN 9788468593142. Su encuadernación coincide con la única opción recogida en el catálogo para este ejemplar.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los aleximos, de Daniel Sánchez comparte el espacio de catálogo con Hepta. Libro IV como obra breve de ficción, aunque el título de Pilar Zapata Bosch se presenta como cuarta entrega numerada. Frente a Anatomía de un comienzo, de Pedro Macarro, el contraste se sitúa en el carácter seriado explícito frente a un planteamiento sin numeración de entrega.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468599281",
+        "isbn-9788409967629"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2cdaf488485626ef",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

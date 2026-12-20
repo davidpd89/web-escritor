@@ -4,43 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El dilema (Hispánica), de Rodrigo Muñoz Avia, se orienta a lectores adultos que buscan narrativa contemporánea en castellano. Con 256 páginas, encaja mejor con quienes prefieren una extensión moderada que con lectores interesados específicamente en sagas fantásticas o novelas históricas.",
+      "texto": "El dilema (Hispánica) presenta una historia contemporánea construida mediante diálogos y humor alrededor del reencuentro de antiguos compañeros de instituto. Rodrigo Muñoz Avia sitúa a los personajes en un pueblo inglés, donde una convocatoria inesperada relacionada con el peligro que corre uno de ellos termina enfrentándolos a una decisión comprometida.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una reunión de antiguos compañeros de instituto durante la crisis de la mediana edad desencadena el conflicto de El dilema (Hispánica). La mujer de uno de ellos convoca al grupo a un pueblo inglés porque su marido está en peligro, pero el encuentro acaba comprometiendo a todos y revelando tensiones personales mediante diálogos cargados de humor.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de El dilema (Hispánica) es de tapa blanda y contiene 256 páginas. Alfaguara la publica en castellano, en un volumen físico de extensión moderada que permite leer por sesiones y conservar el ejemplar en papel.",
+      "texto": "Alfaguara publica El dilema (Hispánica) en tapa blanda y Kindle. La edición física de la novela de Rodrigo Muñoz Avia consta de 256 páginas en castellano, mientras que Kindle ofrece la versión digital del mismo título.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
         "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El dilema (Hispánica) comparte autor con Cactus (Hispánica) y Psiquiatras, psicólogos y otros enfermos (Hispánica), ambos de Rodrigo Muñoz Avia. Los tres permiten continuar con la misma firma literaria; El dilema (Hispánica) se distingue por su título y su extensión documentada de 256 páginas.",
+      "texto": "Psiquiatras, psicólogos y otros enfermos (Hispánica) comparte con El dilema (Hispánica) la autoría de Rodrigo Muñoz Avia y su pertenencia a Hispánica. Los títulos plantean asuntos distintos: el primero hace referencia a profesionales de la salud mental, mientras que El dilema desarrolla un reencuentro de antiguos compañeros en un pueblo inglés que desemboca en una decisión peligrosa para el grupo.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420402451",
         "isbn-9788420476278"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ab0263be9c2edc7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6d06661208cf31d0",
+  "origen": "copilot-web"
 }

@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer un clásico de Gustave Flaubert en castellano y disfruta de la narrativa contemporánea centrada en personajes. No encaja con quien busque una trama rápida de misterio o una novedad, porque la editorial lo incluye entre los clásicos.",
+      "texto": "Madame Bovary (VINTAGE), de Gustave Flaubert, pertenece a la narrativa clásica y se presenta dentro de la línea VINTAGE. Esta edición se orienta a lectores adultos interesados en una obra literaria clásica publicada por Newton Compton Editores.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, una edición de Newton Compton Editores con 384 páginas. Esa encuadernación sostiene bien un volumen de esa extensión para una lectura pausada en casa y para conservarlo en la estantería.",
+      "texto": "Madame Bovary (VINTAGE) se presenta en tapa dura y tiene 384 páginas. Newton Compton Editores publicó esta edición en castellano el 11 de mayo de 2026, con Gustave Flaubert como autor y VINTAGE como identificación editorial.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "edicion"
+        "fecha_publicacion",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anna Karénina (VINTAGE) comparte con Madame Bovary (VINTAGE) su pertenencia a la línea VINTAGE y su clasificación como narrativa clásica. Lev Tolstói firma la primera obra y Gustave Flaubert la segunda; ambas se presentan mediante el nombre de su personaje titular, lo que permite identificarlas dentro de esta selección de clásicos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388015878"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ae0b6f62dd1d4956",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

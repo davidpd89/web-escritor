@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "encaja con lectores adultos de ciencia ficción que aceptan 420 páginas de Pablo Loperena y un escenario anunciado como La Isla Grande en el mar eterno: 27. la extensión pide dedicarle varias sesiones, no una lectura de una tarde. no encaja con quien busca un libro breve, realismo sin elementos especulativos o una historia infantil.",
+      "texto": "Pablo Loperena firma La Isla Grande en el mar eterno: 27, una propuesta extensa de 420 páginas. El título lo identifica como el n.º 27, un dato a tener en cuenta antes de empezar por este volumen.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "solo consta en tapa blanda, en la edición de Insólita Editorial, con 420 páginas. la cubierta flexible hace más llevadero un volumen largo si se lee en transporte o se mueve entre casa y fuera. quien prefiera pantalla tendrá que quedarse con el papel, porque no consta otra opción entre los formatos disponibles.",
+      "texto": "420 páginas en tapa blanda forman la edición de Insólita Editorial de La Isla Grande en el mar eterno: 27, de Pablo Loperena. Es el único formato recogido, sin Kindle ni audiolibro entre los formatos disponibles. La publicación editorial data de 2024-10-28 y el idioma es castellano.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agente del tiempo, de Brenda Peynado, comparte vecindad de catálogo con La Isla Grande en el mar eterno: 27. Frente a ese título suelto, el de Pablo Loperena lleva el 27 incorporado a su propio nombre.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412931457"
       ]
     }
   ],

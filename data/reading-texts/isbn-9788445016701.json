@@ -4,21 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca un libro de familia y crianza de Jorge Vesterra, con 320 páginas en Minotauro. El título ¡Yo soy tu padre! (Biblioteca No Ficción) sitúa al padre en primer plano. No es para quien quiera una novela o un texto breve sobre embarazo.",
+      "texto": "Jorge Vesterra plantea ¡Yo soy tu padre! (Biblioteca No Ficción) desde la paternidad anunciada en el título. Minotauro lo incluye en familia y crianza y también en ocio y tiempo libre, con 320 páginas. La salida registrada, del 2024-02-07, se presenta en castellano dentro de Biblioteca No Ficción.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
         "editorial",
-        "titulo"
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 320 páginas se pueden consultar por partes en casa y llevar a otra habitación sin peso extra. La cubierta flexible facilita abrirlo, releer pasajes y marcar páginas. Para uso continuado, es más práctico que una edición rígida de ese grosor.",
+      "texto": "320 páginas en tapa blanda forman la única presentación de Minotauro para ¡Yo soy tu padre! (Biblioteca No Ficción). Jorge Vesterra aparece en esa referencia del 2024-02-07, sin Kindle ni audiolibro consignados. El ISBN 9788445016701 señala el tomo en castellano.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Madre de dragones (Biblioteca No Ficción), de Susana Vallejo, comparte Biblioteca No Ficción, pero pone a una madre de dragones frente al padre de Jorge Vesterra. El camino del artista para padres: Ayuda a tus hijos a descubrir su talento con el método que usan los grandes creadores (Best Seller | No Ficción), de Julia Cameron, se centra en el talento de los hijos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445016824",
+        "isbn-9788466372619"
       ]
     }
   ],

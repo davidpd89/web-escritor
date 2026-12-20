@@ -1,39 +1,47 @@
 {
   "id": "isbn-9781955761581",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en religión y espiritualidad y en Juan Wesley. El título lo identifica como el Tomo XIV, así que no es el punto de entrada si se busca empezar por el principio.",
+      "texto": "Juan Wesley da nombre a Las Obras de Juan Wesley - Tomo XIV: 14, un volumen de religión y espiritualidad de 322 páginas. El título lo identifica como el tomo XIV dentro de sus obras.",
       "evidencias": [
-        "categorias",
         "autores",
-        "titulo"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda para un volumen de 322 páginas de Juan Wesley, pensado más para lectura continuada y consulta en casa que para llevar a diario. La cubierta flexible aligera un tomo ya grueso y permite abrirlo sobre la mesa. Quien lo consulte a menudo debe valorar que ese formato se marca antes que uno rígido.",
+      "texto": "322 páginas en tapa blanda reúnen Las Obras de Juan Wesley - Tomo XIV: 14 en la salida de Wesley Heritage Foundation, Inc del 2024-08-26. Juan Wesley se lee aquí en castellano y solo en papel, sin Kindle ni audiolibro listados. El ISBN 9781955761581 identifica ese tomo concreto dentro de sus obras.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley, de William Jones, por ocuparse también de Wesley. Este tomo se diferencia porque reúne obras de Juan Wesley en lugar de una guía de estudio.",
+      "texto": "\"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley, de William Jones, funciona como guía de estudio de las obras, frente al tomo XIV firmado por Juan Wesley. Marcas de un Movimiento, de Winfield Bevins, se acerca en el terreno religioso, aunque su título habla de un movimiento y no de las obras de Wesley.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9781955761604"
+        "isbn-9781955761604",
+        "isbn-9781955761437"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dfd94233dbc38bdf",
+  "fuente_hash": "d7e0334f9ddc400f",
   "origen": "meta-web"
 }

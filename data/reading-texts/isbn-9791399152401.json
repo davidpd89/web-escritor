@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic y novela gráfica breve sobre el trabajo, con Voy a partirle la cara a mi jefe de Jose Ángel Ares, Abel Alves. No encaja con quien quiere novela extensa o manual de autoayuda al uso, porque consta de 136 páginas y Grafito Editorial lo encuadra en Cómic y novela gráfica.",
+      "texto": "Un conflicto laboral llevado al extremo vertebra Voy a partirle la cara a mi jefe, firmado por Jose Ángel Ares y Abel Alves. Su cruce entre narrativa contemporánea, cómic y novela gráfica atrae a quienes leen ficción gráfica sobre tensiones en el trabajo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda: las 136 páginas de Voy a partirle la cara a mi jefe de Grafito Editorial se leen de una sentada y dejan ver el dibujo tal como lo edita Grafito Editorial. Con 136 páginas en castellano, es fácil de guardar, de prestar y de llevar en la mochila.",
+      "texto": "Grafito Editorial publica Voy a partirle la cara a mi jefe en tapa blanda con 136 páginas en castellano. El catálogo no contempla alternativa en tapa dura, Kindle ni audiolibro para esta obra.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Pura locura: Anna supera la ansiedad (Cómic), de Tereza Kopecká, Tomáš Kopecký, Voy a partirle la cara a mi jefe canaliza el malestar desde el choque frontal con la jefatura en una entrega única. Frente a Consumida, de Alison Bechdel, mantiene un formato breve de 136 páginas centrado en el conflicto laboral.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "idioma",
-        "formato_edicion"
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788418266300",
+        "isbn-9788419940865"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "97a4c12126ba1500",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

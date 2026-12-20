@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se reconozca en el tema de los hijos punkis que no tuvimos y busque textos breves para leer a ratos, en 192 páginas de Javier Pillastre. No encaja con quien quiera seguir una sola historia larga de principio a fin.",
+      "texto": "Todos los hijos punkis que no tuvimos: 55 junta hijos punkis no tenidos con el número 55 en el título de Javier Pillastre. Pez de Plata lo acerca a narrativa contemporánea en la clasificación recogida, con 192 páginas en castellano. La fecha es 2025-06-02.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "autores"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda en la edición de Pez de Plata, sin alternativa en pantalla entre los formatos citados. Sus 192 páginas lo dejan ligero para llevarlo a diario, leerlo por piezas en trayectos y terminarlo sin cargar un volumen grueso. Como regalo ocupa poco y no pide el cuidado de un ejemplar de colección.",
+      "texto": "Pez de Plata presenta el volumen en tapa blanda de 192 páginas, con fecha 2025-06-02. Está en castellano y firmado por Javier Pillastre. Los formatos disponibles se limitan a esa encuadernación, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con pájaros muertos dibujo coronas: 54 precede en un número al 55 y cambia los hijos punkis por pájaros muertos y coronas. Cuentos de vida, de Javier Bru Peral, titula desde los cuentos de vida sin numeración.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412889987",
+        "isbn-9791388411984"
       ]
     }
   ],

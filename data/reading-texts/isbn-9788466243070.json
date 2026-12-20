@@ -4,27 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca recetas vinculadas a dibujos animados y un libro de cocina para usar en casa. No encaja con quien prefiera un recetario general sin esa referencia a los dibujos animados.",
+      "texto": "Foodanime, de Cusseau Clement, reúne recetas de tus dibujos animados favoritos en 192 páginas y como número 5 de Hobbies. Quien cocina desde dibujos animados encuentra un recetario clasificado en Cocina y Ocio y tiempo libre.",
       "evidencias": [
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "contenido_y_uso",
-      "texto": "Reúne recetas de dibujos animados en 192 páginas, según indica el título Foodanime: Las Recetas de tus Dibujos Animados Favoritos: 5 (Hobbies). Sirve como recetario de consulta, dentro de cocina y ocio y tiempo libre.",
-      "evidencias": [
-        "titulo",
+        "autores",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, un formato que aguanta mejor el uso repetido en la cocina y el regalo. Sus 192 páginas se consultan como libro físico, sin opción de lectura en el móvil entre los formatos disponibles.",
+      "modulo": "contenido_y_uso",
+      "texto": "Las recetas de dibujos animados favoritos forman el contenido de Foodanime dentro de la colección Hobbies, donde ocupa el número 5. Libsa lo clasifica en Cocina y Ocio y tiempo libre, con Cusseau Clement como autor.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "192 páginas en tapa dura de Libsa forman Foodanime, número 5 de Hobbies, sin Kindle entre los formatos disponibles. Cusseau Clement firma la edición en castellano fechada el 2023-05-17, con ISBN 9788466243070. Es, por tanto, un recetario impreso en un solo formato.",
+      "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 Recetas de tus Pelis Favoritas: 1 (Recetas Animadas), de María Mañeru Cámara, toma recetas de pelis y las cuenta: 25. Foodanime, de Cusseau Clement, se limita a dibujos animados favoritos dentro de Hobbies.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466244671"
       ]
     }
   ],

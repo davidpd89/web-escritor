@@ -1,26 +1,46 @@
 {
   "id": "isbn-9791399038118",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio y narrativa contemporánea atraídos por un título como 1001 Maneras de matarte. No encaja con quien busque ocio práctico, deporte o lectura infantil.",
+      "texto": "1001 Maneras de matarte, de Lourdes Tello, se sitúa en el ámbito del misterio y la narrativa contemporánea según su descripción editorial. El título introduce una referencia a distintas maneras de matar, mientras que su clasificación comercial también lo vincula al ocio y las aficiones.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 274 páginas se llevan con comodidad para leer fuera de casa. Es un formato adecuado para lectura seguida sin pantalla.",
+      "texto": "Las 274 páginas de 1001 Maneras de matarte se presentan en tapa blanda. Suseya Ediciones publica esta edición en castellano, con ISBN 9791399038118 y fecha de publicación 2025-06-20.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "SOPACRIMEN: Mansiones de lujo (Inglaterra y Escocia), de Inspector Lara, comparte con 1001 Maneras de matarte el ámbito del misterio y los asuntos criminales. El primero identifica las mansiones de lujo de Inglaterra y Escocia como marco, mientras que el libro de Lourdes Tello presenta desde su título distintas formas de matar y está clasificado editorialmente como misterio y narrativa contemporánea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409930340"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3b009e3eabb2867",
-  "origen": "meta-web"
+  "fuente_hash": "4bd5866951d99f5c",
+  "origen": "copilot-web"
 }

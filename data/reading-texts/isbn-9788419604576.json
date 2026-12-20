@@ -1,35 +1,44 @@
 {
   "id": "isbn-9788419604576",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un relato de experiencia en religión y espiritualidad contado en primera persona; Un legado sagrado: Relato de experiencia, de Delma S. Freyre Lira, consta de 128 páginas. No encaja con quien busca una novela de ficción o un estudio doctrinal extenso.",
+      "texto": "Un legado sagrado: Relato de experiencia presenta su contenido como relato de una experiencia, según el propio subtítulo. Delma S. Freyre Lira firma esta obra breve dentro de religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un legado sagrado: Relato de experiencia, de Delma S. Freyre Lira, solo está en Tapa blanda, con 128 páginas, en castellano y publicado por Ediciones León Alado el 2026-11-10. Al ser un relato de 128 páginas dentro de religión y espiritualidad, la tapa blanda pesa poco, se subraya sin abrirse del todo y se relee fuera de casa con facilidad.",
+      "texto": "128 páginas componen Un legado sagrado: Relato de experiencia en tapa blanda, con ISBN 9788419604576. Ediciones León Alado lo publica en castellano con fecha 2026-11-10, sin versión en Kindle recogida.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las variedades de la experiencia religiosa: Un estudio de la naturaleza humana (El velo de Isis), de William James, también aborda la experiencia religiosa, pero como estudio de la naturaleza humana. Un legado sagrado: Relato de experiencia se presenta, en cambio, como relato de experiencia de Delma S. Freyre Lira.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413055688"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e295aca6a4262cf4",
+  "fuente_hash": "7a7800da70400a8d",
   "origen": "meta-web"
 }

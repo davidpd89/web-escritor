@@ -4,25 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En ruta sin cobertura está orientado a quienes buscan poesía en castellano de extensión contenida. Sus 104 páginas ofrecen una alternativa a las lecturas narrativas largas, especialmente para quienes prefieren dedicar periodos breves a la literatura.",
+      "texto": "En ruta sin cobertura, de María del Rosario Martín Muñoz, pertenece a la poesía. El título combina la idea de desplazamiento con la ausencia de cobertura, una imagen que define su presentación literaria. Con M de Mujer Editorial publica esta obra dentro del ámbito poético.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 104 páginas, la edición en tapa blanda es manejable para leer durante desplazamientos. El formato impreso permite conservar anotaciones y recuperar los pasajes señalados en lecturas posteriores.",
+      "texto": "En ruta sin cobertura reúne 104 páginas en tapa blanda. Con M de Mujer Editorial publica esta obra de María del Rosario Martín Muñoz en castellano, con fecha editorial de 2026-10-01. La edición corresponde al ISBN 9791388226267.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a7262ec670719164",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

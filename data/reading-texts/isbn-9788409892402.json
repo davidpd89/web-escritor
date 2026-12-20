@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Romance con Misterio y thriller en serie y quiere empezar por Una llama en la sangre: 1 (Ecos de dolor y furia) de Sra. Aradia XX. Quien no quiera una entrega inicial de saga extensa de 590 páginas encontrará otras novelas más breves.",
+      "texto": "Sra. Aradia XX inicia Ecos de dolor y furia con Una llama en la sangre, identificado como 1 en el título. Aradia lo clasifica en misterio y romance dentro de un volumen de 590 páginas. Quien empiece la serie debe contar con esa extensión desde el primer número.",
       "evidencias": [
-        "categorias",
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda sus 590 páginas pesan en mano pero facilitan la lectura continuada de Aradia. Al estar solo en Tapa blanda entre los formatos disponibles, no hay opción en tapa dura ni en audiolibro para este título.",
+      "texto": "590 páginas en tapa blanda forman la edición de Aradia en castellano. Una llama en la sangre no aparece en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando nadie mira: Una historia oscura de fantasía, romance y misterio sobrenatural.: 1 (Saga en las sombras) anuncia fantasía y misterio sobrenatural en su subtítulo. Una llama en la sangre: 1 (Ecos de dolor y furia), de Sra. Aradia XX, anuncia en cambio dolor y furia en el nombre de su serie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409912780"
       ]
     }
   ],

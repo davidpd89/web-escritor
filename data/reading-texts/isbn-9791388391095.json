@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano poesía breve firmada por Ramón y recogida como Juvenil; sus 60 páginas se leen en ratos cortos y sin seguir trama. No encaja si se espera una novela extensa o una historia con personajes y desenlace.",
+      "texto": "Ramón firma Después del corazón, un libro de poesía incluido por la editorial en novela juvenil y poesía. Su extensión breve marca una lectura poética juvenil, no una novela desarrollada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Después del corazón solo figura en Tapa blanda, edición de Editorial Cuadranta con 60 páginas fáciles de subrayar y prestar. Ese acabado aguanta mejor el uso en papel y el regalo que una lectura en el móvil.",
+      "texto": "Ramón publica Después del corazón con Editorial Cuadranta solo en tapa blanda. Son 60 páginas en castellano de poesía incluida también en novela juvenil. No hay Kindle ni audiolibro para este libro breve.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desde la grieta comparte el terreno poético breve que sugiere su título, mientras Después del corazón pone el corazón en el centro desde la portada. Con todo tu corazón: Una oda al amor: 334 (ITES) también nombra el corazón, pero lo plantea como oda al amor.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387951665",
+        "isbn-9791388202872"
       ]
     }
   ],

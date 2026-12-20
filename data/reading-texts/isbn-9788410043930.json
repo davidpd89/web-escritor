@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en BMW Motorrad y en la historia sobre dos ruedas, en 224 páginas de Christopher P. Baker. Quien no busque motocicletas o prefiera ficción no encontrará aquí su tema.",
+      "texto": "Christopher P. Baker recorre la trayectoria de BMW Motorrad. Leyenda sobre dos ruedas en un volumen de 224 páginas. Encaja con quien busca historia de motor y afición sobre ruedas sin un tratado enciclopédico. Editorial Base firma la edición en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "BMW Motorrad. Leyenda sobre dos ruedas, de Christopher P. Baker, viene en tapa dura en la edición de Editorial Base, con 224 páginas en castellano. La cubierta rígida lo hace apto para consultar en casa, abrirlo repetidas veces, conservarlo en la estantería y regalarlo a quien se interese por BMW Motorrad. Para llevarlo en trayectos cortos resulta menos práctico que un libro de bolsillo, y no figura otro formato disponible.",
+      "texto": "Con tapa dura se presenta BMW Motorrad. Leyenda sobre dos ruedas como único formato disponible. Suma 224 páginas editadas por Editorial Base el 2026-09-14 bajo el ISBN 9788410043930.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de 366 historias del fútbol mundial que deberías conocer (Divulgación), de Alfredo Relaño: 366 historias del fútbol mundial que deberías conocer (Divulgación), de Alfredo Relaño., estructurado como efemérides, este libro sigue el hilo de una sola marca en 224 páginas. Con Atlas y Cronos: 1000 preguntas para mentes inquietas, de Abel Segura: Atlas y Cronos: 1000 preguntas para mentes inquietas, de Abel Segura. se separa por su foco temático monográfico.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788467076899",
+        "isbn-9791388013508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab84a76df7872fd7",
-  "origen": "meta-web"
+  "fuente_hash": "81336346cb22dbe3",
+  "origen": "gemini-web"
 }

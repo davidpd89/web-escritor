@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia literaria, la edición de textos y el papel de los editores en la transmisión de una obra. Su enfoque ensayístico sobre sor Juana lo distingue de una antología poética o de una lectura centrada exclusivamente en los acontecimientos biográficos.",
+      "texto": "Jorge Gutiérrez Reyna estudia La invención de sor Juana (sus ediciones, sus editores, sus textos) / The Invention of Sor Juana desde ediciones, editores y textos. Es un ensayo de 456 páginas para quien sigue la transmisión de una obra clásica.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 456 páginas de ensayo sobre textos, ediciones y editores. Su extensión permite organizar la lectura en sesiones de estudio y utilizar marcadores físicos para recuperar pasajes relacionados con cuestiones editoriales concretas.",
+      "texto": "Lumen publica La invención de sor Juana (sus ediciones, sus editores, sus textos) / The Invention of Sor Juana en tapa blanda. El ensayo en castellano suma 456 páginas sin otro formato registrado.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "editorial",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El infinito en un junco: La invención de los libros en el mundo antiguo: 105 (Biblioteca de Ensayo / Serie mayor), de Irene Vallejo, comparte la palabra invención ligada a libros. La invención de sor Juana (sus ediciones, sus editores, sus textos) / The Invention of Sor Juana se estrecha a sor Juana y a sus editores.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417860790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f3b716df3335eb55",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

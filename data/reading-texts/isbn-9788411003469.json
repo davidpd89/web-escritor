@@ -4,35 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de ensayo centrados en economía y política que busquen un texto de 384 páginas en español. Quien prefiera ficción o un acercamiento ajeno al debate ideológico encontrará poco terreno común. La publicación de Booket llegó el 2025-03-19.",
+      "texto": "Alberto Garzón plantea en Por qué soy comunista: Edición actualizada con nuevo prólogo (Ciencias Humanas y Sociales) una reflexión política y económica. Se dirige a lectores interesados en ensayo, economía y actualidad.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion"
+        "autores",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Corresponde a Por qué soy comunista: Edición actualizada con nuevo prólogo (Ciencias Humanas y Sociales), de Alberto Garzón, en libro de bolsillo de Booket. Reúne 384 páginas e incorpora un prólogo nuevo respecto a planteamientos previos. La fecha editorial registrada es 2025-03-19.",
+      "texto": "Booket publica esta entrega el 2025-03-19 en castellano con nuevo prólogo y 384 páginas. La ficha la cataloga como Libro de bolsillo · Booket dentro de Ciencias Humanas y Sociales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
         "editorial",
+        "fecha_publicacion",
+        "idioma",
         "numero_paginas",
-        "fecha_publicacion"
+        "edicion",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en edición de bolsillo de 384 páginas a cargo de Booket. Facilita el subrayado, el transporte diario y la consulta de notas sin el peso de una tapa dura. No se listan versiones en Kindle ni en audiolibro.",
+      "texto": "Libro de bolsillo · Booket define la única opción disponible para Por qué soy comunista: Edición actualizada con nuevo prólogo (Ciencias Humanas y Sociales), de Alberto Garzón. Sus 384 páginas en castellano, fechadas el 2025-03-19 bajo el ISBN 9788411003469, incorporan nuevo prólogo en formato tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "edicion",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Economía versus política: Peligros de las medidas que los economistas aconsejan a los políticos (ENSAYO), de Daron Acemoglu, James A. Robinson, coincide en el cruce entre economía y decisión pública. Por su parte, Comunismo de la salud (GENERAL), de Beatrice Adler-Bolton, Artie Vierkant, acota el debate a la esfera sanitaria.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387872762",
+        "isbn-9788412818796"
       ]
     }
   ],

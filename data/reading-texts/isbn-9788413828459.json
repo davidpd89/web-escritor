@@ -1,31 +1,44 @@
 {
   "id": "isbn-9788413828459",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Julia González Vaca, Rosa Martínez Sellarés, Misericordia García Hernández y Carmen María Sarabia Cobo firman un manual sobre enfermería y envejecimiento. Quien no estudie o trabaje en ese ámbito encontrará un texto profesional, no divulgación general.",
+      "texto": "Julia González Vaca, Rosa Martínez Sellarés, Misericordia García Hernández y Carmen María Sarabia Cobo firman Enfermería y envejecimiento para Elsevier. El tema queda acotado a enfermería aplicada al envejecimiento, no a geriatría en general.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Enfermería y envejecimiento, de Julia González Vaca, Rosa Martínez Sellarés, Misericordia García Hernández y Carmen María Sarabia Cobo, viene en tapa blanda de Elsevier con 310 páginas. Para un manual de formación, el papel permite anotar al margen, poner pestañas y consultar un apartado durante el estudio o el trabajo. No hay Kindle disponible para buscar términos en pantalla ni llevarlo sin peso.",
+      "texto": "Elsevier da a elegir entre 310 páginas en tapa blanda y Kindle para Enfermería y envejecimiento, manual en castellano firmado por Julia González Vaca, Rosa Martínez Sellarés, Misericordia García Hernández y Carmen María Sarabia Cobo. La publicación editorial consta el 13 de febrero de 2026, dentro de ciencia según la editorial. Audiolibro no figura entre las dos opciones.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
         "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuidados de enfermería en pacientes críticos con shock hipovolémico comparte el campo de enfermería con Enfermería y envejecimiento. Cambia el paciente: críticos con shock hipovolémico frente a envejecimiento en el título de Elsevier.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388402883"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3faf7e0cddca362d",
+  "fuente_hash": "f0b4b02fce3c47ad",
   "origen": "meta-web"
 }

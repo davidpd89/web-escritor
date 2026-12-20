@@ -1,31 +1,44 @@
 {
   "id": "isbn-9788408269908",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere una guía de bolsillo de Berlín para llevar en la mano durante paseos cortos, con 192 páginas. No encaja con quien necesita una guía extensa de país, porque el libro de Andrea Schulte-Peevers se incluye en viajes y se centra en la ciudad.",
+      "texto": "Berlín de cerca 7 concentra la guía en una ciudad y en el formato De cerca de Lonely Planet, con Andrea Schulte-Peevers como autora. Sus 192 páginas marcan una cobertura urbana más breve que una guía de país.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Berlín de cerca 7 (Guías De cerca Lonely Planet) ocupa poco espacio con sus 192 páginas y resiste el uso en calle. Solo consta ese formato, editado por Geoplaneta en castellano.",
+      "texto": "192 páginas en tapa blanda componen Berlín de cerca 7 (Guías De cerca Lonely Planet), de Andrea Schulte-Peevers, editado por Geoplaneta el 5 de julio de 2023. Esta séptima entrega en castellano se cita solo en tapa blanda, sin Kindle ni tapa dura entre los formatos citados.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las Vegas De cerca 1 (Guías De cerca Lonely Planet) comparte la serie De cerca y a Andrea Schulte-Peevers, pero cambia Berlín por Las Vegas. Alemania 7: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) amplía el marco de la ciudad a todo el país.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408179801",
+        "isbn-9788408288367"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b0cb2fd6372c2629",
+  "fuente_hash": "e35b46d48f5022f2",
   "origen": "meta-web"
 }

@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuadra con quien quiere entender clima y decisiones en el Mediterráneo desde la ciencia. La inteligencia climática. Ciencia y decisiones para un Mediterráneo en transformación (Ágora), de Samira Khodayar Pardo, con 152 páginas, es lectura de divulgación; no encaja con quien busca ficción o manual técnico extenso.",
+      "texto": "Samira Khodayar Pardo expone cómo se articulan la ciencia y las decisiones ante un Mediterráneo en transformación en La inteligencia climática. Ciencia y decisiones para un Mediterráneo en transformación (Ágora). Cuenta con 152 páginas editadas por Tirant Humanidades en castellano. Responde a quienes buscan un texto breve sobre procesos climáticos de esta cuenca.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda. Con 152 páginas, La inteligencia climática. Ciencia y decisiones para un Mediterráneo en transformación (Ágora) se lee en pocas sentadas y se marca fácil, sin opción en tapa dura, Kindle o audiolibro en los formatos disponibles.",
+      "texto": "Se comercializa en Tapa blanda por Tirant Humanidades, con 152 páginas en castellano y fecha de publicación 2026-10-01. La referencia de esta edición es el ISBN 9791370386900, sin otras modalidades listadas. Quien busque el volumen se atiene a esta única presentación impresa.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con El tictac climático: La transformación del planeta y el destino que nos espera (Divulgación), de Mar Gómez, en el tratamiento divulgativo del cambio climático. Se distingue de ese volumen y de El libro de la esperanza climática: Una guía para quienes no quieren rendirse frente a la crisis / The Book of Climate Hope, de Pablo Montano, por anclar el debate en el ámbito mediterráneo y en la toma de decisiones vinculada a él.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073862417",
+        "isbn-9791387775049"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "494826106fcdcfd5",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

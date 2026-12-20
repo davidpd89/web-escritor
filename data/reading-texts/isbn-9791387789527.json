@@ -4,38 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue a Emil Lask y quiere profundizar en el ámbito de dominio de la forma lógica. No encaja con quien busque una lectura breve de iniciación, porque son 296 páginas en tapa blanda con desarrollo sistemático.",
+      "texto": "Especialistas en teoría del conocimiento y fenomenología encontrarán en La lógica de la filosofía y la teoría de las categorías: Un estudio sobre el ámbito de dominio de la forma lógica (Fenomenologia y metafísica) un tratado técnico de Emil Lask. El volumen de 296 páginas editado por Guillermo Escolar Editor exige familiaridad con el análisis categorial y la forma lógica.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "numero_paginas",
-        "formato_edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda qué abarca la forma lógica y cuál es su ámbito de dominio según la propuesta de Emil Lask. El planteamiento se centra en la lógica de la filosofía y sitúa el estudio entre fenomenología y metafísica, tal como indica el propio título.",
+      "texto": "Emil Lask delimita en La lógica de la filosofía y la teoría de las categorías: Un estudio sobre el ámbito de dominio de la forma lógica (Fenomenologia y metafísica) el alcance de la forma lógica sobre el resto de conceptos. Este estudio de 296 páginas mantiene el tono doctrinal y el público especializado de su autoría, publicado en castellano el 2026-04-16.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa blanda de Guillermo Escolar Editor, con 296 páginas en castellano y publicación del 2026-04-16. Ese formato permite subrayar y anotar el estudio sobre el ámbito de dominio de la forma lógica y llevarlo en la mochila, con mejor manejabilidad para lectura de estudio que una tapa dura más pesada.",
+      "texto": "Tapa blanda define la única edición registrada en el catálogo para La lógica de la filosofía y la teoría de las categorías: Un estudio sobre el ámbito de dominio de la forma lógica (Fenomenologia y metafísica), con 296 páginas. Guillermo Escolar Editor fija esta presentación en castellano con fecha 2026-04-16 y ISBN 9791387789527.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "editorial",
         "idioma",
         "fecha_publicacion",
-        "edicion",
-        "titulo"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La filosofía trascendental a debate: Perspectivas fenomenológicas y hermenéuticas (Fenomenología y metafísica), de Stefano Cazzanelli, François Jaran comparte el horizonte fenomenológico, pero la obra de Emil Lask concentra su argumento en un único estudio de 296 páginas sobre la forma lógica. Frente a Cornucopia de aforismos: Breviario de Diego Moldes (Análisis y crítica), de Diego Moldes, mantiene un desarrollo doctrinal continuo en lugar de piezas breves.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387789466",
+        "isbn-9791387789558"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9b0333dba294b973",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

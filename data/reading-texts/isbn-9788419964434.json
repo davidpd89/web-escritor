@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "64 páginas hacen de La taberna de Shiduri: 39 (Cálamo poesía), de Santiago Elso Torralba, un libro breve de poesía. Quien quiere una lectura poética corta encaja; quien busca cien poemas o sones para varios poetas tiene opciones más amplias.",
+      "texto": "La taberna de Shiduri: 39 (Cálamo poesía) es una obra poética de Santiago Elso Torralba. Su título sitúa una taberna asociada a Shiduri como referencia literaria y la identifica con Cálamo poesía. Se orienta a lectores adultos interesados en poesía construida alrededor de imágenes y referencias simbólicas.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Santiago Elso Torralba firma 64 páginas de poesía en tapa blanda de Menoscuarto Ediciones. Su brevedad permite llevarlo encima, leerlo entero en una pausa y releerlo sin la carga de un poemario extenso. Los formatos disponibles se limitan a ese ejemplar en papel, sin versión para pantalla.",
+      "texto": "La taberna de Shiduri: 39 (Cálamo poesía) tiene 64 páginas en tapa blanda. Menoscuarto Ediciones publica esta edición en castellano de Santiago Elso Torralba, fechada en enero de 2026. El volumen incorpora la identificación 39 (Cálamo poesía), que permite distinguirlo dentro de la colección.",
       "evidencias": [
+        "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias",
         "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Entonces y ahora: 40 (Cálamo poesía) comparte con La taberna de Shiduri: 39 (Cálamo poesía) su pertenencia a Cálamo poesía y su presentación como obra poética. Carlos Pujol plantea desde el título una relación entre pasado y presente, mientras que Santiago Elso Torralba utiliza una taberna asociada a Shiduri como referencia central. La diferencia está entre una oposición temporal y una imagen vinculada a un lugar concreto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419964465"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "67c0e4ec47deedf1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

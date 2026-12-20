@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere conocer la vida de Roberto Bolaño a través de una biografía de Jose Serralvo. Quien busque solo sus novelas o un relato breve sobre el autor encontrará aquí un recorrido más amplio.",
+      "texto": "La sombra de los perros románticos: La biografía definitiva sobre Roberto Bolaño, de Jose Serralvo, se centra en la vida de Roberto Bolaño. Su planteamiento biográfico sitúa al escritor como objeto de estudio y relaciona su figura con la expresión «perros románticos» del título. La obra se orienta al conocimiento de su trayectoria personal.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 384 páginas para una lectura pausada y para consultar capítulos concretos. Ese único formato conviene a quien lo lee en casa y quiere marcar pasajes.",
+      "texto": "La sombra de los perros románticos: La biografía definitiva sobre Roberto Bolaño tiene 384 páginas en tapa blanda. Navona Editorial publica esta edición de Jose Serralvo en castellano. El ISBN 9788410180918 identifica el volumen biográfico dedicado a Roberto Bolaño.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El humor de Borges: 103 (Los Cuatro Vientos), de Roberto Alifano, comparte con La sombra de los perros románticos: La biografía definitiva sobre Roberto Bolaño el interés por una figura literaria concreta. Roberto Alifano delimita su aproximación a Borges mediante el humor, mientras que Jose Serralvo plantea una biografía de Roberto Bolaño. La diferencia está entre estudiar un aspecto particular de un escritor y abordar su trayectoria vital.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388381294"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9450cde943a06730",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

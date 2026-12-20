@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cuidar su salud desde cuatro pilares y prefiere un planteamiento práctico de Dr. José Abellán. Quien busque ficción o un recetario concreto encontrará otro tipo de libro en este catálogo.",
+      "texto": "El corazón y sus 4 pilares para vivir en plena forma centran el libro de Dr. José Abellán. Salud de hierro es la meta formulada en el subtítulo. Autoayuda y salud enmarcan sus 320 páginas con esa pauta numerada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Penguin Bolsillo reúne en 320 páginas los 4 pilares de Dr. José Abellán en un libro de bolsillo que cabe en una bolsa y se consulta por apartados. La versión Kindle lleva ese mismo texto en el móvil, sin añadir un volumen físico al equipaje.",
+      "texto": "Penguin Bolsillo lo presenta como libro de bolsillo de 320 páginas, en tapa blanda. Kindle también está disponible.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
         "edicion",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al compararlo con Vive sin inflamación: Identifica las causas, equilibra tu sistema inmune y activa tu salud (Best Seller | No Ficción), de Dra. Irene Sendino, ambos prometen en el título una acción sobre la salud. Abellán se concentra en el corazón; Sendino, en la inflamación y el sistema inmune.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387871116"
       ]
     }
   ],

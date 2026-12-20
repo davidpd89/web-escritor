@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a Friedrich Nietzsche en Así habló Zaratustra: Un Libro Para Todos Y Para Ninguno, una obra de filosofía de 560 páginas. Exige tiempo y relectura, así que no funciona como primera toma de contacto breve ni como lectura ligera de trayecto. No encaja con quien busca una novela, un resumen divulgativo o un ensayo corto.",
+      "texto": "Zaratustra habla en Así habló Zaratustra: Un Libro Para Todos Y Para Ninguno, de Friedrich Nietzsche. Es filosofía en 560 páginas, con ese subtítulo que delimita su destinatario de forma paradójica.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,29 +14,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Penguin Clásicos es un libro de bolsillo en tapa blanda, pese a sus 560 páginas, así que el papel es manejable pero el lomo es grueso. Encaja si se va a subrayar, anotar y volver sobre pasajes en casa. No consta versión digital, por lo que no se puede aligerar el peso leyéndolo en el móvil.",
+      "texto": "560 páginas en libro de bolsillo componen Así habló Zaratustra: Un Libro Para Todos Y Para Ninguno, de Friedrich Nietzsche. Penguin Clásicos lo publicó en castellano el 2022-09-15, en tapa blanda. Aunque sea bolsillo, su extensión supera las quinientas páginas.",
       "evidencias": [
-        "editorial",
+        "numero_paginas",
         "edicion",
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se pone junto a Escritos sobre Wagner (Filosofía - Los esenciales de la Filosofía), del mismo Friedrich Nietzsche. Se diferencia en el asunto: aquí habla Zaratustra y allí el centro es Wagner.",
+      "texto": "Escritos sobre Wagner (Filosofía - Los esenciales de la Filosofía), de Friedrich Nietzsche, se centra en Wagner. El viajero y su sombra: 90 (NUEVA FONTANA), también de Friedrich Nietzsche, cambia el foco a un viajero y su sombra.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788430994182"
+        "isbn-9788430994182",
+        "isbn-9788416827954"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e10f01853df4a2dc",
+  "fuente_hash": "bbd50b976659c3f3",
   "origen": "meta-web"
 }

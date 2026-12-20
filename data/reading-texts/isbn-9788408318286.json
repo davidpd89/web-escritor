@@ -4,19 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romántica contemporánea que siguen una serie, ya que el título lo identifica como el n.º 2 de El mercado de novias. No encaja con quien busca una historia cerrada en un solo volumen breve, porque tiene 464 páginas y forma parte de esa secuencia.",
+      "texto": "Votos de acero es el título que lo identifica como el n.º 2 de El mercado de novias, de Miss Red. Conviene llegar desde el volumen anterior si se quiere seguir la serie Romántica Contemporánea en orden, con 464 páginas de romance.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se leen sus 464 páginas en papel y se guarda junto al resto de la serie. En Kindle se lleva entero en el móvil o el lector electrónico, y en audiolibro se puede seguir la historia escuchando en lugar de leyendo.",
+      "texto": "Esencia publica Votos de acero en tapa blanda, Kindle y audiolibro. Las 464 páginas impresas contrastan con la escucha completa en audiolibro para esta entrega de Miss Red.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dime que me quede (Romántica Contemporánea), de Donna Kenci, comparte colección con El mercado de novias, 2. Votos de acero (Romántica Contemporánea). La diferencia práctica es la numeración: el libro de Miss Red exige situarlo tras una entrega previa, frente a Contigo ni en el ascensor (Romántica Contemporánea), de Nyxia S.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408318262",
+        "isbn-9788408322016"
       ]
     }
   ],

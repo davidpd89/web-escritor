@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance de Alice Kellen en una novela de 400 páginas. No encaja con quien prefiera otros géneros o una lectura muy breve, porque Quedará el amor figura en romance.",
+      "texto": "Alice Kellen publica Quedará el amor como romance de 400 páginas en Editorial Planeta. Su título pone la permanencia del amor como centro, en una novela independiente.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se tiene el ejemplar físico de 400 páginas para leer y prestar. En Kindle se lleva en el móvil sin peso añadido.",
+      "texto": "400 páginas en tapa blanda o Kindle son las opciones de Quedará el amor. Editorial Planeta no lista audiolibro ni tapa dura para esta edición.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sigue lloviendo, de Alice Kellen, comparte autora y romance con Quedará el amor. Su imagen es la lluvia que sigue, frente al amor que quedará en el título de 400 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408307976"
       ]
     }
   ],

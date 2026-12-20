@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de ensayo interesados en asuntos relacionados con la ciencia y en publicaciones de extensión moderada. Por su naturaleza ensayística, encaja menos con quienes buscan ficción narrativa o una historia de aventuras.",
+      "texto": "Veinte inefables criaturas: 7 (Ensayo), de Evilasio Moya Porras, anuncia veinte criaturas y se clasifica en Ensayo. Quien busque un ensayo organizado en torno a esas veinte criaturas inefables, y no una novela con un solo protagonista nombrado en el título, tiene ahí el planteamiento. El 7 permite situarlo en su serie y sus 170 páginas marcan una extensión contenida para ese recorrido por veinte criaturas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 170 páginas en un volumen manejable para la lectura y la consulta. El soporte físico permite incorporar anotaciones personales y recuperar fragmentos durante posteriores relecturas del ensayo.",
+      "texto": "170 páginas en tapa blanda reúne Editorial la Cueva del Topo para Veinte inefables criaturas: 7 (Ensayo), de Evilasio Moya Porras. La fecha de publicación es 2026-08-24 y el idioma consta como es. No figuran tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algoritmos de resistencia (Ensayo), de Emiliano Treré y Tiziano Bonini, comparte la marca Ensayo en el título. Antropología del cerebro: Conciencia, cultura y libre albedrío (Ensayo) nombra cerebro y conciencia, frente a las veinte criaturas de Evilasio Moya Porras.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788483813218",
+        "isbn-9791388054129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c54586bc2da82fbc",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan historias gráficas donde el romance convive con el humor. El título lo identifica como el n.º 17, por lo que su numeración se aleja de lo que busca quien prefiere comenzar una colección desde su primera entrega.",
+      "texto": "La revista mensual para chicas que da título a la serie de Izumi Tsubaki marca el centro de esta entrega núm. 17. Quien sigue a Nozaki desde entregas anteriores encuentra aquí la continuación numerada, no un arranque.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 178 páginas en un volumen físico que puede leerse en varias sesiones. Su encuadernación flexible facilita transportarlo y permite conservarlo junto a las demás entregas numeradas de la colección.",
+      "texto": "Devir publica este núm. 17 en tapa blanda, con 178 páginas. No consta Kindle para Nozaki y su revista mensual para chicas núm. 17.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mechanical Marie núm. 01: 1, de Aki Akimoto, empieza su numeración en el 01. Nozaki y su revista mensual para chicas núm. 17 se sitúa mucho más adelante en su serie y gira en torno a una revista mensual para chicas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387885441"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2cf13a0324c14975",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

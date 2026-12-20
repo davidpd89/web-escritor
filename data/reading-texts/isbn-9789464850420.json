@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hasta que la muerte nos separe, de Jenn Fresquet, se dirige a lectores de romance que buscan una novela extensa en castellano. Sus 469 páginas permiten distinguirla de las lecturas románticas breves. No es la opción más ajustada para quien prefiere relatos cortos o busca una obra de otro género.",
+      "texto": "Hasta que la muerte nos separe, de Jenn Fresquet, figura en el catálogo como romance y la editorial la sitúa en narrativa contemporánea. Sus 469 páginas la convierten en una novela extensa dentro de esta selección. El título introduce una referencia al vínculo amoroso y la muerte, pero no permite determinar cómo se desarrolla ese conflicto.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hasta que la muerte nos separe está disponible en tapa blanda y Kindle. La edición impresa de Ediciones Hic Sic tiene 469 páginas y permite leerla sin dispositivos electrónicos. Kindle ofrece la alternativa digital para llevar la novela en el móvil o en un lector electrónico, sin transportar el volumen físico.",
+      "texto": "Hasta que la muerte nos separe, de Jenn Fresquet, tiene una edición de Ediciones Hic Sic en tapa blanda de 469 páginas y también figura en formato Kindle. Las 469 páginas corresponden a la edición impresa en castellano, mientras que Kindle ofrece la alternativa digital de esta obra catalogada como romance.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "edicion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hasta que la muerte nos separe puede compararse con Amor en la tormenta (Colección Titania NOVELA), de Paz Fanlo, dentro de las lecturas románticas del catálogo. Los títulos apuntan a dificultades distintas: uno menciona la muerte y el otro una tormenta. Esa diferencia temática en los nombres no permite establecer si ambas novelas comparten el mismo tipo de conflicto sentimental.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388058882"
       ]
     }
   ],

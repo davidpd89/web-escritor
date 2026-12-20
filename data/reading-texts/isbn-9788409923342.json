@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Terrarium: El iluminador de las cavernas, de Nefta Nervo, pertenece a la ciencia ficción y tiene 238 páginas. Por su clasificación, se orienta a lectores que buscan ficción especulativa en una novela de extensión media. No es la elección correspondiente a quien busca una novela realista o un ensayo científico.",
+      "texto": "Lectores de ciencia ficción con preferencia por relatos de extensión media encuentran en Terrarium: El iluminador de las cavernas una obra de 238 páginas firmada por Nefta Nervo. Su ambientación gira en torno a las cavernas que anticipa el propio título, editada por Newrules.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Terrarium: El iluminador de las cavernas puede leerse en tapa blanda o Kindle. La edición física de Newrules tiene 238 páginas y permite conservar el volumen en papel; Kindle ofrece la alternativa digital para llevar la lectura en un dispositivo compatible. La elección depende de si se prefiere manejar un libro físico o leer en pantalla.",
+      "texto": "Newrules dispone de Terrarium: El iluminador de las cavernas tanto en tapa blanda como en Kindle, con 238 páginas en castellano. Elegir la edición impresa fija el formato físico de 238 páginas, mientras que Kindle ofrece la vía electrónica del mismo título.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En comparación con 2.350, ¡El año del contacto!, de Carlos García Barbé, la propuesta de Nefta Nervo comparte el marco de la ciencia ficción dentro del catálogo. Difiere de 86 -eighty six- Vol. 1, de Asato Asato, al no presentar un formato seriado numerado en su título principal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560809582",
+        "isbn-9791399179637"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "472d9335d6f4cd9e",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

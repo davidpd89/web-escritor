@@ -4,33 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores juveniles que buscan novelas donde convivan la fantasía y el romance. Sus 528 páginas encajan con quienes prefieren lecturas extensas, más que con lectores interesados en historias breves o exclusivamente realistas.",
+      "texto": "Quienes buscan fantasía con componente romántico y arranque de serie hallan en La diosa de la ilusión (edición especial con cantos tintados): Las Islas Verran: Libro 1 una puerta de entrada de 528 páginas. El título lo identifica como el n.º 1 de Las Islas Verran, escrito por Madeline Taylor y publicado por Faeris.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos tintados y la encuadernación en tapa dura distinguen esta edición especial de 528 páginas. El título identifica la obra como el n.º 1 de Las Islas Verran, un dato relevante para quienes desean comenzar la serie por su primera entrega.",
+      "texto": "Esta tirada de Faeris corresponde a la edición especial con cantos tintados en tapa dura y 528 páginas, con ISBN 9788419988935. Su lanzamiento figura con fecha 2026-03-05 en castellano.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar la edición especial con sus cantos tintados y disfrutar de sus características físicas. El formato Kindle facilita transportar una novela de 528 páginas sin cargar con el volumen impreso y permite ajustar el tamaño del texto durante la lectura.",
+      "texto": "Entre Tapa dura y Kindle, la primera entrega la edición especial con cantos tintados de 528 páginas de Faeris y el acabado de cantos tintados. El formato Kindle prescinde de esa encuadernación física.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el reclamo de edición especial con cantos tintados con Piel de cuervo (edición especial con cantos pintados): Con Cantos Tintados, pero se sitúa en el universo de Las Islas Verran. A diferencia de El malvado y la maldita: Edición con cantos tintados: 2 (BestiesBooks), que figura como segunda entrega, aquí se abre la serie.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410396111",
+        "isbn-9788427055414"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e269aa8e494ee5b9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7c7443adc7b27ed3",
+  "origen": "gemini-web"
 }

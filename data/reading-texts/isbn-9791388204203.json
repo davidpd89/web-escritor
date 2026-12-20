@@ -4,28 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Ciencia ficción y Misterio y thriller que buscan una novela de 288 páginas en castellano. No encaja con quien busca ensayo o biografía, porque Vástago (FICCIÓN) se presenta como ficción de la editorial Editorial Hidra.",
+      "texto": "Vástago (FICCIÓN), de James Islington, pertenece a la ciencia ficción y también aparece vinculado al misterio y al thriller. Esta combinación sitúa la obra en la ficción especulativa con componentes de intriga, dentro de una publicación de 288 páginas de Editorial Hidra.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial",
+        "numero_paginas",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura, lo que para 288 páginas da resistencia en estantería y lectura continuada. Ese formato de Editorial Hidra funciona bien si se quiere conservar la edición en tapa dura.",
+      "texto": "Las 288 páginas de Vástago (FICCIÓN) están encuadernadas en tapa dura. Editorial Hidra publica esta edición de James Islington en castellano, con el ISBN 9791388204203 como referencia bibliográfica del volumen.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4d0931447a27b546",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

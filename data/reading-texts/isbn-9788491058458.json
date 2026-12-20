@@ -4,56 +4,63 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Edgar Allan Poe aparece aquí en trece piezas breves, útiles para alternar terror, suspense y sucesos sobrenaturales sin una trama única. El volumen incluye El corazón revelador y también La máscara de la Muerte Roja.",
+      "texto": "El miedo, el suspense y los sucesos sobrenaturales definen esta selección de Edgar Allan Poe, orientada a lectores de relatos de terror. Sus trece narraciones permiten conocer distintas manifestaciones del género mediante historias como El corazón revelador y La máscara de la Muerte Roja.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Lo sobrenatural aparece en historias breves reunidas en 224 páginas. Esa estructura de colección hace que cada relato plantee su propio clima de terror o suspense.",
+      "texto": "Cuentos de misterio y terror presenta una estructura de relatos independientes, con conflictos relacionados con lo sobrenatural y el suspense. Edgar Allan Poe desarrolla estas líneas narrativas en una selección que incluye El hundimiento de la Casa de Usher, El corazón revelador y La máscara de la Muerte Roja.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Cuentos de misterio y terror (edición especial en tapa dura) (Ediciones Conmemorativas) sale con Penguin Clásicos el 2026-11-19. El título distingue esta presentación especial dentro de Ediciones Conmemorativas.",
+      "texto": "Ediciones Conmemorativas de Penguin Clásicos incorpora esta recopilación de Edgar Allan Poe en una presentación especial. El libro se publica en castellano el 19 de noviembre de 2026 y queda identificado mediante el ISBN 9788491058458.",
       "evidencias": [
         "titulo",
         "editorial",
-        "fecha_publicacion"
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "224 páginas en tapa dura reúnen los trece relatos de Edgar Allan Poe. No consta Kindle ni tapa blanda para Cuentos de misterio y terror (edición especial en tapa dura) (Ediciones Conmemorativas).",
+      "texto": "Cuentos de misterio y terror tiene dos opciones de formato: tapa dura y Kindle. La edición impresa de Penguin Clásicos contiene 224 páginas y reúne trece relatos de Edgar Allan Poe; Kindle ofrece la alternativa de lectura electrónica para esta recopilación.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "numero_paginas",
         "sinopsis_editorial",
-        "autores",
-        "titulo"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Narraciones extraordinarias también reúne cuentos de Edgar Allan Poe, aunque su título no anuncia los trece relatos de esta colección. La máscara de la muerte roja y otros cuentos góticos pone ese relato en primer plano, mientras aquí comparte volumen con El corazón revelador y El hundimiento de la Casa de Usher.",
+      "texto": "La máscara de la muerte roja y otros relatos comparte con Cuentos de misterio y terror una historia de Edgar Allan Poe, pero incorpora ilustraciones de Ismael Pinteño Visuara. La recopilación de Penguin Clásicos agrupa trece narraciones de suspense y terror, entre ellas El corazón revelador y El hundimiento de la Casa de Usher, dentro de Ediciones Conmemorativas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788441444805",
-        "isbn-9788491057659"
+        "isbn-9788445023273"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0244bb129548da1a",
-  "origen": "meta-web"
+  "fuente_hash": "3c4bb23e866ddeaf",
+  "origen": "copilot-web"
 }

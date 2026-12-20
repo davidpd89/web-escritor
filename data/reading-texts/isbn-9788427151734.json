@@ -1,28 +1,42 @@
 {
   "id": "isbn-9788427151734",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con docentes y lectores que quieren entender cómo entra la inteligencia artificial en el aula, con el enfoque de César Poyatos Dorado. No encaja con quien busca programación técnica o un libro ajeno a formación.",
+      "texto": "César Poyatos Dorado une inteligencia artificial y educación en Inteligencia artificial y educación: un viaje apasionante: 37. El título lo identifica como el n.º 37 y acota el tema al cruce entre ambas materias.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 184 páginas permiten llevar ejemplos y pautas al aula sin peso extra. Es el formato disponible en Ediciones Mensajero, con edición en castellano.",
+      "texto": "Inteligencia artificial y educación: un viaje apasionante: 37 sale en tapa blanda de Ediciones Mensajero, con 184 páginas. César Poyatos Dorado queda en castellano y sin Kindle ni audiolibro entre los formatos disponibles. El título lo identifica como el n.º 37.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inteligencia Artificial, tecnología y discurso en la Educación Superior (ENSE?AR Y APRENDER) también cruza inteligencia artificial y educación, en Educación Superior. Inteligencia artificial y educación: un viaje apasionante: 37, de César Poyatos Dorado, no limita el título a ese nivel.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370330453"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b90a05b039b4e2ad",
+  "fuente_hash": "2a5bb7c65f078087",
   "origen": "meta-web"
 }

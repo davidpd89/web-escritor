@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan un libro de 72 páginas sobre inventos cotidianos vinculados a la discapacidad, editado en castellano por Penguin Random House Grupo Editorial en tapa dura. No encaja con quien necesita una monografía extensa ni con quien evita la divulgación para público infantil.",
+      "texto": "Inventos que usamos a diario y que rompieron la barrera de la discapacidad / Inventions We Use Every Day that Broke Disability Barriers, de Bárbara Anderson, explica al público infantil la relación entre los inventos cotidianos y la superación de barreras asociadas a la discapacidad. Su enfoque combina divulgación científica y accesibilidad. El título sitúa los objetos de uso diario en el centro del aprendizaje.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición listada es Tapa dura de Inventos que usamos a diario y que rompieron la barrera de la discapacidad / Inventions We Use Every Day that Broke Disability Barriers, con 72 páginas. Ese acabado resiste el uso compartido y la lectura en mesa, frente a una hipotética tapa blanda.",
+      "texto": "Inventos que usamos a diario y que rompieron la barrera de la discapacidad / Inventions We Use Every Day that Broke Disability Barriers tiene 72 páginas en tapa dura. Penguin Random House Grupo Editorial publica esta edición en castellano. El volumen de Bárbara Anderson corresponde al ISBN 9786073871556.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conoce algunas especies mexicanas en peligro ¡y cómo podemos ayudarlas! / Discover Some Endangered Mexican Species, de Clementina Equihua y Alejandra Medellín, comparte con Inventos que usamos a diario y que rompieron la barrera de la discapacidad / Inventions We Use Every Day that Broke Disability Barriers el propósito de explicar cuestiones reales al público infantil. La diferencia está en el tema: el primero trata la protección de especies mexicanas amenazadas, mientras que el segundo se centra en inventos relacionados con la discapacidad.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073871549"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f8cb093abe212fc2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

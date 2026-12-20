@@ -4,32 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público infantil interesado en lecturas relacionadas con el ocio y el tiempo libre. Sus 40 páginas encajan mejor con quienes prefieren sesiones breves que con quienes buscan una narración extensa.",
+      "texto": "El juego mundial / The World's Game es una obra infantil de Yamile Saied Méndez vinculada al juego y al ocio. Su título presenta una denominación en español y otra en inglés, mientras que la edición de 40 páginas la sitúa entre los libros infantiles de extensión breve.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Puede utilizarse como lectura recreativa individual o compartida con un adulto. Su extensión de 40 páginas permite recorrer el libro en una sesión o repartirlo en varios momentos de ocio.",
+      "texto": "El juego mundial / The World's Game puede leerse de forma compartida a partir de sus 40 páginas en tapa dura. La obra de Yamile Saied Méndez presenta el juego como asunto central y ofrece una lectura infantil breve, publicada en castellano por Vintage Espanol.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "edicion",
+        "idioma",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne las 40 páginas en un volumen breve con cubiertas rígidas. Este formato protege mejor el contenido durante la manipulación habitual de un libro infantil y facilita su conservación para sucesivas lecturas.",
+      "texto": "Las 40 páginas de El juego mundial / The World's Game se presentan en tapa dura, en una edición de Vintage Espanol. El volumen de Yamile Saied Méndez está publicado en castellano y conserva en el título las denominaciones española e inglesa. Su ISBN es 9798890988485.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo mejor del fútbol: Solidaridad, valentía, fidelidad, honradez, compañerismo… Historias ejemplares de tu deporte favorito que te gustará conocer (Paladines del deporte), de Jon Agiriano Zarraga, comparte con El juego mundial / The World's Game el interés por el juego y el deporte. El primero anuncia historias centradas en valores del fútbol; la obra de Yamile Saied Méndez presenta el juego desde un título de alcance mundial y una edición infantil de 40 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419684806"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8ed50c2b287b516c",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

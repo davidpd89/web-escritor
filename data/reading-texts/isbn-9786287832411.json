@@ -4,32 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien busca información sobre hongos con enfoque de nutrición y bienestar de Diana Carolina Quintero Gil. Con 240 páginas en Grijalbo, no es para quien quiere novela o recetario de cocina al uso. Hongos que curan / Mushrooms that Heal se encuadra en divulgación y vida práctica.",
+      "texto": "Hongos que curan / Mushrooms that Heal, de Diana Carolina Quintero Gil, se centra en los hongos y su relación con la salud. Interesa a lectores que buscan conocer este tema desde una perspectiva de bienestar y divulgación científica. La clasificación editorial también lo vincula con la autoayuda y las actividades de tiempo libre.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece Tapa blanda en los formatos disponibles de Grijalbo. Con 240 páginas en castellano, la tapa blanda aguanta el uso de consulta y deja marcar recetas o fichas de hongos. Es la edición de 2026-09-01 de Hongos que curan / Mushrooms that Heal de Diana Carolina Quintero Gil.",
+      "texto": "Hongos que curan / Mushrooms that Heal cuenta con 240 páginas en tapa blanda. Grijalbo publica esta edición en castellano, fechada el 2026-09-01. El volumen de Diana Carolina Quintero Gil lleva el ISBN 9786287832411 y está vinculado a la nutrición, el bienestar y la divulgación científica.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "idioma",
         "fecha_publicacion",
-        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "idioma",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Energía vital: La sorprendente conexión entre la glucosa, el metabolismo y la inflamación para una salud sin límites (Vivir Mejor), de Casey Means y Calley Means, comparte con Hongos que curan / Mushrooms that Heal el interés por relacionar procesos biológicos y bienestar. El primero se centra en la glucosa, el metabolismo y la inflamación, mientras que el segundo toma los hongos y sus posibles propiedades saludables como asunto principal.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788449345319"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e482a55a944d2cd4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

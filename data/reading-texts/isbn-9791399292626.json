@@ -1,36 +1,40 @@
 {
   "id": "isbn-9791399292626",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el patrimonio artístico, el coleccionismo privado y la influencia cultural de la aristocracia. Su atención a los mecenas familiares y a las relaciones políticas europeas lo aleja de los manuales prácticos de creación artística.",
+      "texto": "Quienes estudian el coleccionismo nobiliario en España hallan en Arte y poder en la coleccion de la casa de alba un recorrido por más de seis siglos de mecenazgo. Alvaro Romero Sanchez-Arjona enlaza las piezas con los palacios de Liria en Madrid, Monterrey en Salamanca y Las Dueñas en Sevilla.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Más de 100 obras vinculadas a cargos políticos, virreinatos europeos y redes en el Mediterráneo oriental sostienen el catálogo de Arte y poder en la coleccion de la casa de alba. El texto examina cómo los mecenas familiares articularon iniciativas académicas y conexiones con centros culturales europeos.",
+      "evidencias": [
+        "titulo",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura histórico-artística vinculada a una exposición que reúne más de 100 obras pertenecientes a la Casa de Alba. Examina la formación de su patrimonio durante más de seis siglos y relaciona el mecenazgo familiar con la actividad diplomática, cultural y arqueológica en el Mediterráneo oriental.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con 100 fotografías que remueven la conciencia en el estudio del patrimonio visual mediante una selección de obras. La diferencia está en el alcance histórico y artístico: aquel título se concentra en la fotografía contemporánea, mientras que este examina una colección aristocrática formada durante más de seis siglos.",
+      "texto": "El Renacimiento Habsbúrgico entre España, Italia y el Imperio: Contextos y episodios de magnificencia, arte y poder (Estudios históricos La Olmeda) coincide en tratar el vínculo entre poder dinástico y piezas artísticas, pero Arte y poder en la coleccion de la casa de alba acota el foco al legado de la casa de Alba. A diferencia de Civilización: Una historia del arte y la cultura que dieron forma a la civilización moderna: 126, este volumen concentra el análisis en un linaje y sus sedes palaciegas.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388023989"
+        "isbn-9791387592493",
+        "isbn-9791388179624"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "390e58f1a17c9daa",
-  "origen": "chatgpt-web"
+  "fuente_hash": "72a4c35f1eb04735",
+  "origen": "gemini-web"
 }

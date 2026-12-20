@@ -1,30 +1,40 @@
 {
   "id": "isbn-9791388556043",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Personas con discapacidad, autonomía del paciente y consentimiento informado: 98 (Cermi.es) está dirigido a lectores adultos interesados en el derecho sanitario, la capacidad jurídica y los derechos de las personas con discapacidad. Su contenido se orienta especialmente a juristas, responsables públicos, profesionales de la salud y personas que trabajan en el ámbito de los derechos humanos, no a lectores que buscan una introducción general al bienestar.",
+      "texto": "Juristas, responsables públicos, profesionales sanitarios y activistas encuentran aquí un examen de la Ley 41/2002 tras la Ley 8/2021. Antonio-Luis Martínez-Pujalte López cuestiona el consentimiento por representación y defiende apoyos que respeten voluntad, deseos y preferencias.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 64 páginas en castellano, una extensión reducida para consultar un estudio jurídico especializado sin manejar un volumen extenso. El formato físico permite conservarlo como material de referencia sobre autonomía del paciente, consentimiento informado y derechos sanitarios de las personas con discapacidad.",
+      "texto": "Ediciones Cinca edita Personas con discapacidad, autonomía del paciente y consentimiento informado: 98 (Cermi.es) en tapa blanda de 64 páginas. Es el único formato disponible, sin Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Autonomía del paciente y derechos en la atención sanitaria: Información, consentimiento y documentación clínica comparte autonomía y consentimiento, pero añade documentación clínica en su título. Mayores, ancianos y discapacidad: una doble mirada civil y procesal de los derechos de las personas vulnerables (Estudios) amplía el foco a mayores y ancianos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388535499",
+        "isbn-9788410295186"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6c73fdf2d4054d7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "48d0f836e6392521",
+  "origen": "meta-web"
 }

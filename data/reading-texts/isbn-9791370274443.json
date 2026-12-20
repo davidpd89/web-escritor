@@ -1,31 +1,36 @@
 {
   "id": "isbn-9791370274443",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para quien cursa prevención de riesgos laborales en el ámbito de Instalación y mantenimiento y necesita base normativa. Con 154 páginas, exige lectura técnica, no entretenimiento. No encaja con quien busca prevención en otros sectores o relato general.",
+      "texto": "La prevención laboral en instalación y mantenimiento constituye la especialidad de este manual de Vicente García Segura y Roberto Pérez Huguet. Su clasificación dentro de manuales de formación y derecho sitúa el contenido en el ámbito de la seguridad profesional.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La Tapa blanda facilita el estudio con anotaciones en sus 154 páginas; el Kindle permite llevar el texto en el móvil y buscar términos de la normativa.",
+      "texto": "Las 154 páginas de 1782. Prevención de riesgos laborales. Instalación y mantenimiento corresponden a la edición en tapa blanda de IC Editorial. También figura en Kindle; el ejemplar impreso en castellano lleva el ISBN 9791370274443.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección con 1782. Prevención de riesgos laborales. Administración y gestión, del mismo equipo de autores. La diferencia está en el sector: este se centra en instalación y mantenimiento y el otro en administración y gestión.",
+      "texto": "1782. Prevención de riesgos laborales. Administración y gestión comparte con 1782. Prevención de riesgos laborales. Instalación y mantenimiento la formación preventiva y la autoría de Vicente García Segura y Roberto Pérez Huguet. La diferencia para el lector es el ámbito profesional: administración y gestión en el primero, frente a instalación y mantenimiento en el segundo.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791370272142"
@@ -34,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28eed06f16002854",
-  "origen": "meta-web"
+  "fuente_hash": "d8ef7ff49865a8ab",
+  "origen": "copilot-web"
 }

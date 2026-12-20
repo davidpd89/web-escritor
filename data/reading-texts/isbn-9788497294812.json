@@ -1,30 +1,42 @@
 {
   "id": "isbn-9788497294812",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con docentes que quieren diseñar clases físicamente activas con Aprendiendo en movimiento: Guía docente para diseñar e implementar clases físicamente activas a través de la METODOLOGÍA SINERGIA. Su enfoque en criterios de diseño, ejemplos y propuestas adaptables y sus 192 páginas lo sitúan en Manuales y formación. No encaja con quien busca novela o entretenimiento.",
+      "texto": "Docentes de Primaria y Secundaria son los destinatarios de esta guía para clases físicamente activas con la METODOLOGÍA SINERGIA. Incluye criterios de diseño, ejemplos y propuestas adaptables a distintas materias, además de horarios, espacios y coordinación docente.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, con 192 páginas según la edición de Inde. La tapa blanda aligera el traslado entre aulas y la consulta durante la planificación. Con esa extensión, se lleva bien en mochila y se subraya sin forzar el lomo.",
+      "texto": "Inde publica Aprendiendo en movimiento en tapa blanda, dentro de una guía docente sobre la METODOLOGÍA SINERGIA. Son 192 páginas en castellano, fechadas el 2026-11-16, sin otra presentación recogida.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Claves prácticas para el diseño de situaciones de aprendizaje en educación primaria: 370 también trata el diseño en educación primaria, conectando currículo, metodología y evaluación. Aprendiendo en movimiento se diferencia porque su diseño gira en torno a clases físicamente activas y a la METODOLOGÍA SINERGIA.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388307317"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f32de2ff2135ed68",
+  "fuente_hash": "510995eac36490fe",
   "origen": "meta-web"
 }

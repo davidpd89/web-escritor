@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 578 páginas, la obra de Tavi García se orienta a lectores de ciencia ficción dispuestos a sostener un volumen extenso con cruces de ensayo y relatos. Quienes prefieran tramas breves o realismo cotidiano encontrarán menos afinidad.",
+      "texto": "TimeVision Corp pertenece a la ciencia ficción de Tavi García y presenta una extensión de 578 páginas. Su título utiliza una denominación empresarial vinculada a la visión temporal, dentro de una obra clasificada también editorialmente entre relatos y ensayo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -15,17 +15,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda de La Inesperada Editorial responde al formato impreso de 578 páginas para lectura en casa; Kindle permite aliviar el peso en pantalla y llevar el texto en el móvil. No figura audiolibro entre las opciones disponibles.",
+      "texto": "TimeVision Corp se ofrece en tapa blanda y Kindle. La edición impresa de La Inesperada Editorial tiene 578 páginas en castellano y lleva el ISBN 9791399242010. Kindle aparece como alternativa electrónica para esta obra de Tavi García.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Huida de Peiram: Hijo del Eco Libro 1 comparte con TimeVision Corp la autoría de Tavi García y su relación con la narrativa de ciencia ficción. El título afín identifica una huida vinculada a Peiram y a Hijo del Eco, mientras que TimeVision Corp utiliza el nombre de una corporación como referencia central. La primera obra anuncia expresamente Libro 1; la segunda presenta un título independiente de esa denominación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399242034"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9f375e06b9fe4f93",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

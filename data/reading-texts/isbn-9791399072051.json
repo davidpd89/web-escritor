@@ -1,30 +1,48 @@
 {
   "id": "isbn-9791399072051",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de Bandia Ribeira que buscan reflexiones sobre arte, diseño o ensayo breve en castellano. No encaja con quienes esperan una ficción argumental ni un recetario paso a paso. Sus 152 páginas permiten abordarlo en varias sesiones.",
+      "texto": "Lo espontáneo como eje de reflexión define Grandeza y debilidad de lo espontaneo, obra de Bandia Ribeira. Encaja con lectores atraídos por el arte y el diseño en un formato breve de 152 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 152 páginas en un formato flexible, cómodo para subrayar o llevar en el día a día. Funciona bien para consulta y lectura personal; no figura en tapa dura, Kindle ni audiolibro.",
+      "texto": "Ensiola Editorial publica Grandeza y debilidad de lo espontaneo en tapa blanda, con 152 páginas en castellano y fecha de publicación del 2026-12-02. Bajo el ISBN 9791399072051, esta edición figura como la única opción registrada en el catálogo, sin alternativa en tapa dura ni edición digital. Quien busque el texto en español debe optar directamente por este ejemplar impreso.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cerca de Arte Sonoro: Ser y sonido en el proceso creativo, de Jorge Gómez Aponte: Arte Sonoro: Ser y sonido en el proceso creativo, de Jorge Gómez Aponte. y Apocalipsis cine, de Peter Szendy: Apocalipsis cine, de Peter Szendy., este ensayo conecta con reflexiones sobre creación y estética. Se distingue por enfocar su planteamiento en la tensión entre grandeza y debilidad de lo espontáneo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789566439059",
+        "isbn-9781304798510"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d90312cbb59f9fe8",
+  "fuente_hash": "8a82da70e8e862be",
   "origen": "gemini-web"
 }

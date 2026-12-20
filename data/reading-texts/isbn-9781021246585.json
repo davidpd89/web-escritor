@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Peregrino Camanita: Novela Legendaria..., de Carlos Gjellerup, Karl Gjellerup, encaja con quien busca una novela de aire legendario y peregrinaje. Con 300 páginas, ofrece una lectura de ficción continuada, no un ensayo ni un libro de consulta.",
+      "texto": "Novela legendaria es la etiqueta de El Peregrino Camanita: Novela Legendaria..., de Carlos Gjellerup y Karl Gjellerup. La editorial lo relaciona con aventuras, fantasía y relatos, en castellano. Camanita, el peregrino del título, da nombre a una narración de 300 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para una novela de 300 páginas. La edición de Legare Street Press en castellano se presta a la lectura seguida en casa o fuera.",
+      "texto": "300 páginas en castellano componen la salida en tapa blanda con ISBN 9781021246585. Legare Street Press la publicó el 2023-07-18 como volumen único de la novela legendaria. No figura otra encuadernación disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "isbn13",
         "editorial",
-        "idioma"
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amok, de Stefan Zweig, se presenta con un título de una sola palabra. El Peregrino Camanita: Novela Legendaria... añade el subtítulo de novela legendaria y nombra a su peregrino, una presentación más explicativa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021186362"
       ]
     }
   ],

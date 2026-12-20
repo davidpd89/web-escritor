@@ -4,25 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue misterio con base romántica y quiere una novela de 416 páginas de Freya Sampson; La chica del autobús 88 (Cozy Mystery): 1 se presenta en tapa blanda de Editorial Alma. No encaja con quien busque ensayo breve o una historia sin trama de misterio, porque la editorial la incluye en misterio.",
+      "texto": "Freya Sampson abre con La chica del autobús 88 (Cozy Mystery): 1 una serie de misterio contemporáneo. El título lo identifica como el n.º 1, así que conviene empezar por este volumen de 416 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 416 páginas resultan manejables para lectura prolongada y transporte, con edición de Editorial Alma. Solo figura Tapa blanda, por lo que no hay opción en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "Editorial Alma publica La chica del autobús 88 (Cozy Mystery): 1 únicamente en tapa blanda. Esa edición en castellano tiene 416 páginas y no consta en Kindle ni audiolibro dentro de los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cameron: Chica con suerte, de Delania Fania, pone también a una chica en el centro del título. La llave del tiovivo: Hay regalos que tardan diecisiete años en sonar, de Raúl López Sánchez, se diferencia por ese plazo de diecisiete años que anuncia.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9782970215219",
+        "isbn-9791388422393"
       ]
     }
   ],

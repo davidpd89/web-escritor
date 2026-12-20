@@ -1,28 +1,48 @@
 {
   "id": "isbn-9788488841674",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con coleccionistas y aficionados a la filatelia que buscan Valores en el tiempo 2026: Sellos de España y Andorra de Sociedad Estatal Correos, Telégrafos S.a. S.m.e. No encaja con quien espera narrativa o ensayo, porque la obra se encuadra en ocio y tiempo libre y ocio y aficiones.",
+      "texto": "Sellos de España y Andorra centran Valores en el tiempo 2026: Sellos de España y Andorra, obra de Sociedad Estatal Correos y Telégrafos S.a. S.m.e. Publicado por Correos el 2026-12-01, resulta útil para coleccionistas o aficionados a la filatelia que busquen referencia en castellano. Quien espere una guía de rutas o deportes al aire libre no encontrará ese enfoque aquí.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa dura, con 120 páginas. En Valores en el tiempo 2026: Sellos de España y Andorra ese acabado protege mejor las páginas y facilita la consulta en mesa, además de servir como regalo de colección.",
+      "texto": "Tapa dura es el único formato disponible para Valores en el tiempo 2026: Sellos de España y Andorra, con 120 páginas editadas por Correos. La edición en castellano, identificada con el ISBN 9788488841674, mantiene esa encuadernación rígida desde su publicación el 2026-12-01.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vinculado al coleccionismo de Correos, Valores en el tiempo 2026: Sellos de España y Andorra se aparta de España en moto: 13 676 km en rutas de un día + Camino de Santiago (Nómadas), de Pedro Pardo, centrado en desplazamientos por carretera. Con 50 viajes en bicicleta por españa, de ConAlforjas, el contraste está en pasar del inventario filatélico a los itinerarios prácticos.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788409893836",
+        "isbn-9788408324812"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "93d07796d8dfb7fa",
-  "origen": "meta-web"
+  "fuente_hash": "6153cffc60e3f70f",
+  "origen": "gemini-web"
 }

@@ -1,30 +1,47 @@
 {
   "id": "isbn-9786071747907",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales adultos que buscan fundamentos de mercadotecnia orientados al liderazgo del mercado. No es una lectura de empresa en clave narrativa: es un manual de 338 páginas de Lourdes Münch Galindo y Paloma Sandoval.",
+      "texto": "Lourdes Münch Galindo y Paloma Sandoval presentan Nuevos fundamentos de Mercadotecnia orientados, según el subtítulo, Hacia el liderazgo del mercado. El manual suma 338 páginas en Editorial Trillas, con fecha 2024-08-14. Esa combinación de fundamentos y liderazgo lo dirige a estudiar mercadotecnia con aplicación al mercado, no solo a consultar un glosario.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nuevos fundamentos de Mercadotecnia: Hacia el liderazgo del mercado solo consta en tapa blanda, en edición de Editorial Trillas. Sus 338 páginas se prestan a subrayar, poner marcadores y consultar apartados en clase o en el trabajo, pero piden mochila y mesa. Quien busque leerlo en el móvil o llevarlo en un bolsillo no encontrará esa opción entre los formatos.",
+      "texto": "Editorial Trillas lo mantiene en tapa blanda, sin Kindle ni audiolibro. Esa edición en castellano de Nuevos fundamentos de Mercadotecnia tiene 338 páginas y fecha 2024-08-14. Lourdes Münch Galindo y Paloma Sandoval firman esta única presentación disponible.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "formatos_disponibles",
+        "idioma",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estudio de Mercado acota su título al estudio del mercado, frente a los fundamentos de mercadotecnia de Lourdes Münch Galindo y Paloma Sandoval. Fundamentos de la teoría del consumo.: Un enfoque microeconómico desplaza el eje hacia el consumo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781365922855",
+        "isbn-9791387803193"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bdffb21dc7951a6f",
+  "fuente_hash": "0454713f68508c07",
   "origen": "meta-web"
 }

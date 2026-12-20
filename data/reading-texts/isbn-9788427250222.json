@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que quieren entender la salud hormonal y buscar equilibrio, como indica el subtítulo. No encaja con quien busque una novela o una lectura de ficción, porque Laura Aguirre firma un libro de no ficción.",
+      "texto": "Laura Aguirre pone el foco en el equilibrio a través de la salud hormonal, como anuncia el subtítulo de No eres tú, son tus hormonas. El planteamiento se dirige a una lectura juvenil que busca relacionar hormonas y bienestar sin pasar por una novela.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,10 +13,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, ligera para llevarla encima y consultarla por partes. Con 192 páginas, el papel facilita marcar ideas y volver a ellas sin depender de una pantalla.",
+      "texto": "Molino lo edita en tapa blanda con 192 páginas. No consta Kindle ni audiolibro entre los formatos disponibles, por lo que la elección se reduce a esa edición en castellano.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conoce tus hormonas. Cuida tus emociones: El equilibrio hormonal es la clave para sentirte mejor (Sin límites), de Pilar Polvillo, comparte el eje hormonal y lo vincula a las emociones. Hormonas. Dejad de arruinarme la vida: Un programa natural para recuperar el equilibrio hormonal (Salud y Bienestar) formula en cambio un programa natural, frente al equilibrio planteado por Laura Aguirre.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410190948",
+        "isbn-9791387775308"
       ]
     }
   ],

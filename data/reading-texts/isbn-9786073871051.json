@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cruce entre ambientación histórica y tensión de misterio define a La Torre de Cristal / The Crystal Tower, escrita por Carlos René Padilla y Eduardo Antonio Parra. Quienes busquen no ficción divulgativa o relatos breves sin intriga tienen aquí una propuesta distinta.",
+      "texto": "La Torre de Cristal / The Crystal Tower, de Carlos René Padilla y Eduardo Antonio Parra, combina novela histórica y misterio. Se orienta a lectores adultos interesados en una ficción que reúne ambientación histórica e intriga, dentro de una obra publicada por Penguin Random House Grupo Editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 384 páginas se presentan en tapa blanda bajo Penguin Random House Grupo Editorial, un formato equilibrado para sostener una lectura larga en casa o en mochila. No dispone de tapa dura, Kindle ni audiolibro para regalar como objeto de colección o escuchar.",
+      "texto": "Las 384 páginas de La Torre de Cristal / The Crystal Tower se presentan en tapa blanda. Penguin Random House Grupo Editorial publica esta edición en castellano, identificada con el ISBN 9786073871051 y fechada el 22 de septiembre de 2026.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El enigma del Salón Victoria, de Antonio Puente Mayor, comparte con La Torre de Cristal / The Crystal Tower el interés por el misterio asociado a un espacio concreto. El primero presenta un enigma vinculado al Salón Victoria; la obra de Carlos René Padilla y Eduardo Antonio Parra toma como referencia una torre de cristal y combina novela histórica con intriga.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491890256"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f87454ec78db94ae",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

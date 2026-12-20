@@ -4,41 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 0 años, Cuida de tu fantasma se presenta como libro manipulativo, para tocar y jugar, con pop-ups. Editorial Bruño lo publica en castellano con 12 páginas y fecha de 1 de octubre de 2026.",
+      "texto": "A partir de 0 años orienta el título Cuida de tu fantasma: ¡Saca a tu fantasma y juega con él! (Castellano - A PARTIR DE 0 AÑOS - MANIPULATIVOS (LIBROS PARA TOCAR Y JUGAR), POP-UPS - Otros libros). Varios autores firman esta propuesta de Infantil y juvenil centrada en tocar y jugar. Consta de 12 páginas, una extensión breve pensada para los primeros tramos.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Bruño fecha la edición en castellano el 1 de octubre de 2026 y la limita a 12 páginas manipulativas con pop-ups. La presentación disponible es tapa dura, sin alternativa en tapa blanda o formato digital.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La actividad principal consiste en sacar al fantasma del libro y convertirlo en parte del juego. El formato manipulativo permite alternar la exploración de las páginas con el contacto físico y el juego con el personaje, en compañía de un adulto.",
+      "texto": "Saca a tu fantasma y juega con él forma parte de la denominación de este ejemplar manipulativo y de pop-ups. Editorial Bruño lo edita en castellano con 12 páginas para manipular desde 0 años. El título remite a tocar y jugar con el elemento propuesto en la cubierta.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "editorial",
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Editorial Bruño reúne este título en una edición de 12 páginas en Tapa dura. Es el único formato que aparece en el catálogo bajo el ISBN 9788469646694. Su publicación figura en octubre de 2026 en castellano.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuida de tu dragona: ¡Saca a tu dragona y juega con ella! (Castellano - A PARTIR DE 0 AÑOS - MANIPULATIVOS (LIBROS PARA TOCAR Y JUGAR), POP-UPS - Otros libros), de Varios autores comparte la misma franja de 0 años y el enfoque manipulativo y pop-up. En cambio, Un paseo por la naturaleza: Busca, encuentra ¡y aprende a contar! (Castellano - A PARTIR DE 3 AÑOS - LIBROS DIDÁCTICOS - Otros libros), de Varios autores se sitúa a partir de 3 años y orienta la actividad a contar. Ambas referencias coinciden en Varios autores y en el castellano.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "idioma"
+      ],
+      "enlaces": [
+        "isbn-9788469646700",
+        "isbn-9788469646755"
       ]
     }
   ],
-  "descartados": [
-    "como_se_utiliza: repite otro bloque",
-    "faltan módulos: como_se_utiliza"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "6038a6723541e284",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil y familias que buscan una lectura breve sobre poner límites y conservar la propia identidad; resulta menos apropiado para quien espere una novela larga o una trama compleja. La situación de Marina y Sofía plantea un conflicto cotidiano reconocible, lejos de la aventura épica.",
+      "texto": "Sé tú misma trata la dificultad de poner límites cuando otra persona intenta decidir por uno. Marina observa cómo su padre modifica su comportamiento para agradar y reconoce una situación parecida en su relación con Sofía, una compañera dominante. El conflicto permite abordar con lectores infantiles la presión por agradar y la confianza en las propias decisiones.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible en tapa dura reúne 32 páginas en un formato físico pensado para la lectura compartida o para regalar. Al no contar con edición digital ni audiolibro en el catálogo, no se adapta a quien busque llevarlo en el móvil o escucharlo.",
+      "texto": "Las 32 páginas de Sé tú misma se presentan en tapa dura. Kairat publica esta edición infantil de Maria R. Rodríguez Campos en castellano, con fecha del 18 de noviembre de 2026. El volumen reúne en esa encuadernación la historia de Marina.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Club de los Niños Felices: Cuentos y Consejos para Aprender a Gestionar las Emociones: 3 comparte con Sé tú misma el interés por ayudar a los niños a comprender sus emociones y su comportamiento. Maria Maneru plantea cuentos y consejos sobre gestión emocional, mientras Maria R. Rodríguez Campos desarrolla una historia concreta en la que Marina aprende a reconocer la presión que ejerce Sofía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466240710"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2a425f45e19059c2",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

@@ -1,30 +1,44 @@
 {
   "id": "isbn-9791399188288",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conflictos entre socios en la disolucion y liquidacion 2ªed, de Ricardo Cabanas Trejo, encaja con quien necesita derecho y manuales y formación sobre disolución y liquidación. Con 588 páginas, es un texto de consulta continuada; quien busque novela, ensayo divulgativo o aventura no encontrará aquí relato.",
+      "texto": "Ricardo Cabanas Trejo aborda los conflictos entre socios cuando derivan en disolucion y liquidacion, en una 2ªed de 588 páginas. Aferre Editor S L lo clasifica en derecho, con una extensión propia de obra de consulta societaria.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y edición Tapa blanda · Aferre Editor S L. Sus 588 páginas en tapa blanda facilitan tenerlo abierto sobre mesa y subrayar; al no figurar Kindle ni audiolibro, no hay lectura en móvil ni escucha prevista.",
+      "texto": "Aferre Editor S L ofrece esta 2ªed en tapa blanda y en Kindle, fechada el 1 de noviembre de 2026. Son 588 páginas en castellano, de modo que el impreso resulta voluminoso frente a la misma obra en Kindle.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "formato_edicion",
-        "edicion",
+        "sinopsis_editorial",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crisis familiares y concurso de acreedores: Alimentos, compensaciones económicas y vivienda familiar en caso de insolvencia: 4 (Colección de Derecho mercantil) trata insolvencia y vivienda familiar, mientras Conflictos entre socios en la disolucion y liquidacion 2ªed se centra en socios. Declaración de obra nueva y su constancia registral, de María Teresa Peñalva Ribera, va a lo registral, no a la disolucion.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399188264",
+        "isbn-9791388409097"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ab9e7e5d9d0ed32",
+  "fuente_hash": "a3ef3f9f824d5423",
   "origen": "meta-web"
 }

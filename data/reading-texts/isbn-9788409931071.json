@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todo tiene un precio encaja con adolescentes interesados en la narrativa juvenil vinculada al crecimiento personal. Su combinación de ficción y autoayuda la distancia de las lecturas destinadas exclusivamente al entretenimiento o de los manuales especializados de desarrollo personal.",
+      "texto": "Todo tiene un precio, de Marta Cruz Rodríguez, es narrativa juvenil en castellano con 200 páginas, publicada por Libros de Marta Cruz. Quien busca una novela juvenil de extensión media, ni relato corto ni saga larga, tiene aquí esa medida concreta. El título pone el foco en el coste de una decisión, un conflicto reconocible para lectorado juvenil.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
+        "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 200 páginas para leer en casa, prestar o regalar. Kindle permite llevar la novela en un dispositivo compatible y ajustar el tamaño de la letra según las preferencias de lectura.",
+      "texto": "Todo tiene un precio se ofrece en tapa blanda y en Kindle, ambos de Libros de Marta Cruz. La tapa blanda citada tiene 200 páginas y el ISBN 9788409931071 identifica esa edición en castellano. Quien elige entre papel y Kindle decide solo el soporte, porque el título y la autora, Marta Cruz Rodríguez, son los mismos en la ficha.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "isbn13",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El misterio de la casa torcida, de Marta Cruces, anuncia un misterio ligado a una casa. Todo tiene un precio, de Marta Cruz Rodríguez, pone el acento en el coste que sugiere su título, sin nombrar un escenario.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412955392"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "63f607a5e9a833cb",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

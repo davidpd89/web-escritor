@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busque aventuras y narrativa contemporánea de Jean Reno en edición de bolsillo, con Emma bajo el cielo de Omán (Novela). Tiene 384 páginas en la edición de Booket de 2026-09-23. No encaja con quien prefiera tapa dura, una lectura corta o leer en pantalla.",
+      "texto": "Jean Reno firma Emma bajo el cielo de Omán (Novela), con Emma y Omán como referencias del título. Sus 384 páginas se clasifican en romance y aventuras. Booket fecha esta edición el 2026-09-23, dato que la distingue de otra presentación anterior del mismo título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
+        "titulo",
         "numero_paginas",
-        "edicion",
-        "sinopsis_editorial"
+        "categorias",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda como libro de bolsillo de Booket, más fácil de llevar que un tomo rígido de 384 páginas. Sirve para leer en papel fuera de casa sin cargar una edición dura. No hay Kindle entre los formatos disponibles de esta edición para leer en el móvil.",
+      "texto": "Libro de bolsillo de Booket, en tapa blanda y con 384 páginas, es Emma bajo el cielo de Omán (Novela). Está fechado el 2026-09-23 en castellano. Frente a una tapa dura, aquí la opción recogida para Jean Reno es ese bolsillo.",
       "evidencias": [
-        "editorial",
         "edicion",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Eres el brillo en una noche de estrellas, de Sara Andaluz, aparece junto a Emma bajo el cielo de Omán (Novela) en el catálogo. Jean Reno pone Omán en el título, mientras Sara Andaluz pone una noche de estrellas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409934027"
       ]
     }
   ],

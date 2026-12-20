@@ -1,31 +1,53 @@
 {
   "id": "isbn-9791388390319",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue títulos de economía de Peter Seilern y quiere una edición actualizada y ampliada de 186 páginas. No encaja con quien busca novela, porque Tan solo los mejores lo logran (3a ed. actualizada y ampliada) se incluye en economía.",
+      "texto": "Tan solo los mejores lo logran (3a ed. actualizada y ampliada) explica cómo seleccionar empresas cotizadas mediante el modelo de inversión quality growth. Peter Seilern centra su método en compañías líderes con capacidad de crecimiento sostenido y predecible, y examina su comportamiento frente a otras estrategias financieras.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El crecimiento empresarial de calidad constituye el criterio principal del método de Peter Seilern. Su análisis cuestiona la diversificación indiscriminada y la gestión pasiva mediante índices, y plantea filtros exigentes para reducir un universo de miles de empresas cotizadas a un grupo seleccionado. También compara el riesgo atribuido a estas compañías con el de los depósitos bancarios y los bonos soberanos.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Tan solo los mejores lo logran (3a ed. actualizada y ampliada) ofrece 186 páginas en castellano para consulta y subrayado. En Kindle, esas mismas 186 páginas se llevan en el móvil para búsquedas rápidas y lectura en desplazamientos.",
+      "texto": "Profit Editorial ofrece Tan solo los mejores lo logran (3a ed. actualizada y ampliada) en tapa blanda y Kindle. La tercera edición, revisada y ampliada, tiene 186 páginas en su versión impresa en castellano. Su publicación editorial está fechada el 11 de enero de 2027.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "formatos_disponibles",
-        "formato_edicion"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tan solo los mejores lo logran (3a ed. actualizada y ampliada) y Deja de buscar la inversión perfecta: Cómo invertir con criterio, construir tu cartera y hacer crecer tu dinero a largo plazo comparten el interés por las decisiones de inversión sostenidas en el tiempo. Juan Gutiérrez plantea la construcción de una cartera personal, mientras Peter Seilern desarrolla filtros para seleccionar empresas líderes según el crecimiento de calidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409926985"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "11571f4208a97688",
-  "origen": "meta-web"
+  "fuente_hash": "c8cedf19a6630c11",
+  "origen": "copilot-web"
 }

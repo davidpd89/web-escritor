@@ -4,35 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Soles en barrena, de Rubén Domínguez, encaja con quien lee poesía en castellano y prefiere un libro breve para leer en pocas sesiones. La editorial Terra Ignota Ediciones lo publica en tapa blanda y con 98 páginas, un tamaño propio de un poemario concentrado, no de una novela. No encaja con quien busca una trama continuada, personajes o un poemario extenso para leer durante semanas.",
+      "texto": "Soles en barrena, de Rubén Domínguez, pertenece a la poesía y utiliza una imagen de soles en movimiento descendente como referencia de su título. Sus 98 páginas conforman un volumen poético breve, dirigido a lectores interesados en una propuesta construida alrededor de esa imagen.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
-        "editorial",
-        "formato_edicion",
-        "numero_paginas",
-        "fecha_publicacion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Terra Ignota Ediciones, publicada el 2026-10-01 en castellano, sin edición en tapa dura, Kindle ni audiolibro en los datos de esta ficha. Sus 98 páginas lo hacen un libro ligero, fácil de llevar y de releer por poemas sueltos. Funciona bien para quien lee poesía en ratos cortos y quiere tener el ejemplar a mano.",
+      "texto": "Terra Ignota Ediciones publica Soles en barrena en tapa blanda, con 98 páginas en castellano. La edición de Rubén Domínguez reúne el contenido poético en un volumen impreso de extensión breve, identificado con el ISBN 9791388194252.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "numero_paginas",
-        "categorias",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poemas olvidados: 613, de Rubén Hidalgo Marey, comparte con Soles en barrena su presentación como obra poética. El título de Rubén Hidalgo Marey identifica expresamente unos poemas vinculados al olvido e incorpora el número 613, mientras que Rubén Domínguez utiliza la imagen de los soles en barrena para identificar su volumen de 98 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388356063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0d31bf59de7a2ce8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

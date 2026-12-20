@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estado De Chihuahua, de Chihuahua (Mexico State), encaja con lectores adultos interesados en la historia y en el conocimiento de Chihuahua. No encaja con quien busque novela o guía de viaje actual, porque su materia es el estado desde una mirada histórica.",
+      "texto": "Chihuahua da título y autoría institucional a este volumen de Chihuahua (Mexico State). Quien busca información histórica sobre ese estado encuentra aquí un texto centrado solo en él.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,11 +13,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato ligero para sus 112 páginas y cómodo para una lectura seguida. Esa edición de Legare Street Press se lee en pocas sesiones y se consulta con facilidad.",
+      "texto": "112 páginas suma la edición en tapa blanda de Legare Street Press. Es un volumen breve en castellano, sin otro formato recogido.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apuntes sobre México (fuera de colección), de Conde Harry Kessler, mira a México mediante apuntes y con un alcance más amplio. Estado De Chihuahua acota el foco a Chihuahua y se atribuye a Chihuahua (Mexico State). La diferencia es de escala: país frente a estado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788425440397"
       ]
     }
   ],

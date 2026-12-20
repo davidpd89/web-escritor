@@ -1,31 +1,46 @@
 {
   "id": "isbn-9788410859906",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este Anuario de Derecho Administrativo 2026 (Estudio y Comentario) de Miguel Ángel Recuerda encaja con quien estudia o trabaja con derecho y poder y política y necesita estudio y comentario actualizado. Quien busque una lectura divulgativa o narrativa se quedará fuera por su enfoque técnico.",
+      "texto": "El Derecho Administrativo constituye la materia central del Anuario de Derecho Administrativo 2026 (Estudio y Comentario). La obra de Miguel Ángel Recuerda pertenece a una colección de estudio y comentario jurídico, con una extensión de 1500 páginas que la sitúa entre las publicaciones especializadas de amplio desarrollo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Anuario de Derecho Administrativo 2026 (Estudio y Comentario) de Miguel Ángel Recuerda solo está en Tapa blanda, en edición de Civitas en castellano. Con 1500 páginas, ese formato facilita el subrayado y la consulta continuada con marcapáginas, aunque por peso y grosor pide mesa de trabajo más que mochila diaria. Al ser una obra de referencia de 1500 páginas, la tapa blanda mantiene el volumen manejable para archivo en despacho.",
+      "texto": "Civitas publica Anuario de Derecho Administrativo 2026 (Estudio y Comentario) en tapa blanda. El volumen contiene 1500 páginas en castellano y se identifica con el ISBN 9788410859906, correspondiente a la edición fechada el 28 de septiembre de 2026.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Derecho administrativo de la inteligencia artificial (Estudios) comparte con Anuario de Derecho Administrativo 2026 (Estudio y Comentario) el estudio de cuestiones jurídicas relacionadas con el sector público. Maria del Lidon Lara Ortiz examina la aplicación automatizada de la inteligencia artificial, sus garantías y los mecanismos de control y responsabilidad. Miguel Ángel Recuerda presenta un anuario dedicado al Derecho Administrativo con un alcance temático más general.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370610081"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cea5f9ff9a689fbd",
-  "origen": "meta-web"
+  "fuente_hash": "5da7424ee0046b73",
+  "origen": "copilot-web"
 }

@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Economía y empresa y quiere leer El reto de los NPLs de Marta Picas centrado en ese ámbito. No encaja con quien busca novela o divulgación general, porque la editorial lo incluye en economía y en Economía y empresa.",
+      "texto": "Los lectores interesados en la problemática económica de los NPLs constituyen el público de esta obra. Marta Picas centra su atención en este asunto financiero concreto, dentro del estudio de la economía.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, El reto de los NPLs ofrece 302 páginas en un volumen manejable para subrayar y llevar al trabajo. Es el único formato disponible, publicado por Las Lolas Editorial en castellano el 2026-10-12.",
+      "texto": "El reto de los NPLs cuenta con una edición de 302 páginas en tapa blanda dedicada a esta cuestión económica específica. Las Lolas Editorial publica el trabajo de Marta Picas íntegramente en un volumen en castellano, fechado el 12 de octubre de 2026.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
         "idioma",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diccionario del (des)orden económico internacional (Estudios de economia y sociologia) comparte con El reto de los NPLs el interés por cuestiones económicas. El primero adopta la estructura de un diccionario centrado en la economía internacional, mientras Marta Picas delimita su trabajo a una problemática financiera específica: los NPLs.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370381295"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0e7c6faafb0c5220",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

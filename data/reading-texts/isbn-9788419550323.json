@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El misterio es uno de los ejes de clasificación de Cosechadora universal: 18 (centellas), de John Darnielle, junto con el terror. Sus 320 páginas encajan con lectores que buscan una novela de intriga de cierta extensión. Quien prefiera narrativa ajena al suspense o al terror debería tener en cuenta esa orientación temática.",
+      "texto": "John Darnielle firma Cosechadora universal: 18 (centellas). El número 18 y la colección centellas acompañan a esa cosechadora universal del título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cosechadora universal: 18 (centellas) cuenta con 320 páginas en tapa blanda, una edición de Aristas Martínez. El formato permite leer la novela en papel sin recurrir a dispositivos electrónicos. Por su extensión, requiere más tiempo de lectura que una novela corta y puede conservarse como volumen físico.",
+      "texto": "320 páginas en tapa blanda recogen Cosechadora universal: 18 (centellas). Aristas Martínez publica en castellano a John Darnielle solo en esa presentación.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
         "editorial",
-        "edicion"
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El juego de Dante (Matchstories thriller), de Ángel Fernández, anuncia un juego y un thriller en su colección. John Darnielle, en centellas, titula desde una cosechadora universal numerada como 18.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408320302"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "920872e87d9b24a8",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -1,47 +1,42 @@
 {
   "id": "isbn-9791388586583",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien empieza a llevar cuentas de un restaurante y necesita una introducción económica-financiera. Con 140 páginas en tapa blanda de Ediciones Playa Blanca, no es para quien busque recetarios o narrativa gastronómica.",
+      "texto": "Los responsables de restaurantes y quienes se forman en la administración de estos negocios constituyen el público de este manual introductorio. El programa identificado mediante el código HOTR0001 se concentra en los fundamentos económicos y financieros de la actividad de restauración.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "editorial",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Introducción a la gestión económica-financiera del restaurante-HOTR0001, de Javier Sainz Sánchez, está en tapa blanda dentro de los formatos disponibles. Las 140 páginas de Ediciones Playa Blanca, publicadas el 2026-10-15, permiten tener a mano cifras, plantillas y capítulos para marcar entre cocina y despacho.",
+      "texto": "Las 140 páginas del manual de Javier Sainz Sánchez corresponden al volumen comercializado en tapa blanda. Su publicación en castellano por Ediciones Playa Blanca está fechada el 15 de octubre de 2026.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "autores",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "fecha_publicacion",
-        "edicion"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cocina de caza, setas y trufas-HOTR0005, de Javier Sainz Sánchez, este título no trata producto ni técnica culinaria, sino gestión económica del restaurante. Con Técnicas culinarias para pescados, crustáceos y moluscos-HOTR0069, del mismo autor, la diferencia es clara: uno explica números y otro, elaboraciones.",
+      "texto": "Análisis de la rentabilidad en los establecimientos hoteleros-ADGD08 comparte el estudio de la dimensión económica de los negocios de hostelería. El manual de Javier Sainz Sánchez introduce la administración financiera de restaurantes, mientras que el título afín delimita su materia al análisis de la rentabilidad hotelera.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388586453",
-        "isbn-9788411354745"
+        "isbn-9791388586446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8119e56a1b643edb",
-  "origen": "meta-web"
+  "fuente_hash": "5481fc5515bb8815",
+  "origen": "chatgpt-web"
 }

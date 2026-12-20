@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca humor en castellano con Cerecillas, de Ernesto León Moreno, en la línea de narrativa contemporánea. Con 384 páginas y encuadre en humor, no encaja con quien espera intriga, romance o ensayo.",
+      "texto": "Cerecillas reúne humor en una novela extensa de Ernesto León Moreno, con 384 páginas. Quien busque narrativa contemporánea con tono humorístico encuentra aquí esa combinación concreta, sin marca de serie en el título.",
       "evidencias": [
         "titulo",
         "autores",
@@ -15,12 +15,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 384 páginas de Cerecillas aguantan el subrayado y el préstamo entre manos. En Kindle, el mismo texto de Ibera se lleva entero en el móvil y permite buscar fragmentos.",
+      "texto": "Ibera publica Cerecillas con 384 páginas en tapa blanda y también en Kindle. El papel corresponde a esa extensión completa; el Kindle es la otra vía de lectura de la misma obra de Ernesto León Moreno.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "50 sombras de Luisi (Biblioteca Ángel Sanchidrián) comparte el terreno del humor con Cerecillas, pero se presenta dentro de una biblioteca con nombre propio. Cerecillas, de Ernesto León Moreno, aparece como título independiente de Ibera y suma 384 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445019191"
       ]
     }
   ],

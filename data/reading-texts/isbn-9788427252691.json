@@ -4,39 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía y romance que buscan una novela de 432 páginas de Alba Zamora. No encaja con quien prefiera narrativa sin elementos fantásticos ni con quien busque una lectura breve.",
+      "texto": "Quien busca fantasía con componente romántico y etiqueta de ficción crossover para público juvenil tiene aquí una novela de Alba Zamora. Oscura es la llama (edición especial con cantos pintados) (Ficción crossover) combina fantasía, romantasy y romance dentro del catálogo de Molino.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial de Molino, publicada el 21 de mayo de 2026, se reconoce por los cantos pintados y la encuadernación en tapa dura. Reúne las 432 páginas en castellano de Oscura es la llama, de Alba Zamora, presentada en el título como ficción crossover. Es la versión a buscar si se quiere el volumen en papel con ese acabado, dentro de la fantasía y el romance juvenil.",
+      "texto": "Cantos pintados y etiqueta Ficción crossover distinguen esta tirada de Molino frente a una publicación corriente de Oscura es la llama (edición especial con cantos pintados) (Ficción crossover). Firmada por Alba Zamora, aparece en castellano con ISBN 9788427252691 y fecha editorial 2026-05-21. Su encuadernación en tapa dura y el acabado especial la orientan a quienes coleccionan ediciones cuidadas del catálogo.",
       "evidencias": [
-        "editorial",
-        "sinopsis_editorial",
         "titulo",
-        "formato_edicion",
-        "numero_paginas",
-        "idioma",
         "autores",
-        "categorias"
+        "editorial",
+        "edicion",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, formato que protege sus 432 páginas y muestra los cantos pintados de la edición especial. Es la única opción entre los formatos disponibles, más adecuada para conservarla en la estantería que para llevarla en un bolsillo.",
+      "texto": "Una encuadernación en tapa dura concentra las 432 páginas de Oscura es la llama (edición especial con cantos pintados) (Ficción crossover), sin edición paralela en rústica ni e-book en los datos del catálogo. Molino identifica este ejemplar con el ISBN 9788427252691 y el registro editorial Tapa dura · Molino del 2026-05-21. Para quien quiera el texto de Alba Zamora en el catálogo, la compra pasa por este formato físico.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Manual de ghosting para principiantes (edición especial con cantos pintados): Edición Con Cantos Tintados/ Sprayed Edges (Ficción crossover), de Clara Duarte, comparte el acabado de cantos pintados y el sello Ficción crossover, aunque Oscura es la llama (edición especial con cantos pintados) (Ficción crossover) se mueve en la fantasía. Si buscas otro título de ficción crossover centrado en seres mitológicos y serie numerada, tienes El despertar de la reina maldita (Dioses y monstruos 3.1) (Ficción crossover), de Amber V. Nicole.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427248229",
+        "isbn-9788427248847"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "591e538fe3320e6c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

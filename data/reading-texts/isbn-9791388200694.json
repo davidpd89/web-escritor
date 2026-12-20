@@ -1,34 +1,36 @@
 {
   "id": "isbn-9791388200694",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para quien busca Obra musical eme moragues: Vol. XXV + cab calloway & lionel hampton de Eme Moragues y quiere el volumen sobre cab calloway & lionel hampton. No es para quien espera una novela biográfica extensa, porque son 75 páginas y está incluido en arte y diseño.",
+      "texto": "Vol. XXV + cab calloway & lionel hampton interesa a quien busca juntos a cab calloway y lionel hampton en Obra musical eme moragues. Eme Moragues reúne ambos nombres en el título, en castellano y con fecha editorial 2026-10-01.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 75 páginas en la edición de El Séptimo Cielo en castellano. El formato blando lo hace ligero para consulta rápida y para completar la colección de volúmenes de Eme Moragues.",
+      "texto": "75 páginas reúne el Vol. XXV en tapa blanda de El Séptimo Cielo, con ISBN 9791388200694 y texto en castellano. cab calloway & lionel hampton aparecen solo en esa tapa blanda dentro de los formatos. La entrega de Eme Moragues tiene fecha editorial 2026-10-01.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "formato_edicion"
+        "isbn13",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y colección con Obra musical eme moragues: Vol. I + ludwig van Beethoven, de Eme Moragues y con Obra musical eme moragues: Vol. III + Johann Sebastian Bach, de Eme Moragues. La variación es el repertorio: cab calloway & lionel hampton aquí, ludwig van Beethoven y Johann Sebastian Bach en los otros.",
+      "texto": "Obra musical eme moragues: Vol VIII + Franz Schubert nombra a un solo compositor frente a los dos nombres de este volumen. Obra musical eme moragues: Vol. I + ludwig van Beethoven también se organiza alrededor de un nombre.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo"
       ],
       "enlaces": [
@@ -42,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38c48253d059caff",
+  "fuente_hash": "1c3975bac487f1e4",
   "origen": "meta-web"
 }

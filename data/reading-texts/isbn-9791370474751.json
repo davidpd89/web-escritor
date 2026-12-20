@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791370474751",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan un ensayo centrado en la arte/educación inclusiva de la mano de Ana Mae Barbosa. Quienes esperen un manual técnico de pasos cerrados o una historia novelada no hallarán aquí ese formato.",
+      "texto": "Docentes, mediadores culturales y especialistas en arte/educación inclusiva que trabajen metodologías aplicadas hallan en Caminos todavía inciertos. Por una arte/educación inclusiva un marco de consulta de Ana Mae Barbosa. Su cruce entre manual práctico y diseño artístico resulta pertinente para quienes preparan programas educativos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa blanda por Editorial Dykinson en castellano, con 235 páginas. Su extensión contenida facilita llevarlo en mochila para consulta o estudio, sin opciones de descarga digital ni audiolibro.",
+      "texto": "Tapa blanda reúne las 235 páginas de Caminos todavía inciertos. Por una arte/educación inclusiva en el sello Editorial Dykinson. Esta edición en idioma es, identificada con el ISBN 9791370474751 y fechada en 2026-12-09, figura como la única alternativa disponible.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Educación artística inclusiva. Fundamentos y praxis para tiempos postdigitales, de Carlos Escaño, Julia Mañero coincide en el vínculo entre práctica artística e inclusión, aunque enfoca su marco en escenarios postdigitales. Prácticas artísticas para el bienestar, la inclusión y el desarrollo integral en la educación superior, de María Dolores López, Amalia Ayala de la Peña, Margarita Campillo Díaz delimita su ámbito a la educación superior, mientras Ana Mae Barbosa plantea un recorrido más amplio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370474768",
+        "isbn-9791370474690"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "85165555f4796a2d",
+  "fuente_hash": "62112e185164dd51",
   "origen": "gemini-web"
 }

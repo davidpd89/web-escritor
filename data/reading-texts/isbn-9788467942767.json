@@ -1,32 +1,48 @@
 {
   "id": "isbn-9788467942767",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Arte de Super Mario Odyssey (VIDEOJUEGOS), de Nintendo, encaja con quien juega a Super Mario Odyssey y quiere ver su arte en un libro de 368 páginas. Quien busque una novela, una guía para pasar el juego o un álbum infantil no encontrará aquí esa lectura.",
+      "texto": "El Arte de Super Mario Odyssey (VIDEOJUEGOS) se centra en la dimensión artística de Super Mario Odyssey. Nintendo figura como autor de este volumen de 368 páginas, clasificado dentro de arte y diseño, por lo que su enfoque es el apartado visual del videojuego.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Norma Editorial en tapa dura reúne 368 páginas en castellano. Ese volumen grande está pensado para hojear despacio, detenerse en las imágenes y volver a las páginas favoritas. La tapa dura protege el libro en la estantería y lo hace adecuado como libro de consulta y como regalo para quien juega a Super Mario Odyssey.",
+      "texto": "Nintendo firma El Arte de Super Mario Odyssey (VIDEOJUEGOS), publicado en tapa dura con 368 páginas. La edición de Norma Editorial está en castellano, apareció el 11 de diciembre de 2020 y lleva el ISBN 9788467942767.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
         "idioma",
-        "categorias"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cuento de estela (Manga) comparte con El Arte de Super Mario Odyssey (VIDEOJUEGOS) la autoría atribuida a Nintendo y su relación con el universo de sus videojuegos. La diferencia está en el planteamiento declarado: el primero se identifica como manga, mientras que el segundo es un libro de arte centrado en Super Mario Odyssey.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467982312",
+        "isbn-9788419169204"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e67e4b03325e8302",
-  "origen": "meta-web"
+  "fuente_hash": "18d17715d4f1d31e",
+  "origen": "copilot-web"
 }

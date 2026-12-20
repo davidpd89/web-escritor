@@ -4,30 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Tristán o el pesimismo, de Armando Palacio Valdés, en castellano y dentro de clásicos y narrativa contemporánea. Con 360 páginas en tapa blanda de Editorial Balduque, encaja menos si no se lee clásicos en este formato o no se quiere edición extensa.",
+      "texto": "Tristán o el pesimismo desarrolla un conflicto psicológico entre dos personajes con formas opuestas de interpretar las intenciones ajenas. Armando Palacio Valdés contrapone la desconfianza de Tristán Aldama con la confianza de Germán y examina cómo ambas actitudes afectan a sus relaciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "idioma",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los celos de Tristán Aldama convierten sus sospechas en un peligro para las personas de su entorno. Germán representa la actitud contraria, basada en confiar plenamente en los demás. Armando Palacio Valdés construye la tensión mediante el contraste entre esas convicciones y las consecuencias de mantenerlas ante los conflictos personales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda. Con 360 páginas y edición de Editorial Balduque, se maneja bien para lectura seguida en casa y para llevar en mochila sin añadir peso de tapa dura.",
+      "texto": "Tristán o el pesimismo figura en tapa dura y tapa blanda. La edición de Editorial Balduque con ISBN 9791399337693 tiene 360 páginas en tapa blanda y está publicada en castellano. Este volumen de Armando Palacio Valdés corresponde a la publicación editorial de enero de 2027.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial"
+        "autores",
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El lugar donde nos dejamos esperando comparte con Tristán o el pesimismo el interés por cómo las emociones condicionan las decisiones personales. La novela de Soraya Molteni se centra en la resiliencia y el autoconocimiento, mientras que Armando Palacio Valdés construye su historia alrededor del contraste entre los celos de Tristán Aldama y la confianza de Germán.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399314328"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d15b83b938299bb",
-  "origen": "meta-web"
+  "fuente_hash": "de771c9426d42c04",
+  "origen": "copilot-web"
 }

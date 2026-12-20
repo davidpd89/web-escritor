@@ -4,32 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a niños interesados en los coches de carreras y los libros con componentes sonoros. Su extensión y temática responden a una actividad infantil breve, distinta de la lectura de novelas de aventuras o manuales sobre automóviles.",
+      "texto": "Hot Wheels y el grito vamos, hot wheels! orientan este libro de sonidos al público infantil. Son 12 páginas de PI Kids en la línea Little sound book.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La actividad consiste en recorrer las páginas y acompañar la lectura con los sonidos del libro. La temática de las carreras permite incorporar el juego imaginativo relacionado con los coches.",
+      "texto": "Let's race se presenta como libro de sonidos para acompañar la lectura de Hot Wheels. El recorrido ocupa 12 páginas en castellano.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 12 páginas se presentan en tapa dura, un formato que aporta rigidez a las cubiertas durante la manipulación. La edición física permite combinar la exploración de las páginas con la experiencia sonora.",
+      "texto": "Little sound book es la referencia de esta edición en tapa dura de PI Kids. Reúne 12 páginas para Hot wheels: Let's race - vamos, hot wheels!",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bluey ¡Wackadoo! Palabras y sonidos de Bluey - libro sonoro con 30 botones para oír palabras y sonidos - PI kids (Apple sound book) también es sonoro de PI kids. Hot Wheels centra el juego en Let's race, mientras Bluey se anuncia con palabras y sonidos y 30 botones.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798384602934"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "03004ecd976a3faa",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

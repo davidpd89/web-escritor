@@ -4,35 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Asesinos en la niebla encaja con lectores adultos de thriller que buscan investigaciones criminales relacionadas con los medios de comunicación y la corrupción. La presencia de una muerte sospechosa, una secta y secretos personales lo distancia de las historias de entretenimiento televisivo sin conflicto delictivo.",
+      "texto": "Rosa duda de que su pareja muriera por accidente y acepta entrar en un reality sobre crímenes sin resolver. José Luis Córdoba suma cámaras, audiencia, corrupción, un atraco bancario antiguo y una secta religiosa.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "José Luis Córdoba plantea un thriller donde una investigación personal se desarrolla bajo la vigilancia de un programa televisivo. Rosa intenta esclarecer la muerte de su pareja y acaba siguiendo conexiones entre corrupción, un atraco antiguo y una organización religiosa, mientras el propio programa altera la percepción de los hechos.",
+      "texto": "Junto a dos amigos, Rosa sigue una trama que conecta atraco, secta y secretos protegidos durante años. La frontera entre realidad y ficción se desdibuja mientras las cámaras registran cada movimiento.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Asesinos en la niebla puede leerse en tapa blanda o en Kindle. La edición impresa de 480 páginas permite mantener el thriller en papel, mientras que Kindle facilita llevar la investigación de Rosa en un dispositivo electrónico sin transportar el volumen físico.",
+      "texto": "480 páginas en tapa blanda componen la edición de RBA Libros fechada el 2026-10-21, con versión también en Kindle. Asesinos en la niebla, de José Luis Córdoba, no figura en audiolibro: Rosa y el reality show se siguen en impreso o en pantalla.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El lado oscuro de la quinta (Serie Negra) parte de Kerstin Seeliger, que tampoco cree que la muerte de su abuelo fuera un accidente. Asesinos en la niebla lleva esa sospecha de Rosa a un reality show con millones de espectadores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370313241"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b06a86e33eb2de7a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

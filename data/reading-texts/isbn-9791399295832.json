@@ -1,42 +1,47 @@
 {
   "id": "isbn-9791399295832",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lo que nadie sabe y nadie te cuenta se sitúa entre las publicaciones de arte, diseño y tiempo libre dirigidas a lectores adultos. Sus 212 páginas corresponden a un volumen de extensión media, más relacionado con estos ámbitos que con una novela de ficción o una guía infantil.",
+      "texto": "Lo que nadie sabe y nadie te cuenta, obra de Martha Obeo de 212 páginas, se sitúa entre Arte y diseño y Ocio y tiempo libre. Resulta apropiado para quien busca un volumen de extensión media centrado en aspectos de creación visual y tiempo libre. Ediciones Ruser lo publica en castellano el 2026-12-19.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lo que nadie sabe y nadie te cuenta tiene una edición en tapa blanda de 212 páginas, publicada por Ediciones Ruser. Este formato permite conservar el volumen en papel y consultarlo sin pantalla, con una encuadernación flexible frente a las cubiertas rígidas.",
+      "texto": "Tapa blanda es el único formato disponible en el catálogo para este título de Ediciones Ruser, con 212 páginas en castellano. No conviven aquí alternativas en tapa dura, audiolibro o e-reader, por lo que toda la lectura pasa por este ejemplar rústico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lo que nadie sabe y nadie te cuenta comparte el ámbito del arte y el diseño con Acuarela Silvestre: Motivos naturales paso a paso, de Jenny Boidol. La segunda obra anuncia una actividad artística concreta y un aprendizaje por pasos, mientras que el título de Martha Obeo plantea un asunto más general, sin identificar una técnica en su encabezamiento.",
+      "texto": "Frente a Acuarela Silvestre: Motivos naturales paso a paso, de Jenny Boidol: Acuarela Silvestre: Motivos naturales paso a paso, de Jenny Boidol., comparte el terreno del arte y el ocio, aunque aquel se define por un enfoque paso a paso de acuarela. Con Historia y arte del jardín japonés, de Javier Vives: Historia y arte del jardín japonés, de Javier Vives. difiere al no acotar el recorrido a la jardinería paisajística japonesa.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
+        "isbn-9788410404236",
         "isbn-9788425236679"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1202efdeed95f395",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a5c72092d27d730d",
+  "origen": "gemini-web"
 }

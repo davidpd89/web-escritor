@@ -1,31 +1,44 @@
 {
   "id": "isbn-9791388409455",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Derecho que quieren una mirada más humana sobre victimización y reparación verificable, con 206 páginas de estudio. No encaja con quien busque ficción criminal o autoayuda, porque Herida y reparación: por una criminología más humana: Trayectorias de victimización, conocimiento situado y reparación verificable, de Sandra Bravo Coderch, es un manual.",
+      "texto": "Sandra Bravo Coderch propone una criminología más humana desde las trayectorias de victimización y la reparación verificable. Quien estudia derecho y criminología encuentra aquí herida y reparación como eje, no un manual general.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Herida y reparación: por una criminología más humana: Trayectorias de victimización, conocimiento situado y reparación verificable ofrece 206 páginas para subrayar legislación y notas. El único formato disponible es Tapa blanda, en edición Tapa blanda · J.m. Bosch Editor de 2026-09-05, útil para estudio y consulta en mesa.",
+      "texto": "206 páginas en tapa blanda reúnen Herida y reparación: por una criminología más humana, de Sandra Bravo Coderch, publicado por J.m. Bosch Editor el 2026-09-05. Los formatos disponibles se reducen a ese impreso en castellano, sin alternativa digital ni en audio.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Criminología de la dependencia. Prisión y estructura social: Prisión y estructura social: 5 (Reflexiones en Derecho Penal y Criminología) también es criminología, pero centrada en prisión y estructura social. Anónimos y lingüística forense: Manual esencial para la identificación de la autoría se ocupa de identificar autoría, no de victimización ni reparación.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388084164",
+        "isbn-9788429030099"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d83604146bbbe60e",
+  "fuente_hash": "1ede2900c02b414c",
   "origen": "meta-web"
 }

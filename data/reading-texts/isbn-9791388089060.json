@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que leen cómic y novela gráfica en volúmenes breves. Pat estrella: 9 (Galo Pinto), de David Braña, tiene 80 páginas, así que no encaja con quien busca una novela extensa sin viñetas.",
+      "texto": "Pat estrella: 9 (Galo Pinto), de David Braña, es un cómic infantil de Antela Editorial y el título lo identifica con el 9 dentro de Galo Pinto. Tiene 80 páginas en tapa dura, una extensión breve para lector infantil que ya sigue la colección. Quien empiece aquí entra en una entrega numerada, no en el inicio de Galo Pinto.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, un formato que protege bien un cómic de 80 páginas de uso frecuente. Es la opción a elegir para leerlo en casa, prestarlo o regalarlo sin depender de una pantalla.",
+      "texto": "Antela Editorial publica Pat estrella: 9 (Galo Pinto) en tapa dura con 80 páginas. Es el único formato disponible para este cómic infantil de David Braña, sin Kindle. Las viñetas de Galo Pinto se leen en ese volumen impreso en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "categorias",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fauna (O galo pinto), de Iago Fernández, Damián Gómez, comparte el universo Galo Pinto con Pat estrella: 9 (Galo Pinto). La gata Sanya se sube al tejado, de Guangqin Ye, ofrece en cambio un álbum animal fuera de esa colección.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388089046",
+        "isbn-9788409641253"
       ]
     }
   ],

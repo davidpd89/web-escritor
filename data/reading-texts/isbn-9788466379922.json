@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan novela histórica con misterio y aceptan una trama larga de 464 páginas situada por el título en 1580. La firma de Susana Gijón y la edición de Penguin Bolsillo lo sitúan como lectura de época para leer por sesiones, no como novela breve. Quien prefiera historias contemporáneas o sin componente de misterio encontrará aquí un planteamiento distinto.",
+      "texto": "Susana Gijón sitúa La Babilonia, 1580 (Best Seller | Ficción) en ese año concreto, entre novela histórica y misterio. Quien busca ficción ambientada en 1580 con componente de misterio tiene 464 páginas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "titulo",
         "autores",
-        "editorial"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, en edición de bolsillo, sus 464 páginas se transportan mejor que un volumen grande. En Kindle se lee en el móvil sin cargar el ejemplar.",
+      "texto": "Susana Gijón publica La Babilonia, 1580 (Best Seller | Ficción) en Penguin Bolsillo el 2025-10-02, con 464 páginas entre novela histórica y misterio y thriller. Hay libro de bolsillo en tapa blanda y también Kindle en castellano, sin audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias",
         "edicion",
-        "numero_paginas"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El primer caso de Unamuno (Best Seller | Ficción), de Luis García Jambrina, comparte misterio con figura histórica en el título, pero centra el caso en Unamuno y no en 1580. La tabla de Flandes (Best Seller | Ficción), de Arturo Pérez-Reverte, también une historia y enigma, con Flandes como referencia frente a La Babilonia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466379847",
+        "isbn-9788466357869"
       ]
     }
   ],

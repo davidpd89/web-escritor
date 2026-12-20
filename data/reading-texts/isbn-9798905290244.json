@@ -1,28 +1,39 @@
 {
   "id": "isbn-9798905290244",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja con criterios jurisprudenciales en materia tributaria y quiere analizar su vigencia temporal. No encaja con quien busca una obra de otra rama, porque La vigencia temporal de los criterios jurisprudenciales en materia tributaria, de Taormina Cappello Paredes, se inscribe en derecho.",
+      "texto": "Taormina Cappello Paredes estudia la vigencia temporal de los criterios jurisprudenciales en materia tributaria. Quien trabaja con jurisprudencia tributaria encuentra el problema temporal delimitado en el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 230 páginas de extensión contenida para consulta y estudio. Ese formato de La vigencia temporal de los criterios jurisprudenciales en materia tributaria facilita el subrayado y el uso en despacho o biblioteca.",
+      "texto": "230 páginas componen este volumen en tapa blanda de Taormina Cappello Paredes. La vigencia temporal de los criterios jurisprudenciales en materia tributaria consta solo en ese formato.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "autores",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El \"procedimiento\" de verificación tributaria, de Serviliano Abache Carvajal, comparte la materia tributaria. Aquel se centra en el procedimiento de verificación, mientras La vigencia temporal de los criterios jurisprudenciales en materia tributaria se centra en cuánto duran los criterios jurisprudenciales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798905290169"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4ceeb73906944ef",
+  "fuente_hash": "7293c8eb953750f4",
   "origen": "meta-web"
 }

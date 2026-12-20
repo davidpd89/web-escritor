@@ -4,34 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la trayectoria literaria de Carmen Martín Gaite y en el ensayo biográfico de 244 páginas. No encaja con quien busca una introducción ligera sin contexto crítico ni con ficción novelada.",
+      "texto": "Carmen Martín Gaite (1925-2025) centra el interés de quien busca un acercamiento a su figura como mujer de letras. José Teruel Benavente firma este volumen de la Serie Conmemorativa, XXI.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Examina la figura de Carmen Martín Gaite en el marco conmemorativo de 1925-2025 desde una perspectiva biográfica y ensayística. José Teruel Benavente firma el volumen en Ediciones Universidad de Salamanca.",
+      "texto": "Carmen Martín Gaite (1925-2025) se examina como paradigma de mujer de letras, no solo como nombre propio de una época. Serie Conmemorativa, XXI sitúa ese examen en un volumen conmemorativo de José Teruel Benavente. La fecha editorial de 1 de enero de 2026 marca su publicación.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 244 páginas ofrece un formato ligero para lectura sostenida y anotaciones. Encaja bien en biblioteca personal o como obsequio para aficionados a la historia literaria.",
+      "texto": "244 páginas en castellano forman el ejemplar de Ediciones Universidad de Salamanca. Su encuadernación es en tapa blanda y corresponde al ISBN 9788410911475. La publicación editorial consta el 1 de enero de 2026.",
       "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Benito Arias Montano: En la escondida senda (Ensayo) comparte el retrato de una figura de letras, aunque se desplaza a Benito Arias Montano. Fernando Pessoa: La reconstrucción: 78 (Periplos) cambia también de protagonista y lo sitúa en Fernando Pessoa.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388127298",
+        "isbn-9788419969200"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bb716b5c16b72193",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

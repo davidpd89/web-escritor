@@ -1,31 +1,29 @@
 {
   "id": "isbn-9791388608506",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en el tratamiento del dolor lumbar mediante ejercicio físico, especialmente a quienes buscan información sobre gimnasia abdominal hipopresiva. Efectividad del tratamiento del dolor lumbar mediante gimnasia abdominal hipopresiva, de Alicia Mata Gómez y Paula Pérez García, se centra en una intervención concreta. Su temática encaja menos con quien busca una guía general de entrenamiento abdominal sin relación con el dolor lumbar.",
+      "texto": "Alicia Mata Gómez y Paula Pérez García evalúan la gimnasia abdominal hipopresiva para el dolor lumbar. Quien estudie ese tratamiento concreto encontrará su efectividad como pregunta central.",
       "evidencias": [
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Puede adquirirse en tapa blanda, con una extensión de 48 páginas. La edición de Palmito Books reúne el contenido en un volumen físico breve, manejable para consultas sobre el tratamiento del dolor lumbar mediante gimnasia abdominal hipopresiva. Su tamaño en páginas facilita guardarlo y transportarlo junto a otros materiales impresos de consulta.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
+        "autores",
         "titulo"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "48 páginas en tapa blanda componen la edición de Palmito Books. Es el único formato disponible.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Efectos del Pilates sobre la condición física en jugadores semiprofesionales de fútbol es una lectura afín por su atención al ejercicio físico y porque también está firmado por Paula Pérez García y Alicia Mata Gómez. Mientras ese título examina el Pilates en futbolistas semiprofesionales, Efectividad del tratamiento del dolor lumbar mediante gimnasia abdominal hipopresiva aborda el ejercicio desde el tratamiento de una dolencia concreta. La elección depende de si interesa más el rendimiento deportivo o el dolor lumbar.",
+      "texto": "Efectos del Pilates sobre la condición física en jugadores semiprofesionales de fútbol comparte autoras y mira a futbolistas semiprofesionales. Este título cambia el Pilates por la gimnasia abdominal hipopresiva y el foco al dolor lumbar.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +33,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8bf9f78dac5ffb93",
-  "origen": "copilot-web"
+  "fuente_hash": "275ab279ddf43c4f",
+  "origen": "meta-web"
 }

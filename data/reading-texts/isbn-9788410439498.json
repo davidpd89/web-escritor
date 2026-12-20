@@ -4,32 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan fantasía centrada en las emociones, el duelo y la recuperación de las aspiraciones personales. Se aleja de las historias donde predominan las batallas, las disputas políticas o las conquistas territoriales, pues el conflicto nace de una pérdida familiar y una crisis de identidad.",
+      "texto": "El expreso a cualquier lugar, de Samantha Sotto Yambao, combina fantasía y duelo a través de Raya, una mujer que renunció a escribir canciones tras la muerte de su hermano. Su encuentro con Q en un tren mágico introduce una búsqueda personal vinculada a la pérdida y al sentido de pertenencia. La historia incorpora una amenaza sobrenatural que convierte esa búsqueda en una aventura.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de fantasía introspectiva que combina espacios sobrenaturales con una investigación. Los escenarios imposibles del tren acompañan la evolución emocional de Raya, mientras la presencia de un polizón introduce una amenaza que afecta a todos los pasajeros.",
+      "texto": "El Expreso a Otro Lugar aparece ante personas que atraviesan momentos de desorientación vital. En El expreso a cualquier lugar, Raya y Q recorren vagones transformados en espacios imposibles, como un prado y un comedor con nenúfares. La aparición de un polizón relacionado con una magia destructiva introduce un misterio que ambos deben investigar mientras afrontan sus conflictos personales.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Plata tiene 480 páginas y permite disfrutar de la novela en papel o regalar un ejemplar físico. El formato Kindle facilita la lectura durante desplazamientos y permite ajustar el tamaño de letra sin transportar un volumen de esa extensión.",
+      "texto": "El expreso a cualquier lugar cuenta con tapa blanda y Kindle. Plata publica la edición impresa de Samantha Sotto Yambao en castellano, con 480 páginas e ISBN 9788410439498. Kindle ofrece la versión digital de esta novela, cuya edición en papel está fechada el 10 de noviembre de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aftermyth 1. Penelope y la prueba de los dioses, de Tracy Wolff, y El expreso a cualquier lugar, de Samantha Sotto Yambao, utilizan escenarios fantásticos para plantear cuestiones relacionadas con el destino personal. Aftermyth 1. Penelope y la prueba de los dioses sitúa su conflicto en un mundo gobernado por la mitología griega; El expreso a cualquier lugar sigue a Raya y Q en un tren mágico amenazado por un polizón.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408324102"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c5c0a64ac790efa8",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

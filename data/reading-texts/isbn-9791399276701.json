@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y busca un libro breve para leer en ratos cortos, porque Por vegas y cañadas: 17 (SYL-LABAM), de Dionisio Pérez Venegas, tiene 112 páginas. La edición es de Alhulia y la editorial la incluye en poesía. No encaja con quien busca novela, ensayo o una lectura larga y continuada.",
+      "texto": "Las vegas y las cañadas constituyen las referencias paisajísticas de Por vegas y cañadas: 17 (SYL-LABAM), de Dionisio Pérez Venegas. La obra pertenece a la poesía y utiliza esos espacios como elementos identificadores del título, dentro de la colección SYL-LABAM.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para llevar las 112 páginas de Por vegas y cañadas: 17 (SYL-LABAM) y leer poemas sueltos. La edición es de Alhulia, en castellano, y salió el 2026-09-16. Al ser breve, se presta a la lectura intermitente y a la relectura de poemas concretos.",
+      "texto": "Por vegas y cañadas: 17 (SYL-LABAM) se publica en tapa blanda, con 112 páginas. Alhulia presenta esta edición de Dionisio Pérez Venegas en castellano el 16 de septiembre de 2026, identificada con el ISBN 9791399276701.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
         "editorial",
+        "autores",
         "idioma",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Canto a mi tierra, de Juan Pérez García, comparte con Por vegas y cañadas: 17 (SYL-LABAM) el interés por el territorio como asunto poético. Juan Pérez García anuncia una relación directa con su tierra, mientras que Dionisio Pérez Venegas utiliza las vegas y las cañadas como referencias concretas del paisaje.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388532344"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "68c4652348780938",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

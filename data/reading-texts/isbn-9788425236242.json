@@ -1,41 +1,52 @@
 {
   "id": "isbn-9788425236242",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aprender dibujo, color y sombreado mediante ejercicios de hasta seis pasos es el objetivo de Arte en 15 minutos. Dibujo y color: Aprende a dibujar, colorear y sombrear en seis pasos o menos, de Jessica Smith. Sus 240 páginas se orientan a quienes desean practicar técnicas artísticas en sesiones cortas; no responde a la búsqueda de un ensayo sobre historia del arte.",
+      "texto": "Principiantes que quieren dibujar, colorear y sombrear sin ejercicios largos encuentran a Jessica Smith en Arte en 15 minutos. Dibujo y color. Editorial GG lo clasifica en arte y diseño y ocio y aficiones. La promesa de seis pasos o menos marca su nivel de entrada.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los ejercicios de dibujo y color de Arte en 15 minutos. Dibujo y color: Aprende a dibujar, colorear y sombrear en seis pasos o menos se presentan en tapa blanda. Sus 240 páginas permiten mantener el libro abierto como referencia mientras se practica sobre otro soporte. El formato físico facilita volver a las instrucciones durante las sesiones de dibujo.",
+      "modulo": "contenido_y_uso",
+      "texto": "Dibujo y color se practican aquí en seis pasos o menos por propuesta, como indica el subtítulo. Jessica Smith reúne ese método en 240 páginas en castellano. Colorear y sombrear forman parte del contenido, junto a dibujar.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "240 páginas en tapa blanda es la edición de Editorial GG de Arte en 15 minutos. Dibujo y color. No hay otro formato disponible.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Arte en 15 minutos. Dibujo y color: Aprende a dibujar, colorear y sombrear en seis pasos o menos guarda una relación directa con Arte en 15 minutos. Dibujo a tinta: Aprende a dibujar con tinta y plumilla en seis pasos o menos, de Anna Tromop. Ambos plantean aprendizaje artístico mediante pasos breves, pero Jessica Smith trabaja dibujo, color y sombreado, mientras que Anna Tromop se centra en tinta y plumilla.",
+      "texto": "Arte en 15 minutos. Dibujo a tinta: Aprende a dibujar con tinta y plumilla en seis pasos o menos, de Anna Tromop, comparte Arte en 15 minutos y seis pasos, pero con tinta y plumilla frente a color. Taller de dibujo. Flores: Aprende a dibujar con formas simples 60 flores, animales y otros elementos, de Heegyum Kim, se centra en flores y animales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788425236266"
+        "isbn-9788425236266",
+        "isbn-9788425236068"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5555383f1cb2a4dc",
-  "origen": "copilot-web"
+  "fuente_hash": "708e83d63257d294",
+  "origen": "meta-web"
 }

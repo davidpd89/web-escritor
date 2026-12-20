@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Mateo Bautista García un libro de 186 páginas sobre duelo por la viudez dentro de Vida Plena. No encaja con quien quiere una novela o un tratado clínico, porque Duelo por la viudez (Vida Plena) se encuadra en desarrollo personal y religión y espiritualidad.",
+      "texto": "Duelo por la viudez (Vida Plena), de Mateo Bautista García, centra el duelo en la pérdida del cónyuge que indica la viudez. Sus 186 páginas en Editorial San Pablo desarrollan ese tema concreto dentro de Vida Plena.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda de Editorial San Pablo, con 186 páginas manejables para lectura pausada y anotaciones. Al figurar solo ese formato, no hay opción en dura, Kindle o audiolibro en esta ficha.",
+      "texto": "186 páginas en tapa blanda de Editorial San Pablo contienen Duelo por la viudez (Vida Plena), de Mateo Bautista García. No consta Kindle ni tapa dura entre los formatos registrados.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sanar la muerte de un ser querido (Vida Plena) comparte colección y a Mateo Bautista García, junto a Cecilia Bazzino, pero amplía el duelo a un ser querido. Duelo por la viudez (Vida Plena) lo restringe a la viudez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428575072"
       ]
     }
   ],

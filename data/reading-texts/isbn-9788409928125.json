@@ -4,22 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere desarrollo personal sobre decisiones de futuro cuando la IA llega antes que el primer trabajo, tema de Los dos caminos: Qué hacer con tu futuro cuando la IA llega antes que tu primer trabajo de Pere Balcells Obeso. No encaja si busca novela o cocina, porque la editorial lo incluye en autoayuda y consta de 175 páginas.",
+      "texto": "Pere Balcells Obeso plantea qué hacer con el futuro cuando la IA llega antes que el primer trabajo. Quien está ante ese primer empleo y lee desarrollo personal tiene aquí ese problema concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 175 páginas de Los dos caminos: Qué hacer con tu futuro cuando la IA llega antes que tu primer trabajo se subrayan y prestan con facilidad. En Kindle, al estar entre los formatos disponibles, se lleva entero en el móvil para consulta rápida.",
+      "texto": "175 páginas tiene la versión impresa de Pere Balcells en tapa blanda. También figura Kindle, así que la elección es entre ese volumen y la lectura digital.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo empezar: Descubriendo el trabajo de tu vida (NO FICCIÓN) también trata el inicio laboral, pero lo formula como descubrir el trabajo de tu vida. Los dos caminos: Qué hacer con tu futuro cuando la IA llega antes que tu primer trabajo introduce la IA antes del primer trabajo.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387839482"
       ]
     }
   ],

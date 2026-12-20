@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro de autoayuda en castellano para leer con calma y pensar en su forma de vivir. No encaja con quien busca una novela o un ensayo con aparato histórico, porque La vida suave / The Gentle Life, de Alejandra Llamas, se incluye en autoayuda.",
+      "texto": "Alejandra Llamas firma La vida suave / The Gentle Life, un título bilingüe orientado a una vida suave. Con 232 páginas, queda en una extensión media dentro del desarrollo personal.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 232 páginas se llevan con facilidad en el bolso y se prestan a la lectura pausada en casa. Es la única presentación disponible, así que la elección es entre llevarlo encima o dejarlo como libro de consulta en la mesilla.",
+      "texto": "Con ISBN 9786073869225, La vida suave / The Gentle Life consta en castellano y encuadernado en rústica. La salida de Penguin Random House Grupo Editorial, fechada el 23 de junio de 2026, suma 232 páginas. Elegir tapa dura, Kindle o audiolibro no es posible dentro de esta ficha.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "isbn13",
+        "titulo",
+        "idioma",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adictos a la ansiedad / Addicted to Anxiety pone el foco en la ansiedad, mientras La vida suave / The Gentle Life lo pone en la suavidad como forma de vida. Agotada / Drained: Reduce Your Mental Load to Do Less and Be More se centra en la carga mental.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073866958",
+        "isbn-9786073874502"
       ]
     }
   ],

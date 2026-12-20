@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Iñaki Markez firma La niña de los cepillos (Narrativa), de 294 páginas. Quien busque narrativa contemporánea de extensión media tiene aquí esa medida; quien busque un libro infantil por la palabra niña del título debe tener en cuenta su clasificación narrativa.",
+      "texto": "Iñaki Markez firma La niña de los cepillos (Narrativa) para lectores adultos de ficción actual en castellano. Sus 294 páginas sitúan la lectura en una novela de extensión media, publicada por Ediciones Beta III Milenio.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ediciones Beta III Milenio lo ofrece en tapa blanda, sin alternativa digital en la ficha. Sus 294 páginas aguantan bien la lectura en casa y también el traslado ocasional en una mochila.",
+      "texto": "294 páginas componen el volumen en tapa blanda de Ediciones Beta III Milenio, S.l. No figura otra encuadernación ni versión digital entre los formatos recogidos para La niña de los cepillos (Narrativa).",
       "evidencias": [
-        "editorial",
+        "numero_paginas",
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aquí cazaron indios, de James Galvin, comparte con La niña de los cepillos (Narrativa) el terreno de la ficción contemporánea para adultos. La diferencia visible está en la firma y el título: James Galvin frente a Iñaki Markez, con una niña y unos cepillos como imagen central en este caso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399108842"
       ]
     }
   ],

@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cómo se fabrican las cosas en 3D: Una guía sencilla para entender la impresión 3D (RETOS MATEMATICOS), de Sergio Gómez González, encaja con quien quiere entender la impresión 3D sin tecnicismos previos. No encaja con quien busca ficción o manuales de otro campo, porque la editorial lo incluye en ciencia.",
+      "texto": "Cómo se fabrican las cosas en 3D: Una guía sencilla para entender la impresión 3D (RETOS MATEMATICOS), de Sergio Gómez González, explica una tecnología de fabricación concreta. Su orientación divulgativa responde al interés por comprender la impresión tridimensional. La referencia a RETOS MATEMATICOS vincula la propuesta con el aprendizaje científico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 310 páginas de Marcombo que facilitan subrayar y tenerlo abierto junto a la impresora. Al ser una guía sencilla, la tapa blanda pesa poco y se consulta mejor sobre la mesa de trabajo.",
+      "texto": "Las 310 páginas de Cómo se fabrican las cosas en 3D: Una guía sencilla para entender la impresión 3D (RETOS MATEMATICOS) corresponden a un volumen en tapa blanda. Marcombo publica esta edición de Sergio Gómez González en castellano. Su identificación editorial es el ISBN 9788426742551.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Curiosonautas. El planeta Tierra y sus fenómenos, de Mar Gómez, comparte con Cómo se fabrican las cosas en 3D: Una guía sencilla para entender la impresión 3D (RETOS MATEMATICOS) el propósito de explicar cuestiones científicas. La diferencia está en el objeto de estudio: Mar Gómez trata los fenómenos terrestres, mientras que Sergio Gómez González se ocupa de la fabricación mediante impresión tridimensional.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491225539"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3bda19829abe2404",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

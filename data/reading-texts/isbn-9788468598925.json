@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea de Alexios de 336 páginas que toca filosofía y ensayo según la editorial. No encaja con quien espera manual clínico puro, porque es ficción contemporánea editada por Bubok Publishing.",
+      "texto": "Dedicada a Narrativa contemporánea, El arte de curar reúne 336 páginas firmadas por Alexios. Publicada por Bubok Publishing el 2026-10-01 en castellano, ofrece una extensión amplia frente a otros lanzamientos del mismo sello.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
-        "editorial"
+        "titulo",
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La tapa blanda de 336 páginas aguanta subrayado y préstamo; Kindle permite llevar las 336 páginas en el móvil y ajustar letra para lectura nocturna.",
+      "texto": "Entre Tapa blanda y Kindle se reparte la disponibilidad de El arte de curar, con 336 páginas en la edición impresa de Bubok Publishing. La versión física corresponde al ISBN 9788468598925, mientras que Kindle añade la alternativa digital del mismo título.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a La medicina al desnudo, de Alexios, comparte autoría directa, lo que permite contrastar dos obras del mismo firmante en el catálogo. En cambio, Siddhartha, de Hermann Hesse, aporta un referente clásico de otro recorrido editorial frente a la publicación de Bubok Publishing.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788468598789",
+        "isbn-9789358483031"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9db966d6bdc2afc3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

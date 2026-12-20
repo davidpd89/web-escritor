@@ -1,31 +1,45 @@
 {
   "id": "isbn-9791388385452",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el estudio comparado de textos sagrados en castellano; no encaja con quien busca narrativa de entretenimiento o guías prácticas breves. Reúne 422 páginas bajo el sello de Mandala Ediciones.",
+      "texto": "La comparación de los relatos de la Sagarada Biblia y el Sagrado Corán constituye el objeto de estudio de Abbas Ashrafi. El libro responde al interés por examinar ambas tradiciones religiosas desde sus textos narrativos, con una perspectiva comparativa anunciada expresamente en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La ficha recoge únicamente Tapa blanda, pensada para consulta sostenida en mesa o estantería. Sus 422 páginas hacen que el volumen tenga cierto peso frente a opciones portátiles o de escucha, que no constan aquí.",
+      "texto": "La comparación de los relatos en la Sagarada Biblia y el Sagrado Corán cuenta con 422 páginas en tapa blanda. Mandala Ediciones publica este volumen de Abbas Ashrafi en castellano, con fecha de diciembre de 2026 e ISBN 9791388385452.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biblia para niños en español: Las historias seleccionadas y más importantes de la Biblia para niños - Relatos coloridos sobre fe, valentía y amor, ideales para leer juntos comparte con la obra de Abbas Ashrafi el interés por los relatos bíblicos. Safari Scribe los presenta para un público infantil, mientras La comparación de los relatos en la Sagarada Biblia y el Sagrado Corán confronta narraciones de dos tradiciones religiosas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788368391039"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6141a1dd4db95bf9",
-  "origen": "gemini-web"
+  "fuente_hash": "59f60139c846a0ab",
+  "origen": "copilot-web"
 }

@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público juvenil interesado en Simone de Beauvoir; Una joven que incomoda contada en cómic por Sophie Carquain. Son 132 páginas de biografía dibujada, para entrar por escenas. No encaja con quien busque una biografía extensa solo en texto o un ensayo académico.",
+      "texto": "Simone de Beauvoir aparece como una joven que incomoda en el libro de Sophie Carquain. La Otra H lo ubica entre el cómic y la novela gráfica y también entre biografías y memorias, en 132 páginas.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
+        "editorial",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en edición de La Otra H de 132 páginas. Es manejable para llevar, releer por escenas y prestar sin el peso de un álbum grande. Quien prefiera pantalla no tiene aquí opción en Kindle.",
+      "texto": "132 páginas forman Simone de Beauvoir; Una joven que incomoda, publicado por La Otra H el 2023-02-14. Figura en tapa blanda en castellano, sin otra encuadernación ni versión digital citadas.",
       "evidencias": [
-        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Angela Davis: 0, de Mel Zohar, comparte el retrato biográfico de una figura nombrada en el título, con Angela Davis en lugar de Simone de Beauvoir. Cuatro poetas en guerra (novela gráfica), de Ian Gibson y Quique Palomo, reúne a cuatro poetas frente a una sola protagonista.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788416763665",
+        "isbn-9788411615310"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d5eecdb62c0bdff2",
+  "fuente_hash": "735193f737fca97f",
   "origen": "meta-web"
 }

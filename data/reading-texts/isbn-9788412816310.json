@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Blanca Llum Vidal firma un volumen poético de 364 páginas pensado para quien lee poesía con calma y admite piezas extensas o ciclos largos. Quienes prefieren libros breves o narrativa lineal suelen encontrar menos afinidad con este registro.",
+      "texto": "Blanca Llum Vidal reúne en El cor no en té mai prou · El corazón no tiene nunca suficiente: 40 un volumen de poesía de 364 páginas. El título bilingüe anuncia el corazón como motivo central para quien busca poesía extensa, no un poemario breve.",
       "evidencias": [
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es la opción de este título de Ultramarinos Editorial, un formato manejable pese a sus 364 páginas. Conviene para releer poemas sueltos sobre la mesa o guardarlo en estantería sin el volumen de una encuadernación rígida.",
+      "texto": "Ultramarinos Editorial lo edita solo en tapa blanda. Son 364 páginas impresas de Blanca Llum Vidal, sin Kindle ni audiolibro entre los formatos.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acuerdo verbal. Poesía completa (1986-2014): 999, de Benjamín Prado, se presenta como poesía completa de un periodo cerrado. El cor no en té mai prou · El corazón no tiene nunca suficiente: 40, de Blanca Llum Vidal, se distingue por su título en dos lenguas frente a Aquello de lo que nunca pudimos hablar, de José Luis Alcaraz Díaz.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788498952995",
+        "isbn-9781329858305"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "308d790390a37973",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

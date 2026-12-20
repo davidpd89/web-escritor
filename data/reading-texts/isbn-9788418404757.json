@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rosalía es el centro de este libro de Yeray S Iborra y Oriol Rodríguez, orientado a quienes buscan lecturas sobre figuras de la música y su proyección artística. Sus 192 páginas y su clasificación en biografías y arte lo alejan de una novela de ficción o de un manual de aprendizaje musical.",
+      "texto": "Rosalía es el centro de Buscando a Rosalía: La promesa, la voz, la empoderada, la motomami, la santa: 39. Yeray S Iborra y Oriol Rodríguez la abordan desde esas facetas que enumera el subtítulo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Buscando a Rosalía: La promesa, la voz, la empoderada, la motomami, la santa: 39 se presenta en tapa blanda, con 192 páginas en castellano. Es una edición física de Libros del Kultrum que permite consultar y releer sus contenidos sin depender de un dispositivo electrónico.",
+      "texto": "192 páginas en tapa blanda tiene el volumen de Libros del Kultrum. No consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gaudí. La Sagrada Familia y el éxtasis comparte el retrato de una figura reconocible a partir de su obra y su imagen pública. Salva Rubio y Agustin Comotto se centran en Gaudí, mientras Yeray S Iborra y Oriol Rodríguez buscan a Rosalía.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387969332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9f4a2b69ff64829e",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

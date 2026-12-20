@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mujeres comunistas, de Luis Segura Peñas, responde al interés por la historia política y por la presencia de las mujeres en el comunismo. Sus 273 páginas y su clasificación en historia y política lo sitúan entre las lecturas de no ficción para adultos. No responde a la búsqueda de una novela romántica ni de una biografía individual anunciada como tal.",
+      "texto": "Luis Segura Peñas pone a las mujeres comunistas en el centro de Mujeres comunistas, entre historia, poder y política y política y actualidad. El enfoque de ensayo sobre poder y política lo distingue de una biografía de una sola protagonista: el sujeto del título es colectivo, Mujeres comunistas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mujeres comunistas se publica en tapa blanda, con una edición identificada como Shinsho por Utopia Editorial. Reúne 273 páginas en un volumen físico, adecuado para consultar pasajes históricos y políticos sobre papel. Quien prefiera conservar anotaciones manuscritas puede trabajar directamente sobre el ejemplar.",
+      "texto": "Shinsho precisa la tapa blanda de 273 páginas de Mujeres comunistas, de Luis Segura Peñas, en Utopia Editorial. Fechado el 2026-02-27, no hay Kindle ni audiolibro para esta edición.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "categorias"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Utopías anticoloniales: Memorias del antiimperialismo en el Estado español (GEBARA), de Javier García Fernández, comparte memoria política e historia. Mujeres comunistas, de Luis Segura Peñas, se centra en mujeres comunistas; Cuba no existe: Historia crítica de la Revolución (ENSAYO) se centra en Cuba y la Revolución.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410246881",
+        "isbn-9791399182019"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "23ac430133e7be04",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

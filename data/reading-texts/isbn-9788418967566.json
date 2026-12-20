@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en la cocina valenciana y en el ritual del esmorzaret, con bocadillos, gasto y cremaet. Quien busque recetas rápidas de diario sin contexto cultural encontrará un libro más centrado en esa costumbre de media mañana.",
+      "texto": "El esmorzaret valenciano, sus bocadillos y su dimensión gastronómica son el centro de Esmorzaret (Mesa y mantel), de Marta Hortelano. La obra explica una tradición de la Comunitat Valenciana que combina el gasto, los bocadillos y el cremaet. Incluye más de 40 combinaciones de bocadillos, desde propuestas clásicas hasta opciones innovadoras y veganas.",
       "evidencias": [
-        "edad_recomendada",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 248 páginas se prestan a consultarse en la cocina y a regalarse como libro de mesa. En Kindle resulta más práctico para revisar las más de 40 combinaciones fuera de casa, por ejemplo al elegir bocadillo.",
+      "texto": "Debate publica Esmorzaret (Mesa y mantel), de Marta Hortelano, en tapa dura y Kindle. La edición impresa consta de 248 páginas en castellano y lleva el ISBN 9788418967566. Ambos formatos corresponden al título dedicado a la tradición gastronómica valenciana del esmorzaret.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Menú del día (Mesa y mantel), de Lakshmi Aguirre, comparte con Esmorzaret (Mesa y mantel) el interés por las costumbres gastronómicas y la pertenencia a Mesa y mantel. La diferencia está en la tradición examinada: Lakshmi Aguirre se ocupa del menú del día como parte de la cultura gastronómica, mientras que Marta Hortelano se centra en el almuerzo valenciano, sus bocadillos y el ritual del cremaet.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388092053"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "72cabbf06c96328c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

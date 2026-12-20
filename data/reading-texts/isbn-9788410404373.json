@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la mejora continua y en las influencias japonesas para hacer las cosas bien. No encaja con quien busque un tratado académico ni con quien prefiera una novela.",
+      "texto": "La mejora continua inspirada en influencias japonesas es el tema de El arte de hacer las cosas bien: Influencias japonesas para un camino de mejora continua. La obra se orienta a lectores adultos interesados en el desarrollo personal y en reflexionar sobre cómo perfeccionar su manera de actuar desde esa perspectiva.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato cómodo para leer por capítulos y volver a los pasajes que invitan a practicar. Sus 164 páginas hacen posible una lectura en varias sesiones.",
+      "texto": "Las 164 páginas de El arte de hacer las cosas bien: Influencias japonesas para un camino de mejora continua se presentan en tapa blanda. Satori Ediciones publica esta edición en castellano, identificada con el ISBN 9788410404373.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un propósito para tu vida: Traza tu camino. Escoge tus metas. Haz realidad tus sueños. (Biblioteca Covey), de Stephen R. Covey, comparte con El arte de hacer las cosas bien: Influencias japonesas para un camino de mejora continua el interés por orientar las acciones hacia el desarrollo personal. El primero se centra en definir propósitos y metas; el segundo toma las influencias japonesas como referencia para trabajar la mejora continua.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788449345616"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2d8c1e8dd2e498f5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

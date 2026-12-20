@@ -4,19 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan un libro de cocina vinculado a final Fantasy XIV online, de Victoria Rosenthal. Quien no tenga interés en ese universo encontrará menos sentido a un recetario temático.",
+      "texto": "Victoria Rosenthal firma El libro oficial de cocina de final Fantasy XIV online, publicado por Plan B Publicaciones el 2025-06-05. No es un recetario general: el referente es final Fantasy XIV online, nombrado en el título como libro oficial de cocina. Son 192 páginas en castellano para quien busca recetas ligadas a ese juego.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura protege mejor un libro de cocina de 192 páginas que se consulta repetidamente. Es un formato pensado para quedarse en la cocina o regalarse, más que para llevar encima.",
+      "texto": "Plan B Publicaciones, S.l. encuaderna en tapa dura las 192 páginas de esta salida en castellano fechada el 2025-06-05. Es la única presentación registrada de El libro oficial de cocina de final Fantasy XIV online. No consta Kindle ni tapa blanda entre sus formatos.",
       "evidencias": [
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las recetas de Stardew Valley (Cook&Play) traslada a la cocina otro videojuego, como hace El libro oficial de cocina de final Fantasy XIV online. Friends: Central perk. El libro de cocina oficial cambia el referente a una serie y a Central perk.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467949087",
+        "isbn-9788419483782"
       ]
     }
   ],

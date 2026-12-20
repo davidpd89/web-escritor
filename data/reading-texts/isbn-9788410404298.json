@@ -1,32 +1,44 @@
 {
   "id": "isbn-9788410404298",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Londres es la referencia central de Noticias de Londres, de Natsume Soseki, una obra vinculada a los viajes y al ensayo. Sus 308 páginas la orientan hacia lectores adultos interesados en libros sobre lugares y en la escritura de este autor. Quien busque una novela de aventuras o una guía turística práctica encontrará un enfoque distinto.",
+      "texto": "Natsume Soseki reúne Noticias de Londres en 308 páginas de relatos, con Londres como lugar nombrado en el título. Quien busca relatos vinculados a una ciudad concreta encuentra aquí ese anclaje geográfico.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Noticias de Londres se presenta en tapa dura, con una encuadernación descrita como libro de tela. Sus 308 páginas forman un volumen físico publicado por Satori Ediciones. Es una opción para conservar en la biblioteca o regalar a quien reúna obras de Natsume Soseki, especialmente si se prefiere el libro impreso.",
+      "texto": "Satori Ediciones presenta Noticias de Londres, de Natsume Soseki, con 308 páginas en libro de tela y en castellano. Entre los formatos disponibles figura tapa dura, una presentación distinta de la tapa blanda habitual en otros volúmenes de relatos.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los recovecos del corazón: Y otros relatos: 214 (CENTELLAS) comparte autor y forma de relatos. Noticias de Londres se ancla en Londres, mientras que ese otro título se ancla en el corazón.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399285086"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66f9b29d41b3d9b1",
-  "origen": "copilot-web"
+  "fuente_hash": "433de565d84ca8c9",
+  "origen": "meta-web"
 }

@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción interesados en una colonia en Marte, como anuncia Colonia Uno Marte de Gerald M. Kilby. Sus 242 páginas sitúan la lectura en una novela de extensión media, no en un relato breve. No encaja con quien busque fantasía, romance o divulgación sobre exploración espacial.",
+      "texto": "Colonia Uno Marte, de Gerald M. Kilby, pertenece a la ciencia ficción y sitúa Marte como escenario de referencia. La idea de una colonia espacial identifica el asunto de esta obra para lectores interesados en la exploración y el establecimiento humano en otros planetas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y Kindle, así que la elección depende de dónde se lea esta novela de 242 páginas. En papel se lleva bien a diario y se presta con facilidad; en Kindle se lee en el móvil y se retoma en trayectos cortos sin cargar el ejemplar. Para viajar ligero, el Kindle evita sumar peso a la mochila.",
+      "texto": "Colonia Uno Marte tiene una edición de 242 páginas en tapa blanda y también figura en Kindle. Independently Published publica el volumen impreso en castellano, identificado con el ISBN 9798289256928 y fecha editorial 2025-06-22.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Guardabosques comparte con Colonia Uno Marte el interés por la presencia humana en otros planetas. En El Guardabosques, Allan protege un entorno natural amenazado por la explotación, mientras que Colonia Uno Marte sitúa una colonia en Marte como referencia central.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798141740961"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9e68ff23fa1b8a20",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

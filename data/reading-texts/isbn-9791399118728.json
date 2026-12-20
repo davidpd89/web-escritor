@@ -1,27 +1,41 @@
 {
   "id": "isbn-9791399118728",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quien trabaja la sostenibilidad en la gestión pública Local, como indica el título de Concepción Campos Acuña y Hilario Manuel Hernández Jiménez. Con 380 páginas, queda lejos de quien busque una introducción breve o un tema ajeno a la administración local.",
+      "texto": "Concepción Campos Acuña e Hilario Manuel Hernández Jiménez firman La sostenibilidad en la gestión pública Local. El Consultor de los Ayuntamientos lo sitúa entre derecho y economía, con atención a la gestión pública local.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda conviene para consultar las 380 páginas en el puesto de trabajo y marcar pasajes durante la lectura. El Kindle reduce el volumen en desplazamientos y permite llevar el texto completo en un dispositivo ligero.",
+      "texto": "380 páginas alcanza el volumen en tapa blanda de El Consultor de los Ayuntamientos. Kindle figura como segundo formato disponible para esta obra de Concepción Campos Acuña e Hilario Manuel Hernández Jiménez.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lecciones de materias jurídicas en el ámbito de la auditoría comparte el enfoque jurídico aplicado a la gestión y el control. Su ámbito es la auditoría, mientras que La sostenibilidad en la gestión pública Local pone el acento en la sostenibilidad local.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418433917"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0bd9d31c9d4783ba",
+  "fuente_hash": "aa88008f9b465956",
   "origen": "meta-web"
 }

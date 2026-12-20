@@ -1,28 +1,42 @@
 {
   "id": "isbn-9791387625672",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que quieren un devocional breve que una emociones y fe, con Emociones con nombre de Salmo: Devocional para almas que sienten y creen, de Liliana S. Doello. Entra en religión y espiritualidad y no encaja con quien busca ensayo académico o novela.",
+      "texto": "Salmo y emociones marcan el planteamiento de Liliana S. Doello en este devocional de Clie. Quien busca una lectura cristiana breve, centrada en sentir y creer, encuentra aquí ese enfoque en 164 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La Tapa blanda de Clie, con 164 páginas, sirve para tenerlo a mano y anotar; Kindle permite llevar ese devocional en el móvil y retomar la lectura corta.",
+      "texto": "Clie lo publica con 164 páginas y dos vías de lectura: tapa blanda y Kindle. El impreso corresponde a la edición en castellano fechada el 1 de noviembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Amor en tres CUERDA: Devocional Cristiano para recién casados, de Hope Titaty, este título no se dirige a recién casados, sino a emociones nombradas desde el Salmo. Ambos comparten forma devocional cristiana, pero Liliana S. Doello pone el acento en sentir y creer.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781300330196"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f47d50061ebb937b",
+  "fuente_hash": "4b6d25851882e813",
   "origen": "meta-web"
 }

@@ -1,27 +1,40 @@
 {
   "id": "isbn-9791370550295",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a profesionales sanitarios, residentes y estudiantes que necesitan conocer la aplicación clínica de la psicoterapia grupal. Su orientación asistencial lo aleja de los libros de autoayuda destinados a gestionar dificultades emocionales sin formación especializada.",
+      "texto": "Quienes ejercen, se forman o estudian en la sanidad pública hallan aquí un manual sobre psicoterapia en grupo. Luis Javier Sanz Rodríguez y Beatriz Vallejo Sánchez reúnen casos asistenciales y enfoques clínicos a lo largo de 372 páginas.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 372 páginas y está orientada al estudio y la consulta profesional. El soporte impreso permite marcar contenidos relacionados con distintos modelos terapéuticos y recuperar apartados durante la formación sanitaria.",
+      "texto": "Trescientas setenta y dos páginas en tapa blanda componen la edición de Editorial Sintesis SA, el único formato registrado para esta obra. No figura edición digital ni en audio en el catálogo actual.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Terapias grupales en el sistema sanitario público: 36 (Psicologia) comparte el foco clínico de Errores en psicoterapia. Aprendizajes desde la práctica clínica, de Felipe E. García, aunque el primero centra el trabajo en dinámicas grupales del sistema público. Habitar la consulta: Manual jurídico, ético, deontológico y de buena praxis para la práctica privada de la psicología, de Luis Fernando López-Martínez y Eva M. Carretero, orienta su marco hacia la consulta privada y sus garantías normativas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387510534",
+        "isbn-9791399236132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ace1f5380687d0d6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "64d3f38ffc8d5a04",
+  "origen": "gemini-web"
 }

@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El reloj del minotauro: 6 (Artemisa de primer poemario) de Iskren Kirilov encaja con quien lee poesía en formato breve y quiere asomarse a un primer poemario. Con 60 páginas, pide gusto por el verso concentrado; no encaja con quien busca novela o ensayo extenso.",
+      "texto": "El reloj del minotauro: 6 (Artemisa de primer poemario) sitúa a Iskren Kirilov en una colección de primer poemario. En 60 páginas, el reloj y el minotauro del título marcan las imágenes que ordenan la lectura poética.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El reloj del minotauro: 6 (Artemisa de primer poemario) está en Tapa blanda. En tapa blanda sus 60 páginas de Calixto Torres Perales se llevan en bolsillo y se leen de una sentada.",
+      "texto": "Calixto Torres Perales publica El reloj del minotauro: 6 (Artemisa de primer poemario) el 2026-11-10, en castellano. Son 60 páginas en tapa blanda, sin edición Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La luna en el cuenco roto: 6 (Artemisa de poesía) comparte colección Artemisa y numeración con El reloj del minotauro: 6 (Artemisa de primer poemario). Cambia la imagen del título, de la luna al minotauro, y cambia la firma, Gregorio Dávila de Tena frente a Iskren Kirilov.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410279636"
       ]
     }
   ],

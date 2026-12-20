@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "70 páginas de poesía de María Molina Vera convienen a quien lee poemarios cortos de una sentada o por partes. Quien necesite una novela o un ensayo argumentado seguido buscará otra extensión.",
-      "evidencias": [
-        "numero_paginas",
-        "categorias",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Mientras dure la luz, de María Molina Vera, reúne 70 páginas de poesía en tapa blanda de Milmadres. Es un libro ligero para llevar encima, leer en trayectos cortos y marcar poemas sin cargar un volumen de referencia. Quien lo quiera para regalar encontrará un formato sencillo y manejable, más de lectura personal que de estantería de colección.",
+      "texto": "Mientras dure la luz reúne la poesía de María Molina Vera en un volumen de 70 páginas de Milmadres. La editorial lo incluye en poesía y ensayo, con la luz como palabra central del título.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "70 páginas en tapa blanda componen la edición de Editorial Milmadres. Los formatos disponibles no incluyen Kindle ni audiolibro.",
+      "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A solas, de María Jesús Martínez Ramos, comparte la brevedad del título poético, pero anuncia soledad. Acaso el grito, de María Barceló Chico, pone el grito en el centro frente a la luz de Mientras dure la luz.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410907539",
+        "isbn-9791399121735"
       ]
     }
   ],

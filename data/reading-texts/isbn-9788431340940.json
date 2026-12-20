@@ -1,29 +1,41 @@
 {
   "id": "isbn-9788431340940",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Contratación empresarial, títulos-valor e insolvencia delimitan estos apuntes de Eduardo Valpuesta Gastaminza y Pablo Castillo Rovira para quien estudia derecho. Fuera de ese estudio, el tema es demasiado específico para una lectura general de actualidad.",
+      "texto": "Eduardo Valpuesta Gastaminza y Pablo Castillo Rovira cubren contratación empresarial, títulos-valor e insolvencia en Apuntes. Es material de estudio jurídico sobre esas tres materias.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "218 páginas en tapa blanda de Ediciones Universidad de Navarra, S.a. se subrayan y se llevan a clase o a la biblioteca con facilidad. Es el formato disponible para trabajar Derecho de la contratación empresarial, de los títulos-valor y de la insolvencia (Apuntes) sobre papel.",
+      "texto": "Eduardo Valpuesta Gastaminza y Pablo Castillo Rovira aparecen en un volumen de Apuntes con 218 páginas en tapa blanda de Ediciones Universidad de Navarra, S.a. La fecha es 2026-01-23 y la lista de formatos recoge únicamente tapa blanda.",
       "evidencias": [
+        "autores",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "titulo"
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Empresario y competencia (Manuales de Derecho) trata empresario y competencia, mientras Derecho de la contratación empresarial, de los títulos-valor y de la insolvencia (Apuntes) suma contratación, títulos-valor e insolvencia. Comparten el uso como manual jurídico y se separan por materias.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431341671"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d7f0ed89d9f7adb",
+  "fuente_hash": "75b3fbe1c9b501b1",
   "origen": "meta-web"
 }

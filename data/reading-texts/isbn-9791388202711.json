@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amapolas de abril convoca a lectores atraídos por la ambientación histórica en un formato contenido de 190 páginas. Quienes rehúyen los relatos ambientados en el pasado o buscan ensayos técnicos encontrarán otra cosa. Javier Gartzia Lezaun firma esta obra.",
+      "texto": "Amapolas de abril, de Javier Gartzia Lezaun, combina la clasificación de novela histórica con una orientación editorial juvenil. Se presenta como una obra de ficción para lectores jóvenes interesados en narraciones vinculadas al pasado, dentro de un volumen de 190 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda concentra las 190 páginas en una edición ligera y fácil de transportar. Encaja bien en mochilas o lecturas seguidas sin el peso de una encuadernación rígida. No dispone de edición digital ni de audio en este catálogo.",
+      "texto": "Amapolas de abril se ofrece en tapa blanda, con 190 páginas en castellano. Editorial Cuadranta publica esta edición de Javier Gartzia Lezaun, identificada con el ISBN 9791388202711 y fechada el 22 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Guerra de las dos rosas. Estirpe (EDICION BESTSELLER), de Conn Iggulden, comparte con Amapolas de abril, de Javier Gartzia Lezaun, su vinculación con la novela histórica. La obra de Conn Iggulden identifica un conflicto dinástico concreto, mientras que Amapolas de abril se presenta también como novela juvenil y utiliza una referencia estacional en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417128180"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e9cbe987d23ba359",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

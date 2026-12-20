@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic y novela gráfica vinculados a biografías y memorias, con Angela Davis: 0 de Mel Zohar. No encaja con quien busque solo texto ensayístico, porque la propuesta es gráfica y suma 144 páginas.",
+      "texto": "Angela Davis: 0, de Mel Zohar, acerca esa figura desde el cómic y la novela gráfica en 144 páginas. La Otra H lo clasifica además en biografías y memorias y en política y actualidad. El 0 del título forma parte de su identificación editorial.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Angela Davis: 0 reúne 144 páginas de La Otra H en un volumen breve de cómic y novela gráfica. El ejemplar físico se presta a leerlo seguido, prestarlo o regalarlo sin el peso de un tomo grande. Quien busque lectura en pantalla queda limitado al papel entre los formatos ofrecidos.",
+      "texto": "144 páginas en tapa blanda edita La Otra H desde el 2021-04-07. No hay versión en Kindle ni en audiolibro para Angela Davis: 0.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "categorias"
+        "fecha_publicacion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, por el interés biográfico que anuncia el título. Se diferencia porque Angela Davis: 0 es de Mel Zohar y se presenta como cómic y novela gráfica.",
+      "texto": "Antonio Gramsci: Vidas Rebeldes (Rebel Lives), de Néstor Kohan, comparte el retrato de una figura política. Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, se anuncia como biografía, mientras Mel Zohar trabaja Angela Davis: 0 en cómic.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788430628537"
+        "isbn-9788430628537",
+        "isbn-9781920888596"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f2e9e8bfdb78be85",
+  "fuente_hash": "4797e498e427f86f",
   "origen": "meta-web"
 }

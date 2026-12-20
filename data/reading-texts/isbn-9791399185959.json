@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio en tapa blanda y firmado por Christian Borrelli y Pello Latasa. Sus 3000 páginas piden una lectura larga y continuada, así que no encaja con quien prefiera novelas breves o lecturas de una sentada.",
+      "texto": "Christian Borrelli y Pello Latasa firman a cuatro manos Bienvenidos a Cíes, clasificado en Misterio y thriller. Ediciones Versátil lo incluye en Narrativa y pone Cíes en el título como referencia espacial. La autoría compartida distingue esta propuesta dentro del misterio del catálogo.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, de modo que la elección es entre llevar ese ejemplar o esperar a otro formato. Con 3000 páginas, resulta un volumen voluminoso para transportar a diario y más cómodo para leer en casa.",
+      "texto": "3000 páginas registra Bienvenidos a Cíes en el volumen de Ediciones Versátil con cubierta flexible. No constan Kindle ni audiolibro para el misterio de Christian Borrelli y Pello Latasa. Esa paginación es el dato decisivo del ejemplar impreso, único formato disponible.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bilbao. Fiebre y veneno (Novela), de Santiago Valcárcel Alonso, pone Bilbao al frente del título. Bienvenidos a Cíes hace lo propio con Cíes y se clasifica en Misterio y thriller. Christian Borrelli y Pello Latasa firman en cambio una autoría compartida frente a la firma única de Santiago Valcárcel Alonso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387673406"
       ]
     }
   ],

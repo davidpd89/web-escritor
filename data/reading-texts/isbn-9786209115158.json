@@ -1,29 +1,43 @@
 {
   "id": "isbn-9786209115158",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un texto técnico sobre dietas con alto contenido de Ca, paraqueratosis y análisis de Zn en premezclas para cerdos, en 72 páginas. No encaja con quien busque nutrición humana o divulgación general.",
+      "texto": "Ca, Zn, paraqueratosis y premezclas minero-vitamínicas para cerdos delimitan el asunto de MSc.DMV. Héctor Dumont Ferrer. Es un trabajo técnico de 72 páginas, centrado en dietas para cerdos.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El análisis de MSc.DMV. Héctor Dumont Ferrer sobre dietas con alto contenido de Ca, paraqueratosis y Zn en premezclas minero-vitamínicas para cerdos consta solo en tapa blanda, en la edición de Editorial Académica Española de 72 páginas. Es un texto técnico breve en papel para consultar datos concretos y citar la página exacta en un trabajo. No consta edición digital para buscar Ca o Zn dentro del documento.",
+      "texto": "9786209115158 corresponde al impreso en tapa blanda de Editorial Académica Española sobre dietas con Ca y Zn para cerdos. MSc.DMV. Héctor Dumont Ferrer lo resuelve en 72 páginas en castellano, una extensión técnica breve sin réplica digital.",
       "evidencias": [
+        "isbn13",
+        "formatos_disponibles",
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caracterización química-microbiológica del VITAFERT: y evaluación de suactividad antimicrobiana in vitro frente a bacterias patógenas también trabaja con análisis químico y microbiológico. Este título cambia el VITAFERT por dietas con Ca y Zn para cerdos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786209107054"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba35458198e55cb0",
+  "fuente_hash": "81597d976b7fa8d1",
   "origen": "meta-web"
 }

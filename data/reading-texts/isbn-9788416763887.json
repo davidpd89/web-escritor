@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela gráfica breve vinculada a memorias, con 96 páginas de Arianna Melone. No encaja con quien prefiera una biografía extensa en prosa o una lectura de varios cientos de páginas.",
+      "texto": "Arianna Melone firma Las jóvenes de Safo, cómic vinculado también a biografías y memorias y publicado por La Otra H el 19 de septiembre de 2023. Tiene 96 páginas, una extensión breve que lo acerca a una novela gráfica corta centrada en Safo y sus jóvenes.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 96 páginas se leen como un volumen ligero para llevar y releer. En Kindle, el mismo título se consulta en pantalla sin cargar el ejemplar impreso.",
+      "texto": "La Otra H ofrece Las jóvenes de Safo en tapa blanda con 96 páginas y también en Kindle. La elección es entre el cómic impreso breve de Arianna Melone y su versión digital, sin tapa dura registrada.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Angela Davis: 0, de Mel Zohar, comparte el acercamiento gráfico a una figura nombrada en el título. Cuatro poetas en guerra (novela gráfica), de Ian Gibson y Quique Palomo, amplía el foco a cuatro poetas frente a las jóvenes de Safo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788416763665",
+        "isbn-9788411615310"
       ]
     }
   ],

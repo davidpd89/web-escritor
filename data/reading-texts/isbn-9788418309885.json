@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las biografías contadas mediante el cómic y la novela gráfica. Sus 60 páginas ofrecen una lectura de extensión reducida, frente a quienes buscan una biografía extensa desarrollada exclusivamente en prosa.",
+      "texto": "Alfonso Zapico firma Ramón Rubial como cómic y novela gráfica de 60 páginas. Quien se acerca a una biografía en viñetas, en una extensión breve, tiene aquí ese planteamiento concentrado en un solo nombre propio.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 60 páginas en castellano. Su extensión reducida facilita el transporte y permite abordar la lectura gráfica en pocas sesiones, sin necesidad de manejar un volumen de gran grosor.",
+      "texto": "Ponent MON Comics edita Ramón Rubial en tapa blanda y en castellano. Son 60 páginas, sin otro formato en esta ficha, con fecha del 14 de diciembre de 2026.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los puentes de Moscú (Sillón Orejero) también es de Alfonso Zapico y pertenece a la colección Sillón Orejero. Ramón Rubial se distingue por poner un nombre propio en el título, mientras Café Budapest (Sillón Orejero) nombra un lugar y un café.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410332867",
+        "isbn-9791387927400"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c5bc13e48dadb0d2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

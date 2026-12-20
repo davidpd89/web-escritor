@@ -4,19 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "M. L. Wang propone fantasía con componente de aventuras en una novela extensa de 600 páginas. Quien busque una lectura breve o realismo contemporáneo sin elementos fantásticos tendrá aquí una extensión y un género distintos.",
+      "texto": "600 páginas de fantasía firma M. L. Wang en La espada de Kaigen. Quien quiere una novela extensa, con una espada y Kaigen en el título, tiene aquí esa propuesta.",
       "evidencias": [
+        "numero_paginas",
+        "categorias",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Seiscientas páginas pesan menos en Kindle, opción práctica para leer en el móvil o viajar sin cargar el volumen. La tapa blanda mantiene el ejemplar físico para quien prefiera marcar capítulos y ver el avance en papel.",
+      "texto": "Umbriel ofrece La espada de Kaigen en tapa blanda y en Kindle. Las 600 páginas impresas quedan en encuadernación blanda si se elige papel.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La maldición del dragón comparte con La espada de Kaigen un elemento fantástico en el título, el dragón frente a la espada. Ciudad fracturada desplaza el foco hacia una ciudad, mientras el título de M. L. Wang nombra Kaigen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387749217",
+        "isbn-9791387749095"
       ]
     }
   ],

@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de fantasía y aventuras que quieren una novela de Julie Leong con recorrido, no un relato corto. Sus 352 páginas piden varias sesiones de lectura y dejan fuera a quien busque terminar en una tarde. Tampoco encaja con quien prefiera cuento infantil o no ficción.",
+      "texto": "Un pequeño porvenir (Novela), de Julie Leong, combina fantasía y aventuras, con el romance también presente en su clasificación editorial. Sus 352 páginas sitúan la obra entre las novelas de extensión media que reúnen esos elementos narrativos.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un pequeño porvenir (Novela) se ofrece en tapa blanda de Roca Editorial, más ligera para llevar 352 páginas en bolso o mochila. Es práctica para leer en transporte, marcar página y seguir en casa sin cargar una tapa dura. Al no figurar Kindle entre los formatos disponibles, la opción es el ejemplar en papel.",
+      "texto": "Un pequeño porvenir (Novela) tiene una edición de 352 páginas en tapa blanda y también figura en Kindle. Roca Editorial publica el volumen impreso en castellano, con ISBN 9788410442818 y fecha de publicación 2025-06-19.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corazones en alta mar 2: Espadas y coronas, de Ana Cuadrado Dorrio, comparte con Un pequeño porvenir (Novela) el terreno de las aventuras con elementos fantásticos. El título de Corazones en alta mar 2: Espadas y coronas apunta a espadas, coronas y una serie identificada con el número 2; la obra de Julie Leong se presenta como una novela de fantasía, aventuras y romance.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399020168"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0081c82d74aadb12",
-  "origen": "meta-web"
+  "fuente_hash": "d09b402a14b10d7e",
+  "origen": "copilot-web"
 }

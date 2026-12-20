@@ -1,42 +1,46 @@
 {
   "id": "isbn-9788412831276",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en los juegos de rol y la fantasía como afición. No encaja con quien busque una novela para leer de principio a fin, porque Alea 3: Juego de rol: 1 se presenta como juego.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Alea 3: Juego de rol: 1, de Francisco Tapia-Fuentes, se ofrece en tapa blanda de Con Pluma y Píxel, con 168 páginas en castellano. El papel facilita consultarlo durante una partida, pasarlo entre participantes y volver a apartados concretos sin depender de una pantalla. Para quien juegue fuera de casa es un volumen corto de transportar; para quien prefiera archivos digitales, esta edición es física.",
+      "texto": "Alea 3: Juego de rol: 1 anuncia un juego de rol y el título lo identifica como el n.º 1 de Alea 3. Francisco Tapia-Fuentes lo publica con Con Pluma y Píxel en 168 páginas, entre fantasía y tiempo libre según la clasificación recogida. La fecha es 2025-05-29.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Con Pluma y Píxel reúne Alea 3: Juego de rol: 1 en tapa blanda de 168 páginas, fechado el 2025-05-29. Está en castellano. No figura Kindle entre los formatos disponibles para este primer número.",
+      "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ratas de trinchera: 10 (Serie Fantasía), de Francisco Tapia-Fuentes, comparte autor y cercanía con la fantasía. Alea 3: Juego de rol: 1 se diferencia al plantearse como juego de rol.",
+      "texto": "Alea 3 Horror Tales: 2 continúa la numeración de Alea 3: Juego de rol: 1 y añade Horror Tales al título. Ratas de trinchera: 10 (Serie Fantasía) cambia el juego de rol por las ratas de trinchera y el n.º 10.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9791399122930",
         "isbn-9788412831221"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8846a1e28f759f9",
+  "fuente_hash": "42f67c322e37e9c8",
   "origen": "meta-web"
 }

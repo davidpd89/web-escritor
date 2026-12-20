@@ -1,30 +1,45 @@
 {
   "id": "isbn-9788490525845",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marketing del deporte: Manual universitario, de Manuel Alonso Dos Santos, está orientado a quienes estudian marketing aplicado al ámbito deportivo. Su carácter universitario y sus 265 páginas encajan con una lectura académica o de formación profesional; no responde a quien busque una biografía deportiva o un relato sobre competiciones.",
+      "texto": "El marketing aplicado al deporte es la materia de Marketing del deporte: Manual universitario, de Manuel Alonso Dos Santos. Su enfoque universitario lo sitúa entre los textos de formación para estudiantes y profesionales adultos interesados en la vertiente comercial y empresarial de la actividad deportiva.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 265 páginas de Marketing del deporte: Manual universitario se ofrecen en tapa blanda, en una edición de Ediciones Díaz de Santos. El ejemplar físico permite consultar contenidos durante el estudio, utilizar marcadores y conservarlo como material de referencia. Su extensión es un dato útil para organizar la lectura de un manual universitario.",
+      "texto": "Marketing del deporte: Manual universitario se presenta en tapa blanda y tiene 265 páginas. Ediciones Díaz de Santos publica este manual de Manuel Alonso Dos Santos en castellano, con fecha editorial de marzo de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Globalización y marketing internacional-COMT018PO comparte con Marketing del deporte: Manual universitario el estudio del marketing en ámbitos especializados. Vicente Selva Belén centra su título en la globalización y los mercados internacionales, mientras que Manuel Alonso Dos Santos delimita su manual universitario al sector deportivo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388586255"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "280a5c92dc59b558",
+  "fuente_hash": "2a1de23d3ccd3be5",
   "origen": "copilot-web"
 }

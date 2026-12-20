@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amor en tiempos de guerra: [nueva edición], de Iñaki Fuertes, encaja con quien busca romance enmarcado en novela histórica. No encaja con quien evita las historias centradas en el vínculo amoroso en contexto bélico.",
+      "texto": "Con 260 páginas y el título Amor en tiempos de guerra: [nueva edición], esta obra de Iñaki Fuertes se orienta a quienes buscan una historia centrada en el romance con trasfondo bélico. Su edición de Kabo&bero Ediciones en castellano mantiene una extensión contenida para una lectura seguida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 260 páginas según la edición de Kabo&bero Ediciones. Ese formato pesa poco para llevarlo a mano y se guarda sin ocupar mucho en la estantería.",
+      "texto": "Kabo&bero Ediciones publica Amor en tiempos de guerra: [nueva edición] en tapa blanda, con 260 páginas en castellano. Al contar con una sola edición catalogada, la elección no pasa por comparar soportes sino por confirmar esa encuadernación.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cada tarde a las ocho, de Víctor M. del Pozo: Cada tarde a las ocho, de Víctor M. y El secreto de Villa Carlotta (Ediciones B), de Silvia Montemurro: El secreto de Villa Carlotta (Ediciones B), Amor en tiempos de guerra: [nueva edición] comparte el espacio del catálogo dedicado al romance. El contraste con esos títulos queda marcado por el marco de guerra que anuncia su propio título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412957297",
+        "isbn-9788466683722"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9b36bd5f992f73d0",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

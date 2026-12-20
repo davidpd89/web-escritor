@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "The Pairing (Menú para dos) Spanish Edition: Algunas cosas saben mejor juntas, de Casey McQuiston, encaja con lectores que buscan romance. No encaja con quien prefiera una novela sin trama romántica.",
+      "texto": "Casey McQuiston firma un romance de 464 páginas titulado The Pairing (Menú para dos): Algunas cosas saben mejor juntas. Quien viene de sus otros romances encuentra aquí una novela independiente de Alex y Henry.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "titulo",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Molino, en castellano, con 464 páginas, publicada el 2024-12-31. Esa extensión corresponde a una novela de romance que pide lectura continuada. En casa, el formato permite sesiones largas sin cambiar de volumen, y de viaje supone un libro de peso medio que conviene llevar en la maleta o en una mochila.",
+      "texto": "464 páginas en tapa blanda publica Molino para The Pairing (Menú para dos): Algunas cosas saben mejor juntas, romance de Casey McQuiston fechado el 2024-12-31. El ISBN 9786073847872 identifica ese ejemplar impreso en castellano. Kindle y audiolibro no figuran entre los formatos disponibles, ni tampoco una versión en tapa dura para esta novela.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
+        "editorial",
+        "titulo",
         "categorias",
+        "autores",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rojo, blanco y sangre azul (Best Seller | Ficción) comparte autora y romance con The Pairing (Menú para dos) Spanish Edition: Algunas cosas saben mejor juntas. Cada título sigue a personajes distintos, así que se pueden leer de forma independiente.",
+      "texto": "Una última parada / One Last Stop y Rojo, blanco y sangre azul (Best Seller | Ficción) comparten autora con este romance. La diferencia está en la historia: ninguna de las dos es The Pairing (Menú para dos): Algunas cosas saben mejor juntas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9786073808439",
         "isbn-9791387871659"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4230db28c6f768db",
+  "fuente_hash": "7fc807b1984a533e",
   "origen": "meta-web"
 }

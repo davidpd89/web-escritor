@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en la historia y en los romanos, a través de 20 tesoros enterrados. Sus 224 páginas piden más constancia que un álbum breve o un libro de primeras lecturas.",
+      "texto": "20 tesoros enterrados sirven a Bettany Hughes para contar la historia de los romanos a público infantil. El romano en tu jardín del título acerca ese pasado a un espacio cotidiano.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Había un romano en tu jardín: Una historia de los romanos a través de 20 tesoros enterrados, de Bettany Hughes, viene en tapa blanda con Atico de los Libros. Sus 224 páginas en flexible se llevan a clase o se leen en casa volviendo a cada tesoro sin un lomo rígido. Para un lector infantil, el papel permite señalar, marcar capítulos y retomar la historia por partes.",
+      "texto": "Atico de los Libros edita 224 páginas en tapa blanda, con fecha 2026-10-19. Había un romano en tu jardín reúne 20 tesoros enterrados en esa extensión. No figuran tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Explorando el Imperio Romano comparte el mundo romano como asunto. Había un romano en tu jardín: Una historia de los romanos a través de 20 tesoros enterrados se diferencia por organizarse mediante 20 tesoros enterrados.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786125239235"
       ]
     }
   ],

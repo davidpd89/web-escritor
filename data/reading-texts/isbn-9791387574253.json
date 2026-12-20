@@ -4,32 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica interesados en el fascismo en Italia y en la resistencia de Redenta e Iris. La violencia, la guerra y la brutalidad de Vidrio hacen que no encaje con quien busque una lectura ligera o evite escenas de crueldad.",
+      "texto": "Quienes siguen relatos corales ambientados en la Italia del fascismo y la resistencia encuentran en Nicoletta Verna una novela de 432 páginas. Los días de Vidrio gira en torno a Redenta, nacida en Castrocaro, y a su cruce con la partisana Iris.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una novela histórica de 432 páginas centrada en Redenta, marcada por la polio, y en su cruce con Iris, partisana en la banda del comandante Díaz. El conflicto combina la violencia masculina y el miedo del fascismo con la confianza de Redenta en las personas.",
-      "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 432 páginas resultan más ligeras para leer en papel y llevar en el bolso. En Kindle se lleva entero en el móvil o en el lector electrónico, útil si se prefiere ajustar la letra y no cargar con el volumen.",
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una Novela histórica marcada por la violencia política, el vínculo con el jerarca Vidrio y la figura del comandante Díaz. Duomo Ediciones la publica en castellano el 2026-05-25.",
       "evidencias": [
+        "categorias",
+        "sinopsis_editorial",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Duomo Ediciones ofrece Los días de Vidrio, de Nicoletta Verna, tanto en Tapa blanda como en Kindle. La edición en papel alcanza las 432 páginas en castellano bajo el ISBN 9791387574253, mientras que la opción en Kindle permite acceder al mismo texto en formato electrónico desde su salida el 2026-05-25.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El baile de las que sobran (Novela histórica), de Fermina Cañaveras, Los días de Vidrio sitúa su conflicto en la Italia fascista y partisana. Con respecto a La sombra del odio, de Varios autores, concentra la trama en el recorrido de Redenta e Iris frente a la violencia de época.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399232462",
+        "isbn-9788467083910"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e365654c3743e4e6",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

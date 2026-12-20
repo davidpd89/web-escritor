@@ -4,30 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El futuro gran artista visita el balneario de las almas (IMPRONUNCIABLES) se dirige a lectores que buscan cómic y novela gráfica en castellano. Sus 192 páginas y su edición en tapa dura lo sitúan en el formato de libro ilustrado; no hay una indicación de edad que permita identificarlo como lectura infantil o juvenil.",
+      "texto": "Peiyang Xu Xu pone a un futuro gran artista de visita en el balneario de las almas. El cómic pertenece a IMPRONUNCIABLES, dato que lo sitúa junto a otros títulos de esa colección. Su extensión, 192 páginas, lo aleja de una historieta breve.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la opción disponible para esta edición de El futuro gran artista visita el balneario de las almas (IMPRONUNCIABLES). Sus 192 páginas quedan reunidas en un volumen encuadernado en tapa rígida, una presentación adecuada para conservar el libro en una biblioteca o incorporarlo a una colección de cómics.",
+      "texto": "192 páginas en tapa dura publica Fulgencio Pimentel, con fecha editorial 2026-10-19. El idioma es es y la encuadernación es única. No constan tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formato_edicion",
         "formatos_disponibles",
-        "edicion"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aca/Ica (IMPRONUNCIABLES) comparte colección con el cómic de Peiyang Xu Xu. La diferencia visible está en el asunto del título: Aca/Ica frente a la visita de un futuro gran artista a un balneario de las almas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419737601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "12a42d4f3ddac7be",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

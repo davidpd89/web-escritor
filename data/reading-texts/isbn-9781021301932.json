@@ -1,31 +1,40 @@
 {
   "id": "isbn-9781021301932",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida espiritual es el asunto central de Progreso Del Alma En La Vida Espiritual, de Frederick William Faber. Por su temática religiosa y sus 630 páginas, responde a quienes buscan una lectura extensa sobre espiritualidad, no a quienes prefieren una novela de ficción o un libro breve de entretenimiento.",
+      "texto": "Frederick William Faber plantea el progreso del alma en la vida espiritual como recorrido central. Es lectura de formación religiosa sostenida, no una colección de vidas de santos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Progreso Del Alma En La Vida Espiritual reúne 630 páginas en tapa blanda, un formato físico que permite avanzar por una obra extensa y volver a pasajes anteriores. La edición de Legare Street Press está publicada en castellano y puede utilizarse para una lectura pausada o una consulta continuada.",
+      "texto": "630 páginas alcanza el tomo en tapa blanda de Legare Street Press. Su extensión corresponde a una sola edición en castellano.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Combate Espiritual, de Lorenzo Scupoli, formula la vida interior como combate. Frederick William Faber la plantea como progreso del alma en la vida espiritual, con una idea de avance. La metáfora que organiza la lectura es la diferencia principal entre ambos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021169815"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d31b698d97d02299",
-  "origen": "copilot-web"
+  "fuente_hash": "4d03ce10f6971c40",
+  "origen": "meta-web"
 }

@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en un volumen corto y manejable: Hojas secas: 4 (Música & Literatura), de Daniel Rodríguez, tiene 136 páginas y se lee sin el compromiso de una antología extensa. La referencia a Música & Literatura en el título orienta a quien le interesa ese cruce entre poesía y música. No encaja con quien espera una novela, relatos con trama continuada o un libro práctico de consulta.",
+      "texto": "Hojas secas: 4 (Música & Literatura) sitúa a Daniel Rodríguez en la poesía y en una serie que une música y literatura. El número 4 del título marca su lugar dentro de esa colección.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa blanda, en la edición de Editorial Ultramarina C&d, así que la elección es el ejemplar físico de 136 páginas. Ese grosor permite llevarlo en el bolso, leerlo en trayectos y volver a poemas concretos sin cargar un volumen pesado. Para regalar o conservar, conviene asumir que la tapa blanda se marca más que una cubierta rígida.",
+      "texto": "136 páginas en castellano componen el ejemplar blando que Editorial Ultramarina C&d fechó el 2025-09-17 para Hojas secas: 4 (Música & Literatura). El ISBN 9791399056730 identifica esa salida impresa de Daniel Rodríguez, sin alternativa digital registrada.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "isbn13",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calma desinquieta, de Carmen María Berjano Rodríguez, acompaña a Hojas secas: 4 (Música & Literatura) en el terreno poético del catálogo. Daniel Rodríguez añade la referencia a Música & Literatura y el número 4, ausentes en el título de Carmen María Berjano Rodríguez.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388036637"
       ]
     }
   ],

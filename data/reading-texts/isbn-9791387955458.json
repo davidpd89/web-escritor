@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos aficionados a la Fórmula 1 y a las trayectorias de los pilotos españoles. El libro de Iván Vicario Martín recorre ese tema entre el talento y el quijotismo, con 376 páginas. Quien no siga el automovilismo encontrará menos puntos de entrada en la lectura.",
+      "texto": "La trayectoria de los españoles en la Fórmula 1 es el asunto de Españoles en la Fórmula 1: Entre el talento y el quijotismo (Otros deportes). Iván Vicario Martín relaciona en el título el talento deportivo con el quijotismo, dentro de una obra vinculada a la historia y al automovilismo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, una opción manejable para leer en casa o en desplazamientos. Sus 376 páginas se prestan a la lectura por entregas y a la consulta de episodios concretos. La edición de Libros de Ruta también funciona como regalo para un aficionado al motor.",
+      "texto": "Libros de Ruta publica Españoles en la Fórmula 1: Entre el talento y el quijotismo (Otros deportes) en tapa blanda, con 376 páginas. Esta edición de Iván Vicario Martín está escrita en castellano y lleva el ISBN 9791387955458.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "F1. De la parrilla a la gloria: 75 momentos decisivos de la Fórmula 1 (Tendencias y Aficiones), de Alex Jacques, comparte con Españoles en la Fórmula 1: Entre el talento y el quijotismo (Otros deportes) el interés por la historia de la competición automovilística. Alex Jacques organiza su propuesta alrededor de 75 momentos decisivos, mientras que Iván Vicario Martín delimita su estudio a la participación española y la relación entre talento y quijotismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387775384"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "796f1494a7c01f70",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

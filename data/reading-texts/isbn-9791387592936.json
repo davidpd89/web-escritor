@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica que buscan una obra de Kiran Millwood Hargrave centrada, según su título, en una isla de mujeres. No es la opción para quien prefiera narrativa contemporánea o una lectura breve, porque esta edición tiene 336 páginas.",
+      "texto": "Quien busca novela histórica de corte adulto tiene en Vardo (ed. especial limitada con cantos pintados): La isla de las mujeres una propuesta escrita por Kiran Millwood Hargrave. El subtítulo apunta a una comunidad femenina en una isla, en un texto de 336 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,32 +14,42 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Lo que distingue a Vardo (ed. especial limitada con cantos pintados): La isla de las mujeres es el acabado físico: edición especial limitada con cantos pintados, en tapa dura de Atico de los Libros. Es la edición en castellano de Kiran Millwood Hargrave publicada el 8 de junio de 2026, con 336 páginas e ISBN 9791387592936. Como solo consta en tapa dura, quien busque esa presentación concreta debe fijarse en los cantos pintados y en ese ISBN, no solo en el título.",
+      "texto": "Atico de los Libros publica el 2026-06-08 esta edición especial limitada con cantos pintados en castellano. El volumen se presenta en tapa dura, con ISBN 9791387592936 y 336 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "edicion",
         "fecha_publicacion",
-        "numero_paginas",
+        "formato_edicion",
         "idioma",
         "isbn13",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, así que la elección es esa edición física de 336 páginas. La cubierta rígida y los cantos pintados la orientan más a conservarla o regalarla que a llevarla a diario en un bolso pequeño.",
+      "texto": "Únicamente figura el ejemplar de tapa dura publicado por Atico de los Libros, con 336 páginas. Al tratarse de una edición especial limitada con cantos pintados, el formato impreso es el rasgo central del lanzamiento.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la presentación con cantos decorados con La catedral del mar (edición especial con cantos pintados): 1 (Campaña | Edición con cantos tintados), de Ildefonso Falcones, y con Los asesinos del emperador. Edición especial con cantos decorados, de Santiago Posteguillo. Frente a esa primera entrega de la Trilogía de Trajano, el libro de Kiran Millwood Hargrave se presenta como volumen independiente.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466388177",
+        "isbn-9788408326779"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "af9609a64dd73f4f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

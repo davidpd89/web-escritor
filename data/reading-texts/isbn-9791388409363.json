@@ -1,29 +1,42 @@
 {
   "id": "isbn-9791388409363",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien necesita Economía colaborativa: Construcción conceptual y encuadre normativo de Facundo Martínez Mallada como estudio jurídico sobre la economía colaborativa. No encaja con quien busca un libro divulgativo breve, porque tiene 432 páginas y se encuadra en Derecho y en Manuales y formación.",
+      "texto": "La construcción conceptual y el encuadre normativo de la economía colaborativa estructuran Economía colaborativa: Construcción conceptual y encuadre normativo, obra de Facundo Martínez Mallada. Responde a quienes buscan un tratamiento técnico-jurídico y doctrinal de este ámbito, más que una panorámica divulgativa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda de J.m. Bosch Editor, con 432 páginas. Ese formato permite subrayar y llevar marcas de lectura para consulta de estudio, sin el volumen de una encuadernación de archivo.",
+      "texto": "J.m. Bosch Editor reúne 432 páginas en tapa blanda para la edición en castellano fechada el 2026-10-21. Tapa blanda es el único formato disponible en este catálogo para el título.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Crisis familiares y concurso de acreedores: Alimentos, compensaciones económicas y vivienda familiar en caso de insolvencia: 4 (Colección de Derecho mercantil), de José Antonio García González, centrado en insolvencia y ámbitos familiares, este volumen se enfoca en la articulación normativa de la economía colaborativa. Frente a El discurso antisemita como límite a la libertad de expresión: 5 (Colección Derecho Público y Ciencia Política), de Carles Grima Camps, deja a un lado el debate sobre libertad de expresión para trabajar definiciones y encuadre jurídico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388409097",
+        "isbn-9791388409516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58ccb9316d49e101",
-  "origen": "meta-web"
+  "fuente_hash": "469f03a79484fd58",
+  "origen": "gemini-web"
 }

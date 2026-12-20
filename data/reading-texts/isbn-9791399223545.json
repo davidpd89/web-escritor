@@ -4,34 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eynhallow, de Tim Mcgregor, pertenece al ámbito del terror y aparece descrito editorialmente dentro del misterio. Su edición en castellano corre a cargo de Dilatando Mentes Editorial, por lo que se sitúa entre las lecturas de terror publicadas por este sello.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "idioma",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "El dia de la puerta, de Laurel Hightower, comparte con Eynhallow la clasificación de terror y el sello Dilatando Mentes Editorial. Son obras de autores diferentes, aunque pertenecen a la misma selección editorial. 4 dormitorios con piscina, de Inés Galiano, constituye otra referencia asociada a Eynhallow dentro del catálogo.",
+      "texto": "Tim Mcgregor firma Eynhallow, una propuesta de Dilatando Mentes Editorial ubicada en misterio. Quien busca ese registro en castellano y en tapa blanda encuentra aquí el título concreto, con fecha editorial de 2026-09-01.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a El dia de la puerta, de Laurel Hightower, Eynhallow comparte la cercanía del misterio editorial. Frente a La casa al final de lacelean Street, de Catherine Mc Carthy, el rasgo distintivo aquí es la autoría de Tim Mcgregor y el sello Dilatando Mentes Editorial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399118391",
-        "isbn-9788412958409"
+        "isbn-9791399223552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "337a62f5be8089a1",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

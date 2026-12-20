@@ -1,27 +1,42 @@
 {
   "id": "isbn-9791370591175",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales del derecho interesados en los procedimientos laborales de México. Su ámbito jurídico específico lo distancia de las guías generales sobre empleo y de las consultas centradas exclusivamente en la legislación laboral de otros países.",
+      "texto": "Centrado en el derecho del trabajo y la seguridad social de México, Nuevo derecho procesal laboral (Derecho del trabajo y de la seguridad social -México-) es un volumen técnico de 740 páginas. La autoría coral encabezada por Stephanie Calvillo Barragán y Ángel Guillermo Ruiz Moreno apunta a juristas, docentes y estudiantes de esa rama. Su extensión lo sitúa como obra de consulta amplia más que como síntesis introductoria.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 740 páginas en tapa blanda, constituye un volumen extenso para el estudio jurídico en papel. Su formato permite marcar pasajes y mantener anotaciones durante las consultas sobre derecho procesal laboral.",
+      "texto": "Editorial Tirant Lo Blanch comercializa este tratado de 740 páginas en tapa blanda y en castellano. Esa encuadernación constituye el único formato disponible registrado para Nuevo derecho procesal laboral (Derecho del trabajo y de la seguridad social -México-). No hay edición Kindle ni audiolibro asociadas en la ficha.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con El trabajo a tiempo parcial: análisis laboral y de seguridad social (2014-2025) (Gran tratado), de Raquel Yolanda Quintanilla Navarro, ANTON: El trabajo a tiempo parcial: análisis laboral y de seguridad social (2014-2025) (Gran tratado), de Raquel Yolanda Quintanilla Navarro, ANTON., este volumen acota su materia al derecho procesal laboral de México. Mientras la obra citada examina una modalidad contractual y su periodo 2014-2025, Stephanie Calvillo Barragán y el resto del equipo abordan el procedimiento laboral.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410856042"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "622b8dd55ebace7e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "984f1622046db5a5",
+  "origen": "gemini-web"
 }

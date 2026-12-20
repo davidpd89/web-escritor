@@ -4,40 +4,59 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Textos recobrados. 1931-1955 (Hispánica) se dirige a lectores adultos interesados en los escritos de Jorge Luis Borges y en la recuperación de textos de distintas épocas. Su clasificación entre ensayo, historia y relatos lo aleja de una novela con argumento continuo.",
+      "texto": "Atrae a quien quiera seguir el taller crítico de Jorge Luis Borges entre 1931 y 1955 a través de piezas breves y ocasionales. Funciona mejor para lectores habituados a la reseña literaria, el prólogo y la polémica que para quien busque un tratado sistemático. Su orden cronológico exige ir saltando entre registros.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Alfaguara publica Textos recobrados. 1931-1955 (Hispánica) dentro de su sello con 368 páginas y fecha prevista el 2027-01-28. Reúne materiales dispersos en diarios, revistas, catálogos y conferencias que quedaron fuera de otras recopilaciones. Ordena cronológicamente ensayos, traducciones, encuestas y discursos.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La tradición argentina, el cine, el idioma y la realidad local conviven en estas páginas con Dante, Poe, Xul Solar y Kafka. El enfoque es fragmentario y de intervención inmediata, nacido del artículo, la presentación o la controversia. Muestra cómo Jorge Luis Borges convertía encargos breves en prosa crítica.",
+      "evidencias": [
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Textos recobrados. 1931-1955 (Hispánica) puede leerse en tapa blanda o Kindle. La edición impresa reúne 368 páginas para consultar en papel; Kindle permite llevar el texto en un lector electrónico o dispositivo compatible sin transportar el volumen físico.",
+      "texto": "Tapa blanda y Kindle son las dos opciones disponibles para Textos recobrados. 1931-1955 (Hispánica), con 368 páginas en papel. La edición impresa de Alfaguara facilita cotejar notas y fechas en una antología cronológica, mientras Kindle ofrece búsqueda rápida por nombres y títulos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Textos recobrados 1956-1986 (Hispánica) comparte autoría y planteamiento de recuperación de escritos, pero abarca otro periodo según su título. Conferencias reunidas: 1960-1985 (Hispánica), también de Jorge Luis Borges, se distingue por reunir conferencias, mientras que Textos recobrados. 1931-1955 (Hispánica) se presenta como una recopilación de textos.",
+      "texto": "Junto a Textos recobrados: 1919-1929 (Hispánica), de Jorge Luis Borges: «Lo indesmentible es que la realidad de Buenos Aires también es realidad de poesía, y que su alusión ya es intensificadora de cualquier verso», comparte el corte cronológico, pero este abarca 1931-1955 y 368 páginas. Frente a Textos recobrados 1956-1986 (Hispánica), de Jorge Luis Borges: «Soy un mero hombre de letras, nada más., representa el tramo intermedio de madurez crítica.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "numero_paginas",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387846640",
+        "isbn-9791388364020",
         "isbn-9791388364068"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2cb57fb8aad2d67",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ea6e96c348990120",
+  "origen": "gemini-web"
 }

@@ -4,33 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Curso de cocina - Los básicos está dirigido a adultos que quieren aprender preparaciones domésticas desde sus fundamentos. Incluye recetas de platos principales y postres, por lo que responde a un aprendizaje general de cocina y no a la búsqueda exclusiva de una especialidad gastronómica.",
+      "texto": "Adultos que empiezan desde cero en los fogones encuentran en Curso de cocina - Los básicos un recetario de 160 páginas con más de 60 recetas ilustradas. Louis Girod reúne elaboraciones paso a paso pensadas para ganar soltura con preparaciones cotidianas.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
+        "titulo",
+        "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "El libro reúne más de 60 recetas acompañadas de imágenes e instrucciones secuenciales. Incluye técnicas elementales, alternativas de preparación y ejemplos como lasaña, estofado de ternera, verduras al horno y tarta de manzana, que permiten practicar distintos tipos de platos.",
+      "texto": "Más de sesenta elaboraciones con guía visual, variantes y nociones técnicas articulan este manual práctico, apoyado en fotografías y pautas detalladas. En su índice caben lasañas variadas, verduras asadas, estofado de ternera, pastel de carne, pudin de pescado, crumble frutal y tarta de manzana.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Curso de cocina - Los básicos se publica en tapa dura, con 160 páginas de recetas e ilustraciones. Este formato permite conservarlo como libro de consulta en la cocina y volver a las instrucciones de cada preparación, además de ofrecer una presentación encuadernada para regalo.",
+      "texto": "Tapa dura es el único formato disponible en esta edición de DK en castellano, con 160 páginas y fecha de publicación del 2026-09-17. El volumen reúne las recetas ilustradas bajo el ISBN 9780241831380.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Curso de cocina - Recetas italianas, de Séverine Augé, este título abarca un repertorio más general de básicos en lugar de acotarse a la cocina italiana. A diferencia de Air Fryer. Las recetas japonesas (Sabores del mundo): 60 clásicos de la cocina japonesa para preparar en casa, de Delphine Lebrun, no se centra en freidora de aire ni en recetario japonés.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780241831397",
+        "isbn-9780241859834"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d9f92f4ff1396b67",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

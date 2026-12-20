@@ -1,30 +1,49 @@
 {
   "id": "isbn-9791388476402",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este volumen encaja con lectores de Obra musical flor de espino: Vol. XXVI + el country XI de Flor de Espino que siguen la serie por entregas. Con 103 páginas en tapa blanda, mantiene el planteamiento de arte y diseño de la colección. No encaja tanto con quien quiera una visión global del country sin conocer los volúmenes anteriores.",
+      "texto": "Obra musical flor de espino: Vol. XXVI + el country XI corresponde a una publicación musical de Flor de Espino centrada, según su título, en el country. El título lo identifica como el n.º XXVI de la obra y señala XI para la entrega de country, diferenciándola de otras publicaciones de la autora.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta únicamente en Tapa blanda, en edición de El Séptimo Cielo en castellano. Sus 103 páginas lo hacen fácil de transportar y de archivar con el resto de la serie. Al no existir en otros soportes, la elección es esa edición para lectura y conservación.",
+      "texto": "El volumen XXVI de Flor de Espino consta de 103 páginas y tiene una edición en tapa blanda. El Séptimo Cielo publica Obra musical flor de espino: Vol. XXVI + el country XI en castellano, con ISBN 9791388476402 y fecha editorial 2026-10-01.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical flor de espino: Vol. XXI + el country VI comparte con Obra musical flor de espino: Vol. XXVI + el country XI la referencia al country dentro de la producción musical de Flor de Espino. La diferencia entre ambas entregas está en su doble numeración: XXI y country VI en la primera, frente a XXVI y country XI en la segunda.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388476105",
+        "isbn-9791388476082",
+        "isbn-9791388476419",
+        "isbn-9791388476129",
+        "isbn-9791388476136"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b44e09e3b7e1cbd4",
-  "origen": "meta-web"
+  "fuente_hash": "a229f1f16f8ef24a",
+  "origen": "copilot-web"
 }

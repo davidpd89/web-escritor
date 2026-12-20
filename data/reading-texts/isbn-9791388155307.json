@@ -1,29 +1,48 @@
 {
   "id": "isbn-9791388155307",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marcas Con Estrategia (Novela) encaja con lectores interesados en la estrategia empresarial que prefieren acercarse a esta materia mediante un planteamiento narrativo. Su orientación hacia las marcas responde a necesidades distintas de las de quien busca formación especializada en contabilidad, fiscalidad o gestión financiera.",
+      "texto": "Marcas Con Estrategia (Novela), de Javier Lapeña, vincula el ámbito de las marcas con la estrategia empresarial. Su título incorpora la identificación Novela, mientras que su clasificación editorial lo sitúa en economía. Esta combinación interesa a lectores que buscan contenidos relacionados con las marcas desde una presentación identificada como narrativa.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 188 páginas y permite abordar la obra mediante una lectura continuada o repartirla en sesiones más breves. El formato impreso también facilita señalar los pasajes de interés empresarial para recuperarlos después de terminar la lectura narrativa.",
+      "texto": "Marcas Con Estrategia (Novela), de Javier Lapeña, se presenta en tapa blanda, con 188 páginas y el ISBN 9791388155307. Kolima publica esta edición en castellano, fechada el 31 de agosto de 2026. El volumen lleva la indicación Novela en el título, aunque la editorial lo sitúa en economía y empresa, un detalle relevante para identificar el tipo de obra antes de comprarla.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "isbn13",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "AFIRE: Las empresas crecen con estrategia. Las culturas crecen con fuego., de Janan Knust, comparte con Marcas Con Estrategia (Novela) el interés por la estrategia empresarial. El primero relaciona expresamente el crecimiento de las empresas con la cultura, mientras que el segundo centra su planteamiento en las marcas y se identifica como novela.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789689743361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1fa4badde9bb8046",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ecd5767b1de2450f",
+  "origen": "copilot-web"
 }

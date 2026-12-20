@@ -1,30 +1,46 @@
 {
   "id": "isbn-9791399112788",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ejecución extrajudicial de la hipoteca se dirige a profesionales del derecho y estudiantes interesados en los procedimientos de ejecución hipotecaria. Su especialización temática y sus 804 páginas responden a necesidades de estudio jurídico, frente a las de quien busca una introducción general al funcionamiento de las hipotecas.",
+      "texto": "Con 804 páginas dedicadas a la ejecución extrajudicial de la hipoteca, Carlos Marín Calero ofrece un manual técnico en castellano para profesionales del ámbito jurídico y notarial. La obra se centra en un trámite procedimental concreto, sin planteamientos divulgativos ni narrativos.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fundación Notariado publica esta obra jurídica en tapa blanda, con 804 páginas en castellano. Por su extensión, el ejemplar físico permite mantener una copia de consulta en el despacho o lugar de estudio, incorporar anotaciones y señalar los pasajes necesarios para posteriores revisiones.",
+      "texto": "Tapa blanda · Fundación Notariado identifica la única edición registrada en el catálogo para La ejecución extrajudicial de la hipoteca, con 804 páginas en castellano y ISBN 9791399112788. No figuran variantes en tapa dura, edición digital ni audiolibro para este título. Su fecha de publicación del 2026-10-30 sitúa el volumen como referencia de consulta extensa en escritorio o despacho.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "edicion",
+        "titulo",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "isbn13",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La ejecución extrajudicial de la hipoteca: Estudio de práctica notarial, de Carlos Marín Calero comparte el mismo autor y el enfoque notarial sobre el procedimiento hipotecario. Argumentacion Juridica, de Carlos Parma trata el razonamiento jurídico desde una perspectiva doctrinal más amplia, sin centrarse en el trámite de ejecución.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399237603",
+        "isbn-9789564078014"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec0ecaf9b0d160ce",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5e5b64941a44a768",
+  "origen": "gemini-web"
 }

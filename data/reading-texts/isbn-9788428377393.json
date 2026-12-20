@@ -1,33 +1,48 @@
 {
   "id": "isbn-9788428377393",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes del módulo MP1782 de Prevención de riesgos laborales en la familia de Imagen y Sonido que necesitan el contenido del nivel básico. No encaja con quien busca lectura general o narrativa, porque MP1782. Nivel básico de Prevención de riesgos laborales - Imagen y Sonido es un manual de formación de 144 páginas.",
+      "texto": "MP1782. Nivel básico de Prevención de riesgos laborales - Imagen y Sonido trata la seguridad laboral en la especialidad de imagen y sonido. Javier Rodrigo Agulló firma este manual de nivel básico, publicado por Ediciones Paraninfo dentro de su oferta de formación profesional.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Existe solo en tapa blanda de Ediciones Paraninfo, con 144 páginas en castellano y fecha de publicación 2026-09-11. MP1782. Nivel básico de Prevención de riesgos laborales - Imagen y Sonido, de Javier Rodrigo Agulló, es un manual corto que cabe en la mochila y se subraya para clase o puesto de trabajo. Al no haber otras opciones, no hay versión en Kindle ni audiolibro para este título.",
+      "texto": "MP1782. Nivel básico de Prevención de riesgos laborales - Imagen y Sonido cuenta con 144 páginas en tapa blanda. Ediciones Paraninfo publica esta edición en castellano, identificada con el ISBN 9788428377393.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
         "idioma",
-        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "MP1782. Nivel básico de Prevención de riesgos laborales - Actividades Físicas y Deportivas comparte con MP1782. Nivel básico de Prevención de riesgos laborales - Imagen y Sonido el enfoque de formación preventiva y la autoría de Javier Rodrigo Agulló. La especialidad distingue ambos títulos: actividades físicas y deportivas en el primero e imagen y sonido en el segundo.",
+      "evidencias": [
         "titulo",
         "autores",
-        "formato_edicion"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428377409",
+        "isbn-9788428377362",
+        "isbn-9788428377324",
+        "isbn-9788428377386"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e33d93ab708b5189",
-  "origen": "meta-web"
+  "fuente_hash": "154e810c293e58df",
+  "origen": "copilot-web"
 }

@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y busca un libro breve de Mariano Calvo Haya. Sus 106 páginas lo hacen abordable para quien se acerca al género sin querer una antología extensa. No encaja con quien busque narrativa o un libro infantil, porque la editorial lo incluye en poesía.",
+      "texto": "Mariano Calvo Haya firma Lo inacabado (Eria), un libro de poesía de 106 páginas. Su extensión breve lo sitúa entre los poemarios cortos de Eolas Ediciones, sin la amplitud de una antología.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "106 páginas en tapa blanda forman Lo inacabado (Eria), de Mariano Calvo Haya, en Eolas Ediciones, con fecha de publicación del 2026-06-01 e ISBN 9791387753887. Es un libro de poesía breve y su único formato es ese impreso en castellano, sin Kindle ni audiolibro. Quien lo busque en digital no encontrará otra vía entre los formatos de esta edición.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
         "categorias",
         "idioma"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Eolas Ediciones. Ese formato resulta práctico para leer sus 106 páginas en casa o fuera de ella y para guardarlo en una estantería de poesía. No hay opción en tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "lecturas_afines",
+      "texto": "A la deriva (Eria), de Bartolomé Ferrando, comparte con Lo inacabado (Eria) la referencia Eria en el título. Animalia: (A la rueda, rueda) (Eria), de Cecilia Domínguez Luis, añade el subtítulo entre paréntesis y cambia de autoría.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387753757",
+        "isbn-9791387753788"
       ]
     }
   ],

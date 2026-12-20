@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan Candy: 0 (El gato León), de Ana Lojo Chan, en la línea de Aventuras e Infantil y juvenil. Por sus 48 páginas en tapa dura, no encaja con quien busca novela extensa para adultos.",
+      "texto": "Candy: 0 (El gato León) es una entrega infantil de aventuras firmada por Ana Lojo Chan, y el título lo identifica como el n.º 0. Con 48 páginas, encaja con quien busca una lectura breve vinculada a la serie de El gato León.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Candy: 0 (El gato León), de Ana Lojo Chan, está en Tapa dura en la edición de Editorial Rimpompante, con 48 páginas en castellano. La tapa dura protege mejor el uso infantil y la lectura compartida, y el volumen corto se maneja con una mano y cabe en la mochila.",
+      "texto": "Editorial Rimpompante publica Candy: 0 (El gato León) en tapa dura con 48 páginas y fecha del 2026-11-05. El catálogo registra únicamente esta encuadernación en castellano bajo el ISBN 9791388150227.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El patito poc: La superacion y sus obstaculos: 0 (El gato leon) comparte el marcador 0 y la referencia a El gato leon con Candy: 0 (El gato León). Las aventuras de Lucía el misterio de albohera: 0 (El gato León) mantiene el mismo vínculo de serie, aunque su título apunta a un misterio frente a la numeración inicial de Ana Lojo Chan.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388150388",
+        "isbn-9791388150395"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4d04e83c7f7db8e8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

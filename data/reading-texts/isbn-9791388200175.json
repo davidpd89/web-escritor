@@ -1,47 +1,44 @@
 {
   "id": "isbn-9791388200175",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de arte y diseño que siguen El pop-rock de los 60' - Capítulo VIII, de Daniel Muneta, en entregas cortas. No encaja si espera un volumen único y cerrado sobre el pop-rock de los 60', porque el título lo identifica como el n.º VIII y son 121 páginas.",
+      "texto": "Capítulo VIII marca la octava entrega de Daniel Muneta sobre el pop-rock de los 60'. Su sentido depende de la continuidad con los capítulos anteriores de la serie. Es una lectura de seguimiento, no de primer contacto con el recorrido.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 121 páginas según la edición de El Séptimo Cielo. Ese acabado permite tenerlo a mano, transportarlo y combinarlo con otros capítulos sin ocupar mucho espacio.",
+      "texto": "121 páginas suma este Capítulo VIII de El Séptimo Cielo. Está en tapa blanda en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
         "editorial",
-        "edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con El pop-rock de los 60' - Capítulo I, de Daniel Muneta, coincide en autor, colección y tapa blanda; varía el tramo que cubre cada capítulo. Respecto a El pop-rock de los 60' - Capítulo IV, de Daniel Muneta, mantiene el mismo planteamiento de Daniel Muneta por entregas, cambia el número de capítulo y el contenido.",
+      "texto": "El pop-rock de los 60' - Capítulo IX sigue inmediatamente a este volumen en la serie de Daniel Muneta. La diferencia entre ambos es su orden dentro del recorrido por el pop-rock de los 60'. Este título queda un paso antes en la numeración.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "formato_edicion"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388200106",
         "isbn-9791388200113",
         "isbn-9791388200120",
         "isbn-9791388200137",
-        "isbn-9791388200182"
+        "isbn-9791388200182",
+        "isbn-9791388200144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3481c7258c837e9",
+  "fuente_hash": "4adf622bf39b849e",
   "origen": "meta-web"
 }

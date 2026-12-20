@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "ChatGPT es el objeto de crítica de Antonio Santangelo, Alberto Sissa y Maurizio Borghi en un ensayo de 214 páginas. Quien busque un tutorial para usar la herramienta o una novela sobre tecnología no tiene aquí ese tipo de libro.",
+      "texto": "Antonio Santangelo, Alberto Sissa y Maurizio Borghi firman Crítica de ChatGPT: 45 (Tangentes), clasificado como Ensayo. La autoría triple y el número de Tangentes sitúan una lectura ensayística sobre ChatGPT.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "214 páginas en tapa blanda de Enclave de Libros Ediciones se anotan con facilidad si se lee para estudiar o debatir. Es el formato disponible para tener Crítica de ChatGPT: 45 (Tangentes) en papel junto a otros ensayos.",
+      "texto": "Tangentes suma este volumen de 214 páginas en tapa blanda de Enclave de Libros Ediciones, fechado en 2026-01-23. La lista de formatos disponibles recoge únicamente tapa blanda.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "titulo"
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tecnosofia: Tecnología y humanismo para una ciencia nueva: 43 (Tangentes) comparte colección Tangentes y preocupación por tecnología. Crítica de ChatGPT: 45 (Tangentes) se concentra en ChatGPT, mientras el otro nombra tecnología y humanismo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412864540"
       ]
     }
   ],

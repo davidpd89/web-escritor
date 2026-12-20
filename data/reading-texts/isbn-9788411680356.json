@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788411680356",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes que preparan el curso 2026-2027 y necesitan esquemas y casos prácticos del sistema fiscal español, con el trabajo de Miguel Angoitia Grijalba y Paloma Tobes Portillo. No encaja con quien busca una novela o un ensayo de economía general sin enfoque práctico y curricular.",
+      "texto": "El sistema fiscal español se estudia mediante esquemas y casos prácticos en el manual de Miguel Angoitia Grijalba y Paloma Tobes Portillo. Su referencia expresa al curso 2026-2027 lo sitúa en la formación académica sobre fiscalidad, con un enfoque que combina organización de contenidos y aplicación práctica.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Sistema Fiscal Español: Esquemas y casos prácticos. Curso 2026-2027: 115 (Documentos de Trabajo) reúne 222 páginas pensadas para subrayar, hacer anotaciones y trabajar casos en clase. Al estar disponible en Tapa blanda, es el formato que facilita llevarlo a diario y usarlo como material de trabajo.",
+      "texto": "UAM Ediciones publica Sistema Fiscal Español: Esquemas y casos prácticos. Curso 2026-2027: 115 (Documentos de Trabajo) en tapa blanda, con 222 páginas. Esta edición en castellano está identificada con el ISBN 9788411680356 y pertenece a Documentos de Trabajo.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "#Sistema fiscal español II_2026: Impuesto sobre Sociedades. Tributación de no residentes. Imposición indirecta. Otros impuestos (ECONOMIA Y EMPRESA) comparte con Sistema Fiscal Español: Esquemas y casos prácticos. Curso 2026-2027: 115 (Documentos de Trabajo) el estudio de la fiscalidad española. La diferencia está en el alcance anunciado: el primero enumera impuestos concretos, mientras Miguel Angoitia Grijalba y Paloma Tobes Portillo presentan esquemas y casos prácticos para un curso académico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440845"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9a2f89e148d4de9",
-  "origen": "meta-web"
+  "fuente_hash": "337d5e87d87b2b23",
+  "origen": "copilot-web"
 }

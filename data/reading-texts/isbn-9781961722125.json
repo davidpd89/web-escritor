@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Ensayo y de Arte y diseño interesados en reflexionar sobre imagen y escritura a partir de El lento hacer. Ensayos sobre imagen y escritura de Diego L. García. No encaja con quien busque novela o manual práctico de técnicas.",
+      "texto": "La relación entre imagen y escritura es el eje de El lento hacer. Ensayos sobre imagen y escritura, de Diego L. García. Su planteamiento ensayístico se dirige a lectores adultos interesados en reflexionar sobre la creación visual y literaria, especialmente sobre los vínculos entre ambas formas de expresión.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 82 páginas y edición de Blurb. Ese formato breve cabe en el bolsillo y permite leerlo de una sentada y anotar al margen.",
+      "texto": "El lento hacer. Ensayos sobre imagen y escritura se presenta en un volumen de 82 páginas encuadernado en tapa blanda. Blurb publica esta edición en castellano, identificada con el ISBN 9781961722125, que reúne los ensayos de Diego L. García sobre imagen y escritura.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al modo de Narciso. Especulaciones estéticas comparte con El lento hacer. Ensayos sobre imagen y escritura el interés por la reflexión estética. La obra de Jorge Brioso plantea especulaciones sobre la estética, mientras Diego L. García delimita su propuesta ensayística a la relación entre imagen y escritura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781961722149"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a869a69b4f34444a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

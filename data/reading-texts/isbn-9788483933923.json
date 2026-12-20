@@ -1,27 +1,48 @@
 {
   "id": "isbn-9788483933923",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere aprender a escribir minificción y busca un manual específico como Escribir microrrelato: Manual de escritura de minificción. No encaja con quien quiere leer relatos ya acabados, porque aquí el contenido es de Manuales y formación.",
+      "texto": "Escribir microrrelato: Manual de escritura de minificción, de Ginés Cutillas, se dirige a quien trabaja la minificción como forma específica, no la novela ni el cuento largo. Páginas de Espuma lo clasifica entre manuales y formación y le da 504 páginas en castellano. Esa extensión permite tratar el microrrelato con detalle pese a la brevedad propia del género.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 504 páginas de Escribir microrrelato: Manual de escritura de minificción permiten tenerlo abierto sobre la mesa mientras se practica. Es un volumen manejable para consulta repetida y para subrayar ejemplos.",
+      "texto": "504 páginas en tapa blanda forman la única presentación registrada por Páginas de Espuma para el ISBN 9788483933923. La salida en castellano está fechada el 2026-09-02. Escribir microrrelato: Manual de escritura de minificción carece de Kindle y de audiolibro, un dato relevante en un manual tan extenso de Ginés Cutillas.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "idioma",
+        "fecha_publicacion",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprende a escribir: Métodos, disciplinas y talentos de los grandes autores contemporáneos (Lengua y Comunicación), de Álvaro Colomer, aborda la escritura en general. Ginés Cutillas estrecha el foco hasta el microrrelato y la minificción.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410214484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "722292ee28d00018",
+  "fuente_hash": "9072f806f4fe8389",
   "origen": "meta-web"
 }

@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paula Gallego propone fantasía juvenil en un volumen de 576 páginas para quien disfruta de mundos imaginados y lecturas largas. Quien busque una historia corta o realista tendrá aquí el planteamiento contrario.",
+      "texto": "Imperio de luz y silencio, de Paula Gallego, pertenece a la fantasía con componentes de romance y romantasy. Su título presenta un imperio asociado a la luz y el silencio, mientras que la clasificación editorial confirma la fantasía como eje principal de la obra.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "576 páginas se transportan mejor en Kindle si se lee en trayectos o en la cama con poca luz. La tapa blanda conviene a quien quiera tener el ejemplar físico para prestarlo o coleccionarlo.",
+      "texto": "Imperio de luz y silencio puede adquirirse en tapa blanda o en Kindle. La edición impresa de Umbriel tiene 576 páginas y está publicada en castellano; Kindle constituye la alternativa digital de este mismo título.",
       "evidencias": [
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El secreto de Destructor (Crónicas de Lilium 3), también de Paula Gallego, comparte autoría y un mundo de criaturas mágicas. Imperio de luz y silencio no lleva en el título una indicación de tomo como ese otro libro.",
+      "texto": "Estuche saga Gaueko: El romantasy del que todo el mundo habla (#Fantasy) comparte con Imperio de luz y silencio la autoría de Paula Gallego y su vinculación con el romantasy. La diferencia concreta es editorial: el primero reúne una saga en un estuche, mientras que Imperio de luz y silencio se presenta como un volumen de 576 páginas, disponible en tapa blanda y Kindle.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias",
+        "afines_catalogo",
+        "numero_paginas",
+        "formatos_disponibles"
       ],
       "enlaces": [
-        "isbn-9788419868992"
+        "isbn-9791388002120"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb7a45783a028255",
-  "origen": "meta-web"
+  "fuente_hash": "2e4a7f960eae9731",
+  "origen": "copilot-web"
 }

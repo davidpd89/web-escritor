@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un sepulcro para ellos de horror / A Tomb of Horror for Them es para quien sigue Poder y política y Ensayo y quiere una lectura de 280 páginas firmada por Saskia Niño De Rivera. No es para quien busca ficción ni para quien evita el análisis de actualidad política.",
+      "texto": "Saskia Niño De Rivera escribe Un sepulcro para ellos de horror / A Tomb of Horror for Them entre ensayo, poder y política. Son 280 páginas para público adulto interesado en actualidad y poder. La imagen del sepulcro y el horror del título marca un registro sombrío.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 280 páginas manejables para subrayar y llevar. Al no haber otros formatos, la elección se centra en ese único soporte de Penguin Random House Grupo Editorial.",
+      "texto": "Penguin Random House Grupo Editorial lo publica en tapa blanda, Kindle y audiolibro. El ISBN 9786073881340 identifica la referencia impresa en castellano. Su fecha editorial es el 23 de marzo de 2027.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "isbn13",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La cara oculta de Sheinbaum / The Hidden Face of the President, de Elena Chávez, pone nombre propio al poder político. Narcopedia, de Alejandro Almazán, condensa su tema en una palabra inventada a partir de enciclopedia.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073880244",
+        "isbn-9786073880305"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d094364f5cc02c2",
+  "fuente_hash": "6fa12103939383aa",
   "origen": "meta-web"
 }

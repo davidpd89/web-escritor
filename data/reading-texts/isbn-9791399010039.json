@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791399010039",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de arte y diseño que busquen una publicación concisa de 130 páginas firmada por Marta Peris, José Toral y Rafael Gómez- Moriana. No encaja con quien espere narrativa de ficción ni con quienes prefieran volúmenes extensos.",
+      "texto": "85 viviendas sociales, nombradas en inglés como Social Housing Units, centran 85 VPO / 85 Social Housing Units. Marta Peris, José Toral y Rafael Gómez- Moriana firman un volumen de 130 páginas sobre ese programa concreto. El título bilingüe ya anuncia que el asunto es vivienda, no un panorama general de arquitectura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa dura de Fabulatorio, con 130 páginas. El formato protege mejor el lomo en consultas repetidas o como regalo de mesa, sin contar con tapa blanda, Kindle ni audiolibro.",
+      "texto": "Fabulatorio ofrece 85 VPO / 85 Social Housing Units en tapa dura, con 130 páginas en castellano. Marta Peris, José Toral y Rafael Gómez- Moriana firman la edición fechada el 2026-11-02. Es el único formato recogido para este volumen bilingüe.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asturias [es] brutal pone un territorio, Asturias, en el centro de su título. 85 VPO / 85 Social Housing Units se define en cambio por un programa de 85 viviendas sociales y por su título bilingüe. La comparación separa un libro nombrado por un lugar de otro nombrado por una cantidad de viviendas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399170283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d671fc876ecfde35",
-  "origen": "gemini-web"
+  "fuente_hash": "01b5013375b05507",
+  "origen": "meta-web"
 }

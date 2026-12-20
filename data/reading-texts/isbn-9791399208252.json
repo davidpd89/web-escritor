@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un texto de autoayuda y economía centrado en liderazgo, firmado por Viviana Guerrero López. No encaja con quien espera novela o relato histórico, porque Todas somos primeras damas se presenta como ensayo dentro de Desarrollo personal y Economía y empresa.",
+      "texto": "Reflexión sobre autonomía, liderazgo y desarrollo personal articula Todas somos primeras damas, obra de Viviana Guerrero López. Su planteamiento conecta el crecimiento individual con dinámicas económicas y de criterio propio.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 396 páginas de la edición de Trama Sensible se manejan como libro de trabajo y consulta. En Kindle, el mismo contenido de Todas somos primeras damas se lleva en el móvil para subrayar y retomar.",
+      "texto": "Trescientas noventa y seis páginas ofrece Trama Sensible en tapa blanda, alternativa impresa que se acompaña de edición Kindle. Ambas opciones corresponden al lanzamiento en castellano del 2026-09-21 identificado con ISBN 9791399208252.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Florecer: El arte de crear conexión y propósito en comunidad (Desarrollo personal), de Daniel Coyle, Viviana Guerrero López sitúa el énfasis en la posición personal y el cruce con la esfera económica. En comparación con Shopping detox: Libera tu mente de la manipulación del consumismo, de Gema Gómez de Pablo, se aleja del foco exclusivo en el gasto para abordar el marco de liderazgo propio.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387513344",
+        "isbn-9788423440221"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b92bf82c217b144f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

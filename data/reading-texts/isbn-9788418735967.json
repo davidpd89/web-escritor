@@ -4,25 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sale a Pirineos y quiere reconocer flores de alta montaña con una guía muy corta. No encaja con quien busca una flora extensa o un libro de lectura seguida, porque 105 Flores de alta montaña de los Pirineos: que hay que conocer (Miniguía de campo) condensa la identificación en 16 páginas.",
+      "texto": "105 Flores de alta montaña de los Pirineos anuncia desde el título cuántas flores reúne y dónde se sitúan. Toni Llobet y Pere Aymerich lo presentan como Miniguía de campo, en solo 16 páginas. Quien quiera reconocer flores pirenaicas de alta montaña tiene el alcance acotado a esas 105.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, 105 Flores de alta montaña de los Pirineos: que hay que conocer (Miniguía de campo) tiene 16 páginas y cabe en bolsillo de mochila para consulta directa en ruta. La edición en castellano de Lectio Ediciones funciona como miniguía de campo de identificación rápida, no como flora extensa para mesa.",
+      "texto": "Lectio Ediciones edita 105 Flores de alta montaña de los Pirineos como Miniguía de campo en tapa blanda. Toni Llobet y Pere Aymerich condensan la selección en 16 páginas. La fecha registrada es 2026-08-26.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Flores del litoral mediterráneo: Una guía + Un cuaderno de campo: 4 (Los Mosaicos de la Naturaleza) trata flores del litoral mediterráneo e incluye cuaderno de campo. 105 Flores de alta montaña de los Pirineos trata flores de alta montaña pirenaica en formato de Miniguía de campo.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
-        "idioma",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418735820"
       ]
     }
   ],

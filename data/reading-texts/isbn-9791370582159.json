@@ -4,40 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en los cómics de fantasía de Panini Marvel y en el trabajo de Stan Lee y John Buscema. Su pertenencia a una colección numerada responde a intereses distintos de los de quien busca una novela fantástica en prosa y autoconclusiva.",
+      "texto": "El título Biblioteca marvel 146. El poderoso thor 16 identifica este libro como el n.º 16 de la colección dedicada a Thor. Su contenido interesa a quienes siguen las aventuras clásicas del Dios del Trueno y quieren conocer el trabajo de Neal Adams en una historia que sitúa al personaje en el Infierno.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Thor aparece atrapado en el Infierno en una aventura que también presenta a Dr. Blake. Biblioteca marvel 146. El poderoso thor 16 reúne The Mighty Thor 180-185 y destaca la interpretación gráfica del Dios del Trueno realizada por Neal Adams, dentro de una narración de fantasía superheroica.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El formato bunko en tapa blanda contiene 160 páginas y permite transportar el cómic en un volumen de extensión moderada. La encuadernación flexible resulta práctica para reunir distintas entregas de la colección y alternar la lectura en casa con los desplazamientos.",
+      "texto": "Panini Marvel edita Biblioteca marvel 146. El poderoso thor 16 en tapa blanda de tipo Bunko, con 160 páginas en castellano. El volumen reúne trabajos de Stan Lee, John Romita Sr., Neal Adams y John Buscema, y tiene como fecha editorial el 17 de diciembre de 2026.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "idioma",
+        "autores",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la participación de John Buscema con Biblioteca conan. conan el barbaro 24, que reúne varias entregas de las aventuras del personaje. Ambos títulos presentan protagonistas diferentes dentro de la fantasía gráfica y cuentan con equipos creativos distintos.",
+      "texto": "Biblioteca marvel 144. Los 4 fantasticos 20 comparte con Biblioteca marvel 146. El poderoso thor 16 la recuperación de historietas de Marvel y la participación de Stan Lee y John Romita Sr. El volumen dedicado a Thor recopila The Mighty Thor 180-185 y presenta al Dios del Trueno atrapado en el Infierno; el otro reúne Fantastic Four 101-104 y The Lost Adventure, asociados al final de la etapa de Jack Kirby.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370580544"
+        "isbn-9791370582135"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a563db6e0dc9a6e1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "433847332efdc009",
+  "origen": "copilot-web"
 }

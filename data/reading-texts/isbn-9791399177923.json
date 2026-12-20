@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La importancia de tu nombre: 64, de Ana Santamaría Núñez, encaja con lectores interesados en relatos y narrativa literaria. Sus 144 páginas ofrecen una extensión relativamente breve dentro de la ficción. Quien busque específicamente fantasía, ciencia ficción o una novela de aventuras encontrará una orientación temática distinta.",
+      "texto": "Ana Santamaría Núñez reúne en La importancia de tu nombre: 64 una lectura breve de 144 páginas para público adulto. El nombre propio como asunto central queda señalado desde el título publicado por Editorial Comba.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 144 páginas, La importancia de tu nombre: 64 ofrece una lectura en papel de extensión moderada. Su formato de tapa blanda facilita llevarlo en el bolso o la mochila y consultar sus páginas sin depender de un dispositivo electrónico. Editorial Comba publica esta edición en castellano.",
+      "texto": "Ana Santamaría Núñez consta en Editorial Comba con La importancia de tu nombre: 64, ISBN 9791399177923. Son 144 páginas en castellano, fechadas el 2026-05-12 y encuadernadas en tapa blanda. La búsqueda de Kindle o audiolibro no encuentra ninguna de esas dos opciones.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "editorial",
+        "isbn13",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historias que rumora el viento, de María Elena Delgado Portalanza, anuncia varias historias en plural, frente al nombre singular de La importancia de tu nombre: 64. Cuerpos de estaciones (Colección Voluta), de Jeannie Gabriela Baños Salazar, cambia ese foco por los cuerpos y las estaciones.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789929724792",
+        "isbn-9781304090690"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8399512adffb95a8",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

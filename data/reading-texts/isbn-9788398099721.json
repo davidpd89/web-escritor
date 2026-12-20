@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Breve y directo, el texto de Salessu Toloko se mueve en Narrativa contemporánea a lo largo de 90 páginas. Encaja con quien busca una lectura corta de una sentada y no con quien espera una novela extensa.",
+      "texto": "VOZES QUE INSPIRAM enmarca ¿MAL GUSTO? ¿O GAY?: ¿Gay? ¿De verdad? (VOZES QUE INSPIRAM), de Salessu Toloko, cuya pregunta se repite en el título. Narrativa contemporánea, ciencia ficción y romance conviven en sus datos, una combinación que ayuda a decidir antes que la extensión. Son 90 páginas en castellano, fechadas el 21 de abril de 2026 por Editorial: Angola Universum By DŚM.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¿MAL GUSTO? ¿O GAY?: ¿Gay? ¿De verdad? (VOZES QUE INSPIRAM) suma 90 páginas en castellano con fecha 2026-04-21 bajo Editorial: Angola Universum By DŚM. El ejemplar en tapa blanda cabe sin apenas bulto en cualquier mochila y Kindle permite llevarlo siempre en el móvil para leer de una vez. Tampoco ofrece audiolibro.",
+      "texto": "Kindle y tapa blanda son las dos vías registradas para el ISBN 9788398099721. El impreso de Editorial: Angola Universum By DŚM, fechado el 21 de abril de 2026, tiene 90 páginas en castellano. Salessu Toloko no aparece en audiolibro entre los formatos.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
+        "isbn13",
         "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde Nadie Responde, de Fran Rosmarino, comparte el tono interrogativo de un título breve, sin la pregunta directa de Salessu Toloko. El método koru, de Montserrat Escoda, anuncia en cambio un método.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370674687",
+        "isbn-9788409953240"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "410c95a95b8cb1d5",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

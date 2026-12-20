@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue no ficción de viaje y memoria en castellano y quiere un volumen de 192 páginas de Montero Glez; El camino de los gitanos (NO FICCIÓN) se incluye en biografías y memorias, ensayo y viajes. No encaja con quien busca ficción novelada o prefiere manuales prácticos.",
+      "texto": "Montero Glez firma El camino de los gitanos (NO FICCIÓN), una obra de no ficción centrada en los gitanos según su título. Sus 192 páginas lo alejan de una novela y lo colocan en el terreno ensayístico de Editorial Espasa.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El camino de los gitanos (NO FICCIÓN) ofrece sus 192 páginas de Editorial Espasa para llevar de ruta y subrayar. En Kindle, esas mismas 192 páginas ocupan poco y se consultan en el móvil durante el trayecto.",
+      "texto": "Editorial Espasa lo edita en tapa blanda, con 192 páginas, y también en Kindle. Esas son las dos opciones disponibles para El camino de los gitanos (NO FICCIÓN).",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida entremedias: Un diario balcánico, de Marc Casals, se presenta como diario y sitúa su marco en lo balcánico. El camino de los gitanos (NO FICCIÓN), de Montero Glez, anuncia en cambio un camino vinculado a los gitanos, sin llamarse diario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399128451"
       ]
     }
   ],

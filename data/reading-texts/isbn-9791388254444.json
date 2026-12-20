@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No somos el problema: El autismo sin filtro de Vanesa Almeida Querejazu encaja con quien busca un relato en primera persona sobre autismo contado sin filtro. No encaja con quien espera una guía clínica o una novela, porque el foco es testimonial y directo.",
+      "texto": "El autismo es el asunto central de No somos el problema: El autismo sin filtro, de Vanesa Almeida Querejazu. El título plantea una perspectiva crítica sobre la atribución del problema a las personas y anuncia un tratamiento directo del autismo, dentro de una obra vinculada a la psicología.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La Tapa blanda, con 306 páginas, sirve para lectura pausada y préstamo; el Kindle permite llevar el texto completo en el móvil y ajustar el tamaño de letra.",
+      "texto": "No somos el problema: El autismo sin filtro puede elegirse en tapa blanda o Kindle. La edición impresa de Caligrama tiene 306 páginas y lleva el ISBN 9791388254444; Kindle ofrece la alternativa de lectura digital de la obra de Vanesa Almeida Querejazu.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los chicos de Hidden Valley Road: En la mente de una familia americana comparte con No somos el problema: El autismo sin filtro el interés por cuestiones psicológicas relacionadas con la experiencia humana. Robert Kolker sitúa su obra en el ámbito de una familia americana, mientras que Vanesa Almeida Querejazu centra la suya en el autismo y plantea desde el título una perspectiva crítica sobre cómo se identifica el problema.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419261151"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4361342e50dd8766",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

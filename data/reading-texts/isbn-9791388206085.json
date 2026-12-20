@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La princesa Eolín y el castillo de las mil estancias encaja con lectores infantiles aficionados a las aventuras fantásticas y a los escenarios de castillos. Sus 138 páginas ofrecen una lectura más extensa que un cuento breve y se alejan de las preferencias de quienes buscan historias estrictamente realistas.",
+      "texto": "La princesa Eolín y el castillo de las mil estancias, de Raúl Arias López, combina princesa, castillo y aventura fantástica para público infantil y juvenil. Sus 138 páginas dan una extensión breve para esa historia.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 138 páginas de la edición en tapa blanda permiten repartir la lectura entre varias sesiones. La cubierta flexible facilita transportar el ejemplar en la mochila y alternar la lectura en casa con otros momentos del día.",
+      "texto": "Avant Editorial identifica con el ISBN 9791388206085 una edición en tapa blanda de 138 páginas. Salió el 2026-05-04 en castellano. Esa referencia no suma Kindle, tapa dura ni audiolibro a sus formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "isbn13",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Academia Unicornio. El Lago Destellos: Narrativa 2, de Academia Unicornio, sitúa su fantasía infantil en una academia y un lago. La princesa Eolín y el castillo de las mil estancias la sitúa en un castillo y en torno a la princesa Eolín.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408314684"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "445b849f5242c943",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

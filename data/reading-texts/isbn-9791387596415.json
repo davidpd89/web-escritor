@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Caro Claire Burke escribe narrativa contemporánea adulta en 488 páginas, para quien acepta una novela extensa. No es la opción de quien busque fantasía juvenil, cómic o una historia breve.",
+      "texto": "Yesteryear, de Caro Claire Burke, se orienta a lectores adultos de misterio y thriller. Su título en inglés remite al pasado, aunque no identifica por sí mismo el conflicto ni el periodo en que se desarrolla la historia. Adn Editorial Grupo Anaya publica la novela en castellano.",
       "evidencias": [
+        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "categorias",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Yesteryear, de Caro Claire Burke, suma 488 páginas y se ofrece en tapa blanda y Kindle, así que el peso decide buena parte de la compra. En papel, la edición de Adn Editorial Grupo Anaya sirve para leer en casa, prestarla o dejarla visible; en Kindle, la novela contemporánea se lleva entera en el móvil para trayectos largos. Quien lea a ratos fuera de casa gana con el digital, y quien subraye o regale libros gana con el ejemplar físico.",
+      "texto": "Yesteryear puede adquirirse en tapa blanda o Kindle. La edición impresa de Adn Editorial Grupo Anaya tiene 488 páginas y está publicada en castellano. Kindle ofrece la alternativa digital de la novela de Caro Claire Burke, mientras que la extensión indicada corresponde al libro en papel.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "editorial",
-        "sinopsis_editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La prueba del ácido / The Acid Test, de Élmer Mendoza, comparte con Yesteryear su vinculación con la narrativa de intriga. La diferencia está en el elemento anunciado: Élmer Mendoza utiliza una prueba como referencia central, mientras que Caro Claire Burke recurre a una palabra inglesa relacionada con el pasado. La comparación permite distinguir una formulación centrada en una prueba de otra que remite al tiempo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073861663"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a28ee8a9c4530d90",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

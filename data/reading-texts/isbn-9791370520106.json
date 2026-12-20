@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance y humor en cómic y novela gráfica que siguen series numeradas; con 208 páginas y marca Núm. 02: 2 continúa la trama. No encaja si se busca novela sin imágenes o historia autoconclusiva, porque es entrega intermedia de Shinta Harekawa.",
+      "texto": "Shinta Harekawa continúa con Akira fracasa en el amor Núm. 02: 2, cómic juvenil de romance y humor. El título lo identifica como el n.º 02, así que conviene situarlo tras el primer volumen.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 208 páginas de Devir se sostienen bien para lectura visual y se guardan fácil en colección. Al ser el único formato disponible, mantiene el orden de viñetas de la edición en castellano de 2026-10-21.",
+      "texto": "Shinta Harekawa publica este segundo volumen de Akira en tapa blanda de Devir y en castellano, con fecha 2026-10-21. Son 208 páginas en papel, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "autores",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
+        "idioma",
         "fecha_publicacion",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Akira Momose fracasa en el amor ¡otra vez! núm. 01: 1 es el volumen anterior del mismo personaje y autor, Shinta Harekawa. Mechanical Marie núm. 01: 1 cambia de protagonista y de serie, aunque también arranca con un núm. 01.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387885663",
+        "isbn-9791387885441"
       ]
     }
   ],

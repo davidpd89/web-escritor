@@ -1,30 +1,52 @@
 {
   "id": "isbn-9791370204679",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en religión y espiritualidad desde una aproximación etnográfica a los universos mayombe y vriyumba. No encaja con quien busque devocionario cristiano o novela, porque Almuzara lo presenta como estudio de 224 páginas.",
+      "texto": "Las relaciones rituales entre vivos y muertos constituyen el centro de Palo monte: Vida, muerte y renacimiento en los universos mayombe y vriyumba (Sapientia Aurea), de Luis Carlos Castro Ramírez. El libro permite conocer esta religión de raíces africanas mediante una investigación antropológica desarrollada principalmente en Colombia y apoyada en la experiencia del autor como iniciado.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El rayamiento, la nganga y las relaciones con las entidades espirituales articulan el estudio del palo monte. Luis Carlos Castro Ramírez organiza la etnografía en actos y escenas, incorpora testimonios de practicantes y examina tanto las obligaciones rituales como la influencia de la violencia y la desinformación en la percepción pública de esta religión.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 224 páginas. Ese formato de Palo monte: Vida, muerte y renacimiento en los universos mayombe y vriyumba (Sapientia Aurea) de Luis Carlos Castro Ramírez permite manejarlo como libro de consulta y lectura seguida.",
+      "texto": "Almuzara edita Palo monte en tapa blanda, con 224 páginas en castellano. El volumen pertenece a Sapientia Aurea y presenta una investigación sobre los universos mayombe y vriyumba, estructurada en actos y escenas.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "EL RAYADO, Los Secretos De Las Iniciaciones Del Congo, PALO MAYOMBE - PALO MONTE - KIMBISA comparte con Palo monte el interés por las prácticas iniciáticas de estas tradiciones religiosas. Carlos Antonio de Bourbon-Galdiano-Montenegro centra su título en los secretos de las iniciaciones, mientras que Luis Carlos Castro Ramírez estudia también la vida comunitaria, los vínculos con los muertos y la experiencia de los practicantes mediante trabajo etnográfico.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9781105772719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "50d58b78701c32ec",
-  "origen": "meta-web"
+  "fuente_hash": "d90d32f4293f2e13",
+  "origen": "copilot-web"
 }

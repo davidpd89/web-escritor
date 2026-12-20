@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea en castellano que buscan un volumen breve de 135 páginas. No encaja con quien espera otro idioma o un libro extenso, porque la edición es de La Fuga Ediciones, S.l. en tapa blanda.",
+      "texto": "Nathanael West firma Señorita Lonelyhearts: 28 (En Serio), un volumen breve de narrativa contemporánea. Quien busca una lectura de 135 páginas de Nathanael West en castellano encuentra aquí esa extensión contenida.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "formato_edicion"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Existe en Tapa blanda y suma 135 páginas, un tamaño que entra en el bolso y se acaba en pocas sentadas. El título de La Fuga Ediciones, S.l. llega en castellano y se lee sin depender de batería ni de aplicación.",
+      "texto": "La Fuga Ediciones, S.l. publica Señorita Lonelyhearts: 28 (En Serio), de Nathanael West, únicamente en tapa blanda, sin Kindle ni audiolibro entre los formatos disponibles. Son 135 páginas en castellano, con ISBN 9791399156355 y fecha editorial del 18 de noviembre de 2026. El 28 y la mención En Serio forman parte del título de esta edición concreta, de modo que quien la busque debe fijarse en esa numeración para no confundirla con otra presentación de Nathanael West.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De camino a Maynooth, de William Carleton, se sitúa junto a Señorita Lonelyhearts: 28 (En Serio) como lectura narrativa breve en el catálogo. La diferencia está en la autoría y en el marco: Nathanael West y la serie En Serio frente a William Carleton y Maynooth en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399184518"
       ]
     }
   ],

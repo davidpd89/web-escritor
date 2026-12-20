@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica de Miguel Angel Felipe que aceptan un título breve y enigmático como 6:01. Sus 222 páginas dan una novela de extensión media, para varias sesiones sin llegar a un tomo muy largo. No encaja con quien busca un relato muy breve ni con quien prefiere poesía o ensayo.",
+      "texto": "Miguel Angel Felipe titula 6:01 una novela histórica publicada por Lulu.com. La clasificación también la vincula a la narrativa contemporánea en castellano. Sus 222 páginas la dejan en una extensión media para ficción histórica.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "editorial",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, manejable para leer en casa o en transporte y para marcar páginas. Con 222 páginas no resulta especialmente voluminoso y cabe en una bolsa mediana. Para regalo es un ejemplar sencillo; si se va a leer en trayectos diarios, su peso es menor que el de una tapa dura.",
+      "texto": "6:01, de Miguel Angel Felipe, aparece en tapa blanda de Lulu.com con 222 páginas en castellano. Lulu.com lo publicó el 2021-07-06 como novela histórica y narrativa contemporánea. Quien lo quiera leer tiene esa edición impresa de extensión media.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conspiración en Londres, de Felipe Pigna, nombra una ciudad y una conspiración frente al título horario 6:01. El lector de Julio Verne, de Almudena Grandes, pone a un lector en el centro del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408329688",
+        "isbn-9788483833889"
       ]
     }
   ],

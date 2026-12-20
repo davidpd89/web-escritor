@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela romántica juvenil que buscan una lectura de cierta extensión, con 470 páginas. Por género y público, se aleja de quienes prefieren relatos breves o novelas centradas principalmente en conflictos ajenos al romance.",
+      "texto": "Irene DLF reúne cartas, sabor a vainilla y Dulce Invierno en Cartas con sabor Vainilla (Dulce Invierno). Romance y novela juvenil son las clasificaciones editoriales. Sus 470 páginas lo convierten en una novela juvenil extensa.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 470 páginas en castellano. Su extensión permite plantear la lectura en varias sesiones, mientras que la encuadernación flexible facilita manejar el ejemplar durante periodos prolongados de lectura.",
+      "texto": "470 páginas en tapa blanda componen Cartas con sabor Vainilla (Dulce Invierno), de Irene DLF. La edición en castellano lleva fecha del 10 de diciembre de 2026. Romance y novela juvenil definen su clasificación editorial.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El invierno entre nosotros / A Winter Between Us comparte el invierno como marco anunciado en el título. Cartas con sabor Vainilla (Dulce Invierno) añade las cartas y la vainilla como elementos distintivos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073862172"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f32ca8d07c8804dc",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

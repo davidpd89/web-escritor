@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fermín Aparicio firma El cayado de los afectos, narrativa contemporánea de 230 páginas. Quien lea ficción actual adulta tiene esa referencia; quien busque género cerrado como misterio o fantasía no lo encontrará señalado.",
+      "texto": "Fermín Aparicio nombra un cayado y los afectos en El cayado de los afectos, publicado por Diwan Ibérica en castellano. Las 230 páginas fijan una novela de extensión media. La imagen del cayado, objeto de apoyo, queda unida en el título al terreno afectivo.",
       "evidencias": [
         "autores",
         "titulo",
-        "categorias",
+        "editorial",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El cayado de los afectos, de Fermín Aparicio, se vende en Tapa blanda de Diwan Ibérica y suma 230 páginas de narrativa contemporánea. Esa extensión cabe en una mochila y se presta sin el cuidado de un tomo rígido; quien prefiera leer de noche en el móvil no tiene alternativa digital para esta novela.",
+      "texto": "Diwan Ibérica fechó el 2026-01-22 El cayado de los afectos, ISBN 9788412977349, en castellano. En papel son 230 páginas en tapa blanda. Ni Kindle ni audiolibro aparecen para Fermín Aparicio en esta tirada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "isbn13",
+        "idioma",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Barrio Venecia: Casi una historia obrera (Episodios Nacionales), de Alberto Santamaría, anuncia un barrio y una historia obrera. El cayado de los afectos, de Fermín Aparicio, nombra en cambio un cayado y los afectos como imágenes del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788483812839"
       ]
     }
   ],

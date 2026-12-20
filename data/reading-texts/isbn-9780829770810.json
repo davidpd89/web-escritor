@@ -1,29 +1,44 @@
 {
   "id": "isbn-9780829770810",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en religión y espiritualidad y en el perdón como tema, según anuncia el título. Quien busque ficción o un ensayo ajeno a la fe no encontrará aquí su lectura.",
+      "texto": "La gracia puesta a prueba centra el texto de Philip Yancey sobre el perdón. El escndalo del perdn Softcover Scandal of Forgiveness: La gracia puesta a prueba se sitúa en religión y espiritualidad.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 162 páginas en papel, de modo que no hay opción en Kindle ni en audiolibro en esta edición. Su extensión breve lo hace cómodo para subrayar ideas sobre el perdón, llevarlo a un grupo de lectura o regalarlo sin un volumen pesado. Quien lea solo en pantalla tendrá que buscar otra edición de Philip Yancey.",
+      "texto": "162 páginas presenta Zondervan en tapa blanda, con fecha 2024-05-13 e ISBN 9780829770810. El escndalo del perdn Softcover Scandal of Forgiveness: La gracia puesta a prueba queda en castellano en un solo formato impreso. Kindle y audiolibro no aparecen.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
         "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abba: El amor de Dios Padre sana tus heridas y restaura tu identidad, de Edwin Castro, habla de heridas e identidad. Philip Yancey pone el acento en el perdón y la gracia puesta a prueba.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780829774108"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "513246868f63c58e",
+  "fuente_hash": "61c26da931a460cc",
   "origen": "meta-web"
 }

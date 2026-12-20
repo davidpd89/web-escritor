@@ -1,29 +1,43 @@
 {
   "id": "isbn-9781837293261",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "ESP Vivir en una Casa Japonesa (DESIGN) encaja con lectores interesados en el diseño de viviendas y los espacios domésticos japoneses. Su temática se aproxima a la arquitectura residencial y al diseño, más que a las lecturas de ficción o a los manuales de actividades artesanales.",
+      "texto": "Kanae Hasegawa firma una obra centrada en la vivienda japonesa con enfoque de diseño y tiempo libre. Resulta adecuada para quienes buscan referencias espaciales de arquitectura doméstica más allá de la lectura recreativa.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "ESP Vivir en una Casa Japonesa (DESIGN) se publica en tapa dura, con 256 páginas en castellano. La encuadernación rígida facilita conservarlo como libro de consulta sobre diseño y colocarlo en una biblioteca personal, además de ofrecer una presentación física apropiada para regalar.",
+      "texto": "Phaidon Press Limited publica ESP Vivir en una Casa Japonesa (DESIGN) en tapa dura con 256 páginas en castellano. Es la única edición recogida para este título, con fecha de publicación 2026-11-30.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Zurcir el cielo: Técnicas de costura, filosofía y tradición japonesa en el arte textil, de Aitor Saraiba comparte el anclaje en la tradición japonesa y el oficio. En el catálogo también figura 100 oficios para el recuerdo (volumen 2): Un viaje por la España rural en busca de las labores del pasado (Vintage y nostalgia), de Eugenio Monesma, centrado en oficios rurales frente al foco arquitectónico de Kanae Hasegawa.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425236365",
+        "isbn-9791388220289"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4191568c826180cc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bb1101698d5f3233",
+  "origen": "gemini-web"
 }

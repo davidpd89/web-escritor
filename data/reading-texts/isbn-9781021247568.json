@@ -1,27 +1,50 @@
 {
   "id": "isbn-9781021247568",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en una exhortación a la virtud y a la guarda de los mandamientos divinos. No encaja con quien busca un texto breve o una lectura sin orientación moral religiosa.",
+      "texto": "Luis (De Granada) se dirige a quien lee exhortaciones a la virtud y a la guarda de los mandamientos divinos. Guía De Pecadores anuncia una exhortación larga y copiosa, no un tratado breve.",
+      "evidencias": [
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Virtud y guarda de los mandamientos divinos son las cuestiones que Luis (De Granada) exhorta a seguir en Guía De Pecadores. La exhortación se anuncia como larga y copiosa, dirigida a los pecadores del título. El enfoque es moral y exhortativo, centrado en esos mandamientos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Tapa blanda suma 546 páginas de exhortación a la virtud y a la guarda de los mandamientos divinos. Ese grosor lo convierte en lectura por partes, con marcas para retomar un consejo sin empezar de nuevo. Conviene leerlo apoyado en casa; para llevarlo a diario resultará voluminoso.",
+      "texto": "546 páginas en tapa blanda reúne Guía De Pecadores en Legare Street Press, edición de 2023 en castellano. Es el único formato disponible para la exhortación de Luis (De Granada). No hay Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Llave De Oro, Ó Série De Reflexiones Que Para Abrir El Corazón De Los Pobres Pecadores Ofrece Á Los Confesores Nuevos... comparte la atención a los pecadores. Guía De Pecadores se centra en la exhortación a la virtud y a los mandamientos divinos.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021214706"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f4dc438a436092ce",
+  "fuente_hash": "22a417ebe499f3a0",
   "origen": "meta-web"
 }

@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en castellano de Martín Lombardo. La grieta en el muro: 1 (Narrativa) tiene 174 páginas y el título lo identifica como el n.º 1; no encaja con quien no quiere iniciar una serie.",
+      "texto": "Martín Lombardo sitúa La grieta en el muro: 1 (Narrativa) en el terreno de la ficción contemporánea editada por Sr. Scott Libros. Conviene a quienes siguen tramas narrativas breves con numeración de entrega.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 174 páginas manejables para leer y transportar. La edición de Sr. Scott Libros en tapa blanda facilita el subrayado y el préstamo sin necesidad de dispositivo.",
+      "texto": "Sr. Scott Libros edita La grieta en el muro: 1 (Narrativa) en tapa blanda con 174 páginas, en castellano y bajo el ISBN 9791399137293. No consta alternativa en Kindle ni audiolibro entre los formatos disponibles, por lo que la compra se limita a esa encuadernación. La ficha registra como fecha de publicación editorial 2026-11-30 para este primer volumen firmado por Martín Lombardo.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apoptosis, de Ray Martín Llanes, comparte el pulso de prosa breve contemporánea, si bien no arrastra la numeración explícita de primera parte de La grieta en el muro: 1 (Narrativa). El cuarto de atrás: 42 (Colección Escolar de / Literatura), de Carmen Martín Gaite, difiere por su encuadre de colección escolar y su recorrido literario consolidado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388148996",
+        "isbn-9788418245886"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4323de0b85bc5fd8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

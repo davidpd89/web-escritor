@@ -4,26 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Abre tus alas!, de Carlos Serrano Ramos, encaja con lectores adultos de ensayo interesados en economía, empresa, poder y política, dispuestos a sostener una lectura de 447 páginas. No encaja con quien busca ficción, una guía práctica breve o una primera aproximación corta a esos temas. La extensión pide interés previo por el debate económico y político, no una lectura ocasional de fin de semana.",
+      "texto": "Cuatrocientas cuarenta y siete páginas en castellano integran ¡Abre tus alas!, un ensayo de Carlos Serrano Ramos centrado en economía, poder y política. La obra se ajusta a lectores adultos interesados en la reflexión extensa sobre actualidad económica y política.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "idioma",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, así que las 447 páginas de ensayo se leen en papel y no en móvil ni en lector. Es un volumen para dejar en un sitio fijo, marcar pasajes y volver a los argumentos de economía y política con el ejemplar a mano. Para llevarlo a diario en un bolso pequeño, su extensión lo hace menos práctico que una edición digital.",
+      "texto": "Carlos Serrano Ramos publica ¡Abre tus alas! bajo el sello homónimo en una única edición impresa de tapa blanda (ISBN 9788409920020) con 447 páginas en castellano. El catálogo no recoge edición Kindle ni audiolibro para este título fechado el 2026-10-27, por lo que la decisión se limita a ese volumen físico. Quien busque un ensayo largo de economía, poder y política en formato digital o escuchado no dispone de alternativa en esta ficha.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escapar del capitalismo: Una intervención (Ensayo), de Clara E. Mattei, comparte el enfoque ensayístico sobre economía y poder, aunque desde una intervención crítica concreta frente al planteamiento de ¡Abre tus alas!. En una línea geopolítica, A toda máquina: China y la gran carrera por el futuro, de Dan Wang, traslada el análisis económico y político al caso de China.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410424470",
+        "isbn-9791399229981"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2c63c17f608600f1",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

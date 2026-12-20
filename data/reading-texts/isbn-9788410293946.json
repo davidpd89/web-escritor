@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788410293946",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en arte que quieren mirarlo con sus propios ojos, como plantea el subtítulo de Eugenia Tenenbaum. Quien busque una novela o un manual técnico de diseño encontrará un enfoque de divulgación distinto.",
+      "texto": "Cómo disfrutar del arte con tus propios ojos resume la propuesta de Eugenia Tenenbaum en La mirada inquieta. Son 384 páginas de divulgación sobre arte e historia para mirar obras sin depender de un relato biográfico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda suma 384 páginas en formato de libro de bolsillo, práctico para llevarlo a una exposición y consultarlo por partes. Para anotar al margen, el papel facilita marcas rápidas.",
+      "texto": "Booket presenta La mirada inquieta como libro de bolsillo en tapa blanda. La edición suma 384 páginas y no incluye Kindle ni audiolibro entre sus formatos.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mito del genio: Historia de una ficción (Artes), de Eugenia Tenenbaum, cuestiona la idea de genialidad que La mirada inquieta aborda desde la observación. Antoni Gaudí (Contemporánea | Ensayo), de Gijs van Hensbergen, se centra en cambio en una figura concreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788430628803",
+        "isbn-9788466388306"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6424f6307def7806",
+  "fuente_hash": "ba023cdc7bbaedfe",
   "origen": "meta-web"
 }

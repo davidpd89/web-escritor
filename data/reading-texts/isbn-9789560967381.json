@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una historia encuadrada en romance publicada por Latidos Editorial. Quien no disfrute de tramas centradas en vínculos afectivos o busque ensayo o divulgación no encontrará aquí su lectura.",
+      "texto": "catalina Pérez Escobar escribe Branding para un corazón, romance de 394 páginas donde branding y corazón se cruzan ya en el título. Quien busque una novela romántica larga tiene aquí esa extensión concreta.",
       "evidencias": [
-        "categorias",
-        "editorial",
-        "titulo"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se encuentra en tapa blanda y en Kindle. Son 394 páginas publicadas por Latidos Editorial, un volumen manejable para llevar a mano. La edición impresa funciona para préstamo y estantería, mientras la digital permite tener el libro completo en el móvil.",
+      "texto": "394 páginas en tapa blanda o edición Kindle son las dos vías para Branding para un corazón, de catalina Pérez Escobar. Latidos Editorial mantiene el romance en castellano en ambos formatos, sin tapa dura ni audiolibro. La diferencia práctica es leer el tomo impreso completo o la versión Kindle de la misma novela.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas con sabor Vainilla (Dulce Invierno) anuncia cartas y vainilla, mientras Branding para un corazón pone el branding junto al corazón. Ambos son romance, pero uno se apoya en correspondencia y el otro en lenguaje de marca.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409955794"
       ]
     }
   ],

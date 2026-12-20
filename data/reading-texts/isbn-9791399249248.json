@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en castellano, en una novela de 210 páginas para leer en pocos días. No encaja con quien prefiera otros géneros o historias muy extensas.",
+      "texto": "Narrativa contemporánea firmada por Laura Domingo Agüero, donde el título lo identifica como el n.º 2 bajo el sello Literatura Femenina. Encaja con quien sigue el recorrido de esa numeración publicada por Ediciones Orígenes.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de El fin de las lágrimas: 2 (Literatura Femenina), de Laura Domingo Agüero, resulta cómoda para llevar sus 210 páginas en el bolso o la mochila. Al haber un único formato disponible, la elección es esa edición en tapa blanda.",
+      "texto": "Tapa blanda reúne las 210 páginas de esta edición en castellano de Ediciones Orígenes, SL, sin otras variantes. Su ficha figura como Tapa blanda · Ediciones Orígenes, SL.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El cuarto de atrás: 42 (Colección Escolar de / Literatura), de Carmen Martín Gaite, este título de Laura Domingo Agüero se inscribe en la numeración 2 de Literatura Femenina y no en una colección escolar. Con Tigre Juan y el curandero de su honra (Literatura), de Ramón Pérez de Ayala, comparte la adscripción narrativa en castellano, pero difiere en época editorial y extensión de 210 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788418245886",
+        "isbn-9788484598268"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2a729bcbd64b19e9",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

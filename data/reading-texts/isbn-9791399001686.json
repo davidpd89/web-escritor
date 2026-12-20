@@ -4,36 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de magia de Betsy Tong encaja con lectores juveniles que buscan aventuras vinculadas a la magia y los elementos fantásticos. Su planteamiento se distancia de las historias realistas y de las lecturas centradas exclusivamente en situaciones cotidianas.",
+      "texto": "Presenta una ficción de aventuras y fantasía juvenil en El libro de magia de Betsy Tong, obra de Anne Aband. Resulta adecuada para quien busca un relato breve de corte mágico en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición de 156 páginas fácil de transportar y adecuada como regalo físico. Kindle permite llevar la obra en el móvil o en un lector electrónico compatible y ajustar el tamaño del texto según las preferencias de lectura.",
+      "texto": "Ediciones Letra Grande publica esta edición de 156 páginas en tapa blanda y la acompaña con versión para Kindle. La mención de catálogo indica Letra Grande en castellano, fechada el 2026-09-01.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "edicion",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una bruja por Navidad: Una herencia mágica para Navidad-cozy witchery (Novelas Navideñas autoconclusivas) comparte con El libro de magia de Betsy Tong la autoría de Anne Aband y la temática mágica. La primera se distingue por su planteamiento navideño y autoconclusivo, mientras que El libro de magia de Betsy Tong pertenece a la narrativa juvenil de aventuras.",
+      "texto": "Frente a Una bruja por Navidad: Una herencia mágica para Navidad-cozy witchery (Novelas Navideñas autoconclusivas), de Anne Aband, conserva la firma de la autora pero abandona el eje navideño autoconclusivo. Con Acero y magia 1 - El aprendiz de Argéntea, de Carlos Rubio Palao, la diferencia está en pasar de El libro de magia de Betsy Tong a un arranque numerado de fantasía.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387990466"
+        "isbn-9791387990466",
+        "isbn-9791387517175"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc026ac5eb343c55",
-  "origen": "chatgpt-web"
+  "fuente_hash": "03f55b879d966e86",
+  "origen": "gemini-web"
 }

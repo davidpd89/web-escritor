@@ -1,29 +1,40 @@
 {
   "id": "isbn-9788400114404",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de antropología interesados en conservar las naturalezas desde perspectivas antropológicas, en 226 páginas. No encaja con quien busca divulgación general o una guía práctica de naturaleza.",
+      "texto": "Judit Gil-Farrero, Teresa Vicente Rabanaque y Beatriz Santamarina Campos firman perspectivas antropológicas sobre conservar las naturalezas. Consejo Superior de Investigaciones Científicas lo publica en Biblíoteca de Antropología.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa blanda, en la edición del Consejo Superior de Investigaciones Científicas, con 226 páginas de estudio y consulta sobre perspectivas antropológicas. Ese formato permite anotar, subrayar y transportarlo entre biblioteca, aula y despacho sin el peso de una cubierta rígida. Para uso académico frecuente conviene protegerlo en la mochila, porque la tapa blanda se marca con el roce de otros libros.",
+      "texto": "Conservar las naturalezas: perspectivas antropológicas: 70 (Biblíoteca de Antropología) tiene 226 páginas en tapa blanda. Consejo Superior de Investigaciones Científicas no registra otro formato para el número 70.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las médulas y su red hidráulica: 102 (Anejos de Archivo Español de Arqueología), de F. Javier Sánchez-Palencia y Almudena Orejas, comparte el formato de volumen numerado de colección académica. Conservar las naturalezas: perspectivas antropológicas: 70 (Biblíoteca de Antropología) trata naturalezas desde la antropología; Las médulas y su red hidráulica: 102 (Anejos de Archivo Español de Arqueología) trata una red hidráulica.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788400116064"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f741701a1630200",
+  "fuente_hash": "2cc5f4bf32fe0401",
   "origen": "meta-web"
 }

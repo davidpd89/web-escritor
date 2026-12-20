@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Reconocer Fácilmente los Hongos, Guía Ilustrada se dirige a lectores interesados en identificar hongos mediante una guía visual de consulta. Sus 80 páginas y su enfoque ilustrado encajan con quien busca información organizada por imágenes, más que con quien prefiere una explicación científica extensa o una narración de ficción.",
+      "texto": "Hongos y reconocimiento fácil son la promesa de Reconocer Fácilmente los Hongos, Guía Ilustrada. Isabelle Jacob, Amélie Sander y Marc Giraud firman una guía ilustrada para identificarlos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato de Reconocer Fácilmente los Hongos, Guía Ilustrada. Sus 80 páginas permiten manejarla como una guía de consulta relativamente breve y transportarla para revisar sus ilustraciones en papel. La edición de Ediciones Omega está publicada en castellano.",
+      "texto": "Ediciones Omega edita Reconocer Fácilmente los Hongos, Guía Ilustrada en tapa blanda con 80 páginas, con Omega en la edición. Isabelle Jacob, Amélie Sander y Marc Giraud firman esa guía ilustrada en castellano. Su fecha editorial es el 1 de diciembre de 2026 y no consta versión digital.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "edicion",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Flora leñosa ibérica: Guía de las especies fundamentales comparte el formato de guía de especies con Reconocer Fácilmente los Hongos, Guía Ilustrada. José Luis Lozano Terrazas se ocupa de la flora leñosa ibérica; Isabelle Jacob, Amélie Sander y Marc Giraud, de los hongos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788487494772"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6ac214743fcb4b1f",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de los recuerdos personales, los viajes y la mirada sobre lugares del Sur. Sus 208 páginas se leen en sesiones cortas, con tiempo para detenerse en cada escena. No encaja con quien busque una guía de viaje práctica o una novela con trama.",
+      "texto": "Recuerdos del Sur: 158 (Biblioteca de la Memoria, Serie Menor), de John J. Healey, se sitúa entre las memorias y la literatura vinculada a los viajes. El título lo identifica como el n.º 158 de Biblioteca de la Memoria, Serie Menor, una referencia para lectores interesados en esta colección de Editorial Renacimiento.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato cómodo para llevar sus 208 páginas de viaje o leer en casa. La encuadernación blanda facilita marcar pasajes y volver a ellos. No hay versión Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Editorial Renacimiento publica Recuerdos del Sur: 158 (Biblioteca de la Memoria, Serie Menor) en tapa blanda. El volumen de John J. Healey tiene 208 páginas en castellano y su fecha editorial es el 22 de junio de 2026.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ruta del alba: (Cuaderno asturiano): 160 (Biblioteca de la Memoria, Serie Menor), de Antonio Moreno, comparte colección con Recuerdos del Sur: 158 (Biblioteca de la Memoria, Serie Menor). John J. Healey utiliza el Sur como referencia territorial de sus recuerdos, mientras que Antonio Moreno identifica expresamente un cuaderno asturiano y una ruta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388381362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5acdb9740e2a23ce",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

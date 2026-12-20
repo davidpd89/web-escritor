@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en examinar las relaciones amorosas desde la perspectiva del desarrollo personal. Su orientación hacia la autoayuda lo distingue de las novelas románticas que se leen principalmente para seguir una historia sentimental.",
+      "texto": "Fabián Alberto titula su libro Diario de un amor forzado y lo identifica como 01 dentro de Autoayuda. Sus 570 páginas lo hacen mucho más extenso que un cuaderno breve de reflexiones sobre una relación.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 570 páginas, una extensión que favorece distribuir la lectura en numerosas sesiones. El formato físico permite marcar pasajes y volver a las reflexiones relacionadas con el amor durante distintos momentos de la lectura.",
+      "texto": "Letrame edita Diario de un amor forzado en tapa blanda de 570 páginas. No consta otro formato para esta edición en castellano de Fabián Alberto.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Almas cristalinas: 01 (Autoayuda), de María Colás, comparte la marca 01 y el ámbito de autoayuda. Diario de un amor forzado se diferencia por poner en el título un amor forzado y la forma de diario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370631178"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "17448e34c117571b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

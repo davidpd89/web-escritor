@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere acercarse a Kafka a través de una biografía en castellano de 320 páginas. Kafka (Contemporánea), de Rüdiger Safranski, se publica en tapa blanda y la editorial lo sitúa en biografías y memorias, clásicos e historia, así que no encaja si se busca ficción o un manual técnico sobre su obra.",
+      "texto": "Rüdiger Safranski dedica Kafka (Contemporánea) a la figura nombrada en el título, dentro de biografías y memorias. Son 320 páginas en Austral Editorial, una extensión de biografía desarrollada y no de semblanza breve. La colección Contemporánea sitúa además el volumen en ese catálogo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en la edición de Austral Editorial con 320 páginas publicada el 2026-09-09. El formato en tapa blanda facilita subrayar, llevarlo en mochila y consultarlo por capítulos, sin el volumen de una biografía en tapa dura. Dentro de la colección Contemporánea, esa extensión lo hace manejable para lectura continuada y para tenerlo a mano como referencia de clásicos.",
+      "texto": "Kafka (Contemporánea), de Rüdiger Safranski, está en tapa blanda de Austral Editorial. La edición suma 320 páginas en castellano y es la única recogida en formatos disponibles. Quien busque Kindle para esta biografía no lo encuentra en esta presentación.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "formato_edicion",
         "editorial",
         "numero_paginas",
-        "fecha_publicacion",
-        "categorias",
-        "titulo"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Romanticismo: Una odisea del espíritu alemán (Contemporánea) comparte autor, Rüdiger Safranski, y colección. Kafka (Contemporánea) se acota a una sola figura, mientras el otro título anuncia un movimiento y un espíritu alemán.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411075282"
       ]
     }
   ],

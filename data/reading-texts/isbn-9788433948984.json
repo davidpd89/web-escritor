@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jorie Graham reúne 200 páginas ubicadas en poesía y ensayo, para quien lee poesía en volúmenes extensos. Quien busque un poemario breve de pocas decenas de páginas encontrará aquí una extensión mayor.",
+      "texto": "Jorie Graham titula Al 2040 un volumen de La Bella Varsovia en castellano. La fecha futura del título es la señal temática visible antes de abrirlo. Sus 200 páginas lo alejan del poemario mínimo y lo acercan a un libro poético de recorrido amplio.",
       "evidencias": [
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "200 páginas de poesía y ensayo se recorren en Kindle buscando palabras concretas y llevando Al 2040 en el móvil para leer un poema suelto. Tapa blanda favorece marcar con papeles, leer en voz alta con el libro en las manos y ver la disposición de los versos en la página tal como la presenta La Bella Varsovia.",
+      "texto": "La Bella Varsovia fechó el 2026-01-21 Al 2040, ISBN 9788433948984, en castellano. En papel alcanza 200 páginas en tapa blanda. Kindle permite leer a Jorie Graham en pantalla, sin audiolibro registrado.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "isbn13",
+        "idioma",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Balada de los esqueletos, de Allen Ginsberg, comparte vecindad poética con Al 2040. Jorie Graham elige una fecha como título, mientras Allen Ginsberg nombra una balada y unos esqueletos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788433929464"
       ]
     }
   ],

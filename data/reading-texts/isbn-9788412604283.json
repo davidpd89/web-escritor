@@ -1,32 +1,55 @@
 {
   "id": "isbn-9788412604283",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las prácticas espirituales vinculadas a una experiencia en el corredor de la muerte son el eje de ALTA MAGIA: Las prácticas espirituales que me salvaron la vida en el corredor de la muerte: 3 (Fnord). Damien Echols sitúa el libro en el ámbito de la espiritualidad y la experiencia personal. Encaja con adultos interesados en estas prácticas, pero no con quien busque una novela de fantasía sobre magia.",
+      "texto": "Prácticas espirituales vividas en el corredor de la muerte articulan este libro de 236 páginas firmado por Damien Echols. Encaja con lectores interesados en experiencias personales de disciplina espiritual vinculadas a la serie Fnord.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Corredor de la muerte ancla el testimonio de ALTA MAGIA: Las prácticas espirituales que me salvaron la vida en el corredor de la muerte: 3 (Fnord). La ficha la sitúa en religión y espiritualidad y registra su publicación el 2023-09-21 en Orciny Press.",
+      "evidencias": [
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "ALTA MAGIA: Las prácticas espirituales que me salvaron la vida en el corredor de la muerte: 3 (Fnord) se presenta en tapa blanda, con 236 páginas en castellano. La edición de Orciny Press permite una lectura física y la consulta posterior de los contenidos espirituales. Su extensión ofrece una referencia concreta para valorar el tiempo que puede dedicarse al libro.",
+      "texto": "Tapa blanda de 236 páginas define la edición en castellano de ALTA MAGIA: Las prácticas espirituales que me salvaron la vida en el corredor de la muerte: 3 (Fnord), identificada con el ISBN 9788412604283. Orciny Press la publica con fecha 2023-09-21 y no figuran ediciones digitales ni en cubierta dura dentro del catálogo. Para seguir la tercera entrega de Fnord firmada por Damien Echols, este impreso es la única opción recogida.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "autores",
         "editorial",
-        "categorias"
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ÁNGELES Y ARCÁNGELES: Una guía para practicantes de magia: 4 (Fnord), de Damien Wayne Echols: ÁNGELES Y ARCÁNGELES: Una guía para practicantes de magia: 4 (Fnord), de Damien Wayne Echols. prolonga el ciclo Fnord y el trabajo sobre prácticas rituales. A diferencia de esa entrega centrada en ángeles y arcángeles, ALTA MAGIA: Las prácticas espirituales que me salvaron la vida en el corredor de la muerte: 3 (Fnord) parte del contexto carcelario del corredor de la muerte como eje del relato.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412837223"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4fe51ef2f78a61f8",
-  "origen": "copilot-web"
+  "fuente_hash": "ba1e37166281a0ad",
+  "origen": "gemini-web"
 }

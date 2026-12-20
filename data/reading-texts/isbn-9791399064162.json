@@ -4,24 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arena en septiembre está dirigido a lectores interesados en la expresión poética y en la lectura literaria por fragmentos. Su naturaleza poética lo diferencia de las obras destinadas a quienes buscan una trama novelesca con personajes y conflictos narrativos.",
+      "texto": "Antonio Luis Estrada Limorte publica Arena en septiembre, un libro de poesía de 117 páginas en Editorial Pando. Arena y septiembre componen la imagen que da título a una lectura poética contemporánea.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 117 páginas y permite señalar poemas o regresar a determinados pasajes mediante marcadores. Kindle ofrece una alternativa digital para llevar el libro en un dispositivo compatible y realizar lecturas breves en distintos momentos del día.",
+      "texto": "Arena en septiembre, el libro de poesía de Antonio Luis Estrada Limorte, figura en Editorial Pando en tapa blanda y en Kindle. El impreso en castellano reúne 117 páginas, con ISBN 9791399064162 y publicación el 2026-11-30, de modo que la elección en papel corresponde a ese poemario concreto de algo más de cien páginas. Kindle aparece como alternativa digital del mismo título.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "categorias",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "categorias"
+        "idioma",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Campos de Castilla: Antonio Machado sitúa su poesía en Castilla y lleva la firma de Antonio Machado, frente a Arena en septiembre de Antonio Luis Estrada Limorte. 223 esquinas: 16 (La garza roja) numera esquinas y colección, mientras que este título se apoya en una estación y un material.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798690591373",
+        "isbn-9788412988833"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6c79bec0a408cbea",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

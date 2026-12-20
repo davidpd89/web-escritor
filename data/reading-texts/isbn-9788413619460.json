@@ -1,28 +1,46 @@
 {
   "id": "isbn-9788413619460",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la economía digital, la concentración del poder empresarial y las consecuencias sociales de la inteligencia artificial. Su enfoque económico y político se aleja de los manuales destinados a aprender a utilizar herramientas tecnológicas o desarrollar aplicaciones.",
+      "texto": "Tim Wu examina cómo unas pocas plataformas concentran dinero, datos y atención en la economía digital. Quien sigue la IA, la desigualdad y la legislación antimonopolio encuentra aquí ese argumento con recorrido histórico.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "IA generativa, datos sociales predictivos, legislación antimonopolio y criptomonedas aparecen en el recorrido de Tim Wu. La pregunta central es si puede equilibrarse crecimiento económico con igualdad.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Shackleton Books contiene 240 páginas y permite trabajar directamente sobre el texto impreso. Su formato resulta funcional para quienes acostumbran a subrayar argumentos, incorporar anotaciones en los márgenes o volver sobre determinados conceptos económicos.",
+      "texto": "Shackleton Books publica La era de la extracción: Cómo las plataformas tecnológicas conquistaron la economía y amenazan nuestro futuro en tapa blanda con 240 páginas. Kindle es la segunda opción registrada.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Limitarianismo: Contra la riqueza extrema (Pensamiento), de Ingrid Robeyns, también cuestiona la concentración de riqueza. Tim Wu lo hace desde plataformas tecnológicas, datos predictivos y legislación antimonopolio.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788430629411"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ec83bf402189b5c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d6e9be966644682b",
+  "origen": "meta-web"
 }

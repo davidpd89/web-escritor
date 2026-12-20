@@ -1,27 +1,46 @@
 {
   "id": "isbn-9788477527794",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la costura desde la perspectiva del oficio y el diseño. Su temática se aleja de los intereses de quienes buscan una historia de ficción o una novela centrada en personajes.",
+      "texto": "Javier Barroeta reúne en Javier Barroeta.: El oficio de la costura. Joskintzaren ofizioa. una obra vinculada al trabajo textil y a la tradición vasca. El volumen de 336 páginas, publicado por Bizkaiko Foru Aldundia - Diputación Foral de Bizkaia, encaja con lectores interesados en la práctica artesanal.",
       "evidencias": [
+        "autores",
         "titulo",
+        "numero_paginas",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una encuadernación rígida para conservar sus 336 páginas y consultarlas en distintas ocasiones. Es una presentación física adecuada para quienes desean incorporar el volumen a una biblioteca dedicada al arte y al diseño.",
+      "texto": "Bajo el sello Bizkaiko Foru Aldundia - Diputación Foral de Bizkaia, Javier Barroeta.: El oficio de la costura. Joskintzaren ofizioa. solo existe en tapa dura con 336 páginas. La ficha registra esta edición en castellano el 2026-12-07 dentro de Arte y diseño, sin alternativa digital ni de bolsillo.",
       "evidencias": [
+        "editorial",
+        "autores",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Asunción Bastida.: Barcelona y la alta costura. (Libros de autor.), de Laura María Ballarín Bescós, conecta por el foco en la costura como oficio especializado. De Artistas semanales. El oficio de caricaturista en el sexenio revolucionario: 36 (De lo social), de Blanca Redondo González, se aparta en el medio gráfico tratado.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412940848",
+        "isbn-9791387960377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67d47f1a99855890",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4c87660490fb02d5",
+  "origen": "gemini-web"
 }

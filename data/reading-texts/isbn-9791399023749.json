@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bibliomanía, de Gustave Flaubert, figura en el ámbito infantil y juvenil, con una orientación editorial hacia las aventuras. Sus 64 páginas encajan con lectores que buscan un libro de extensión reducida dentro de ese ámbito; quien prefiera una novela extensa o un manual de actividades encontrará un tipo de lectura diferente.",
+      "texto": "Bibliomanía, de Gustave Flaubert, se presenta en esta edición como una lectura infantil vinculada a las aventuras. El título sitúa la relación con los libros en el centro de la propuesta y Diego PUN Ediciones la incorpora a su catálogo infantil en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bibliomanía ofrece sus 64 páginas en tapa dura y Kindle. La tapa dura permite conservar un ejemplar físico de Diego PUN Ediciones y utilizarlo como regalo; Kindle facilita llevar la lectura en un dispositivo compatible. La extensión reducida es la misma referencia para elegir entre la presencia del libro en papel y la comodidad digital.",
+      "texto": "Bibliomanía ofrece tres formatos: tapa dura, tapa blanda y Kindle. La edición de Diego PUN Ediciones tiene 64 páginas y está encuadernada en tapa dura; también se comercializa en rústica y en versión digital, con Gustave Flaubert como autor.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "edicion",
+        "formato_edicion",
+        "editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bibliomanía puede compararse con Madame Bovary (VINTAGE), de Gustave Flaubert, por compartir autor. La diferencia para el lector está en su presentación: Bibliomanía figura en el ámbito infantil y juvenil y tiene 64 páginas, mientras que Madame Bovary (VINTAGE) aparece como otra obra del mismo escritor. La coincidencia de autoría no implica que ambas tengan el mismo público o argumento.",
+      "texto": "Conservadores que no conservan nada: Carta abierta dirigida al ayuntamiento de Ruan (FUERA DE COLECCIÓN) comparte con Bibliomanía la autoría de Gustave Flaubert y la atención a asuntos culturales. La primera obra se identifica expresamente como una carta abierta al ayuntamiento de Ruan, mientras que Bibliomanía se presenta en una edición infantil vinculada a las aventuras y al interés por los libros.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387788353"
+        "isbn-9788419943477"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c569645bf878cc84",
+  "fuente_hash": "e08e0a594107d7ae",
   "origen": "copilot-web"
 }

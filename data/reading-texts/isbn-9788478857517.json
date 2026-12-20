@@ -1,33 +1,45 @@
 {
   "id": "isbn-9788478857517",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guía farmacológica Podología 2026 encaja con quien estudia o ejerce podología y necesita consultar farmacología en castellano. No encaja con quien busca una lectura general sobre ciencia, porque su enfoque es profesional y específico.",
+      "texto": "La práctica podológica de 2026 vertebra Guía farmacológica Podología 2026, firmada por Santiago Gómez Ortiz y Santiago Gómez Facundo. Sus 512 páginas ofrecen un repertorio extenso pensado para consulta profesional y formación especializada.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda, la edición en castellano de Grupo Aula Médica, S.l., con 512 páginas firmadas por Santiago Gómez Ortiz y Santiago Gómez Facundo. Ese grosor corresponde a una guía de 2026 para consultar farmacología aplicada a la podología, no a una lectura seguida de principio a fin. En la práctica se usa mejor abierta sobre la mesa de estudio o de consulta, donde se puede marcar una pauta y volver a ella durante el trabajo. Quien la lleve de un sitio a otro cargará un volumen pesado, así que conviene dejarla donde se estudia o se atiende.",
+      "texto": "Grupo Aula Médica publica este manual de 512 páginas únicamente en Tapa blanda. La tirada del 2026-10-26 en castellano se identifica con el ISBN 9788478857517 y carece de edición en tapa dura o formato digital.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "idioma",
         "numero_paginas",
-        "autores",
-        "titulo",
+        "formatos_disponibles",
         "fecha_publicacion",
-        "categorias"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Manual de terapéutica médica en dermatología: segunda edición, de Gloria Garnacho Saucedo, Manuel Gutiérrez Galán, Rafael Salido Vallejo, comparte la vocación clínica de consulta, pero se circunscribe a la podología. Frente a Dermatología general básica, de Juan Ferrando Barberá, prioriza la farmacología aplicada al pie frente a un panorama cutáneo general.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788478857500",
+        "isbn-9788478857487"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c94d5fe2b5019fe5",
-  "origen": "meta-web"
+  "fuente_hash": "dab89d80cb2a1ece",
+  "origen": "gemini-web"
 }

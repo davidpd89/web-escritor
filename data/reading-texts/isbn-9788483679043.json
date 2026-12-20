@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el pensamiento filosófico y la reflexión sobre la razón. Su naturaleza ensayística y sus 448 páginas encajan menos con quienes buscan una introducción breve a la filosofía.",
+      "texto": "George Santayana firma La vida de la razon IV, un volumen de 448 páginas editado por KRK Ediciones el 2026-11-01. Encaja con lectores de pensamiento filosófico que busquen una entrega extensa vinculada a la reflexión y la prosa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 448 páginas permite abordar la lectura en sesiones prolongadas o repartidas. La cubierta flexible facilita su manejo durante las consultas y relecturas.",
+      "texto": "KRK Ediciones publica La vida de la razon IV únicamente en Tapa blanda con 448 páginas. Es una edición en castellano de extensión amplia sin alternativa digital ni en audiolibro en el catálogo.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Concord 1845: Un paseo con Emerson y Thoreau: 61 (Historia y pensamiento), de Diego Cobo, coincide en el cruce entre reflexión filosófica y tradición intelectual. Se separa de EL DISCRETO: Un ensayo moral sobre el juicio, el carácter y la vida en sociedad, de Baltasar Gracián, por su extensión de 448 páginas y su inserción en el ciclo de George Santayana.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387624446",
+        "isbn-9791041807918"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "68020b8ddcf68cac",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

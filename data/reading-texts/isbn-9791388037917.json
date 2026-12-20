@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Guardia del Camino, de Lucas Varona Muñoz, encaja con lectores que disfrutan de la novela histórica con aventuras y con presencia de la religión y espiritualidad. No encaja con quien busque una lectura corta o contemporánea, porque tiene 552 páginas de trama histórica.",
+      "texto": "Lucas Varona Muñoz construye La Guardia del Camino como novela histórica y de aventuras de 552 páginas. El título pone a una guardia y un camino en el centro de una lectura extensa.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La Guardia del Camino, de Lucas Varona Muñoz, se presta a la lectura larga en casa porque sus 552 páginas de novela histórica con aventuras piden sesiones sin prisa. En Kindle, esas mismas 552 páginas se llevan enteras en el móvil y permiten retomar la trama donde quedó sin cargar el volumen. Quien prefiera pasar páginas en papel y volver a pasajes de religión y espiritualidad elegirá tapa blanda, mientras que quien lea fuera de casa o en desplazamientos aprovechará mejor Kindle.",
+      "texto": "Editorial Samarcanda ofrece La Guardia del Camino en tapa blanda y en Kindle. La edición impresa suma 552 páginas, dato que separa ambos formatos por volumen.",
+      "evidencias": [
+        "edicion",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tres halcones para Tamerlán (NOVELA HISTÓRICA), de Jesús Sánchez Adalid, comparte el marco histórico anunciado en su título. La Guardia del Camino no nombra a Tamerlán y centra su título en una guardia ligada a un camino.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410640344"
       ]
     }
   ],

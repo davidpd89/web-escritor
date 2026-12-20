@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Psicología y Divulgación científica casos clínicos narrados por Oliver Sacks en El hombre que confundió a su mujer con un sombrero (Argumentos). No encaja con quien espera ficción o manual práctico, porque son 328 páginas en tapa blanda de Editorial Anagrama centradas en ciencia y psicología.",
+      "texto": "Oliver Sacks reúne 328 páginas de casos clínicos centrados en alteraciones neurológicas y perceptivas. Conviene a quienes leen divulgación médica apoyada en historias de pacientes reales. Editorial Anagrama lo integra en su colección Argumentos en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "editorial",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción listada es Tapa blanda. Para El hombre que confundió a su mujer con un sombrero (Argumentos), con 328 páginas, ese soporte deja un volumen ligero para llevar y para anotar a lápiz.",
+      "texto": "Tapa blanda es el único formato registrado para El hombre que confundió a su mujer con un sombrero (Argumentos) en este catálogo. La edición de Editorial Anagrama suma 328 páginas y figura con fecha 2026-09-23. No figuran ediciones en Kindle ni en audiolibro asociadas a esta ficha.",
       "evidencias": [
         "formatos_disponibles",
         "titulo",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de El cerebro en reposo: Descubre cómo la ciencia y el arte de no hacer nada pueden mejorar tu vida (Divulgación), de Joseph Jebelli, enfocado en hábitos de descanso, este título pivota sobre estudios de caso neurológicos. Frente a Dime dónde te duele: La nueva ciencia del dolor y cómo curarlo (Imago Mundi), de Rachel Zoffness, aborda menos una terapia específica y más el espectro de percepciones alteradas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788423369775",
+        "isbn-9788449345685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b3343245b382aadf",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

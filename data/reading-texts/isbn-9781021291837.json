@@ -1,28 +1,43 @@
 {
   "id": "isbn-9781021291837",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual Del Farmacéutico Ó Compendio Elemental De Farmacia......, de Alphonse Chevallier y P Idt, encaja con quien estudia farmacia y necesita un compendio elemental de la materia. Sus 392 páginas lo orientan al estudio ordenado y a la consulta de nociones básicas. No encaja con quien busque un vademécum actual de medicamentos.",
+      "texto": "Farmacia elemental es el asunto central para quien busca un compendio de Alphonse Chevallier y P Idt. El título lo presenta como Manual Del Farmacéutico, con planteamiento de manual y no de relato.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para un compendio de 392 páginas que se estudia por temas. Permite subrayar definiciones y volver a los apartados de farmacia cuando se necesiten. Quien lo use para aprender lo tendrá como manual de mesa.",
+      "texto": "392 páginas reúne Manual Del Farmacéutico Ó Compendio Elemental De Farmacia...... de Alphonse Chevallier y P Idt en tapa blanda de Legare Street Press. Publicada el 2023-07-18 en castellano, no tiene alternativa en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Compendio De Geologia comparte forma de compendio científico, pero se ocupa de geología frente a la farmacia de este manual. Farmacopea En Castellano O Colección De Las Fórmulas Más Usuales Y Acreditadas De La Matritense Y La Española: Con Un Breve Catálogo De Algunas ... Farmacéutico De Cadet De Gassicourt Y Otros se acerca más por las fórmulas farmacéuticas, mientras aquí manda el compendio elemental.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021229861",
+        "isbn-9781021287809"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "069966b73f72c63d",
+  "fuente_hash": "848e770633df0584",
   "origen": "meta-web"
 }

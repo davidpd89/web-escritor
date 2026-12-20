@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer biografías y memorias centradas en un diario personal de moto y cambio de oficio de ingeniero a dj. No encaja con quien busca ensayo académico, porque Claudia y yo: Diario de moto de un ingeniero que se ha hecho dj se incluye en biografías y memorias.",
+      "texto": "Claudia y yo: Diario de moto de un ingeniero que se ha hecho dj, de Luigi Falletti, se sitúa entre biografías y memorias y ensayo. El volumen de 258 páginas, publicado por Aebius el 2026-10-26, gira en torno al giro vital del autor desde la ingeniería hacia la cabina.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 258 páginas, un tamaño que cabe en mochila y deja margen para subrayar el diario. Al ser la edición de Aebius en castellano de Claudia y yo: Diario de moto de un ingeniero que se ha hecho dj, de Luigi Falletti, se lee como cuaderno de viaje más que como manual para pantalla.",
+      "texto": "Conviene tener en cuenta que Claudia y yo: Diario de moto de un ingeniero que se ha hecho dj solo figura en Tapa blanda · Aebius, sin opción en tapa dura, Kindle ni audiolibro. El ejemplar publicado el 2026-10-26 reúne 258 páginas en castellano bajo el ISBN 9791399134063. Quien busque lectura digital o una edición encuadernada distinta no encontrará alternativa en este catálogo.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial",
         "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario (HISTORIAS INOLVIDABLES), de Anne Frank comparte la forma diarística con Claudia y yo: Diario de moto de un ingeniero que se ha hecho dj, aunque este último centra su recorrido de 258 páginas en el oficio técnico y musical de Luigi Falletti. Confesiones de un opiófilo: Diario póstumo (1992-2020) (NO FICCIÓN), de Antonio Escohotado contrasta por su arco temporal póstumo frente al diario en moto.",
+      "evidencias": [
         "titulo",
         "autores",
-        "edicion"
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467071580",
+        "isbn-9791387788148"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6d48dc55f42eced7",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

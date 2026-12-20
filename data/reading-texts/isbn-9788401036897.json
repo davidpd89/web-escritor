@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la vida de Sylvester Stallone y en la creación de Rocky. No encaja con quien busque ficción o una biografía centrada solo en filmografía, porque el relato insiste en orígenes, dificultades y perseverancia.",
+      "texto": "Sylvester Stallone cuenta en Los escalones su vida desde una perspectiva autobiográfica, con especial atención a los obstáculos que precedieron a su carrera cinematográfica. La obra está destinada a adultos y relaciona sus problemas durante la infancia con la persistencia que necesitó para desarrollar Rocky. También examina cómo la creatividad y el trabajo influyeron en sus decisiones profesionales posteriores.",
       "evidencias": [
+        "titulo",
         "autores",
         "edad_recomendada",
         "sinopsis_editorial"
@@ -13,23 +14,42 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Recorre la niñez de Sylvester Stallone, marcada por dificultades desde el parto y por sentirse incomprendido en la escuela. El arco principal va desde instalarse en Nueva York en 1969 hasta el reconocimiento de Rocky en los Oscar de 1977, uniendo esfuerzo, inventiva y constancia.",
+      "texto": "La relación entre los obstáculos personales y la construcción de una carrera artística vertebra Los escalones. Sylvester Stallone examina su infancia, sus primeros años profesionales y el proceso de creación de Rocky, utilizando los escalones del Museo de Arte de Filadelfia como símbolo de esfuerzo y superación.",
       "evidencias": [
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 352 páginas forman un ejemplar para conservar o regalar. En Kindle se lee en pantalla y en audiolibro se sigue escuchando, útil si se prefiere avanzar sin sostener el volumen.",
+      "texto": "Los escalones se ofrece en tapa dura, Kindle y audiolibro. La edición impresa de Plaza & Janés tiene 352 páginas, encuadernación en tapa dura con sobrecubierta y texto en castellano; Kindle proporciona una versión digital y el audiolibro permite acceder al relato autobiográfico de Sylvester Stallone mediante audio.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juan Belmonte, matador de toros (Best Seller | Ficción), de Manuel Chaves Nogales, comparte con Los escalones la reconstrucción de la vida de una figura pública y su trayectoria hacia el reconocimiento. La diferencia es narrativa: Manuel Chaves Nogales presenta la vida de Juan Belmonte desde el trabajo periodístico, mientras que Sylvester Stallone cuenta en primera persona sus comienzos y el camino que lo llevó a crear Rocky.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466394154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "03b2930d023a2c4e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

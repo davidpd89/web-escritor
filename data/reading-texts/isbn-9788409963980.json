@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Muerte de una decepción interesa a quien sigue la narrativa contemporánea en castellano y la edición en tapa blanda de Amazon de 352 páginas. No encaja con quien busca no ficción o cómic, porque el libro de SR Daniel Mico Bonora se incluye en narrativa contemporánea.",
+      "texto": "Muerte de una decepción es la novela de SR Daniel Mico Bonora en narrativa contemporánea, con 352 páginas. Quien busca una narración actual extensa bajo ese título tiene aquí la obra de SR Daniel Mico Bonora.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El único formato disponible es Tapa blanda. Con 352 páginas, es un ejemplar que se abre con facilidad y se puede transportar sin peso extra. La edición es de Amazon en tapa blanda.",
+      "texto": "352 páginas forman la edición en tapa blanda de Amazon. Muerte de una decepción no consta en Kindle ni en audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Semillas de naranjo, de Daniel Bolmart, ofrece otro título narrativo con una imagen vegetal en primer plano. Muerte de una decepción se diferencia por nombrar directamente una decepción y su muerte.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409870585"
       ]
     }
   ],

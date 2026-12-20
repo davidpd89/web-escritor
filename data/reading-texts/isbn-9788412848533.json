@@ -4,27 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela de Violeta Serrano de 248 páginas, editada por Menoslobos en URSA MAIOR. No encaja con quien busca memorias ni una colección de relatos breves. Su extensión permite una lectura completa en pocas sesiones.",
+      "texto": "Violeta Serrano firma Hijas de nadie (URSA MAIOR) dentro de la narrativa contemporánea de Menoslobos. El título pone el foco en unas hijas marcadas por la ausencia que nombra nadie.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
         "editorial",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa blanda de Menoslobos, publicada el 2024-05-02, con 248 páginas en castellano dentro de URSA MAIOR. El volumen de Violeta Serrano se transporta sin la rigidez de la tapa dura, se presta con facilidad y se guarda con otra narrativa contemporánea. No consta Kindle ni audiolibro, por lo que no hay lectura en pantalla ni escucha para estas 248 páginas.",
+      "texto": "248 páginas componen el volumen en tapa blanda de Menoslobos. Hijas de nadie (URSA MAIOR) queda en esa única edición impresa.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo que nadie hizo, de Matías Aldaz, comparte la palabra nadie como núcleo del título. Violeta Serrano la desplaza hacia las hijas en Hijas de nadie (URSA MAIOR), con un parentesco marcado por la ausencia. Nadie, de Yako Blesa, reduce ese mismo término a una sola palabra, sin hijas ni colección URSA MAIOR.",
+      "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412809343",
+        "isbn-9791399131116"
       ]
     }
   ],

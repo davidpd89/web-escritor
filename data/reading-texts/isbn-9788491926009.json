@@ -1,27 +1,40 @@
 {
   "id": "isbn-9788491926009",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores interesados en los estudios literarios y el teatro de Calderón. Su carácter de anuario especializado lo distancia de las necesidades de quien busca una obra dramática para leer o representar.",
+      "texto": "Francisco Domínguez Matito firma Anuario calderoniano (19, 2026): Astro, exhalación, prodigio: el gran teatro de Calderón. Segunda jornada. El interés está en Calderón y en esa segunda jornada, en un volumen de 376 páginas.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 376 páginas en castellano. La encuadernación rígida favorece la conservación del volumen en bibliotecas personales y su manejo durante consultas académicas repetidas.",
+      "texto": "Iberoamericana Editorial Vervuert, S.l. publica Anuario calderoniano (19, 2026) en tapa dura y en castellano. Son 376 páginas y esa encuadernación es la única de los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "CUARTERÍAS. En los márgenes del teatro: TRES modelos de recepción y recreación de la tradición grecolatina en la escena actual: 25 (Colección de Divulgación Científica) también mira el teatro, pero desde la tradición grecolatina en la escena actual. Anuario calderoniano (19, 2026) se centra en cambio en el gran teatro de Calderón y en su segunda jornada.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788490425701"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7773a97487e1fe91",
-  "origen": "chatgpt-web"
+  "fuente_hash": "26c8fa7e530a15aa",
+  "origen": "meta-web"
 }

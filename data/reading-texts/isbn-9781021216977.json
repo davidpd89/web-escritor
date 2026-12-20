@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de la novela peruana y de las historias centradas en caracteres y costumbres. No encaja con quien busque una novela de gran extensión, porque este libro tiene 236 páginas.",
+      "texto": "Novela peruana es la identificación que acompaña a Indole (novela peruana), de Clorinda Matto De Turner. Sus 236 páginas ofrecen una novela adulta con ese marco peruano declarado en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 236 páginas se llevan con facilidad y se prestan a una lectura seguida. En Kindle se lleva entero en el móvil y permite retomar la lectura en cualquier momento. La elección depende de si se prefiere el papel o la pantalla.",
+      "texto": "Indole (novela peruana), de Clorinda Matto De Turner, tiene 236 páginas en tapa blanda y también figura en Kindle. Legare Street Press publicó la edición en castellano el 2023-07-18, con esas dos opciones entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Peregrinación De Bayoan: Diario..., de Eugenio María de Hostos, se presenta como diario frente a la novela peruana de Clorinda Matto De Turner. Compararlos permite contrastar una forma diarística anunciada con una novela identificada por su procedencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021214720"
       ]
     }
   ],

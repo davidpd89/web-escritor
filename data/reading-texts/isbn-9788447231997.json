@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la botánica y el estudio de la vegetación autóctona del norte de África. Su extensión de 1232 páginas y su especialización geográfica encajan menos con quienes buscan una introducción breve a la naturaleza.",
+      "texto": "Jesús Charco ofrece en Árboles y arbustos autóctonos del norte de África: 92 (Ciencias) un repertorio botánico centrado en especies leñosas del norte de África. Su volumen de 1232 páginas apunta a consultas extensas sobre flora autóctona.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 1232 páginas de contenido botánico. Aunque prescinde del peso adicional de una cubierta rígida, su considerable extensión favorece la consulta sobre una mesa de estudio frente al transporte cotidiano.",
+      "texto": "Editorial Universidad de Sevilla-secretariado de Publicaciones distribuye este volumen en tapa blanda con 1232 páginas y fecha 2026-10-12. Es la única opción disponible en el catálogo para el trabajo de Jesús Charco.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "formato_edicion",
         "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Atlas de la desertificación de España (Monografías), que enfoca procesos territoriales en España, este título delimita su inventario a árboles y arbustos del norte de África. Con Guia de campo: Plagas y Enfermedades de ornamentales en Espacios Verdes comparte el interés aplicado por las plantas, pero prioriza la identificación de especies autóctonas frente a patologías ornamentales.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788497179249",
+        "isbn-9788412326758"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ac45a47d072a7167",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

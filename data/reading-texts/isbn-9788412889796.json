@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Funcionario público encaja con lectores de narrativa contemporánea interesados en títulos relacionados con el ámbito profesional y administrativo. Se aleja de las preferencias de quienes buscan específicamente literatura fantástica o aventuras.",
+      "texto": "Dolores Medio pone al funcionario público en el centro de una obra que Amarillo Editora incluye en ensayo y narrativa contemporánea. Quien busque narrativa contemporánea con esa figura laboral como reclamo tiene 296 páginas en castellano, con fecha 2026-10-26.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 296 páginas en castellano. Su extensión permite repartir la lectura en varias sesiones y disponer de un ejemplar físico para prestar o incorporar a una biblioteca personal.",
+      "texto": "Amarillo Editora publica Funcionario público en castellano, con 296 páginas en tapa blanda y fecha 2026-10-26. Dolores Medio queda en ese único volumen impreso, ISBN 9788412889796, sin versión Kindle ni tapa dura entre los formatos.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amado amo (Hispánica), de Rosa Montero, permite comparar otra narrativa centrada en una relación de poder sugerida por amo. Dolores Medio, en cambio, nombra directamente al funcionario público en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387975548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "78bfb5f44400b5b1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

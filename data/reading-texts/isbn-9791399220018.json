@@ -1,32 +1,46 @@
 {
   "id": "isbn-9791399220018",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lecturas ligeras de 64 páginas definen Blacky aventuras 2, firmado por Nieves Álvarez Martín y Miguel Ángel García, el título lo identifica como el n.º 2. Resulta adecuado para quienes buscan entretenimiento rápido vinculado al ocio y no para quien espera una novela extensa. Lastura lo publica en castellano en tapa blanda.",
+      "texto": "Blacky aventuras 2 presenta a Blacky como referencia central de una obra vinculada a las aventuras y el tiempo libre. El título identifica esta entrega con el número 2, mientras que Nieves Álvarez Martín y Miguel Ángel García figuran como sus autores.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Su presentación en tapa blanda hace que las 64 páginas de Blacky aventuras 2 resulten ligeras para llevar en mochila o resolver en ratos libres. La edición de Lastura no dispone de formato Kindle ni audiolibro en la ficha.",
+      "texto": "Blacky aventuras 2 tiene una edición de 64 páginas en tapa blanda publicada por Lastura. El volumen de Nieves Álvarez Martín y Miguel Ángel García está escrito en castellano y lleva el ISBN 9791399220018.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adivinanzas hasta en la sopa: 61 acertijos del huerto para aprender jugando con plantas, frutas, verduras y naturaleza comparte con Blacky aventuras 2 su vinculación con las actividades de tiempo libre. La diferencia está en la propuesta anunciada: María Haydé Zamora García reúne acertijos sobre el huerto y la naturaleza, mientras que Nieves Álvarez Martín y Miguel Ángel García presentan una obra de aventuras centrada en Blacky.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781971710501"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f6f541c3470056d",
-  "origen": "gemini-web"
+  "fuente_hash": "50cbe564c3153f0d",
+  "origen": "copilot-web"
 }

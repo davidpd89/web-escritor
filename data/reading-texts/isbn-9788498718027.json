@@ -4,25 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan ¡Tira que Tira! (colección O), de Charo Pita Villares, dentro de Infantil y juvenil y con formato de álbum breve. Sus 48 páginas funcionan para lectura compartida en casa o en el aula, no para quien espera una novela juvenil extensa.",
+      "texto": "Con 48 páginas en tapa dura, ¡Tira que Tira! (colección O) encaja en la etapa infantil que marca OQO Editora para la obra de Charo Pita Villares. Su extensión breve y su encuadernación rígida lo sitúan dentro de las propuestas de Infantil y juvenil pensadas para lectura guiada o inicial. La referencia aparece en castellano bajo el ISBN 9788498718027.",
       "evidencias": [
+        "numero_paginas",
+        "formato_edicion",
         "titulo",
+        "editorial",
         "autores",
         "categorias",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa dura, que es el formato recogido. Con 48 páginas, el cartoné resiste mejor el uso repetido y se deja abierto para mirar las ilustraciones con calma.",
+      "texto": "Conviene elegir el ejemplar en tapa dura si se busca la única modalidad catalogada para ¡Tira que Tira! (colección O), de 48 páginas en castellano. La ficha recoge la salida del 2026-10-24 bajo Tapa dura · OQO Editora y ISBN 9788498718027, sin variantes en tapa blanda ni digital. Para el texto de Charo Pita Villares, la decisión se limita a confirmar o descartar esta edición física.",
       "evidencias": [
+        "formato_edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "edicion",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diez gatos aburridos (colección O) comparte la colección O y el formato breve, pero gira en torno a un grupo numérico de gatos en vez de la propuesta de ¡Tira que Tira! (colección O). Pelos y plumas (Prelectores) se orienta a prelectores con un enfoque distinto al de Charo Pita Villares.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498718058",
+        "isbn-9788413434230"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ee7fa2aeb22ee10c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

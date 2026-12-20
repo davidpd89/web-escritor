@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica y narrativa contemporánea dispuestos a una lectura extensa de 480 páginas. No encaja con quien busca un libro corto, infantil o de no ficción.",
+      "texto": "Sonsoles Ónega firma una novela histórica de 480 páginas centrada, según el título, en las hijas de una criada. El Premio Planeta 2023 figura en el propio título de Las Hijas de la Criada. Premio Planeta 2023 / The Maid's Daughters. 2023 Planeta Prize Winner.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, una opción práctica para un volumen de 480 páginas que se lee durante varios días. Al no figurar otro formato, la elección queda limitada a esta edición en castellano.",
+      "texto": "Cuatro vías constan para esta obra: Tapa dura, Tapa blanda, Kindle y Audiolibro. La opción en tapa blanda suma 480 páginas.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El club de las indomables: Por la autora de Criadas y señoras, de Kathryn Stockett, comparte el eje de criadas y señoras que anuncia su subtítulo. Frente a ese título, Las Hijas de la Criada. Premio Planeta 2023 / The Maid's Daughters. 2023 Planeta Prize Winner se presenta como novela histórica de Sonsoles Ónega.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408320555"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5dea80d4024241c0",
+  "fuente_hash": "af87e8ead695551a",
   "origen": "meta-web"
 }

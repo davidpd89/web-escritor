@@ -1,27 +1,41 @@
 {
   "id": "isbn-9791388349560",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en la aplicación de la tecnología al desarrollo económico de los territorios. Su carácter formativo y su temática especializada lo alejan de las lecturas de entretenimiento y de los manuales de informática doméstica.",
+      "texto": "Andrea Quetzali Ordoñez Pérez y el resto de autores abordan la innovación tecnológica aplicada al desarrollo regional. Las 108 páginas concentran un trabajo colectivo breve sobre ese vínculo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite transportar el volumen durante las jornadas de estudio o trabajo. Con 108 páginas, su extensión facilita la lectura por sesiones y la incorporación de anotaciones personales.",
+      "texto": "108 páginas en tapa blanda es la edición de Liberlibro.com A.c. para Innovación tecnológica para el desarrollo regional. Es un volumen breve, en castellano, con publicación editorial 2026-10-22. No figuran Kindle, tapa dura ni audiolibro, así que no hay versión digital entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desafíos de la economía: una perspectiva sectorial (Sociedad y Ciencias Sociales) mira la economía por sectores. Innovación tecnológica para el desarrollo regional pone la tecnología como palanca del desarrollo de una región.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491597223"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca05d4485c70ad38",
-  "origen": "chatgpt-web"
+  "fuente_hash": "658dba6713282149",
+  "origen": "meta-web"
 }

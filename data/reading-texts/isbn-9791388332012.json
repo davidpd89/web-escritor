@@ -1,29 +1,49 @@
 {
   "id": "isbn-9791388332012",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que desean acercarse a Goya mediante una obra de divulgación artística de 154 páginas. Su propósito de facilitar la comprensión del artista responde menos a los intereses de quienes buscan una novela o una lectura centrada en personajes ficticios.",
+      "texto": "Felíx Teira Cubel escribe para quien quiere claves de lectura sobre Goya sin partir de una biografía extensa. Forma parte de una colección de divulgación dirigida por Javier Fernández López.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Goya es el centro y el enfoque es de comprensión, según anuncia el propio título. La colección se presenta como divulgación firmada por autores reconocibles, frente a textos anónimos o generados por máquinas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 154 páginas, una extensión manejable para llevar el libro fuera de casa. El soporte físico permite alternar la lectura con anotaciones personales sobre las cuestiones artísticas que aborda.",
+      "texto": "Comuniter S.l., Editorial lo edita en tapa blanda con 154 páginas. Esa extensión breve define la presentación disponible de Goya, claves para comprender a un genio.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con La inteligencia artificial y el fin del arte (Salto de Fondo) comparte la preocupación por el arte ante la inteligencia artificial. Aquí, sin embargo, el recorrido se ancla en Goya y en claves para comprenderlo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425452208"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cff6018179b35600",
-  "origen": "chatgpt-web"
+  "fuente_hash": "82eb63fa24e0391d",
+  "origen": "meta-web"
 }

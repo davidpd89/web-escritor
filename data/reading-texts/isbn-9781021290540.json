@@ -4,25 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer una comedia en prosa en tres actos, La Posadera Y El Enemigo De Las Mugeres, de Carlo Goldoni, Nadalpau. No encaja con quien busque una novela, porque consta de 24 páginas y se lee como una pieza teatral breve.",
+      "texto": "Tres actos en prosa articulan Comedia En Prosa, La Posadera Y El Enemigo De Las Mugeres: En Tres Actos... de Carlo Goldoni y Nadalpau. La posadera y el enemigo de las mugeres del título marcan el conflicto cómico.",
       "evidencias": [
         "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Con ISBN 9781021290540, Legare Street Press publicó el 2023-07-18 esta comedia en tres actos en tapa blanda. El texto de Carlo Goldoni y Nadalpau ocupa 24 páginas en castellano. Es una pieza breve en un único cuaderno, sin otro formato disponible.",
+      "evidencias": [
+        "isbn13",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "formatos_disponibles",
         "autores",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La presentación disponible es la tapa blanda de Legare Street Press, en castellano y con fecha de publicación 2023-07-18. Con 24 páginas, la comedia en tres actos de Carlo Goldoni, Nadalpau se lee de una vez y se lleva sin peso a un ensayo. El papel facilita repartir el texto, marcar las entradas y leerlo en voz alta, algo útil en una obra tan breve.",
+      "modulo": "lecturas_afines",
+      "texto": "El maestro de esgrima: Comedia en un acto y en prosa condensa su comedia en un acto, frente a los tres actos en prosa de La Posadera Y El Enemigo De Las Mugeres. Ambas son comedias, pero una va en verso según su título y esta otra en prosa.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "numero_paginas",
-        "autores",
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021175625"
       ]
     }
   ],

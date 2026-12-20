@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Me declaro mía encaja con lectores de poesía que buscan un volumen breve para leer de manera pausada o repartir entre distintas sesiones. Sus 92 páginas ofrecen una alternativa a la lectura de novelas extensas, aunque no responde a quien busca una trama narrativa.",
+      "texto": "Susana Ballesteros titula Me declaro mía su libro de poesía de 92 páginas. La declaración en primera persona del título marca el tono de partida para quien lee poesía contemporánea.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
         "numero_paginas"
@@ -13,16 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 92 páginas en un volumen ligero para transportar. Su extensión permite reservar espacio para la poesía entre otras lecturas y volver a determinados pasajes sin depender de un dispositivo electrónico.",
+      "texto": "92 páginas en tapa blanda definen la edición de Valparaíso Ediciones con ISBN 9791388007613. Su fecha editorial es el 2026-05-04 y está en castellano. No se registra Kindle ni tapa dura para acompañar esa presentación.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando dejó de llover, de Yago Gómez Duro, se formula como un momento posterior a la lluvia, frente a la declaración personal de Me declaro mía. Ambos títulos breves se comparan dentro de la poesía, con imágenes distintas: lluvia y pertenencia a una misma.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388007248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e3a7c99f823e0928",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

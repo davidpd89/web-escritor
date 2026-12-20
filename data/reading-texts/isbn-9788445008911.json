@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles y familias que buscan fantasía en 208 páginas en edición de lujo. Quien prefiera una novela larga de aventuras encontrará aquí cartas, como anuncia el título.",
+      "texto": "Cartas de Papá Noel se construye alrededor de cartas vinculadas a Papá Noel en edición de lujo. La editorial lo sitúa en fantasía y juvenil, con Tolkien como autor.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura, un formato que protege sus 208 páginas y se presta al regalo y a la relectura anual. Su peso es mayor que el de una edición flexible, algo a tener en cuenta para transportarlo.",
+      "texto": "208 páginas en tapa dura forman la edición de lujo que Minotauro publicó el 2025-11-12. Cartas de Papá Noel se ofrece en castellano en ese único tomo rígido. La indicación de lujo está en el título y marca la diferencia frente a una edición corriente en rústica.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos desde el Reino Peligroso (NE en rústica) (Biblioteca J. R. R. Tolkien) comparte colección, pero anuncia cuentos y edición en rústica frente a las cartas. El hobbit. Edición ilustrada por el autor (cantos tintados) (Biblioteca J. R. R. Tolkien) cambia Papá Noel por El hobbit y destaca la ilustración del autor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788445019467",
+        "isbn-9788445017210"
       ]
     }
   ],

@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores de narrativa contemporánea que prefieren obras de extensión moderada. Sus 208 páginas encajan con quienes desean alternar varias lecturas, mientras que su género se aleja de las preferencias de quienes buscan específicamente ficción fantástica o novela histórica.",
+      "texto": "Los coloquios entre Anacles y Conrado son el elemento que identifica Coloquios de Anacles y Conrado, de Salvador Beloso Arenosa. La obra pertenece a la narrativa contemporánea y presenta desde su título una relación entre dos personajes vinculada a la conversación.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda presenta 208 páginas en castellano, una extensión que facilita transportar el ejemplar y repartir la lectura en sesiones cortas. El formato físico permite marcar pasajes, incorporar anotaciones personales y conservar el libro para posteriores relecturas.",
+      "texto": "Edicións Morgante publica Coloquios de Anacles y Conrado en tapa blanda, con 208 páginas en castellano. El volumen de Salvador Beloso Arenosa está identificado con el ISBN 9788419040725.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "0. Elisa / Sofía.: 1 (La enciclopedia inabarcable.) comparte con Coloquios de Anacles y Conrado la presencia de dos nombres propios en el título. fjromero presenta a Elisa y Sofía mediante una separación gráfica, mientras que Salvador Beloso Arenosa vincula a Anacles y Conrado a través de coloquios, señalando la conversación como elemento de su propuesta narrativa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412983401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eb1b99ab98b5799d",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

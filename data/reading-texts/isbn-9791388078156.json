@@ -1,27 +1,43 @@
 {
   "id": "isbn-9791388078156",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la diversidad e inclusión en la empresa desde los cambios legales y tecnológicos que señala María José López Álvarez en el título. Sus 192 páginas no encajan con quien busque ficción ni un manual general de recursos humanos sin ese enfoque.",
+      "texto": "María José López Álvarez examina la diversidad e inclusión en la empresa a la luz de cambios legales y tecnológicos. La LEY lo publica con el subtítulo presente y futuro, orientado al marco jurídico empresarial.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, formato cómodo para leer las 192 páginas de seguido o consultarlas en la oficina. Al ser un volumen breve, se transporta sin el peso de un tratado extenso.",
+      "texto": "María José López Álvarez publica Diversidad e inclusión en la empresa: presente y futuro: Nuevos enfoques a la luz de los cambios legales y tecnológicos con La LEY en tapa blanda de 192 páginas. La edición en castellano está fechada el 28 de marzo de 2026. No aparece Kindle entre los formatos disponibles, por lo que ese volumen es la única opción registrada.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Negociación colectiva y economía de plataformas: Una herramienta tradicional para nuevos modelos de negocio: 36 (Serie Laboral) comparte el terreno laboral y empresarial. Se separa en el problema tratado: plataformas y negociación colectiva frente a diversidad e inclusión ante cambios legales y tecnológicos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418433443"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f153eacfecd2b7b8",
+  "fuente_hash": "003fde56ce559488",
   "origen": "meta-web"
 }

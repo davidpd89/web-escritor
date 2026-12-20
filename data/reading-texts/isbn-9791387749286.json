@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de fantasía romántica que buscan intrigas palaciegas, pruebas físicas y dinámicas de cautividad con un captor cambiaformas. No se ajusta a quien prefiera relatos realistas, lecturas breves o historias sin componente mágico ni conflictos de poder.",
+      "texto": "Samira, esclava de la familia real ashorana, y Amunet Khada, reina de Ashorah, sostienen dos líneas unidas por un secreto. Quien busque magia ancestral y pruebas para despertar poderes divinos encontrará ese conflicto.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La reina velada, de Ashley Tropea, plantea una fantasía con romance y aventuras estructurada en dos hilos paralelos. Por un lado, Samira, una esclava obligada a suplantar a la princesa tras un ataque a palacio, afronta pruebas brutales para despertar poderes divinos. Por otro, Amunet Khada huye por las Tierras Baldías junto a su guardia Jasim para contactar con el dios del Inframundo.",
+      "texto": "Una doble capturada y obligada a hacerse pasar por su princesa convive con la huida de Amunet hacia el templo de su padre, el dios del Inframundo. El captor cambiaformas y Jasim, guardia de Amunet, tensan ambas rutas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, publicada por Umbriel en 2026-11-03, sus 480 páginas ofrecen una lectura en papel cómoda para casa o para regalar. En Kindle, el libro se transporta entero en el lector o en el móvil sin cargar con el peso de una novela extensa.",
+      "texto": "Umbriel pone La reina velada en tapa blanda de 480 páginas y en Kindle. Ashley Tropea alterna ahí a Samira, doble capturada y sometida a pruebas para despertar poderes divinos, con Amunet Khada huyendo junto a Jasim. El captor cambiaformas vigila a Samira mientras Amunet cruza las Tierras Baldías hacia el templo de su padre, el dios del Inframundo.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Placeres mortales -edición especial presenta a Cixi como criada en un mundo de apariencias y velo. La reina velada duplica el punto de vista entre Samira, la esclava doble, y Amunet, la reina huida.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387749330"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "efb68753814bbe54",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

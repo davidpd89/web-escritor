@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La cena secreta (Roja y negra), de Raphael Montes, se dirige a lectores adultos que buscan ficción de misterio con elementos de terror. Sus 352 páginas permiten abordar una novela de extensión media; quien prefiera historias alejadas del suspense puede buscar otro género.",
+      "texto": "Raphael Montes pone una cena secreta en el centro de La cena secreta (Roja y negra), una novela de 352 páginas de Reservoir Books. Roja y negra es la colección señalada en el título, y la fecha editorial es el 21 de enero de 2027. Quien busque una historia articulada alrededor de ese encuentro secreto tiene ahí su punto de partida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 352 páginas de La cena secreta (Roja y negra) en una edición física de Reservoir Books. Kindle permite llevar la misma obra en un lector electrónico o consultarla desde el móvil, sin cargar con el volumen impreso.",
+      "texto": "Reservoir Books ofrece La cena secreta (Roja y negra) en tapa blanda y en Kindle. El impreso tiene 352 páginas e ISBN 9791388137105, con salida el 21 de enero de 2027. No hay audiolibro entre las opciones.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "editorial",
-        "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El juego de Dante (Matchstories thriller) anuncia thriller en su colección, frente a la cena del título de Raphael Montes. Días oscuros: 52 (Noches Negras) desplaza el foco a unos días oscuros numerados como 52.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387690397",
+        "isbn-9788408320302"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b341d02c3d8f2d16",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

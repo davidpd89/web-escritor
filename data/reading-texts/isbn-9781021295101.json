@@ -1,31 +1,43 @@
 {
   "id": "isbn-9781021295101",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la alianza de amor con el Corazón de Jesús tal como la presenta Henri Ramière. No encaja con quien busque una novela, porque el libro se sitúa en el ámbito de la religión y la espiritualidad.",
+      "texto": "Corazón De Jesús y alianza de amor definen el asunto de Henri Ramière en Alianza De Amor Con El Corazón De Jesús.... Quien busca un texto devocional centrado en esa alianza, y no un ceremonial ni unos ejercicios de retiro, tiene 340 páginas dedicadas a ese tema.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Alianza De Amor Con El Corazón De Jesús... solo existe en tapa blanda, en la edición de Legare Street Press. Las 340 páginas de Henri Ramière dan para una lectura pausada, por pasajes, con tiempo para volver a los que hablan de esa alianza de amor. Quien lo lea así agradecerá tener el libro a mano y poder retomarlo donde lo dejó.",
+      "texto": "340 páginas en tapa blanda forman Alianza De Amor Con El Corazón De Jesús..., de Henri Ramière, en la edición de Legare Street Press del 2023-07-18. Está en castellano y es el único formato disponible para este volumen devocional.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al lado de Mes Del Sagrado Corazón De Jesús..., ambos títulos nombran el Corazón De Jesús, pero uno habla de alianza de amor y el otro de un mes. La diferencia está en esa forma de organizar la devoción.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021168337"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3211169ca32340a8",
+  "fuente_hash": "9d04d45d5cb99062",
   "origen": "meta-web"
 }

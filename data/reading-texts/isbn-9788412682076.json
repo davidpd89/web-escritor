@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las guerras secretas: 28 encaja con quien acepta una inmersión larga en misterio: 540 páginas de Esteban Bentancour en Insólita Editorial. Pide constancia y ratos largos, porque no se despacha en dos tardes ni funciona como lectura suelta entre trayectos. No encaja con quien busca un libro breve, infantil o de consulta rápida.",
+      "texto": "Esteban Bentancour firma Las guerras secretas: 28, de 540 páginas entre misterio y thriller y ciencia ficción, en Insólita Editorial. El título lo identifica como el n.º 28, un dato decisivo para el orden de lectura. La fecha registrada es 2025-03-31.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
         "autores",
-        "editorial"
+        "titulo",
+        "numero_paginas",
+        "categorias",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las guerras secretas: 28, de Esteban Bentancour, solo está en tapa blanda en Insólita Editorial, sin Kindle ni audiolibro que alivien sus 540 páginas. La cubierta flexible ayuda a abrir un volumen grueso y a leerlo apoyado en casa, pero en mochila ocupa y pesa como lectura larga, no como libro de bolsillo. Encaja si se acepta papel y sesiones largas en sillón o cama; no encaja si se quiere llevar a diario o escuchar en desplazamientos.",
+      "texto": "Insólita Editorial registra Las guerras secretas: 28, de Esteban Bentancour, solo en tapa blanda. Son 540 páginas en castellano, con fecha de 2025-03-31. No aparece Kindle ni audiolibro para una entrega tan extensa.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anfitrión cero: 17 (Quasar), de Antonio Arteaga, comparte numeración alta con Las guerras secretas: 28. Disolución (Ciencia Ficción), de Nicholas Binge, nombra la ciencia ficción en el título, mientras Esteban Bentancour nombra guerras secretas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412985993",
+        "isbn-9788445021941"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "292ac40a05e00dab",
+  "fuente_hash": "c279dc2f1081f27d",
   "origen": "meta-web"
 }

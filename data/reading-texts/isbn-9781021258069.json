@@ -4,36 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a lectores interesados en la tradición poética escandinava y en la dimensión espiritual de los textos antiguos. Su planteamiento como traducción literaria lo diferencia de las novelas de fantasía contemporánea y de las narraciones infantiles.",
+      "texto": "Los Eddas, Traducción Del Antiguo Idioma Escandinavo...y Al Español Con Vista De Otras Versiones... se centra en los Eddas y en su traducción del antiguo idioma escandinavo al español. La obra de A de Los Rios pertenece al ámbito de la poesía y la religión y espiritualidad, y su título destaca la consulta de otras versiones como parte del trabajo de traducción.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Legare Street Press publicó esta edición en castellano en 2023, con 496 páginas y cubierta flexible. El título identifica el trabajo de traducción desde el antiguo idioma escandinavo y la consideración de otras versiones durante ese proceso.",
+      "texto": "La traducción de los Eddas del antiguo idioma escandinavo al español, con referencia a otras versiones, identifica el contenido de esta publicación atribuida a A de Los Rios. Legare Street Press la publicó el 18 de julio de 2023 con el ISBN 9781021258069, que permite distinguirla de otras publicaciones de los Eddas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
         "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion",
-        "titulo"
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 496 páginas para la lectura de los textos traducidos. Permite señalar fragmentos con marcadores y volver a ellos durante una relectura de carácter literario.",
+      "texto": "Las 496 páginas de Los Eddas, Traducción Del Antiguo Idioma Escandinavo...y Al Español Con Vista De Otras Versiones... se presentan en tapa blanda. Legare Street Press publica esta edición en castellano, con una encuadernación identificada como tapa blanda y el texto de traducción anunciado en el título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Eddas: Traducción Del Antiguo Idioma Scandinavo, Premiada Por El Rey De Suecia Con La Medalla De Oro, Y Al Español, Con Vista De Otras Versiones... comparte con el volumen de A de Los Rios el texto de los Eddas y su traducción al español a partir del antiguo idioma escandinavo. El título atribuido a Angel de Los Ríos Y Ríos añade una referencia al Rey De Suecia y a la Medalla De Oro, mientras que el de A de Los Rios destaca la traducción y la consulta de otras versiones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021171894"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "608d521407a1b8db",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -4,32 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes interesados en la introspección, las emociones contradictorias y las confesiones personales trasladadas a la ficción. Su estructura fragmentaria se aleja de las novelas que desarrollan una única trama de manera continua.",
+      "texto": "María Escudero Muñoz, bajo el seudónimo de Júpiter, mezcla diario íntimo y ficción en Reflexiones de una loca. Sus entradas hablan de sentir demasiado, verdades incómodas y confesiones sin corrección política, para quien lee relatos confesionales.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina la escritura de diario íntimo con relatos de ficción y reflexiones personales. El interés narrativo recae sobre la experiencia emocional y los pensamientos incómodos, expresados mediante confesiones y situaciones que incorporan elementos del absurdo.",
+      "texto": "Reflexiones de una loca ganó en 2025 el certamen otoñal de la Villa de Chiva, en su edición XXXIV. Su estructura combina diario íntimo y ficción, con confesiones firmadas por María bajo el seudónimo de Júpiter.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 152 páginas y permite llevar el volumen durante desplazamientos. La combinación de entradas de diario y relatos facilita distribuir la lectura en sesiones independientes y retomar el libro en distintos momentos.",
+      "texto": "Npq Editores publica Reflexiones de una loca en tapa blanda de 152 páginas. María Escudero Muñoz firma esta edición en castellano, fechada el 2026-11-10, entre diario íntimo y relatos.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las horas quietas: Relatos cortos: 245 (Narrativa), de Elia García Domingo, comparte la colección de relatos breves. Reflexiones de una loca añade el diario íntimo y la firma de Júpiter como marco confesional.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388497438"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e26fc3ce38257c22",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

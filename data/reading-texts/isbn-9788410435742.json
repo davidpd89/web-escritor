@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Cómic y novela gráfica que buscan biografías en formato visual; Escobar: El Patrón: 6 (Marea gráfica) de Guido Piccoli, Giuseppe Palumbo condensa una vida en 136 páginas. No encaja con quien quiere novela extensa o con público infantil, porque su materia es criminal y biográfica.",
+      "texto": "Escobar: El Patrón: 6 (Marea gráfica) presenta la figura de Escobar mediante el formato de cómic biográfico. Guido Piccoli y Giuseppe Palumbo firman una obra para lectores adultos interesados en personajes históricos tratados a través de la narración gráfica. El título incorpora el número 6 dentro de la colección Marea gráfica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 136 páginas que protegen mejor la ilustración en lecturas repetidas. La edición de Altamarea Ediciones en tapa dura funciona para lectura en mesa y para regalo.",
+      "texto": "Escobar: El Patrón: 6 (Marea gráfica) tiene una edición en tapa dura de 136 páginas, publicada por Altamarea Ediciones. El volumen está en castellano, pertenece a Marea gráfica y lleva el ISBN 9788410435742.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Chaplin contra John Edgar Hoover (Claqueta), de Laurent Seksik y David François, comparte con Escobar: El Patrón: 6 (Marea gráfica) el tratamiento gráfico de figuras históricas. La primera obra plantea desde su título un enfrentamiento entre Chaplin y John Edgar Hoover, mientras que Guido Piccoli y Giuseppe Palumbo centran su libro en Escobar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412663174"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1872f253e53b95cb",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791387546700",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Historia del Arte argentino y latinoamericano y busca un recorrido centrado en un pintor entre la selva y la ciudad. Un pintor entre la selva y la ciudad. (Historia del Arte argentino y latinoamericano), de Nicolás Miranda, se mueve entre Manuales y formación y Arte y diseño. No encaja con quien espera una novela o una biografía novelada.",
+      "texto": "La relación entre la figura de un pintor, la selva y la ciudad es el eje de Un pintor entre la selva y la ciudad. (Historia del Arte argentino y latinoamericano). Nicolás Miranda sitúa su trabajo en el estudio del arte argentino y latinoamericano, dirigido a lectores adultos interesados en la historia artística de esta región.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, en edición de Miño y Dávila, con 146 páginas. Ese volumen se lleva con facilidad y se maneja bien para consulta y subrayado.",
+      "texto": "Un pintor entre la selva y la ciudad. (Historia del Arte argentino y latinoamericano) se publica en tapa blanda, con 146 páginas. Miño y Dávila presenta esta edición en castellano de la obra de Nicolás Miranda, identificada con el ISBN 9791387546700.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dialéctica de la estetización: Ensayos sobre la relación entre el arte y la vida (Biblioteca de Filosofía) comparte con Un pintor entre la selva y la ciudad. (Historia del Arte argentino y latinoamericano) el interés por relacionar la creación artística con otros ámbitos de la experiencia. La primera obra plantea ensayos sobre arte y vida, mientras Nicolás Miranda sitúa su estudio en la historia del arte argentino y latinoamericano y en el contraste entre selva y ciudad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788425454257"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07977046d5b2bc2f",
-  "origen": "meta-web"
+  "fuente_hash": "3e389aab4b45415f",
+  "origen": "copilot-web"
 }

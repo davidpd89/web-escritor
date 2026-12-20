@@ -4,34 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la narrativa contemporánea en castellano y busca la voz de Henar Álvarez en formato de bolsillo. No encaja con quien espera ensayo académico, manual o literatura infantil.",
+      "texto": "Ansia: Edición limitada a precio especial (Colección Especial), de Henar Álvarez, pertenece a la narrativa contemporánea. Su clasificación sitúa la obra entre las lecturas de ficción vinculadas a este género, mientras la denominación Colección Especial identifica una presentación editorial concreta.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta es la edición de Booket en libro de bolsillo de Ansia: Edición limitada a precio especial (Colección Especial). Consta de 256 páginas y forma parte de la Colección Especial, lo que la distingue de otras ediciones en cartoné o tapa dura.",
+      "texto": "La condición de edición limitada a precio especial distingue esta versión de Ansia: Edición limitada a precio especial (Colección Especial). Booket la publica dentro de Colección Especial, en castellano, con fecha de publicación de junio de 2025 y el ISBN 9788408304425.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
         "titulo",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 256 páginas pesan poco y caben en bolso o mochila para trayectos y relecturas. Ese formato único de bolsillo prima la portabilidad frente a una edición de regalo.",
+      "texto": "Ansia: Edición limitada a precio especial (Colección Especial) se presenta como libro de bolsillo con encuadernación de tapa blanda. La edición de Booket contiene 256 páginas y corresponde al formato impreso identificado para esta publicación de Henar Álvarez.",
       "evidencias": [
+        "titulo",
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Candela: Edición limitada a precio especial (Colección Especial) comparte con Ansia: Edición limitada a precio especial (Colección Especial) la presentación como edición limitada dentro de Colección Especial. La diferencia identificable es la obra y su autoría: Candela corresponde a Juan del Val y Ansia a Henar Álvarez. Ambas mantienen la misma denominación editorial para esta versión.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467082135"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f345641f0815e6e2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

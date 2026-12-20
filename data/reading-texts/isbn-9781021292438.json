@@ -1,30 +1,44 @@
 {
   "id": "isbn-9781021292438",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de derecho que quieren un comentario académico y forense a las instituciones imperiales de Justiniano. No encaja con quien busca una lectura breve, porque este volumen tiene 810 páginas.",
+      "texto": "Justiniano y los cuatro libros de sus Instituciones Imperiales son el objeto del comentario académico y forense de Arnoldus Vinnius. El título lo identifica como Volume 2 y nombra a Arnaldo Vinnio como jurisconsulto comentado. Con 810 páginas, atiende a quien sigue ese comentario libro a libro.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda suma 810 páginas del comentario de Arnoldus Vinnius a los cuatro libros de las instituciones imperiales de Justiniano. Conviene para consulta en casa o en biblioteca personal, abriendo por el pasaje que se estudia y dejando marcas de trabajo. Llevarlo a diario o leerlo en trayectos cortos resulta incómodo por su volumen.",
+      "texto": "810 páginas en tapa blanda forman el Volume 2 del comentario de Arnoldus Vinnius a las Instituciones Imperiales de Justiniano. Legare Street Press lo editó en castellano el 2023-07-18. Es el único formato para este tomo extenso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho Diplomático: Curso. Negociaciones Diplomáticas, Congresos, Extradicción (sic), Reglamento Y Convenciones Consulares, Politica General, Y Arbitraje..., de José Pardo Y Barreda, es un curso diplomático. Arnoldus Vinnius comenta en cambio los cuatro libros de las Instituciones Imperiales de Justiniano.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021297556"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "70c310372d2e0572",
+  "fuente_hash": "6eb83cee03e4d636",
   "origen": "meta-web"
 }

@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apropiado para lectores jóvenes y seguidores del universo mágico que quieran explorar libros ficticios procedentes de ese entorno. Quien busque una narración continua o la continuación de la saga principal hallará aquí una recopilación en estuche de textos complementarios.",
+      "texto": "Biblioteca Hogwarts reúne lecturas complementarias del universo Harry Potter para el público infantil y juvenil. El estuche de J.K. Rowling incluye Animales fantásticos y dónde encontrarlos, una obra sobre Quidditch y los cuentos de Beedle el bardo, con contenidos centrados en criaturas, deporte mágico y relatos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter), que se vende por separado, esta edición estuche recopila varios títulos de J.K. Rowling como Los cuentos de Beedle el bardo y el texto sobre Quidditch.",
+      "texto": "Estuche Biblioteca de Hogwarts: contiene: Animales fantásticos | Los cuentos de Beedle el bardo | Quidditch a través de los tiempos (Harry Potter) presenta las mismas tres obras complementarias que Biblioteca Hogwarts. Ambos estuches reúnen materiales sobre criaturas fantásticas, Quidditch y cuentos de Beedle el bardo; la edición de Penguin Bolsillo se identifica específicamente como libro de bolsillo.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "edicion",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788466395687",
-        "isbn-9788418796746"
+        "isbn-9788466395724"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3bc31eb05a331791",
-  "origen": "gemini-api:gemini-flash-latest"
+  "origen": "copilot-web"
 }

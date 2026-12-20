@@ -4,34 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores adultos interesados en preparar recetas con freidora de aire. Su enfoque en este aparato de cocina lo diferencia de los recetarios generales y lo hace menos adecuado para quienes buscan técnicas culinarias sin un utensilio concreto.",
+      "texto": "Quienes cocinan con freidora de aire y buscan un recetario orientado a cocina saludable tienen aquí el sexto volumen de 100% Saludable. La firma Bardi Carla bajo el sello Libsa, dentro del cruce entre cocina y ocio.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Air Fryer: 100 Recetas: 6 (100% Saludable) reúne, según su título, 100 recetas relacionadas con la freidora de aire. Bardi Carla firma este volumen de 192 páginas, concebido como un recetario para consultar al elegir y preparar platos con ese aparato.",
+      "texto": "Cien recetas pensadas para freidora de aire articulan este recetario de enfoque saludable firmado por Bardi Carla. El título lo sitúa como entrega número 6 de la serie 100% Saludable, enmarcado en Cocina y Ocio y tiempo libre. Publicado por Libsa en castellano el 2025-06-11, funciona como repertorio de consulta rápida para elaboraciones en este electrodoméstico.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en tapa dura, con 192 páginas y edición de Libsa. Esta encuadernación proporciona una cubierta rígida para un libro que puede consultarse repetidamente en la cocina, y también permite regalarlo como volumen físico.",
+      "texto": "Tapa dura y 192 páginas definen el ejemplar de Libsa en castellano para el ISBN 9788466244923. El registro fija Tapa dura como único formato disponible, con fecha de publicación 2025-06-11 y sin opción en tapa blanda ni electrónica. Sirve si prefieres un recetario de Bardi Carla con encuadernación rígida para tener junto a la freidora de aire.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "edicion"
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Cocina y Ponte en Forma: 90 Recetas con IG Bajo y 80 Ejercicios: 8 (Salud y Bienestar) comparte el interés por recetas vinculadas al bienestar, pero se ciñe a la freidora de aire sin añadir rutinas de ejercicio. Respecto a Dulces veganos: 4 (Cocina Saludable), amplía el repertorio más allá de la repostería vegana.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466244336",
+        "isbn-9788466237505"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5a559abaf5ba31fb",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

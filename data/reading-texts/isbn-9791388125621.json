@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee novela histórica y le atrae una estructura anunciada como tres encuentros, dos retratos y una guerra, en 240 páginas de Juan Checa Giménez. No encaja con quien busca una historia actual ni con quien quiere una lectura muy breve de una tarde. El número 1 del título lo identifica como inicio o primera parte.",
+      "texto": "Tres encuentros, dos retratos y una guerra: 1 pertenece a la novela histórica y anuncia una narración vinculada a encuentros personales y un conflicto bélico. Juan Checa Giménez utiliza esos elementos en el título, que identifica la obra como el n.º 1, para situarla dentro de una propuesta de ficción histórica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace llevadero un volumen de 240 páginas para leer en casa, en viaje o en transporte sin cargar una cubierta rígida. Se guarda bien junto a otras novelas históricas y se presta con facilidad si se quiere comentar la guerra que anuncia el título. Para subrayar nombres o fechas, el papel flexible ayuda.",
+      "texto": "Las 240 páginas de Tres encuentros, dos retratos y una guerra: 1 se presentan en tapa blanda. Editorial ECU publica el volumen en castellano, con el ISBN 9791388125621 y fecha editorial del 28 de septiembre de 2026.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hombre de la Leica: La conspiración golpista que dio origen a la guerra civil española (Popular) comparte con Tres encuentros, dos retratos y una guerra: 1 la presencia de un conflicto bélico como asunto narrativo. Fermin Javier Goñi Miguel identifica expresamente la guerra civil española y sus antecedentes; Juan Checa Giménez anuncia una guerra junto a encuentros y retratos, con el número 1 incorporado al título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788437508481"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8b0bc56b69197e8a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

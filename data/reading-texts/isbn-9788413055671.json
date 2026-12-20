@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores interesados en la naturaleza de lo sagrado y en las relaciones entre religión y pensamiento filosófico. Su atención a los componentes racionales e irracionales de lo divino responde a una búsqueda de comprensión conceptual, más que a la necesidad de ejercicios espirituales cotidianos.",
+      "texto": "Lo irracional en la idea de lo divino y su relación con lo racional es el eje para quien busca reflexión teórica, no relatos mitológicos. Rudolf Otto firma Lo santo dentro de El velo de Isis.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 208 páginas de la edición en tapa blanda permiten trabajar con el texto mediante subrayados y anotaciones sobre los conceptos religiosos y filosóficos. En Kindle, la búsqueda de palabras facilita recuperar pasajes durante la relectura y consultar términos recurrentes.",
+      "texto": "208 páginas forman la versión en tapa blanda de Ediciones Nowtilus. También puede elegirse en Kindle.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las variedades de la experiencia religiosa: Un estudio de la naturaleza humana (El velo de Isis), de William James, aborda la experiencia religiosa desde la naturaleza humana. Rudolf Otto, en cambio, se concentra en lo irracional de lo divino frente a lo racional.",
+      "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413055688"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1916cab556aa7dd0",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

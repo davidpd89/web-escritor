@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manuela, de Esther Oñate, es un libro infantil de solo 32 páginas de Narval Editores S.l. Su extensión encaja con una lectura compartida breve, para terminarla en una sesión. Quien busque capítulos largos o lectura juvenil encontrará una extensión mucho menor.",
+      "texto": "Manuela, de Esther Oñate, es un libro infantil de 32 páginas publicado por Narval Editores S.l. Esa extensión breve define su lectura frente a novelas infantiles más largas.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
         "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "32 páginas en tapa dura de Narval Editores S.l. resisten el manoseo propio de la lectura infantil compartida. La cubierta rígida protege un volumen tan breve al guardarlo entre otros libros. Ese formato facilita también regalarlo.",
+      "texto": "32 páginas en tapa dura, ISBN 9791399115710, forman la edición de Narval Editores S.l. de Manuela, de Esther Oñate. Es el único formato anunciado para este libro infantil en castellano fechado el 2026-02-11. No consta tapa blanda, Kindle ni audiolibro entre las opciones.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "isbn13",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A dormir (Abrazalibro), de Susaeta Ediciones, anuncia el momento de dormir en su título y en Abrazalibro. Manuela, de Esther Oñate, se presenta solo con el nombre Manuela, sin esa indicación de uso nocturno.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370340629"
       ]
     }
   ],

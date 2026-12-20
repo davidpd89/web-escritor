@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Taiga y su familia para siempre, de Yaniliz Negrón, está pensado para público infantil y pone en el centro a Taiga y su familia. Sus 29 páginas lo sitúan en una lectura corta para compartir en casa, no en una novela juvenil por capítulos. Quien busque preguntas y curiosidades o juegos encontrará otro tipo de contenido en este catálogo.",
+      "texto": "Taiga y su familia para siempre es una lectura infantil centrada, desde su título, en Taiga y su vínculo familiar. Yaniliz Negrón firma esta obra de 29 páginas, una extensión breve dentro de los libros destinados al público infantil.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa blanda, en Little Blackcat Books, con 29 páginas. Es ligero para llevar en una mochila pequeña y para leer en casa sin que pese en las manos infantiles. Si se va a releer a diario, conviene tener en cuenta que la cubierta no es rígida.",
+      "texto": "Taiga y su familia para siempre se publica en tapa blanda, con 29 páginas. Little Blackcat Books edita el libro en castellano, con ISBN 9798998892318 y fecha de publicación 2025-06-25.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Muegano, de Jaque Jours, comparte con Taiga y su familia para siempre su presencia entre las lecturas infantiles del catálogo. La obra de Yaniliz Negrón identifica expresamente a Taiga y su familia como asunto, mientras que Los Muegano presenta desde su título a un grupo denominado Los Muegano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798893380279"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "86e111b71b743318",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

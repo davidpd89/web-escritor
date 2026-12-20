@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a adultos que desean comprender su propio envejecimiento o acompañar a familiares mayores. Aborda decisiones relacionadas con la dependencia, los cuidados y la autonomía personal, desde una perspectiva distinta a la de los libros centrados en rejuvenecer o mejorar la condición física.",
+      "texto": "Ignasi Coll Rolduá, médico geriatra, plantea dependencia, demencia, ayuda a los padres y posible residencia. Quien acompaña a personas mayores y duda hasta dónde ayudar sin decidir por ellas tiene esas preguntas concretas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece 240 páginas en un ejemplar que puede compartirse entre familiares y utilizarse para comentar cuestiones relacionadas con los cuidados. La edición Kindle facilita la lectura en dispositivos compatibles, con posibilidad de ajustar el tamaño del texto según las necesidades del lector.",
+      "texto": "240 páginas en tapa blanda y versión en Kindle ofrece Harpercollins para Cuando los años nos cambian la vida. Ignasi Coll Rolduá lo publica el 2027-01-08 sobre envejecimiento, dignidad, bienestar y autonomía. No consta audiolibro, así que las conversaciones con pacientes y médicos residentes se leen en papel o pantalla.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Suplementos para vivir más y mejor: Longevidad saludable con más ciencia y menos humo (Gastronomía y Nutrición) se centra en suplementos y longevidad. Cuando los años nos cambian la vida trata acompañar el envejecimiento, la dependencia y la demencia con Ignasi Coll Rolduá.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387775810"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "55221f9b5124e41a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

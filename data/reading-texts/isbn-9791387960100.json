@@ -1,31 +1,45 @@
 {
   "id": "isbn-9791387960100",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en arte y diseño que quieren conocer la obra de Ruth Asawa en un volumen de consulta. La edición de La Fábrica Editorial reúne la retrospectiva en 316 páginas, por lo que pide tiempo para mirar las imágenes con calma. Quien busque una biografía novelada o una novela no encontrará aquí ese planteamiento.",
+      "texto": "Ruth Asawa.: Retrospectiva. (Libros de Autor.) reúne una retrospectiva bajo el nombre de Ruth Asawa. Quien sigue monografías de artista en la colección Libros de Autor tiene aquí ese planteamiento, con 316 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, en la edición de La Fábrica Editorial en castellano. Sus 316 páginas se prestan a la consulta en casa y a la conservación en la estantería. Al no figurar edición digital, quien quiera leerlo en el móvil tendrá que recurrir al ejemplar en papel.",
+      "texto": "316 páginas en tapa dura componen la retrospectiva de Ruth Asawa que La Fábrica Editorial publica en castellano el 29 de abril de 2026. La referencia 9791387960100 corresponde a esa encuadernación dentro de Libros de Autor. Kindle, audiolibro y tapa blanda quedan fuera de los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "autores",
         "editorial",
-        "edicion"
+        "sinopsis_editorial",
+        "isbn13",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asunción Bastida.: Barcelona y la alta costura. (Libros de autor.) comparte colección con Ruth Asawa.: Retrospectiva. (Libros de Autor.), pero cambia artista y territorio, de Ruth Asawa a Barcelona y la alta costura. Expresionismo Español en tres actos.: Goya, Gutiérrez Solana, Rando. (Libros de autor) reparte el foco entre tres nombres, frente a la retrospectiva de una sola autora.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387960377",
+        "isbn-9788410024571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8bf010cd2e7f8e8d",
+  "fuente_hash": "5f5c9079f515b525",
   "origen": "meta-web"
 }

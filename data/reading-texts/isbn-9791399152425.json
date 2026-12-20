@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic en castellano con fantasía y humor, porque Mago Kaka está firmado por Christian Espin Esppolch y tiene 192 páginas en edición de Grafito Editorial. No encaja si se espera novela solo con texto o un ensayo, ya que la ficha lo sitúa en cómic y novela gráfica.",
+      "texto": "Modonostro alberga a un mago que invoca monos para que cumplan sus deseos, lejos del hechicero noble y poderoso. Quien busque cómic de humor escatológico encontrará circo, bebé y enemigo en la misma trama.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Sobre su cabeza lleva el único objeto mágico del planeta, codiciado por hechiceros ancianos y monstruos gigantes. Aun así, el mago de Modonostro prefiere invocar monos y seguir a su bola.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con 192 páginas de Grafito Editorial. Esa tapa blanda de Mago Kaka se abre bien para viñetas y aguanta el uso repetido mejor que una edición digital sin paginación fija.",
+      "texto": "192 páginas en tapa blanda de Grafito Editorial recogen las andanzas del mago de Modonostro y sus monos sirvientes. Christian Espin Esppolch firma Mago Kaka en castellano, sin otro formato disponible. La fecha editorial es 2027-02-25.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
+        "sinopsis_editorial",
+        "autores",
+        "titulo",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Babs nº 01: 1 (Humor), de Garth Ennis, Jacen Burrows, Andy Troy y Lee Loughridge, se presenta dentro de Humor. Mago Kaka se diferencia por Modonostro, los monos sirvientes y el objeto mágico llevado sobre la cabeza.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388101274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a94db7c3dcdd331",
+  "fuente_hash": "e09cbe00af428746",
   "origen": "meta-web"
 }

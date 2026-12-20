@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan poesía en castellano y un volumen breve de 64 páginas de Helena Mariño. No encaja con quien espera novela o ensayo extenso, porque Mira la palabra cómo brilla (Poesía) pertenece a poesía y se presenta en tapa blanda de Editorial Pre-Textos.",
+      "texto": "La palabra y su capacidad expresiva ocupan el centro de Mira la palabra cómo brilla (Poesía). Helena Mariño firma un poemario cuyo título dirige la atención hacia el propio lenguaje, una característica relevante para lectores interesados en la poesía que reflexiona sobre su materia verbal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, y sus 64 páginas lo hacen ligero para llevar y subrayar. La edición de Editorial Pre-Textos en tapa blanda mantiene el formato habitual de poemario para lectura pausada.",
+      "texto": "Mira la palabra cómo brilla (Poesía) reúne 64 páginas en una encuadernación de tapa blanda. Editorial Pre-Textos publica este poemario de Helena Mariño en castellano, con fecha del 26 de agosto de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Así procede el pájaro (El pájaro solitario) comparte con Mira la palabra cómo brilla (Poesía) el uso de una imagen concreta como núcleo del título poético. Juan Antonio Bernier recurre al pájaro y a su comportamiento, mientras que Helena Mariño pone el foco en la palabra y su brillo. Atlántida (Poesía), de Nieves Chillón, introduce en cambio un referente geográfico y mítico desde su propio título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388054037",
+        "isbn-9791388054112"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a4dad32136ab43ce",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

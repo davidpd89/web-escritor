@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791387534233",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una historia personal de superación contada por Carla Maronda. No encaja con quien espera una novela de ficción ni un manual con ejercicios, porque el subtítulo lo presenta como la historia de una joven que decide vivir sin límites.",
+      "texto": "Carla Maronda cuenta en primera persona la historia de una joven que decide vivir sin límites. Quien busca un relato de superación contado por su protagonista, y no un manual de ejercicios, encuentra aquí ese enfoque biográfico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,19 +13,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción es Tapa blanda, en la edición de Kailas Editorial en castellano. Las 272 páginas de Carla Maronda se leen bien por tramos fuera de casa porque el libro se flexiona y pesa menos que una cubierta rígida, aunque esa misma cubierta marca antes las esquinas si va suelto en el bolso. Para regalar El día que volví a abrir los ojos como historia de superación, es un formato de lectura personal más que de pieza para conservar intacta.",
+      "texto": "Kailas Editorial publica El día que volví a abrir los ojos en tapa blanda, con 272 páginas. No consta otra encuadernación ni versión en Kindle o audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "numero_paginas",
-        "autores",
-        "titulo"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tras las palabras: Vivir con escriptofobia, de Ángela Llamí, también parte de una experiencia personal nombrada en el título. Frente a ese foco en la escriptofobia, Carla Maronda plantea su historia como decisión de vivir sin límites.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409962440"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3d0e43bfb53684d",
+  "fuente_hash": "62b5f942626cb293",
   "origen": "meta-web"
 }

@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que buscan una novela completa de Mónica Munch, de 358 páginas, y no una recopilación de relatos. La edición de Titanium Editorial lo sitúa también junto a la narrativa contemporánea, según consta en su ficha editorial. Quien prefiera lectura infantil, poesía o un libro de menos de cien páginas tendrá que mirar hacia otro título.",
+      "texto": "Mónica Munch titula su novela Cuento sin hadas y la editorial la sitúa en misterio y narrativa contemporánea. Quien busque misterio sin marco de cuento de hadas, a juzgar por el título, encuentra aquí esa propuesta.",
       "evidencias": [
         "autores",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuento sin hadas, de Mónica Munch, se ofrece solo en tapa blanda en la edición en castellano de Titanium Editorial, publicada el 2024-10-14. Con 358 páginas, la cubierta flexible aligera el volumen para leer por capítulos en casa, en el transporte o en la cama sin la rigidez de una tapa dura. No figura Kindle ni audiolibro entre los formatos disponibles, así que quien lea en el móvil tendrá que optar por el ejemplar en papel.",
+      "texto": "Cuento sin hadas, de Mónica Munch, ocupa 358 páginas en Titanium Editorial. La publicación data del 2024-10-14, en castellano. Solo consta tapa blanda entre los formatos disponibles.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "editorial",
         "fecha_publicacion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alta tensión (Serie Negra), de Harlan Coben, se presenta dentro de Serie Negra. Cuento sin hadas, de Mónica Munch, se diferencia por publicarse en Titanium Editorial y por su título negador del cuento de hadas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410989931"
       ]
     }
   ],

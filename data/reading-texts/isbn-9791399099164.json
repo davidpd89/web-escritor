@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poesía extensa es lo que marca La mujer de esparto: 57 (Colección Perversa), de Juan Manuel Navarro Alfaro, con 322 páginas. Quien lee poesía en libros largos encaja; quien busca cien poemas breves para matar el tiempo tiene otra opción.",
+      "texto": "La mujer de esparto: 57 (Colección Perversa) es una obra poética de Juan Manuel Navarro Alfaro. Su título utiliza la imagen de una mujer asociada al esparto, un material vegetal, y la identifica con Colección Perversa. Se orienta a lectores adultos interesados en poesía que emplea imágenes materiales y corporales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Juan Manuel Navarro Alfaro suma 322 páginas de poesía en tapa blanda de Averso Poesía. Es un poemario largo para leer con marcapáginas, volver a textos concretos y dejarlo abierto en casa más que para terminarlo en un trayecto. Al limitarse los formatos disponibles al papel, la lectura en pantalla queda fuera.",
+      "texto": "La mujer de esparto: 57 (Colección Perversa) cuenta con 322 páginas en tapa blanda. Averso Poesía publica esta edición en castellano de Juan Manuel Navarro Alfaro, fechada en enero de 2026. El título incorpora la identificación 57 (Colección Perversa), que distingue este volumen dentro de la colección.",
       "evidencias": [
+        "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias",
         "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Grietas de cristal: 56 (Colección Perversa) comparte con La mujer de esparto: 57 (Colección Perversa) el empleo de materiales concretos como imágenes poéticas. Alba Muñoz Carbonell utiliza el cristal y sus grietas, mientras que Juan Manuel Navarro Alfaro recurre al esparto asociado a una figura femenina. Ambos títulos pertenecen a Colección Perversa, pero anuncian imágenes centrales diferentes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399099140"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d33487f032e04c90",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

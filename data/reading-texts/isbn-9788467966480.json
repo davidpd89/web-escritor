@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bonitas (Nuevo pvp): 1 (Astronave), de Stacy Mcanulty, Joanne Lew-Vr, encaja con lectores infantiles que buscan un cómic breve de 32 páginas. Quien busca una novela infantil extensa o un libro para adultos puede no encontrar aquí esa lectura.",
+      "texto": "Stacy Mcanulty y Joanne Lew-Vr firman Bonitas (Nuevo pvp): 1 (Astronave), título infantil de 32 páginas. Astronave marca la colección de este primer número indicado en el título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 32 páginas aguantan la lectura repetida y el regalo, con un ejemplar resistente para manos pequeñas. Es el único formato disponible en esta edición de Norma Editorial.",
+      "texto": "Norma Editorial publica Bonitas (Nuevo pvp): 1 (Astronave) en tapa dura. El álbum consta de 32 páginas y los formatos disponibles recoge solo esa presentación.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En Un tarro de Cristal (SIN COLECCION), de Deborah Marcero, contrasta con Bonitas (Nuevo pvp): 1 (Astronave) en la marca de colección. Bonitas lleva Astronave y número 1; el otro título anuncia SIN COLECCION.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467943375"
       ]
     }
   ],

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788445142721",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Instante, tan claro. Ecos del 27 en el arte último, de Carlos Delgado Mayordomo, encaja con quien busca arte y diseño y el tema que indica su propio título. No encaja con quien espera novela, manual práctico o memorias personales.",
+      "texto": "Los ecos del 27 en el arte último constituyen el asunto de Instante, tan claro. Ecos del 27 en el arte último, de Carlos Delgado Mayordomo. El libro relaciona esa referencia cultural con el arte, por lo que se sitúa entre las lecturas dedicadas a las conexiones entre movimientos culturales y manifestaciones artísticas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,21 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Instante, tan claro. Ecos del 27 en el arte último, de Carlos Delgado Mayordomo, está en Tapa blanda de Comunidad de Madrid. Publicaciones Oficiales con 160 páginas. Ese formato en castellano resulta ligero para llevar a salas y bibliotecas y deja subrayar y hojear las partes de arte y diseño sin añadir volumen.",
+      "texto": "Comunidad de Madrid. Publicaciones Oficiales edita Instante, tan claro. Ecos del 27 en el arte último en tapa blanda. El volumen tiene 160 páginas en castellano, ISBN 9788445142721 y fecha de publicación del 29 de septiembre de 2026.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Del oro y la plata. Cervantes y la generación del 27, de Javier Huerta Calvo, José Montero Reguera, Adrián Sáez, Epicteto Díaz-Navarro y Víctor García Soria, comparte con Instante, tan claro. Ecos del 27 en el arte último la referencia al 27. La diferencia está en el objeto de estudio: Carlos Delgado Mayordomo relaciona ese legado con el arte último, mientras que el otro libro establece una conexión entre Cervantes y la generación del 27.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
-        "idioma",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445142738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4c504be4226078b2",
-  "origen": "meta-web"
+  "fuente_hash": "a8d695ad81866e29",
+  "origen": "copilot-web"
 }

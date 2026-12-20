@@ -1,33 +1,35 @@
 {
   "id": "isbn-9791388200489",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la serie de Eme Moragues y quiere el volumen dedicado a Georg Friedrich Händel dentro de arte y diseño; el título lo identifica como el n.º IV. No encaja con quien busca una biografía extensa o ficción, porque son 65 páginas en castellano centradas en obra musical.",
+      "texto": "Georg Friedrich Händel encabeza el Vol. IV firmado por Eme Moragues y clasificado en Arte y diseño. Es una entrega temprana para quien sigue Obra musical eme moragues por orden numérico, en la edición de El Séptimo Cielo del 2026-10-01. El nombre completo del título ayuda a localizarla sin acortarlo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "De momento solo está en Tapa blanda, en edición de El Séptimo Cielo con 65 páginas. Ese formato ligero se guarda fácil junto a los otros volúmenes y sirve para consulta rápida.",
+      "texto": "65 páginas alcanza la tapa blanda editada por El Séptimo Cielo. Para Georg Friedrich Händel no consta Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Obra musical eme moragues: Vol VIII + Franz Schubert, de Eme Moragues, mantiene autor y colección, cambia el compositor de referencia de Händel a Schubert. Frente a Obra musical eme moragues: Vol. I + ludwig van Beethoven, de Eme Moragues, comparte estructura breve en tapa blanda, pero este volumen IV se centra en el barroco y no en Beethoven.",
+      "texto": "Obra musical eme moragues: Vol. IX + Johann Strauss sigue el mismo patrón de volumen y nombre. Este se sitúa antes, en el IV, con Georg Friedrich Händel como referencia del título.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388200526",
@@ -40,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a24c4f4afa1a682b",
+  "fuente_hash": "a9e673b00d046fa4",
   "origen": "meta-web"
 }

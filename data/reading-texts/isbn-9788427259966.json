@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que siguen la serie de Enid Blyton y buscan fantasía y aventuras en el árbol. El título lo identifica como el n.º 3 y sus 256 páginas piden lectura autónoma por capítulos, no álbum para primeros lectores.",
+      "texto": "El título lo identifica como el n.º 3 dentro de la obra de Enid Blyton, Arbol muy muy lejano 3. Habitantes del (Inolvidables). Su registro en Molino reúne fantasía y aventuras pensadas para lectura infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 256 páginas de Molino se llevan fácil al colegio y se abren bien para leer por entregas. No hay edición en tapa dura ni Kindle, así que la rústica es la única opción para este volumen.",
+      "texto": "Doscientas cincuenta y seis páginas vertebran Arbol muy muy lejano 3. Habitantes del (Inolvidables) en la edición de tapa blanda de Molino. Apareció el 2026-10-02 en castellano como única opción listada.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Arbol muy muy lejano 2. Arbol magico, el (Inolvidables), de Enid Blyton, continúa la misma línea de la autora en el tramo anterior de la serie. En contraste con Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids), de Tui T. Sutherland, no se apoya en el formato de novela gráfica.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427259898",
+        "isbn-9788427223516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1d1e73ef9ecb3ec9",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

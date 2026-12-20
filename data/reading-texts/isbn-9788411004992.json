@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sal: Historia de la única piedra comestible, de Mark Kurlansky, se orienta a lectores de historia interesados en el estudio de un material cotidiano desde una perspectiva de divulgación. Sus 576 páginas corresponden a una lectura extensa de no ficción. Por su temática histórica y científica, encaja menos con quien busca recetas de cocina o una narración de aventuras.",
+      "texto": "Quien busque divulgación científica e historia en torno a la sal encontrará en Sal: Historia de la única piedra comestible, de Mark Kurlansky, una obra de 576 páginas. Su planteamiento encaja con lectores interesados en el recorrido de este elemento desde la ciencia y la historia.",
       "evidencias": [
+        "categorias",
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 576 páginas de Sal: Historia de la única piedra comestible están disponibles en tapa blanda y Kindle. La edición de Ediciones Península permite conservar el volumen físico para consultas y relecturas; Kindle facilita transportar un texto de esta extensión en formato digital. La elección depende de si se prefiere tener el libro en papel o acceder a él desde un dispositivo compatible.",
+      "texto": "Ediciones Península ofrece Sal: Historia de la única piedra comestible en Tapa blanda y Kindle. La referencia impresa corresponde a la fecha 2026-07-01, en idioma es y con 576 páginas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "titulo",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mark Kurlansky figura también en Sal: Historia de la única piedra comestible, vinculada en el catálogo a otra obra de su firma. En contraste con Dinosaurios en la cena: Cómo un grupo de personajes excéntricos puso el mundo patas arriba con el hallazgo de unos fósiles (DIVULGACIÓN), de Edward Dolnick, este título se centra en la sal.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411005173"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cff79c0376a7bb6d",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

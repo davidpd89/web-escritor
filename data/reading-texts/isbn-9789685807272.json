@@ -4,34 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a familiares, cuidadores y profesionales interesados en la atención a personas con Alzheimer. Su orientación hacia el cuidado y las relaciones personales responde a una necesidad distinta de la búsqueda de un tratado sobre el diagnóstico médico de la enfermedad.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Virginia Bell y David Troxel presentan un enfoque del cuidado del Alzheimer basado en la amistad. El planteamiento sitúa la relación interpersonal entre quien presta los cuidados y quien los recibe en el centro de la lectura.",
+      "texto": "Virginia Bell y David Troxel plantean el cuidado de Alzheimer desde el enfoque The Best Friends Approach to Alzheimer's Care. El título lo presenta como una guía para acompañar a la persona enferma como a un mejor amigo.",
       "evidencias": [
         "titulo",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Herder Editorial tiene 360 páginas y está escrita en castellano. El ejemplar físico permite mantener señalados distintos pasajes y volver a ellos durante las consultas relacionadas con el cuidado cotidiano.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Alzheimer y amistad son los dos ejes de Los mejores amigos en el cuidado de Alzheimer. El subtítulo en inglés nombra el método, The Best Friends Approach to Alzheimer's Care, que ordena la propuesta.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "360 páginas componen el ejemplar en tapa blanda de Virginia Bell y David Troxel que publica Herder Editorial. La fecha recogida es 2008-09-05 y el título lo marca como fuera de colección. No aparece Kindle ni tapa dura entre los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Han fallecido mis padres ¿y ahora qué?: Paso a paso para gestionar una herencia en España (Guías Prácticas ¿Y ahora qué?) también responde a una situación familiar paso a paso. La diferencia está en el objeto: aquí el centro es el cuidado de Alzheimer, no una herencia en España.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409918690"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0187100075639056",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

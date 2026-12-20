@@ -4,31 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela negra que disfrutan reconstruyendo acontecimientos históricos mediante investigaciones criminales. Se aleja de las historias de detectives centradas exclusivamente en resolver delitos recientes, pues los secretos familiares tienen un peso decisivo.",
+      "texto": "Kerstin Seeliger trabaja como aspirante a inspectora en Hamburgo y revisa papeles de su abuelo. Al seguir un submarino alemán desaparecido, la pista la lleva a una quinta portuguesa donde callan.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una investigación criminal en la que el pasado histórico condiciona el peligro presente. La búsqueda de respuestas sobre una muerte familiar conecta con la desaparición de un submarino alemán y con acontecimientos de 1944.",
+      "texto": "Manfred Grebe cruza secretos familiares con un episodio sepultado desde 1944 y con intereses ocultos. La quinta en Portugal convierte la búsqueda personal de Kerstin Seeliger en investigación peligrosa.",
       "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 352 páginas permite distribuir la lectura en varias sesiones. Su formato flexible facilita llevar la novela durante desplazamientos y retomarla fuera de casa.",
+      "texto": "RBA Libros incluye El lado oscuro de la quinta (Serie Negra) en castellano y tapa blanda, con 352 páginas. Serie Negra figura en el título junto a la investigación de Kerstin Seeliger.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asesinos en la niebla, de José Luis Córdoba, parte de Rosa, que no creyó que la muerte de su pareja fuera un accidente. Aquí Kerstin Seeliger parte de la muerte de su abuelo y llega a un submarino de 1944.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410983427"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b59cf34a8c80ac81",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

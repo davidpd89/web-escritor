@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Su público son los lectores infantiles que buscan acercarse al crecimiento personal mediante una lectura de extensión reducida. Las 40 páginas permiten organizar sesiones breves, tanto individuales como acompañadas, en lugar de abordar una novela extensa.",
+      "texto": "Paloma Portalés escribe Siempre conmigo (LA MIRADA DE DANIEL), un libro infantil de 40 páginas. La frase del título pone el acento en la compañía constante dentro de LA MIRADA DE DANIEL.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La encuadernación en tapa dura protege un volumen infantil de 40 páginas frente al uso habitual. La cubierta rígida facilita su conservación como ejemplar de regalo o como parte de una biblioteca infantil destinada a lecturas frecuentes.",
+      "texto": "Siempre conmigo se encuaderna en tapa dura con 40 páginas dentro de LA MIRADA DE DANIEL. Babidi-bú publica así el cuento de Paloma Portalés en castellano, sin edición en tapa blanda. Tampoco hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corazón de melón: 0 (La mirada de Daniel) comparte colección con Siempre conmigo (LA MIRADA DE DANIEL). Uno usa una imagen de corazón y melón y el otro una promesa de compañía, así que el tono anunciado cambia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388436246"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae7a848a24f869af",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b51dd2138c842f99",
+  "origen": "meta-web"
 }

@@ -1,33 +1,45 @@
 {
   "id": "isbn-9791399271621",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Religión y espiritualidad interesados en Antonio del corro. Obras selectas de Emilio Monjo y en la recopilación de obras; menos con quien busque ficción contemporánea. La edición de Ediciones Nicodemo reúne el contenido en 574 páginas en castellano.",
+      "texto": "Emilio Monjo firma Antonio del corro. Obras selectas, situado en religión y espiritualidad. Las obras selectas del título indican una selección reunida en un volumen de 574 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Antonio del corro. Obras selectas ofrece 574 páginas en un tomo denso pensado para consulta y lectura prolongada. La edición de Ediciones Nicodemo del 2026-11-01 mantiene el conjunto en un solo volumen manejable para mesa de estudio.",
+      "texto": "574 páginas componen Antonio del corro. Obras selectas en el volumen de Ediciones Nicodemo con cubierta blanda. Sin versión digital entre los formatos disponibles, la selección reunida por Emilio Monjo se consulta en ese tomo impreso en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
         "numero_paginas",
+        "titulo",
         "editorial",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Señor (OBRAS SELECTAS Y HOMENAJES) comparte la fórmula de obras selectas con Antonio del corro. Obras selectas. Imagen de Dios. Diálogo sobre la dignidad del hombre se presenta como diálogo sobre la dignidad, frente a la selección que anuncia Emilio Monjo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788470577147",
+        "isbn-9788417892876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "816282932b17c974",
+  "fuente_hash": "31ab8831a5224242",
   "origen": "meta-web"
 }

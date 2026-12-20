@@ -4,39 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Novela histórica y Misterio y thriller en edición de bolsillo. No encaja con quien quiere ensayo o relato breve, porque La protegida: Edición limitada a precio especial tiene 624 páginas en libro de bolsillo.",
+      "texto": "La protegida: Edición limitada a precio especial (Colección Especial), de Rafael Tarradas Bultó, pertenece a la novela histórica y también figura vinculada al misterio y al thriller. Sus 624 páginas sitúan esta edición entre las novelas extensas. La combinación de ambas clasificaciones permite identificarla como una lectura de ficción histórica con elementos de intriga.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas",
-        "formato_edicion"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es Libro de bolsillo de Booket, presentada como Edición limitada a precio especial dentro de Colección Especial. Consta de 624 páginas en castellano y fecha de publicación 2026-08-26.",
+      "texto": "Booket presenta La protegida: Edición limitada a precio especial (Colección Especial) como parte de su Colección Especial, con una edición limitada a precio especial. Esta versión de la novela de Rafael Tarradas Bultó está publicada en castellano y tiene fecha editorial del 26 de agosto de 2026. La denominación comercial distingue esta presentación de otras posibles ediciones de la obra.",
       "evidencias": [
-        "edicion",
         "titulo",
-        "numero_paginas",
+        "editorial",
+        "autores",
         "idioma",
-        "fecha_publicacion",
-        "editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda, en concreto como libro de bolsillo. Con 624 páginas, ese formato de Booket ocupa poco en estantería y resiste el transporte diario.",
+      "texto": "El formato de La protegida: Edición limitada a precio especial (Colección Especial) es libro de bolsillo en tapa blanda. La edición de Booket reúne 624 páginas y es la presentación incluida entre los formatos de esta ficha. Su identificación bibliográfica es ISBN 9788467083477.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
+        "edicion",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hijo del Reich (Novela histórica) es una referencia cercana a La protegida: Edición limitada a precio especial (Colección Especial): ambas son novelas históricas de Rafael Tarradas Bultó. La diferencia identificable está en su presentación editorial: La protegida aparece como edición limitada de la Colección Especial y también se clasifica dentro del misterio y thriller, mientras que El hijo del Reich lleva la identificación de novela histórica en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467081725"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "37c766a073f31435",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

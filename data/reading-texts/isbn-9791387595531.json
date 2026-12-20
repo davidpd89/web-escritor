@@ -4,25 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan relatos en un volumen de 288 páginas de Ben Shattuck. Quien busque una novela histórica larga y continua, pese al HISTÓRICA del título, debe tener en cuenta ese formato de relatos.",
+      "texto": "Ben Shattuck aparece vinculado en el título a Paul Mescal y Josh O'Connor como protagonistas de la megaproducción cinematográfica. Quien llega por La historia del sonido encuentra esa referencia ya en la cubierta de The History of Sound.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores",
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "The History of Sound: La historia del sonido, de Ben Shattuck, solo está en tapa blanda en la edición de Stefano Books en castellano, publicada el 24 de marzo de 2026. Sus 288 páginas de relatos se prestan a leer una historia, cerrar el libro y retomarlo días después sin perder el hilo de una novela larga. Es el formato a elegir para prestarlo o regalarlo en papel; para leer en el móvil o escuchar, no hay Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Stefano Books edita en castellano The History of Sound: La historia del sonido con tapa blanda. Son 288 páginas para el libro de Ben Shattuck vinculado en el título a Paul Mescal y Josh O'Connor. Tapa dura, Kindle y audiolibro no aparecen entre los formatos disponibles.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "edicion",
-        "fecha_publicacion",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Virutas de un divorcio y lo demás son cuentos / Minutiae of a Divorce and the Rest Is History anuncia cuentos tras un divorcio, un punto de partida distinto al sonido del título de Ben Shattuck. Cuerpos de estaciones (Colección Voluta) nombra cuerpos y estaciones, sin la referencia cinematográfica a Paul Mescal y Josh O'Connor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073862837",
+        "isbn-9789929724792"
       ]
     }
   ],

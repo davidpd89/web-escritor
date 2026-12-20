@@ -1,31 +1,40 @@
 {
   "id": "isbn-9788428381703",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara el título de piloto de ultraligero MAF y DCG y necesita el manual de Rafael Espinosa Moyano en su 3.ª edición. No encaja con quien busca divulgación general sobre aviación, porque son 354 páginas técnicas de Ediciones Paraninfo.",
+      "texto": "Rafael Espinosa Moyano firma la 3.ª edición del Manual del piloto de ultraligero, en Aeronáutica. Cubre ULM multiejes de ala fija (MAF) y ULM por desplazamiento del centro de gravedad (DCG). Esas dos modalidades definen a su lector en formación como piloto.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 354 páginas en edición de Ediciones Paraninfo. Ese formato permite tenerlo abierto junto a los apuntes y llevarlo al aeródromo para consulta.",
+      "texto": "Ediciones Paraninfo lo ofrece solo en tapa blanda, con 354 páginas. No consta Kindle para este manual de Aeronáutica.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Legislación aérea (Edición 2026) (Aeronáutica), de Alejandro Herrera Velasco, comparte la colección Aeronáutica. El manual de Rafael Espinosa Moyano se centra en pilotar ultraligeros MAF y DCG, no en legislación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788428374606"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "576a41f4fe595e51",
+  "fuente_hash": "a0013bc7554dc79e",
   "origen": "meta-web"
 }

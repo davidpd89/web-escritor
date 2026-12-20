@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en psicología y ensayo que quieran un texto corto en castellano sobre vínculos actuales; Solos, sueltos y narcisistas, de Veronica Buchanan, tiene 110 páginas. No encaja con quien busque novela o un manual de autoayuda extenso.",
+      "texto": "Lectores atraídos por el ensayo breve sobre vínculos y rasgos narcisistas tienen en Solos, sueltos y narcisistas una pieza de Veronica Buchanan. El enfoque privilegia la reflexión conceptual sobre el terreno manualístico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es Tapa blanda, con 110 páginas que se lee en pocas sesiones y cabe en cualquier bolso. Al figurar solo Tapa blanda, no hay opción en tapa dura, Kindle o audiolibro para este libro.",
+      "texto": "Ciento diez páginas integran la edición en castellano publicada por Letras del SUR con fecha 2026-12-09 e ISBN 9789874441799. El catálogo lista únicamente Tapa blanda para Solos, sueltos y narcisistas.",
+      "evidencias": [
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vinculos ambivalentes. Amor y odio se aproxima al examen de las tensiones afectivas, aunque Solos, sueltos y narcisistas concentra el trazo en la soledad y el narcisismo. Frente a La arquitectura invisible de la personalidad, este ensayo opta por una extensión de 110 páginas y un registro más acotado.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789874441829",
+        "isbn-9791388532085"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e1c9b30c0d792bbe",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

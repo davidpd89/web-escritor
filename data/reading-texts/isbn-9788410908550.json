@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ecos del silencio: 150 reflexiones para una mente que no para encaja con personas interesadas en la introspección y en dedicar momentos de lectura a sus propios pensamientos. Su planteamiento reflexivo se ajusta menos a quienes buscan una novela con argumento continuo o un manual de formación especializada.",
+      "texto": "Ecos del silencio reúne 150 reflexiones para una mente que no para, firmadas por Mavi Mariscal. Editorial Letra Minúscula lo incluye en autoayuda, con piezas numeradas por su propio subtítulo. Quien busca reflexiones breves y seriadas encuentra ese formato declarado.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite subrayar y anotar las reflexiones directamente sobre sus 190 páginas, además de volver a ellas en consultas posteriores. Kindle facilita la lectura de las 150 reflexiones anunciadas en el título desde un dispositivo compatible, sin necesidad de transportar el ejemplar físico.",
+      "texto": "190 páginas en tapa blanda publica Editorial Letra Minúscula en castellano. Kindle acompaña a Ecos del silencio: 150 reflexiones para una mente que no para, de Mavi Mariscal. La elección queda entre tomo impreso de 190 páginas y versión Kindle.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abrazar la tormenta: Mi viaje a través de la ansiedad y las herramientas que me ayudaron a recuperar mi vida narra una experiencia con la ansiedad. Mavi Mariscal opta por 150 reflexiones breves en Ecos del silencio.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410908789"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e1e3b760bb3b4302",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

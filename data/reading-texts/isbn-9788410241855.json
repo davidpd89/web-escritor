@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nada está en su lugar encaja con quienes prefieren la expresión poética a las historias desarrolladas mediante una trama narrativa. Sus 94 páginas permiten alternar sesiones breves de lectura y relectura, pero su género se aleja de lo que busca un lector de novelas o ensayos.",
+      "texto": "Nada está en su lugar, de Montse Grao, anuncia desde el título un desplazamiento que sirve como puerta a su poesía. Con 94 páginas en Nautilus Ediciones, es un poemario breve para quien busca poesía contemporánea sin la extensión de una antología amplia.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 94 páginas de la edición en tapa blanda permiten disponer de un volumen de poesía de extensión reducida. El papel facilita detenerse en determinados pasajes, señalar fragmentos y regresar a ellos durante sucesivas lecturas.",
+      "texto": "94 páginas en tapa blanda editadas por Nautilus Ediciones recogen Nada está en su lugar, de Montse Grao, en castellano y con fecha 2026-11-30. El papel y esa extensión breve definen la presentación de este poemario.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Composiciones de lugar juega también con la palabra lugar, pero Nada está en su lugar afirma que nada ocupa el suyo. Andamios invisibles, de Manuel Pinos Quílez, recurre a andamios invisibles como imagen titular distinta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410241886",
+        "isbn-9788495710574"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "529cbd0c9f9517df",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

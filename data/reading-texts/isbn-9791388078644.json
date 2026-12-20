@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791388078644",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien ejerce o estudia derecho y necesita una visión de la abogacía con proyección internacional. No encaja con quien busca narrativa o una introducción breve, porque Abogacía Internacional: Nuevos horizontes de una profesión global, de Ana Fernández Pérez, es un volumen de 1400 páginas encuadrado en derecho.",
+      "texto": "El ejercicio de la abogacía en un contexto internacional es el centro de Abogacía Internacional: Nuevos horizontes de una profesión global. Ana Fernández Pérez plantea una perspectiva profesional sobre los cambios y posibilidades de esta actividad jurídica más allá de un ámbito exclusivamente nacional.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 1400 páginas se manejan como manual de consulta y de despacho, más fácil de transportar y anotar que una edición cartoné. El único formato disponible es Tapa blanda, publicado por La LEY.",
+      "texto": "Las 1400 páginas de Abogacía Internacional: Nuevos horizontes de una profesión global se presentan en tapa blanda. La LEY publica esta edición en castellano, identificada con el ISBN 9791388078644 y con fecha editorial del 28 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lecciones de Derecho Internacional Público comparte con Abogacía Internacional: Nuevos horizontes de una profesión global el interés por la dimensión internacional del derecho. La primera obra se centra en la enseñanza de una rama jurídica concreta, mientras que Ana Fernández Pérez toma como eje la abogacía y los horizontes profesionales derivados de su alcance global.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430976508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb41b2065f65490d",
-  "origen": "meta-web"
+  "fuente_hash": "72347c84b07bf110",
+  "origen": "copilot-web"
 }

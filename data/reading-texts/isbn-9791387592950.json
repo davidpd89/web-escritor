@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A lectores interesados en la historia de Marie Favereau les cuadra un estudio extenso; sobra para quienes busquen un resumen divulgativo de bolsillo o ficción. Con 456 páginas en Atico de los Libros, exige constancia y tiempo de lectura.",
+      "texto": "Los mongoles y cómo cambiaron el mundo son el tema de La Horda, de Marie Favereau. Es historia en 456 páginas, con el subtítulo Cómo los mongoles cambiaron el mundo como alcance del libro.",
       "evidencias": [
+        "titulo",
         "autores",
-        "editorial",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Horda: Cómo los mongoles cambiaron el mundo: 43 solo está disponible en tapa blanda, con 456 páginas publicadas por Atico de los Libros. Resulta práctico para anotar en mesa de estudio, mientras que no ofrece alternativas en tapa dura, Kindle ni audiolibro.",
+      "texto": "Atico de los Libros publica La Horda: Cómo los mongoles cambiaron el mundo: 43 en tapa blanda con 456 páginas. Marie Favereau firma la edición en castellano del 13 de abril de 2026, único formato recogido.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fémina: Una nueva historia de la Edad Media a través de las mujeres: 45 recorre la Edad Media a través de las mujeres, frente a los mongoles de Marie Favereau. Historia del maquis: El largo camino hacia la libertad en España: 44 se centra en España y el maquis.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387592974",
+        "isbn-9791387592967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3e1b308d650345ff",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

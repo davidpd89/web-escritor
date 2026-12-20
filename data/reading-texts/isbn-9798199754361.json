@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía interesados en asuntos personales y familiares. Su orientación temática hacia la autoayuda y la familia lo distancia de quienes buscan principalmente una trama novelesca o una narración de aventuras.",
+      "texto": "Felipe Melendres titula su libro Te sigo buscando en las estrellas y la editorial lo incluye en poesía. También aparece vinculado a autoayuda y familia y crianza, un cruce que marca su tono de búsqueda y duelo sugerido por el título.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 159 páginas en un ejemplar que permite marcar pasajes y volver a ellos durante la relectura. Kindle ofrece la posibilidad de consultar el texto desde un dispositivo electrónico en distintos momentos del día.",
+      "texto": "Independently Published lo presenta en tapa blanda con 159 páginas y también en Kindle. La elección queda entre esa edición impresa de 159 páginas y la versión Kindle de Te sigo buscando en las estrellas.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El dolor de decir adiós, de Faty Salinas, se acerca a Te sigo buscando en las estrellas por el tema de la pérdida que anuncian ambos títulos. Se separan en la imagen central, las estrellas en Felipe Melendres frente al adiós en Faty Salinas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9798279257607"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "281f3aa95c003a03",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

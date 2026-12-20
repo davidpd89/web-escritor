@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía y quiere una antología amplia de Leoncio Bueno, con textos de 1966 a 2014 según el título. No encaja si se busca narrativa o un poemario breve de un solo momento.",
+      "texto": "Leoncio Bueno queda recogido en una antología que abarca 1966-2014 según el título La dicha de los dinamiteros. Antología (1966-2014): 30. Quien busque poesía reunida por años tiene ese arco temporal en portada.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,12 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda sostiene bien una antología de 304 páginas: permite leer poemas sueltos, poner marcas y volver a un texto concreto de Leoncio Bueno. Como abarca de 1966 a 2014, el papel facilita comparar épocas hojeando hacia atrás y hacia adelante. Es un tomo para tener en casa y consultar por temporadas, más que para terminarlo de corrido.",
+      "texto": "La dicha de los dinamiteros. Antología (1966-2014): 30 reúne 304 páginas en tapa blanda de Editorial Ultramarina C&d. Leoncio Bueno es el autor de esta antología poética fechada el 2025-09-13. El ISBN 9791399056709 identifica el impreso en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "autores",
-        "titulo"
+        "categorias",
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antologia Poetica-Machado, de Antonio Machado, también se presenta como antología poética, pero centrada en Antonio Machado. Antología de Flores Marchitas: 20 (Vorágine), de Mariano Lozano-P., lleva el n.º 20 frente al n.º 30 de Leoncio Bueno.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788476401552",
+        "isbn-9791399232486"
       ]
     }
   ],

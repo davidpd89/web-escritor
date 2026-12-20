@@ -1,30 +1,39 @@
 {
   "id": "isbn-9788448271770",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con quien trabaja en radio creativa y educación transversal y busca REC: Radio creativa, educación transversal, comunidad sonora / Ràdio creativa, educació transversal, comunitat sonora de Clara Molinicos. No conecta con quien busca un manual jurídico o técnico puro, porque la obra se sitúa en Arte y diseño y ensayo.",
+      "texto": "Radio creativa, educación transversal y comunidad sonora definen REC, de Clara Molinicos. El título añade la versión Ràdio creativa, educació transversal, comunitat sonora.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 242 páginas permiten consultar proyectos sonoros y llevar el libro a talleres y aulas. La edición de Generalitat Valenciana en castellano funciona como material de trabajo para documentar y compartir.",
+      "texto": "Generalitat Valenciana edita 242 páginas en tapa blanda de REC: Radio creativa, educación transversal, comunidad sonora / Ràdio creativa, educació transversal, comunitat sonora. Solo consta ese formato.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Humanismo, Arte Y Música: Formación Y Transformación A Través De La Belleza: 5 (Ciencias de la Educación), de Esther Sestelo Longueira, une arte, música y formación. REC se concentra en radio creativa, educación transversal y comunidad sonora.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387860677"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de55042994ae9772",
+  "fuente_hash": "a7656d495b7823f7",
   "origen": "meta-web"
 }

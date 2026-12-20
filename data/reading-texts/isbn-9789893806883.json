@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "110 páginas de desarrollo personal y ensayo resumen la propuesta de Carole Diaz en Los que petan son los mejores. Quien busque una novela larga o un tratado extenso encontrará aquí una extensión mucho menor.",
+      "texto": "Carole Diaz firma Los que petan son los mejores, clasificado como Desarrollo personal y Ensayo. La editorial lo incluye en autoayuda y ensayo, con un título centrado en destacar. Sus 110 páginas lo hacen especialmente breve.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "110 páginas hacen de Los que petan son los mejores, de Carole Diaz, un libro breve de desarrollo personal y ensayo, disponible en tapa blanda y Kindle. En papel, la edición de Ibera cabe en casi cualquier bolsa y se puede regalar o prestar tras terminarlo en pocas sesiones. En Kindle se consulta en el móvil en trayectos cortos, útil si se quiere volver a una idea concreta sin llevar el ejemplar físico encima.",
+      "texto": "110 páginas en tapa blanda componen el impreso de Ibera, y también consta Kindle. El ISBN de Los que petan son los mejores es 9789893806883. Su publicación editorial es el 3 de febrero de 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "isbn13",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Despierta, humanidad, de Fernando Varela de Ugarte, comparte el tono exhortativo del título. Los que petan son los mejores se diferencia por centrarse en quienes destacan y por la autoría de Carole Diaz.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410907355"
       ]
     }
   ],

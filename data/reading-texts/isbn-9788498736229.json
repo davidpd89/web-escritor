@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Madrid brutal 2 de Alejandro García Alcántara encaja con quien sigue historia y arte y diseño centrados en Madrid y quiere un volumen de 220 páginas para consulta visual; quien busque novela o guía de viaje práctica no encaja con este recorte.",
+      "texto": "El interés por Madrid desde una perspectiva artística e histórica define el público de este libro de Alejandro García Alcántara. El título Madrid brutal 2 lo identifica como el n.º 2.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda; las 220 páginas de Madrid brutal 2 se abren bien para ver fotos y planos y se transportan mejor que una tapa dura en rutas por la ciudad de Alejandro García Alcántara.",
+      "texto": "Ediciones la Libreria comercializa Madrid brutal 2 exclusivamente en tapa blanda, con una extensión de 220 páginas. El volumen de Alejandro García Alcántara corresponde a la publicación en castellano de octubre de 2026, dedicada a la historia y el arte madrileños.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asturias [es] brutal comparte con Madrid brutal 2 la perspectiva territorial sugerida por sus títulos, pero traslada el interés geográfico a Asturias. Madrid Capital del mundo: De cómo la villa castellana se convirtió en una ciudad de palacios (HISTORIA) mantiene la atención sobre Madrid y delimita su temática a la transformación histórica de la ciudad y sus palacios.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410943919",
+        "isbn-9791399170283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bfc6a746793253b3",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Prisa (XXXI Premio de Novela Universidad de Sevilla), de Marta Ros, pertenece a la narrativa contemporánea y tiene una extensión de 112 páginas. Se orienta a lectores adultos que buscan una novela breve, sin el compromiso de lectura de un volumen extenso. Por su clasificación, encaja menos con quien busca fantasía, ciencia ficción o una obra de consulta.",
+      "texto": "Marta Ros titula Prisa (XXXI Premio de Novela Universidad de Sevilla) esta narrativa contemporánea. Son 112 páginas, con la prisa como palabra central.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Prisa (XXXI Premio de Novela Universidad de Sevilla) reúne sus 112 páginas en una edición de tapa blanda de El Paseo Editorial. Su brevedad permite transportarla y leerla en varias sesiones cortas sin manejar un volumen grueso. El formato físico también facilita conservarla o prestarla después de terminar la lectura.",
+      "texto": "El Paseo Editorial publica Prisa (XXXI Premio de Novela Universidad de Sevilla) en tapa blanda, en castellano. Marta Ros suma 112 páginas en esa edición. Tapa blanda es el formato disponible.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "idioma",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cien cuyes (Premio Alfaguara de novela 2023) (Hispánica) también nombra un premio de novela en su título, pero pone cien cuyes en el centro frente a la prisa de Marta Ros. Cada mes de mayo: 222 (Narrativa) marca el tiempo por meses de mayo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788420465630",
+        "isbn-9791388263729"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "32d17e2c44a929b8",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

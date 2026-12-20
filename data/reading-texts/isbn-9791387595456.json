@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Me alegro por ti: La novela de la que todos hablarán este verano (CONTEMPORÁNEA), de Holly Bourne, encaja con quien busca una novela contemporánea en castellano para leer en verano. No encaja con quien busque ensayo, historia o un relato de género, porque la editorial la sitúa en narrativa contemporánea.",
+      "texto": "Me alegro por ti: La novela de la que todos hablarán este verano (CONTEMPORÁNEA), de Holly Bourne, se presenta como una novela para lectores adultos de narrativa contemporánea. Su título utiliza una expresión de felicitación y una referencia al verano, aunque esta última forma parte de su presentación editorial. La obra se publica bajo el sello Stefano Books.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es la tapa blanda de Stefano Books, sin otra versión entre los formatos indicados. Sus 416 páginas piden una lectura con calma en casa, aunque el volumen sigue siendo llevadero para vacaciones.",
+      "texto": "Para identificar la versión impresa de Me alegro por ti: La novela de la que todos hablarán este verano (CONTEMPORÁNEA), la referencia es el ISBN 9791387595456. Corresponde a una tapa blanda de 416 páginas, editada por Stefano Books. Esta combinación de identificador, extensión y encuadernación distingue la edición al consultar sus datos de compra.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "isbn13",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jóvenes y prometedoras: La autora de \"El factor Rachel\" nos trae una novela sobre ser mujer en un mundo gobernado por hombres (NARRATIVA GENERAL), de Caroline O'Donoghue, comparte con Me alegro por ti: La novela de la que todos hablarán este verano (CONTEMPORÁNEA) su orientación hacia la ficción contemporánea. La primera anuncia un conflicto relacionado con la experiencia de ser mujer, mientras que Holly Bourne presenta su novela mediante una expresión de felicitación y una referencia estacional.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387595494"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bc59dfb7862de8e4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

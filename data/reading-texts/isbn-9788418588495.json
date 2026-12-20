@@ -4,23 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia política centrada en el Machadato y en una acusación pública situada en julio de 1933. No es una lectura de ficción ni un repaso general, porque el título acota el caso a una página de horror concreta.",
+      "texto": "El Machadato y los acontecimientos de HABANA en julio de 1933 son el centro de SOGA Y SANGRE: Una página de horror del Machadato y su acusación pública. HABANA Julio de 1933. Ángel G. Cárdenas plantea una acusación pública relacionada con ese periodo, por lo que la obra interesa a lectores de historia política y de denuncias sobre episodios de violencia.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda, con 196 páginas en un volumen manejable para leer y subrayar. Al no figurar otro formato, la elección se reduce a aceptar ese ejemplar físico.",
+      "texto": "Mercurio Editorial publica SOGA Y SANGRE: Una página de horror del Machadato y su acusación pública. HABANA Julio de 1933 en tapa blanda. Esta edición de Ángel G. Cárdenas tiene 196 páginas en castellano y está fechada el 2022-07-03. El volumen corresponde a una obra de historia y política centrada en el Machadato.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sangre En Los Juegos: La Masacre De Múnich Y El Nacimiento Del Contraterrorismo Moderno permite contrastar dos libros que vinculan episodios de violencia con la historia política. Callum S Lamb toma como eje una masacre y el origen del contraterrorismo moderno; Ángel G. Cárdenas construye su obra alrededor de una acusación pública contra el Machadato, con un enfoque histórico diferente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798182895804"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d39b346038aca213",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

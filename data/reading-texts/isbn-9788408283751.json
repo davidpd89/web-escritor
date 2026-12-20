@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer sobre el amor, la vida y la amistad con Dolly Alderton. No encaja con quien busque una trama de ficción cerrada o un manual práctico.",
+      "texto": "Amor, vida y amistad son los tres asuntos nombrados en Querida Dolly: Sobre el amor, la vida y la amistad (Novela), de Dolly Alderton. Quien busca textos sobre esos temas tiene aquí 272 páginas en la edición de Booket.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 272 páginas resultan manejables para leer, subrayar y volver a pasajes concretos. El formato de bolsillo de Booket se transporta bien para consultas por capítulos. Para conservarlo, es una edición flexible pensada para uso continuado.",
+      "texto": "Booket publica Querida Dolly: Sobre el amor, la vida y la amistad (Novela) como libro de bolsillo en tapa blanda. Son 272 páginas en castellano, sin otros formatos disponibles citados.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El peligro de estar cuerda (Novela), de Rosa Montero, comparte la mención de novela entre paréntesis, aunque su título gira en torno a estar cuerda. Bajo el edredón (CAMPAÑAS), de Marian Keyes, usa una imagen doméstica, frente a la fórmula de carta que sugiere Querida Dolly: Sobre el amor, la vida y la amistad (Novela).",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466339087",
+        "isbn-9788432251252"
       ]
     }
   ],

@@ -1,31 +1,43 @@
 {
   "id": "isbn-9791399262636",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca arte y diseño en torno al vino de Chiclana y el trabajo fotográfico. Rostros del Vino de Chiclana: Fotografías de Juan Antonio Guerrero, de Juan Antonio Guerrero Escobar, tiene 72 páginas y está en tapa blanda; quien busque novela o poesía no encaja con este enfoque.",
+      "texto": "Rostros del Vino de Chiclana: Fotografías de Juan Antonio Guerrero, firmada por Juan Antonio Guerrero Escobar, está pensada para quienes buscan fotografía vinculada al vino de Chiclana. El enfoque visual y documental sobre el territorio pesa más que una trama narrativa o un manual técnico. Publicada por Editorial Palitroque0 el 2026-11-16 en castellano, mantiene un registro centrado en su materia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 72 páginas que se hojean como álbum breve. Es la edición de Editorial Palitroque0 del 2026-11-16, cómoda para mostrar fotografías y llevar a catas o visitas.",
+      "texto": "Con 72 páginas en Tapa blanda, esta edición de Editorial Palitroque0 presenta Rostros del Vino de Chiclana: Fotografías de Juan Antonio Guerrero en un único ejemplar impreso. La obra no figura en edición digital ni en audio dentro del catálogo. Su extensión breve concentra la lectura en esas 72 páginas en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion"
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a ALDO ROSSI Y EL GRUPO 2C: Redes internacionales de la revista 2c Construcción (ARQUITECTURA), de Marísa García Vergara, David Mesa Cedillo, Antonio Pizza, este volumen cambia la arquitectura y las redes de revista por el foco en Rostros del Vino de Chiclana: Fotografías de Juan Antonio Guerrero. También se separa de Algunos detalles del románico, de Antonio García Omedes, al centrarse en el vino de Chiclana en vez del románico. En ambos casos comparten el terreno visual del catálogo, pero con objetos de estudio distintos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387634728"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "800d9b7823068707",
-  "origen": "meta-web"
+  "fuente_hash": "0b8016c1e94b4c71",
+  "origen": "gemini-web"
 }

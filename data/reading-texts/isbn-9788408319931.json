@@ -1,10 +1,20 @@
 {
   "id": "isbn-9788408319931",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de las curiosidades geográficas y culturales y quiere hojear datos breves sobre países de todo el mundo. No encaja con quien busca una guía práctica para organizar un viaje concreto.",
+      "texto": "Geoplaneta publica Viajar por el mundo 3 de Malcolm Croft con un recorrido de 212 páginas centrado en curiosidades geográficas. Resulta adecuado para lectores atraídos por datos breves sobre países, paisajes y tradiciones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Paisajes, animales, tradiciones y contrastes como la bandera de Nepal o un museo con forma de inodoro en Corea del Sur articulan Viajar por el mundo 3. El enfoque de Malcolm Croft privilegia las notas puntuales sobre el recorrido exhaustivo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +23,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 212 páginas se prestan a la consulta ocasional y a tener el libro a mano en casa. Al ser el único formato disponible, no hay versión para llevar en el móvil ni para escuchar.",
+      "texto": "Tapa dura sin s/cub. (cartoné) define la edición de 212 páginas de Geoplaneta en castellano. Al figurar solo Tapa dura, no hay alternativa digital ni rústica registrada en este catálogo.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Allí donde fueres... coincide en el sello Geoplaneta y en el tono divulgativo sobre el extranjero, aunque Viajar por el mundo 3 abarca 212 páginas de panorámica global. No metas la pata en Japón acota el foco a normas culturales de un solo destino.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408324331",
+        "isbn-9788408327196"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b1160d9fe0756a99",
-  "origen": "meta-web"
+  "fuente_hash": "a94999bd15cbc64d",
+  "origen": "gemini-web"
 }

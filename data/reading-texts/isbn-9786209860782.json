@@ -1,27 +1,39 @@
 {
   "id": "isbn-9786209860782",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores con formación matemática interesados en la descomposición no algebraica de Lie y su relación con la exponencial de operadores. Por la especialización de su objeto de estudio, encaja menos con quienes buscan una introducción general a las matemáticas.",
+      "texto": "La exponencial de operadores centra este trabajo de M A Tapia-Valerdi, I Ramos-Prieto y F Soto-Eguibar H M Moya-Cessa. Su asunto es la descomposición no algebraica de Lie, dentro de ciencia.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 128 páginas en un volumen manejable para el estudio y la consulta. La encuadernación permite transportarlo entre distintos espacios de trabajo sin el peso adicional de unas cubiertas rígidas.",
+      "texto": "Editorial Academica Espanola lo edita en tapa blanda con 128 páginas. Esa es la única presentación recogida en formatos disponibles.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Auditoría de sistemas basada en datos: Ciencia de datos, evidencia digital y gobierno tecnológico para fortalecer el control interno comparte el terreno científico, pero se ocupa de auditoría y control interno. Descomposición no algebraica de Lie: Para la exponencial de operadores se concentra, en cambio, en operadores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786630029598"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d3a4bd8085b470c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "655e29a68c29411c",
+  "origen": "meta-web"
 }

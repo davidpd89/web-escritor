@@ -1,27 +1,40 @@
 {
   "id": "isbn-9788497156875",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja en una empresa y quiere pensar la cultura del don a través de cuatro historias de Anouk Grevin. No encaja con quien busca un manual de fiscalidad o un texto técnico sobre gestión.",
+      "texto": "Cuatro historias sirven a Anouk Grevin para tratar la cultura del don dentro de la empresa. El planteamiento interesa a quien estudia gestión desde las relaciones internas, con el subtítulo Desafíos marcando el enfoque.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 232 páginas, un formato cómodo para leer una historia cada vez y comentarla en equipo. Esa extensión lo hace manejable para la mesa de trabajo y para llevarlo a una reunión.",
+      "texto": "Editorial Ciudad Nueva publica 232 páginas en tapa blanda, sin otra alternativa entre los formatos disponibles. Esa única encuadernación concentra la lectura completa de La cultura del don en la empresa: Cuatro historias (Desafíos).",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conflictos que construyen: Cultura saludable para la vida y la empresa comparte la atención a la cultura interna, aunque pone el acento en el conflicto. Frente a ese ángulo, Anouk Grevin organiza su propuesta en cuatro historias sobre el don.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418985843"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8d4b96d96efa7071",
+  "fuente_hash": "22a9cd6bf78e4fc6",
   "origen": "meta-web"
 }

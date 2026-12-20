@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en los viajes desde la perspectiva del ensayo. Por su género, encaja menos con quienes buscan una novela de aventuras o una guía turística destinada a organizar desplazamientos.",
+      "texto": "Santiago Tejedor plantea en Un viaje a todos los viajes (Ensayo) una reflexión ensayística sobre el viajar, no una guía de un destino. Son 308 páginas de Ediciones Carena para quien lee ensayo de viajes en castellano.",
       "evidencias": [
+        "autores",
         "titulo",
+        "numero_paginas",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 308 páginas y permite realizar anotaciones directamente sobre el papel. El formato Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de letra sin transportar el ejemplar físico.",
+      "texto": "Ediciones Carena ofrece tapa blanda de 308 páginas y también Kindle. El impreso corresponde a la publicación del 25 de abril de 2026; el Kindle reproduce ese ensayo de Santiago Tejedor en digital.",
       "evidencias": [
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Barcelona, un libro abierto: 853 (Ensayo), del mismo Santiago Tejedor, acota la mirada a Barcelona, mientras Un viaje a todos los viajes (Ensayo) abarca el viaje en plural. El arte de viajar sin moverse del sitio: Atlas de viajes reales e imaginarios (Paisaje mini), de Hilario J. Rodríguez, se anuncia como atlas, formato que este ensayo no adopta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387623593",
+        "isbn-9791387687229"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3a9655bd16fb3028",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manuscrito encontrado en Zaragoza, de Jan Potocki, encaja con lectores adultos a los que les gustan los clásicos y la fantasía con misterio. No encaja con quien busque una lectura breve o infantil, porque tiene 376 páginas y pertenece a la literatura clásica.",
+      "texto": "Jan Potocki es el autor de Manuscrito encontrado en Zaragoza (El libro de bolsillo - Literatura), con Zaragoza en el título y 376 páginas. Alianza Editorial lo incluye en fantasía y clásicos y lo publica en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, y sus 376 páginas aguantan bien la lectura pausada y la relectura de un clásico. El formato resulta adecuado para tenerlo en la estantería y para regalar.",
+      "texto": "376 páginas suma la tapa dura en castellano de Alianza Editorial para Manuscrito encontrado en Zaragoza (El libro de bolsillo - Literatura). El ISBN 9791370092221 identifica esa encuadernación rígida fechada el 2026-04-30, sin Kindle recogido.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "editorial",
+        "titulo",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Golem (El libro de bolsillo - Literatura), de Gustav Meyrink, comparte El libro de bolsillo - Literatura y cambia Zaragoza por el Golem. Cuentos completos (El libro de bolsillo - Literatura), de Charles Perrault, también comparte colección y se anuncia como cuentos completos frente al manuscrito de Jan Potocki.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788491043799",
+        "isbn-9791370092214"
       ]
     }
   ],

@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para quienes buscan misterio, thriller y narrativa contemporánea en una extensión media de 176 páginas. No encaja con lectores que prefieran divulgación, manuales prácticos o relatos infantiles.",
+      "texto": "Fiesta con casuario, de Leonardo San Pietro, pertenece a la narrativa contemporánea. El título reúne una celebración y un casuario, dos elementos concretos que identifican la obra. Adn Editorial Grupo Anaya la publica en castellano dentro de su oferta de ficción contemporánea.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Adn Editorial Grupo Anaya resulta cómoda para una lectura seguida de 176 páginas en papel. Quien priorice portabilidad en el móvil o lectura nocturna sin luz adicional puede optar por Kindle.",
+      "texto": "Fiesta con casuario se publica en tapa blanda y Kindle. La edición impresa de Adn Editorial Grupo Anaya tiene 176 páginas y está escrita en castellano. Ambas opciones corresponden al título de Leonardo San Pietro, con la extensión documentada para el volumen en papel.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mujer joven con gato, de Daniela Dröscher, comparte con Fiesta con casuario, de Leonardo San Pietro, la presencia de un animal en el título. La diferencia está en la escena que cada uno anuncia: Mujer joven con gato presenta una figura humana acompañada de un gato, mientras que Fiesta con casuario vincula un casuario con una celebración. Esta última obra pertenece a la narrativa contemporánea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387596675"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dfd616c79e44ad6b",
-  "origen": "gemini-web"
+  "fuente_hash": "f0b31adbeed4a3cd",
+  "origen": "copilot-web"
 }

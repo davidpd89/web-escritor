@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan versos de Vicent Andrés Estellés en un volumen breve de 160 páginas. Quien prefiera una historia seguida con personajes y desenlace encontrará aquí una lectura por piezas, no una novela.",
+      "texto": "Libro de maravillas: 5 (La estrella de la mañana) sitúa a Vicent Andrés Estellés en el número 5 de La estrella de la mañana. Quien busque poesía de Vicent Andrés Estellés en castellano, en un volumen de 160 páginas, tiene aquí esa referencia concreta. El título anuncia maravillas como materia, sin protagonista ni trama que seguir.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, una opción ligera para llevar sus 160 páginas y leer a ratos. Para regalarlo o guardarlo en la estantería, esa misma edición de Pepitas de calabaza es la disponible.",
+      "texto": "160 páginas en castellano componen Libro de maravillas: 5 (La estrella de la mañana), de Vicent Andrés Estellés. Pepitas de calabaza lo publica en tapa blanda con fecha 2026-03-18. El número 5 de La estrella de la mañana identifica esta edición frente a otros volúmenes de la misma serie.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Campos de Castilla (Letras Hispánicas), de Antonio Machado, pone Castilla en el centro del título frente a las maravillas de Vicent Andrés Estellés. Cantos de experiencia, de William Blake, se anuncia como cantos y no como libro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788437608662",
+        "isbn-9788412085464"
       ]
     }
   ],

@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que disfruta de cuentos breves y animales acompañados de sonido en 34 páginas. No resulta adecuado para quien busca novelas extensas ni para adultos que prefieren textos sin apoyo sonoro.",
+      "texto": "Cuentos de animales de todo el mundo con sonidos definen este National geographic kids infantil. Sus 34 páginas lo hacen más extenso que un libro sonoro breve de PI Kids.",
       "evidencias": [
         "titulo",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se juega combinando la lectura de cuentos de animales de todo el mundo con los 39 botones de sonidos integrados. Sus 34 páginas permiten alternar escucha y lectura compartida en voz alta.",
+      "texto": "Cada cuento de animales se acompaña pulsando entre los 39 botones de sonidos repartidos por el libro. El avance por las 34 páginas combina lectura en voz alta y escucha, en la edición de PI Kids en castellano.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La encuadernación en tapa dura protege las 34 páginas frente al uso cotidiano y lo hace práctico para regalar. Su mecánica de botones depende del objeto físico, por lo que no se traslada a una lectura digital.",
+      "texto": "34 páginas en tapa dura componen la edición de PI Kids en castellano. Es el formato recogido para este tesoro de cuentos con sonidos.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y mecánica sonora con National geographic kids - dinosaurios peligrosos - libro sonoro con 30 botones para oír palabras y sonidos - PI kids (Apple sound book), de National Geographic. Se diferencia en que este volumen reúne cuentos de animales de todo el mundo y alcanza las 34 páginas, frente a los 30 botones del título de dinosaurios.",
+      "texto": "National geographic kids - dinosaurios peligrosos - libro sonoro con 30 botones para oír palabras y sonidos - PI kids (Apple sound book) comparte botones y sello PI kids. Aquí hay 39 botones y cuentos de animales; allí, 30 botones centrados en dinosaurios peligrosos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9798384602927"
@@ -43,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "85dc44ebe126538c",
-  "origen": "gemini-web"
+  "fuente_hash": "e93388264a1836f3",
+  "origen": "meta-web"
 }

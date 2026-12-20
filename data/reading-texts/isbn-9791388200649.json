@@ -1,32 +1,38 @@
 {
   "id": "isbn-9791388200649",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de Obra musical eme moragues: Vol. XX + Manuel de FALLA de Eme Moragues que buscan el volumen dedicado a Manuel de FALLA. No es novela ni biografía extensa, sino una entrega breve de arte y diseño musical.",
+      "texto": "Manuel de FALLA da nombre a Obra musical eme moragues: Vol. XX + Manuel de FALLA, de Eme Moragues. El Séptimo Cielo lo sitúa en Arte y diseño, en castellano y con 67 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "categorias",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aparece solo en tapa blanda según los formatos disponibles. Sus 67 páginas lo hacen manejable para consulta puntual y para alinearlo en estantería con los demás volúmenes de El Séptimo Cielo.",
+      "texto": "67 páginas en tapa blanda forman Obra musical eme moragues: Vol. XX + Manuel de FALLA en El Séptimo Cielo. Eme Moragues consta solo en ese impreso en castellano, con fecha 2026-10-01 y sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pertenece a la misma serie que Obra musical eme moragues: Vol VIII + Franz Schubert y Obra musical eme moragues: Vol. I + ludwig van Beethoven. Aquí el eje es Manuel de FALLA, mientras en los otros es Schubert y Beethoven, con el mismo autor y estructura de colección.",
+      "texto": "Obra musical eme moragues: Vol VIII + Franz Schubert sigue el mismo patrón de volumen y compositor, con Franz Schubert. En el Vol. XX + Manuel de FALLA, el compositor nombrado es Manuel de FALLA.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388200526",
@@ -39,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "75d10f133c6ed31c",
+  "fuente_hash": "e9f3eec6460a056b",
   "origen": "meta-web"
 }

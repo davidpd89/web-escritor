@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rémy Herrera firma una historia popular de Cuba en 512 páginas, para quien acepta un recorrido histórico extenso y con carga política. Quien busque una lectura breve o ficción tendrá demasiadas páginas por delante.",
+      "texto": "Rémy Herrera propone Una historia popular de Cuba (Serie General Universitaria) para leer el pasado de Cuba desde una perspectiva popular. La extensión de 512 páginas marca un recorrido amplio dentro de Serie General Universitaria.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "512 páginas en tapa blanda pesan, pero se flexionan mejor que una cubierta rígida al leer en un sillón. Es el único formato disponible, así que no cabe la opción de aligerarlo en Kindle.",
+      "texto": "Bellaterra Edicions publica Una historia popular de Cuba (Serie General Universitaria) solo en tapa blanda. El tomo alcanza 512 páginas, sin versión en tapa dura, Kindle o audiolibro entre los formatos señalados.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al alba: Historia de las luchas populares, feminista y raciales por la democracia moderna. Las revoluciones inglesas, norteamericana y francesa (xvii-xviii) comparte la atención a las luchas populares. Una historia popular de Cuba (Serie General Universitaria), de Rémy Herrera, acota ese enfoque a Cuba.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387694821"
       ]
     }
   ],

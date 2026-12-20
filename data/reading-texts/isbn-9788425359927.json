@@ -4,19 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan humor en formato de cómic y una extensión corta, de 112 páginas. Quien prefiera una novela larga en prosa encontrará aquí otro tipo de lectura, breve y visual.",
+      "texto": "Azafata hipóxica firma con Cinta Villalobos un cómic de humor situado en el avión, En modo avión (Ficción). Sus 112 páginas en Grijalbo concentran viñetas sobre ese trabajo y ese escenario, no una novela en prosa.",
       "evidencias": [
+        "autores",
         "categorias",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lleva fácil por sus 112 páginas y funciona bien como regalo ligero. En Kindle se lee en el móvil sin cargar el volumen, a cambio de ver las viñetas en pantalla.",
+      "texto": "112 páginas en tapa blanda tiene En modo avión (Ficción) en Grijalbo, fechado el 2022-10-27. El Kindle es la otra opción para este cómic de Azafata hipóxica y Cinta Villalobos, sin audiolibro registrado.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Soy camarero. El cliente NO siempre tiene la razón (Ficción), de Soy camarero, Lucreativo, también parte de un oficio cara al público en clave de humor. Aquí el oficio es el de azafata y el escenario, el avión.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425358517"
       ]
     }
   ],

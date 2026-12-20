@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El reino de Dios en la tierra encaja con lectores que buscan ficción histórica de extensión reducida. Sus 122 páginas se ajustan menos a quienes prefieren grandes sagas históricas o estudios documentales sobre acontecimientos del pasado.",
+      "texto": "Leonardo Amezcua Ornelas firma El reino de Dios en la tierra dentro de la novela histórica, con un recorrido breve de 122 páginas. Su extensión contenida encaja con lectores que buscan una lectura concentrada en torno a este título.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 122 páginas en un volumen físico breve, tanto para lectura personal como para regalo. La edición Kindle facilita la lectura durante los desplazamientos desde un dispositivo compatible y permite ajustar el tamaño de la letra.",
+      "texto": "Editorial Adarve publica esta edición en tapa blanda con 122 páginas y fecha del 2026-11-15. Además de la copia impresa, el catálogo recoge disponibilidad en Kindle bajo el ISBN 9791388411762.",
       "evidencias": [
+        "editorial",
+        "formato_edicion",
+        "numero_paginas",
+        "fecha_publicacion",
         "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El catálogo vincula El reino de Dios en la tierra con La Guerra de las Dos Rosas. Trinidad, de Conn Iggulden, y La tierra de Álvar Fáñez (Novela histórica), de Antonio Pérez Henares. Ambas referencias comparten el marco histórico de la ficha, mientras que la obra de Leonardo Amezcua Ornelas se ciñe a 122 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388273049",
+        "isbn-9788416392056"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "843728dcc2384e00",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

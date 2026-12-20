@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que cocinan en casa y quieren recetas de cocina del medio oriente, dentro de cocina y ocio y tiempo libre. Sus 304 páginas dan para explorar muchos platos, mientras que quien busque un recetario de un solo ingrediente encontrará aquí un repertorio más amplio.",
+      "texto": "El último libro de cocina del medio oriente, de Alba Molina, se orienta por su título a la cocina del medio oriente. Quien busca un recetario regional encuentra ese marco geográfico desde la cubierta.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Alba Molina. Ese formato de 304 páginas aguanta la consulta frecuente en la cocina y se maneja bien como libro de recetas de uso habitual.",
+      "texto": "304 páginas en tapa blanda dan forma a El último libro de cocina del medio oriente, de Alba Molina, también editorial de la obra. Salió en castellano el 2024-12-02, con ISBN 9781836879725, dentro de cocina. No figura Kindle ni audiolibro, así que este recetario del medio oriente se compra en su edición impresa.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dulce Tentación: El Arte de Crear Tartas Exquisitas, de Adriana Molina, se centra en tartas, mientras El último libro de cocina del medio oriente abarca una cocina regional. Ambos títulos se presentan como libros de cocina, con autoras distintas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781835868874"
       ]
     }
   ],

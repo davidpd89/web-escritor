@@ -4,21 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La rima y la vida se dirige a lectores adultos interesados en la rima y en el pensamiento de Henri Meschonnic. Sus 420 páginas en castellano piden lectura sostenida y anotaciones, lejos de una introducción breve. Quien busque poesía para leer poemas sueltos o una novela encontrará otro tipo de libro.",
+      "texto": "Henri Meschonnic une rima y vida en La rima y la vida, publicado por Mármol-izquierdo. Las 420 páginas indican un desarrollo extenso de esa relación, con fecha 2025-09-23. Quien busque un ensayo breve sobre la rima encuentra aquí, en cambio, un volumen de esa extensión.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Mármol-izquierdo. Las 420 páginas piden lectura reposada en papel, con anotaciones al margen.",
+      "texto": "Mármol-izquierdo edita La rima y la vida, de Henri Meschonnic, en tapa blanda. Son 420 páginas en castellano, con fecha 2025-09-23. Los formatos disponibles recogen solo esa edición impresa de 420 páginas.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Compasión: Historia de un sentimiento, de Antonio Prete, toma un sentimiento como objeto histórico. El efecto Nabokov: Leyendo en el Final de Partida, de Sigi Jöttkandt, se ancla en Nabokov, mientras Henri Meschonnic parte de la rima.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399156638",
+        "isbn-9791399156645"
       ]
     }
   ],

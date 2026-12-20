@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien ya leyó la primera entrega y busca continuar una historia de vida orientada al desarrollo personal. Camino a la felicidad: Segunda parte, de Maria de los Angelres De Leon Mesa, con 168 páginas y foco en biografías y memorias, no encaja con quien busque novela o guía técnica.",
+      "texto": "Como segunda entrega, Camino a la felicidad: Segunda parte de Maria de los Angelres De Leon Mesa continúa un recorrido vital con tono de crecimiento personal. El título indica que es la continuación de una etapa previa, pensada para quienes siguen el proceso de la autora. Su extensión de 168 páginas permite una lectura contenida centrada en el balance de experiencias.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 168 páginas fáciles de llevar y anotar. Al ser la única edición de Asociación Alenda, no hay versión en Kindle o audiolibro para esta segunda parte.",
+      "texto": "Con 168 páginas en tapa blanda, la edición de Asociación Alenda reúne el texto en un único volumen impreso. No figura alternativa digital ni de audio en este catálogo, por lo que la compra se resuelve en papel. El sello Asociación Alenda firma esta publicación en castellano fechada el 2026-11-13.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cruce con Mimaya: Biografía del alma, de Carmen Concejero comparte el peso de la memoria íntima frente a Camino a la felicidad: Segunda parte. Mientras el volumen de Carmen Concejero acentúa el retrato biográfico, el de Maria de los Angelres De Leon Mesa enlaza su continuidad con el desarrollo personal. Con Cómo aprender a querer (me), de María Victoria Dávila Royo se acerca en el enfoque reflexivo, aunque aquí pesa la segunda parte de un recorrido propio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388424373",
+        "isbn-9788409932726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2399c16e6f767ee5",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

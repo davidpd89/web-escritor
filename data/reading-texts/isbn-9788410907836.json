@@ -4,23 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados tanto en la narrativa contemporánea como en el ensayo. Sus 222 páginas encajan menos con quienes buscan exclusivamente lecturas breves o prefieren mantenerse dentro de un género literario claramente delimitado.",
+      "texto": "Liturgia perversa, de Bernardo Rodríguez Vidal, pertenece a la narrativa contemporánea y aparece también vinculada editorialmente al ensayo. La obra reúne 222 páginas en castellano bajo el sello Editorial Letra Minúscula, una extensión concreta para quienes buscan una publicación de este ámbito literario.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer sus 222 páginas en papel, marcar pasajes y añadir anotaciones directamente. Kindle ofrece una alternativa para quienes prefieren realizar anotaciones digitales y consultar fragmentos desde dispositivos compatibles.",
+      "texto": "Liturgia perversa cuenta con dos presentaciones: tapa blanda y Kindle. La versión impresa de Editorial Letra Minúscula tiene 222 páginas y está publicada en castellano, mientras que Kindle constituye la opción de lectura digital del título de Bernardo Rodríguez Vidal.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El jugador: Edición con prólogo y notas, de Fiódor Dostoievski, comparte con Liturgia perversa su ubicación en el ámbito de la narrativa literaria. La edición de El jugador anuncia expresamente materiales complementarios, mientras que Liturgia perversa, de Bernardo Rodríguez Vidal, se presenta como una publicación de narrativa contemporánea relacionada también con el ensayo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410908703"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d6a3a36583d9dc5c",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

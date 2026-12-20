@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien siga debates de poder y política y quiera leer Salvar Europa, de Irene González. No encaja con quien busque ficción o un texto breve, porque suma 288 páginas de ensayo.",
+      "texto": "Salvar Europa, de Irene González, pone Europa como objeto y se incluye en poder y política. Ciudadela Libros lo publicó el 2025-02-24 dentro de un planteamiento de ensayo político. Sus 288 páginas dan espacio a un desarrollo más amplio que un artículo de actualidad.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda, manejable para un volumen de 288 páginas. Permite leer en papel, doblar esquinas y subrayar sin cargar un libro rígido.",
+      "texto": "288 páginas en Tapa blanda componen Salvar Europa en Ciudadela Libros. Es una edición en castellano de 2025-02-24, firmada por Irene González. No aparece Kindle ni tapa dura entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El enemigo de Europa y el destino de Estados Unidos, de Francis Parker Yockey, también pone Europa en el título, añadiendo Estados Unidos. El nacimiento estratégico de Europa: Desde el Libro Blanco sobre la defensa 2025: 574 (Investigación y Debate) se centra en la defensa, según su subtítulo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781805405146",
+        "isbn-9788410677388"
       ]
     }
   ],

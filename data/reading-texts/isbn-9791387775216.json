@@ -1,27 +1,43 @@
 {
   "id": "isbn-9791387775216",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a personas interesadas en mantener su vivienda limpia y organizada sin convertir las tareas domésticas en el centro de su vida cotidiana. Su enfoque encaja menos con quienes buscan formación profesional en limpieza o una lectura de entretenimiento narrativo.",
+      "texto": "Orden y limpieza sin postureo: Cuida tu casa sin dejar de vivirla (Salud y Bienestar), de Lucía Lipperheide Guzmán, trata sobre el mantenimiento del hogar sin convertir el orden en una exigencia estética. El título vincula la limpieza con la posibilidad de seguir utilizando y disfrutando la casa. Su enfoque se centra en las tareas domésticas y su relación con la vida cotidiana.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite tener a mano las 208 páginas del libro para realizar consultas domésticas y señalar apartados de interés. La edición Kindle facilita consultar el contenido desde el móvil o un lector electrónico sin reservar espacio físico en casa.",
+      "texto": "Orden y limpieza sin postureo: Cuida tu casa sin dejar de vivirla (Salud y Bienestar) puede elegirse en tapa blanda o Kindle. La edición impresa de Oberon tiene 208 páginas y está publicada en castellano. Kindle ofrece la alternativa digital del libro de Lucía Lipperheide Guzmán, mientras que la extensión indicada corresponde al volumen en papel.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estuche La Ordenatriz (Limpieza, orden y felicidad + Los trucos de La Ordenatriz: Las tareas del hogar son infinitas, pero con La Ordenatriz tendrás la vida más fácil (Prácticos) comparte con Orden y limpieza sin postureo: Cuida tu casa sin dejar de vivirla (Salud y Bienestar) el interés por facilitar el orden y la limpieza domésticos. La diferencia está en la presentación: Bego La Ordenatriz reúne obras y trucos en un estuche, mientras que Lucía Lipperheide Guzmán plantea el cuidado de la casa sin dejar de vivirla.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408294450"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3dbe7ed82a28b93",
-  "origen": "chatgpt-web"
+  "fuente_hash": "72a924422f048ed5",
+  "origen": "copilot-web"
 }

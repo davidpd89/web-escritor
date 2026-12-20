@@ -1,30 +1,46 @@
 {
   "id": "isbn-9789500697576",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para profesionales que necesitan un manual sobre epilepsias en pediatría. Tratamiento de las epilepsias en pediatria, de Roberto H. Caraballo, con 344 páginas en tapa blanda, requiere base clínica; no encaja con quien busca lectura general o divulgación ligera.",
+      "texto": "Roberto H. Caraballo firma un manual centrado en el tratamiento de las epilepsias en pediatria. Reúne 344 páginas en castellano dentro del catálogo de Panamericana, con fecha de publicación del 2026-10-01. Su enfoque se ciñe a la práctica clínica infantil que recoge el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en tapa blanda entre los formatos disponibles. Con 344 páginas, Tratamiento de las epilepsias en pediatria funciona como libro de consulta para tener a mano en consulta o estudio, sin edición en tapa dura, Kindle o audiolibro.",
+      "texto": "Únicamente se ofrece en Tapa blanda bajo el sello Panamericana, con 344 páginas en castellano. Esta edición corresponde al ISBN 9789500697576 y figura registrada con fecha 2026-10-01. No cuenta con variantes digitales ni encuadernaciones alternativas en el catálogo.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Objetivos de Tratamiento y Documentación de Terapia Ocupacional: Método práctico para su elaboración, de Mariel Pellegrini Spangenbergartí: Objetivos de Tratamiento y Documentación de Terapia Ocupacional: Método práctico para su elaboración, de Mariel Pellegrini Spangenbergartí, el marco asistencial orientado a la práctica profesional. A diferencia de ese título centrado en terapia ocupacional, Tratamiento de las epilepsias en pediatria delimita su alcance al abordaje de las epilepsias infantiles. Frente a CIE-11, de Varios autores, concentra la exposición en un único eje clínico en lugar de un sistema de clasificación general.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411062848",
+        "isbn-9788411065931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea7a29edb209b5d5",
-  "origen": "meta-web"
+  "fuente_hash": "1b1007d32c74dd2f",
+  "origen": "gemini-web"
 }

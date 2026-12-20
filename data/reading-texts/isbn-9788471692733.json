@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para niños interesados en conocer Salamanca y acercarse al patrimonio de la ciudad. Su orientación hacia la historia local y los monumentos lo diferencia de los cuentos infantiles de ficción y de las guías turísticas dirigidas a adultos.",
+      "texto": "Los niños interesados en conocer Salamanca y sus monumentos son los destinatarios de Salamanca contada a los niños (Monumentos y ciudades contados a los niños). José Luis Puerto presenta la ciudad dentro de una colección dedicada a acercar lugares y patrimonio histórico al público infantil.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 46 páginas en tapa blanda forman un volumen manejable para la lectura infantil, tanto individual como acompañada. Su extensión facilita llevarlo durante una visita a Salamanca y combinar la lectura con la observación directa de la ciudad.",
+      "texto": "Salamanca contada a los niños (Monumentos y ciudades contados a los niños) tiene 46 páginas en tapa blanda. Ediciones Miguel Sánchez publica esta versión en castellano, identificada con el ISBN 9788471692733.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El extraordinario libro de los vikingos, de Blanca Millán, comparte con Salamanca contada a los niños (Monumentos y ciudades contados a los niños) el acercamiento de contenidos históricos a lectores infantiles. Blanca Millán centra su obra en los vikingos, mientras José Luis Puerto delimita la suya a Salamanca y al conocimiento de una ciudad y sus monumentos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410845855"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "09b7b55b897a3f50",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

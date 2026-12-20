@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Blanca Pagola Alonso publica A. N. (A). dentro del romance, en una extensión breve de 106 páginas. Quien quiera una novela larga o de otro género tendrá aquí una lectura corta y centrada en ese registro.",
+      "texto": "Blanca Pagola Alonso aparece clasificada en Romance para A. N. (A)., aunque la editorial también la incluye en ensayo y narrativa contemporánea. Esa triple ubicación y sus 106 páginas lo dejan como lectura breve entre romance y ensayo, publicada el 18 de febrero de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Universo de Letras publica A. N. (A). en tapa blanda, un volumen de 106 páginas que cabe bien en un bolso y se termina en pocas sesiones. La brevedad de Blanca Pagola Alonso hace que el papel pese poco y que releer un pasaje resulte inmediato. También funciona como regalo sencillo para quien prefiere romances cortos frente a novelas de varios cientos de páginas.",
+      "texto": "Universo de Letras ofrece A. N. (A). únicamente en Tapa blanda, con 106 páginas en castellano. El ISBN 9791388010583 corresponde a esa edición, fechada el 2026-02-18.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13",
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 citas y un café (ACTUAL), de Laura Alonso, anuncia citas y café desde el título, un planteamiento más explícito que las iniciales de A. N. (A).. Cómo escribir una historia de amor, de Catherine Walsh, gira en cambio sobre escribir una historia de amor.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399120578",
+        "isbn-9788491297451"
       ]
     }
   ],

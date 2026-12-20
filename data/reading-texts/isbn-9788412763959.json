@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en historia ligada a Tarragona, en un volumen de 198 páginas de Jose Luis Pardo Caeiro. No encaja con quien busque ficción o una historia general sin anclaje en esa ciudad del título.",
+      "texto": "Tarragona: Alma de luz, de Jose Luis Pardo Caeiro, interesa a lectores que buscan una obra de historia centrada en Tarragona. Su enfoque geográfico permite identificarla como una lectura sobre un lugar concreto, dentro de la historia local. Espacio-cultura publica el volumen en castellano.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tarragona: Alma de luz solo consta en tapa blanda, con 198 páginas de Jose Luis Pardo Caeiro para consultar en casa o llevar en una bolsa si se lee sobre la ciudad del título. El formato flexible facilita subrayar datos de historia y volver a un capítulo sin manejar un volumen rígido. No consta Kindle, por lo que quien prefiera buscar términos en pantalla o leer en el móvil no tiene esa opción en esta edición.",
+      "texto": "Tarragona: Alma de luz tiene 198 páginas en tapa blanda. Espacio-cultura publica esta edición en castellano, fechada el 31 de agosto de 2026. El volumen de Jose Luis Pardo Caeiro lleva el ISBN 9788412763959.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "autores",
-        "categorias"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1900: 40 años por la cultura en Huelva (1986-2026), de Víctor Pineda, comparte con Tarragona: Alma de luz el interés por la historia vinculada a una ciudad española. El primero delimita su tema a la actividad cultural de Huelva durante el periodo indicado en el título, mientras que el segundo toma Tarragona como referencia geográfica sin anunciar un periodo concreto.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399259711"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2d90ce5b7e632077",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

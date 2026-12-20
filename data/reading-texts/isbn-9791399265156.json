@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una historia extensa que cruce romance y ambientación histórica en castellano. Quien prefiera una lectura breve o centrada en el ensayo o la ciencia ficción encontrará aquí un planteamiento distinto.",
+      "texto": "Sonia R. Salvante pone los pecados de otros en el centro de Los pecados de otros. Romance y novela histórica conviven como etiquetas, de modo que la relación amorosa se sitúa en un marco histórico. Es una lectura larga por extensión, no una novela breve de romance.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Bola Ocho Ediciones reúne 728 páginas para quien prefiere el papel en estantería. El formato Kindle permite llevar el volumen completo en el móvil o lector electrónico sin sumar peso.",
+      "texto": "Bola Ocho Ediciones ofrece Los pecados de otros en tapa blanda de 728 páginas. Kindle consta igualmente entre sus formatos.",
       "evidencias": [
         "editorial",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A Sir Phillip con amor, de Julia Quinn, pone a Sir Phillip en el título como destinatario. Los pecados de otros, de Sonia R. Salvante, desplaza el foco hacia pecados ajenos sin nombrar a una persona.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410391536"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ccaab6363cdad584",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

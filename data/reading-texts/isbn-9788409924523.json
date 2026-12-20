@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores preadolescentes interesados en la magia, las relaciones entre hermanas y la superación de dificultades. Encaja menos con quienes buscan exclusivamente un manual para aprender trucos de magia o una lectura destinada a adultos.",
+      "texto": "Magia, pifias y mucha superación orientan Diario secreto de 2 hermanas magas hacia lectura preadolescente, según su propio título. Niñas del Mago lo plantea como diario secreto de dos hermanas magas en 164 páginas. Begoña Cabeza Riego lo publica dentro de un marco infantil y juvenil.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 164 páginas y permite alternar la lectura autónoma con momentos de lectura compartida en familia. Kindle ofrece la posibilidad de ajustar el tamaño de letra a las preferencias del lector preadolescente y continuar la lectura en dispositivos compatibles.",
+      "texto": "Begoña Cabeza Riego lo publica en tapa blanda y en Kindle, con 164 páginas en papel. Diario secreto de 2 hermanas magas no figura en audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo que no le cuento a mamá: El diario de Lina, de María R, comparte la forma de diario con Diario secreto de 2 hermanas magas. El título de Niñas del Mago añade magia y dos hermanas magas, frente al diario de Lina.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409941537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7a9b8334cd763673",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

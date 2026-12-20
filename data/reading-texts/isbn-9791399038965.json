@@ -4,20 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan un misterio contado en tono de humor, como sugiere Pirelli al rojo vivo: La maldición del diamante: 20 (La Risa Floja). No encaja con quien prefiere un thriller serio o una lectura muy breve, porque Julio Rodríguez firma una obra de 304 páginas.",
+      "texto": "Julio Rodríguez sitúa Pirelli al rojo vivo en La Risa Floja como número 20, con una maldición del diamante en el subtítulo. Esa combinación de colección humorística y misterio define su planteamiento.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de Pez de Plata. Sus 304 páginas se leen en papel con un formato flexible, adecuado para llevarlo fuera de casa o prestarlo sin cuidar una cubierta rígida.",
+      "texto": "Pez de Plata publica Pirelli al rojo vivo en tapa blanda con 304 páginas. Esa es la única presentación recogida en los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La intriga del funeral inconveniente (Biblioteca Breve), de Eduardo Mendoza, anuncia intriga alrededor de un funeral. Pirelli al rojo vivo desplaza el enigma hacia la maldición del diamante y la colección La Risa Floja.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432249747"
       ]
     }
   ],

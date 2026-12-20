@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien lee romance y poesía, según la clasificación editorial, y busca 262 páginas de Daniel Gozalbo encaja con Para M, con amor. Quien evita el tema amoroso o busca narrativa de otro género no.",
+      "texto": "Poesía y romance conviven en Para M, con amor, de Daniel Gozalbo, publicado por Universo de Letras con 262 páginas en castellano. La inicial M del título marca una destinataria concreta, rasgo que lo separa de un poemario dirigido a un lector genérico.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Daniel Gozalbo suma 262 páginas en Para M, con amor, disponible en tapa blanda y Kindle. El papel cabe en un bolso amplio, se presta, se subraya y funciona como regalo físico; no es un volumen de bolsillo para llevar siempre encima. Kindle elimina ese grosor y permite leer en el móvil en trayectos o esperas. Quien lea en casa gana con papel; quien lea fuera, con Kindle.",
+      "texto": "Universo de Letras ofrece Para M, con amor, de Daniel Gozalbo, en tapa blanda con 262 páginas o en Kindle, siempre en castellano y entre poesía y romance. La publicación editorial consta el 13 de febrero de 2026 y el ISBN 9791388008108 identifica la edición registrada. Audiolibro no figura, pese a tratarse de un libro vinculado a la poesía.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
+        "editorial",
         "titulo",
-        "formatos_disponibles"
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A doce pasos de ti (ROMANTICA), de Carmen Amil, comparte el romance con Para M, con amor. Carmen Amil marca distancia en pasos y etiqueta ROMANTICA; Daniel Gozalbo marca destinataria con la inicial M.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399124552"
       ]
     }
   ],

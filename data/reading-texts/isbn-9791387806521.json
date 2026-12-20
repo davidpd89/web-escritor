@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y busca un libro breve para leer despacio, poema a poema. Con sus 240 páginas, resulta menos adecuado para quien busque una novela o una lectura de trama continua. La firma es de José Escolano Gil.",
+      "texto": "Los afectos y la imagen de una tierra herida constituyen los motivos que anuncia Afectos en tierra herida, de José Escolano Gil. La obra pertenece al ámbito de la poesía y presenta desde su título una asociación entre los vínculos emocionales y el territorio.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Afectos en tierra herida se lleva con facilidad y se maneja bien en lecturas cortas. Sus 240 páginas lo hacen un volumen manejable para tener a mano y releer. No hay otros formatos en la oferta recogida para este título.",
+      "texto": "Editorial Poesía Eres Tú edita Afectos en tierra herida en tapa blanda, con 240 páginas. El volumen de José Escolano Gil está publicado en castellano y corresponde a la edición fechada el 26 de octubre de 2026.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Canto a mi tierra, de Juan Pérez García, comparte con Afectos en tierra herida, de José Escolano Gil, la presencia de la tierra como motivo poético. El primero plantea desde su título un canto de vinculación con el territorio, mientras que el segundo relaciona esa tierra con la herida y los afectos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388532344"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "07504bb2b306b231",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

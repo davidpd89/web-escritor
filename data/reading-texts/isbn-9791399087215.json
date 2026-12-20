@@ -1,28 +1,45 @@
 {
   "id": "isbn-9791399087215",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren discutir el papel de la suerte en el éxito y el mito de la meritocracia. Robert H. Frank lo aborda en 208 páginas, así que no encaja con quien busca consejos prácticos de empresa ni una historia de ficción.",
+      "texto": "Robert H. Frank cuestiona la meritocracia al poner la buena fortuna en el centro de ÉXITO Y SUERTE: La buena fortuna y el mito de la meritocracia. Sus 208 páginas se dirigen a quien discute éxito y suerte, no a quien busca un manual de gestión.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato ligero para subrayar y llevar encima un texto de 208 páginas. Si se quiere leer en el móvil, esta edición en papel no ofrece esa opción y obliga a cargar con el ejemplar.",
+      "texto": "Robert H. Frank publica con Innecesaria Ediciones SL ÉXITO Y SUERTE: La buena fortuna y el mito de la meritocracia en tapa blanda. La edición en castellano suma 208 páginas y salió el 16 de marzo de 2026. No consta Kindle, audiolibro ni tapa dura, por lo que el debate sobre la meritocracia se lee en ese único impreso.",
       "evidencias": [
+        "autores",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El beneficio que importa: Cómo crear valor para todos y construir empresas duraderas (Éxito), de Charles G. Koch, habla de empresas duraderas frente al mito de la meritocracia de Robert H. Frank. El líder sistémico: Domina las presiones cruzadas que determinan el éxito o el fracaso de las empresas de hoy (Liderazgo y gestión) pone el acento en el liderazgo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411723633",
+        "isbn-9791387513054"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c80ea79836130a29",
+  "fuente_hash": "be0c969d2ef31832",
   "origen": "meta-web"
 }

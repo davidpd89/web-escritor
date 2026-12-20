@@ -1,27 +1,32 @@
 {
   "id": "isbn-9788429030402",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por las personas sobresalientes en los programas de cine. Carlos R. Vide lo trata en 124 páginas, así que no encaja con quien busque una historia general del cine o una biografía extensa de una sola persona.",
+      "texto": "Carlos R. Vide estudia a las personas sobresalientes en los programas de cine dentro de la colección Otium. Sus 124 páginas se sitúan entre arte y diseño, economía y ensayo, con el cine como objeto concreto.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 124 páginas. Por su extensión resulta manejable para leerlo de seguido o consultarlo por partes, y ocupa poco espacio frente a volúmenes más gruesos.",
+      "texto": "Editorial Reus S.a. publica Personas sobresalientes en los programas de cine (Otium), de Carlos R. Vide, solo en tapa blanda. La edición en castellano suma 124 páginas, con fecha del 20 de noviembre de 2026.",
       "evidencias": [
+        "edicion",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Cine-máquinas de guerra, de Sonia Rangel, porque ambos títulos ponen el cine en el centro. La diferencia está en el enfoque que anuncian: Personas sobresalientes en los programas de cine (Otium) se refiere a personas y programas, mientras que Cine-máquinas de guerra une cine y guerra en su título.",
+      "texto": "Cine-máquinas de guerra, de Sonia Rangel, también pone el cine en primer plano. Personas sobresalientes en los programas de cine (Otium) se diferencia por centrarse en personas de los programas de cine.",
       "evidencias": [
         "titulo",
         "afines_catalogo"
@@ -33,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ccb98467028e4036",
+  "fuente_hash": "eab7ebddc0b52a02",
   "origen": "meta-web"
 }

@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio que prefieren intrigas amables, con ambiente de novela cozy, antes que casos duros o explícitos. El título lo identifica como el n.º 5, así que conviene saber que forma parte de una serie. No encaja con quien busque un thriller oscuro o una novela autoconclusiva sin antecedentes.",
+      "texto": "Misterio al pie de la letra (Cozy Mystery): 5, de Ellery Adams, pertenece al misterio de tipo cozy. El título lo identifica como el n.º 5 y permite situarlo dentro de una colección numerada, un dato relevante para quienes siguen sus entregas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para una novela de 384 páginas que se lee en varias sesiones. Se lleva bien en el bolso y se retoma sin depender de batería o pantalla. Quien lea habitualmente en lector electrónico deberá esperar a otra edición, porque no hay Kindle en los formatos disponibles.",
+      "texto": "Editorial Alma publica Misterio al pie de la letra (Cozy Mystery): 5 en tapa blanda, con 384 páginas en castellano. Esta edición está identificada con el ISBN 9791387752002 y tiene fecha de publicación editorial del 2026-07-01.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El manuscrito maldito (Cozy Mystery): 3 comparte con Misterio al pie de la letra (Cozy Mystery): 5 la identificación Cozy Mystery y la referencia a elementos escritos en sus títulos. Elizabeth Penney anuncia un manuscrito como elemento central, mientras que Ellery Adams utiliza una expresión relacionada con la letra; los títulos los identifican como los números 3 y 5, respectivamente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410206922"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dd033a81c23e86c6",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arepacop: El Legado es para lectores de cómic y novela gráfica con fantasía y aventuras, en una obra de Joham P. M. de 360 páginas. Quien busque solo texto narrativo o una novela sin dibujo debe tener en cuenta ese formato gráfico.",
+      "texto": "Arepacop: El Legado, de Joham P. M., reúne fantasía y aventuras en 360 páginas. Quien busca una historia gráfica extensa con ese componente fantástico encuentra aquí el planteamiento central del volumen.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, en la edición de Editorial Lector Cómplice de 360 páginas. Es un volumen grueso en papel, más cómodo para leer apoyado en casa que para llevarlo en un bolsillo o en trayectos cortos.",
+      "texto": "Arepacop: El Legado, de Joham P. M., se editó el 2024-12-14 en Editorial Lector Cómplice con ISBN 9789804290657. El ejemplar en castellano reúne 360 páginas en tapa blanda, así que quien lo elija debe contar con un volumen grueso y no con un cuadernillo breve de aventuras. La ficha de formatos recoge esa tapa blanda como presentación única, sin alternativa en tapa dura, Kindle o audiolibro para comparar.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "fecha_publicacion",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Conan El Cimmerio nº 01/06: 1 (Conan Clásico), también vinculado a la aventura gráfica, Arepacop: El Legado se presenta como un legado propio y no como entrega numerada de Conan Clásico. Ambos comparten el terreno de la aventura, pero difieren en personaje y serie de referencia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788445017159"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "445dc5c6cc140e99",
+  "fuente_hash": "bb0b33ed821f6818",
   "origen": "meta-web"
 }

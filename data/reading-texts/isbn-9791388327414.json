@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para quien busca poesía breve en castellano y quiere un libro de 48 páginas de Juan David Vargas Pérez. Unos instantes antes del futuro: 61 (Colección Perversa) pertenece a la Colección Perversa de Averso Poesía. No encaja si se espera novela o ensayo largo.",
+      "texto": "Juan David Vargas Pérez firma el volumen 61 de Colección Perversa, titulado Unos instantes antes del futuro. Averso Poesía lo sitúa así entre los libros numerados de esa colección poética. Quien siga Colección Perversa puede ubicarlo por ese 61 antes que por un tema cerrado.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 48 páginas en edición de Averso Poesía. Por esa extensión se lee de una sentada y se guarda fácil en el bolsillo. La encuadernación blanda facilita subrayar y llevarlo a lecturas.",
+      "texto": "Averso Poesía lo presenta en tapa blanda con 48 páginas. No consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Galería de intimidades: 58 (Colección Perversa) pertenece a la misma colección y precede en numeración a este volumen 61. Cambia la autoría: Christian Nieto Tavira frente a Juan David Vargas Pérez.",
+      "evidencias": [
         "titulo",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399099171"
       ]
     }
   ],

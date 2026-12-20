@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan Vicente Boo dedica 312 páginas a León XIV y a la nueva era que anuncia el subtítulo. Quien busque ficción o un tratado teológico encontrará aquí un perfil biográfico de actualidad.",
+      "texto": "León XIV es la figura central del libro de Juan Vicente Boo, que lo presenta como el Papa de una nueva era. Su enfoque combina el interés biográfico por una figura concreta con el ámbito de la religión y la espiritualidad, en una obra de 312 páginas.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "titulo"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "León XIV: el Papa de la nueva era, de Juan Vicente Boo, ocupa 312 páginas que en tapa blanda se prestan, se subrayan y se guardan en una mesilla sin abultar. En Kindle el mismo texto cabe en el móvil para leer un capítulo fuera de casa o consultarlo durante un viaje sin sumar peso a la maleta.",
+      "texto": "León XIV: el Papa de la nueva era se publica en tapa blanda con 312 páginas bajo el sello Editorial Espasa. También cuenta con formato Kindle; la edición impresa en castellano está firmada por Juan Vicente Boo y dedicada a León XIV.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carmen Hernández. Notas biográficas: 134 (MAIOR) comparte con León XIV: el Papa de la nueva era el interés por una figura vinculada al ámbito religioso. Aquilino Cayuela presenta unas notas biográficas sobre Carmen Hernández, mientras que Juan Vicente Boo centra su libro en León XIV y su identificación como el Papa de la nueva era.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788422022046"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1d4d3d42dd0dc1d8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

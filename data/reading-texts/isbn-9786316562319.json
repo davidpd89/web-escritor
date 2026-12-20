@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Natalia Hatt escribe Sangre de hada (Saga Sangre enamorada) en 142 páginas, dentro de una saga. Conviene a lectores jóvenes de fantasía y romance que prefieren volúmenes cortos; quien busque una historia única y larga encontrará una entrega breve de serie.",
+      "texto": "Natalia Hatt sitúa Sangre de hada (Saga Sangre enamorada) dentro de la Saga Sangre enamorada, con fantasía y romance juvenil. Sus 142 páginas lo hacen un volumen breve dentro de la saga.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "142 páginas en tapa blanda hacen que Sangre de hada (Saga Sangre enamorada) se lleve fácil en la mochila. Editorial Vanadis lo ofrece solo en papel en esta ficha, sin lectura en pantalla.",
+      "texto": "Editorial Vanadis publicó Sangre de hada (Saga Sangre enamorada) el 2025-12-23 en tapa blanda. Son 142 páginas en castellano para esta entrega de Natalia Hatt. No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sangre enamorada (Saga Sangre enamorada) comparte saga y autora, Natalia Hatt, con Sangre de hada (Saga Sangre enamorada). El cambio está en el título: hada frente a enamorada, dentro del mismo conjunto.",
+      "evidencias": [
         "titulo",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786316562302"
       ]
     }
   ],

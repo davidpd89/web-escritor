@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se ajusta a lectores de ciencia ficción que disfrutan de las aventuras desarrolladas en obras extensas. Sus 401 páginas y su identificación en el título como Parte 2 responden menos a las preferencias de quienes buscan relatos breves o ficción estrictamente realista.",
+      "texto": "Sin dueños ni señores: Parte 2: Incontrolable es la continuación escrita por Regina Eznael, con 401 páginas, y el título lo identifica como la Parte 2. Encaja con quien ya conoce el planteamiento de la primera entrega.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disfrutar de las 401 páginas en papel y conservar el ejemplar como parte de una colección. Kindle reduce el peso durante los desplazamientos y permite ajustar el tamaño de letra para distribuir la lectura en sesiones prolongadas.",
+      "texto": "Kindle y tapa blanda conviven en el catálogo para Sin dueños ni señores: Parte 2: Incontrolable. Vuena Editorial publica la edición impresa en castellano de 401 páginas con fecha 2026-11-05.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sin dueños ni señores: Parte 1: Sin Control es el antecedente directo de Regina Eznael, mientras Sin dueños ni señores: Parte 2: Incontrolable retoma la numeración como segunda parte. 257: Camino a la Inmortalidad se mueve en un marco distinto sin continuidad argumental con esta serie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409890910",
+        "isbn-9798951264879"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f24aa66e8597921e",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

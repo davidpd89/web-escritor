@@ -1,32 +1,43 @@
 {
   "id": "isbn-9786630540062",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien dirige centros o estudia liderazgo educativo y quiere entender tensiones entre inclusión, calidad, equidad y rendición de cuentas. La edición lo ubica en economía; no encaja con quien busque narrativa de ficción o psicología general.",
+      "texto": "Inclusión, calidad, equidad y rendición de cuentas son las tensiones del liderazgo educativo que plantea Dr Jose Manuel Salum Tome. La esquizofrenia escolar nombra esas contradicciones en 84 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, edición Tapa blanda · Editorial Academica Espanola con 84 páginas y publicación 2026-11-20. La esquizofrenia escolar Las contradicciones del liderazgo educativo: Entre inclusión, calidad, equidad y rendición de cuentas de Dr Jose Manuel Salum Tome se lee en una sentada y cabe en carpeta para llevar a claustro o reunión. Su inclusión en economía explica el enfoque breve en gestión y liderazgo.",
+      "texto": "84 páginas ocupa La esquizofrenia escolar Las contradicciones del liderazgo educativo: Entre inclusión, calidad, equidad y rendición de cuentas. Editorial Academica Espanola lo publica en tapa blanda y en castellano, sin Kindle ni audiolibro. La fecha editorial es 2026-11-20.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "fecha_publicacion",
         "titulo",
-        "autores",
-        "categorias",
-        "editorial"
+        "editorial",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Más allá de las barreras: Más allá del déficit: resignificar las barreras para el aprendizaje y la participación en la educación secundaria se centra en barreras para el aprendizaje en secundaria, mientras La esquizofrenia escolar Las contradicciones del liderazgo educativo: Entre inclusión, calidad, equidad y rendición de cuentas se centra en liderazgo educativo. Enseñanza Religiosa Escolar: Fundamentación y reflexiones trata la enseñanza religiosa escolar, un asunto distinto de inclusión y rendición de cuentas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786202234993",
+        "isbn-9786630495881"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8e28283aedf7aa6",
+  "fuente_hash": "360187f81a694785",
   "origen": "meta-web"
 }

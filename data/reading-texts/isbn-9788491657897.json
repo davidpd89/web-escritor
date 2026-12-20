@@ -1,41 +1,52 @@
 {
   "id": "isbn-9788491657897",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la evolución de la liturgia y su relación con la actividad pastoral. Su atención a los congresos religiosos y las reformas conciliares encaja menos con quienes buscan oraciones o ejercicios de espiritualidad personal.",
+      "texto": "Romano Guardini y la formación litúrgica orientan a quien estudia pastoral litúrgica. El Congreso de Liturgia de Asís y el Movimiento Litúrgico aparecen como referencias centrales.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El Congreso de Liturgia de Asís sirve como punto de giro para la pastoral litúrgica. Pío XII, el Magisterio de la Iglesia y 1963 aparecen ligados a la reforma que luego recoge el Concilio Vaticano II.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda concentra el contenido formativo en 142 páginas. El soporte impreso permite subrayar conceptos, incorporar anotaciones y recuperar pasajes durante el estudio de las reformas litúrgicas.",
+      "texto": "Romano Guardini ocupa 142 páginas en la tapa blanda de CPL Editorial Centre Pastoral Liturgica. Formacion liturgica, fechado el 2026-11-01, trata el Congreso de Liturgia de Asís, Pío XII y el Concilio Vaticano II.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Señor (OBRAS SELECTAS Y HOMENAJES) y El ocaso de la edad moderna (OBRAS SELECTAS Y HOMENAJES) comparten autoría con Formacion liturgica. Dentro de la producción de Romano Guardini, este último título ofrece una aproximación específica a la dimensión pastoral de la liturgia y a su transformación histórica.",
+      "texto": "El aliento de la vida de la iglesia también trata la liturgia como más que ritos y ceremonias. Formacion liturgica se apoya en Asís, Pío XII y 1963, mientras Vivir como Iglesia: vivir la liturgia: 116 (Celebrar) anuncia otro planteamiento desde su título.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788470577147",
-        "isbn-9788470577208"
+        "isbn-9788491657903",
+        "isbn-9788491657774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f6174b0e2056ad5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4031ee2258d452f0",
+  "origen": "meta-web"
 }

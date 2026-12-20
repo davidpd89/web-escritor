@@ -4,25 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Escarcha encaja con lectores interesados en el misterio y las aventuras que prefieren obras de extensión reducida. Sus 158 páginas se ajustan menos a quienes buscan una lectura extensa o centrada exclusivamente en otros géneros, como el romance.",
+      "texto": "Misterio y aventuras sostienen Escarcha, novela de 158 páginas firmada por Jorge de Leonardo. La extensión compacta encaja con quien busca un relato de intriga resuelto en una tirada breve.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Escarcha resulta práctica para llevar durante los desplazamientos cotidianos. Sus 158 páginas permiten distribuir la lectura en sesiones relativamente cortas sin cargar con un volumen extenso.",
+      "texto": "Platero Editorial reúne Escarcha en rústica de 158 páginas en castellano, identificada con el ISBN 9791388290855 y fecha de publicación del 2026-11-01. No existen alternativas en tapa dura, audiolibro ni e-book dentro de los formatos catalogados para este título. Sirve como referencia directa si priorizas una edición física breve vinculada a misterio y thriller y aventuras.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9c5c3e6225c437e5",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

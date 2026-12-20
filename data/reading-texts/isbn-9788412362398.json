@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien se interesa por leer imágenes desde el ensayo y el arte, con Laia Abril y Santi Palacios. No es una novela ni un libro de recetas visuales, sino un texto de 146 páginas.",
+      "texto": "Leer las imágenes: 9 (Voces 5W) reúne a Laia Abril y Santi Palacios en un ensayo sobre imágenes. Revista 5w lo sitúa en ensayo y arte y diseño, dentro de Voces 5W. Son 146 páginas, con el número 9 identificando la entrega en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, edición de Revista 5w, dentro de Voces 5W. Sus 146 páginas de Laia Abril y Santi Palacios forman un volumen breve y flexible para consultar, subrayar y llevar a una clase o a una charla. No consta Kindle ni tapa dura, así que es un objeto de papel manejable.",
+      "texto": "Voces 5W numera esta entrega como 9 y Revista 5w la imprime en tapa blanda. Leer las imágenes: 9 (Voces 5W) suma 146 páginas, con ISBN 9788412362398. No constan Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "autores"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Evita mirada: Modos de ver a Eva Perón, de María Cristina Ares, también trabaja sobre modos de ver, pero centrados en Eva Perón. Leer las imágenes: 9 (Voces 5W), de Laia Abril y Santi Palacios, plantea la lectura de imágenes en términos más amplios.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781944508487"
       ]
     }
   ],

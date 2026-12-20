@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia y arte y diseño alrededor de La arquitectura árabe en una encrucijada de identidad, de Abueliz Mahmoud Sultan Saleem. No encaja con quien espera una guía de obra o una ficción histórica, porque su núcleo es la identidad en la arquitectura.",
+      "texto": "Arquitectura árabe e identidad se cruzan en el ensayo de Abueliz Mahmoud Sultan Saleem. Quien estudia cómo un lenguaje constructivo responde a una encrucijada identitaria encuentra aquí ese problema formulado desde el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda entre los formatos disponibles. Con 298 páginas, se lleva como volumen de consulta para subrayar y deja margen para notas, sin la rigidez de una edición de mesa.",
+      "texto": "Kit-book Servicios Editoriales, SCP publica el volumen en tapa blanda con 298 páginas. No hay Kindle ni audiolibro entre los formatos disponibles de La arquitectura árabe en una encrucijada de identidad.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arquitectura. Toda la historia, de Denna Jones, recorre la disciplina en conjunto frente al recorte árabe de Abueliz Mahmoud Sultan Saleem. Ambos relacionan edificios e identidad cultural, pero Jones abarca toda la historia y Saleem se detiene en una encrucijada concreta de la arquitectura árabe.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023903"
       ]
     }
   ],

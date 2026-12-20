@@ -1,28 +1,43 @@
 {
   "id": "isbn-9791388409097",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a profesionales y estudiantes de Derecho interesados en las consecuencias económicas de la insolvencia sobre las relaciones familiares. Su especialización en obligaciones alimenticias, compensaciones y vivienda familiar lo aleja de los libros generales sobre convivencia o resolución de conflictos domésticos.",
+      "texto": "Alimentos, compensaciones económicas y vivienda familiar en insolvencia ocupan Crisis familiares y concurso de acreedores. José Antonio García González lo ubica en Colección de Derecho mercantil.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 334 páginas y permite utilizar el ejemplar como material de consulta jurídica. El soporte impreso facilita señalar pasajes, incorporar anotaciones y recuperar cuestiones concretas durante el estudio de los conflictos patrimoniales familiares.",
+      "texto": "J.m. Bosch Editor publica Crisis familiares y concurso de acreedores en tapa blanda, dentro de Colección de Derecho mercantil. José Antonio García González suma 334 páginas en castellano sobre alimentos, compensaciones económicas y vivienda familiar. La fecha es el 22 de julio de 2026, sin Kindle ni audiolibro.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vivienda y crisis habitacional también aborda vivienda, con soluciones jurídicas, urbanísticas, fiscales y registrales. Las subvenciones locales: marco normativo, procedimiento y control se desplaza hacia subvenciones locales, lejos del concurso de acreedores familiar.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399118704",
+        "isbn-9791388078606"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "abe72ef2670086fc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7b886585dbd315ac",
+  "origen": "meta-web"
 }

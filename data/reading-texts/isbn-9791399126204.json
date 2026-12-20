@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de relatos que prefieren un volumen breve, Milagros selectos, de Enrique Montiel de Arnáiz. Son 126 páginas, pensadas para leer por piezas sin la continuidad de una novela. No encaja con quien busque una historia larga, ni con público infantil que espere humor ilustrado.",
+      "texto": "Milagros selectos pertenece al ámbito de los relatos y está firmado por Enrique Montiel de Arnáiz. Su título sitúa los milagros como referencia temática, mientras que la clasificación editorial lo relaciona también con el terror y la narrativa contemporánea. Es una propuesta para lectores adultos interesados en la ficción breve vinculada a esos elementos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Apache Libros, ligera para sus 126 páginas. Se lleva bien para leer un relato en trayectos cortos y no ocupa como una novela gruesa. Para conservarlo junto a otros libros de relatos, la cubierta flexible se deteriora antes si se saca y se mete a menudo en la estantería.",
+      "texto": "Milagros selectos se publica en tapa blanda y tiene 126 páginas. Apache Libros edita en castellano esta obra de Enrique Montiel de Arnáiz, fechada en noviembre de 2025. El volumen se presenta dentro del ámbito de los relatos, con una extensión concreta de 126 páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de terror comparte con Milagros selectos el interés por la ficción breve relacionada con el terror. Edgar Allan Poe identifica expresamente sus textos como cuentos de terror, mientras que Enrique Montiel de Arnáiz utiliza los milagros como referencia central del título. La diferencia está en el elemento temático anunciado: el terror en uno y los milagros en el otro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467083927"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4c4d3869bdca3785",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

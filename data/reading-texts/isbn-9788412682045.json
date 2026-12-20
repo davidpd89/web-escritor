@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busque misterio en castellano, con 256 páginas de Darío Vilas en Insólita Editorial y sin necesidad de seguir una serie larga. Una cara conocida: 23 se sitúa en una extensión media, más que una novela corta y menos que un tomo de saga. No encaja con quien prefiera romance, fantasía o un libro pensado para público infantil.",
+      "texto": "Darío Vilas titula su misterio Una cara conocida: 23 y lo desarrolla en 256 páginas. Insólita Editorial lo presenta como novela de misterio centrada en esa cara conocida del título.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa blanda para esta edición de 256 páginas. Es el formato para leer en papel, prestar o guardar en la estantería sin depender de una pantalla.",
+      "texto": "Insólita Editorial dejó Una cara conocida: 23 en tapa blanda el 2023-10-16, sin otra opción registrada. Darío Vilas desarrolla el misterio en 256 páginas en castellano. El ISBN 9788412682045 identifica esa presentación impresa.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una cara conocida: 32, de Darío Vilas Couselo, repite el título Una cara conocida con otro número frente al 23 de Darío Vilas. Las guerras secretas: 28, de Esteban Bentancour, desplaza el foco hacia guerras secretas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399063417",
+        "isbn-9788412682076"
       ]
     }
   ],

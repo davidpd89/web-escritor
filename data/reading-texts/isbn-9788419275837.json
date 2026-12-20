@@ -1,0 +1,36 @@
+{
+  "id": "isbn-9788419275837",
+  "familia": "infantil",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Harry Potter y el cáliz de fuego (Harry Potter [edición con ilustraciones de Xavier Bonet] 4): La edición perfecta para los lectores más jóvenes pertenece a la fantasía infantil y juvenil de J.K. Rowling. El título lo identifica como el n.º 4 de Harry Potter, una referencia útil para situar esta novela dentro de la serie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Harry Potter y el cáliz de fuego (Harry Potter [ediciones ilustradas interactivas] 4): Un precioso libro regalo profusamente ilustrado a color y repleto de mágicas sorpresas interactivas ofrece otra presentación de la misma novela de J.K. Rowling. Frente a la versión identificada con Xavier Bonet, esta alternativa destaca expresamente sus elementos interactivos y las ilustraciones a color.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419868497",
+        "isbn-9788498389944"
+      ]
+    }
+  ],
+  "descartados": [
+    "esta_edicion: repite otro bloque",
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: esta_edicion, que_formato_elegir"
+  ],
+  "version": 3,
+  "fuente_hash": "dab035c80f05885e",
+  "origen": "copilot-web"
+}

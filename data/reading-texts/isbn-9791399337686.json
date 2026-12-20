@@ -4,38 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La rampa: Mujeres en busca de independencia encaja con lectores interesados en la autonomía femenina dentro de la narrativa clásica. Su planteamiento se ajusta menos a quienes buscan una guía práctica de desarrollo personal, pues pertenece al ámbito de la narrativa.",
+      "texto": "Madrid y sus escaparates sostienen La rampa: Mujeres en busca de independencia, pensada para quien busca narrativa sobre autonomía económica y vínculos femeninos. Carmen de Burgos contrapone los caminos de Isabel y Águeda en 252 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El relato se apoya en el contraste entre el trabajo asalariado en un bazar y la dependencia que abre la maternidad junto a Fernando. Ofrece un seguimiento coral de decisiones prácticas más que un giro de intriga.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de La rampa: Mujeres en busca de independencia reúne 252 páginas. El formato permite subrayar fragmentos, incorporar notas durante la lectura y disponer de un ejemplar físico para prestar o regalar.",
+      "texto": "La rampa: Mujeres en busca de independencia suma 252 páginas en castellano, editadas por Editorial Balduque bajo la mención Tapa blanda · Editorial Balduque S.l. Está adscrita a Clásicos y Narrativa contemporánea y carece de edición digital, audiolibro o cubierta rígida en el catálogo. Comparte extensión y encuadernación con La malcasada, por lo que la decisión pasa por el tema antes que por el formato.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "idioma",
+        "numero_paginas",
+        "categorias",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La malcasada y Quiero vivir mi vida comparten con La rampa: Mujeres en busca de independencia la autoría de Carmen de Burgos. Sus títulos ofrecen distintos puntos de partida: la situación matrimonial en el primero y la voluntad de dirigir la propia vida en el segundo, frente a la búsqueda expresa de independencia femenina.",
+      "texto": "Quiero vivir mi vida, de Carmen de Burgos retoma el desencanto tras el matrimonio con Isabel como eje, mientras La rampa: Mujeres en busca de independencia reparte el foco entre dos amigas. Insolación, de Emilia Pardo Bazán sitúa el choque social en una jornada festiva madrileña con un registro de cortejo distinto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399337655",
-        "isbn-9791399165517",
-        "isbn-9791399337631"
+        "isbn-9791399337631",
+        "isbn-9791399337624"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1147686f08e6ff76",
-  "origen": "chatgpt-web"
+  "fuente_hash": "758e551f28bf132f",
+  "origen": "gemini-web"
 }

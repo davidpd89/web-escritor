@@ -1,30 +1,41 @@
 {
   "id": "isbn-9783969421130",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia religión y espiritualidad y quiere leer el mensaje del profeta Oseas a través de P Martín José Villagrán. No es una novela ni un ensayo generalista, sino un título de 122 páginas centrado en La ira misericordiosa de Dios: El mensaje del profeta Oseas (Colección Verbum).",
+      "texto": "Oseas centra el subtítulo de La ira misericordiosa de Dios: El mensaje del profeta Oseas (Colección Verbum). Quien busque una lectura religiosa sobre ese profeta, firmada por P Martín José Villagrán, tiene delimitado así el asunto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es tapa blanda, de 122 páginas, publicada por Voz Católica Ediciones. Ese soporte permite llevarlo a clase o al grupo de lectura y tenerlo a mano para consulta breve.",
+      "texto": "Colección Verbum acoge La ira misericordiosa de Dios: El mensaje del profeta Oseas (Colección Verbum) en tapa blanda. Voz Católica Ediciones lo fecha el 19 de octubre de 2026, con 122 páginas en castellano y ningún otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las obras de misericordia (Paso a paso), de Rocío Martín, comparte el vocabulario de la misericordia con La ira misericordiosa de Dios: El mensaje del profeta Oseas (Colección Verbum). Una se orienta por su título a las obras y la otra al mensaje de Oseas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788413685588"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c86400cb247f2050",
+  "fuente_hash": "cca793799de5a4c8",
   "origen": "meta-web"
 }

@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lágrimas al trasluz encaja con lectores jóvenes interesados en acercarse a la poesía en castellano. Su extensión de 52 páginas responde mejor a quienes prefieren lecturas concentradas que a quienes buscan una novela larga para varias semanas.",
+      "texto": "Lágrimas al trasluz, de Rosa M Ríos López, aparece incluido por Libros Indie en novela juvenil y poesía. Esa doble clasificación y sus 52 páginas ayudan a situarlo: un volumen breve donde el título pone las lágrimas en primer plano.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
         "sinopsis_editorial",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Lágrimas al trasluz contiene 52 páginas, una extensión reducida para un libro de poesía. El formato permite transportar el ejemplar con facilidad y conservarlo para releer o señalar aquellos textos que merezcan una segunda lectura.",
+      "texto": "Libros Indie reúne Lágrimas al trasluz en 52 páginas encuadernadas en tapa blanda. No consta otro formato disponible para el libro de Rosa M Ríos López, publicado en castellano con fecha editorial del 2026-11-01.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A los astros y a la luna. Poesía reunida (1965-2026) se presenta como poesía reunida y mira a los astros y a la luna. Lágrimas al trasluz, en cambio, concentra su título en las lágrimas de Rosa M Ríos López.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788498277463"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bbb25c6f20be0f0e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

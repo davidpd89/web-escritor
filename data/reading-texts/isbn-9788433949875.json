@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la poesía y su relación con el ámbito artístico. Sus 128 páginas se orientan hacia quienes buscan una lectura poética antes que una narración extensa centrada en una trama.",
+      "texto": "Gabriel Ventura reúne en Apuntes Para Un Incendio de Los Ojos una obra de poesía de 128 páginas. La brevedad y el título, construido con la imagen del incendio de los ojos, definen su propuesta frente a un libro narrativo.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite conservar las 128 páginas en papel, marcar pasajes y volver a ellos durante la relectura. La edición Kindle facilita llevar la obra en un dispositivo electrónico y acceder a ella desde el móvil.",
+      "texto": "128 páginas tiene el impreso en tapa blanda de Apuntes Para Un Incendio de Los Ojos, de Gabriel Ventura, publicado por Editorial Anagrama. También está en Kindle, de modo que el poemario en castellano puede elegirse en papel o en formato Kindle.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con la mirada: -Poemas-, de Emiliano Martín, coincide en poner la mirada en el centro del título y en anunciarse como poemas. Apuntes Para Un Incendio de Los Ojos desplaza esa mirada hacia el incendio, mientras el título de Emiliano Martín la presenta de forma directa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781300042952"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "444dc00adc95a6bd",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

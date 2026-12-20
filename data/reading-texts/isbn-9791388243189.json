@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere Fantasía con Romance y Aventuras en un volumen largo de 442 páginas de Mila L. Alzérreca. No encaja con quien busca ensayo o historia real, porque De promesas y mentiras: Runas de los antiguos se incluye en aventuras, fantasía, relatos.",
+      "texto": "De promesas y mentiras: Runas de los antiguos encaja con quien busca aventuras fantásticas con componente romántico y de romantasy. Mila L. Alzérreca despliega este universo a lo largo de 442 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 442 páginas que piden lectura continuada. Esa edición en tapa blanda de Universo de Letras se lleva mejor en mochila que un cartoné y evita la pantalla.",
+      "texto": "Universo de Letras concentra De promesas y mentiras: Runas de los antiguos, de Mila L. Alzérreca, en una edición en tapa blanda de 442 páginas en castellano. El registro con ISBN 9791388243189 y fecha 2026-12-01 no incluye e-book ni tapa dura. La extensión de 442 páginas queda así condicionada a ese único soporte físico.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La profecía olvidada: 1 (Matchstories Romántica Fantasy), de Niloa Gray comparte el cruce entre fantasía y romance, mientras Corazones en alta mar 2: Espadas y coronas, de Ana Cuadrado Dorrio aporta el pulso de aventura. De promesas y mentiras: Runas de los antiguos se apoya en el motivo de las runas durante 442 páginas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408324843",
+        "isbn-9791399020168"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f72f77a7d877f4d6",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La fuerza de la esperanza más allá de los demonios encaja con lectores adultos que disfrutan de la fantasía y de los relatos con demonios y esperanza. No encaja con quien busque un libro de autoayuda al uso ni con quien prefiera una novela larga.",
+      "texto": "La esperanza frente a los demonios constituye la oposición anunciada en La fuerza de la esperanza más allá de los demonios, de Eva Fuenzalida M. La obra pertenece a la fantasía y los relatos, con un título que vincula elementos sobrenaturales y una idea de superación.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 130 páginas se leen en pocas sesiones y se prestan a volver a un relato concreto. Al ser el único formato disponible, la edición de RIL Editores en castellano es la opción para esa lectura.",
+      "texto": "La fuerza de la esperanza más allá de los demonios tiene 130 páginas en la edición de tapa blanda de RIL Editores. El volumen está publicado en castellano, lleva el ISBN 9789560116116 y tiene fecha editorial de enero de 2024.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De las 5 Eras. 3 Portadores de Esperanza: 3 Portadores de Esperanza, de Miguel Ángel Soriano Argudo, comparte con La fuerza de la esperanza más allá de los demonios la presencia de la esperanza como elemento central. El primero introduce portadores de esperanza y una organización vinculada a eras, mientras que Eva Fuenzalida M. contrapone la esperanza a los demonios.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410928602"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ade974728ebb838a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

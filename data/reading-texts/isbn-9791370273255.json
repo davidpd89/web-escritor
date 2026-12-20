@@ -1,28 +1,42 @@
 {
   "id": "isbn-9791370273255",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara AGA_A_3050_03 y necesita contenidos específicos sobre tratamientos fitosanitarios dentro de AGA_C_001_3B. AGA_A_3050_03. Tratamientos fitosanitarios. AGA_C_001_3B, de Moisés Sánchez-Gabriel Esteban, con 176 páginas, no es para quien busque una guía de jardinería doméstica sin enfoque profesional.",
+      "texto": "Moisés Sánchez-Gabriel Esteban trata los tratamientos fitosanitarios en AGA_A_3050_03. Tratamientos fitosanitarios. AGA_C_001_3B. El código AGA_C_001_3B delimita el bloque formativo al que pertenece la unidad.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 176 páginas de IC Editorial permiten estudiar con marcas y esquemas a mano. En Kindle, el mismo manual se consulta en movilidad y facilita localizar apartados de tratamientos durante la práctica.",
+      "texto": "Moisés Sánchez-Gabriel Esteban firma las 176 páginas de AGA_A_3050_03. Tratamientos fitosanitarios. AGA_C_001_3B, fechadas el 2026-09-01. IC Editorial las ofrece en tapa blanda y en Kindle, en castellano.",
       "evidencias": [
+        "autores",
         "numero_paginas",
+        "titulo",
+        "fecha_publicacion",
         "editorial",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "AGA_A_0479_04. Preparación de productos químicos fitosanitarios. AGA_C_008_4B comparte el ámbito fitosanitario. AGA_A_3050_03. Tratamientos fitosanitarios. AGA_C_001_3B se diferencia por centrarse en tratamientos y por el código AGA_C_001_3B.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370273323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22707a57b2958306",
+  "fuente_hash": "e0c624c5f3569a87",
   "origen": "meta-web"
 }

@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La chica nueva 2: El primer crush (Novela gráfica), de Cassandra Calin, encaja con lectores infantiles que prefieren contar la historia con viñetas en 272 páginas. Quien busque una novela solo con texto o una historia para adultos encontrará aquí otro formato y otro público.",
+      "texto": "El título lo identifica como el n.º 2 de La chica nueva, con el subtítulo El primer crush. Cassandra Calin firma esta novela gráfica de 272 páginas para público infantil y juvenil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato que permite ver las páginas ilustradas con claridad y pasarlas con facilidad. Sus 272 páginas se prestan a leer por capítulos y a releer las viñetas favoritas.",
+      "texto": "Maeva Ediciones publica La chica nueva 2: El primer crush (Novela gráfica) en tapa blanda. El volumen suma 272 páginas y es el único formato disponible.",
       "evidencias": [
+        "edicion",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Empezar de cero: Nuevo colegio. Nuevos amigos. Nuevos retos (Novela gráfica), de Gale Galligan, también parte de un cambio de colegio. La chica nueva 2: El primer crush (Novela gráfica) se centra en el primer crush y es un segundo volumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388136429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52ba9e365ef06be6",
+  "fuente_hash": "6bac5d2c209fc1c4",
   "origen": "meta-web"
 }

@@ -4,18 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la historia de Estefanía Ruiz y quiere continuar con Los secretos de las nereidas (Los secretos de la cortesana 2) (Best Seller | Ficción). El título lo identifica como el n.º 2, así que conviene haber leído la primera entrega. No encaja con quien busque una historia independiente o empezar la serie por aquí.",
+      "texto": "Estefanía Ruiz continúa Los secretos de la cortesana y el título lo identifica como el n.º 2. Quien siga esa serie en clave de romance y novela histórica encuentra aquí Los secretos de las nereidas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 328 páginas resultan cómodas para leer en casa o llevar en el bolso. En Kindle, el mismo texto se lleva entero en el móvil y permite retomar la lectura en cualquier momento. La tapa blanda funciona mejor si se quiere prestar o regalar.",
+      "texto": "328 páginas en libro de bolsillo de Penguin Bolsillo frente a la lectura en Kindle: esas son las dos vías para Los secretos de las nereidas. La opción impresa es en tapa blanda y en castellano, con fecha de 2026-05-28. Es la entrega identificada en el título como Los secretos de la cortesana 2, de Estefanía Ruiz.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "editorial",
+        "formatos_disponibles",
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los secretos de los Monteros (Los secretos de la cortesana 3) continúa la misma historia tras Los secretos de las nereidas. El legado de la villa de las telas (La villa de las telas 3) (Best Seller | Ficción), de Anne Jacobs, cambia de serie y de autora.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388163463",
+        "isbn-9788466351386"
       ]
     }
   ],

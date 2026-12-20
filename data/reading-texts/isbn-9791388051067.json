@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio y narrativa contemporánea que prefieren una novela corta de 112 páginas de Hernán Ronsino. No encaja con quien busque una saga extensa o una lectura infantil.",
+      "texto": "Glaxo, de Hernán Ronsino, se sitúa entre el misterio y la narrativa contemporánea, con una vinculación temática al ámbito familiar. Esta combinación interesa a lectores que buscan ficción donde el componente de intriga convive con asuntos relacionados con las relaciones familiares. La edición pertenece al sello Narrativa.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Glaxo solo consta en tapa blanda, y sus 112 páginas de Hernán Ronsino forman una novela corta fácil de transportar y terminar en pocos días. El papel encaja para leerla seguida, prestarla después y no depender de batería ni de una aplicación. No hay edición digital citada, así que quien lea misterio en el móvil durante desplazamientos tendrá que llevar el ejemplar físico.",
+      "texto": "Glaxo tiene 112 páginas y se presenta en tapa blanda. Narrativa publica esta edición en castellano, fechada el 31 de agosto de 2026. El volumen de Hernán Ronsino está identificado con el ISBN 9791388051067.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "autores",
-        "categorias"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de la esposa perfecta: Su vida es perfecta. Su vida es una mentira. (SUSPENSE / THRILLER), de Liane Child, comparte con Glaxo el interés por el misterio vinculado a las relaciones personales. El primero anuncia expresamente una contradicción entre apariencia y realidad en la vida de una esposa, mientras que Glaxo se sitúa también en la narrativa contemporánea y el ámbito familiar.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410644687"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "05a88b4925f8e3c0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

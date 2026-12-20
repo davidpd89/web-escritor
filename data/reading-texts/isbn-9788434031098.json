@@ -1,30 +1,40 @@
 {
   "id": "isbn-9788434031098",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miguel Cáceres Casado escribe sobre fraude carrusel, responsabilidad penal de las personas jurídicas y Compliance dentro del derecho penal y procesal penal. Quien no trabaje o estudie derecho encontrará una materia muy específica.",
+      "texto": "Miguel Cáceres Casado analiza el fraude carrusel junto con la responsabilidad penal de las personas jurídicas y Compliance. Pertenece a Derecho Penal y Procesal Penal, como indica su título completo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Miguel Cáceres Casado trata el fraude carrusel y la responsabilidad penal de las personas jurídicas en 354 páginas, solo en tapa blanda de Agencia Estatal Boletín Oficial del Estado. Es un volumen de estudio: el papel facilita hojear entre apartados, poner notas adhesivas y tenerlo abierto junto a otros textos de derecho penal.",
+      "texto": "Agencia Estatal Boletín Oficial del Estado lo publica en tapa blanda, con 354 páginas. No consta edición en otro formato para Fraude Carrusel, responsabilidad penal de las personas jurídicas y Compliance: 30 (Derecho Penal y Procesal Penal).",
       "evidencias": [
-        "autores",
         "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La desinformación en la sociedad digital: Aspectos criminológicos, dogmáticos y de política criminal: 32 (Derecho Penal y Procesal Penal), de Abraham Devís Matamoros, comparte colección con el libro de Miguel Cáceres Casado. Difieren en el objeto: desinformación digital frente a fraude carrusel, personas jurídicas y Compliance.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434031449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f9844322bb6eb3e",
+  "fuente_hash": "99f7aef04a20f46b",
   "origen": "meta-web"
 }

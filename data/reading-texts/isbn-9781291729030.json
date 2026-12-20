@@ -1,30 +1,45 @@
 {
   "id": "isbn-9781291729030",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cruce entre libro de artista e inteligencia artificial que plantea Osvaldo Cibils encaja con lectores atraídos por la experimentación visual; no sirve a quien busque un manual convencional ni ficción lineal. Sus 360 páginas en Lulu Press piden paciencia ante propuestas poco habituales.",
+      "texto": "IA como libro de artista y libro de texto define la propuesta de Osvaldo Cibils. El título Pensó durante 6s Sí 2026 fija una escena de pensamiento breve y un año concreto como marco.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pensó durante 6s Sí 2026: (libro de artista IA libro de texto) se ofrece únicamente en tapa blanda, con 360 páginas editadas por Lulu Press. Carece de versiones en tapa dura, Kindle o audiolibro, así que su uso queda ligado al ejemplar impreso.",
+      "texto": "360 páginas en tapa blanda publica Lulu Press para Pensó durante 6s Sí 2026, de Osvaldo Cibils. El título lo presenta como libro de artista IA y libro de texto, en castellano y fechado el 12 de abril de 2026. Está clasificado en arte y diseño, con una extensión media frente a otros libros de artista del autor.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dibujos línea fina: (libro de artista compilado de dibujos grafito 0.5B sobre papel) comparte autor y condición de libro de artista. La diferencia está en el medio declarado: grafito sobre papel frente a IA.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781471068218"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "23a033f1c7be1bcb",
-  "origen": "gemini-web"
+  "fuente_hash": "d2977532a97aa6e0",
+  "origen": "meta-web"
 }

@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que busquen 296 páginas de Uri Bleier. No encaja con quien quiera género histórico o fantástico, porque su clasificación es contemporánea.",
+      "texto": "Esta cuerpa mia / This Body of Mine (MAPA DE LAS LENGUAS) pertenece a la narrativa contemporánea. Uri Bleier firma esta obra de 296 páginas, publicada por Alfaguara dentro de MAPA DE LAS LENGUAS, una referencia que permite situarla junto a otros títulos de la misma colección.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "autores"
+        "editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda en la edición de Alfaguara, en castellano y con 296 páginas de Uri Bleier. Es una extensión media que cabe en la mochila, se lee en papel en trayectos y no pesa como un volumen largo. Sin opción en pantalla entre los formatos citados, quien lea en el móvil tendrá que pasar al ejemplar físico.",
+      "texto": "Alfaguara presenta Esta cuerpa mia / This Body of Mine (MAPA DE LAS LENGUAS) en tapa blanda, con 296 páginas. La edición está publicada en castellano, lleva el ISBN 9786073848954 y tiene fecha editorial 2025-06-03.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "idioma",
+        "formatos_disponibles",
         "numero_paginas",
-        "autores"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inacabada (Mapa de las lenguas) (Hispánica), de Ariel Florencia Richards, comparte con Esta cuerpa mia / This Body of Mine (MAPA DE LAS LENGUAS) la referencia editorial Mapa de las lenguas. La diferencia identificable está en sus títulos y autorías: Uri Bleier firma Esta cuerpa mia / This Body of Mine (MAPA DE LAS LENGUAS), una obra clasificada como narrativa contemporánea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420477794"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cf39318464b86684",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

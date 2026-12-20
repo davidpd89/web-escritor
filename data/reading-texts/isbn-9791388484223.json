@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Aventuras con Humor en formato Cómic y novela gráfica y sigue a Monkey Punch en Lupin III: Las mejores historias. No encaja con quien evita el cómic de robos y persecuciones o prefiere novela sin viñetas.",
+      "texto": "Monkey Punch reúne en Lupin III: Las mejores historias una selección señalada por el propio subtítulo. No es un volumen numerado de una serie, sino las historias escogidas bajo ese rótulo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 288 páginas que se abren planas para leer viñetas seguidas y guardar en estantería sin ocupar mucho. Ese formato pesa menos para llevar y no requiere dispositivo.",
+      "texto": "288 páginas en tapa blanda reúnen Las mejores historias de Lupin III, de Monkey Punch, en Moztros Producciones. La presentación, en castellano y de diciembre de 2026, lleva el ISBN 9791388484223 y no tiene alternativa.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "One Punch Man 36 es un tomo numerado, frente a la selección Las mejores historias de Lupin III: Las mejores historias. Don Quijote de la Mancha (cómic) adapta en cómic a Don Quijote de la Mancha, mientras Monkey Punch firma las historias de Lupin III.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388450341",
+        "isbn-9788408270881"
       ]
     }
   ],

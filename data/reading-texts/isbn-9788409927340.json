@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca una historia de romance de Virginia Kim con continuidad de serie, como marca el título Casi Perdidos (Serie Estaciones). Encaja con lector que quiere una trama amorosa de 360 páginas para seguir varios capítulos; no encaja si busca un manual práctico o un relato breve cerrado.",
+      "texto": "Virginia Kim abre Casi Perdidos dentro de Serie Estaciones, un romance de 360 páginas. Virginia María Ramírez Mena lo edita entre narrativa contemporánea y romance, con la serie estacional como marco para seguirla.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Elige entre Tapa blanda y Kindle. Casi Perdidos (Serie Estaciones), de Virginia Kim, suma 360 páginas: en Tapa blanda permite subrayar y dejar marcapáginas para una serie; en Kindle llevas las 360 páginas en el móvil y ajustas letra para leer en trayectos.",
+      "texto": "Virginia María Ramírez Mena ofrece Casi Perdidos (Serie Estaciones), de Virginia Kim, en tapa blanda y Kindle. El impreso en castellano suma 360 páginas de romance, sin opción en tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "titulo",
         "autores",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alguien nuevo (Serie Alguien 1) (Ficción crossover), de Laura Kneidl, comparte la pertenencia a una serie con Casi Perdidos (Serie Estaciones). Laura Kneidl numera su serie como 1, mientras Virginia Kim nombra la suya Serie Estaciones sin número en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788427224643"
       ]
     }
   ],

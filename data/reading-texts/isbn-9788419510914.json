@@ -1,30 +1,48 @@
 {
   "id": "isbn-9788419510914",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un oráculo de 160 páginas de Rebecca Campbell dentro de Religión y espiritualidad para uso diario; no encaja con quien quiere un ensayo histórico o un manual técnico sobre doctrinas.",
+      "texto": "Rebecca Campbell plantea El templo interior Oráculo. desde la religión y la espiritualidad. Arkano Books lo publica en 160 páginas, extensión breve para una propuesta de oráculo. El templo interior del título marca su imagen central.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 160 páginas se llevan en el bolso y se abren con facilidad para tiradas cortas; es el formato que figura de Arkano Books. No hay edición en tapa dura o audiolibro recogida para este título.",
+      "texto": "Rebecca Campbell ofrece El templo interior Oráculo. solo en tapa blanda con Arkano Books. El volumen suma 160 páginas en castellano, código 9788419510914 y fecha 2026-09-17. Ni Kindle ni tapa dura acompañan esta propuesta de religión y espiritualidad.",
       "evidencias": [
+        "autores",
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guiados: El sendero secreto a una vida iluminada., de Laura Lynne Jackson, comparte el lenguaje espiritual de guía interior. Rebecca Campbell lo formula como oráculo y templo interior.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388228070"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "181507c776e16398",
+  "fuente_hash": "7508814d1b561d3b",
   "origen": "meta-web"
 }

@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance en narrativa contemporánea y una lectura breve de 150 páginas. Quien espera fantasía como eje principal puede encontrar otro planteamiento, porque el romance figura en la clasificación editorial de El faro y la brisa.",
+      "texto": "Carlos Pérez Garcia titula El faro y la brisa una obra de Fantasía con solo 150 páginas. Editorial Kaunan la fecha el 2025-12-11, así que encaja en quien busca una novedad breve del género. Faro y brisa quedan como imágenes titulares frente a mundos con nombres propios inventados.",
       "evidencias": [
+        "autores",
         "titulo",
+        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 150 páginas en un volumen ligero para llevar y prestar. El Kindle conviene para leer en el móvil o en un lector sin cargar el ejemplar de Carlos Pérez Garcia.",
+      "texto": "150 páginas en tapa blanda conviven con edición Kindle de Editorial Kaunan. El impreso fija esa extensión; Kindle ofrece la misma obra en digital.",
       "evidencias": [
-        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acero y magia 1 - El aprendiz de Argéntea, de Carlos Rubio Palao, anuncia magia, aprendizaje y un 1 de serie. El faro y la brisa, de Carlos Pérez Garcia, no lleva número ni lugar inventado en el título. Adversaria del villano, de Hannah Nicole Maehrer, ofrece otro contraste: villano explícito frente a faro y brisa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387517175",
+        "isbn-9791388108327"
       ]
     }
   ],

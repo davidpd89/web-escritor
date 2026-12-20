@@ -4,24 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público juvenil que disfruta de las novelas donde coinciden la fantasía y el romance. Sus componentes fantásticos lo alejan de las preferencias de quienes buscan relaciones sentimentales dentro de historias estrictamente realistas.",
+      "texto": "Juvenil con cruce de fantasía y romance, firmada por Paris de Abreu y publicada por Universo 33. Su extensión de 201 páginas responde a una obra breve dentro de ese registro editorial.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 201 páginas de la novela en un ejemplar de encuadernación flexible. Su extensión permite abordar una lectura de fantasía romántica sin dedicarle el tiempo que requieren las novelas más voluminosas.",
+      "texto": "Universo 33 publica Cuando el tiempo robó el sol en tapa blanda con 201 páginas, sin alternativa digital ni audiolibro en el catálogo. La referencia ISBN 9791399224832 identifica esta edición en castellano del 2026-10-02.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "isbn13",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Hija de la tierra (Historias de Cathalian 1) (Sin límites), de Andrea Longarela, comparte el cruce con la fantasía, aunque aquel título se apoya en una numeración de serie explícita. Con Hoy no, Satán (Ficción crossover), de Samantha Joyce, coincide en el salto entre etiquetas de ficción, pero el libro de Paris de Abreu fija su ficha en 201 páginas bajo Universo 33.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419507402",
+        "isbn-9788427256408"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c9e49fa486c756da",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

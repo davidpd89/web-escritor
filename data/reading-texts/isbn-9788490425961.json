@@ -4,34 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de biografía e historia interesados en Rafael Méndez y su relación con Juan Negrín y Manuel Fraga. Quien busque ficción encontrará un ensayo biográfico de 386 páginas firmado por Nicolás Díaz Chico.",
+      "texto": "Nicolás Díaz Chico dirige Amistades inversas: El farmacólogo Rafael Méndez entre Juan Negrín y Manuel Fraga: 6 (Alexis Ravelo. Ficción, Memoria y Ensayo) a quienes buscan reconstrucciones biográficas e históricas. Sus 386 páginas articulan el recorrido del farmacólogo Rafael Méndez entre figuras políticas contrapuestas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la figura del farmacólogo Rafael Méndez entre Juan Negrín y Manuel Fraga. El título lo enmarca en amistades inversas, así que el enfoque pasa por esos vínculos personales y políticos.",
+      "texto": "El estudio sitúa la trayectoria de Rafael Méndez en el cruce entre Juan Negrín y Manuel Fraga, dentro del número 6 de Alexis Ravelo. Ficción, Memoria y Ensayo. Universidad de las Palmas de Gran Canaria publicó esta edición en castellano bajo el sello de su catálogo.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de la Universidad de las Palmas de Gran Canaria. Sus 386 páginas forman un volumen manejable para leer de seguido la trayectoria de Rafael Méndez entre Juan Negrín y Manuel Fraga, marcar pasajes y llevarlo en un bolso o una mochila, sin buscar la conservación de una edición en tapa dura para regalo.",
+      "texto": "Solo figura en Tapa blanda, editada por Universidad de las Palmas de Gran Canaria con 386 páginas en castellano. El ISBN 9788490425961 identifica esta tirada bajo Tapa blanda · Universidad de las Palmas de Gran Canaria.",
       "evidencias": [
         "formatos_disponibles",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Nietas contra el olvido, vivencias de la represión franquista, de Carmen Morente Muñoz, coincide en el trabajo sobre memoria vinculada al franquismo, pero aquí el eje es el vínculo de Rafael Méndez con Juan Negrín y Manuel Fraga. Frente a Bajo la sombra del Vesubio: Vida de Plinio: 120 (Biblioteca de Ensayo / Serie mayor), de Daisy Dunn, cambia por completo el marco cronológico y geográfico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433876706",
+        "isbn-9788418708459"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f59ee9075dcc49f7",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

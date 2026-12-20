@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sarah Adams propone romance contemporáneo en 400 páginas para público adulto. Quien prefiera novela histórica o terror no encontrará ese registro en El amor no es un juego (Best Seller | Ficción).",
+      "texto": "Sarah Adams plantea El amor no es un juego (Best Seller | Ficción) desde el romance, con el juego negado ya en el título. Es una novela de Penguin Bolsillo para quien busca romance contemporáneo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "400 páginas pesan menos en Kindle para leer en el móvil durante trayectos. La tapa blanda de bolsillo queda para quien prefiera papel y marcar páginas físicamente.",
+      "texto": "400 páginas en libro de bolsillo de Penguin Bolsillo suma El amor no es un juego (Best Seller | Ficción). También está en Kindle, sin audiolibro entre los formatos de Sarah Adams aquí.",
       "evidencias": [
         "numero_paginas",
+        "edicion",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "edicion"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor en juego (Best Seller | Ficción), de Elena Armas, juega con la misma palabra que El amor no es un juego (Best Seller | Ficción) niega. Ambos comparten etiqueta editorial, pero cambian autora y planteamiento del título: afirmación en Elena Armas, negación en Sarah Adams.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466374446"
       ]
     }
   ],

@@ -4,38 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en acercarse a la psicología desde el desarrollo personal y la autoayuda. Su orientación temática responde a intereses distintos de los de quien busca formación académica especializada en psicología clínica.",
+      "texto": "Ana Prez firma Terapia para llevar, situado entre desarrollo personal y psicología. El título lo presenta como terapia para llevar, sin anunciar en esta edición un número cerrado de herramientas. Son 256 páginas en castellano en Montena. Quien busque ese enfoque breve y directo, frente a un manual extenso, tiene aquí la referencia concreta.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos pintados constituyen el rasgo ornamental que distingue esta edición especial de Montena. Publicada en castellano en 2026, combina una encuadernación en tapa dura con una extensión de 256 páginas.",
+      "texto": "Montena distingue esta versión como edición especial con cantos pintados. El título incluye también Therapy to Go (Special Edition Sprayed Edges). Es tapa dura y su fecha es el 24 de marzo de 2026.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "titulo",
+        "edicion",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 256 páginas durante las consultas y relecturas propias de un libro de desarrollo personal. Los cantos pintados aportan un elemento decorativo que puede influir en la elección cuando se adquiere como regalo o para una biblioteca personal.",
+      "texto": "Tapa dura es el formato recogido para Terapia para llevar, de Ana Prez. Esa edición especial con cantos pintados de Montena tiene 256 páginas. No figuran Kindle ni audiolibro entre las opciones. Su ISBN es 9786073864411 y la fecha, el 24 de marzo de 2026.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Terapia para llevar: 100 herramientas psicológicas para llevar mejor tu día a día (GROU) anuncia 100 herramientas psicológicas en su título. Cuídate para crecer: 100 herramientas psicológicas para desarrollar la autoestima que mereces (GROU) dirige esas herramientas a la autoestima.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419501806",
+        "isbn-9788410050044"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2b39ba38efd4a230",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

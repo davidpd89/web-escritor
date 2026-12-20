@@ -4,31 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños que disfrutan imitando la conducción y participando en actividades con sonidos. El volante y los botones orientan la experiencia hacia el juego interactivo, en lugar de la lectura convencional de un cuento.",
+      "texto": "Peppa Pig con volante y sonidos sitúa el libro en público infantil interactivo. Tiene 12 páginas y lo edita PI Kids.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El niño puede simular la conducción con el volante incorporado y accionar los 13 botones para reproducir sonidos. Ambas acciones pueden combinarse mientras recorre las páginas del libro.",
+      "texto": "El volante y los 13 botones de sonidos son los elementos de juego de Peppa Pig. Se usan mientras se recorren sus 12 páginas.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física en tapa dura consta de 12 páginas e incorpora un volante y 13 botones sonoros. En este caso, el soporte forma parte del juego, puesto que permite manipular los controles durante la lectura.",
+      "texto": "PI Kids publica en tapa dura este libro interactivo de 12 páginas en castellano. El volante forma parte de la propuesta de Peppa Pig: Libro sonoro con volante.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Disney Stitch: Stitch anda suelto! - libro de escuchar y aprender - libro interactivo con 10 botones de sonidos - PI kids comparte botones e interactividad. Peppa Pig añade volante y 13 botones, frente a los 10 de Stitch.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798384604259"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a4e096cf2509a38c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

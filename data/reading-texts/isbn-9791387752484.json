@@ -1,39 +1,46 @@
 {
   "id": "isbn-9791387752484",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para aficionados a las sopas de letras que buscan ejercicios más exigentes que los habituales. Su planteamiento se dirige a personas familiarizadas con esta actividad, antes que a quienes desean iniciarse con pasatiempos sencillos.",
+      "texto": "Sopas de letras con sabor a reto (Cuadrados de diversión), de Miquel Sesé, está orientado a personas adultas que ya conocen las sopas de letras y buscan ejercicios más exigentes. Los desafíos requieren localizar palabras y trabajar la concentración y la lógica, con un planteamiento que presupone cierta familiaridad con este pasatiempo.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda dispone de 320 páginas de pasatiempos. El soporte impreso permite señalar directamente las palabras encontradas y resolver los ejercicios en sesiones independientes, sin necesidad de utilizar una pantalla.",
+      "texto": "Sopas de letras con sabor a reto (Cuadrados de diversión) tiene 320 páginas en tapa blanda. Editorial Alma publica esta edición de Miquel Sesé en castellano, con fecha de publicación de noviembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Crucigramas para pensar y disfrutar (XL) (Cuadrados XL) y Crucigramas para sudar tinta (Cuadrados de diversión), ambos de Miquel Sesé. La diferencia reside en la mecánica: localizar palabras entre letras frente a completar casillas mediante la resolución de pistas.",
+      "texto": "Sopas de letras gourmet (XL) (Cuadrados XL), de Miquel Sesé, comparte con Sopas de letras con sabor a reto (Cuadrados de diversión) la búsqueda de palabras como actividad central. La primera pertenece a Cuadrados XL y se identifica como gourmet; la segunda forma parte de Cuadrados de diversión y plantea desafíos para lectores familiarizados con las sopas de letras.",
       "evidencias": [
+        "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387752521",
-        "isbn-9791387752460"
+        "isbn-9791387752347"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3433f2f8c4c523c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "067b53d381019f96",
+  "origen": "copilot-web"
 }

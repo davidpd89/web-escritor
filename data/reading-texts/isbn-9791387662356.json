@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a adultos interesados en crecimiento personal y en trabajar su potencial mediante una identidad secreta, como plantea Todd Herman. No encaja con quien busque una novela o consejos centrados en salud, relaciones o éxito económico.",
+      "texto": "Todd Herman propone crear una identidad secreta para desarrollar todo tu potencial, según el subtítulo de El poder de tu alter ego. El libro figura en Crecimiento personal y tiene 320 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, formato adecuado para subrayar y volver a consultar sus 320 páginas en papel. Quien prefiera leer en el móvil tendrá que asumir que no hay edición Kindle entre los formatos disponibles.",
+      "texto": "Urano edita El poder de tu alter ego en tapa blanda, sin Kindle entre los formatos disponibles. El volumen suma 320 páginas.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El poder de los hábitos (Crecimiento personal), de Charles Duhigg, también pone el poder en el título y comparte Crecimiento personal. El poder de tu alter ego, de Todd Herman, lo vincula en cambio a una identidad secreta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788479538163"
       ]
     }
   ],

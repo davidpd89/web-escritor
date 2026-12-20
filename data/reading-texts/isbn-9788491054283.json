@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El sí de las niñas, de Leandro Fernández de Moratín, encaja con lectores de teatro que quieren una obra completa en 160 páginas, útil para leerla seguida o por actos. No encaja con quien prefiere novela narrada en prosa continua o una historia larga. También sirve si buscas un texto breve para clase o club de lectura.",
+      "texto": "Leandro Fernández de Moratín es el autor de El sí de las niñas, clasificado en clásicos y teatro. Penguin Clásicos lo edita para quien busca una obra teatral breve, de 160 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda funciona como libro de bolsillo para leer o llevar a clase. En Kindle ocupa poco espacio y permite consultar el texto en el móvil.",
+      "texto": "El sí de las niñas aparece en Penguin Clásicos como libro de bolsillo en tapa blanda y también en Kindle. Leandro Fernández de Moratín suma 160 páginas en el ejemplar impreso en castellano, de 2022-02-24. Su ISBN 9788491054283 corresponde a esa edición en papel.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
-        "edicion"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bodas de sangre (Contemporánea | Narrativa), de Federico García Lorca, comparte el teatro clásico en catálogo, pero su título anuncia bodas de sangre frente a El sí de las niñas. Hamlet, de William Shakespeare, se presenta con un solo nombre propio como título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466337878",
+        "isbn-9788491057987"
       ]
     }
   ],

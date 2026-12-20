@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "480 páginas de novela histórica y aventuras firma Matthew Harffy, y el título lo identifica como el n.º III de Tiempo de Espadas. Quien quiera empezar una serie desde el principio debería tener en cuenta ese lugar en la secuencia.",
+      "texto": "Matthew Harffy continúa Tiempo de Espadas con El día del juicio final: Tiempo de Espadas III (Narrativas Históricas), novela histórica de 480 páginas. El título lo identifica como el n.º III, dato clave para el orden de lectura dentro de Tiempo de Espadas.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
         "autores",
-        "titulo"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "480 páginas y tapa dura hacen de El día del juicio final: Tiempo de Espadas III un volumen pensado para quedarse en casa más que para cargar a diario. La cubierta rígida protege un tomo largo si se relee o se presta. Es el único formato disponible, así que el peso en papel forma parte de la decisión.",
+      "texto": "Editora y Distribuidora Hispano Americana publica las 480 páginas solo en tapa dura. No hay Kindle ni tapa blanda entre los formatos disponibles para este tercer volumen citado en el título.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La batalla del grial (II): 2 (Narrativas Históricas), de Bernard Cornwell, comparte colección y numeración romana con Tiempo de Espadas III. Héroes de Pagalungan (Narrativas Históricas), de Mireia Giménez Higón, mantiene Narrativas Históricas pero cambia el escenario titular a Pagalungan.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788435064675",
+        "isbn-9788435065603"
       ]
     }
   ],

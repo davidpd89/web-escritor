@@ -1,42 +1,48 @@
 {
   "id": "isbn-9788434440937",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que siguen la política actual y quieren entender cómo han llegado al poder varios líderes contemporáneos. No encaja con quien busque ficción o un análisis académico alejado de la actualidad.",
+      "texto": "Trump, Milei, Putin, Meloni o Bukele son algunos nombres que examinan El Orden Mundial y Franco Delle Donne. Quien se pregunta cómo han llegado al poder y cuál es su ideología encuentra aquí ese recorrido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Trump, Milei, Putin, Meloni o Bukele sirven a El Orden Mundial y Franco Delle Donne para preguntar cómo llegaron al poder. El ensayo examina su ideología y si actúan como fanáticos, oportunistas o gobernantes pragmáticos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 320 páginas se leen cómodas en casa y se subrayan durante la lectura. En Kindle permite llevar el ensayo entero en el móvil y consultarlo al seguir las noticias.",
+      "texto": "Editorial Ariel publica 320 páginas en rústica con solapas. Kindle es la segunda opción disponible, sin audiolibro.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
+        "edicion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a ¿Qué pasó con la democracia liberal?, de Daron Acemoglu, comparte la preocupación por el estado de las democracias, aunque aquí el foco está en los líderes que han ascendido. Frente a Las leyes fundamentales de la estupidez humana, de Carlo M. Cipolla, coincide en el formato de ensayo, pero aquel analiza la estupidez y este a los autócratas actuales.",
+      "texto": "¿Qué pasó con la democracia liberal?, de Daron Acemoglu, pregunta cómo recuperar a los ciudadanos. En la mente de... se centra en autócratas concretos como Trump, Milei, Putin, Meloni o Bukele.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423440207",
-        "isbn-9788491995913"
+        "isbn-9788423440207"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed1aa72baab3ee19",
+  "fuente_hash": "da8b7fed62e9b727",
   "origen": "meta-web"
 }

@@ -1,40 +1,42 @@
 {
   "id": "isbn-9788401042157",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crímenes ilustrados - ¿Quién es el asesino?: Resuelve este y otros once casos examinando la escena del crimen (Obras diversas) de Modesto García encaja con quien disfruta resolviendo casos observando ilustraciones. No encaja con quien busca novela al uso, porque propone examinar escenas en 216 páginas.",
+      "texto": "¿Quién es el asesino? organiza el volumen de Modesto García, con ese caso y otros once para examinar la escena del crimen. Quien disfruta resolviendo a partir de ilustraciones tiene aquí doce casos anunciados en total. El libro pertenece a Obras diversas y suma 216 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 216 páginas resisten el uso repetido y funciona como regalo visible. En tapa blanda resulta más ligero para llevar, y en Kindle se consulta en el móvil sin cargar peso.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Crímenes ilustrados - ¿Quién está mintiendo? (Edición tapa blanda): Resuelve este y otros once casos examinando la escena del crimen (Obras diversas), de Modesto García mantiene la misma mecánica de doce casos con escena ilustrada, con otro subtítulo. Crímenes ilustrados - ¿Suicidio o asesinato? (Edición tapa blanda): Resuelve este y otros once casos examinando la escena del crimen (Obras diversas), de Modesto García también pertenece a la misma serie del autor, cambiando la pregunta central.",
+      "modulo": "que_formato_elegir",
+      "texto": "216 páginas tiene la edición en tapa blanda de Plaza & Janés. También figuran tapa dura y Kindle entre los formatos disponibles.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Murdle: Muchos más crímenes por resolver: 100 acertijos nuevos para agudizar tu lógica y desenmascarar al asesino (Voces de hoy) anuncia 100 acertijos. Crímenes ilustrados - ¿Quién es el asesino?: Resuelve este y otros once casos examinando la escena del crimen (Obras diversas) anuncia un caso y otros once.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788401042164",
-        "isbn-9788401042140"
+        "isbn-9788401042140",
+        "isbn-9791387869953"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a236e4c7af0f74a",
+  "fuente_hash": "91f84c6374a1221b",
   "origen": "meta-web"
 }

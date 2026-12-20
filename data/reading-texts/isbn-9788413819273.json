@@ -1,30 +1,51 @@
 {
   "id": "isbn-9788413819273",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estanislao Escalante Barreto estudia técnicas especiales de investigación frente a la criminalidad organizada transnacional en 468 páginas. Su lector busca derecho procesal especializado, no divulgación general ni novela negra.",
+      "texto": "Estanislao Escalante Barreto orienta esta obra jurídica hacia especialistas interesados en el combate contra la criminalidad organizada transnacional. Se integra en Proceso y Derecho con una extensión de 468 páginas.",
       "evidencias": [
         "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Técnicas especiales de investigación en la lucha contra la criminalidad organizada transnacional (Proceso y Derecho) reúne el tratamiento procesal de esos mecanismos. Funciona como referencia jurídica y doctrinal bajo el sello de Marcial Pons Ediciones Jurídicas y Sociales.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "468 páginas jurídicas en tapa blanda funcionan como volumen de estudio y consulta sobre la mesa. Marcial Pons Ediciones Jurídicas y Sociales ofrece solo ese formato.",
+      "texto": "Tapa blanda es la única encuadernación recogida para el ISBN 9788413819273. Suma 468 páginas en español.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "isbn13",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las tribulaciones actuales del Derecho público (Prudentia Iuris) comparte el terreno jurídico-institucional, pero se centra en el Derecho público en lugar de las técnicas de investigación penal de 468 páginas. Vulnerabilidad, sostenibilidad y efectividad en la contratación de consumo (Monografías Jurídicas) desplaza el foco hacia la contratación y el consumo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387913625",
+        "isbn-9791387913434"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf4edeb403a52df9",
-  "origen": "meta-web"
+  "fuente_hash": "6e6cec8722ea476e",
+  "origen": "gemini-web"
 }

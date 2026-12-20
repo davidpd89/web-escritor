@@ -4,34 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca un ensayo en castellano de Salvador Fernández, de 122 páginas, editado por Libros Indie en tapa blanda y publicado el 2026-10-15. La editorial lo incluye en ensayo y consta de 122 páginas, por lo que no encaja con quien espera novela juvenil larga o ficción narrativa, aunque un registro lo sitúe en novela juvenil.",
+      "texto": "Un mundo sin prodigios, firmado por Salvador Fernández, encaja con lectores de Ensayo interesados en una propuesta breve publicada el 2026-10-15. En la ficha editorial consta con fecha de publicación en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
         "categorias",
-        "sinopsis_editorial",
-        "formato_edicion",
-        "idioma",
         "fecha_publicacion",
-        "isbn13"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un mundo sin prodigios circula solo en tapa blanda de Libros Indie, con 122 páginas que se abren completas para trabajar citas. Al ser tapa blanda, pesa poco para llevarlo en mochila y permite marcar páginas con pestañas.",
+      "texto": "Un mundo sin prodigios, de Salvador Fernández, solo se ofrece en Tapa blanda dentro de este catálogo, con 122 páginas en idioma es. La ficha de Libros Indie lo registra como Tapa blanda · Libros Indie, con fecha de publicación 2026-10-15 e ISBN 9791388227530. Al no existir alternativa digital ni de tapa dura listada, la decisión pasa por aceptar ese formato breve de ensayo.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "editorial",
-        "formato_edicion"
+        "edicion",
+        "fecha_publicacion",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Breve diario, comentado, de un imbécil, de Carlos Marchena González, planteado como diario comentado, Un mundo sin prodigios se sitúa junto a El símbolo y la herida, de Miguel Morate. Ambos figuran entre los títulos afines enlazados desde esta ficha.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388227608",
+        "isbn-9791388391279"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "da87a0ec4c659473",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

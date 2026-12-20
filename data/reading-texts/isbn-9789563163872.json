@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con futuros padres que buscan en castellano una guía de 436 páginas sobre el embarazo antes, durante y después, firmada por Alfredo Germain A. y Varios autores. No encaja si se busca ficción o un recetario, pues su contenido se inscribe en familia y crianza.",
+      "texto": "Alfredo Germain A. y Varios autores firman una guía cuyo título recorre el embarazo antes, durante y después. El subtítulo se dirige a los futuros padres y la edición actualizada 2023 suma 436 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Embarazo: antes, durante y después: Todo lo que los futuros padres deben saber. Edición actualizada 2023 tiene 436 páginas de Origo Ediciones para consultar en casa y marcar. En Kindle, esas 436 páginas se llevan en el móvil para consultas rápidas fuera de casa.",
+      "texto": "Origo Ediciones ofrece tapa blanda y Kindle para estas 436 páginas. En papel es la edición de Origo Ediciones en castellano; en digital consta como Kindle.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Disciplina positiva en la familia, de Varios autores, se centra en la disciplina familiar, mientras Embarazo: antes, durante y después: Todo lo que los futuros padres deben saber. Edición actualizada 2023 ordena su tema por las fases del embarazo. Ambos comparten la firma de Varios autores, pero este volumen añade a Alfredo Germain A.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788497991865"
       ]
     }
   ],

@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arcanum, la heredera perdida encaja con lectores juveniles que buscan historias de fantasía y aventuras. Su planteamiento se aleja de los intereses de quienes prefieren narraciones realistas o buscan una lectura breve, pues alcanza las 378 páginas.",
+      "texto": "Arcanum, la heredera perdida, de Lucía Cervera Rodríguez, pertenece a la fantasía juvenil con componentes de aventura. El título introduce una heredera cuya condición de perdida constituye la referencia central de la obra. Su clasificación combina fantasía, aventuras y literatura juvenil.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un soporte manejable para una narración de 378 páginas. Permite repartir la lectura en varias sesiones y transportar el ejemplar sin añadir la rigidez de una encuadernación en tapa dura.",
+      "texto": "Arcanum, la heredera perdida cuenta con una edición de 378 páginas en tapa blanda. Editorial la Fragua del Trovador publica la novela de Lucía Cervera Rodríguez en castellano. La fecha editorial es 2026-10-01 y el ISBN del ejemplar es 9791388208119.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ancel Swordshield: y el heredero de Baltazar comparte con Arcanum, la heredera perdida la referencia a una figura heredera dentro de sus respectivos títulos. La diferencia está en su identificación: Ancel Swordshield aparece vinculado a Baltazar, mientras que Arcanum presenta a una heredera perdida. El libro de Lucía Cervera Rodríguez está clasificado como fantasía juvenil y aventuras.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786280186917"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e9b9eefbe00820f4",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

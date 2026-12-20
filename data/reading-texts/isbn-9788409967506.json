@@ -1,27 +1,46 @@
 {
   "id": "isbn-9788409967506",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien toca la guitarra y busca repertorio de sevillanas reunido en un solo volumen de José Manuel Conde Sánchez. No encaja con quien busca una novela o una historia general del género, porque el título anuncia 200 sevillanas a guitarra.",
+      "texto": "Sevillanas a mi manera reúne 200 sevillanas a guitarra, según el título completo de José Manuel Conde Sánchez. Se clasifica en arte y diseño y en ocio y aficiones, con 242 páginas para ese repertorio. La fecha de publicación indicada es el 12 de diciembre de 2026.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 242 páginas para consultar junto a la guitarra o llevar a una clase. Es la única opción de los formatos disponibles, así que la elección no pasa por leer en el móvil ni por escuchar el contenido.",
+      "texto": "Autopublicación es la editorial de Sevillanas a mi manera. 200 sevillanas inolvidables a guitarra, aunque el dato de formato es una tapa blanda de 242 páginas. José Manuel Conde Sánchez firma esa edición en castellano del 12 de diciembre de 2026. No consta Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprende a dibujar animales en 50 modelos. Guías de dibujo paso a paso comparte el carácter práctico, pero enseña dibujo y no sevillanas a guitarra. Arte en 15 minutos. Dibujo a tinta: Aprende a dibujar con tinta y plumilla en seis pasos o menos también se aleja por técnica y materia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410650640",
+        "isbn-9788425236266"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1455d8b6419097d3",
+  "fuente_hash": "61c602ca3de9cf24",
   "origen": "meta-web"
 }

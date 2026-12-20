@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ava Reid firma en Innamorata: Primera entrega de La casa de los dientes un volumen de 576 páginas situado entre Fantasía, Romantasy y Romance. Conviene a quienes buscan novelas extensas de fantasía romántica y no tanto a lectores de no ficción o consulta breve.",
+      "texto": "Ava Reid abre con Innamorata la serie La casa de los dientes, ya que el título lo identifica como primera entrega. Es un volumen extenso, de 576 páginas, de fantasía y romance.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Umbriel edita Innamorata: Primera entrega de La casa de los dientes solo en Tapa blanda, con 576 páginas. Es una edición física de largo aliento pensada para seguir la historia en papel sin alternativa digital en este catálogo.",
+      "texto": "Umbriel publica Innamorata: Primera entrega de La casa de los dientes en tapa blanda. La edición citada alcanza 576 páginas.",
       "evidencias": [
         "titulo",
         "editorial",
         "formatos_disponibles",
         "numero_paginas"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La maldición del dragón, de Elise Kova, sitúa una maldición y un dragón en el título, un reclamo fantástico distinto. Innamorata, de Ava Reid, se presenta como primera entrega de La casa de los dientes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387749095"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "85c91446cf84c320",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rimbombanta y Exprés, de Ana Durá Gómez, propone aventuras infantiles en 80 páginas. Quien busque una novela juvenil larga o lectura adulta se queda fuera de su extensión y público.",
+      "texto": "Rimbombanta y Exprés, de Ana Durá Gómez, se anuncia desde el título con dos nombres propios como eje del relato. Sus 80 páginas lo colocan en la aventura infantil, por encima del cuento ilustrado breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "80 páginas en tapa blanda resultan ligeras para manos infantiles y para llevar en la mochila. Brief Ediciones ofrece solo ese formato.",
+      "texto": "Brief Ediciones lo publica en tapa blanda, con 80 páginas en castellano. Rimbombanta y Exprés no tiene otro formato disponible en esta ficha.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Trajano el gato lector comparte autora, Ana Durá Gómez, pero pone a un gato lector donde aquí mandan Rimbombanta y Exprés. Amanda Black 1 - Una herencia peligrosa abre en cambio una serie numerada centrada en una herencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399341003",
+        "isbn-9788417921378"
       ]
     }
   ],

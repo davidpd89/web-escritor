@@ -1,27 +1,43 @@
 {
   "id": "isbn-9791388510861",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales y estudiantes adultos interesados en el proceso monitorio y en su eficiencia. Enrique Vallines García aborda ese procedimiento concreto en 200 páginas, sin abrirse a otros procesos. No es la opción para quien necesite una visión amplia del derecho procesal o una lectura divulgativa.",
+      "texto": "Proceso monitorio y eficiencia son los dos términos que ordenan Hacia un proceso monitorio más eficiente. Enrique Vallines García lo plantea en 200 páginas de derecho. La pregunta práctica es cómo hacer más eficiente ese proceso concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, un formato ligero para un libro de 200 páginas de consulta frecuente. Sirve para llevarlo a clase o al despacho y revisarlo por partes. No consta edición en tapa dura, Kindle o audiolibro entre los formatos disponibles.",
+      "texto": "Atelier Libros presenta en tapa blanda las 200 páginas de Enrique Vallines García. Hacia un proceso monitorio más eficiente queda en un volumen impreso en castellano. Kindle y audiolibro no aparecen entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Economía Social y cooperativismo. 100 preguntas para comprender otra forma de hacer empresa comparte sello jurídico, pero trata empresa y cooperativismo. Hacia un proceso monitorio más eficiente se limita al proceso monitorio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388510892"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "25e2e72a2e0a4f89",
+  "fuente_hash": "f2afb49e12c4e78b",
   "origen": "meta-web"
 }

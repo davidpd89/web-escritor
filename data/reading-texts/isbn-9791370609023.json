@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la historia de Francia que buscan una obra de extensión reducida. Sus 124 páginas encajan con una preferencia por lecturas históricas breves, frente a quienes buscan tratados extensos o estudios especializados de un periodo determinado.",
+      "texto": "Eduard Roth escribe Historia de Francia para franceses en castellano, pese a anunciar en el título a los franceses como destinatarios. Se clasifica en historia y también en arte y diseño. Quien busca una historia de Francia contada para franceses, leída en castellano, tiene aquí esa combinación.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 124 páginas ofrece un volumen de extensión reducida para transportar y consultar fuera de casa. Está escrita en castellano, pese a que su título se dirige expresamente a los franceses, y permite incorporar anotaciones durante la lectura histórica.",
+      "texto": "Grupo Editorial Círculo Rojo lo edita en tapa blanda con 124 páginas, en castellano y con fecha editorial 2026-09-17. Historia de Francia para franceses no aparece en Kindle ni en audiolibro. El ISBN de esta edición es 9791370609023.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "titulo",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cronología de la historia de españa. Volumen II – 1814 Fernando VII a Alfonso XII 1885, de Miguel Angel López Serrano, ordena España por fechas entre 1814 y 1885. Historia de Francia para franceses cambia el país y el destinatario anunciado.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370609054"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7932584749d2d8e1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

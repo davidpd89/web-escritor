@@ -1,40 +1,45 @@
 {
   "id": "isbn-9791387752347",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta resolviendo sopas de letras en papel y busca un cuaderno amplio, de 144 páginas. Sopas de letras gourmet (XL) (Cuadrados XL) no encaja con quien prefiera crucigramas o una lectura narrativa seguida.",
+      "texto": "Sopas de letras gourmet (XL) (Cuadrados XL), de Miquel Sesé, está pensado para aficionados a los pasatiempos de búsqueda de palabras. Su título combina la temática gourmet con la identificación XL y lo sitúa dentro de Cuadrados XL, una propuesta de Editorial Alma centrada en este tipo de ejercicio.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, práctica para apoyar el libro, escribir en él y doblarlo sobre una mesa o en un viaje. Con 144 páginas, ese formato ligero facilita llevarlo encima frente a una cubierta rígida.",
+      "texto": "Sopas de letras gourmet (XL) (Cuadrados XL) cuenta con 144 páginas en tapa blanda. Editorial Alma publica esta edición de Miquel Sesé en castellano, con fecha del 18 de marzo de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Sopas de letras con sabor a reto (Cuadrados de diversión), de Miquel Sesé, porque ambos proponen buscar palabras y comparten autor. Se diferencia de Crucigramas para pensar y disfrutar (XL) (Cuadrados XL), de Miquel Sesé, donde el pasatiempo central es el crucigrama.",
+      "texto": "Sopas de letras con sabor a reto (Cuadrados de diversión), de Miquel Sesé, comparte con Sopas de letras gourmet (XL) (Cuadrados XL) el ejercicio de localizar palabras en cuadrículas. La primera obra pone el acento en los desafíos de búsqueda y pertenece a Cuadrados de diversión; la segunda se identifica como gourmet y forma parte de Cuadrados XL.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387752521",
         "isbn-9791387752484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37ccc5d0257c4c99",
-  "origen": "meta-web"
+  "fuente_hash": "96511e3c002f385d",
+  "origen": "copilot-web"
 }

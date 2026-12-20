@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en conocer la trayectoria personal y literaria de un escritor mediante su correspondencia. Su enfoque biográfico y epistolar lo aleja de quienes buscan exclusivamente novelas de aventuras o fantasía.",
+      "texto": "Cartas de Tolkien reúne correspondencia de Tolkien y la editorial lo sitúa en biografías y memorias. Con 864 páginas, es un volumen para leer al autor fuera de sus relatos, dentro de la Biblioteca Tolkien. Minotauro lo fecha el 2026-06-10, como tomo de consulta y lectura prolongada.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una cubierta rígida para proteger un volumen de 864 páginas durante su conservación y consulta. Por su extensión, esta edición se presta más a la lectura en casa y a formar parte de una biblioteca personal que al transporte cotidiano.",
+      "texto": "864 páginas en tapa dura hacen de Cartas de Tolkien el tomo más grueso entre estos volúmenes de Minotauro citados aquí. La edición en castellano es de 2026-06-10 y no trae una alternativa en tapa blanda o Kindle. El peso práctico está en esa extensión, propia de una correspondencia reunida.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas de Papá Noel (edición de lujo) (Biblioteca J. R. R. Tolkien) comparte el formato epistolar, pero las cartas se vinculan a Papá Noel y la edición se anuncia de lujo. Cuentos desde el Reino Peligroso (NE en rústica) (Biblioteca J. R. R. Tolkien) cambia la correspondencia por cuentos.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445008911",
+        "isbn-9788445019467"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2e1e1f804c15dd17",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

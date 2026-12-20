@@ -4,11 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y con familias que quieren hablar de lo que pesa una mochila desde la mirada de Daniel. Con 40 páginas, no encaja con quien busca una novela infantil larga ni con quien espera un manual para adultos.",
+      "texto": "Daniel da nombre a LA MIRADA DE DANIEL, la serie en la que Adriana Martínez González sitúa este título de Babidi-bú. Sus 40 páginas y su inclusión en infantil, familia y crianza lo orientan a lectura compartida sobre lo que pesa en el día a día de un niño.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fini se come su miedo: 0 (La mirada de Daniel), de Daiana Coggiola, comparte serie y planteamiento emocional breve. Cuando tuve que decir adiós: Una historia sobre el duelo: 0 (LA MIRADA DE DANIEL), de Raúl González Sandonís, se centra en cambio en el duelo, frente a la pregunta por el peso que formula Adriana Martínez González.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388310898",
+        "isbn-9791388436703"
       ]
     },
     {
@@ -20,7 +35,10 @@
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "que_formato_elegir: «mochila» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
+    "faltan módulos: que_formato_elegir"
+  ],
   "version": 3,
   "fuente_hash": "6b4d25ef97698d05",
   "origen": "meta-web"

@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791399320817",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien ya leyó No podrás demostrar tu inocencia y quiere continuar la historia que propone No deberías haberme buscado: La continuación de 'No podrás demostrar tu inocencia' de Inkgenium Books. No encaja con quien busca un manual técnico, porque la obra se incluye en Ocio y aficiones y Ocio y tiempo libre y tiene 186 páginas en tapa blanda.",
+      "texto": "La continuación de 'No podrás demostrar tu inocencia' marca el punto de entrada: este volumen sigue a aquel título. Inkgenium Books lo presenta como una propuesta de tiempo libre de 186 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, con 186 páginas que facilitan lectura seguida en una tarde. Ese formato de Inkgenium Books resulta manejable para llevar No deberías haberme buscado: La continuación de 'No podrás demostrar tu inocencia' y retomarlo sin peso extra.",
+      "texto": "Inkgenium Books edita en castellano las 186 páginas de esta continuación en tapa blanda. La fecha editorial indicada es 2026-10-28. No aparecen tapa dura, Kindle ni audiolibro para No deberías haberme buscado.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
         "titulo",
-        "editorial"
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La mansión Graywood: El último gran truco - Sólo las sopas de letras te ayudarán a escapar: 2 (Escape Books de sopas de letras) también forma parte de una secuencia numerada de ocio. Allí el mecanismo son las sopas de letras, mientras este título se define por continuar 'No podrás demostrar tu inocencia'.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399315813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "93066a1dc71bb546",
+  "fuente_hash": "546541a8fb20b6db",
   "origen": "meta-web"
 }

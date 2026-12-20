@@ -4,21 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que se acercan a Iuliana S. Apostu sin esperar un título descriptivo. Quien necesite saber el tema desde la cubierta puede quedarse sin esa pista, porque el libro se llama Sin título.",
+      "texto": "Iuliana S. Apostu publica Sin título en Editorial Dieciséis, dentro de relatos según su clasificación. La editorial lo relaciona además con narrativa contemporánea y lo presenta en 184 páginas. Al no haber título orientativo, la autora y esa adscripción a los relatos son las referencias previas a la lectura.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sin título solo consta en tapa blanda de Editorial Dieciséis. Sus 184 páginas de Iuliana S. Apostu se leen en papel por sesiones, con marcapáginas entre relatos o partes, y se prestan sin pasar por una cuenta de lector electrónico.",
+      "texto": "184 páginas en tapa blanda forman la edición de Sin título, de Iuliana S. Apostu, en Editorial Dieciséis. Está en castellano, fechada el 2024-05-28 y registrada con el ISBN 9788412837926. Es el único formato que consta para esta obra.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "editorial",
         "numero_paginas",
-        "autores"
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inventario de siembra, de Thaïs Gamaza, anuncia desde el título un inventario y una siembra como imágenes centrales. Sin título, de Iuliana S. Apostu, renuncia a ese tipo de pista y se clasifica en relatos, con 184 páginas en Editorial Dieciséis. Una cubierta orienta por su asunto y la otra deja esa orientación a la clasificación editorial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412837988"
       ]
     }
   ],

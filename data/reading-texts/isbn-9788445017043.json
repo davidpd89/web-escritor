@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que buscan una obra de Olaf Stapledon de 368 páginas. No encaja con quien quiere una lectura breve o no ficción, porque Hacedor de estrellas pide ese recorrido largo.",
+      "texto": "Olaf Stapledon firma Hacedor de estrellas como ciencia ficción en castellano. Quien busca ese género con una escala sugerida por las estrellas del título encuentra aquí su referencia.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "titulo"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Minotauro, en castellano y con 368 páginas de Olaf Stapledon. Al ser una lectura larga de ciencia ficción, la cubierta flexible reduce peso frente a una tapa dura y facilita abrir el tomo durante sesiones prolongadas. Aun así, por grosor encaja mejor en bolso o mochila que en un bolsillo, y conviene marcar el punto de lectura entre sesiones.",
+      "texto": "Olaf Stapledon queda en tapa blanda con Hacedor de estrellas, publicado por Minotauro en castellano con 368 páginas de ciencia ficción. La edición consta como Tapa blanda · Minotauro, de 2024-06-19. Kindle y audiolibro no aparecen entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "categorias",
+        "edicion",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anfitrión cero: 17 (Quasar), de Antonio Arteaga, se acerca a Hacedor de estrellas por un título de resonancia espacial, anfitrión cero frente a hacedor de estrellas. Difieren en autoría, Antonio Arteaga frente a Olaf Stapledon, y en que Anfitrión cero: 17 (Quasar) lleva número y colección Quasar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412985993"
       ]
     }
   ],

@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791388243998",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de los relatos de travesía larga por América y de la experiencia de viajar en scooter 125cc. No encaja con quien busca una guía de itinerarios o alojamientos, porque Yo domé a América: De Alaska a la Patagonia en una scooter 125cc es la crónica personal de Galdino Antonio Rodríguez Cortés «El Patagonio».",
+      "texto": "Yo domé a América: De Alaska a la Patagonia en una scooter 125cc, de Galdino Antonio Rodríguez Cortés «El Patagonio», narra ese recorrido americano en scooter 125cc. Sus 320 páginas y su clasificación en Viajes lo definen como relato de ruta, no como guía de destinos.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 320 páginas que se manejan bien en ruta y en casa. Ese formato de Universo de Letras lo hace cómodo para llevar en la mochila y subrayar etapas del viaje de Alaska a la Patagonia.",
+      "texto": "320 páginas en tapa blanda componen Yo domé a América: De Alaska a la Patagonia en una scooter 125cc, de Galdino Antonio Rodríguez Cortés «El Patagonio». Universo de Letras lo publica el 2026-10-13 y los formatos disponibles recogen solo ese impreso. No hay opción en Kindle ni en audiolibro para este relato clasificado en Viajes.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "titulo"
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Travesía: Notas de un Turista comparte el desplazamiento como asunto, pero se presenta como notas de turista. La vuelta al mundo sin salir de España (Guías Singulares) propone recorrer sin salir de España, frente al trayecto de Alaska a la Patagonia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388241000",
+        "isbn-9788491589464"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2614926f016dda15",
+  "fuente_hash": "a08c7c55c8dd2f32",
   "origen": "meta-web"
 }

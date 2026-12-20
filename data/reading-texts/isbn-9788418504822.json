@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee misterio de Pilar Fraile Amador en una novela de 224 páginas, abordable en pocas sesiones. La edición de Candaya lo vincula también a narrativa contemporánea. No encaja con quien busque un thriller muy extenso, lectura infantil o un libro sin tensión.",
+      "texto": "Las leyes de la caza: 103 une caza y leyes con el número 103 en el título de Pilar Fraile Amador. Candaya lo acerca a misterio y narrativa contemporánea en la clasificación recogida, con 224 páginas. Salió el 2025-05-30 en castellano.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
         "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Candaya de 224 páginas, sin opción de lectura en el móvil. Es manejable para llevar en bolsa, leer en trayectos y prestarlo al terminar. Quien prefiera pantalla tendrá que cargar el ejemplar en papel.",
+      "texto": "Candaya reúne Las leyes de la caza: 103 en tapa blanda de 224 páginas, fechado el 2025-05-30. El texto está en castellano. No figura Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El órgano: 102, de Diego Sánchez Aguilar, precede en un número al 103 de Las leyes de la caza: 103 y titula desde un órgano. Alta tensión (Serie Negra), de Harlan Coben, nombra la tensión en lugar de las leyes de la caza.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418504808",
+        "isbn-9788410989931"
       ]
     }
   ],

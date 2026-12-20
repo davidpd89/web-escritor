@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Augusto Martínez Olmedilla se ocupa de los periódicos de Madrid en 236 páginas de historia y ensayo. Quien busque una novela o una guía práctica de hoy no encontrará ese tipo de lectura aquí.",
+      "texto": "Augusto Martínez Olmedilla dedica Periódicos de Madrid: 11 (Colección Madrid) a los periódicos de Madrid. El título lo identifica como el n.º 11 de Colección Madrid, dato útil para situarlo dentro de la colección.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "236 páginas en tapa blanda forman un volumen cómodo para consultar por partes y llevar a una biblioteca. Al no haber Kindle ni tapa dura, el uso queda en el papel y en el subrayado directo.",
+      "texto": "Ediciones Ulises ofrece Periódicos de Madrid: 11 (Colección Madrid) únicamente en tapa blanda. Son 236 páginas en esa presentación, sin alternativa en tapa dura, Kindle o audiolibro.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La música indie: Una historia cultural también reconstruye un ámbito cultural, pero centrado en la música indie. Periódicos de Madrid: 11 (Colección Madrid), de Augusto Martínez Olmedilla, se ocupa de los periódicos madrileños.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411004862"
       ]
     }
   ],

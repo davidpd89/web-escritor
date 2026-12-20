@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores a partir de 7 años interesados en el baile, las competiciones y las historias de amistad. Su conflicto gira alrededor de la cooperación entre bailarines, por lo que responde menos a quienes buscan un manual para aprender pasos de danza.",
+      "texto": "A partir de 7 años, Fabiana forma un grupo de cinco bailarines con estilos distintos en Universal Dance 01 - El gran concurso. Nadine Romero Beltrán cuenta el concurso de baile de la tele y la coreografía común.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 120 páginas, una extensión que permite repartir la historia en sesiones breves de lectura autónoma. El formato resulta manejable para llevar el libro en la mochila y continuar la lectura fuera de casa.",
+      "texto": "Universal Dance 01 - El gran concurso, de Nadine Romero Beltrán, sale en Editorial el Pirata en tapa blanda. Son 120 páginas en castellano para lectores a partir de 7 años, con cinco estilos de baile diferentes. Fabiana y su grupo ocupan esa edición impresa fechada el 2027-02-03.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Universal Dance 02 - La escuela de baile: ¡Me gusta bailar! Un libro con cinco estilos de baile diferentes. Para niños y niñas a partir de 7 años.: 2 (Universal Dance - ¡Me gusta bailar!), de Nadine Romero Beltrán, continúa la colección tras Universal Dance 01 - El gran concurso. El primero gira en torno al concurso; el segundo, a la escuela de baile.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387948290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "623e95d8e913e454",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

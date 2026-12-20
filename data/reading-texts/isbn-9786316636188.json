@@ -1,26 +1,45 @@
 {
   "id": "isbn-9786316636188",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carlos Ulanovsky reúne entrevistas realizadas entre 1967-2025, así que encaja con quien busca periodismo cultural y música a través de conversaciones. Quien prefiera una narración seguida o ficción encontrará aquí piezas separadas por entrevistado y época.",
+      "texto": "Las entrevistas culturales realizadas entre 1967 y 2025 constituyen el contenido anunciado de Notas musicales de un periodista cultural: Entrevistas 1967-2025. Carlos Ulanovsky reúne una perspectiva periodística vinculada a la música y a la actividad cultural durante ese periodo. El enfoque se centra en entrevistas, no en una narración autobiográfica continua.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 256 páginas se ofrecen en tapa blanda, un formato manejable para leer entrevistas sueltas y volver a una concreta. Para regalar o conservar en estantería, esa misma edición es la única opción disponible.",
+      "texto": "Gourmet Musical Ediciones publica Notas musicales de un periodista cultural: Entrevistas 1967-2025 en tapa blanda, con 256 páginas. La edición en castellano lleva el ISBN 9786316636188. El volumen de Carlos Ulanovsky identifica expresamente el periodo 1967-2025 como marco de sus entrevistas.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Días de pescado. Spinetta, la psicodelia y el rock pesado, de Nicolás Igarzábal, comparte con Notas musicales de un periodista cultural: Entrevistas 1967-2025 el interés por la música desde una perspectiva cultural. La diferencia está en el alcance: Nicolás Igarzábal se centra en Spinetta, la psicodelia y el rock pesado, mientras que Carlos Ulanovsky presenta entrevistas periodísticas correspondientes al periodo 1967-2025.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786316636164"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "386a1546f14a7a88",
-  "origen": "meta-web"
+  "fuente_hash": "d27a15000f8abc73",
+  "origen": "copilot-web"
 }

@@ -4,35 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la reflexión filosófica y ética sobre el cuidado y la vulnerabilidad. Quienes busquen ficción, divulgación ligera o un manual práctico de autoayuda encontrarán aquí otro registro. Firmado por José Manuel Giménez Amaya y Jorge Martín Montoya Camacho, se orienta a una lectura pausada.",
-      "evidencias": [
-        "autores",
-        "categorias",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Examina la fragilidad humana, la virtud y el cuidado desde la reflexión filosófica y el ensayo. La propuesta de Ediciones Universidad de Navarra, S.a. reúne estos ejes dentro de Astrolabio Antropología y Ética. Sus 142 páginas permiten un seguimiento concentrado del marco conceptual.",
+      "texto": "Vulnerabilidad, virtud y cuidado son los conceptos que enlazan José Manuel Giménez Amaya y Jorge Martín Montoya Camacho. Quien sigue antropología y ética encuentra aquí una reflexión de 142 páginas, no un manual de cuidados. Astrolabio Antropología y Ética enmarca ese público.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la opción prevista para esta edición en castellano de 142 páginas. Resulta manejable para subrayar o llevar en mochila en desplazamientos cotidianos. No contempla aquí alternativas digitales ni de audio.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Astrolabio Antropología y Ética acoge un recorrido que va de la vulnerabilidad a la virtud y de ahí al cuidado. José Manuel Giménez Amaya y Jorge Martín Montoya Camacho firman ese orden conceptual. Cada término del título funciona como una etapa del planteamiento.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "142 páginas en tapa blanda edita Ediciones Universidad de Navarra, S.a. para Vulnerabilidad, virtud y cuidado. No consta Kindle ni audiolibro. Es un volumen breve de Astrolabio Antropología y Ética, pensado para lectura seguida.",
+      "evidencias": [
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Autonomía y libertad: La persona más allá de la autonomía radical (Astrolabio Filosofía) comparte la pregunta por la persona. Aquí mandan vulnerabilidad, virtud y cuidado; allí, autonomía y libertad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788431341596"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c4ccbe4c6511d3d2",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

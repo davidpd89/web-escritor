@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un testimonio largo de Juan Malpartida reunido en 482 páginas dentro de Biografías y memorias. No encaja si se espera ficción o un ensayo breve, porque la edición de Confluencias es en tapa blanda y de extensión considerable.",
+      "texto": "Pasos y nubes (HISPANIOLA), de Juan Malpartida, pertenece al ámbito del ensayo según su clasificación editorial. El título forma parte de HISPANIOLA y reúne 482 páginas, una extensión considerable para una obra de este tipo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial",
-        "formato_edicion",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda para Pasos y nubes (HISPANIOLA), con 482 páginas en la edición de Confluencias. Ese formato pesa menos que la tapa dura y permite llevar el volumen completo sin funda rígida.",
+      "texto": "Confluencias publica Pasos y nubes (HISPANIOLA) en tapa blanda, con 482 páginas en castellano. La edición, identificada mediante el ISBN 9791399220698, tiene fecha de publicación del 2026-11-02.",
       "evidencias": [
         "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fractal: del Salón de pasos perdidos es una referencia cercana a Pasos y nubes (HISPANIOLA) por su vinculación con la escritura de reflexión personal y el ámbito memorialístico. El título de Andrés Trapiello remite expresamente al Salón de pasos perdidos, mientras que Juan Malpartida presenta su obra bajo el título Pasos y nubes (HISPANIOLA), clasificada editorialmente como ensayo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411487603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9bba370e8fd6b974",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,32 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cleopatra y Frankenstein encaja con lectores adultos interesados en las relaciones sentimentales imperfectas y sus consecuencias personales. La diferencia de edad, la precariedad económica y los excesos de sus protagonistas alejan la novela de una lectura romántica centrada exclusivamente en el enamoramiento.",
+      "texto": "Cleopatra y Frankenstein, de Coco Mellors, sigue una relación sentimental marcada por la diferencia de edad y las circunstancias personales de sus protagonistas. Cleo es una artista con dificultades económicas y problemas de residencia en Nueva York; Frank dispone de recursos y una vida social ligada a los excesos. La novela examina las decisiones impulsivas y sus consecuencias sobre la pareja y su entorno.",
       "evidencias": [
         "titulo",
+        "autores",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela contemporánea que explora las consecuencias de establecer una relación a partir de necesidades personales muy diferentes. La situación económica y administrativa de Cleo contrasta con la posición de Frank. El conflicto sentimental se extiende también al entorno de la pareja.",
+      "texto": "El encuentro entre Cleo y Frank después de una fiesta de Nochevieja desencadena la historia de Cleopatra y Frankenstein. Coco Mellors contrapone la precariedad de Cleo, cuyo visado está próximo a caducar, con la posición económica de Frank y sus problemas relacionados con la bebida. La relación transforma sus proyectos personales y afecta también a las personas de su círculo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 448 páginas, una extensión que permite distribuir la lectura en varias sesiones. La cubierta flexible resulta práctica para quienes alternan la lectura doméstica con los desplazamientos habituales.",
+      "texto": "Cleopatra y Frankenstein tiene una edición en tapa blanda de Books4pocket. La novela de Coco Mellors reúne 448 páginas en castellano, corresponde al ISBN 9791388001260 y está fechada el 10 de noviembre de 2026. El volumen contiene la historia de Cleo y Frank ambientada en Nueva York.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Almohada y asfalto, de Alejandro Martín Ruiz, y Cleopatra y Frankenstein, de Coco Mellors, comparten la presencia del arte en las trayectorias personales de sus personajes. Almohada y asfalto presenta a Lucio, vinculado anteriormente al mundo artístico de París; Cleopatra y Frankenstein sigue a Cleo, una pintora que intenta establecerse en Nueva York y cuya relación con Frank modifica sus posibilidades económicas y personales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388599408"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c4a0e4557157af6f",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

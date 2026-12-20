@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El gabinete de los cien cajones (Tar), de Lluis Rueda, encaja con lectores adultos que buscan terror y fantasía, también con aventuras según la clasificación editorial. Sus 216 páginas lo dejan en una lectura breve frente a novelas extensas de género. No encaja con quien evite el terror, prefiera narrativa realista o busque un libro infantil.",
+      "texto": "Lluis Rueda coloca El gabinete de los cien cajones (Tar) entre terror y fantasía, con 216 páginas. Quien sigue la marca Tar de Orciny Press lo identifica por ese paréntesis del título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es en tapa blanda en formato bunko, compacto para 216 páginas. Ese tamaño reducido facilita llevarlo encima frente a ediciones de mayor formato.",
+      "texto": "216 páginas en tapa blanda (Bunko) definen la única edición de El gabinete de los cien cajones (Tar) en Orciny Press. Sin Kindle ni audiolibro, el volumen en castellano fechado el 2024-02-29 se identifica con el código 9788412837209 y conserva la marca Tar visible en el título.",
       "evidencias": [
-        "formatos_disponibles",
+        "numero_paginas",
         "edicion",
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una casa en gaza: O El jardín de Baal: 22 (Tar), de Alfredo Álamo Marzo, comparte la marca Tar con El gabinete de los cien cajones (Tar). El de Lluis Rueda se distingue por los cien cajones del título y por sus 216 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788412837261"
       ]
     }
   ],

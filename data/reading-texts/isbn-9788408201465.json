@@ -1,44 +1,50 @@
 {
   "id": "isbn-9788408201465",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien prepara una visita a la ciudad y quiere rutas, mapas y consejos de expertos en un solo volumen de 352 páginas. No encaja con quien busca narrativa de ficción, porque la obra de Andrea Schulte-Peevers está incluida por la editorial en viajes.",
+      "texto": "Andrea Schulte-Peevers firma Berlín 9 dentro de Guías de Ciudad Lonely Planet, una guía urbana de 352 páginas. El 9 del título identifica esta entrega frente a otras ediciones de Berlín.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Rutas detalladas, experiencias, mapas y consejos de expertos son los cuatro componentes que el subtítulo enumera para Berlín. Ese enfoque combina itinerarios y mapas dentro de Guías de Ciudad Lonely Planet.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 352 páginas de Berlín 9: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Ciudad Lonely Planet) se consultan y subrayan durante el viaje. En Kindle, el mismo contenido de Andrea Schulte-Peevers se lleva en el móvil sin peso extra.",
+      "texto": "352 páginas en tapa blanda o edición Kindle son las dos opciones de Editorial Planeta para Berlín 9: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Ciudad Lonely Planet), de Andrea Schulte-Peevers. La edición en castellano, del 17 de septiembre de 2019, mantiene rutas, mapas y consejos en ambas presentaciones.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alemania 7: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) comparte autora, Andrea Schulte-Peevers, y planteamiento de rutas detalladas, pero abarca todo el país mientras Berlín 9: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Ciudad Lonely Planet) se centra en la capital. Berlín de cerca 7 (Guías De cerca Lonely Planet) es la versión De cerca de la misma ciudad y autora, con recorte más urbano.",
+      "texto": "Alemania 7: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) repite el subtítulo, pero pasa de Berlín a Alemania entera. Creta 1: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Región Lonely Planet) mantiene rutas y mapas, aplicados a Creta como región.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408288367",
-        "isbn-9788408269908"
+        "isbn-9788408273028"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab5c119763bc7041",
+  "fuente_hash": "21a16a622b6b2c4c",
   "origen": "meta-web"
 }

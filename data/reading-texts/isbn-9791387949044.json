@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía y romance que aceptan una novela extensa de 592 páginas. No encaja con quien busque una historia breve, realista o pensada para público infantil.",
+      "texto": "Starside abre serie nueva para Alex Aster: el título lo identifica como el n.º 1 de Starside dentro de Sin límites. Alfaguara lo clasifica en fantasía, romance y novela juvenil, en un tomo de 592 páginas en tapa dura.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, un formato que protege mejor un volumen de 592 páginas si se va a releer o regalar. Su peso y tamaño lo hacen menos práctico para llevarlo a diario que un libro más ligero.",
+      "texto": "592 páginas alcanza Starside (Starside 1) (Sin límites), publicado por Alfaguara el 2026-04-09. Figura en tapa dura en castellano, sin tapa blanda, Kindle ni audiolibro entre los formatos citados.",
       "evidencias": [
         "numero_paginas",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "edicion"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Lightlark (edición en español) (Lightlark 1) (Sin límites), de Alex Aster, y con Nightbane (edición en español) (Lightlark 2) (Sin límites), también de Alex Aster, por compartir autoría y línea juvenil de fantasía y romance. Se diferencia porque el título lo identifica como el n.º 1 de Starside, mientras que esos otros títulos pertenecen a Lightlark.",
+      "texto": "Lightlark (Lightlark 1) (Sin límites) también abre serie con el n.º 1, pero con Lightlark en vez de Starside. Crowntide (Lightlark 4) (Sin límites) pertenece a esa otra secuencia y lleva el n.º 4.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419191755",
-        "isbn-9788419507228"
+        "isbn-9791387741273",
+        "isbn-9788419191755"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66676b45ac674175",
+  "fuente_hash": "1145885f1c544621",
   "origen": "meta-web"
 }

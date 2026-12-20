@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Rituales de un culto desaparecido, de Bernardo Esquinca, un libro de 192 páginas que Editorial Almadía encuadra en narrativa contemporánea y que el catálogo sitúa en terror. No encaja con quien evita relatos vinculados a cultos.",
+      "texto": "Rituales de un culto desaparecido, de Bernardo Esquinca, pertenece al terror y utiliza los rituales de un culto extinguido como referencia principal. El título vincula las prácticas rituales con la desaparición del grupo que las realizaba. Editorial Almadía publica esta obra dentro de la narrativa de terror.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda con 192 páginas según Editorial Almadía. Ese formato facilita la lectura continua y el préstamo, sin alternativa en tapa dura o audio entre los formatos disponibles.",
+      "texto": "Rituales de un culto desaparecido tiene 192 páginas en tapa blanda. Editorial Almadía publica esta obra de Bernardo Esquinca en castellano, con fecha editorial de 2026-09-30. El ejemplar lleva el ISBN 9791399183153.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carcoma comparte con Rituales de un culto desaparecido su vinculación con una narrativa de inquietud y terror. La obra de Bernardo Esquinca identifica expresamente los rituales de un culto desaparecido como referencia temática, mientras que Carcoma, de Layla Martínez, utiliza una imagen de deterioro en su título. La diferencia identificable está en esos motivos centrales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494704376"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5f0eb59be8e19de8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

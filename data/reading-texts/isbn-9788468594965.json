@@ -1,33 +1,46 @@
 {
   "id": "isbn-9788468594965",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Arquitectura del Talento, de Chema Martínez-priego, encaja con quien quiere una lectura breve de 72 páginas sobre talento en clave de economía y empresa, en edición en tapa blanda de Bubok Publishing. Quien busque un manual extenso de gestión o una obra de ficción no encaja aquí, porque es un texto corto publicado el 2026-10-16.",
+      "texto": "Quienes consultan temas de gestión y organización empresarial hallan en La Arquitectura del Talento un texto breve de Chema Martínez-priego. La ficha lo sitúa en Economía y empresa, con fecha de publicación del 2026-10-16. Con 72 páginas, se presenta como una pieza concisa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "editorial",
-        "formato_edicion",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 72 páginas que se leen de una sentada y se subrayan con facilidad. La Arquitectura del Talento, de Chema Martínez-priego, en este formato sirve para anotar y llevar a reuniones.",
+      "texto": "Solo Tapa blanda figura entre los formatos disponibles de La Arquitectura del Talento. Bubok Publishing edita este volumen de 72 páginas en castellano, identificado con el ISBN 9788468594965. La ficha conserva Tapa blanda · Bubok Publishing como referencia de edición.",
       "evidencias": [
         "titulo",
-        "autores",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Arquitectura directiva. Porque el problema no suelen ser las personas, sino el sistema que las dirige, de Germán Antelo Solozábal, La Arquitectura del Talento comparte la metáfora arquitectónica aplicada a la dirección, aunque sin el desarrollo de ese subtítulo. En contraste con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, no presenta el código formativo del enunciado.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726",
+        "isbn-9791388334924"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "65b9254fba3136ad",
-  "origen": "meta-web"
+  "fuente_hash": "89c88188ae8a30ab",
+  "origen": "gemini-web"
 }

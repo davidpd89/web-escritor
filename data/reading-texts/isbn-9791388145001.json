@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El engaño de la longevidad: El negocio, la ciencia y el marketing del miedo a envejecer se dirige a lectores adultos interesados en el envejecimiento y su tratamiento comercial y científico. Seamus O'Mahony aborda una cuestión relacionada con la salud desde un enfoque de ensayo. Encaja menos con quienes buscan una novela o un manual práctico de ejercicios y rutinas de bienestar.",
+      "texto": "Seamus O'Mahony firma un ensayo sobre el negocio, la ciencia y el marketing del miedo a envejecer en El engaño de la longevidad: El negocio, la ciencia y el marketing del miedo a envejecer. Interesa a quien busca un enfoque crítico sobre salud y longevidad desde la divulgación científica. Publicado por Larousse el 2026-10-29, reúne 272 páginas en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El engaño de la longevidad: El negocio, la ciencia y el marketing del miedo a envejecer puede leerse en tapa blanda o en Kindle. La edición en papel reúne 272 páginas y permite consultar físicamente los apartados del ensayo; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el volumen. Ambas opciones corresponden a la obra de Seamus O'Mahony.",
+      "texto": "Tapa blanda y Kindle son las dos opciones registradas para El engaño de la longevidad: El negocio, la ciencia y el marketing del miedo a envejecer. La edición impresa de Larousse marca 272 páginas, mientras que el formato digital ofrece la misma obra de Seamus O'Mahony sin versión física alternativa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
         "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Salud enferma del hombre: Por un nuevo modelo de salud, de Emilio La Rosa Rodríguez, este volumen comparte el interés por cuestionar marcos sanitarios, pero centra el foco en el envejecimiento. Con Antropología del cerebro: Conciencia, cultura y libre albedrío (Ensayo), de Roger Bartra, coincide en el registro ensayístico aunque se aleja del estudio neurológico.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788490526125",
+        "isbn-9791388054129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "06de13b9c7b44da8",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

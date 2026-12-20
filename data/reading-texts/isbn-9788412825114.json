@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de fantasía y aventuras que aceptan 280 páginas de Clara Gillman en castellano. El título ENTRE DULCES Y PLASTILINA: El dedo de la muerte (Valkiria) mezcla un escenario de dulces y plastilina con una amenaza mortal. No es para quien busque narrativa realista o una lectura de menos de doscientas páginas.",
+      "texto": "Clara Gillman firma ENTRE DULCES Y PLASTILINA: El dedo de la muerte (Valkiria), fantasía y aventuras de 280 páginas. Quien sigue Valkiria encuentra aquí dulces, plastilina y un dedo de la muerte en el título.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "autores",
-        "sinopsis_editorial",
-        "titulo"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es tapa blanda de Valhalla Ediciones, con 280 páginas. Ese formato permite llevarlo en una bolsa y leerlo por tramos sin cargar una cubierta rígida. En casa, la flexibilidad ayuda a abrirlo y retomarlo donde se dejó.",
+      "texto": "Valhalla Ediciones publica ENTRE DULCES Y PLASTILINA: El dedo de la muerte (Valkiria) en tapa blanda con 280 páginas. Es el único formato recogido para Clara Gillman.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Hermandad de los Vientos (Valkiria), de Alicia del Rey, comparte colección Valkiria. ENTRE DULCES Y PLASTILINA: El dedo de la muerte (Valkiria), de Clara Gillman, se distingue por el contraste entre dulces y plastilina y el dedo de la muerte.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412825190"
       ]
     }
   ],

@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere conocer a Fiódor Dostoievski desde la vida compartida que narra Ana G. Dostoievskaia, con atención al proceso de obras como El idiota o Los hermanos Karamázov. No encaja con quien busque solo ficción del autor o un estudio académico externo a sus memorias.",
+      "texto": "Ana G. Dostoievskaia relata su matrimonio con Fiódor Dostoievski desde su trabajo como escritora, librera y editora. Celos, adicción al juego y dificultades económicas marcan esa vida en común.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata el matrimonio, la economía doméstica, la enfermedad y la creación literaria en torno a Dostoievski, a partir de las memorias de Ana G. Dostoievskaia. El enfoque es íntimo y testimonial, como cronista del hombre detrás del mito y de su universo literario.",
+      "texto": "Los hermanos Karamázov se leen aquí junto a la vida doméstica que Ana G. Dostoievskaia compartía con su marido. También aparecen Los demonios y, en otro plano, El idiota, además de la pérdida de sus hijos.",
       "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda y con 388 páginas, Dostoievski, mi marido se lee con comodidad en sesiones largas sin peso excesivo. Al haber solo tapa blanda entre los formatos disponibles, la elección está entre esa edición y su versión digital si se prefiere.",
+      "texto": "388 páginas en tapa blanda y en castellano recogen en Espinas las memorias de Ana G. Dostoievskaia, con fecha editorial de 2026-11-11. Su relato sobre Fiódor Dostoievski, los celos, el juego y las dificultades económicas no está en Kindle ni en audiolibro.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A tu lado parte de la enfermedad y la despedida del padre de María Ximena Rodríguez Lizarazo. Dostoievski, mi marido mira en cambio al esposo escritor y a la creación de El idiota y Los hermanos Karamázov.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388424144"
       ]
     }
   ],

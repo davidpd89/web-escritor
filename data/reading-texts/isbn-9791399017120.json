@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que quieren una novela de 252 páginas de Sandrine Collette. Editorial Tránsito la publica en castellano, en una extensión media para varias sesiones. No encaja con quien busque cuento infantil, manual práctico o una lectura de una sola tarde muy breve.",
+      "texto": "Madelaine antes del alba coloca a Madelaine en el momento previo al amanecer, ya desde el título de Sandrine Collette. Editorial Tránsito lo publicó el 2025-11-05 como ficción actual centrada en ese personaje y en esa hora límite.",
       "evidencias": [
+        "titulo",
         "autores",
         "editorial",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee como volumen físico de 252 páginas. En Kindle se lleva en el móvil sin añadir peso a la mochila.",
+      "texto": "252 páginas en tapa blanda edita Editorial Tránsito. Kindle aparece también para Madelaine antes del alba.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sé morir, de Elena Mesa, usa un título de dos palabras frente a Madelaine antes del alba, centrado en Madelaine y el alba. Sandrine Collette nombra personaje y momento; Elena Mesa formula morir en primera persona del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412901849"
       ]
     }
   ],

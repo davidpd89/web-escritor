@@ -4,15 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de distintas edades que sienten curiosidad por la física de partículas y el origen del universo, aunque carezcan de formación especializada. Su orientación divulgativa y desenfadada lo diferencia de los manuales universitarios destinados al estudio académico de la física.",
+      "texto": "Campos cuánticos y bosón de Higgs explicados por Javier Santaolalla Camino, científico que participó en el descubrimiento de esa partícula. El planteamiento se dirige a todos los públicos según su presentación editorial.",
       "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda los campos cuánticos, el bosón de Higgs y el origen del universo mediante explicaciones destinadas al público general. Javier Santaolalla Camino aporta la perspectiva de un científico que intervino en el hallazgo de esa partícula y relaciona estos conocimientos con el lugar del ser humano en el cosmos.",
+      "texto": "Campos cuánticos, bosón de Higgs y origen del universo se explican desde la experiencia de quien participó en descubrir esa partícula. Javier Santaolalla Camino conecta la física de partículas con preguntas sobre nuestro sitio cósmico.",
       "evidencias": [
         "autores",
         "sinopsis_editorial"
@@ -20,18 +20,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 408 páginas de divulgación científica en castellano. Su encuadernación facilita el transporte y permite incorporar anotaciones o marcar pasajes para volver posteriormente a las explicaciones sobre física cuántica y cosmología.",
+      "texto": "La Esfera de los Libros lo edita en tapa blanda con 408 páginas. No constan Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "categorias",
-        "sinopsis_editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mundo sin nosotros (Sociedad), de Alan Weisman, imagina una tierra sin humanos, frente a la explicación del bosón de Higgs de Javier Santaolalla Camino. Aparece un mundo: Un viaje a la conciencia (Ciencia y Tecnología), de Michael Pollan, se centra en la conciencia dentro y más allá del cerebro.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388387913",
+        "isbn-9791387904456"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5900ecbda131b0b5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

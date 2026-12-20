@@ -4,19 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio y thriller que siguen sagas y quieren continuar con el Libro 2. Serie Pájaros de alquitrán. No encaja con quien busca un libro autoconclusivo sin continuidad, porque el título lo identifica como el n.º 2.",
+      "texto": "Oliver Nine sitúa este suspense en Izamal y el título lo identifica como el n.º 2 de la Serie Pájaros de alquitrán. Quien siga esa serie tiene aquí la segunda entrega, con un gobernador como figura central del título.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 460 páginas ofrecen una lectura seguida propia de suspense largo. En Kindle, El gobernador de izamal: (Suspense / Thriller): Una novela impactante y sobrecogedora que no podrás dejar de leer. (Libro 2. Serie Pájaros de alquitrán) se transporta entero y facilita retomar el hilo.",
+      "texto": "Conquistadoor Book Studio ofrece 460 páginas en tapa blanda y también Kindle. La elección queda entre ese volumen impreso de 460 páginas y la versión Kindle de El gobernador de izamal.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajamar, de Ibon Martín, comparte el terreno del thriller, aunque se presenta tras la serie de la inspectora Cestero. Frente a esa inspectora, Oliver Nine centra el título en el gobernador de Izamal y en la Serie Pájaros de alquitrán.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788401031380"
       ]
     }
   ],

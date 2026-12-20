@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La historia de la monarquía y su relación con Franco constituyen el eje de Usted debería saber: La historia secuestrada de la monarquía. 90 años con Franco: 13, de Manuel Monge González. Sus 476 páginas corresponden a una obra de historia, ensayo y política dirigida a lectores adultos interesados en esas materias. No responde a la búsqueda de una novela histórica de ficción.",
+      "texto": "Manuel Monge González titula su ensayo Usted debería saber: La historia secuestrada de la monarquía. 90 años con Franco. Endovelia lo clasifica entre biografías y memorias, ensayo e historia.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 476 páginas de Usted debería saber: La historia secuestrada de la monarquía. 90 años con Franco: 13 pueden consultarse en tapa blanda o Kindle. El papel permite trabajar con un ejemplar físico durante la lectura histórica; Kindle evita transportar un volumen de esa extensión. La edición en castellano corresponde a Endovelia.",
+      "texto": "Endovelia publica Usted debería saber: La historia secuestrada de la monarquía. 90 años con Franco: 13, de Manuel Monge González, en tapa blanda de 476 páginas y también en Kindle. La edición en castellano está fechada el 29 de marzo de 2026. La alternativa es, por tanto, entre ese volumen impreso y la versión digital del mismo título.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "idioma",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pueblo / The People, de Andrés Manuel López Obrador, comparte el terreno del ensayo político e histórico en castellano. Se diferencia del enfoque de Manuel Monge González, centrado en la monarquía y en 90 años con Franco según su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073951289"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "88da60cdc696aa87",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Su público potencial comprende lectores de ciencia ficción interesados también en la ciencia y el ensayo. Queda fuera de las preferencias de quienes buscan una lectura centrada exclusivamente en relaciones románticas o acontecimientos históricos.",
+      "texto": "La fuerza vital del cielo anterior es la imagen que da título a este volumen de Jacobo Grinberg-Zylberbaum. Quien lee ciencia ficción breve encuentra aquí 168 páginas con título también en inglés, The Vital Force of the Previous Heaven.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 168 páginas, la edición en tapa blanda ofrece una extensión contenida para la lectura en papel. La encuadernación flexible facilita guardarla en una bolsa y leer durante los desplazamientos.",
+      "texto": "Penguin Random House Grupo Editorial publica La fuerza vital del cielo anterior / The Vital Force of the Previous Heaven en tapa blanda. Son 168 páginas en castellano, sin otro formato disponible.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los cristales de la galaxia / The Crystals of the Galaxy, de Jacobo Grinberg-Zylberbaum, comparte autor y título bilingüe con La fuerza vital del cielo anterior / The Vital Force of the Previous Heaven. Uno nombra cristales y galaxia; el otro, fuerza vital y cielo anterior.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073869058"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ddc19de80e45e227",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

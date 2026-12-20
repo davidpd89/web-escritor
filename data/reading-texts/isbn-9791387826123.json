@@ -4,20 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos curiosos por la ciencia que prefieren un libro de divulgación antes que un texto académico. No encaja con quien busque una novela o un manual técnico con fórmulas y ejercicios. Sus 368 páginas piden una lectura pausada, con tiempo para asimilar cada explicación.",
+      "texto": "Sandra Goded Millán titula Conexión un trabajo de divulgación científica publicado por Caligrama. Las 368 páginas indican un desarrollo amplio de ese concepto, no una nota breve sobre la conexión. Su fecha del 24 de junio de 2026 lo sitúa como una salida reciente dentro de la divulgación científica en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 368 páginas se leen bien en casa y permiten subrayar y volver a los pasajes que conviene releer. En Kindle se lleva entero en el móvil y facilita seguir la lectura en desplazamientos. La elección depende de si se prefiere el papel para un libro extenso o la lectura digital para avanzar poco a poco.",
+      "texto": "Caligrama pone el ISBN 9791387826123 en rústica y también en Kindle, en castellano. El ejemplar impreso del 24 de junio de 2026 tiene 368 páginas. Conexión no consta en tapa dura ni en audiolibro, así que la elección real queda entre papel en rústica y lectura digital.",
       "evidencias": [
+        "editorial",
+        "isbn13",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion",
+        "numero_paginas",
+        "titulo"
       ]
     }
   ],

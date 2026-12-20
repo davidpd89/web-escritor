@@ -1,28 +1,42 @@
 {
   "id": "isbn-9788433039958",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales que trabajan en el tratamiento multidisciplinar de los trastornos de la alimentación y necesitan principios y estrategias DBT. No es una lectura general sobre bienestar ni un texto dirigido a quien busca orientación personal sin marco clínico.",
+      "texto": "Alyssa Kalata y Elysse Thebner Miller exponen principios y estrategias DBT para trastornos de la alimentación. El planteamiento multidisciplinar ocupa 408 páginas en el número 300 de Biblioteca de Psicología.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 408 páginas de Alyssa Kalata y Elysse Thebner Miller. Es un volumen extenso para consulta y estudio continuado, más manejable para transportar que una edición rígida de igual grosor.",
+      "texto": "Alyssa Kalata y Elysse Thebner Miller suman 408 páginas en tapa blanda sobre principios y estrategias DBT. Desclée de Brouwer lo publica como 300 de Biblioteca de Psicología el 2026-03-25. El tratamiento multidisciplinar de los trastornos de la alimentación centra el título de este volumen.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Psicoterapia de grupos abiertos en drogodependencias. Una intervención basada en la libertad de la persona.: 301 (Biblioteca de Psicología) es el número siguiente, pero trata drogodependencias y grupos abiertos. Aquí el eje son los principios DBT y los trastornos de la alimentación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433039965"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "97551954bd6b7945",
+  "fuente_hash": "3f52cf3f09da4ab3",
   "origen": "meta-web"
 }

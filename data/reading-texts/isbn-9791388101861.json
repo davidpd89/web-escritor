@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que ya siguen esta historia y quieren continuar con la Lanza de Longinus y el futuro del mundo en juego. El título lo identifica como el n.º 04, así que no encaja como primer contacto sin conocer lo anterior.",
+      "texto": "El título lo identifica como el n.º 04 de Evangelion Anima (novela), de khara, así que presupone seguir esa serie. Su conflicto gira en torno a la Lanza de Longinus y a una Tierra estrangulada frente a una Luna expandida.",
       "evidencias": [
         "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone ciencia ficción de escala planetaria, con la Tierra afectada por calamidades y la Luna expandida. El eje es el poder de la Lanza de Longinus, presentado como lo que decidirá el futuro del mundo.",
+      "texto": "Ciencia ficción centrada en una catástrofe planetaria: las calamidades de la Lanza de Longinus afectan a la Tierra mientras la Luna se expande. El destino del mundo depende del poder de esa lanza, sin un caso cerrado por entrega.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,11 +21,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 296 páginas en rústica con solapas. Es el formato para leerlo en papel y guardarlo junto a los volúmenes anteriores, sin opción digital en esta ficha.",
+      "texto": "Planeta Cómic lo publica en rústica con solapas, con 296 páginas. No consta otra opción entre los formatos disponibles para este n.º 04.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Evangelion Anima (Novela) 03 (Manga novela) es la entrega anterior de khara y comparte serie y formato de novela. Gintama nº 11/26, de Hideaki Sorachi, se sitúa en Edo desde la comedia, lejos del conflicto Tierra-Luna de la Lanza de Longinus.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387920333",
+        "isbn-9791388100383"
       ]
     }
   ],

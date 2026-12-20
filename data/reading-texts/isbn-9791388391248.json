@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance en tono actual con protagonista joven; Con la mosca detrás de la oreja, de Vera Nómada, tiene 216 páginas y la editorial lo incluye en narrativa contemporánea y novela juvenil. No encaja con quien busca manual o ensayo, ni con quien evita historias románticas.",
+      "texto": "Con la mosca detrás de la oreja usa esa expresión de desconfianza como título para una novela juvenil de Vera Nómada, incluida también en romance. Quien busque romance juvenil en castellano tiene 216 páginas. La editorial la sitúa además en narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
         "categorias",
-        "sinopsis_editorial"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 216 páginas en edición de Editorial Cuadranta. Ese soporte facilita el préstamo y la lectura sin pantalla, con un volumen ligero para llevar en mochila.",
+      "texto": "216 páginas en tapa blanda forman la edición en castellano de Editorial Cuadranta para Con la mosca detrás de la oreja. Su fecha editorial es 2026-10-08 y no consta Kindle ni audiolibro. La única presentación recogida de Vera Nómada es ese impreso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
         "editorial",
-        "titulo"
+        "titulo",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "31 días para enamorarte: Cada día, una carta organiza el enamoramiento en 31 días y cartas. Con la mosca detrás de la oreja usa la desconfianza de la expresión como señal del título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408312604"
       ]
     }
   ],

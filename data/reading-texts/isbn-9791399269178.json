@@ -4,30 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y sigue la obra de Miguel Albero. No encaja con quien busca narrativa larga o un manual con desarrollo expositivo.",
+      "texto": "La poesía es el género de No consigo, de Miguel Albero, publicado por Bajamar Editores. El volumen reúne 92 páginas en castellano y se presenta como una publicación poética independiente, sin indicación de pertenencia a una serie en su título.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "editorial",
+        "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "No consigo circula en Tapa blanda, con 92 páginas en tapa blanda de Bajamar Editores publicado el 2026-10-01. En castellano y con ese tamaño, cabe en bolsillo y se completa en una sentada, sin requerir marcapáginas.",
+      "texto": "No consigo tiene una edición de 92 páginas en tapa blanda, publicada por Bajamar Editores. Es el formato recogido para este poemario de Miguel Albero, con texto en castellano.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "edicion",
+        "formatos_disponibles",
+        "autores",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte con No consigo su adscripción a la poesía. La diferencia identificable está en la presentación: el título de Manuel Vivanco anuncia expresamente 100 poemas, mientras que No consigo, de Miguel Albero, se identifica mediante un título breve y una extensión de 92 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9fba72d037f3eb84",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

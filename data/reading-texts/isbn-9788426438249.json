@@ -4,26 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novela contemporánea de extensión contenida. Sus 192 páginas permiten abordar una obra narrativa sin asumir el compromiso de una lectura extensa, aunque responde a una búsqueda diferente de la de quienes prefieren ensayos o testimonios biográficos.",
+      "texto": "La maternidad atravesada por la migración es el eje de Estado de distancia: Finalista del Premio Lumen de novela (Narrativa), de Belén López Peiró. La protagonista afronta un embarazo entre Buenos Aires y Barcelona, un parto complicado y el riesgo de que su hijo nazca apátrida, mientras la separación familiar condiciona su experiencia del puerperio.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La narración de Belén López Peiró combina la experiencia de dar a luz con la incertidumbre sobre la nacionalidad del bebé. El riesgo de apatridia introduce un conflicto jurídico, mientras la separación de la madre de la protagonista intensifica el malestar posterior al parto. La novela utiliza imágenes del mundo animal para explorar la maternidad y la identidad.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Lumen contiene 192 páginas en castellano. Combina una extensión contenida con un formato físico manejable para alternar la lectura en casa con sesiones durante los desplazamientos habituales.",
+      "texto": "Estado de distancia: Finalista del Premio Lumen de novela (Narrativa) se presenta en tapa blanda, con 192 páginas. La edición de Lumen está publicada en castellano y contiene la novela de Belén López Peiró sobre la maternidad entre Buenos Aires y Barcelona.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "idioma",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pizzería Vesubio (Novela) comparte con Estado de distancia: Finalista del Premio Lumen de novela (Narrativa) la importancia de los vínculos familiares y de un entorno geográfico concreto. Walter Riso sitúa su historia familiar en un ambiente napolitano, mientras Belén López Peiró desarrolla la maternidad y la separación familiar entre Buenos Aires y Barcelona, con un conflicto añadido sobre la nacionalidad del bebé.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408328407"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "386e97f4972dae84",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1d1763471b491ca5",
+  "origen": "copilot-web"
 }

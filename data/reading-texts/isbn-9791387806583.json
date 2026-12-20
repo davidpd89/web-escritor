@@ -4,27 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amanecer en Bilbao encaja con quien busca poesía en castellano firmada por Joseba Sasía Muñoz y publicada por Editorial Poesía Eres Tú. No es una novela ni un ensayo, sino un libro incluido por la editorial en poesía.",
+      "texto": "Bilbao al amanecer da título a los poemas de Joseba Sasía Muñoz en un libro de 94 páginas. Quien busca poesía ligada a Bilbao y a la primera luz del día encuentra esa referencia concreta en el título. Editorial Poesía Eres Tú lo publica en castellano, en una extensión breve frente a un poemario extenso.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "editorial",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Amanecer en Bilbao, de Joseba Sasía Muñoz, solo existe en tapa blanda, con 94 páginas en castellano editadas por Editorial Poesía Eres Tú el 14 de diciembre de 2026. Esa extensión contenida se lleva en bolso y permite leer poemas sueltos, releer y anotar a lápiz sin cargar con un tomo pesado.",
+      "texto": "Editorial Poesía Eres Tú publica Amanecer en Bilbao en tapa blanda, con 94 páginas en castellano. Es el único formato presente en esta ficha.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "formato_edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El naranjal, de Jerónimo Muñoz Palma, pone una imagen vegetal en el título frente al amanecer urbano de Bilbao. Magma, de Demetrio Fernández Muñoz, se diferencia por una sola palabra breve y sin lugar nombrado.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781300575740",
+        "isbn-9791387504403"
       ]
     }
   ],

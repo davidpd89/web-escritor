@@ -1,30 +1,42 @@
 {
   "id": "isbn-9788410859920",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en educación financiera, emprendimiento y economía de la empresa. Su planteamiento se centra en los retos de la formación financiera y su relación con la actividad emprendedora, no en una guía de finanzas personales ni en un manual de gestión de inversiones.",
+      "texto": "Emprendimiento sostenible en España y educación financiera reúnen a Jose Manuel Dominguez y Sergio Corral. Es el Libro de Actas del VIII Congreso de educación financiera de Edufinet.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 372 páginas en un volumen físico de consulta. Es el formato disponible de Educación financiera y emprendimiento: situación y retos: Libro de Actas del VIII Congreso de educación financiera de Edufinet (Monografía), publicado por Aranzadi.",
+      "texto": "372 páginas recoge el Libro de Actas del VIII Congreso de educación financiera de Edufinet. Aranzadi lo edita en castellano únicamente en tapa blanda, sin Kindle ni audiolibro disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Teoría y modelos económicos desarrolla el marco del capitalismo y la economía mixta mexicana. Educación financiera y emprendimiento: situación y retos: Libro de Actas del VIII Congreso de educación financiera de Edufinet (Monografía) se sitúa en España y en la exclusión económica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788490908990"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07e7ae403898b08f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "09201723cc502402",
+  "origen": "meta-web"
 }

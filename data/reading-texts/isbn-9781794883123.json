@@ -1,31 +1,47 @@
 {
   "id": "isbn-9781794883123",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectoras que practican la oración cristiana y buscan un texto breve para acompañar su vida espiritual. Quien no comparta ese marco de fe o busque un ensayo teológico encontrará un enfoque distinto.",
+      "texto": "Mujeres Guerreras en Oracion, de Nellys Reynolds, se sitúa en religión y espiritualidad con la oración y las mujeres guerreras en el título. Son 54 páginas en castellano, una extensión muy breve para quien busca ese enfoque religioso concreto y no un estudio extenso.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Mujeres Guerreras en Oracion, de Nellys Reynolds, tiene 54 páginas y se publicó en castellano con Lulu.com. Ese tamaño permite llevarla en el bolso y releer fragmentos de oración sin cargar con un volumen grande. Quien quiera un texto breve para la práctica diaria encontrará aquí un formato manejable y fácil de retomar.",
+      "texto": "Lulu.com publica Mujeres Guerreras en Oracion, de Nellys Reynolds, solo en tapa blanda. La referencia 9781794883123, fechada el 2021-10-27, suma 54 páginas en castellano dentro de religión y espiritualidad.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "isbn13",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comienza con la oración: 250 Oraciones de esperanza y fortaleza, de Max Lucado, cuantifica 250 oraciones de esperanza y fortaleza. Mujeres Guerreras en Oracion nombra en cambio a las mujeres guerreras como sujeto de la oración.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781400239924"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b88d3fb55cb4131",
+  "fuente_hash": "dff036d84d7773d2",
   "origen": "meta-web"
 }

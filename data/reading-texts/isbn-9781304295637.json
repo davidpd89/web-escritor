@@ -1,28 +1,43 @@
 {
   "id": "isbn-9781304295637",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca religión y espiritualidad aplicada al matrimonio, el divorcio y el nuevo matrimonio. Sus 244 páginas lo alejan de quien prefiera ficción o una lectura devocional breve.",
+      "texto": "William Miller Hill aborda matrimonio, divorcio y nuevo matrimonio desde la doctrina bíblica. Quien busca una postura doctrinal sobre esos tres asuntos tiene aquí el tema delimitado en el propio título.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, práctica para consultar sus 244 páginas, subrayar pasajes y llevarla a un estudio en grupo. Al tratarse de matrimonio, divorcio y nuevo matrimonio, puede usarse como material de consulta por temas. Para uso continuado convendrá protegerla del desgaste, sobre todo si se abre muchas veces por las mismas páginas.",
+      "texto": "Lulu Press edita La DOCTRINA BÍBLICA del Matrimonio, Divorcio y Nuevo Matrimonio, de William Miller Hill, en tapa blanda y en castellano. Tiene 244 páginas y fecha editorial de 2024-06-05, dedicadas a matrimonio, divorcio y nuevo matrimonio. Los formatos disponibles se limitan a ese impreso de Lulu Press, sin Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "titulo"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Progreso Del Alma En La Vida Espiritual, de Frederick William Faber, se orienta por el título a la vida espiritual del alma. La DOCTRINA BÍBLICA del Matrimonio, Divorcio y Nuevo Matrimonio, de William Miller Hill, se concentra en matrimonio, divorcio y nuevo matrimonio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021301932"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "11345f6b507bb219",
+  "fuente_hash": "a4611d2bfab878de",
   "origen": "meta-web"
 }

@@ -1,29 +1,43 @@
 {
   "id": "isbn-9798905044243",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales que necesitan Derecho Procesal Constitucional de Ruben Hernandez Valle como manual de consulta en derecho. No encaja con quien busca divulgación general o materias fuera de Derecho y Manuales y formación.",
+      "texto": "Ruben Hernandez Valle firma Derecho Procesal Constitucional para Fundacion Editorial Juridica Venezolana, dentro de Manuales y formación y Derecho. El título nombra directamente la materia procesal constitucional. La fecha editorial es 2026-08-26.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial",
+        "categorias",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 544 páginas en edición de Fundacion Editorial Juridica Venezolana. El formato en tapa blanda permite subrayado y manejo en biblioteca, y al ser volumen extenso, resulta más llevadero que una edición rígida para estudio continuado.",
+      "texto": "Fundacion Editorial Juridica Venezolana edita Derecho Procesal Constitucional en tapa blanda, con 544 páginas. No aparece edición digital entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La constitución de 1999. Derecho constitucional venezolano. 5a Edición, de Allan R Brewer-Carías, comparte derecho constitucional venezolano con Derecho Procesal Constitucional, de Ruben Hernandez Valle. Allan R Brewer-Carías parte de la constitución de 1999; Ruben Hernandez Valle, del derecho procesal constitucional.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781685647100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7ea58b6a4b01a90c",
+  "fuente_hash": "14ade1bdbc333caa",
   "origen": "meta-web"
 }

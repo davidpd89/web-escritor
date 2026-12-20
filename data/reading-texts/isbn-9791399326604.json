@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores pequeños que empiezan con libros ilustrados de 52 páginas como El viaje de Lumi: La flor del amanecer. No encaja con quien busca novela juvenil larga o manual, porque la editorial lo sitúa en infantil.",
+      "texto": "Carolina Vides crea El viaje de Lumi: La flor del amanecer para Cosmos Literatura y Arte. Lumi viaja hacia la flor del amanecer en 52 páginas. Esa extensión breve lo sitúa como lectura infantil en castellano.",
       "evidencias": [
+        "autores",
         "titulo",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El viaje de Lumi: La flor del amanecer está en Tapa blanda, con 52 páginas fáciles de sostener para manos pequeñas. Ese acabado ligero de Cosmos Literatura y Arte sirve para lectura en voz alta y transporte diario.",
+      "texto": "Cosmos Literatura y Arte edita El viaje de Lumi: La flor del amanecer en encuadernación blanda. Son 52 páginas, sin Kindle ni encuadernación dura entre los formatos disponibles. La fecha editorial indicada es 2026-11-11.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ciar y el miedo a la oscuridad: Un cuento de Hormitrópolis, de Angel Manuel Montero Anaya, pone el miedo a la oscuridad en el centro. El viaje de Lumi: La flor del amanecer se orienta a un viaje y una flor del amanecer.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409876440"
       ]
     }
   ],

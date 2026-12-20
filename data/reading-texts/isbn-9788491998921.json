@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "David Stuart firma Los cuatro cielos. Una nueva historia de la civilización maya (Tiempo de Historia), un volumen de historia de 568 páginas para quien quiere profundizar en la civilización maya con tiempo. Quien busque una introducción de pocas páginas, una novela ambientada en ese mundo o una lectura juvenil tendrá aquí un libro extenso y de estudio.",
+      "texto": "La civilización maya es el objeto de estudio de Los cuatro cielos, de David Stuart. El libro propone una nueva historia de esa civilización y forma parte de Tiempo de Historia, con una extensión de 568 páginas dedicada a este ámbito histórico concreto.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un tomo de 568 páginas en tapa dura de Editorial Crítica se lee mejor en mesa o sillón, con sitio para apoyar el peso y volver atrás a consultar un pasaje. Para llevarlo a diario resulta voluminoso, así que su uso natural es la lectura en casa, el subrayado cuidadoso o el regalo a quien colecciona historia.",
+      "texto": "Los cuatro cielos. Una nueva historia de la civilización maya se presenta en tapa dura, con 568 páginas y edición de Editorial Crítica. El volumen de David Stuart pertenece a Tiempo de Historia y está publicado en castellano.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
+        "formato_edicion",
         "formatos_disponibles",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La civilización en la mirada, de Mary Beard, comparte con Los cuatro cielos el interés por estudiar la civilización desde una perspectiva histórica. David Stuart delimita su investigación a la historia de la civilización maya, mientras que el título de Mary Beard plantea la relación entre civilización y mirada sin circunscribirla a ese mismo ámbito.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491999287"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2105ee5325a6fa89",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

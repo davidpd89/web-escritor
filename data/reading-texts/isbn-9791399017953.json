@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Geopoética de la ciudad: 9 (dasein) pone la ciudad en el centro del título de Enrique Gracia Bondía y se resuelve en 122 páginas de lectura por piezas. Encaja con quien lee versos a saltos y vuelve sobre una imagen urbana; no con quien espera argumento continuo, personajes de novela o una explicación ordenada de un tema.",
+      "texto": "Geopoética de la ciudad: 9 (dasein), de Enrique Gracia Bondía, es poesía centrada en la ciudad y número 9 de dasein. Cinca Monterde Editor lo publica con 122 páginas el 2026-02-11, extensión amplia para un poemario.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "122 páginas en Tapa blanda de Cinca Monterde Editor forman un ejemplar ligero para llevar y abrir por cualquier punto sin perder el conjunto. Ese uso en papel favorece marcar un verso y releerlo días después; quien quiera buscar palabras en pantalla o leer en el móvil no tiene formato digital entre los disponibles.",
+      "texto": "122 páginas en tapa blanda de Cinca Monterde Editor, ISBN 9791399017953, forman Geopoética de la ciudad: 9 (dasein). No consta Kindle ni audiolibro para el número 9 de dasein en castellano.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "isbn13",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la deriva (Eria), de Bartolomé Ferrando, nombra la deriva y pertenece a Eria. Geopoética de la ciudad: 9 (dasein), de Enrique Gracia Bondía, se ancla en cambio en la ciudad, en dasein y en sus 122 páginas de poesía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387753757"
       ]
     }
   ],

@@ -4,31 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica interesados en las relaciones familiares y las tensiones sociales del Egipto colonial. Su estilo clásico y minucioso se distancia de las preferencias de quienes buscan una narración centrada exclusivamente en la acción.",
+      "texto": "El Egipto colonial de finales del siglo XIX sitúa a La lluvia en el Nilo: XI Premio Albert Jovell (Novela) cerca de lectores de dramas familiares con tensión política. La amistad de Nicholas Denver con Johnny y el disparo en la verja sostienen un relato largo, de 528 páginas, firmado por Juan Castilla Brazales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una familia marcada por silencios en El Cairo sirve de base a una novela histórica de estilo clásico y minucioso. El conflicto gira en torno a las fracturas entre personajes británicos y egipcios y a las preguntas que deja sin resolver un disparo en la verja.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Combina la reconstrucción de una sociedad colonial con una intriga de carácter familiar. La violencia que presencia Nicholas Denver sirve de punto de partida para explorar interrogantes personales dentro de un contexto marcado por la convivencia entre británicos y egipcios.",
+      "modulo": "que_formato_elegir",
+      "texto": "Almuzara edita 528 páginas en tapa blanda con fecha 2026-11-03 para quienes quieran el volumen impreso de La lluvia en el Nilo: XI Premio Albert Jovell (Novela). El catálogo también ofrece Kindle si se busca prescindir del ejemplar en papel.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 528 páginas. Ofrece un formato físico de extensión considerable para distribuir la lectura en varias sesiones o conservar la novela en una biblioteca personal.",
+      "modulo": "lecturas_afines",
+      "texto": "Chicas del barrio, las (Novela), de Tania Juste se acerca por su foco en sagas familiares atravesadas por cambios de época, aunque traslada el conflicto a Barcelona y al siglo XX en vez de la trama colonial de La lluvia en el Nilo: XI Premio Albert Jovell (Novela). Bajo las cenizas de Pompeya, de María Reig comparte el peso de los secretos heredados, pero cambia el escenario por otro marco histórico.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467084870",
+        "isbn-9788467084405"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78224672dfbd2c0a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bf67f02e37a6c985",
+  "origen": "gemini-web"
 }

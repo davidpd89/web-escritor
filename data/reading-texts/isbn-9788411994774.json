@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cocodrilos con corbata encaja con lectores adultos interesados en autoayuda y en revisar actitudes del mundo laboral desde el título. No encaja con quien busque una novela sobre cocodrilos ni con quien rechace los libros de desarrollo personal.",
+      "texto": "Cocodrilos con corbata, de Javier Jorge González Martín, pertenece al desarrollo personal. Su título combina la imagen de los cocodrilos con una prenda asociada a la vestimenta formal, dentro de una obra que la editorial sitúa en el ámbito de la autoayuda.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 362 páginas dan margen para leer con calma y volver a los pasajes marcados. Como solo existe ese formato, la decisión se reduce a quedarse con esa edición en papel.",
+      "texto": "Cocodrilos con corbata tiene 362 páginas en la edición de tapa blanda de Grupo Editorial Círculo Rojo. El volumen está publicado en castellano, lleva el ISBN 9788411994774 y tiene fecha editorial del 27 de diciembre de 2023.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amar sin perderte, de Elisheba, comparte con Cocodrilos con corbata su vinculación con el desarrollo personal, aunque el primero anuncia una reflexión sobre el amor y la identidad individual. Yo soy universo, de Francis González, utiliza una imagen relacionada con la identidad personal, mientras que Javier Jorge González Martín recurre a la combinación de cocodrilos y corbatas para identificar su obra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788411595407",
+        "isbn-9791370670993"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "84f607dcccbbd572",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

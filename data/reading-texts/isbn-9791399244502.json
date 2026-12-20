@@ -4,34 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en una juventud queer contada desde dentro, con deseo, amistades y trabajos precarios. No encaja con quien busque una historia juvenil ligera o evite escenas de drogas y sexo.",
+      "texto": "Valencia, de Michelle Tea, cuenta la experiencia de Michelle en la escena queer de San Francisco durante los años noventa. La narración incorpora sexo, drogas, relaciones inestables y precariedad laboral, junto con la búsqueda de una identidad propia. Es una lectura adulta centrada en la juventud, el deseo y la pertenencia a una comunidad.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone narrativa contemporánea ambientada en San Francisco durante los años noventa. Michelle llega desde Tucson tras una relación desastrosa y busca escribir mientras entra en bares, micros abiertos y ligues sucesivos.",
+      "texto": "La vida nocturna de San Francisco organiza buena parte de la experiencia narrada en Valencia: bares, actuaciones con micrófono abierto, amistades y relaciones sentimentales cambiantes. Michelle llega desde Tucson tras una ruptura y busca desarrollar su escritura mientras participa en una comunidad queer. Michelle Tea combina esa trayectoria personal con el retrato de una ciudad y una época.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Valencia, de Michelle Tea, está en tapa blanda y tiene 272 páginas. Esa extensión se lee bien en trayectos o por noches, siguiendo a Michelle entre bares, micros abiertos y ligues en San Francisco. La cubierta flexible ayuda a llevarlo en el bolso y a marcar pasajes sin cargar una edición rígida.",
+      "texto": "Las afueras edita Valencia, de Michelle Tea, en tapa blanda y castellano. El volumen tiene 272 páginas, lleva el ISBN 9791399244502 y su fecha de publicación es el 16 de noviembre de 2026. La edición corresponde a una narración ambientada en el San Francisco de los años noventa.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nena charnega (Novela), de Zuleika Valero, y Valencia, de Michelle Tea, comparten el interés por personajes que intentan comprender su identidad y su entorno. La primera presenta a Rosa María, una niña de diez años con numerosas preguntas; Valencia sigue a Michelle, de veinticinco años, en la comunidad queer de San Francisco durante los noventa, con el deseo y las relaciones adultas como ejes narrativos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410212817"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e3033f365c9fbd2c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

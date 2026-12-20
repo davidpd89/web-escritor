@@ -1,29 +1,40 @@
 {
   "id": "isbn-9798905290183",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja el Derecho y quiere centrarse en el ordenamiento constitucional venezolano a través de los referendos. No encaja con quien busca narrativa o divulgación general, porque Los referendos en el ordenamiento constitucional venezolano es un título técnico de Nélida Peña Colmenares.",
+      "texto": "Nélida Peña Colmenares examina Los referendos en el ordenamiento constitucional venezolano. Los referendos y ese ordenamiento constitucional definen su lector jurídico.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Los referendos en el ordenamiento constitucional venezolano ofrece 224 páginas para subrayar y citar en trabajo académico. En Kindle se lleva entero en el móvil y permite búsquedas rápidas del texto de Nélida Peña Colmenares.",
+      "texto": "224 páginas reúne el estudio de Nélida Peña Colmenares en su versión impresa. Esa versión lleva cubierta blanda; la otra opción consignada es Kindle.",
+      "evidencias": [
+        "numero_paginas",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El control constitucional de las decisiones judiciales, de Rafael Chavero Gazdik, comparte el terreno constitucional. Su objeto son las decisiones judiciales, frente a los referendos que estudia Nélida Peña Colmenares.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "autores"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798905290268"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96e023ef734ec3a4",
+  "fuente_hash": "e06dfcfe8dd0887a",
   "origen": "meta-web"
 }

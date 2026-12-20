@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "4 Pecados capitales encaja con lectores de narrativa contemporánea que buscan una obra de extensión moderada. Sus 238 páginas se ajustan a quienes prefieren lecturas menos extensas frente a novelas de largo recorrido.",
+      "texto": "Manuel Amores Torrijos plantea 4 Pecados capitales desde un título que anuncia cuatro faltas concretas como eje. Editorial Numancia lo clasifica en narrativa contemporánea y lo publica en castellano. La extensión es de 238 páginas, con fecha editorial de 2026-11-19.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 238 páginas resulta manejable para alternar la lectura en casa con los desplazamientos. El soporte físico permite marcar pasajes y retomar la lectura sin depender de dispositivos electrónicos.",
+      "texto": "238 páginas en tapa blanda componen 4 Pecados capitales. Editorial Numancia es la editorial de esta única presentación impresa consignada.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amores de Tedio, de Gustavo Gómez Vélez, pone el acento en el tedio frente a los pecados capitales de Manuel Amores Torrijos. Ambos títulos nombran una materia moral o emocional, pero 4 Pecados capitales la ordena con un número.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780557460700"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a9a531a251a7f738",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

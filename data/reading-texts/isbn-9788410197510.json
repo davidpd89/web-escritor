@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nicholas Sparks escribe romance en 360 páginas para un lector adulto de ficción sentimental. Quien evite el romance o busque misterio encontrará otro género en Pequeños milagros (Best Seller | Ficción).",
+      "texto": "Nicholas Sparks vuelve al romance con Pequeños milagros (Best Seller | Ficción). Quien sigue sus novelas románticas en Roca Bolsillo tiene aquí un título más de esa línea.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "360 páginas en tapa blanda de bolsillo sirven para llevar el libro encima. En Kindle, el mismo título se lee en el móvil o en lector electrónico sin cargar el ejemplar.",
+      "texto": "360 páginas en libro de bolsillo de Roca Bolsillo es la versión impresa de Pequeños milagros (Best Seller | Ficción). Kindle es la alternativa digital registrada para Nicholas Sparks en esta ficha.",
       "evidencias": [
         "numero_paginas",
+        "edicion",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "edicion"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A dos metros de ti (Best Seller | Ficción), de Rachael Lippincott, comparte la etiqueta Best Seller | Ficción y el romance con Pequeños milagros (Best Seller | Ficción). Rachael Lippincott marca una distancia de dos metros en el título; Nicholas Sparks marca unos milagros pequeños.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387871673"
       ]
     }
   ],

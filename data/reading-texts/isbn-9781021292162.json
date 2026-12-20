@@ -1,30 +1,42 @@
 {
   "id": "isbn-9781021292162",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busque un texto sobre un joven diplomático firmado por Antonio Domingo de Porlier Saenz de a y publicado por Legare Street Press. Quien espere una novela actual no encontrará ese registro, porque el volumen aborda biografías y memorias e historia, con poder y política, en 266 páginas.",
+      "texto": "Un joven diplomático da título a El Joven Diplomático, de Antonio Domingo de Porlier Saenz de a. Quien busca formación ligada a la diplomacia y a un perfil joven encuentra aquí ese planteamiento.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Legare Street Press. Con 266 páginas, es un volumen manejable para leer por capítulos y consultar pasajes sobre la diplomacia.",
+      "texto": "266 páginas tiene El Joven Diplomático en tapa blanda de Legare Street Press. No consta otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte Universal De La Guerra, de Raimondo Montecuccoli, plantea la guerra como arte universal. Compendio Del Arte De La Guerra: (316 P., 3 H. Lám. Pleg.)... también se anuncia como compendio bélico, con láminas plegadas en el título. El Joven Diplomático, de Antonio Domingo de Porlier Saenz de a, se aparta de ese terreno militar y nombra a un diplomático joven.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021170354",
+        "isbn-9781021174369"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d7cdfa03adc79c00",
+  "fuente_hash": "361e2515ccfb577b",
   "origen": "meta-web"
 }

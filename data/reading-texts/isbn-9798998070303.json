@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con familias que quieren una lectura breve y compartida sobre el vínculo madre e hijo, con ¡Mamá SIEMPRE está ahí! (Mommy and Me Always Together) de LaChey Maynard y 25 páginas en castellano. No encaja con quien busca una historia larga o sin temática infantil, por su extensión y su inclusión en infantil.",
+      "texto": "El vínculo entre una madre y su hijo es el asunto de ¡Mamá SIEMPRE está ahí! (Mommy and Me Always Together), de LaChey Maynard. La obra pertenece a la literatura infantil y presenta la compañía materna como idea central, reforzada por el subtítulo en inglés Mommy and Me Always Together.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 25 páginas de ¡Mamá SIEMPRE está ahí! (Mommy and Me Always Together) funcionan para leer en voz alta y mostrar las ilustraciones. En Kindle, esa misma edición corta se lleva entera en el móvil y permite ampliar letra para la lectura nocturna.",
+      "texto": "¡Mamá SIEMPRE está ahí! (Mommy and Me Always Together) cuenta con tapa blanda y Kindle. La edición impresa de Ariel Writes Books tiene 25 páginas en castellano y está identificada con el ISBN 9798998070303; Kindle ofrece la alternativa de lectura digital.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Haciendo Amigos, de Tracy M Dayment, comparte con ¡Mamá SIEMPRE está ahí! (Mommy and Me Always Together) el interés por las relaciones personales dentro de la lectura infantil. Tracy M Dayment centra su título en la creación de amistades, mientras que LaChey Maynard sitúa el vínculo entre madre e hijo en el centro de su obra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9798990076860"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "515f36d924e69b59",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

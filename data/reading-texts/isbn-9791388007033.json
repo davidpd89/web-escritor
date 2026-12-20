@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vaina Barniz: 543, de David Caulfield White, pertenece al ámbito de la poesía y se presenta en un volumen de 94 páginas. Su clasificación editorial también lo vincula con los relatos, por lo que se orienta a lectores adultos interesados en formas literarias breves, más que a quienes buscan una novela extensa.",
+      "texto": "David Caulfield White firma Vaina Barniz: 543, con ese 543 incorporado al título como marca distintiva. Relatos y poesía aparecen juntos en la clasificación editorial, un cruce que conviene saber antes de buscar solo poemas o solo cuentos. Sus 94 páginas en castellano mantienen la lectura en formato breve.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 94 páginas de Vaina Barniz: 543 se publican en tapa blanda bajo el sello de Valparaíso Ediciones. El volumen permite leer y releer textos breves en papel, transportarlo con facilidad y conservarlo junto a otros libros de poesía, sin depender de una aplicación de lectura.",
+      "texto": "Valparaíso Ediciones publica Vaina Barniz: 543 en tapa blanda, fechado el 2026-01-30. Tiene 94 páginas en castellano y es el único formato disponible, sin Kindle ni tapa dura. El 543 del título y esa encuadernación blanda identifican la edición de David Caulfield White.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "titulo",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Madrid, línea 6: 549, de Pilar Bravo de Lallana, comparte numeración alta en el título con Vaina Barniz: 543. Cuando dejó de llover, de Yago Gómez Duro, se aparta porque su título forma una frase sin número.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388007248",
+        "isbn-9791388007293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4732e24614a4502c",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

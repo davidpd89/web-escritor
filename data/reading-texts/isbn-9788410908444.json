@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con pequeños lectores que sienten curiosidad por los diferentes roles y con familias que buscan una lectura compartida sobre ese tema. Sus 48 páginas se ajustan mejor a sesiones de lectura breves que a las preferencias de quienes ya buscan novelas infantiles extensas.",
+      "texto": "Koa conoce los diferentes roles: Los viajes de Koa sigue a Koa en torno a los diferentes roles, dentro de infantil y juvenil. Empar Rovira y Alba Serra lo resuelven en 48 páginas, extensión propia de una lectura infantil breve.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 48 páginas forman un volumen manejable para compartir la lectura entre adultos y niños y favorecer el contacto con el libro físico. La edición Kindle permite llevarlo en un dispositivo electrónico junto a otras lecturas infantiles, especialmente durante las vacaciones o los desplazamientos.",
+      "texto": "Editorial Letra Minúscula publica Koa conoce los diferentes roles: Los viajes de Koa en tapa blanda con 48 páginas. También figura en Kindle, frente a ese impreso de Empar Rovira y Alba Serra.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La casa de acogida de Choco comparte vecindad infantil con Koa conoce los diferentes roles: Los viajes de Koa, pero su título sitúa a Choco en una casa de acogida. El libro de Koa se diferencia por organizarse en torno a los diferentes roles y a Los viajes de Koa.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410908451"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a4e6b4abff7ce108",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

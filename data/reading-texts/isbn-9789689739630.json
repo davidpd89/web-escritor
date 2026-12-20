@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enigma de amor encaja con lectores interesados en la expresión poética de los sentimientos amorosos. Sus 138 páginas permiten una lectura intermitente, distinta de la experiencia que busca quien prefiere seguir una trama romántica desarrollada mediante una narración continua.",
+      "texto": "María Carmín titula Enigma de amor a su libro de poesía. El amor aparece formulado como enigma, no como historia narrada. Quien busca poemas sobre ese tema, firmados por una sola autora, tiene aquí esa propuesta.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 138 páginas en castellano y permite conservar el volumen, marcar composiciones y volver a ellas en diferentes momentos. El formato Kindle facilita llevar la obra en dispositivos compatibles y ajustar la presentación del texto a las preferencias de lectura.",
+      "texto": "WAS Editorial edita Enigma de amor en tapa blanda de 138 páginas. Kindle figura también para este poemario de María Carmín.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A solas, de María Jesús Martínez Ramos, pone la soledad en el título con dos palabras. Enigma de amor, de María Carmín, pone el amor como enigma. Ambos se presentan desde un estado íntimo, pero uno mira hacia estar a solas y el otro hacia el amor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410907539"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2eccfdb2d9dc12d6",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

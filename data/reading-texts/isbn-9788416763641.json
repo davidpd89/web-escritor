@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías dibujadas interesados en las hermanas que anuncia el título, con Manuela Santoni como autora. Quien busque una novela de ficción o un ensayo sin viñetas encontrará aquí otro formato.",
+      "texto": "Manuela Santoni cuenta a Las hermanas bronté en una novela gráfica biográfica publicada por La Otra H el 2021-11-02. El libro se clasifica como biografías y memorias y como cómic y novela gráfica. Sus 200 páginas dibujadas tratan de las hermanas, no reproducen una novela escrita por ellas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las hermanas bronté: 0, de Manuela Santoni, viene solo en tapa blanda, con 200 páginas en formato gráfico. Es ligero para leer fuera de casa y para prestarlo, aunque la cubierta flexible protege menos que una rígida en la estantería. No hay tapa dura ni versión para pantalla entre los formatos disponibles.",
+      "texto": "La Otra H edita Las hermanas bronté: 0 en tapa blanda y en castellano, con fecha 2021-11-02. El álbum biográfico de Manuela Santoni alcanza 200 páginas. No consta edición en Kindle para esta novela gráfica.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "autores",
         "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
+        "autores",
         "numero_paginas",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jane Austen: 0, de Manuela Santoni, repite autora y planteamiento biográfico con otra escritora. Cuatro poetas en guerra (novela gráfica), de Ian Gibson y Quique Palomo, pasa de las hermanas a poetas en guerra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788416763726",
+        "isbn-9788411615310"
       ]
     }
   ],

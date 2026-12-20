@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con primeros lectores que disfrutan de misterios con un detective y pistas de lista perdida, con 80 páginas en tapa dura. No encaja con quien busca casos complejos para jóvenes lectores o thrillers para adultos.",
+      "texto": "Iván, presentado como detective de primera, protagoniza El gran Iván y la lista perdida dentro de Huesitos. Marjorie Weinman Sharmat plantea un caso infantil de aventuras en torno a esa lista perdida. Sus 80 páginas lo sitúan como lectura breve para público infantil que empieza con misterios.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa dura, con 80 páginas que resisten el uso diario y el transporte en mochila. Ese acabado de Blackie Books facilita la lectura autónoma y el préstamo entre hermanos.",
+      "texto": "Blackie Books lo publica en tapa dura con 80 páginas. No constan Kindle ni audiolibro entre los formatos de esta edición.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El detective Sopapo y tú 1. El caso del cuadro misterioso comparte el detective infantil y el caso por resolver. El gran Iván y la lista perdida centra su enigma en una lista, no en un cuadro misterioso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408298359"
       ]
     }
   ],

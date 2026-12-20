@@ -1,34 +1,40 @@
 {
   "id": "isbn-9788415448884",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados al baloncesto que siguen a los Boston Celtics de Larry Bird y quieren repasar esa etapa. No encaja con quien no busca ocio deportivo ni historias centradas en un equipo concreto.",
+      "texto": "Larry Bird y los Boston Celtics centran el interés de Carlos Horcajada García en Los Boston Celtics de Larry Bird (Baloncesto para eer). Quien sigue el baloncesto y busca un libro dedicado a ese equipo y a ese jugador encuentra aquí ese foco concreto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los Boston Celtics de Larry Bird (Baloncesto para eer) de Carlos Horcajada García circula en tapa blanda, el formato de Ediciones JC en castellano. Con 266 páginas, da para consulta de temporadas y lectura seguida sin irse a un tomo de referencia pesado. Publicación editorial de 2026-09-01.",
+      "texto": "266 páginas componen el volumen de Ediciones JC en castellano. El formato consignado es tapa blanda, sin otra alternativa entre los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Bad Boys de la NBA (Baloncesto para leer), de José Manuel Puertas García, comparte el baloncesto como eje, pero su título apunta a los Bad Boys frente al foco en Larry Bird. El baloncesto y la vida: Recuerdos para el futuro (Baloncesto para leer), de Juan Antonio Corbalán Alfocea, añade el marco de recuerdos que no anuncia el título de Carlos Horcajada García.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
-        "edicion",
-        "idioma",
-        "numero_paginas",
-        "fecha_publicacion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788415448716",
+        "isbn-9788415448792"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f6b2812688e7c40",
+  "fuente_hash": "d157599a74d95c29",
   "origen": "meta-web"
 }

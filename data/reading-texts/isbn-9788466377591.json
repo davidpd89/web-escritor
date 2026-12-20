@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica y narrativa contemporánea que buscan también un componente de misterio. Quien prefiera una lectura breve debe tener en cuenta sus 432 páginas.",
+      "texto": "Janet Skeslien Charles ambienta La biblioteca de París (Best Seller | Ficción) en una biblioteca de París, dentro de la novela histórica. Quien busca ficción histórica ligada a París y a una biblioteca encuentra aquí ese marco.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Penguin Bolsillo es en tapa blanda, como libro de bolsillo, y reúne 432 páginas de Janet Skeslien Charles. Ese formato reduce el volumen frente a una edición grande y facilita llevarlo en un bolso o leerlo en transporte. A cambio, la cubierta flexible protege menos que una tapa dura si se va a prestar o guardar mucho tiempo.",
+      "texto": "Janet Skeslien Charles aparece en libro de bolsillo con La biblioteca de París (Best Seller | Ficción), de Penguin Bolsillo, en castellano y con 432 páginas de novela histórica. La edición se identifica como Libro de bolsillo · Penguin Bolsillo, de 2024-06-27, en tapa blanda. Kindle y audiolibro quedan fuera de los formatos disponibles.",
       "evidencias": [
+        "autores",
+        "titulo",
         "editorial",
-        "formatos_disponibles",
-        "edicion",
+        "idioma",
         "numero_paginas",
-        "autores"
+        "categorias",
+        "edicion",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Charlotte (Best Seller | Ficción), de David Foenkinos, comparte colección Best Seller | Ficción con La biblioteca de París (Best Seller | Ficción). Se diferencian en el título: un nombre propio, Charlotte, frente a un lugar, la biblioteca de París de Janet Skeslien Charles.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466391603"
       ]
     }
   ],

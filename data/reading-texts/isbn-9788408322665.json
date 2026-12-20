@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de narrativa contemporánea dispuestos a abordar una novela de 432 páginas de Pablo Álvarez. No encaja con quien busque una lectura breve o un libro infantil, por extensión y planteamiento editorial.",
+      "texto": "Pablo Álvarez obtiene el Premio Azorín de Novela 2026 con La necesidad de amar: Premio Azorín de Novela 2026 (Autores Españoles e Iberoamericanos). Es narrativa contemporánea de 432 páginas.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "numero_paginas"
@@ -13,11 +14,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor un volumen de 432 páginas pensado para conservar o regalar. Kindle facilita llevarlo y leer en pantalla, mientras que el audiolibro permite seguir La necesidad de amar: Premio Azorín de Novela 2026 (Autores Españoles e Iberoamericanos) sin leer en papel.",
+      "texto": "432 páginas en tapa dura componen La necesidad de amar: Premio Azorín de Novela 2026 (Autores Españoles e Iberoamericanos), de Pablo Álvarez, en Editorial Planeta. Kindle y audiolibro constan también en castellano, con fecha editorial del 8 de abril de 2026 y clasificación en narrativa contemporánea. No figura tapa blanda entre los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo que dejan las madres (Autores Españoles e Iberoamericanos), de Sara Desirée Ruiz, comparte la colección Autores Españoles e Iberoamericanos. La necesidad de amar: Premio Azorín de Novela 2026 (Autores Españoles e Iberoamericanos) se distingue por el Premio Azorín de Novela 2026 en el título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408289043"
       ]
     }
   ],

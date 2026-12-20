@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan biografías de figuras icónicas combinadas con arte y diseño encuentran en Inmortal Marilyn 1926-2026, de Miguel Fernández-Pacheco, una obra de 424 páginas. Conviene menos a quien prefiera relatos breves o ficción alejada de la vida real y la estética visual.",
+      "texto": "El centenario 1926-2026 vertebra Inmortal Marilyn 1926-2026, firmado por Miguel Fernández-Pacheco. Combina biografía y arte en una entrega fechada el 10 de octubre de 2026 en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 424 páginas de Inmortal Marilyn 1926-2026 se publican en tapa blanda por Eride Ediciones en castellano. Ese formato aligera el peso frente a un tomo rígido y facilita la lectura sostenida, aunque ofrece menos resistencia si se busca una pieza para regalar o relecturas frecuentes.",
+      "texto": "Cuatrocientas veinticuatro páginas en rústica componen la tirada de Eride Ediciones para Inmortal Marilyn 1926-2026. Solo figura en tapa blanda, identificada con el ISBN 9791388302268.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cine es mejor que la vida: Seguido de 70 años de ser yo, de Emilio García Riera se acerca a Inmortal Marilyn 1926-2026 por el vínculo con la pantalla, pero gira en torno a una trayectoria propia de 70 años. Conversando con el zorro: Guy Williams: El legado del héroe, de Héctor Daniel Salgado centra su foco en un intérprete televisivo concreto en lugar del centenario de 1926-2026.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410905887",
+        "isbn-9791388127113"
       ]
     }
   ],

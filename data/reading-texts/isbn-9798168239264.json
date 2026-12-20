@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con familias que buscan una lectura infantil breve para compartir con los pequeños. Sus 26 páginas responden a un tipo de lectura distinto del que buscan los niños interesados en historias largas y desarrolladas durante numerosas sesiones.",
+      "texto": "El picnic de Birdie es una lectura infantil breve centrada, por su título, en un picnic relacionado con Birdie. Jessica Nicole McAnelly firma esta obra de 26 páginas, publicada en castellano por Editorial Salto Al Reverso dentro del ámbito infantil.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 26 páginas en castellano. La cubierta rígida ofrece protección durante la manipulación frecuente del ejemplar por parte de los pequeños y durante las lecturas compartidas en familia.",
+      "texto": "El picnic de Birdie cuenta con una edición de 26 páginas en tapa dura. Editorial Salto Al Reverso publica este volumen de Jessica Nicole McAnelly en castellano, con fecha del 2026-11-24 e ISBN 9798168239264.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
         "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abecedarios: Mexican Folk Art ABCs in English and Spanish (First Concepts in Mexican Folk Art) comparte con El picnic de Birdie su orientación hacia lectores infantiles. Cynthia Weill y K. B. Basseches presentan una propuesta centrada en el abecedario y el arte popular mexicano, mientras Jessica Nicole McAnelly utiliza un picnic asociado a Birdie como referencia de su libro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781643796345"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "99f9c305fde0db66",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

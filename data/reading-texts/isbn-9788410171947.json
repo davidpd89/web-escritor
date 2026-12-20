@@ -4,25 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una lectura breve sobre el siglo XX desde el ensayo y la historia, en 232 páginas de Patrik Ouredník. No encaja con quien busca una historia académica extensa o una novela del siglo XX.",
+      "texto": "Patrik Ouredník condensa el siglo XX en una breve historia titulada Europeana. Quien busque un recorrido histórico acotado a ese siglo encuentra aquí el marco temporal ya declarado en el subtítulo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Europeana: Una breve historia del siglo XX: 24 (Serie menor) de Patrik Ouredník está en Tapa blanda y Kindle. La tapa blanda de Editorial Periférica con 232 páginas funciona para tener el texto en papel; el Kindle lleva las 232 páginas en el móvil y permite búsquedas rápidas.",
+      "texto": "232 páginas componen la edición de Editorial Periférica en tapa blanda. También consta Kindle, de modo que la elección queda entre ese volumen impreso de Serie menor y la lectura digital.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cultura herida, de Cristina Moreiras Menor, comparte el terreno ensayístico con Europeana: Una breve historia del siglo XX: 24 (Serie menor). La diferencia está en el objeto: Patrik Ouredník delimita su libro al siglo XX, mientras el título afín pone el acento en la cultura.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370331726"
       ]
     }
   ],

@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a lectores interesados en Historia con un volumen de 372 páginas de Jesús Barranco Reyes; no resulta adecuado para quien busque ficción, poesía o un folleto breve. Su pertenencia a la colección Grandes de la Historia orienta el interés hacia episodios y figuras del pasado.",
+      "texto": "Jesús Barranco Reyes reúne gestas y singularidades en Gestas y singularidades de la historia (Colección Grandes de la Historia). Es historia en 372 páginas para quien busca episodios y singularidades del pasado.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo Tapa blanda figura entre los formatos disponibles de Gestas y singularidades de la historia (Colección Grandes de la Historia), una encuadernación manejable para consultar sus 372 páginas. Quedan fuera de esta oferta las opciones Kindle y audiolibro, así que no admite subrayado digital nativo ni reproducción en audio.",
+      "texto": "Jesús Barranco Reyes ocupa 372 páginas en tapa blanda y en castellano con Gestas y singularidades de la historia (Colección Grandes de la Historia). Consta solo en tapa blanda, sin Kindle ni audiolibro entre los formatos disponibles. Su extensión y la Colección Grandes de la Historia lo definen como volumen histórico amplio.",
       "evidencias": [
-        "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Grandes batallas de los tercios; De Pavía a Valenciennes, las gestas de un imperio (Divulgación histórica) comparte el interés por las gestas históricas. Manu P. Villatoro y Norberto Ruiz Lima se centran en los tercios, mientras Jesús Barranco Reyes abarca gestas y singularidades de la historia.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388075063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9a397ddc23e13848",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,19 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía y romance que aceptan una novela de 400 páginas de Britney S. Lewis. No encaja con quien busca una historia realista sin elementos fantásticos o una lectura muy breve.",
+      "texto": "Britney S. Lewis publica Luna de sangre (Lo más visto) en Montena, dentro de fantasía, romance y novela juvenil según la ficha editorial. Quien busca esa combinación juvenil tiene 400 páginas en castellano.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda facilita llevar una novela de 400 páginas y leerla en varias sesiones. Es la opción disponible para quien quiere el ejemplar físico sin el peso de una edición rígida.",
+      "texto": "Montena reúne Luna de sangre (Lo más visto), de Britney S. Lewis, en 400 páginas en tapa blanda. La edición en castellano lleva fecha 2026-10-01 y no incluye Kindle ni audiolibro entre los formatos disponibles. El ISBN 9791387809270 corresponde a ese volumen impreso.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rey de guerra y sangre (Lo más visto), de Scarlett St. Clair, comparte la referencia Lo más visto y nombra guerra y sangre. Luna de sangre (Lo más visto), de Britney S. Lewis, pone la luna junto a la sangre en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419650689"
       ]
     }
   ],

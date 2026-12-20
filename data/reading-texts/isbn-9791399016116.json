@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cuentos breves de Rafael Barrett en una edición de 96 páginas. No encaja con quien prefiere una novela larga y continua, porque Del natural y otros cuentos: 9 (Bolsilibros Clásicos) se presenta como una colección de piezas separadas.",
+      "texto": "Del natural y otros cuentos: 9 (Bolsilibros Clásicos), de Rafael Barrett, reúne cuentos en 96 páginas. Binomio Editorial lo publica dentro de Bolsilibros Clásicos, con el número 9 en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Binomio Editorial, dentro de Bolsilibros Clásicos, así que la decisión no es entre formatos sino si ese bolsilibro encaja con el uso previsto. Con 96 páginas en castellano, Del natural y otros cuentos: 9 (Bolsilibros Clásicos) se lleva en un bolsillo amplio o en una mochila sin añadir apenas peso. Para regalar o conservar en estantería, en cambio, la tapa blanda ofrece menos protección que una encuadernación rígida.",
+      "texto": "Binomio Editorial presenta las 96 páginas de Del natural y otros cuentos: 9 (Bolsilibros Clásicos) en tapa blanda. Rafael Barrett firma esta única presentación recogida entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de Ana María Matute comparte la forma de recopilación de cuentos con Del natural y otros cuentos: 9 (Bolsilibros Clásicos). La diferencia está en la autoría y en la colección: Rafael Barrett en Bolsilibros Clásicos frente a Ana María Matute como nombre del volumen afín.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788423370047"
       ]
     }
   ],

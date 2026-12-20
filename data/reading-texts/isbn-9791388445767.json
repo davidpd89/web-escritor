@@ -4,36 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en biografías y memorias vinculadas a Antequera, como anuncia el título Deambulando por Antequera. Quien busque ficción o una guía general sin ese anclaje local y memorialístico mirará hacia otro libro.",
+      "texto": "José Luis Sánchez-Garrido y Reyes deambula por Antequera y también por su biblioteca, escribiendo recuerdos y observaciones sin plan prefijado. Quien busca una guía ordenada de la ciudad encuentra una mirada personal sobre calles y vida propia.",
       "evidencias": [
-        "categorias",
-        "titulo"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Antequera se recorre entre paseos, sueño y reflexiones en la biblioteca del autor. La parte final se detiene en el Plata Bar, establecimiento histórico antequerano que cerró sus puertas en 1987.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, un formato cómodo para un volumen de 226 páginas que se puede llevar y consultar fuera de casa. Para regalarlo a alguien interesado en Antequera, el ejemplar físico mantiene presente el lugar del título.",
+      "texto": "Antequera y el Plata Bar, cerrado en 1987, ocupan 226 páginas en tapa blanda. Exlibric publica Deambulando por Antequera, de José Luis Sánchez-Garrido y Reyes, en castellano y sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es Fermín Requena y el complot del silencio, porque comparte autor, José Luis Sánchez-Garrido y Reyes, aunque aquel título apunta a una persona concreta. Deambulando por Antequera, en cambio, pone el acento en el recorrido por Antequera que anuncia su título.",
+      "texto": "Recuerdos de una librería: Y otros textos sobre escritura y libros por el autor de '1984' (Malentendido) también mezcla memoria y escritura. Aquí el ancla es Antequera y el Plata Bar cerrado en 1987, no una librería.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388445422"
+        "isbn-9791387799984"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc87c2d4c572aa17",
+  "fuente_hash": "d5f22523ff7b9899",
   "origen": "meta-web"
 }

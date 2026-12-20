@@ -1,44 +1,50 @@
 {
   "id": "isbn-9791388200533",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para quien colecciona Obra musical eme moragues: Vol. IX + Johann Strauss de Eme Moragues y busca el volumen sobre Johann Strauss. No encaja con quien quiere ficción o divulgación amplia, porque es una entrega específica de arte y diseño musical.",
+      "texto": "Johann Strauss protagoniza el nombre de Obra musical eme moragues: Vol. IX + Johann Strauss, de Eme Moragues. El Séptimo Cielo lo clasifica en Arte y diseño, con 61 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está únicamente en tapa blanda entre los formatos disponibles. Con 61 páginas es un cuaderno corto, cómodo para lectura rápida y para completar la serie de El Séptimo Cielo.",
+      "texto": "61 páginas en tapa blanda componen Obra musical eme moragues: Vol. IX + Johann Strauss en El Séptimo Cielo. Eme Moragues aparece solo en ese impreso en castellano, fechado el 2026-10-01.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en autor y colección con Obra musical eme moragues: Vol VIII + Franz Schubert y Obra musical eme moragues: Vol. III + Johann Sebastian Bach. Este trata a Johann Strauss, mientras aquellos abordan a Schubert y a Bach, por lo que cambia el compositor de referencia dentro del mismo planteamiento.",
+      "texto": "Obra musical eme moragues: Vol. III + Johann Sebastian Bach comparte estructura de volumen con compositor, pero con Johann Sebastian Bach. Aquí el nombre asociado es Johann Strauss en el Vol. IX.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791388200472",
         "isbn-9791388200526",
         "isbn-9791388200458",
         "isbn-9791388200465",
-        "isbn-9791388200472",
         "isbn-9791388200489"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c447882af9cd8032",
+  "fuente_hash": "1a2833043f679992",
   "origen": "meta-web"
 }

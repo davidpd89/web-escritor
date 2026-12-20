@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuando florece el deseo vol. 2 de Kou Toriya encaja con quien sigue romances en formato cómic y novela gráfica. No encaja con quien busca ensayo o narrativa sin dibujo, porque pertenece a romance y a cómic y novela gráfica.",
+      "texto": "Cuando florece el deseo vol. 2, de Kou Toriya, pertenece al romance en formato de cómic. El título lo identifica como el n.º 2, por lo que su posición resulta relevante para quienes siguen Cuando florece el deseo. La obra se centra temáticamente en el deseo y forma parte de una serie con entregas numeradas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 130 páginas de Sekai Editorial se leen de una sentada y se guardan fácil junto al resto de la colección. En Kindle ocupa poco y se lleva entero en el móvil para continuar donde se dejó.",
+      "texto": "Cuando florece el deseo vol. 2 se ofrece en tapa blanda y Kindle. La edición impresa de Sekai Editorial tiene 130 páginas en castellano y está identificada con el ISBN 9791399226911. Ambos formatos corresponden a la entrega de Kou Toriya que el título señala como vol. 2.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando florece el deseo 1, de Kou Toriya, comparte con Cuando florece el deseo vol. 2 la serie, la autoría y el interés por el deseo dentro del romance gráfico. El primero lleva el número 1 y el segundo se identifica como vol. 2. Esta diferencia permite distinguir las entregas de Cuando florece el deseo por la numeración de sus títulos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399140583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d49cd9364aea6e04",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con lectores interesados en salud intestinal y rendimiento deportivo que prefieran ejemplos aplicados; no encaja con quien busque un tratado clínico exhaustivo ni ficción pura. Borja Martínez-Téllez articula la explicación en torno a María, una profesora de matemáticas que prepara una media maratón.",
+      "texto": "Borja Martínez-Téllez explica el eje intestino-músculo siguiendo a María, profesora de matemáticas que prepara una media maratón. La fuerza de tu microbiota conecta bacterias intestinales, alimentación y rendimiento.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial Espasa es la única disponible para este título y facilita llevar sus 240 páginas en mochila o bolso de entrenamiento. Su encuadernación flexible resulta práctica para consultar pautas sobre alimentación y microbiota en el día a día.",
+      "texto": "Editorial Espasa lo edita en tapa blanda con 240 páginas en castellano. La fuerza de tu microbiota: Cómo los microorganismos del intestino mejoran tu rendimiento y tu salud no consta en Kindle.",
       "evidencias": [
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un intestino feliz: Cómo la microbiota mejora tu salud mental y te ayuda a manejar las emociones, de Doctora de la Puerta, vincula microbiota y salud mental. La fuerza de tu microbiota se centra en fuerza muscular y rendimiento con María y su media maratón.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419809216"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0d3bc1754fdc21a0",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

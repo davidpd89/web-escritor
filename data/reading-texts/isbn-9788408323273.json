@@ -1,41 +1,48 @@
 {
   "id": "isbn-9788408323273",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien organiza viaje con Bélgica y Luxemburgo 6: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) de Mélissa Monaco, Mark Elliott, Helena Smith. Con 320 páginas, pide consulta de mapas y rutas y no encaja con quien busca mi primer cómic.",
+      "texto": "Bélgica y Luxemburgo centran esta guía de Mélissa Monaco, Mark Elliott y Helena Smith. Quien prepara rutas por ambos países con mapas y consejos de expertos encuentra la entrega 6 de Guías de País Lonely Planet.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Guías de País Lonely Planet encuadra el volumen como guía de país, no como relato de viaje. Mélissa Monaco, Mark Elliott y Helena Smith firman una cobertura conjunta de Bélgica y Luxemburgo en su entrega 6.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo en Tapa blanda, con 320 páginas según la edición de Geoplaneta. Esa tapa blanda con mapas y rutas resulta manejable para consulta en ruta.",
+      "texto": "Geoplaneta publica 320 páginas en tapa blanda. Es el único formato recogido para Bélgica y Luxemburgo 6.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Asia central 2: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet), de Mark Elliott, Anna Kaminski, Stephen Lioy, Bradley Mayhew, comparte autor Mark Elliott y colección País, con destinos distintos. Respecto a Países Bajos 2: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet), de Barbara Woolsey, Abigail Blasi, Mark Elliott, Catherine Le Nevez, Sara van Geloven, repite estructura de rutas y consejos y cambia ámbito geográfico.",
+      "texto": "Países Bajos 2: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet), de Barbara Woolsey, Abigail Blasi, Mark Elliott, Catherine Le Nevez, Sara van Geloven, comparte estructura y a Mark Elliott. Cambia el destino: Países Bajos frente a Bélgica y Luxemburgo.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408311829",
         "isbn-9788408289630"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1f82c5cf7ab8732",
+  "fuente_hash": "3756ee9527cd2a14",
   "origen": "meta-web"
 }

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788418655616",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La anatomía funcional y la biomecánica son el centro de Anatomía funcional basada en la biomecánica para amantes del movimiento. El libro de Blanca Romero Moraleda encaja con adultos interesados en comprender el cuerpo desde su funcionamiento mecánico. No responde a la búsqueda de una novela ni de una guía general de actividades recreativas.",
+      "texto": "Anatomía funcional basada en la biomecánica para amantes del movimiento, de Blanca Romero Moraleda, nombra a los amantes del movimiento como destinatarios. La anatomía funcional y la biomecánica son los dos pilares que anuncia el título.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 272 páginas se presentan en tapa blanda, un formato físico que permite consultar el contenido y volver a apartados concretos durante el estudio. Anatomía funcional basada en la biomecánica para amantes del movimiento está publicado por Ediciones Tutor en castellano. Es una opción para quien prefiere trabajar con un manual impreso.",
+      "texto": "Ediciones Tutor publica este manual en tapa blanda, con 272 páginas. No hay Kindle ni audiolibro entre los formatos disponibles de Anatomía funcional basada en la biomecánica para amantes del movimiento.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diseño de menús infantiles-SANP0006, de María Rojo Ortega, comparte el carácter de manual con código en el título, pero trata de menús infantiles. Operaciones generales de jardinería-AGAJ004PO, de Ana Galán Sánchez, también lleva código y se orienta a la jardinería, no a la biomecánica de Blanca Romero Moraleda.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388586538",
+        "isbn-9791388586040"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ebd80de2fa5a31e",
-  "origen": "copilot-web"
+  "fuente_hash": "cb5fa87e1d1b2cb9",
+  "origen": "meta-web"
 }

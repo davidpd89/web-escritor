@@ -4,18 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en religión y espiritualidad y en el libro del Génesis. No encaja con quien busque ficción contemporánea o lectura infantil.",
+      "texto": "Javier Alonso presenta El libro del Génesis: liberado dentro de Clásicos Liberados. El Génesis es el texto nombrado, y el apellido liberado marca la propuesta de la colección.",
       "evidencias": [
-        "categorias",
-        "titulo"
+        "titulo",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, en papel, con 336 páginas. Ese formato aguanta mejor la consulta repetida, el guardado en estantería y el uso como ejemplar de referencia en casa. No consta opción para llevarlo en el móvil.",
+      "texto": "Clásicos Liberados edita El libro del Génesis: liberado en tapa dura, con 336 páginas. No hay otro formato recogido para esta edición.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Evangelio liberado, de Mateo, comparte el término liberado en el título. El libro del Génesis: liberado se distingue por nombrar el Génesis y por llevar la firma de Javier Alonso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410323735"
       ]
     }
   ],

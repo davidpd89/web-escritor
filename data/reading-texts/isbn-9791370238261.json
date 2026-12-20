@@ -1,30 +1,40 @@
 {
   "id": "isbn-9791370238261",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para quien busca empleo y quiere acceder a ofertas no publicadas, como anuncia el subtítulo. No encaja con quien ya tiene trabajo y busca lectura de ocio sin aplicación práctica.",
+      "texto": "Ofertas de empleo no publicadas y mercado laboral oculto son el problema que aborda Marta Fernández González. Quien busca empleo fuera de las ofertas publicadas encuentra aquí ese acceso como tema central.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aprende a buscar empleo en el mercado laboral oculto. Cómo acceder a las ofertas de empleo no publicadas, de Marta Fernández González, viene en tapa blanda de Grupo Editorial Círculo Rojo. Sus 162 páginas se consultan bien junto a un cuaderno, con subrayados y notas mientras se prepara una búsqueda de empleo. El formato ligero permite llevarlo a una sesión de orientación o repasarlo en casa por apartados, sin tratarlo como libro de estantería.",
+      "texto": "Grupo Editorial Círculo Rojo publica el manual en tapa blanda, con 162 páginas. Aprende a buscar empleo en el mercado laboral oculto. Cómo acceder a las ofertas de empleo no publicadas solo figura en ese formato.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sostenibilidad social y territorial: oportunidades de empleo desde la economía social (monografico) también habla de oportunidades de empleo, pero desde la economía social. La sonrisa del conocimiento se aparta de ese terreno laboral concreto que marca el mercado oculto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370116293",
+        "isbn-9791399061932"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e822f55d82cdcd5b",
+  "fuente_hash": "609a0ae06db54f2d",
   "origen": "meta-web"
 }

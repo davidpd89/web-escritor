@@ -1,27 +1,42 @@
 {
   "id": "isbn-9791387943943",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a adultos que preparan el acceso al grupo profesional M1 del Ministerio de Defensa como personal laboral. Su combinación de temario común y test responde a una necesidad de preparación selectiva, frente a quienes buscan una introducción general al derecho.",
+      "texto": "Aspirantes al Grupo Profesional M1 del Ministerio de Defensa tienen aquí temario común y test para 2026/27. EDICIONES Rodio lo plantea como material de preparación laboral, no como lectura jurídica general.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 550 páginas de material de preparación. El soporte impreso permite subrayar el temario, marcar las preguntas que requieren repaso y consultar distintos apartados durante las sesiones de estudio.",
+      "texto": "550 páginas en tapa blanda contienen el TEMARIO COMÚN Y TEST 2026/27 para GRUPO PROFESIONAL M1, Personal Laboral del Ministerio de Defensa. Ediciones Rodio lo publica en castellano el 2026-08-03 como manual de formación vinculado a derecho. No hay Kindle, así que temario y test se trabajan sobre ese único volumen impreso de 550 páginas.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La implantación de la Mediación en España, de Aldona Ziaja, aborda un procedimiento jurídico concreto. Este temario del Ministerio de Defensa, en cambio, reúne contenidos comunes y test para una oposición laboral.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388243035"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "74a4d050584507f7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2caceb08a4c2bb89",
+  "origen": "meta-web"
 }

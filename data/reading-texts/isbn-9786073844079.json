@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo interesados en la literatura, como anuncia el título Con la literatura en el cuerpo / Literature in the Body. Quien busque ficción narrativa o un libro práctico de ocio puede preferir otra lectura.",
+      "texto": "Alberto Ruy Sánchez titula su ensayo Con la literatura en el cuerpo / Literature in the Body, con título bilingüe. Quien lee ensayo sobre literatura y cuerpo tiene aquí 208 páginas centradas en esa relación.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo hay tapa blanda, con 208 páginas, en la edición de Debolsillo. Para un ensayo que se lee con anotaciones y relecturas parciales, el ejemplar en papel permite marcar páginas y volver a pasajes concretos sin depender de una pantalla. No consta Kindle entre los formatos disponibles para llevarlo en un dispositivo o ajustar el tamaño de letra.",
+      "texto": "208 páginas en tapa blanda reúne Con la literatura en el cuerpo / Literature in the Body, de Alberto Ruy Sánchez, en Debolsillo. La fecha de publicación es 2024-11-19 y el idioma, castellano. Entre los formatos disponibles figura únicamente esa tapa blanda para este ensayo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
+        "fecha_publicacion",
+        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Régimen escópico y experiencia.: Figuraciones de la mirada y el cuerpo en la literatura y las artes pone también el cuerpo y la literatura en su título, como Con la literatura en el cuerpo / Literature in the Body. Aquel añade la mirada y las artes, mientras Alberto Ruy Sánchez firma en solitario este ensayo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781944508425"
       ]
     }
   ],

@@ -4,28 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En el Ártico no hay pingüinos (LIBRE ALBEDRIO), de Hilo Moreno, encaja con quien busca un libro infantil de 48 páginas sobre polo norte y polo sur con guía polar. No encaja con quien busca una novela, porque su objetivo es explicar diferencias entre Ártico y Antártida con enfoque divulgativo.",
+      "texto": "Hilo, guía polar experto en expediciones, acompaña a lectores infantiles a las zonas más frías del planeta. El contraste entre polo norte y polo sur ordena la explicación, con pingüinos ausentes del Ártico y osos polares ausentes de la Antártida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo consta solo en Tapa dura, edición de Www.editoriallibrealbedrio.com con 48 páginas en castellano de En el Ártico no hay pingüinos (LIBRE ALBEDRIO), de Hilo Moreno. La tapa dura de 48 páginas permite abrir el libro plano sobre mesa para comparar polo norte y polo sur y seguir la ruta de Hilo. El cartoné soporta la consulta repetida propia de un libro infantil con contenido divulgativo sobre osos polares y pingüinos.",
+      "texto": "Www.editoriallibrealbedrio.com publica En el Ártico no hay pingüinos (LIBRE ALBEDRIO) en tapa dura, con 48 páginas en castellano. Esos 48 folios recogen el recorrido de Hilo, guía polar, entre polo norte y polo sur, sin versión Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
+        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprende ciencia con Mon. Las estaciones (Aprende con Mon) también explica un fenómeno natural a público infantil, aunque se centra en las estaciones. En el Ártico no hay pingüinos (LIBRE ALBEDRIO) compara en cambio los dos polos y los animales asociados a cada uno.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408295709"
       ]
     }
   ],

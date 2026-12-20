@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anatomía de un adiós, de Pedro Macarro, encaja con lectores que buscan relatos breves en castellano. No encaja con quien quiere novela extensa, porque consta de 96 páginas y la editorial lo incluye en relatos.",
+      "texto": "Pedro Macarro reúne piezas breves en Anatomía de un adiós para quienes buscan prosa contenida en torno a las despedidas. Sus 96 páginas en castellano, editadas por La Gran Belleza Editorial, privilegian la condensación frente al desarrollo de novela extensa.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y en Kindle, con 96 páginas en edición de La Gran Belleza Editorial. La tapa blanda sirve para regalo y lectura rápida; en Kindle se lee entero en un trayecto corto por su extensión.",
+      "texto": "La Gran Belleza Editorial ofrece Anatomía de un adiós en tapa blanda de 96 páginas y en Kindle. La edición impresa fija el recuento de páginas del volumen, mientras que el formato electrónico replica el texto en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Anatomía de un comienzo, de Pedro Macarro, comparte autoría y simetría de título, aunque desplaza el foco desde el arranque hacia la despedida. A diferencia de El gato que decía adiós (Narrativa), de Hiro Arikawa, mantiene el marco de relatos breves de 96 páginas en lugar de una trama de extensión mayor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409967629",
+        "isbn-9788426428929"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2e87949ba797bf0e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

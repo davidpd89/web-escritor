@@ -4,23 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela de James Hilton para leer con continuidad, en un volumen de 384 páginas. No encaja con quien prefiere relatos sueltos o una lectura breve de una sola tarde.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa dura de Trotalibros, pensada para quien va a conservar Los caminos del azar: 46 (Piteas) en casa y volver a sus 384 páginas. Esa rigidez protege mejor el lomo en la estantería y al prestarlo, pero también hace el volumen de James Hilton más pesado para leer en el transporte. Quien priorice llevarlo a diario tendrá que asumir ese tamaño, porque no consta una edición en tapa blanda ni en formato digital.",
+      "texto": "Los caminos del azar: 46 (Piteas), de James Hilton, llega como número 46 de Piteas en Trotalibros. Sus 384 páginas, publicadas en castellano el 2026-03-18, lo colocan entre las novelas extensas del catálogo de clásicos y narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Trotalibros edita las 384 páginas de Los caminos del azar: 46 (Piteas) en tapa dura. James Hilton firma esta única presentación recogida entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
+        "autores"
       ]
     }
   ],

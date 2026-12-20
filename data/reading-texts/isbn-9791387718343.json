@@ -4,26 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La clase de las ardillas encaja con el público infantil y las familias que buscan una lectura breve para compartir. Sus 32 páginas ofrecen una extensión reducida frente a los libros destinados a lectores que ya disfrutan de narraciones largas.",
+      "texto": "La clase de las ardillas, de Jordi Ventura Padró, es un libro infantil cuyo título sitúa a las ardillas en un entorno de clase. La combinación de animales y contexto escolar permite reconocer su temática, mientras que su clasificación editorial también lo relaciona con familia y crianza. Tiene una extensión de 32 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 32 páginas en un volumen adecuado para la lectura compartida en familia. La cubierta rígida aporta protección frente al manejo frecuente y facilita su conservación entre lecturas.",
+      "texto": "La clase de las ardillas, de Jordi Ventura Padró, se presenta en tapa dura y tiene 32 páginas. Álbum publica esta edición infantil en castellano, con fecha de publicación del 2026-09-01. El ejemplar está identificado con el ISBN 9791387718343 y también se relaciona editorialmente con familia y crianza.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13",
+        "categorias",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El robot perdido: Un álbum ilustrado sobre la identidad, la autoestima y el valor de lo diferente: 14 (Àlbums Locomotora), de Joe Todd-Stanton, comparte con La clase de las ardillas su orientación hacia el público infantil. El primero identifica expresamente la identidad y la autoestima como temas, mientras que el segundo presenta una clase de ardillas y aparece vinculado también al ámbito familiar.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387883157"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "315d524c3bff7e38",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -1,32 +1,51 @@
 {
   "id": "isbn-9788429327182",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de religión y espiritualidad interesados en el diálogo entre fe e increencia. Deshacerse de Dios: Cuando la fe y la increencia se abrazan: 376 (Pozo de Siquem) de Anselm Grün y otros tiene 264 páginas; no es una guía de viajes.",
+      "texto": "Fe e increencia abrazándose definen la propuesta de Anselm Grün, Tomas Halik y Winfried Nonhoff. Quien busca ese diálogo, y no una defensa cerrada de una sola postura, encuentra aquí el planteamiento.",
       "evidencias": [
         "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Deshacerse de Dios pone en tensión fe e increencia desde el subtítulo Cuando la fe y la increencia se abrazan. Anselm Grün, Tomas Halik y Winfried Nonhoff firman el volumen 376 de Pozo de Siquem. Tres voces sostienen ese cruce, en lugar de un tratado de un solo autor.",
+      "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "264 páginas reúne Deshacerse de Dios en Editorial SAL Terrae, en tapa blanda desde 2017-12-27. Anselm Grün, Tomas Halik y Winfried Nonhoff constan también en Kindle para el volumen 376 de Pozo de Siquem. Impreso y digital son las dos vías registradas, con ISBN 9788429327182.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En el catálogo está Escuela De Las Emociones, La: 325 (El Pozo de Siquén), de Anselm Grün. Coinciden en autor y colección Pozo de Siquem, pero este aborda fe e increencia y el otro se centra en emociones.",
+      "texto": "Fuerza Sanadora De Las Parabolas De Jesus: 290 (Pozo de Siquem), de Anselm Grün, comparte colección y autor, pero se centra en parábolas frente al diálogo entre fe e increencia. Sigo a tu lado: También al final de tu vida: 283 (Pozo de Siquem) desplaza el foco al final de la vida.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788429321258"
+        "isbn-9788429319729",
+        "isbn-9788429319231"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c1a02048cef3b424",
+  "fuente_hash": "fbf4102e5ef812fe",
   "origen": "meta-web"
 }

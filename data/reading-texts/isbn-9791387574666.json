@@ -4,32 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de dramas familiares que exploran el crecimiento personal después de una experiencia traumática. Aunque incluye un primer amor adolescente y una desaparición, su atención a la confianza, el desarraigo y el perdón la aleja de una lectura centrada exclusivamente en el romance o la investigación criminal.",
+      "texto": "Luca, de catorce años, vive en un pueblo junto al mar hasta que una desaparición cambia su vida. Roberta Recchia sigue después su traslado al norte, con el tío Umberto y la tía Mara.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela contemporánea de crecimiento personal y reconstrucción familiar. La desaparición de una chica y la separación del entorno familiar marcan el conflicto de un protagonista adolescente que debe recuperar la confianza y encontrar un nuevo sentido de pertenencia. El perdón ocupa un lugar central en su evolución emocional.",
+      "texto": "Desaparición, billete de tren y reconstrucción lejos de casa mueven la historia de Luca. Confianza, pertenencia, renacer y perdonar son las palabras que ordenan ese recorrido.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de 368 páginas permite marcar pasajes y preparar conversaciones de club de lectura, para las que se anuncia material específico. Kindle facilita continuar la novela desde dispositivos compatibles, mientras que el audiolibro permite seguir la evolución emocional de los personajes durante desplazamientos o actividades cotidianas.",
+      "texto": "368 páginas en tapa blanda, Kindle y audiolibro son las opciones de Duomo Ediciones para Roberta Recchia. La edición en castellano tiene fecha 2026-08-31 y la clasificación es narrativa contemporánea. El audiolibro se suma al impreso y al Kindle.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Humillados y ofendidos resume su universo en amar, sufrir, perdonar. Yo que te he querido tanto también llega al perdón, pero desde Luca, la chica desaparecida y el viaje al norte.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491058564"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fe1a4883e0adaaad",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

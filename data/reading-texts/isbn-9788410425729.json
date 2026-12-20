@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance que buscan una comedia romántica de sports romance escrita por Elle Kennedy y Sarina Bowen en 288 páginas. No encaja con quien evita las historias románticas ni con quien busca un libro deportivo sin trama de pareja.",
+      "texto": "Elle Kennedy y Sarina Bowen firman Stay. Quieto, presentada como comedia romántica de sports romance en WonderLove. Wonderbooks la incluye en romance y novela juvenil.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato ligero para llevar las 288 páginas y leer en transporte o de viaje. Al no figurar en Kindle ni en audiolibro, no se puede seguir en el móvil ni escuchar en esta edición.",
+      "texto": "288 páginas suma el volumen en tapa blanda de Wonderbooks. Kindle es la otra opción disponible para Stay. Quieto de Elle Kennedy y Sarina Bowen.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El chico nuevo (Titania fresh), de Sarina Bowen, porque comparte una de las autoras, aunque aquí firma también Elle Kennedy. Frente a Love Song (edición en tapa dura con cantos pintados): La siguiente generación de Kiss Me, de la serie Off Campus (WonderLove), de Elle Kennedy, este se presenta como comedia romántica de sports romance y está en tapa blanda.",
+      "texto": "El chico nuevo, de Sarina Bowen, comparte una de las autoras de Stay. Quieto. La diferencia visible está en la autoría compartida con Elle Kennedy y en la etiqueta sports romance de WonderLove.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788410391512",
-        "isbn-9791388404214"
+        "isbn-9788410391512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "768ea99ea610ad2e",
+  "fuente_hash": "6c778e17d10825a5",
   "origen": "meta-web"
 }

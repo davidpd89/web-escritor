@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a lectores infantiles que buscan una lectura breve de Paco Tovar con aire festivo. Con 24 páginas, se queda corto para quienes prefieren tramas largas o novelas juveniles extensas. Tampoco encaja si se busca un ensayo técnico o un manual detallado.",
+      "texto": "Záhira y un pavo de Navidad protagonizan el cuento infantil de Paco Tovar en solo 24 páginas. Editorial Mágica Narrativa lo publica en castellano como historia corta de ambiente navideño. La brevedad lo separa de una novela infantil por capítulos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible en tapa dura resiste mejor el manejo repetido y funciona como opción de regalo. Sus 24 páginas permiten leerlo de una sentada en casa o en trayectos cortos. En este catálogo no figura en tapa blanda, Kindle ni audiolibro.",
+      "texto": "Editorial Mágica Narrativa encuaderna en tapa dura las 24 páginas de Záhira y el pavo de Navidad. Paco Tovar firma esta edición infantil breve en castellano. No aparece tapa blanda ni Kindle.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Astropicio y los gnomos del espacio comparte protagonista infantil con criaturas fantásticas en el título. Záhira y el pavo de Navidad se ancla en Navidad y un pavo; aquel cuento lleva a Astropicio con gnomos del espacio.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409962112",
+        "isbn-9788409962143"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e420eaa85ce82f32",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

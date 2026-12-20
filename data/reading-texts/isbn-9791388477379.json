@@ -1,31 +1,46 @@
 {
   "id": "isbn-9791388477379",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Uzbekistán, de Eduardo Barrachina Juan, encaja con lectores que buscan Viajes y Arte y diseño en un mismo volumen. No encaja con quien busca una novela o una guía de bolsillo de uso rápido, porque consta de 392 páginas en tapa blanda.",
+      "texto": "Uzbekistán da título y destino al libro de Eduardo Barrachina Juan, clasificado en viajes y arte y diseño. Quien busca ese país concreto tiene aquí 392 páginas, una extensión amplia para un solo destino nombrado.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se publica en Tapa blanda, con 392 páginas en edición de Editorial Numancia. Al ser un libro extenso de arte y viajes, la tapa blanda facilita su consulta y transporte frente a una edición más pesada; es el formato previsto.",
+      "texto": "Editorial Numancia edita Uzbekistán, de Eduardo Barrachina Juan, en tapa blanda con 392 páginas en castellano. No aparece otro formato para este libro de viajes y arte y diseño, sin alternativa en tapa dura, Kindle o audiolibro entre los disponibles. Quien lo elija asume un volumen extenso de 392 páginas en tapa blanda dedicado a Uzbekistán.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "titulo"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "China: El Reino del Dragón (Arte Milenario) [Idioma Inglés], de Marco Moretti, comparte el interés por un país y su arte, pero trata de China y está en inglés. Las 100 Islas más Bellas del Mundo (Los 100...más Bellos), de Carla Nieto Martinez, se dispersa por islas del mundo frente a un solo país.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466217989",
+        "isbn-9788466219129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed1fb908df9c0899",
+  "fuente_hash": "c4d1dce3ba4906be",
   "origen": "meta-web"
 }

@@ -4,37 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores adultos que quieren preparar recetas de cocina casera japonesa y ampliar su repertorio doméstico. Su enfoque culinario específico se aparta de los libros dedicados a técnicas de otras cocinas o a la nutrición como materia principal.",
+      "texto": "Cocina casera japonesa es el recetario de Millie Tsukagoshi Lagares en Umai. Cinco Tintas lo publica en GASTRONOMIA con fecha del 2026-03-09. Quien cocina japonés en casa tiene ese recorte doméstico declarado.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Reúne recetas de cocina casera japonesa firmadas por Millie Tsukagoshi Lagares. Sus 240 páginas en castellano constituyen un recetario para consultar durante la planificación y preparación de comidas en casa.",
+      "texto": "Recetas de la cocina casera japonesa componen Umai, de Millie Tsukagoshi Lagares. GASTRONOMIA es la colección de Cinco Tintas que lo presenta. El adjetivo casera acota el tipo de recetas anunciadas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Cinco Tintas contiene 240 páginas y está destinada a la consulta física de recetas. La cubierta rígida facilita conservar el volumen como libro de cocina y permite regalar una edición impresa en castellano.",
+      "texto": "240 páginas en tapa dura forman la edición de Cinco Tintas fechada el 2026-03-09. Umai no consta en tapa blanda, Kindle ni audiolibro. El recetario en castellano queda en ese volumen.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "fecha_publicacion",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Kapusta: Recetas con verduras de Europa del Este (GASTRONOMIA), de Alissa Timoshkina, comparte colección y formato de recetario. Umai se limita a la cocina casera japonesa de Millie Tsukagoshi Lagares.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387934040"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8d73f27ea86a30b4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer teatro clásico como Tierra baja, drama en tres actos y en prosa, de Guimerá Angel y Echegaray José. La división en tres actos permite leerlo por actos, en voz alta o en silencio, y seguir el conflicto acto a acto. No encaja con quien busque una novela, una obra contemporánea o un texto en verso.",
+      "texto": "Tres actos y prosa estructuran Tierra baja, drama en tres actos y en prosa; de Guimerá Angel y Echegaray José. Quien prefiere drama en prosa frente a drama en verso distingue esta pieza por esa forma declarada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Legare Street Press. Sus 346 páginas permiten tener el texto completo para la lectura en casa o para preparar una lectura en grupo.",
+      "texto": "346 páginas ocupa Tierra baja, drama en tres actos y en prosa; de Guimerá Angel y Echegaray José. La edición de Legare Street Press es del 2023-07-18, lleva ISBN 9781021233684 y está en castellano. Está disponible en Tapa blanda, sin otra presentación catalogada para este drama en tres actos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La malquerida: Drama en tres actos y en prosa, de Jacinto Benavente, coincide en los tres actos y en la prosa. Tierra baja, drama en tres actos y en prosa; se diferencia por la firma compartida de Guimerá Angel y Echegaray José.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021172839"
       ]
     }
   ],

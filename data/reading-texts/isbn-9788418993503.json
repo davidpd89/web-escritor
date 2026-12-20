@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Javier Pérez Bazo publica poesía en un volumen de 64 páginas titulado Refugio y desgarro: 343. Encaja con quien lea poemarios breves; no encaja con quien busque narrativa larga o ensayo.",
+      "texto": "Javier Pérez Bazo contrapone refugio y desgarro en Refugio y desgarro: 343, poemario de 64 páginas. Fundación Devenir, Poesía y Ensayo lo publica como poesía y la numeración 343 lo identifica. La tensión entre ambos términos del título organiza la lectura.",
       "evidencias": [
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el formato disponible para Refugio y desgarro: 343, de Javier Pérez Bazo. Sus 64 páginas de poesía se leen de una sentada en papel o se retoman por poemas sueltos con un marcador. Quien lea poesía en pantalla tendrá que pasar a ese ejemplar breve y físico.",
+      "texto": "64 páginas en tapa blanda de Fundación Devenir, Poesía y Ensayo componen Refugio y desgarro: 343, de Javier Pérez Bazo. Es el único formato disponible. No consta Kindle ni tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "autores",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Séptima menor y una trova: Sobre el amor o la simpatía: 342, de Francisco Mas-Magro y Magro, precede en numeración y trata el amor o la simpatía. Refugio y desgarro: 343 desplaza el eje al refugio y al desgarro.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418993459"
       ]
     }
   ],

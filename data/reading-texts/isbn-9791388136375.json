@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público infantil que disfruta de las historias contadas mediante viñetas y personajes recurrentes. El título lo identifica como el n.º 16 de una colección, por lo que responde menos a los intereses de quienes buscan narrativa exclusivamente textual.",
+      "texto": "El título identifica como el n.º 16 de El club de las canguro esta aventura protagonizada por Kristy. El club de las canguro 16: Kristy y el desastre con patas (Novela gráfica), de Ellen T. Crenshaw, pertenece a la narrativa gráfica infantil y presenta un conflicto asociado a Kristy y a un desastre descrito como «con patas».",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 160 páginas de novela gráfica en un volumen manejable. Su presentación facilita la lectura de las viñetas en papel y el transporte del ejemplar en la mochila.",
+      "texto": "El club de las canguro 16: Kristy y el desastre con patas (Novela gráfica) tiene 160 páginas y se presenta en tapa blanda. Ediciones Maeva publica esta edición en castellano el 16 de septiembre de 2026, identificada con el ISBN 9791388136375.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Empezar de cero: Nuevo colegio. Nuevos amigos. Nuevos retos (Novela gráfica), de Gale Galligan, comparte con El club de las canguro 16: Kristy y el desastre con patas (Novela gráfica) el formato de narración gráfica y la orientación hacia lectores jóvenes. Gale Galligan sitúa su historia en un cambio de colegio y de amistades, mientras que Ellen T. Crenshaw presenta una entrega numerada de El club de las canguro centrada en Kristy.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388136429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37b296c2c924f82f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bae3c94b8620d53d",
+  "origen": "copilot-web"
 }

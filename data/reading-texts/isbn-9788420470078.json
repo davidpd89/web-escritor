@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una biografía de guerra de 616 páginas define la propuesta de Arturo Pérez-Reverte en Enviado especial: Una biografía de guerra (Hispánica). Interesa a quien lea biografías y memorias con atención al conflicto bélico; quien busque una novela breve o ficción de aventuras no encontrará ese planteamiento.",
+      "texto": "Enviado especial se subtitula Una biografía de guerra y lleva la firma de Arturo Pérez-Reverte en Hispánica. Quien busca un relato biográfico ligado a la guerra tiene aquí 616 páginas con ese planteamiento.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Alfaguara lo presenta únicamente en Tapa dura. Para un volumen de 616 páginas, ese acabado favorece conservarlo, consultarlo por partes y regalarlo sin depender de una pantalla.",
+      "texto": "Enviado especial: Una biografía de guerra (Hispánica) llega únicamente en tapa dura de Alfaguara. Arturo Pérez-Reverte suma 616 páginas en castellano en esta edición fechada el 2026-05-07. Kindle y audiolibro quedan fuera de los formatos disponibles, así que la lectura de esta biografía de guerra pasa por ese volumen impreso.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Línea de fuego (edición 90º aniversario Guerra Civil) (Hispánica), de Arturo Pérez-Reverte, comparte colección y referencia bélica, pero se presenta como edición aniversario. Una historia de España (Best Seller | Ficción), del mismo autor, anuncia un recorrido por España frente a la biografía de guerra de Enviado especial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387846916",
+        "isbn-9788466359641"
       ]
     }
   ],

@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para lectores de teatro y de humor que disfrutan de piezas breves y costumbristas, no para quien busque novela extensa o relato contemporáneo. Sainetes (Biblioteca clásica RAE), de Ramón de la Cruz, reúne ese repertorio en 604 páginas dentro de Biblioteca clásica RAE.",
+      "texto": "Los sainetes de Ramón de la Cruz ofrecen una lectura teatral basada en piezas breves de carácter humorístico. Sainetes (Biblioteca clásica RAE) se dirige a adultos interesados en el teatro clásico y en el humor dramático, dentro de una colección dedicada a obras de referencia literaria.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 604 páginas de Editorial Espasa resisten relectura y sirven para regalo y biblioteca. En Kindle ocupa un solo archivo y permite buscar personajes o acotaciones sin cargar el tomo.",
+      "texto": "Sainetes (Biblioteca clásica RAE) se ofrece en tapa dura y Kindle. La edición impresa de Editorial Espasa reúne 604 páginas en castellano y lleva el ISBN 9788467083194; Kindle constituye la alternativa electrónica para leer las piezas de Ramón de la Cruz.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Entremeses: Edición y guía de lectura de Jacobo Sanz Hermida (Clásica) comparte con Sainetes (Biblioteca clásica RAE) el formato de teatro breve. La obra de Miguel de Cervantes incorpora una edición y guía de lectura de Jacobo Sanz Hermida, mientras la de Ramón de la Cruz reúne sainetes dentro de Biblioteca clásica RAE, con el humor como componente destacado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467028461"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c055eff24dc03ca2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

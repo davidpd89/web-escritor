@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788497156882",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "León I, Papa, Santo reúne sermones en 614 páginas para quien estudia religión y espiritualidad y patrística. No encaja con quien busque una guía breve de lectura bíblica o ficción.",
+      "texto": "Sermones es el género anunciado en el título de León I, Papa, Santo, dentro de Biblioteca de patrística y con la referencia BPa. 139. Editorial Ciudad Nueva lo incluye en religión y espiritualidad. El volumen alcanza 614 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "614 páginas solo en tapa blanda piden lectura pausada y consultas en papel. Sin Kindle disponible, el volumen se maneja mejor en casa que en desplazamientos.",
+      "texto": "614 páginas componen el tomo en tapa blanda de Editorial Ciudad Nueva. Es el único formato que consta para Sermones [BPa. 139].",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Homilías: 140 (Biblioteca de patrística), de Pseudo-Clemente de Roma, comparte Biblioteca de patrística y numeración próxima. Este volumen es Sermones [BPa. 139], de León I, Papa, Santo; aquel es Homilías: 140.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788497156950"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f809b812190ebcc",
+  "fuente_hash": "f05ba497cdd49ec7",
   "origen": "meta-web"
 }

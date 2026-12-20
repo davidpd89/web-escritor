@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Del planeta al universo, de Juan Pablo Moreno, un ensayo en castellano de 154 páginas. Quien no quiera ensayo en tapa blanda o prefiera ficción extensa no encuentra aquí ese encaje.",
+      "texto": "Juan Pablo Moreno plantea en Del planeta al universo un recorrido de 154 páginas que enlaza la escala terrestre con el cosmos. Encaja con quienes buscan un ensayo breve en castellano editado por Npq Editores. Su publicación figura el 2026-11-11.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle. La Tapa blanda de Npq Editores de 154 páginas sirve para subrayar y conservar; el Kindle permite llevar ese mismo texto en el móvil.",
+      "texto": "Kindle acompaña a la tapa blanda en las opciones de Del planeta al universo, cuya edición impresa reúne 154 páginas. Npq Editores identifica el ejemplar físico como Tapa blanda · Npq Editores en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA) se aproxima a Del planeta al universo por su vocación reflexiva sobre lo natural, aunque Pablo Gianera articula el texto desde la teoría filosófica. En cambio, Aduana: La historia real del policía que vendió el Estado al narcotráfico (No Ficción) desplaza el foco hacia una crónica policial de Brais Cedeira.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408319054",
+        "isbn-9791399263213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a3ea12383a1b9fdc",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

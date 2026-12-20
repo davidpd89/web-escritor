@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de viajes y memorias que aceptan una mezcla de crepes, castillos y psicópatas en el título. Quien busque una guía práctica de destinos encontrará un planteamiento distinto, en 310 páginas.",
+      "texto": "Crepes, castillos y psicópatas marca el tono de Viajando con Javi: Crepes, castillos y psicópatas (Mascarón no ficción), de Miguel A. Pérez y Javier Oliva. Sus 310 páginas se sitúan en biografías y memorias y ensayo, dentro de Mascarón no ficción.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mascarón de Proa lo edita en tapa blanda, con 310 páginas de Miguel A. Pérez y Javier Oliva. La cubierta flexible encaja con leerlo fuera de casa, en viajes o esperas, sin cargar una tapa dura. Sus 310 páginas dan para varias sesiones, así que conviene a quien quiere papel transportable y no una lectura de una sentada.",
+      "texto": "Mascarón de Proa edita Viajando con Javi: Crepes, castillos y psicópatas (Mascarón no ficción) en tapa blanda. La edición en castellano alcanza 310 páginas y no registra otro formato.",
       "evidencias": [
         "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El viaje de mi padre (Hispánica), de Julio Llamazares, comparte con Viajando con Javi: Crepes, castillos y psicópatas (Mascarón no ficción) el desplazamiento como eje titular. Aquí firman Miguel A. Pérez y Javier Oliva, y el subtítulo mezcla crepes, castillos y psicópatas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9788420479279"
       ]
     }
   ],

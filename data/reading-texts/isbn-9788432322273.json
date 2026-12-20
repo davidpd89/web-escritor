@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Espejos: 1 (Biblioteca Eduardo Galeano), de Eduardo Galeano, encaja con quien busca relatos breves y variados para leer a saltos. No encaja con quien espera una novela lineal con un único protagonista y trama continua.",
+      "texto": "Eduardo Galeano reúne relatos en Espejos: 1 (Biblioteca Eduardo Galeano), un volumen extenso de 376 páginas. Su encaje está en quien busca piezas breves dentro de una colección dedicada al autor.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 376 páginas según la edición de Siglo XXI de España Editores. Ese volumen permite marcar cuentos y retomarlo, y resulta cómodo para lectura en mesa y para regalo.",
+      "texto": "376 páginas en tapa blanda reúne Espejos: 1 (Biblioteca Eduardo Galeano), de Eduardo Galeano. Siglo XXI de España Editores, S.a. publica esta edición en castellano de relatos. Los formatos disponibles no incluyen Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida que pensamos. Cuentos de fútbol (Hispánica) acota los cuentos al fútbol, frente al volumen de relatos de Eduardo Galeano. El gato que decía adiós (Narrativa) pone un gato en el título, un centro muy distinto al de Espejos: 1 (Biblioteca Eduardo Galeano).",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788426428929",
+        "isbn-9788420416342"
       ]
     }
   ],

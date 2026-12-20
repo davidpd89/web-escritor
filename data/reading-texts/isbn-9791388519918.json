@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poemas de cámara de Francisco Sevillano Calero es para lectores de poesía que prefieren volúmenes cortos en castellano. No es para quien busque narrativa larga, porque consta de 80 páginas y la editorial la incluye en poesía.",
+      "texto": "Poemas de cámara, de Francisco Sevillano Calero, pertenece al género poético. Su título utiliza la referencia a la cámara para identificar esta propuesta literaria. Talón de Aquiles publica el volumen en castellano, dentro de su oferta de poesía.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y solo en ese formato. Sus 80 páginas lo hacen manejable y fácil de guardar. La edición es tapa blanda · Talón de Aquiles del 2026-09-07.",
+      "texto": "Poemas de cámara tiene 80 páginas en tapa blanda. Talón de Aquiles publica esta edición en castellano, firmada por Francisco Sevillano Calero. El volumen impreso corresponde a la obra poética identificada con el ISBN 9791388519918.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo referente al alma, de Carla Laredo, comparte con Poemas de cámara, de Francisco Sevillano Calero, su vinculación con la expresión poética. La diferencia está en las imágenes anunciadas: Carla Laredo sitúa el alma como referencia central, mientras que Francisco Sevillano Calero utiliza la cámara para identificar su propuesta. Ambos títulos presentan enfoques distintos desde sus propias referencias.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388122132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b6ce27844b6a276d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

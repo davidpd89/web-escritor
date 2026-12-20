@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee terror y quiere una lectura breve de Keisling Todd, de 160 páginas, en la colección Deméter que indica el título. Quien evite ese género no encontrará aquí otro registro. Tampoco encaja con quien busque una novela larga para varias semanas.",
+      "texto": "Keisling Todd firma La cinta Duncan: 6 (Deméter), un libro de terror de 160 páginas. El título lo identifica como el n.º 6 de Deméter y coloca una cinta y el nombre Duncan en primer plano.",
       "evidencias": [
-        "categorias",
         "autores",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta únicamente en tapa blanda de La biblioteca de Carfax, así que no hay alternativa en digital ni en tapa dura entre los formatos disponibles. Sus 160 páginas dan un ejemplar fino y ligero para llevar en un bolso. A cambio, la cubierta flexible se marca con más facilidad si se transporta a diario.",
+      "texto": "160 páginas en tapa blanda componen La cinta Duncan: 6 (Deméter), de Keisling Todd, en La biblioteca de Carfax desde el 2024-09-09. Se lee en castellano y solo en papel, sin Kindle ni audiolibro entre los formatos disponibles. El ISBN 9788412822120 identifica ese número de Deméter.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Espacios salvajes: 7 (Deméter), de S. L. Coney, comparte la colección Deméter y sigue en numeración a La cinta Duncan: 6 (Deméter), aunque su título habla de espacios salvajes. Como aceite en sus huesos: 8 (Deméter), de Kaaron Warren, también pertenece a Deméter y coloca el aceite en los huesos frente a la cinta de Duncan.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412822151",
+        "isbn-9788412822113"
       ]
     }
   ],

@@ -4,16 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia del arte y la participación de la nobleza en el mecenazgo artístico. Su extensión de 504 páginas responde a una lectura especializada, distinta de una introducción general a la historia o de un manual de técnicas artísticas.",
+      "texto": "Fernando Cruz Isidoro firma un estudio centrado en el mecenazgo de la Casa Ducal de Medina Sidonia entre 1297 y 1645. Responde a quienes investigan el arte vinculado al poder nobiliario y a sus colecciones en el catálogo.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la relación entre el poder nobiliario y el patrocinio de las artes. El estudio se concentra en la Casa Ducal de Medina Sidonia durante el periodo comprendido entre 1297 y 1645, desde una perspectiva histórica y artística.",
+      "texto": "El patronazgo artístico de la Casa Ducal de Medina Sidonia (1297-1645): \"El triunfo de la fama\": 84 (Arte) examina la relación entre linaje y producción artística durante más de tres siglos. El enfoque parte de la catalogación histórica y del análisis de esa trayectoria nobiliaria.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -21,17 +20,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 504 páginas de historia del arte. Su formato físico permite alternar la lectura continuada con consultas puntuales, marcar referencias y volver a los periodos históricos estudiados.",
+      "texto": "Editorial Universidad de Sevilla-secretariado de Publicaciones publica este volumen de 504 páginas en tapa blanda. Es la única opción listada para el título en castellano, con fecha 2026-02-23.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "titulo",
-        "categorias"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Patrimonio histórico de la Diputación de Sevilla 1500-1900. Arte y beneficencia (Arte. Otras Publicaciones), de Juan Luis Ravé Prieto: Patrimonio histórico de la Diputación de Sevilla 1500-1900. comparte el marco institucional sevillano, aunque centrado en beneficencia y patrimonio provincial. Baukunst (1795): Goethe y la arquitectura (Monografías), de Juan Calduch Cervera, Alberto Rubio Garrido: Baukunst (1795): Goethe y la arquitectura (Monografías), de Juan Calduch Cervera, Alberto Rubio Garrido. se acerca más a la teoría arquitectónica que al mecenazgo ducal.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788477985426",
+        "isbn-9788497179492"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "09e6df9f6437e75b",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con lectores de fantasía y relatos que disfruten de historias sobre conciencia y emociones. Quienes busquen manuales técnicos o crónicas periodísticas no hallarán aquí lo que piden.",
+      "texto": "Bailey Nomi centra Milo y Sticho: El muñeco que aprendía a sentir en un muñeco que aprende a sentir. Está clasificado en fantasía y relatos, con 148 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 148 páginas publicadas por Universitas - Editorial Científica Universitaria. Es una extensión contenida que se lee de tirón y ocupa poco espacio.",
+      "texto": "148 páginas en rústica componen la edición en castellano de Universitas - Editorial Científica Universitaria, fechada el 12 de marzo de 2026. Milo y Sticho: El muñeco que aprendía a sentir, de Bailey Nomi, aparece únicamente en ese formato impreso. Su ISBN es 9789875721005.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inanna: Del mito sumerio a la conciencia de silicio, de Bailey Nomi, comparte autora, pero su título apunta al mito sumerio frente al muñeco de Milo y Sticho: El muñeco que aprendía a sentir. Cuentos de Khrandilhah I, de Jose Bau, también se presenta como cuentos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789875721807",
+        "isbn-9781409232148"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8616fcf8b5202820",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

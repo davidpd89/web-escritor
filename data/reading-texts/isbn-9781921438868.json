@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va dirigido a lectores adultos de historia y política interesados en Palabras A los Intelectuales, de Fidel Castro. Quien busque ficción o una biografía narrativa encontrará un texto político de 134 páginas.",
+      "texto": "Palabras A los Intelectuales recoge un texto de Fidel Castro dirigido, ya desde el título, a los intelectuales. Sus 134 páginas lo colocan entre historia y política, no como biografía de su autor.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Palabras A los Intelectuales, de Fidel Castro, solo consta en tapa blanda en Seven Stories Press, con 134 páginas. Es un volumen breve para leerlo completo, subrayar pasajes y llevarlo a una clase o debate sin cargar un libro de historia voluminoso. La cubierta flexible facilita abrirlo y marcar páginas, aunque se marca antes si se guarda en una mochila llena.",
+      "texto": "Palabras A los Intelectuales, de Fidel Castro, lleva el ISBN 9781921438868 en tapa blanda con Seven Stories Press, con fecha 2025-07-22. La edición en castellano suma 134 páginas y se clasifica entre historia y política y actualidad. No hay Kindle, audiolibro ni tapa dura para comparar con ese impreso.",
       "evidencias": [
         "titulo",
         "autores",
+        "isbn13",
         "formatos_disponibles",
         "editorial",
+        "fecha_publicacion",
+        "idioma",
         "numero_paginas",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Declaraciones de La Habana también lleva la firma de Fidel Castro, pero su título remite a La Habana y no a un destinatario intelectual. Fidel Castro y la Revolución, de Alberto Prieto, lo estudia desde fuera, mientras Palabras A los Intelectuales es texto del propio Fidel Castro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781925019582",
+        "isbn-9781925317282"
       ]
     }
   ],

@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía en castellano que buscan un volumen breve de 108 páginas de Ana Martínez Pérez. No encaja con quien quiere novela, relato largo o un manual con instrucciones.",
+      "texto": "Ana Martínez Pérez publica Yo he visto el mundo con mis ojos miopes (Poesía) en La Consentida Editorial con una extensión de 108 páginas. El volumen se adscribe a poesía y salió el 2026-10-14.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "autores",
-        "titulo"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en edición de La Consentida Editorial con 108 páginas. Es un formato ligero para subrayar y llevar encima Yo he visto el mundo con mis ojos miopes (Poesía).",
+      "texto": "Tapa blanda es la encuadernación registrada para Yo he visto el mundo con mis ojos miopes (Poesía) en el catálogo de La Consentida Editorial. La ficha de 108 páginas en castellano no incorpora edición digital ni audiolibro.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
+        "edicion",
         "numero_paginas",
-        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Batir las alas, de Carolina Calleja Martínez se sitúa junto a Yo he visto el mundo con mis ojos miopes (Poesía) como referencia poética del catálogo, con distinta voz autoral. A solas, de María Jesús Martínez Ramos ofrece otra aproximación breve al género sin coincidir en enfoque.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410212039",
+        "isbn-9788410907539"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "85c7ee7fa54db41c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "David Vivancos Allepuz publica Bodega pifarré: 59 como libro de relatos vinculado a narrativa contemporánea. Quien busque una novela unitaria o un ensayo sobre vino encontrará piezas narrativas breves.",
+      "texto": "Bodega pifarré: 59, de David Vivancos Allepuz, se clasifica en Relatos y la editorial lo incluye en narrativa contemporánea. El título lo identifica como el n.º 59 y el volumen suma 208 páginas. Pez de Plata lo publica como libro de relatos contemporáneos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bodega pifarré: 59, de David Vivancos Allepuz, tiene 208 páginas en tapa blanda de Pez de Plata. Permite leer relato a relato, interrumpir entre piezas y retomar en papel sin seguir una trama única. Solo consta ese formato, sin Kindle para llevarlo en el móvil ni audiolibro para escucharlo.",
+      "texto": "Pez de Plata lo publica en tapa blanda con 208 páginas el 2026-01-26. Esa es la única presentación registrada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con pájaros muertos dibujo coronas: 54 comparte numeración cercana, con José Luis Pascual como autor. Transparentes: 50 también lleva número, pero su título no remite a una bodega.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412889987",
+        "isbn-9788412889932"
       ]
     }
   ],

@@ -1,27 +1,42 @@
 {
   "id": "isbn-9788410651111",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en la representación artística de la naturaleza y en la ilustración botánica contemporánea. Su selección de obras responde a un interés visual y artístico, más que a la búsqueda de instrucciones para cultivar plantas o identificar especies.",
+      "texto": "La naturaleza ilustrada. Más de 200 obras de arte botánico contemporáneo, de Ana de Izaguirre, está pensado para quien busca arte botánico contemporáneo reunido en 248 páginas. La obra se centra en el cruce entre ilustración y botánica.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 248 páginas dedicadas al arte botánico contemporáneo. El formato impreso permite detenerse en las obras, volver a consultarlas y comparar distintas representaciones de la naturaleza sin utilizar una pantalla.",
+      "texto": "Hoaki edita este libro en tapa blanda con 248 páginas en castellano y fecha de publicación prevista para 2027-01-10. Tapa blanda es el único formato recogido.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Agua y todo lo que fluye (Arte Contemporáneo), de Blanca Blanco, coincide en el marco de arte contemporáneo, pero Ana de Izaguirre acota el repertorio a la ilustración botánica. Con Maestros de la fotografía. Paul Nicklen. Cómo fotografío la naturaleza, de Paul Nicklen, comparte el tema natural, aunque cambia el medio de la ilustración botánica a la fotografía.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410651159",
+        "isbn-9791399242201"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f41c6ee3690d72e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a1f9aa18e9a1820b",
+  "origen": "gemini-web"
 }

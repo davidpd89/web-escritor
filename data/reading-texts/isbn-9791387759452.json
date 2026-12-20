@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un relato personal vinculado a la naturaleza, como Memorias grulleras de Jose Antonio Roman Alvarez. No encaja con quien espera novela histórica o manual de identificación, porque la obra se inscribe en biografías y memorias y divulgación científica.",
+      "texto": "Reuniendo memoria personal y divulgación en 132 páginas, Memorias grulleras encaja con lectores atraídos por el testimonio vinculado a las grullas. Jose Antonio Roman Alvarez firma un volumen compacto que mezcla registro vivencial y curiosidad naturalista.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Memorias grulleras reúne 132 páginas en un volumen breve para lectura de una sentada y anotaciones en campo. Al estar disponible solo en ese formato, no hay edición en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "Publicado por Tundra el 2026-10-15 en tapa blanda, Memorias grulleras concentra sus 132 páginas en una sola edición disponible. La ficha identifica el ejemplar como Tapa blanda · Tundra en castellano.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Aventura transahariana tras las cigüeñas negras, de Jose Antonio Roman Alvarez, este volumen gira desde la travesía transahariana hacia un balance de memorias ligado a las grullas. En comparación con En busca del Árbol Madre: Descubre la sabiduría del bosque (Portátiles), de Suzanne Simard, se aleja del recorrido científico forestal para centrarse en el relato propio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387759469",
+        "isbn-9788449345654"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7c0bacf175e5ec55",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

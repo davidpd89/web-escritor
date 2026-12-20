@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Broken Rose: A través de las espinas (WonderLove), de Chiara Cavini Benedetti, encaja con quien busca Romance en castellano de 576 páginas. No encaja con quien quiere una novela corta o evita el romance de larga extensión.",
+      "texto": "Broken Rose: A través de las espinas (WonderLove), de Chiara Cavini Benedetti, pertenece al género romántico. Su título combina la imagen de una rosa dañada con el motivo de las espinas y se integra en WonderLove. La obra está publicada por Wonderbooks dentro de su línea de romance.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Broken Rose: A través de las espinas (WonderLove) reúne sus 576 páginas como volumen de Wonderbooks para lectura prolongada. Es el formato disponible recogido para esta edición.",
+      "texto": "Las 576 páginas de Broken Rose: A través de las espinas (WonderLove) se presentan en tapa blanda. Wonderbooks publica esta edición en castellano de Chiara Cavini Benedetti, identificada mediante el ISBN 9791388404061. El volumen pertenece a la línea WonderLove y está fechado el 2026-10-05.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "edicion"
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jugada maestra (edición especial limitada con cantos pintados): La sensación del Hockey Romance en TikTok (WonderLove), de Avery Keelan, comparte con Broken Rose: A través de las espinas (WonderLove) el género romántico y la pertenencia a WonderLove. Avery Keelan identifica expresamente el hockey como contexto de su romance; Chiara Cavini Benedetti utiliza una referencia simbólica a las rosas y las espinas. La comparación distingue un romance deportivo de otro presentado mediante una imagen floral.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410425477"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4a252d4b595f0ef2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

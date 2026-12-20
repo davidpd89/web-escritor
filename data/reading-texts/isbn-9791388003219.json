@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de narrativa gráfica interesados en el misterio y el suspense, especialmente a quienes buscan obras firmadas por Hermann y Yves H. Su pertenencia al cómic lo distingue de las novelas de misterio escritas exclusivamente en prosa.",
+      "texto": "Hermann y Yves H. firman Trilogía americana (Clásicos) como una obra de misterio y thriller en viñetas pensada para quienes buscan intriga en formato gráfico. El título remite a una recopilación de tres partes con un enfoque de suspense que encaja con lectores habituados a historias de investigación.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 168 páginas en castellano y ofrece una encuadernación rígida para conservar el volumen y releer sus páginas. Al tratarse de una obra gráfica, este formato también responde a quienes prefieren incorporar el cómic a una colección física o adquirirlo como regalo.",
+      "texto": "Con 168 páginas, el volumen de Cartem Cómics llega en tapa dura y en castellano como única opción registrada en el catálogo. Esta encuadernación fija el recorrido de Trilogía americana (Clásicos) en un solo tomo impreso sin alternativas digitales ni de bolsillo.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Best seller. La cara oculta de la Luna (Novela gráfica), de Joan Mundet, comparte con Trilogía americana (Clásicos) el terreno de la novela gráfica, aunque desplaza el foco hacia una trama centrada en un fenómeno lunar. Frente a Kraken, de Antonio Segura, esta edición de Cartem Cómics mantiene un marco de misterio y suspense en el catálogo.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388003233",
+        "isbn-9791388003042"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "95a2ff49c155f50e",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

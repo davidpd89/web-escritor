@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee ensayo sobre deporte y quiere mirar el boxeo desde las boxeadoras, como anuncia Marina Porcelli en Boxeadoras: No tan distintas. Sus 178 páginas no apuntan a una crónica de combates ni a un manual de entrenamiento con rutinas. No encaja con quien busque resultados, técnica de golpeo o una biografía de una sola deportista.",
+      "texto": "El boxeo femenino es el asunto que identifica Boxeadoras: No tan distintas, de Marina Porcelli. El título plantea una comparación entre boxeadoras y se presenta como ensayo vinculado también al tiempo libre, por lo que interesa a lectores que buscan una aproximación escrita al deporte femenino.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 178 páginas se leen bien fuera de casa, en transporte o entre entrenamientos, porque el volumen no resulta rígido ni pesado. Se puede alternar con otra lectura y guardar en una bolsa de deporte sin que ocupe mucho. Para subrayar ideas del ensayo, el papel permite marcar y volver a una página concreta.",
+      "texto": "Las 178 páginas de Boxeadoras: No tan distintas se presentan en tapa blanda, dentro de la edición en castellano de Ediciones la Tormenta. El volumen de Marina Porcelli tiene fecha editorial del 28 de septiembre de 2026 y corresponde a la presentación impresa de este ensayo.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El fútbol es descomplicado: Historias y verdades incómodas del fútbol que nadie se atreve a contar (Imago Mundi), de Steve Calzada, comparte con Boxeadoras: No tan distintas, de Marina Porcelli, la atención a cuestiones deportivas desde la no ficción. El primero anuncia historias y asuntos controvertidos del fútbol, mientras que el segundo sitúa el foco en las boxeadoras y plantea una comparación mediante su subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788423369447"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cd79aa3386acad9e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

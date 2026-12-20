@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de fantasía y relatos que prefieren volumen corto. Relatos de un laberinto, de Jerónimo Cambero, son 174 páginas, así que encaja con quien quiere lecturas fragmentadas y no con quien busca novela larga unitaria.",
+      "texto": "Relatos de un laberinto, de Jerónimo Cambero, agrupa piezas breves situadas entre fantasía, relatos y narrativa contemporánea. El laberinto del título da nombre al conjunto y marca su imagen central. Son 174 páginas de Editorial Adarve, una extensión contenida para leer relato a relato.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle. En tapa blanda, las 174 páginas se manejan bien para anotar; en Kindle se lleva completo en el móvil y permite búsqueda de términos.",
+      "texto": "174 páginas en tapa blanda o Kindle son las dos vías para Relatos de un laberinto, de Jerónimo Cambero. Editorial Adarve publica el impreso en castellano el 2026-11-09. No figura tapa dura ni audiolibro entre las opciones de esta edición.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El diablo que murmura en mi oído: Relatos mordaces para lectores malvados, de Lorenzo Arganzuela, también agrupa relatos con un elemento inquietante. Jerónimo Cambero anuncia un laberinto; Lorenzo Arganzuela anuncia un diablo que murmura y un tono mordaz.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412923728"
       ]
     }
   ],

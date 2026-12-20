@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Star wars: Maestro del mal (novela) (Star Wars: Novelas), de Adam Christopher, es ciencia ficción en novela de 480 páginas. Pide gusto por ese universo y tiempo para una historia larga en prosa. Quien busque cómic encontrará texto narrado, no viñetas.",
+      "texto": "Adam Christopher firma Star wars: Maestro del mal (novela) (Star Wars: Novelas), novela de Star Wars centrada en un maestro del mal. Quien lee Star Wars en prosa y busca una entrega larga tiene aquí 480 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "480 páginas en tapa blanda se transportan mejor que un volumen rígido de ese tamaño. Star wars: Maestro del mal (novela) (Star Wars: Novelas) queda como lectura de mochila y mesilla, con cubierta flexible. Para coleccionar en estantería, hay que contar con ese acabado.",
+      "texto": "480 páginas en tapa blanda forman la novela de Adam Christopher dentro de Star Wars: Novelas. Planeta Cómic publica Star wars: Maestro del mal (novela) (Star Wars: Novelas) en castellano el 29 de abril de 2026, con ISBN 9791387920012. No hay opción en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "autores",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Star Wars: La Fuerza Viva (novela) (Star Wars: Novelas), de John Jackson Miller, comparte colección y condición de novela, pero cambia el maestro del mal por la Fuerza Viva. Mínor el Brutolote nº 01. La maldición de Bahlfagor: 1 (Cómic infantil juvenil) pasa a viñetas y a un nº 01, frente a la prosa de Adam Christopher.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387918330",
+        "isbn-9788411409377"
       ]
     }
   ],

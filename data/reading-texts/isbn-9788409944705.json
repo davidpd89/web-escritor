@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de romance que prefieren novelas extensas, con 434 páginas de Noelia Librán. Quien busque una lectura breve, infantil o de otro género como misterio encontrará aquí una propuesta distinta.",
+      "texto": "Mentiras heredadas encaja con quienes buscan una novela centrada en el romance con un desarrollo extenso de 434 páginas. La obra está firmada por Noelia Librán y publicada en castellano.",
       "evidencias": [
+        "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es en Tapa blanda, lo que aligera un volumen de 434 páginas para leer en casa o llevar en el bolso. Con ese grosor, conviene apoyarlo bien para no forzar el lomo durante la lectura.",
+      "texto": "Tapa blanda define la única edición disponible de Mentiras heredadas, con 434 páginas bajo el sello de Noelia Librán. Su publicación figura el 10 de diciembre de 2026 con ISBN 9788409944705.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aquellas navidades imperfectas, de Noelia RCA, se acerca a Mentiras heredadas por el terreno sentimental del catálogo, con un marco temporal navideño explícito. Cuando nadie decide: 2 (Saga en las sombras), de Anaís Serrada, introduce en cambio la numeración de saga ausente en este título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409955060",
+        "isbn-9788409960958"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "35cd6b2c1b2a395c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Desarrollo personal y autoayuda que buscan un texto breve sobre ansiedad, con 108 páginas. No encaja con quien espera una guía clínica extensa, porque Ansiosamente ansiosa de Laura Trovero es una edición en tapa blanda de Editorial Autografía centrada en la vivencia personal.",
+      "texto": "La ansiedad es el asunto central de Ansiosamente ansiosa, de Laura Trovero. Su planteamiento de desarrollo personal se dirige a lectores adultos interesados en explorar esta experiencia desde el ámbito de la autoayuda.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "titulo",
         "autores",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en Tapa blanda, edición de Editorial Autografía en castellano con 108 páginas. Ansiosamente ansiosa de Laura Trovero, con 108 páginas, se lee en ratos cortos y se guarda en cualquier cajón. Al ser el único formato de Editorial Autografía, no hay versión en tapa dura ni en Kindle.",
+      "texto": "Ansiosamente ansiosa se presenta en tapa blanda, con una extensión de 108 páginas. Editorial Autografía publica esta edición en castellano de Laura Trovero, identificada con el ISBN 9791388470400.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
         "editorial",
         "idioma",
-        "numero_paginas",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estrés 0, felicidad 100! comparte con Ansiosamente ansiosa el interés por el bienestar emocional y las experiencias de malestar psicológico. Jordi Rotllan Torra plantea su obra alrededor del estrés y la felicidad, mientras Laura Trovero centra la suya en la ansiedad.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "edicion"
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388470769"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f3749a4be276f015",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

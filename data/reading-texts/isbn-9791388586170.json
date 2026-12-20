@@ -1,29 +1,52 @@
 {
   "id": "isbn-9791388586170",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja en agencias, transporte o alojamientos y quiere técnicas de fidelización del viajero; Técnicas de fidelización del viajero: marketing y transformación digital-COMM12, de Gema Magraner Fuentes, es un título de Economía y empresa y Manuales y formación de 96 páginas. No encaja con quien busque relato de viajes o un tratado de marketing general sin foco en el viajero.",
+      "texto": "COMM12 identifica el manual de Gema Magraner Fuentes sobre técnicas de fidelización del viajero. Quien curse esa unidad de marketing y transformación digital tiene aquí el texto ajustado a ese código, no un libro general de marketing. Ediciones Playa Blanca lo fecha el 2026-10-15.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Fidelización del viajero es el contenido central, tratado desde marketing y transformación digital. El código COMM12, unido al título, indica su uso como material de esa formación concreta. Gema Magraner Fuentes firma las 96 páginas del manual.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda de Ediciones Playa Blanca, con 96 páginas de lectura breve para llevar a mostrador o a formación. El formato en papel facilita subrayar estrategias y ejemplos y consultarlo durante la atención al cliente.",
+      "texto": "96 páginas en tapa blanda forman la edición de Ediciones Playa Blanca de Técnicas de fidelización del viajero: marketing y transformación digital-COMM12. Está en castellano, con fecha 2026-10-15, y es el único formato disponible. No hay versión Kindle ni en tapa dura para este manual COMM12.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Globalización y marketing internacional-COMT018PO comparte terreno de marketing y formato de manual con código. Se diferencia en el alcance, internacional frente a fidelización del viajero y transformación digital de COMM12.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388586255"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8a361dc9b847dc7",
+  "fuente_hash": "5e2627a8bc3d5d53",
   "origen": "meta-web"
 }

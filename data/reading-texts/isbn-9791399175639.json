@@ -4,19 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que prefieren una novela de extensión media, con 290 páginas. Catedrales de sangre no encaja con quien busque lectura infantil o juvenil, ni con quien quiera un relato muy breve.",
+      "texto": "Catedrales de sangre, de Fernando Gómez Recio, se presenta como una obra de misterio en 290 páginas. Su extensión y su encuadre editorial lo sitúan entre las novelas de misterio para lectores adultos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, el formato más manejable para llevar una novela de 290 páginas en el bolso o leerla fuera de casa. Para una estantería de colección, en cambio, no hay opción en tapa dura entre los formatos disponibles.",
+      "texto": "Catedrales de sangre, de Fernando Gómez Recio, salió el 18 de marzo de 2026 con Ápeiron Ediciones. Los formatos disponibles se limitan a tapa blanda en castellano. Esa edición reúne 290 páginas y se identifica con el ISBN 9791399175639.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aberración, de Santiago López de Hoyos, comparte vecindad de catálogo con Catedrales de sangre dentro del misterio. Frente a ese título breve, la obra de Fernando Gómez Recio suma la imagen de las catedrales a la sangre en su propio título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399297508"
       ]
     }
   ],

@@ -1,28 +1,43 @@
 {
   "id": "isbn-9791388586316",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita formación técnica sobre investigación de incendios forestales-AGAR002PO en 190 páginas. Su edición en tapa blanda de Ediciones Playa Blanca lo orienta a estudio profesional. No encaja con quien busca ficción o divulgación general.",
+      "texto": "Incendios forestales investigados, no solo extinguidos, son el objeto del AGAR002PO de Elsa Rubio Duce. Lo consulta quien se forma en averiguar cómo se originan o se desarrollan esos incendios.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 190 páginas, formato directo para consulta en campo y subrayado. Al figurar solo Tapa blanda, todo el contenido se concentra en un único volumen de trabajo.",
+      "texto": "190 páginas alcanza Investigación de incendios forestales-AGAR002PO en tapa blanda de Ediciones Playa Blanca. Elsa Rubio Duce firma la edición en castellano, publicada el 2026-10-15. AGAR002PO figura únicamente en ese impreso, sin Kindle ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fundamentos de robótica-FMEM0004 comparte autora, Elsa Rubio Duce, y condición de manual codificado. Nada une sus materias: robótica en FMEM0004; investigación de incendios forestales en AGAR002PO. La comparación sirve para separar un curso tecnológico general de uno centrado en incendios forestales.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388586361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4309fa05d8f12f88",
+  "fuente_hash": "d0d84ed6110faee3",
   "origen": "meta-web"
 }

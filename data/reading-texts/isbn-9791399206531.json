@@ -1,37 +1,48 @@
 {
   "id": "isbn-9791399206531",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a escritores que desean presentar un manuscrito a una editorial y necesitan entender cómo se evalúa su viabilidad comercial. Resulta menos adecuado para quienes buscan ejercicios de escritura creativa, técnicas narrativas o herramientas para desarrollar personajes.",
+      "texto": "Álex Rosal se dirige a escritores que quieren publicar y necesitan entender los filtros de una editorial. Aporta más de 30 años de experiencia, más de 600 títulos publicados y más de 1.000 manuscritos rechazados.",
       "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Libros Libres publica esta guía en castellano, con 200 páginas y encuadernación en tapa blanda. Entre sus materiales de consulta figuran 40 preguntas dirigidas a un editor y un apéndice que examina 11 causas de rechazo editorial.",
+      "texto": "Código Editorial reúne 40 preguntas dirigidas a un editor y cierra con 11 motivos reales de rechazo en un apéndice. También explica anticipos, contratos, devoluciones y derechos de autor dentro del proceso de selección.",
       "evidencias": [
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite trabajar sobre las 200 páginas del manual, subrayar criterios de selección y tomar notas mientras se prepara una propuesta editorial. Kindle facilita consultar los apartados sobre contratos, derechos y presentación de manuscritos desde el móvil o un lector electrónico.",
+      "texto": "Álex Rosal ofrece Código Editorial en tapa blanda de Libros Libres, con 200 páginas, y también en Kindle. Ambas versiones corresponden a la guía con 40 preguntas para un editor y fecha editorial 2026-10-27.",
       "evidencias": [
+        "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aceitunas de mesa. Curso de formación.: Con ejercicios prácticos resueltos. (SIN COLECCION) es un curso práctico sobre aceitunas de mesa, mientras Código Editorial trata de manuscritos y editores. Comparten vocación formativa, pero el oficio y el problema son distintos.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788412447453"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88a59bcc71631c18",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f7c3270012425a98",
+  "origen": "meta-web"
 }

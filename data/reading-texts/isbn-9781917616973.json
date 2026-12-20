@@ -4,20 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos de thrillers que siguen La Serie de Thrillers de Danny Pearson, pues el título lo identifica como el n.º 13. Con 310 páginas en castellano, no encaja con quien busca una historia infantil ni un relato breve autoconclusivo fuera de una serie.",
+      "texto": "Danny Pearson da nombre a la serie de Cueste Lo Que Cueste: Spanish Translation of Whatever It Takes: 13 (La Serie de Thrillers de Danny Pearson), de Stephen Taylor. El título lo identifica como el n.º 13, dato clave para quien sigue el orden de la serie.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Stephen Taylor Books. Ese formato en papel resulta manejable para sus 310 páginas y permite subrayar o prestarlo, sin opción de lectura en Kindle entre los formatos disponibles.",
+      "texto": "310 páginas en tapa blanda de Stephen Taylor Books componen esta traducción al español. Cueste Lo Que Cueste: Spanish Translation of Whatever It Takes: 13 (La Serie de Thrillers de Danny Pearson) consta solo en ese formato.",
       "evidencias": [
-        "formatos_disponibles",
+        "numero_paginas",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El maestro de los enigmas: la caja del dragón (THRILLER Y MISTERIO) comparte thriller y misterio, con un enigma y una caja del dragón en el título. Cueste Lo Que Cueste: Spanish Translation of Whatever It Takes: 13 (La Serie de Thrillers de Danny Pearson) se presenta como entrega de una serie con Danny Pearson.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387595586"
       ]
     }
   ],

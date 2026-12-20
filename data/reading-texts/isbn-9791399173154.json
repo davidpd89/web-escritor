@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que prefieren libros breves, de 144 páginas, como Lamento: 61 (Tour de force), de Madame Nielsen. Se lee en pocas sesiones y no exige seguir una saga. Queda fuera quien busque fantasía, misterio o una trama larga con muchos personajes.",
+      "texto": "Lamento: 61 (Tour de force), de Madame Nielsen, pertenece a la narrativa contemporánea para adultos. El título lo identifica con el número 61 de Tour de force, un dato relevante para lectores que siguen las publicaciones de esta colección.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, así que se lee en papel en sus 144 páginas. Su brevedad lo hace manejable para llevarlo encima sin peso.",
+      "texto": "Las 144 páginas de Lamento: 61 (Tour de force) se presentan en tapa blanda. Editorial Minúscula publica esta edición en castellano, identificada con el ISBN 9791399173154, correspondiente a la obra de Madame Nielsen.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vivac: 60 (Tour de force) es la comparación más cercana con Lamento: 61 (Tour de force) por su pertenencia a la misma colección de narrativa contemporánea. La obra de Gabrielle Filteau-Chiba lleva el número 60 y la de Madame Nielsen el 61; se trata de títulos distintos dentro de Tour de force, no de entregas identificadas como una misma historia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399173147"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "039896a0f705fa04",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

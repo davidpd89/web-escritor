@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de romance que buscan una novela de Ali Hazelwood de 432 páginas. Quien evite el romance contemporáneo o prefiera lecturas muy breves puede no encajar.",
+      "texto": "Ali Hazelwood cruza química y amor en el romance que publica Contraluz. La química del amor anuncia ese vínculo entre ciencia y relación desde el título.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, con 432 páginas. Esa encuadernación aguanta mejor la relectura y el regalo que una edición flexible.",
+      "texto": "432 páginas reúne Contraluz en tapa dura. La química del amor no suma tapa blanda ni Kindle en los formatos recogidos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La hipótesis del amor, de Ali Hazelwood, comparte autora y juego entre ciencia y amor. La química del amor desplaza la hipótesis hacia la química.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419822178"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ddcf453a5968e72d",
+  "fuente_hash": "fd46231c36d3fabd",
   "origen": "meta-web"
 }

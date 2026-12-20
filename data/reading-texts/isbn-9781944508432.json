@@ -1,30 +1,43 @@
 {
   "id": "isbn-9781944508432",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca entrevistas sobre arte y diseño, reunidas por Virgen Gutiérrez en un volumen de 293 páginas. Cada entrevista puede leerse por separado, así que sirve tanto para una lectura seguida como para consultar una conversación concreta. Quien prefiera ficción, o un manual técnico de arte y diseño, encontrará otro tipo de libro.",
+      "texto": "Virgen Gutiérrez reúne entrevistas en Con voz de mujer: Entrevistas, vinculado a arte y diseño. La forma dialogada define el acercamiento, con voces femeninas como centro del título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para leer sus 293 páginas en casa o fuera. Su extensión permite leer las entrevistas por partes, sin necesidad de seguir un orden estricto.",
+      "texto": "Argus-a Artes y Humanidades/arts & Humanities lo fechó el 2022-04-16 en tapa blanda, con 293 páginas en castellano. El ISBN 9781944508432 identifica esa presentación, única entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Evita mirada: Modos de ver a Eva Perón también pone el foco en una figura femenina. Aquí, en cambio, Virgen Gutiérrez trabaja con entrevistas, como anuncia Con voz de mujer: Entrevistas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781944508487"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce5bda59b259a2be",
+  "fuente_hash": "7b0705577956b544",
   "origen": "meta-web"
 }

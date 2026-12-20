@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un clásico ilustrado en una edición breve de 104 páginas, firmada por Antoine de Saint-Exupéry y Pedro Oyarbide. No encaja igual si se busca una edición pensada solo para los más pequeños o una versión desplegable, porque esta se presenta como literatura ilustrada en tapa dura.",
+      "texto": "Antoine de Saint-Exupéry y Pedro Oyarbide aparecen en El principito (Literatura ilustrada). La referencia a Literatura ilustrada distingue esta presentación de una edición solo textual.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 104 páginas quedan como objeto para guardar, releer y regalar sin depender de una pantalla. En Kindle, el mismo título se lleva en el móvil o en un lector y ocupa menos en un viaje o en una mochila ya cargada.",
+      "texto": "104 páginas en tapa dura ofrece Lunwerg Editores para El principito (Literatura ilustrada), de Antoine de Saint-Exupéry y Pedro Oyarbide. También hay Kindle, así que la alternativa es entre el impreso ilustrado en tapa dura y la edición digital.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El rayo que no cesa (Literatura ilustrada), también con Pedro Oyarbide, aunque allí la autoría principal es Miguel Hernández y no Antoine de Saint-Exupéry. Frente a El Principito (Pop-up Edition) / The Little Prince: Con ilustraciones desplegables y el texto íntegro de la obra (Biblioteca Saint-Exupéry), esta edición no anuncia ilustraciones desplegables.",
+      "texto": "El rayo que no cesa (Literatura ilustrada) comparte colección y a Pedro Oyarbide, pero su autor es Miguel Hernández. El principito: Incluye las acuarelas del autor se centra en las acuarelas de Antoine de Saint-Exupéry, rasgo que no anuncia El principito (Literatura ilustrada).",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387761905",
         "isbn-9788418797453",
-        "isbn-9788498386707"
+        "isbn-9788408317449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "975fc2284864e482",
+  "fuente_hash": "73b87d66d0be8c31",
   "origen": "meta-web"
 }

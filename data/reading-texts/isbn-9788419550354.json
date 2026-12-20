@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Silvia Bezos es la autora de un volumen de 144 páginas en formato gráfico. Quien busque una novela solo en texto o una lectura muy extensa tendrá aquí una propuesta distinta, breve y visual.",
+      "texto": "Manos de pobre: 10 (Aristas Gráfica), de Silvia Bezos, pertenece a una colección de narrativa gráfica y tiene 144 páginas. El título la identifica con el número 10 de Aristas Gráfica, y su clasificación editorial la relaciona tanto con el cómic como con la narrativa contemporánea.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "144 páginas en tapa dura aguantan mejor el hojeo repetido y el préstamo. Al constar solo ese formato, la lectura queda ligada al ejemplar físico y a ver las páginas a tamaño completo.",
+      "texto": "Aristas Martínez edita Manos de pobre: 10 (Aristas Gráfica) en tapa dura, con 144 páginas. El volumen de Silvia Bezos está publicado en castellano y lleva el número 10 dentro de la colección Aristas Gráfica.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bloom nº 01 (Cómic infantil juvenil), de Kevin Panetta y Savanna Ganucheau, comparte con Manos de pobre: 10 (Aristas Gráfica) el formato de narración gráfica. Bloom se identifica como cómic infantil juvenil y lleva el número 01, mientras que la obra de Silvia Bezos figura en Aristas Gráfica con el número 10 y se relaciona editorialmente con la narrativa contemporánea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413426129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5e71c5ed2b51f93e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Desarrollo personal y Psicología que buscan un texto de 192 páginas sobre seguir adelante cuando rendirse parece tener sentido. No encaja con quien busque una novela o una lectura de ficción, porque la obra de Andrea Snowy se plantea como manifiesto.",
+      "texto": "Andrea Snowy titula Manifiesto de los que seguimos aquí: A pesar de que rendirse tenga sentido un texto de 192 páginas. Habla a quien se reconoce en seguir aquí pese a la tentación de rendirse que anuncia el subtítulo.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "autores",
         "titulo",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, cómoda para subrayar, doblar una esquina o llevar en el bolso. Con 192 páginas, es un volumen manejable para leer en trayectos cortos y retomarlo sin cargar peso.",
+      "texto": "Manifiesto de los que seguimos aquí: A pesar de que rendirse tenga sentido, de Andrea Snowy, salió en Ediciones Martínez Roca el 8 de abril de 2026. Son 192 páginas en tapa blanda en castellano, con Kindle como única alternativa. No consta audiolibro para el manifiesto de Andrea Snowy.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acompañar es cuidar: Sostener en la enfermedad, llorar la pérdida y estar en los momentos difíciles, de Dra. Elia Martínez, se orienta a acompañar a otra persona. Manifiesto de los que seguimos aquí se dirige a los que siguen, un nosotros distinto al trabajo sobre inseguridad de Casi siempre me caigo bien: Guía práctica y cuaderno de trabajo para superar la inseguridad y reconstruir tu autoestima, de Maria Romar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410467712",
+        "isbn-9788409954193"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd9063a677252ae5",
+  "fuente_hash": "0fb42a5f662e9955",
   "origen": "meta-web"
 }

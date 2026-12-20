@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer no ficción sobre Puerto Hurraco, contada por Luis Roso en un libro de 416 páginas. No encaja con quien busque una novela, porque el libro se presenta como no ficción y se apoya en un caso real.",
+      "texto": "Luis Roso aborda Puerto Hurraco desde el espectáculo del horror, como indica el subtítulo. Quien busca no ficción sobre un caso real con ese enfoque mediático encuentra aquí el planteamiento.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 416 páginas se prestan a una lectura pausada y a subrayar pasajes. En Kindle se lleva entero en el móvil y facilita consultar el texto fuera de casa sin cargar con el volumen.",
+      "texto": "416 páginas en tapa blanda publica Ediciones B para Puerto Hurraco: El espectáculo del horror (No ficción), de Luis Roso. El Kindle es la alternativa digital a esa edición impresa extensa. No hay tapa dura ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aduana: La historia real del policía que vendió el Estado al narcotráfico (No Ficción) comparte el relato de un hecho real con implicación pública. Puerto Hurraco: El espectáculo del horror (No ficción) se centra en Puerto Hurraco y en su conversión en espectáculo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408319054"
       ]
     }
   ],

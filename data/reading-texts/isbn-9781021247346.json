@@ -1,35 +1,38 @@
 {
   "id": "isbn-9781021247346",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gaceta Médica De México, Volume 44..., de Comisión Científica, encaja con quien consulta historia y ciencia a través de una gaceta médica. Sus 466 páginas no encajan con quien busque una lectura breve o un manual médico actual.",
+      "texto": "Comisión Científica aparece como autora de Gaceta Médica De México, Volume 44..., con 466 páginas. Es una gaceta médica adulta seriada, y el Volume 44 lo sitúa en un punto concreto de la colección de esa cabecera.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 466 páginas se prestan a la consulta por secciones y a la lectura en mesa. Es la única opción disponible, por lo que no hay que decidir entre tapa dura, Kindle o audiolibro.",
+      "texto": "466 páginas en tapa blanda forman Gaceta Médica De México, Volume 44..., de Comisión Científica. Legare Street Press lo editó el 2023-07-18 en castellano y es el único formato disponible.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Gaceta Médica De México, Volume 4..., de Comisión Científica, comparte autoría, serie y materia de gaceta médica. Este volumen es el Volume 44..., con 466 páginas, mientras el otro volumen lleva otra numeración dentro de la misma serie. Quien consulta uno por historia y ciencia encontrará en el otro la misma clase de consulta, con un contenido distinto por volumen.",
+      "texto": "Gaceta Médica De México, Volume 4..., de Comisión Científica, comparte cabecera y autoría colectiva con este título. Aquí el volumen es Volume 44, con 466 páginas, mientras el afín corresponde a Volume 4.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781021251626"
@@ -38,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f3cd83b9f3e7f0f",
+  "fuente_hash": "9b9a0f70a30cb140",
   "origen": "meta-web"
 }

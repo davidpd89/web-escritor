@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en modificar hábitos relacionados con la salud, las relaciones personales y el bienestar. Liz Moody aborda estos ámbitos desde una propuesta de desarrollo personal vinculada a la ciencia; no es una obra centrada exclusivamente en alimentación o crianza.",
+      "texto": "Liz Moody articula en 368 páginas un repertorio de pautas sobre salud, bienestar y relaciones bajo el título 100 formas de cambiar tu vida: La ciencia detrás de potenciar la salud, la felicidad, las relaciones y el éxito / 100 Ways to Change Your Life: La ... la felic idad, las relaciones y el éxito. Encaja con quien busca un catálogo numerado de hábitos antes que un único método narrativo.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Vintage Espanol se presenta en tapa blanda y contiene 368 páginas en castellano. Es una opción física para consultar distintos apartados y volver a ellos durante la lectura, sin necesidad de un dispositivo electrónico.",
+      "texto": "Vintage Espanol ofrece esta obra de 368 páginas en Tapa blanda como único formato disponible en la ficha. La edición registrada es Tapa blanda · Vintage Espanol, asociada al ISBN 9798890981776 en el catálogo.",
       "evidencias": [
         "editorial",
         "edicion",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Más mujer, menos drama: Cómo vivir la menopausia sin perderte entre los cambios del cuerpo, las emociones y la pareja, de Marien Figueredo García, este título reparte su atención entre varios ámbitos vitales en lugar de centrarse en la menopausia. Frente a Entre hormonas y comilonas, de Juan Llorca, Melisa Gómez, no se limita a la alimentación infantil y familiar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409916429",
+        "isbn-9788419820143"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "33e20b74d9110e3b",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

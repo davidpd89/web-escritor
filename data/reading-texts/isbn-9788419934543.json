@@ -1,30 +1,40 @@
 {
   "id": "isbn-9788419934543",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bioagroquímicos para una agricultura sostenible reúne a Simón Navarro García, Ginés Navarro García y Gabriel Pérez Lucas en 316 páginas. Sirve a formación agrícola técnica y no a huerto doméstico sin base química.",
+      "texto": "Simón Navarro García, Ginés Navarro García y Gabriel Pérez Lucas tratan los bioagroquímicos para una agricultura sostenible. El tema une productos agroquímicos y sostenibilidad agrícola.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Simón Navarro García, Ginés Navarro García y Gabriel Pérez Lucas firman Bioagroquímicos para una agricultura sostenible en tapa blanda de Ediciones Mundi-prensa, con 316 páginas. Es el manual más extenso de este grupo, pensado para estudio y consulta técnica continuada. La cubierta flexible reduce algo el peso, pero su uso natural es la mesa de trabajo.",
+      "texto": "Bioagroquímicos para una agricultura sostenible reúne 316 páginas en tapa blanda de Ediciones Mundi-prensa. No constan Kindle ni audiolibro entre los formatos disponibles. La publicación editorial en castellano es del 16 de febrero de 2026.",
       "evidencias": [
-        "autores",
         "titulo",
-        "formatos_disponibles",
+        "numero_paginas",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abonado y fertilización en agricultura ecológica-AGAU001PO, de Elsa Rubio Duce, comparte la agricultura como campo. Difiere porque se centra en abonado y fertilización ecológica, no en bioagroquímicos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388586422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b91ce8478f51664",
+  "fuente_hash": "071a418c506bc493",
   "origen": "meta-web"
 }

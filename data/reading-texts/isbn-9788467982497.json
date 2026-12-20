@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elden Ring 09. La senda del arbol aureo: 9 está orientado a quienes disfrutan de la fantasía contada mediante viñetas. El título lo identifica como el n.º 9, de modo que encaja menos con lectores que buscan una primera entrega o una novela convencional.",
+      "texto": "El título lo identifica como el n.º 9 de Elden Ring 09. La senda del arbol aureo: 9, entrega en formato de cómic firmada por Nikiichi Tobita y Elden Ring. Publicada por Norma Editorial en 2026-10-02, encaja con quienes siguen esta serie dentro de Fantasía y Cómic y novela gráfica.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 162 páginas, la edición en tapa blanda resulta manejable para llevarla fuera de casa. El ejemplar físico permite conservar la narración gráfica en papel y reunir los distintos volúmenes en una estantería.",
+      "texto": "Norma Editorial publica Elden Ring 09. La senda del arbol aureo: 9 en tapa blanda con 162 páginas en castellano. Es la única opción recogida en la ficha bajo el sello Tapa blanda · Norma Editorial.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias",
-        "titulo"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte universo de partida con Elden Ring distant tales between 01, de HARUICHI, Fromsoftware Inc, aunque aquí la numeración corresponde al noveno volumen de la línea. Frente a Ataque a los titanes 25 (Nuevo pvp), de Hajime Isayama, se apoya en el imaginario propio de Elden Ring en lugar de la guerra de titanes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467984507",
+        "isbn-9788467978339"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eac0de303c772f06",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

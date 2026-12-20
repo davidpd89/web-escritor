@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los recuerdos de Búho encaja con familias interesadas en compartir lecturas infantiles relacionadas con el bienestar personal. Sus 40 páginas permiten plantear sesiones de lectura acompañada, frente a quienes buscan historias juveniles de mayor extensión.",
+      "texto": "Búho y sus recuerdos dan título y centro a Los recuerdos de Búho, de Patricia Casasola, un álbum infantil de 40 páginas. Triqueta Verde lo sitúa también entre familia y crianza y autoayuda, así que la memoria de Búho se lee en clave infantil y familiar, no como relato juvenil largo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura protege las 40 páginas del libro durante su manipulación habitual. Su cubierta rígida favorece la conservación del ejemplar cuando se comparte entre adultos y niños o se utiliza en sucesivas lecturas familiares.",
+      "texto": "40 páginas en tapa dura forman la edición de Triqueta Verde, SLU de Los recuerdos de Búho, de Patricia Casasola. Publicada el 12 de marzo de 2026 en castellano, no ofrece tapa blanda ni formato digital entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
         "numero_paginas",
-        "categorias",
+        "formatos_disponibles",
+        "fecha_publicacion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los abrazos de la abuela (¡Me encantan los abrazos!), de Anna MILBOURNE, pone el foco en la abuela, mientras Los recuerdos de Búho lo pone en Búho. Los dos son álbumes infantiles breves con un vínculo afectivo como eje visible en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781836068334"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a084126e73a1434d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,27 +1,42 @@
 {
   "id": "isbn-9791388349904",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a estudiantes y profesionales interesados en la sostenibilidad de las infraestructuras viarias y la reducción de emisiones asociadas a los pavimentos asfálticos. Su especialización temática lo aleja de quienes buscan una introducción general a los problemas medioambientales.",
+      "texto": "Pavimentos asfálticos e infraestructura vial delimitan este trabajo firmado por Daniel Isaac Villalobos Guizar y siete coautores más. Interesa a quien estudia descarbonización aplicada a carreteras, en un texto técnico de 100 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un volumen técnico de 100 páginas manejable para el estudio y la consulta presencial. El soporte impreso permite marcar apartados y realizar anotaciones durante la lectura.",
+      "texto": "Descarbonización de pavimentos asfálticos. Sostenibilidad de infraestructura vial sale en tapa blanda de Liberlibro.com A.c. con 100 páginas. Es una edición en castellano fechada el 26 de noviembre de 2026 y el único formato disponible.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Planeación y desarrollo de centros de distribución: Enfoque integral comparte el carácter técnico y colectivo de un manual aplicado. Este libro se concentra en pavimentos asfálticos y descarbonización vial, frente a los centros de distribución que nombra aquel título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388349522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d44697333a928796",
-  "origen": "chatgpt-web"
+  "fuente_hash": "796ab7ff0e0343dd",
+  "origen": "meta-web"
 }

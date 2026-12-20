@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de terror que buscan una novela corta de 134 páginas con atmósfera de misterio. No encaja con quien quiere infantil o novela histórica extensa, porque Carcoma se incluye en narrativa contemporánea, terror y misterio para público adulto.",
+      "texto": "Carcoma es una obra de terror de Layla Martínez que también se relaciona con el misterio y la narrativa contemporánea. Su clasificación sitúa la lectura en el terreno de la inquietud y la intriga, mientras que el título utiliza la carcoma como imagen central.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 134 páginas hacen una lectura compacta y fácil de llevar. En Kindle, Carcoma, de Layla Martínez, se lee completo en el móvil y permite ajustar letra para lectura nocturna sin tapa dura de por medio.",
+      "texto": "Carcoma puede elegirse en tapa blanda o Kindle. La edición impresa de Amor de Madre Editoras reúne 134 páginas en castellano, mientras que Kindle ofrece la obra en formato digital. Su publicación está fechada el 2021-09-23 y el ISBN es 9788494704376.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Días oscuros: 52 (Noches Negras) comparte con Carcoma su vinculación con la narrativa de terror y el uso de imágenes inquietantes en el título. Thomas Olde Heuvelt introduce la oscuridad y la referencia a Noches Negras, mientras que Layla Martínez utiliza la carcoma como elemento que sugiere deterioro y destrucción progresiva.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387690397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6a9e0c1c40cc62f6",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

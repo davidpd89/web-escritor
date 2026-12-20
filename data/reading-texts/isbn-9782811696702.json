@@ -4,19 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen series de cómic de fantasía y quieren continuar la historia en un tomo de 128 páginas. Quien no haya leído los volúmenes anteriores puede perderse, porque el título lo identifica como el n.º 5.",
+      "texto": "El título lo identifica como el n.º 5 de The witch and the beast, de Kousuke Satake, en Seinen - The witch and the beast. Quien sigue la serie llega aquí a su quinta entrega en castellano.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, el formato habitual para coleccionar la serie y leer sus 128 páginas en una sentada. Su tamaño lo hace fácil de guardar junto a los demás volúmenes.",
+      "texto": "128 páginas en tapa blanda forman la quinta entrega que anuncia The witch and the beast, 5 (Seinen - The witch and the beast), de Kousuke Satake. Pika Ediciones publica esta edición en castellano el 21 de mayo de 2026 dentro de Seinen - The witch and the beast. Es el único formato disponible, sin Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dead Mount Death Play 8 (Seinen) comparte la etiqueta Seinen y la numeración de serie, con su entrega 8. Kousuke Satake va por el 5 de The witch and the beast, tres números por detrás en su propia serie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410305946"
       ]
     }
   ],

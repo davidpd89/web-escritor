@@ -4,40 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores curiosos por la ciencia y por la vida microscópica, que disfruten de una narración con humor y personajes inventados. No encaja con quien busque un manual de biología o una explicación directa sin ficción, porque la historia sigue a un bacilo que emprende erigir una civilización.",
+      "texto": "Con 146 páginas y un enfoque que mezcla ciencia con una prótesis de titanio, esta entrega de Basilio Cocacy encaja con quienes buscan divulgación fuera del molde académico. Forma parte de Ciencia Popular y su tono resulta accesible para lectores adultos atraídos por metáforas anatómicas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La megápolis oculta: 01 (Ciencia Popular), de Basilio Cocacy, aborda el mundo microscópico a partir de una prótesis de titanio colocada en el cuerpo. Presenta a Bacilio, un bacilo solitario, y a Cocca, con quienes edifica construcciones de polímeros regidas por el orden, el intercambio de especias y la armonía.",
+      "texto": "Dentro del cuerpo humano, un implante metálico de titanio alberga a Bacilio y a Cocca mientras erigen estructuras de polímeros. La obra articula el orden, el intercambio de especias y la concordia como ejes narrativos. Con ello, Basilio Cocacy expone nociones de ciencia a través de una metáfora microscópica.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en la edición de Letrame de 146 páginas, un formato ligero para un primer volumen de la serie Ciencia Popular. Su extensión permite leerlo seguido en una o dos sesiones, sin que resulte pesado para llevarlo en el bolso o la mochila y retomarlo en trayectos cortos. Al ser el volumen 01, también sirve para probar si el enfoque de Basilio Cocacy encaja antes de seguir la serie.",
+      "texto": "Publicado por Letrame S.l. en castellano el 26 de octubre de 2026, este ejemplar reúne 146 páginas bajo encuadernación en tapa blanda. La ficha registra Tapa blanda como única opción de lectura disponible para el ISBN 9791370631765.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Con vida: Una anatomía alternativa del cuerpo humano, de Gabriel Weston, este volumen recurre a personajes microscópicos en una prótesis de titanio en vez de centrarse solo en el recorrido clínico. Con Caos y Orden, de Antonio Escohotado, comparte el interés por cómo se organiza un sistema, aunque aquí el foco está en el cuerpo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419851895",
+        "isbn-9781730958878"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eb25a5588bf1c0e5",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

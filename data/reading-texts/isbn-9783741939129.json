@@ -1,34 +1,47 @@
 {
   "id": "isbn-9783741939129",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Gainsborougn (LOS GRANDES MAESTROS DEL ARTE), de Ruth Dangelmaier, dentro de arte y diseño. No es una novela ni un libro de lectura breve: son 216 páginas en castellano para consultar por interés en el tema.",
+      "texto": "Ruth Dangelmaier escribe Gainsborougn (LOS GRANDES MAESTROS DEL ARTE), centrado en ese nombre propio. Sus 216 páginas lo sitúan como monografía breve dentro de la serie de Konemann.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Gainsborougn (LOS GRANDES MAESTROS DEL ARTE), de Ruth Dangelmaier, se compra en tapa dura en la edición en castellano de Konemann. Sus 216 páginas quedan en un volumen para abrir en una mesa, volver a una parte concreta y dejarlo en la estantería junto a otros libros de arte y diseño. Para regalarlo, el papel evita depender de que quien lo recibe lea en pantalla.",
+      "texto": "Gainsborougn (LOS GRANDES MAESTROS DEL ARTE), de Ruth Dangelmaier, lleva el ISBN 9783741939129 en Konemann. La edición en castellano, fechada el 17 de marzo de 2026, tiene 216 páginas en tapa dura y no cita edición digital. Se clasifica en arte y diseño dentro de LOS GRANDES MAESTROS DEL ARTE. La única vía para esta monografía de Ruth Dangelmaier es ese impreso de 216 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
+        "isbn13",
         "editorial",
-        "sinopsis_editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "formatos_disponibles",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gauguin (LOS GRANDES MAESTROS DEL ARTE), de Armelle Femelat, comparte serie con Gainsborougn (LOS GRANDES MAESTROS DEL ARTE) y cambia de artista y de autor. Art of rome (ARTE), de Ruth Dangelmaier, mantiene la firma de Ruth Dangelmaier pero pasa a la serie ARTE.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9783741937378",
+        "isbn-9783741939259"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03734972910d3d37",
+  "fuente_hash": "50ee2b41f71b18a7",
   "origen": "meta-web"
 }

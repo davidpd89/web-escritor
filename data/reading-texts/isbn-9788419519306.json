@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de narrativa contemporánea que buscan una novela de 266 páginas de José Antonio Gómez de Toro. No encaja con quien prefiera poesía, ensayo o literatura infantil.",
+      "texto": "José Antonio Gómez de Toro publica Puñales que matan mal dentro de narrativa contemporánea. Quien busca una novela contemporánea de 266 páginas, con un título centrado en puñales, tiene aquí esa propuesta.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda de Editorial La Calle, adecuada para una novela contemporánea de 266 páginas de lectura seguida. Se lleva en bolso o mochila y se dobla mejor que una tapa dura al leer en transporte. Quien prefiera leer en pantalla debe saber que no figura Kindle entre los formatos.",
+      "texto": "Puñales que matan mal, de José Antonio Gómez de Toro, consta solo en tapa blanda de Editorial La Calle. Son 266 páginas en castellano, con fecha 2025-01-08, y no hay edición en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "editorial",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Animales salvajes, de Ana H. Camacho, se acerca a Puñales que matan mal por un título breve y contundente en narrativa contemporánea. Se diferencia en la imagen central: animales frente a puñales, y en la autoría de José Antonio Gómez de Toro.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419519337"
       ]
     }
   ],

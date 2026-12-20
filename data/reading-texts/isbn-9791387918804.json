@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mocchi-au-lait y Majoccoid firman Mi primer amor es una chica (Manga Yuri), romance juvenil en cómic. Gustará a quien lee manga romántico; quien busque novela en prosa encontrará narración visual.",
+      "texto": "Mocchi-au-lait y Majoccoid firman Mi primer amor es una chica (Manga Yuri), romance juvenil en cómic. El primer amor entre chicas que anuncia el título marca el centro de la historia.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mi primer amor es una chica (Manga Yuri), de Mocchi-au-lait y Majoccoid, llega en tapa blanda de Planeta Cómic con 408 páginas, un grosor que se nota al sostenerlo durante una sesión larga. En papel se sigue bien el romance juvenil viñeta a viñeta, pero conviene leerlo sentado y con apoyo para no forzar el lomo. Si se lleva fuera de casa, pide mochila amplia; en casa, su extensión da para avanzar por tramos sin terminarlo de una sentada.",
+      "texto": "408 páginas en tapa blanda componen Mi primer amor es una chica (Manga Yuri), de Mocchi-au-lait y Majoccoid, en Planeta Cómic. Publicado el 2026-01-28 en castellano, es un tomo extenso de cómic juvenil que solo figura en tapa blanda, sin otra encuadernación ni formato digital entre los disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde florecen los cerezos (Manga Yuri), de Tokuwotsumo, comparte la etiqueta Manga Yuri. Café Liebe nº 12 (Manga Yuri), de Miman, se diferencia por ser una entrega numerada de otra serie.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387921880",
+        "isbn-9791387920340"
       ]
     }
   ],

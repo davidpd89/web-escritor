@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue el Romance en Cómic y novela gráfica de Saka Mikami y quiere continuar la serie. El título lo identifica como el n.º 18, así que quien no haya leído los volúmenes previos entra a mitad de la historia.",
+      "texto": "El título lo identifica como el n.º 18 de la obra de Saka Mikami, dirigido a lectores que ya conocen el desarrollo de la serie. Su encaje depende de continuar el hilo narrativo acumulado antes de este tramo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, con 192 páginas que facilitan llevarlo y colocarlo junto al resto de la colección. La edición es de Milky Way Ediciones y se publicó el 2026-08-27.",
+      "texto": "Tapa blanda de 192 páginas es la única presentación de La nobleza de las flores, vol. 18 en Milky Way Ediciones. Sin edición Kindle ni audiolibro en el catálogo, la experiencia de lectura queda fijada en ese tomo de 192 páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "fecha_publicacion"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Enlazado con La nobleza de las flores, vol. 19, de Saka Mikami, comparte el mismo sello y formato de serie, aunque avanza al siguiente escalón cronológico. Respecto a La nobleza de las flores, vol. 22, de Saka Mikami, pertenece al mismo universo autoral pero se sitúa cuatro entregas por detrás.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388055980",
+        "isbn-9791388495519"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8ee6d185d8a0eb2a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

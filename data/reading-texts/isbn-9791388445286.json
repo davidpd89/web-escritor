@@ -4,31 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en castellano en formato breve para leer por partes. No encaja con quien busca novela, relato largo o ensayo, porque Sembrando bambú, de Inmaculada Pérez García, es poesía de 120 páginas editada por Exlibric.",
+      "texto": "Sembrando bambú, de Inmaculada Pérez García, es una obra de poesía para lectores adultos interesados en este género literario. El título utiliza la imagen del bambú y la acción de sembrar como referencias de una publicación poética de Exlibric.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa blanda, con 120 páginas según Exlibric. Ese volumen de Sembrando bambú, de Inmaculada Pérez García, en tapa blanda en castellano, cabe en bolso y se lee en dos ratos sin pantallas. Al no existir en Kindle, no hay lectura en el móvil ni opción de audiolibro.",
+      "texto": "Sembrando bambú tiene 120 páginas en tapa blanda. Exlibric publica esta edición de Inmaculada Pérez García en castellano, con el ISBN 9791388445286 y fecha del 21 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
         "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "autores",
         "idioma",
-        "formato_edicion"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El sombrero de bambú (sandogasa), de Miguel Fernández Rivero, comparte con Sembrando bambú la presencia del bambú como elemento central del título. El primero lo vincula con un sombrero identificado como sandogasa; Inmaculada Pérez García utiliza la acción de sembrarlo en una obra clasificada como poesía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388445224"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d53072d094bc62a8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

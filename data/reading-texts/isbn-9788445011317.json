@@ -4,36 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Fantasía y Aventuras que siguen los Reinos Olvidados y buscan una novela de 352 páginas. El título lo identifica como el n.º 01/06, así que quien prefiera empezar una serie por el principio tiene aquí ese punto de entrada.",
+      "texto": "Desintegracion abre Guerra de la reina ara?A, la 01/06, de R. A. Salvatore, Richard Lee Byers, en D&d reinos olvidados. El título lo identifica como el n.º 01/06, punto de entrada a esa guerra en 352 páginas de fantasía y aventuras.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, práctica para leer una novela de 352 páginas en casa o de viaje. Ese formato pesa menos que un volumen rígido y facilita guardar el libro junto a otros de la serie.",
+      "texto": "Minotauro edita las 352 páginas en tapa blanda y también en Kindle. No consta audiolibro para Desintegracion, de R. A. Salvatore, Richard Lee Byers.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con La Guerra de la Reina Araña nº 04/06 Extinción: 4 (D&D Reinos Olvidados) porque ambos pertenecen a la misma secuencia numerada dentro de D&D Reinos Olvidados. También se acerca a Los compañeros (D&D Reinos Olvidados) por compartir ese mundo, aunque aquel título no lleva la numeración 01/06 de este.",
+      "texto": "La Guerra de la Reina Araña nº 02/06 Insurrección: 2 (D&D Reinos Olvidados) continúa la numeración que Desintegracion inicia como 01/06. Los compañeros (D&D Reinos Olvidados) comparte mundo, pero su título no lo sitúa en esa secuencia numerada de la Reina Araña.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788445010884",
-        "isbn-9788445022702"
+        "isbn-9788445022702",
+        "isbn-9788445010907"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "33aa296f2bee18db",
+  "fuente_hash": "be0df1f2b9eef67d",
   "origen": "meta-web"
 }

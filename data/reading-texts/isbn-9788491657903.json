@@ -1,28 +1,47 @@
 {
   "id": "isbn-9788491657903",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en comprender el significado de las celebraciones cristianas y su relación con la fe. Su perspectiva pastoral responde menos a quienes buscan una aproximación histórica o exclusivamente cultural a las religiones.",
+      "texto": "La liturgia cristiana ocupa el centro para lectores que quieren entender la celebración más allá de ritos y ceremonias. Jaume Gonzalez Padros escribe desde su trabajo como sacerdote en Barcelona y profesor de Teología.",
       "evidencias": [
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Misterio pascual, sacramentos y año litúrgico aparecen entre los grandes temas tratados. También aborda la oración de la Iglesia y los desafíos actuales de las comunidades cristianas, con textos breves.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 189 páginas en castellano. La organización en textos breves permite alternar la lectura continuada con consultas puntuales sobre distintas cuestiones litúrgicas.",
+      "texto": "189 páginas componen la edición en castellano de CPL Editorial Centre Pastoral Liturgica. El formato disponible es tapa blanda para El aliento de la vida de la iglesia.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Formacion liturgica comparte el interés por la liturgia, aunque se apoya en el Congreso de Liturgia de Asís y en Romano Guardini. El aliento de la vida de la iglesia, en cambio, ordena textos breves sobre sacramentos, año litúrgico y oración.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491657897"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3836f462351ef78f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4717d70cdec7717e",
+  "origen": "meta-web"
 }

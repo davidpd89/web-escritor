@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan una historia de amor y memoria, como anuncia el título de Emilia Bolinches. Sus 624 páginas no encajan con quien quiere una lectura breve ni con quien evita el tema amoroso.",
+      "texto": "El amor y la memoria son los ejes narrativos de CARTAS MARCADAS - Una historia de amor y memoria, de Emilia Bolinches. El título relaciona ambos asuntos y utiliza la expresión cartas marcadas como elemento identificador de la historia. La obra pertenece a la narrativa contemporánea y plantea una ficción centrada en esos temas.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, así que la elección es leer sus 624 páginas en papel y en un solo volumen. Ese grosor lo hace menos cómodo para llevar a diario que una edición digital, que no figura entre los formatos disponibles.",
+      "texto": "CARTAS MARCADAS - Una historia de amor y memoria tiene 624 páginas en tapa blanda con formato Bunko. Editorial Posidonia publica esta edición en castellano de la novela de Emilia Bolinches. El ejemplar está identificado con el ISBN 9788412984477.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las alas de la mariposa - Una historia de cuatro mujeres, de superáción y valentía, de Elena Casañ Aparicio, comparte con CARTAS MARCADAS - Una historia de amor y memoria el interés por las experiencias personales y sus consecuencias emocionales. La diferencia está en el conflicto anunciado: Elena Casañ Aparicio centra su historia en cuatro mujeres y la superación, mientras que Emilia Bolinches vincula el amor con la memoria.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387868673"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8a98b26e40a5412c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,32 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las recopilaciones literarias centradas en asuntos cotidianos. Su estructura de antología responde a una búsqueda distinta de la de quienes prefieren una novela con una trama continua.",
+      "texto": "Antologías firmadas por Luis Tejada Cano atraen a lectores de textos breves sobre el día a día. Reúne 328 páginas en una entrega fechada el 18 de agosto de 2026.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La antología reúne textos de Luis Tejada Cano alrededor de las pequeñas cuestiones de la vida diaria. El planteamiento permite acercarse a su producción literaria mediante una selección de escritos de un mismo autor.",
+      "texto": "El volumen agrupa piezas reunidas bajo Menudas cosas cotidianas: Antología Luis Tejada / Little Everyday Things: Luis Tejada Anthology, con foco en observaciones diarias. Su registro se sitúa entre el ensayo y la catalogación editorial en relatos.",
       "evidencias": [
         "titulo",
-        "autores"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne la antología en 328 páginas. Su organización como recopilación permite distribuir la lectura en distintas sesiones y regresar a textos concretos sin necesidad de recorrer nuevamente todo el volumen.",
+      "texto": "Tapa blanda es la única encuadernación registrada en este catálogo para la referencia 9789585573635. Consta de 328 páginas en español.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
+        "isbn13",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Entre cachacos: 1954-1955 / Among the Cachacos: 1954-1955: 2 (OBRA PERIODÍSTICA) comparte el trabajo sobre piezas breves y crónicas de archivo, frente a la selección antológica de Luis Tejada Cano. Notas de prensa / Press Releases: 5 (OBRA PERIODÍSTICA) mantiene un pulso más ligado a la nota puntual que al recorrido de 328 páginas de este tomo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789588894164",
+        "isbn-9789588894256"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "504fd6dfbc72cf3c",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

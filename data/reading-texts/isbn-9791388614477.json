@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Después de mí, yo, de Victoria de Puelles Padilla, encaja con lectores de Narrativa contemporánea que buscan una lectura breve de 158 páginas. No encaja con quien espera ensayo, biografía o una trama de género con convenciones cerradas.",
+      "texto": "Victoria de Puelles Padilla titula Después de mí, yo una narrativa contemporánea de 158 páginas. El yo repetido del título marca un relato centrado en la identidad de quien cuenta.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, en edición de Diversidad Literaria SL con 158 páginas. Esa presentación facilita llevarlo en bolso y subrayar, sin el peso de una edición más voluminosa.",
+      "texto": "158 páginas en tapa blanda forman la edición de Diversidad Literaria. Después de mí, yo no aparece en otro formato, por lo que se lee en ese volumen breve en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A pesar de todo, yo comparte con Después de mí, yo el yo como eje del título. María Macarena Clavería Mayoral lo plantea como resistencia en A pesar de todo, yo; Victoria de Puelles Padilla lo sitúa después de sí misma.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388508554"
       ]
     }
   ],

@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica y aventuras dispuestos a 616 páginas de Francisco Narla. No encaja con quien busca una novela corta o lectura juvenil breve.",
+      "texto": "Ultreia, de Francisco Narla, combina novela histórica y aventuras, y la clasificación editorial añade fantasía y narrativa contemporánea. Esa mezcla orienta a quien quiere historia novelada con componente aventurero, en un relato de largo recorrido.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 616 páginas quedan mejor protegidas para conservar y regalar. En Kindle se evita cargar un volumen grueso y se lee en el móvil o en lector electrónico.",
+      "texto": "616 páginas pesan en la decisión entre el cartoné de Istoría y el Kindle, ambos en castellano desde el 2026-03-11. El impreso es un tomo voluminoso; el digital evita cargar ese grosor concreto.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Santiago y a Suseia por compartir autor, Francisco Narla, y terreno de novela histórica. Se diferencia de Estuche saga Compostela porque Ultreia es un título individual y no un estuche.",
+      "texto": "Santiago, de Francisco Narla, y Suseia, de Francisco Narla, comparten autor con Ultreia. Estuche saga Compostela, de Francisco Narla, reúne tres novelas de lectura independiente sobre el Camino de Santiago, según su descripción.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387714475",
         "isbn-9791387714413",
-        "isbn-9791387714321"
+        "isbn-9791387714321",
+        "isbn-9791387714475"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "06ab88fd1fa46857",
+  "fuente_hash": "98ff80e9c52f7b5d",
   "origen": "meta-web"
 }

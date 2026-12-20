@@ -4,31 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la literatura de crítica social y los conflictos morales asociados a la riqueza. Encaja menos con quienes buscan una historia de aventuras, pues concede especial importancia a la conciencia del protagonista y a las consecuencias de la explotación laboral.",
+      "texto": "Boryslav en el siglo XIX y el ascenso de Herman Goldkramer articulan esta obra de Iván Frankó. Sigue a un empresario petrolero en el Imperio austriaco cuya jornada de pagos desemboca en una pesadilla de culpas y explotación.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una fábula de carácter psicológico y social sobre la codicia y la explotación laboral. Ambientada a mediados del siglo XIX, contrapone la prosperidad de un empresario petrolero con el sufrimiento de sus trabajadores. Los recuerdos y las pesadillas del protagonista introducen una dimensión íntima en el retrato del capitalismo industrial.",
+      "texto": "La fábula industrial y el cuadro de una boa constrictor sobre una gacela dan forma a Boa constrictor: 37 (Barlovento). Publicada originalmente en 1878, reúne 128 páginas centradas en el choque entre acumulación de capital y miseria obrera.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 128 páginas y permite transportar la obra sin cargar con un volumen extenso. Su extensión facilita completar la lectura en pocas sesiones o alternarla con otras obras de narrativa literaria.",
+      "texto": "Con 128 páginas en tapa blanda, Boa constrictor: 37 (Barlovento) se presenta en una única edición de Altamarea Ediciones. Lleva ISBN 9791387938772 en castellano y consta publicada el 2026-11-04. Su extensión breve concentra la obra de Iván Frankó sin variantes en tapa dura ni formato digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cerezo de mi enemigo: 39 (Barlovento), de Wang Ting-kuo comparte el sello y el retrato de figuras marcadas por el pasado y la soledad. A diferencia de ese encuentro vespertino, Boa constrictor: 37 (Barlovento) gira en torno a la fiebre del petróleo y los abusos laborales; Al faro: Nueva traducción al español: 82 (Clásicos en español), de Virginia Woolf ofrece otro acercamiento clásico centrado en la vida doméstica.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410435797",
+        "isbn-9781836472568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fbce4d06bab1c40e",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

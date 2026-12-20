@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "(A)típicas de Laura Távora de la Riva, Paula Domínguez Domínguez encaja con lectores de narrativa contemporánea que buscan textos breves de 92 páginas sobre experiencias personales. Con rasgos de autoayuda, ensayo e historia, resulta menos afín para quien busca novela extensa sin componente autobiográfico.",
+      "texto": "(A)típicas, de Laura Távora de la Riva y Paula Domínguez Domínguez, se presenta con un título breve y dos autoras. Sus 92 páginas lo sitúan como una lectura narrativa corta frente a novelas extensas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "(A)típicas de Laura Távora de la Riva, Paula Domínguez Domínguez está en Tapa blanda y Kindle en este catálogo. La Tapa blanda de Dodo Editorial, con 92 páginas, funciona para regalo y lectura rápida; el Kindle permite llevarla en el móvil y retomar fragmentos.",
+      "texto": "Dodo Editorial publica (A)típicas en tapa blanda y en Kindle, con 92 páginas en la edición impresa en castellano. Laura Távora de la Riva y Paula Domínguez Domínguez firman el texto breve. La fecha de publicación indicada es 2026-11-02 para ambas presentaciones.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Psicopompo (Panorama de narrativas) pertenece a Panorama de narrativas. (A)típicas aparece firmado por Laura Távora de la Riva y Paula Domínguez Domínguez, una autoría doble que lo diferencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788433949233"
       ]
     }
   ],

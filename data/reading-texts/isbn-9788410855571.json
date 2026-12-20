@@ -1,32 +1,44 @@
 {
   "id": "isbn-9788410855571",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El estudio de los derechos de garantía es el objeto de Tratado de los Derechos de Garantía (Gran Tratado), de Angel Carrasco Perera y Encarna Cordero Lo. Sus 2380 páginas y su carácter de tratado jurídico lo orientan hacia lectores adultos interesados en el estudio especializado del Derecho. No corresponde a una introducción breve ni a una lectura narrativa de entretenimiento.",
+      "texto": "2380 páginas sobre derechos de garantía delimitan Tratado de los Derechos de Garantía (Gran Tratado), de Angel Carrasco Perera y Encarna Cordero Lo. Quien estudia o ejerce en derecho y necesita un tratado amplio sobre esa materia encuentra aquí esa extensión y ese objeto concreto.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 2380 páginas, Tratado de los Derechos de Garantía (Gran Tratado) se presenta en tapa dura, una encuadernación apropiada para conservar una obra jurídica de esta extensión. El volumen de Aranzadi permite la consulta física y el trabajo con referencias impresas. Por su tamaño, resulta más práctico como libro de escritorio que para transportarlo diariamente.",
+      "texto": "2380 páginas en tapa dura componen Tratado de los Derechos de Garantía (Gran Tratado), de Angel Carrasco Perera y Encarna Cordero Lo, en Aranzadi. Gran Tratado aparece en el propio título y la publicación editorial es el 8 de febrero de 2026. No figura Kindle ni audiolibro entre los formatos disponibles para este volumen en castellano.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "categorias"
+        "sinopsis_editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El trabajo a tiempo parcial: análisis laboral y de seguridad social (2014-2025) (Gran tratado) comparte la referencia a Gran tratado, pero trata del trabajo a tiempo parcial entre 2014-2025. Tratado de los Derechos de Garantía (Gran Tratado) se centra, en cambio, en los derechos de garantía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410856042"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "318bc46c23aa8dc6",
-  "origen": "copilot-web"
+  "fuente_hash": "cbe54b60d85ceb0d",
+  "origen": "meta-web"
 }

@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público juvenil interesado en romance y fantasía en cómic y novela gráfica, de Wendy Martin. El título lo identifica como el n.º 2, así que no es el punto de entrada a la serie.",
+      "texto": "Volumen 2 indica continuidad en Castillos en el mar, de Wendy Martin, dentro del cómic juvenil con fantasía y romance. Conviene situarlo tras el volumen anterior por esa numeración expresa del título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato ligero para las 304 páginas de Wendy Martin en cómic y novela gráfica con romance y fantasía. Esa ligereza ayuda a llevarlo fuera de casa, aunque la cubierta flexible se marca si se dobla o se mete sin protección en una mochila. Como el título lo identifica como el n.º 2, conviene guardarlo junto al volumen anterior sin forzar el lomo.",
+      "texto": "Hachette lo edita en tapa blanda con 304 páginas. No consta otra opción entre los formatos disponibles para este volumen 2 de Wendy Martin.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "The Remarried Empress nº 01: 1 (Manhwa) también es una entrega numerada de cómic, como este volumen 2. La diferencia está en el arranque: aquel título marca el nº 01, mientras Castillos en el mar ya va por su segundo volumen.",
+      "evidencias": [
+        "titulo",
         "categorias",
-        "titulo"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387920357"
       ]
     }
   ],

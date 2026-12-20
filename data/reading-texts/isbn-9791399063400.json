@@ -4,39 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de fantasía que siguen a Fonda Lee y quieren continuar con una entrega breve de 136 páginas. Esquirlas de jade: 31 pide aceptar ese formato corto y numerado, más cercano a pieza de serie que a novela larga. No encaja con quien busca empezar por una historia extensa y cerrada sin depender de entregas previas.",
+      "texto": "Esquirlas de jade: 31 continúa la numeración de Fonda Lee con una fantasía breve de 136 páginas en castellano. Insólita Editorial la publicó el 2025-07-14 junto a aventuras y narrativa contemporánea en su clasificación, dato útil para situarla tras la entrega 30.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Insólita Editorial, con 136 páginas, sin tapa dura ni digital. Es cómodo para transportar y leer fuera de casa, y ocupa poco junto a otros tomos de Fonda Lee. Quien lo quiera para colección tendrá que conformarse con la edición flexible en papel.",
+      "texto": "136 páginas en tapa blanda forman la edición de Insólita Editorial de Esquirlas de jade: 31, de Fonda Lee. Salió el 2025-07-14 en castellano y no figura otra presentación entre los formatos disponibles.",
       "evidencias": [
-        "autores",
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación inmediata es El tallador de jade de Yanlún: 30, también de Fonda Lee y también con el jade como elemento central del título. El título lo identifica como el n.º 31 y el otro como el n.º 30, así que el orden de lectura por numeración pone primero El tallador de jade de Yanlún: 30. Ambos comparten brevedad de serie frente a una novela larga de fantasía.",
+      "texto": "El tallador de jade de Yanlún: 30 precede numéricamente a Esquirlas de jade: 31 y comparte autora y motivo del jade. El último contrato de Isako (FICCIÓN) lleva a Fonda Lee a una historia futurista de élites y longevidad.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788412682090"
+        "isbn-9788412682090",
+        "isbn-9791388204159"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f09dbe1219d00c1",
+  "fuente_hash": "6af2bc74c3a65c0f",
   "origen": "meta-web"
 }

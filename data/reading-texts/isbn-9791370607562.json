@@ -4,30 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan fantasía en una lectura breve de 116 páginas, firmada por Sköll. Quien no disfrute de los mundos imaginados encontrará aquí un libro ajeno a sus gustos.",
+      "texto": "Sköll plantea en Las llaves de Vanaheim un relato breve de 116 páginas vinculado a la mitología nórdica de Vanaheim. Encaja con quienes buscan una aproximación condensada a la fantasía antes que un ciclo extenso.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Grupo Editorial Círculo Rojo con 116 páginas, un volumen corto que se lee en una o dos sesiones. Su tamaño lo hace cómodo para llevar en el bolso y para una primera toma de contacto con la fantasía de Sköll. Quien busque una lectura breve sin compromiso con un libro voluminoso encontrará en esta tapa blanda la única opción de este título.",
+      "texto": "Grupo Editorial Círculo Rojo SL publica este volumen de 116 páginas en castellano con cubierta blanda el 14 de octubre de 2026. No figuran alternativas digitales ni de audio asociadas a la ficha.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
         "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Reino de Dreamia: El Rescate Mágico, de Carmen Abellán Carrasco, comparte el terreno de la fantasía en el catálogo, aunque con un planteamiento de aventura más explícito. Artanix Legend I: Parte II: La Sombra del Coloso, de Fermín Sánchez Bernal, marca contraste por tratarse de una entrega numerada de mayor recorrido serial.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370670757",
+        "isbn-9791370607623"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "85801fb3c7f9cb91",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

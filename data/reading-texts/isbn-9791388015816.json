@@ -1,28 +1,30 @@
 {
   "id": "isbn-9791388015816",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a lectores que disfrutan participando en investigaciones ficticias mediante ejercicios de deducción, descifrado y lógica. Se diferencia de una novela policíaca convencional porque exige intervenir en la resolución de los casos, en lugar de limitarse a seguir las pesquisas de un detective.",
+      "texto": "Ochenta crímenes por resolver articulan los retos de Gareth Moore y Laura Jayne Ayres junto al inspector Valise. Hay lógica, códigos y rompecabezas entre el monte Fuji, la Riviera francesa y el Orient Express.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda distribuye los 80 desafíos a lo largo de 256 páginas. Su formato físico permite alternar la lectura con anotaciones sobre sospechosos, consultar pistas anteriores y dedicar sesiones independientes a resolver los ejercicios de lógica.",
+      "texto": "Newton Compton Editores lo tiene en tapa blanda y Kindle. Son 256 páginas para los 80 casos del inspector Valise.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "titulo",
         "numero_paginas",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Misterios cute & cozy: 25 casos adorables para resolver (Libro interactivo) comparte el planteamiento de resolver casos mediante la participación del lector. La diferencia está en la cantidad de desafíos y su ambientación: los 80 crímenes del inspector Valise recuperan escenarios internacionales y elementos de la novela detectivesca clásica.",
+      "texto": "Misterios cute & cozy: 25 casos adorables para resolver (Libro interactivo), de Dr. Gareth Moore y Laura Jayne Ayres, reduce la propuesta a 25 casos. Este volumen sube a 80 crímenes y recorre destinos como el monte Fuji y el Orient Express.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -35,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "183b35c02e6eeff0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3616465d75fca2f4",
+  "origen": "meta-web"
 }

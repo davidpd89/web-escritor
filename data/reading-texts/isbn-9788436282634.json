@@ -1,26 +1,45 @@
 {
   "id": "isbn-9788436282634",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De la Edad Media a la Época Contemporánea, el recorrido interesa a quien estudia literatura de viajes con Ana María Freire López, Miguel Ángel Pérez Priego y Luis Alburquerque García. Quien quiera una guía para preparar un desplazamiento encontrará un enfoque académico, no práctico.",
+      "texto": "La evolución de la literatura de viajes desde la Edad Media hasta la Época Contemporánea es el objeto de estudio de Literatura de viajes. De la Edad Media a la Época Contemporánea (MÁSTER). Ana María Freire López, Miguel Ángel Pérez Priego y Luis Alburquerque García presentan una materia de formación académica centrada en los textos de viajes y su desarrollo histórico.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "397 páginas en tapa blanda permiten trabajar el volumen como manual de consulta y llevarlo a clase o a la biblioteca. Esa es la única presentación disponible, también para quien lo quiera regalar a un estudiante.",
+      "texto": "Uned publica Literatura de viajes. De la Edad Media a la Época Contemporánea (MÁSTER) en tapa blanda, con 397 páginas. La edición está en castellano y lleva el ISBN 9788436282634. El volumen pertenece a MÁSTER y abarca el estudio de la literatura viajera entre los periodos indicados en su título.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A bordo de sí misma: los relatos de viajes de Francisca Ruiz de Larrea: 41 (La Cuestión Palpitante. Los siglos XVIII y XIX en España), de José María Ferri Coll, comparte con Literatura de viajes. De la Edad Media a la Época Contemporánea (MÁSTER) el estudio de la escritura viajera. La diferencia está en el alcance: José María Ferri Coll se centra en los relatos de Francisca Ruiz de Larrea, mientras que el manual de Uned recorre la literatura de viajes desde la Edad Media hasta la Época Contemporánea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491925446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c17dbf888f18219a",
-  "origen": "meta-web"
+  "fuente_hash": "fa0cf448f1f61159",
+  "origen": "copilot-web"
 }

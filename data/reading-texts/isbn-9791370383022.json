@@ -1,37 +1,36 @@
 {
   "id": "isbn-9791370383022",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para investigadores y estudiantes de documentación y derecho que necesitan la recopilación del Dr. José López Yepes. El título lo identifica como Tomo II (Plural -México-) y, con 724 páginas, no encaja con quien busque una introducción breve o una obra de ficción.",
+      "texto": "Volumen documental y jurídico de 724 páginas, coordinado o firmado por Federico Hernández Pacheco, Agustín Vivas Moreno, Alfonso López Yepes, Manuel Blázquez Ochando, Marcos Antonio Cordova Palomino y José López Yepes. Obras selectas del Dr. José López Yepes: padre de la documentación Tomo II (Plural -México-) se dirige a quien trabaja con fuentes sobre documentación y derecho.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, edición de Tirant Humanidades en castellano, con 724 páginas. Al ser Obras selectas del Dr. José López Yepes: padre de la documentación Tomo II (Plural -México-), de Federico Hernández Pacheco, Agustín Vivas Moreno, Alfonso López Yepes y otros, está pensado como libro de consulta de derecho para subrayar y anotar. Por su volumen, el papel se maneja mejor que la lectura en móvil.",
+      "texto": "Únicamente en tapa blanda aparece Obras selectas del Dr. José López Yepes: padre de la documentación Tomo II (Plural -México-), con 724 páginas. Tirant Humanidades edita este tomo en castellano con fecha 2026-10-28.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "numero_paginas",
         "titulo",
-        "autores",
-        "categorias",
-        "edicion"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro del catálogo conecta directamente con Obras selectas del Dr. José López Yepes: padre de la documentación Tomo I (Plural -México-) y con Obras selectas del Dr. José López Yepes: padre de la documentación Tomo III (Plural -México-), de los mismos autores. Este Tomo II continúa la serie, por lo que comparte estructura y autoría, y cambia únicamente el contenido recopilado.",
+      "texto": "Obras selectas del Dr. José López Yepes: padre de la documentación Tomo I (Plural -México-), de Federico Hernández Pacheco, Agustín Vivas Moreno, Alfonso López Yepes, Manuel Blázquez Ochando, José López Yepes, comparte equipo y marco de recopilación, al igual que Obras selectas del Dr. José López Yepes: padre de la documentación Tomo III (Plural -México-). La diferencia frente a esos volúmenes radica en el tramo de la obra que ocupa el Tomo II.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791370383008",
@@ -42,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae5736d353943517",
-  "origen": "meta-web"
+  "fuente_hash": "1fa82b3328eaedcb",
+  "origen": "gemini-web"
 }

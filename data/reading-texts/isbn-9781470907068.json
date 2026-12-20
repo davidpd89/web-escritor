@@ -1,29 +1,40 @@
 {
   "id": "isbn-9781470907068",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia música y quiere escribir melodías a 2 voces con base práctica. No encaja con quien busca novela o poesía para ocio, porque la obra de Enrique Hernandis Martínez reúne 194 páginas y pertenece al ámbito de arte y diseño, ensayo.",
+      "texto": "Escribir melodías a 2 voces es la tarea que anuncia Hablemos de Contrapunto: Escribir melodías a 2 voces. Enrique Hernandis Martínez desarrolla ese trabajo de contrapunto en 194 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con 194 páginas útiles para tener partituras y ejemplos a la vista. Ese soporte de Lulu.com permite anotar y dejar el libro abierto en el atril, algo que no resuelve la lectura en móvil.",
+      "texto": "Lulu.com edita Hablemos de Contrapunto: Escribir melodías a 2 voces en tapa blanda. Son 194 páginas, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprender a empezar comparte el planteamiento de aprendizaje desde el título, aunque no nombra una disciplina musical. Hablemos de Contrapunto: Escribir melodías a 2 voces concreta ese aprendizaje en el contrapunto y en melodías a 2 voces.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399289121"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f64bbaa5466081e9",
+  "fuente_hash": "1693efdd70bb71a3",
   "origen": "meta-web"
 }

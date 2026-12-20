@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue debates sobre fama y sociedad y quiere un ensayo en castellano de 416 páginas. No encaja con quien busca ficción o manual práctico, porque la editorial lo incluye en ensayo e historia y no en narrativa.",
+      "texto": "Más famosos que Jesucristo (Sociedad), de Edu Galán, pertenece al ensayo sobre sociedad e historia. El título introduce una comparación de notoriedad con Jesucristo, mientras que su clasificación editorial incorpora la perspectiva histórica. Interesa a lectores que buscan reflexión social a partir de esa referencia cultural y religiosa.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 416 páginas se subrayan y se llevan en bolsa sin añadir peso de dura; en Kindle, el mismo texto se lee entero en el móvil y permite buscar citas. Ambos formatos sirven para un ensayo largo, uno para anotar a mano y otro para consulta rápida.",
+      "texto": "Más famosos que Jesucristo (Sociedad) tiene 416 páginas en tapa blanda y también figura en Kindle. Debate publica la edición impresa en castellano. La cifra de páginas corresponde al volumen físico del ensayo de Edu Galán.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Espiritualidad líquida: Misticismo pop en la era del yo (Sociedad), de Marta Sader, comparte con Más famosos que Jesucristo (Sociedad) el interés por las relaciones entre sociedad y referencias religiosas. La diferencia está en el enfoque anunciado: Marta Sader examina el misticismo pop y la individualidad, mientras que Edu Galán parte de una comparación de fama con Jesucristo y se sitúa también en el terreno histórico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387904142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "06bfac18c2077cdd",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

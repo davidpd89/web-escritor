@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en psicología y en la ciencia del dolor. Dime dónde te duele: La nueva ciencia del dolor y cómo curarlo (Imago Mundi), de Rachel Zoffness, tiene 416 páginas; no encaja con quien busca ficción o una guía breve.",
+      "texto": "Rachel Zoffness aborda el dolor desde su ciencia y su curación en Dime dónde te duele, dentro de Imago Mundi. Psicología y ensayo enmarcan una lectura de 416 páginas sobre ese problema concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite subrayar y volver a capítulos concretos de las 416 páginas en papel. El Kindle facilita llevar el ensayo en el móvil y consultar pasajes fuera de casa.",
+      "texto": "Ediciones Destino combina tapa blanda y Kindle para Dime dónde te duele: La nueva ciencia del dolor y cómo curarlo (Imago Mundi). La edición impresa contabiliza 416 páginas en castellano.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El extraño orden de las cosas: La vida, los sentimientos y la creación de las culturas (Imago Mundi), de Antonio Damasio, comparte colección con el libro de Rachel Zoffness. Cerebro, infancia y juego: Cómo los juegos de mesa cambian el cerebro (Imago Mundi), de María Couso, centra su pregunta en infancia y juegos de mesa frente al dolor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423368587",
+        "isbn-9788423362691"
       ]
     }
   ],

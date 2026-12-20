@@ -1,26 +1,45 @@
 {
   "id": "isbn-9788498297485",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con escaladores de todos los niveles que preparan salidas a Gredos y quieren vías de granito ya recorridas por el autor. Quien no escale o busque una narración de montaña encontrará una guía práctica de itinerarios.",
+      "texto": "Cincuenta vías de escalada en Gredos sitúan esta guía de Raúl Lora del Cerro en el foco de quienes buscan itinerarios de roca sólida y alta montaña. El repertorio reúne anclajes fijos y opciones de autoprotección pensadas para escaladores de distintos niveles que quieren evitar búsquedas erráticas en la pared.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato ligero para llevar en la mochila y consultar antes de cada vía. Sus 176 páginas permiten hojear la selección sin cargar un volumen grueso.",
+      "texto": "Ciento setenta y seis páginas en tapa blanda conforman la edición de Ediciones Desnivel publicada en castellano el 25 de noviembre de 2026. Es el único formato registrado para Gredos, 50 escaladas inolvidables en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gredos, 50 escaladas inolvidables toma el relevo de una guía previa de su autor sobre la sierra con vías de IV al 6b, mientras que Alpinismo de secano: La esencia de la escalada natural, de Eduard Sallent Vilanova centra su mirada en la escalada natural. Ciencia de la escalada y otras mentiras: De la teoría a la realidad, de Gonzalo Riobó Brosse aborda la disciplina desde la teoría frente a la práctica, un enfoque distinto al recetario de vías de Gredos.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498297461",
+        "isbn-9788498297270"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f17b4bfcd0c4e57",
-  "origen": "meta-web"
+  "fuente_hash": "0ddc39963cb8c155",
+  "origen": "gemini-web"
 }

@@ -4,19 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la filosofía y el ensayo que quieran pensar a partir de conversaciones con ChatGPT. No encaja con quien busca ficción ni con quien prefiere un tratado filosófico sin ese interlocutor tecnológico en el centro.",
+      "texto": "Conversaciones filosóficas con ChatGPT pone a Chano Calvo a dialogar con ChatGPT bajo el subtítulo Aprende a pensar. El catálogo lo sitúa en ensayo y filosofía, con 240 páginas en castellano. La forma de conversación distingue el planteamiento de un tratado filosófico al uso.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, adecuada para subrayar y volver sobre las 240 páginas de Conversaciones filosóficas con ChatGPT: Aprende a pensar. Es un formato manejable para leer por partes y llevarlo fuera de casa.",
+      "texto": "Santiago Miguel Calvo Osorio edita a Chano Calvo en tapa blanda y en castellano. Conversaciones filosóficas con ChatGPT: Aprende a pensar suma 240 páginas. No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "autores",
+        "edicion",
+        "sinopsis_editorial",
         "titulo",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Otro modo de pensar (Astrolabio Ciencias Sociales), de Alejandro Llano Cifuentes, comparte la invitación a pensar de otra manera. Chano Calvo se diferencia por situar ese ejercicio en conversaciones con ChatGPT.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788431331207"
       ]
     }
   ],

@@ -1,30 +1,43 @@
 {
   "id": "isbn-9781021297556",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que estudian derecho diplomático, negociaciones, congresos, extradicción y arbitraje. No encaja con quien busca una introducción corta, porque el curso de José Pardo Y Barreda tiene 704 páginas.",
+      "texto": "Negociaciones diplomáticas, congresos, extradicción, convenciones consulares y arbitraje forman el curso de José Pardo Y Barreda. Atiende a quien estudia derecho diplomático en ese temario amplio.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 704 páginas del curso de derecho diplomático de José Pardo Y Barreda, con negociaciones, congresos, extradicción y arbitraje. Sirve como volumen de estudio en casa, para consultar un tema concreto y marcar las partes que se repasan. Para moverlo a diario entre clases o despacho, su extensión lo hace poco práctico.",
+      "texto": "704 páginas en tapa blanda desarrollan el curso Derecho Diplomático de José Pardo Y Barreda. La edición en castellano de Legare Street Press es del 2023-07-18. Negociaciones, congresos, extradicción, convenciones consulares y arbitraje quedan en un solo volumen.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho Civil Aragones Ilustrado Con La Doctrina De Los Autores Forales: Con El Derecho Comun Y Con La Jurisprudencia Aragonesa Del Tribunal Supremo De Justicia... trata derecho civil aragonés. José Pardo Y Barreda se ocupa en cambio de negociaciones diplomáticas y convenciones consulares.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021258038"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eac7600888e5b342",
+  "fuente_hash": "8a4f45c1f35c68c3",
   "origen": "meta-web"
 }

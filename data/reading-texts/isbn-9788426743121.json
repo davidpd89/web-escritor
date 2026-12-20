@@ -1,29 +1,55 @@
 {
   "id": "isbn-9788426743121",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en aplicaciones web y agentes de IA desde un enfoque técnico. Eric Sarrion firma un volumen de 232 páginas publicado por Marcombo. Quien busque una introducción general a la IA sin relación con el desarrollo web encontrará un planteamiento más específico.",
+      "texto": "De una aplicación web a un agente de IA enseña a desarrolladores a incorporar instrucciones en lenguaje natural a aplicaciones existentes. Eric Sarrion trabaja con Vue o React, PHP y MySQL para explicar cómo conectar una interfaz web con un modelo de inteligencia artificial capaz de consultar y modificar datos.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "La transformación progresiva de una aplicación web en un agente de IA organiza los capítulos de Eric Sarrion. De una aplicación web a un agente de IA explica cómo interpretar peticiones mediante un modelo de IA, crear herramientas para buscar o alterar registros y mantener el contexto de una conversación. El desarrollo integra controles, interfaz, PHP y MySQL sin depender de frameworks de agentes que oculten su funcionamiento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 232 páginas en castellano. Ese formato sirve para consultar el libro en papel junto al ordenador y marcar pasajes durante el trabajo. No aparece opción en Kindle ni en audiolibro entre los formatos disponibles.",
+      "texto": "De una aplicación web a un agente de IA tiene 232 páginas y está encuadernado en tapa blanda. Marcombo publica el manual de Eric Sarrion en castellano, con un desarrollo técnico que utiliza PHP y MySQL junto con Vue o React para incorporar capacidades de inteligencia artificial a aplicaciones web.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agentes de IA en acción. Segunda Edición: Flujos de trabajo inteligentes con LLM, MCP, A2A y mucho más (TÍTULOS ESPECIALES) comparte con De una aplicación web a un agente de IA el aprendizaje práctico de construcción de agentes. La obra de Micheal Lanham abarca diseño, implementación y evaluación, mientras Eric Sarrion desarrolla una transformación concreta de aplicaciones web mediante Vue o React, PHP y MySQL.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788441553132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "499f0827bccb6247",
-  "origen": "meta-web"
+  "fuente_hash": "08d39418b91c5095",
+  "origen": "copilot-web"
 }

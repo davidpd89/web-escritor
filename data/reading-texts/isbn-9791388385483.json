@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca lectura breve de filosofía y ensayo en castellano; queda lejos de quienes prefieren ficción larga o manuales técnicos. Sus 140 páginas permiten terminarlo en pocas sesiones, editado por Mandala Ediciones.",
+      "texto": "La canción del yogui del asfalto se sitúa en el ámbito de la filosofía y el ensayo. Juan Bautista Gracia firma esta obra, cuyo título relaciona la figura del yogui con el entorno urbano, un punto de partida para lectores interesados en esa combinación temática.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, una encuadernación ligera para llevar en mochila o leer en el transporte. Con 140 páginas, no hay edición en tapa dura ni alternativa digital o de audio registrada en esta ficha.",
+      "texto": "Las 140 páginas de La canción del yogui del asfalto forman un volumen en tapa blanda de Mandala Ediciones. La publicación está fechada en diciembre de 2026, en castellano, y corresponde al ISBN 9791388385483.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ensayo de Filosofía en torno al Escepticismo y la Dialéctica comparte con La canción del yogui del asfalto su ubicación en la reflexión filosófica. Octavi Piulats Riu identifica expresamente el escepticismo y la dialéctica como materias de estudio, mientras Juan Bautista Gracia utiliza la figura del yogui del asfalto como eje de su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388385322"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d14c852bcbaa284c",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

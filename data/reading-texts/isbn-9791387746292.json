@@ -1,32 +1,33 @@
 {
   "id": "isbn-9791387746292",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mistoku se dirige a personas que buscan publicaciones destinadas al entretenimiento durante el tiempo libre. Sus 96 páginas ofrecen una alternativa a quienes prefieren dedicar sus momentos de ocio a propuestas distintas de la lectura de novelas.",
+      "texto": "Mistoku, de S.a. Ediciones Saldaña, se sitúa en ocio y tiempo libre con 96 páginas. Es una propuesta breve de entretenimiento, distinta de un manual extenso o de una novela larga.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mistoku se presenta en tapa blanda y contiene 96 páginas. Su extensión permite disponer de un ejemplar físico para utilizar durante los ratos de ocio, tanto en casa como fuera de ella.",
+      "texto": "Ediciones Saldaña, S.a. Sello: Iki lo publica en tapa blanda con 96 páginas. No figuran Kindle ni audiolibro entre sus formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La referencia más próxima por denominación y autoría es Mistoku - la comunidad, también de S.a. Ediciones Saldaña. Ambas publicaciones comparten el nombre Mistoku, aunque la segunda incorpora una referencia expresa a la comunidad en su título.",
+      "texto": "Mistoku - la comunidad comparte el nombre Mistoku y la autoría de S.a. Ediciones Saldaña. Este volumen se titula solo Mistoku y suma 96 páginas, sin la referencia a la comunidad en el título.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fef4f66812cff5d1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a82c7713cf6df42b",
+  "origen": "meta-web"
 }

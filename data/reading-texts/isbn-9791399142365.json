@@ -4,18 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea dispuestos a una lectura larga de 512 páginas. Quien busque un libro breve para terminar en pocos días encontrará aquí una extensión mayor.",
+      "texto": "Wendell Berry firma Jayber Crow dentro de la narrativa contemporánea, en castellano y con fecha 2026-10-30. Quien lo elija afronta 512 páginas de Chai Editora, una extensión que separa esta lectura de una novela breve.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, opción en papel para un volumen de 512 páginas que se lee por sesiones. No consta alternativa digital, así que conviene a quien prefiere el ejemplar físico.",
+      "texto": "512 páginas componen el Jayber Crow en castellano de Chai Editora, fechado el 2026-10-30. La encuadernación es tapa blanda y no se ofrece Kindle ni audiolibro para acompañar ese volumen.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Funcionario público, de Dolores Medio, comparte el marco de narrativa contemporánea, pero su título apunta a un protagonista definido por su empleo. Los ojos de Juan Pantaleón, de Rafael Trelles, nombra a Juan Pantaleón, mientras Wendell Berry titula con Jayber Crow.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412889796",
+        "isbn-9781792392184"
       ]
     }
   ],

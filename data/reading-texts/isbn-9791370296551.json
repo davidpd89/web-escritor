@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan un libro de Jenifer Ortega Bazo de 134 páginas. No encaja con quien busca una novela larga o un cómic, porque Todo lo que soy: 01 (Poesía) se clasifica como poesía.",
+      "texto": "Jenifer Ortega Bazo titula Todo lo que soy: 01 (Poesía) un libro situado explícitamente en la poesía y publicado por Letrame. La primera persona del título anuncia el eje del volumen. El 01 de la portada lo presenta como entrega inicial de esa línea de poesía.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Todo lo que soy: 01 (Poesía) está disponible en tapa blanda de Letrame. Con 134 páginas, es un volumen en papel manejable para leer por partes y llevar encima, sin otro formato entre los disponibles.",
+      "texto": "134 páginas forman Todo lo que soy: 01 (Poesía), de Jenifer Ortega Bazo, en la edición en castellano de Letrame del 6 de marzo de 2026. La editorial lo incluye en relatos y poesía. Solo está recogido en tapa blanda.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poemas del silencio: 01 (Poesía), de Jaime Costa Arribas, comparte la etiqueta de poesía y la numeración inicial en el título. Todo lo que soy: 01 (Poesía) se diferencia por poner el yo de Jenifer Ortega Bazo en primer plano, frente al silencio de aquel título.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370295257"
       ]
     }
   ],

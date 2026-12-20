@@ -4,24 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Seré tu espejo encaja con lectores interesados en la escritura biográfica y la literatura de memorias. Pertenece a un ámbito de lectura diferente del de quienes buscan aventuras ficticias o novelas centradas en resolver un misterio.",
+      "texto": "Mercedes Halfon plantea en Seré tu espejo una aproximación vinculada a la memoria y la experiencia vital, pensada para quienes leen no ficción de corte biográfico. No encaja con quienes buscan un manual técnico ni una crónica periodística coral.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Seré tu espejo se presenta en tapa blanda y tiene 160 páginas. Su extensión permite distribuir la lectura en varias sesiones breves y llevar el ejemplar físico durante los desplazamientos.",
+      "texto": "Las afueras edita este volumen de 160 páginas en castellano bajo encuadernación de tapa blanda, única opción disponible. Su salida prevista para el 2027-03-08 se concentra en ese formato impreso.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "formato_edicion",
+        "formatos_disponibles",
+        "fecha_publicacion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5ef1ed73aeb31584",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

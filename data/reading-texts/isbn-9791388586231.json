@@ -1,41 +1,50 @@
 {
   "id": "isbn-9791388586231",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja en logística, almacén o distribución y necesita un manual de Economía y empresa sobre trazabilidad y codificación; Trazabilidad y codificación-COML002PO, de Félix Sánchez Paredes, figura como Manuales y formación. No encaja con lectores de narrativa o con quien busque un texto general sobre economía sin aplicación operativa.",
+      "texto": "Trazabilidad y codificación-COML002PO ofrece formación centrada en sistemas de identificación y seguimiento, firmada por Félix Sánchez Paredes. La ficha editorial asocia el texto con economía y ensayo desde el 2026-10-15.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda de Ediciones Playa Blanca, con 154 páginas que permiten marcar procesos, códigos y diagramas de flujo. El papel resiste el uso en almacén y formación, donde se consulta con las manos ocupadas.",
+      "texto": "Trazabilidad y codificación-COML002PO se edita en castellano con 154 páginas en tapa blanda dentro del sello Ediciones Playa Blanca. El catálogo identifica la tirada con ISBN 9791388586231 y fecha de publicación 2026-10-15, sin alternativas en tapa dura, Kindle ni audiolibro. En la ficha figura como Tapa blanda · Ediciones Playa Blanca, vinculada a Manuales y formación.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "categorias",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Logística de flotas y sistemas telemáticos-COML009PO, de Félix Sánchez Paredes, por compartir autor y ámbito logístico, pero aquel trata flotas y telemática y este codificación y trazabilidad. Con Distribución, reparto y recogida de productos alimenticios a domicilio-COML0010, del mismo autor, coincide en cadena de suministro, aunque aquel se centra en reparto alimentario a domicilio.",
+      "texto": "Frente a Introducción a la gestión económica-financiera del restaurante-HOTR0001, de Javier Sainz Sánchez, este título abandona la contabilidad hostelera para tratar códigos y trazabilidad. Respecto a Formación integral para agricultores-AGAU27, de Félix Sánchez Paredes, cambia el marco general agrario por un manual acotado a la codificación.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388586545",
-        "isbn-9791388586323"
+        "isbn-9791388586286",
+        "isbn-9791388586583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb081e4b757fde66",
-  "origen": "meta-web"
+  "fuente_hash": "92d7f591fa9712b9",
+  "origen": "gemini-web"
 }

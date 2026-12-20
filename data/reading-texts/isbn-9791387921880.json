@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores juveniles interesados en el manga yuri, centrado en las relaciones románticas entre personajes femeninos. El título lo identifica como el n.º 12, por lo que encaja menos con quienes prefieren historias independientes de una colección.",
+      "texto": "Café Liebe nº 12 (Manga Yuri), de Miman, pertenece al manga romántico de tipo yuri. El título lo identifica como el n.º 12, una referencia importante para quienes siguen las entregas de Café Liebe. Su clasificación como romance y cómic sitúa la obra en la narrativa gráfica centrada en relaciones sentimentales.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 148 páginas en tapa blanda permiten llevar el tomo durante los desplazamientos sin cargar con un volumen especialmente extenso. La edición física también facilita conservarlo junto a las demás entregas de la colección.",
+      "texto": "Café Liebe nº 12 (Manga Yuri) reúne 148 páginas en tapa blanda. Planeta Cómic publica esta edición en castellano, identificada con el ISBN 9791387921880. El volumen de Miman corresponde a la entrega que el título señala como nº 12.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escápate conmigo nº 02/02: 2 (Manga Yuri), de Shouichi Taguchi, comparte con Café Liebe nº 12 (Manga Yuri) su pertenencia al manga yuri y su identificación mediante entregas numeradas. La diferencia está en la estructura anunciada: Escápate conmigo señala expresamente una segunda entrega de dos, mientras que Café Liebe identifica su volumen como nº 12 dentro de su propia serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388100406"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f2ea2250b268f350",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

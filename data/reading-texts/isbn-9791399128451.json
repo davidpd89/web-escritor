@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida entremedias: Un diario balcánico se dirige a lectores interesados en diarios de viaje y escritura autobiográfica. Su clasificación en viajes, ensayo y memorias la diferencia de una guía turística práctica; tampoco se presenta como una novela de aventuras.",
+      "texto": "Marc Casals escribe un diario balcánico en La vida entremedias. La forma de diario y el territorio balcánico definen la lectura. Se clasifica además en biografías y memorias, ensayo y viajes, tres etiquetas que apuntan a una escritura personal sobre un lugar.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La vida entremedias: Un diario balcánico está disponible en tapa blanda y tiene 264 páginas. Esta edición física permite leerlo durante desplazamientos y conservarlo para consultas posteriores, con una extensión superior a la de un diario breve. Está publicado en castellano por Báltica Editorial.",
+      "texto": "264 páginas en tapa blanda es la edición de Báltica Editorial, en castellano, de La vida entremedias. No figuran Kindle ni audiolibro entre los formatos disponibles para este diario balcánico de Marc Casals. Lleva el ISBN 9791399128451 y fecha de publicación 2026-11-04.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "idioma",
-        "editorial"
+        "titulo",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas desde Estambul: 3 (Meridianos) comparte la escritura desde un lugar concreto, Estambul, en forma de cartas. La vida entremedias adopta en cambio la forma de diario balcánico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399142549"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f6d8badb5b5bbabc",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

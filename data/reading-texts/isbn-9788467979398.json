@@ -4,24 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de terror y ciencia ficción en cómic que siguen a Ire Yonemoto. El título lo identifica como el n.º 3, por lo que no encaja con quien busque una lectura cerrada en un solo tomo.",
+      "texto": "Ire Yonemoto continúa Wild strawberry en un tomo que el título identifica como el n.º 3. Terror y ciencia ficción en cómic juvenil definen esta entrega de la serie. El orden de lectura importa, porque Wild strawberry ya viene de tomos anteriores.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Wild strawberry 03: 3 se lee en tapa blanda en castellano, en una edición de Norma Editorial de 200 páginas publicada el 6 de marzo de 2026. Ese tamaño permite terminar el tomo de Ire Yonemoto en una sesión larga y volver atrás en papel cuando un detalle de terror o de ciencia ficción pide revisión. Al guardarlo, queda alineado con los demás volúmenes numerados de la serie.",
+      "texto": "200 páginas forman Wild strawberry 03: 3 en tapa blanda de Norma Editorial. No figura edición en tapa dura ni digital.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Wild strawberry 06: 6, de Ire Yonemoto, es la referencia directa para seguir la misma serie más adelante. Tokyo ghoul, 13 (Nuevo precio ), de Sui Ishida, también es un tomo avanzado de cómic, pero con otra autoría y otra serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467979428",
+        "isbn-9788467986105"
       ]
     }
   ],

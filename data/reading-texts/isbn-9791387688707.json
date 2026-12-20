@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Será por dinero: 567 (Nuevos Tiempos / Policiaca), de Aitor Marín, encaja con quien disfruta del misterio y thriller con humor. Quien busque un manual práctico o un libro de crianza no lo encontrará aquí.",
+      "texto": "Aitor Marín coloca Será por dinero: 567 (Nuevos Tiempos / Policiaca) en una trama policiaca donde el dinero da título al caso. Ediciones Siruela lo publica con 264 páginas para lector adulto de novela policial breve.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo en Tapa blanda, con 264 páginas en la edición de Ediciones Siruela. El volumen de 264 páginas se maneja bien en blanda para lectura seguida.",
+      "texto": "Ediciones Siruela publica Será por dinero: 567 (Nuevos Tiempos / Policiaca) en tapa blanda. Aitor Marín suma 264 páginas en castellano en Nuevos Tiempos / Policiaca, con fecha del 22 de julio de 2026. Kindle y audiolibro no se suman.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo cazar a tu asesino pone el foco en cazar a un asesino. La intriga del funeral inconveniente (Biblioteca Breve), de Eduardo Mendoza, sitúa la intriga en un funeral, frente al dinero del título de Aitor Marín.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410257382",
+        "isbn-9788432249747"
       ]
     }
   ],

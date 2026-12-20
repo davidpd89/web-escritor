@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien colecciona Ninja Kid de Anh Do y llega al tramo de los juguetes. Ninja Kid 7 - ¡Juguetes ninja! (Peques) sigue con 192 páginas de aventuras y humor en Peques. No es para quien quiere iniciar la serie.",
+      "texto": "Ninja Kid 7 - ¡Juguetes ninja! (Peques) pertenece a una serie infantil de aventuras con humor y elementos fantásticos. El título lo identifica como el n.º 7 y sitúa los juguetes ninja en el centro de esta entrega de Anh Do.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura las 192 páginas resisten el uso diario. En Kindle se lleva junto a otros números sin peso. Ambos aparecen de esta edición.",
+      "texto": "Ninja Kid 7 - ¡Juguetes ninja! (Peques) puede elegirse en tapa dura o Kindle. La edición impresa de Molino tiene 192 páginas en castellano y se publicó el 27 de enero de 2022; Kindle es la alternativa digital del mismo título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ninja Kid 13 - ¡Videojuegos ninja! (Peques) comparte con Ninja Kid 7 - ¡Juguetes ninja! (Peques) la combinación de aventuras ninja y elementos relacionados con el juego. La diferencia está en el motivo anunciado por cada título: videojuegos en el primero y juguetes en el segundo, ambos dentro de la serie de Anh Do.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427215030",
+        "isbn-9788427240834"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5faabc8858f9291a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

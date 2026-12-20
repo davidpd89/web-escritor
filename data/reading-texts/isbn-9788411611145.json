@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es un cómic infantil juvenil de Maria Sagrera, pensado para lectores infantiles que leen historias en viñetas. Sus 112 páginas piden ya cierta autonomía lectora, no es un álbum de pocas páginas.",
+      "texto": "Maria Sagrera firma La calle del cerezo (Cómic infantil juvenil) para público infantil, dentro de cómic y novela gráfica. El cómic se desarrolla en 112 páginas, una extensión mayor que un álbum breve y planteada como lectura completa en viñetas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,12 +14,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La calle del cerezo (Cómic infantil juvenil), de Maria Sagrera, consta solo en tapa dura, con 112 páginas. La cubierta rígida protege mejor las esquinas ante relecturas, préstamos y uso en mochila, algo útil en un cómic infantil juvenil. No consta versión en Kindle, así que la lectura es en papel y el ejemplar queda para la estantería o para regalar.",
+      "texto": "Planeta Cómic edita La calle del cerezo (Cómic infantil juvenil) en tapa dura, la única presentación recogida entre sus formatos disponibles. Esa edición suma 112 páginas en castellano, data del 2024-03-20 y se identifica con el ISBN 9788411611145, sin Kindle ni audiolibro como alternativa.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amigas para siempre (Cómic infantil juvenil) comparte línea editorial con La calle del cerezo (Cómic infantil juvenil). Shannon Hale pone la amistad en el título; Maria Sagrera sitúa el suyo en una calle del cerezo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411403702"
       ]
     }
   ],

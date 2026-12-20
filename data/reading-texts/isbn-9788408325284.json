@@ -4,32 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que siguen a Moderna de Pueblo y buscan humor con mirada crítica sobre cómo se ve diez años después. No encaja con quien espera una historia infantil o una novela solo de texto.",
+      "texto": "Los capullos regalan flores está pensado para lectores de cómic que buscan humor y revisión autobiográfica a diez años vista. Moderna de Pueblo plantea una mirada crítica sobre su propio recorrido sin perder el tono satírico. Encaja con quien disfruta de la viñeta costumbrista y el balance personal.",
       "evidencias": [
+        "titulo",
+        "categorias",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de cómic y humor en primera persona, centrada en el paso de diez años y en mirarse a sí misma. El tono declarado es humorístico y crítico, más de balance personal que de aventura con trama externa.",
+      "texto": "Cómic y novela gráfica de 272 páginas que reúne el humor de Moderna de Pueblo bajo el sello Zenith. La propuesta gira en torno a cómo la autora se observa una década después, con ironía y distancia. Combina el chiste gráfico con una lectura secuencial de extensión media.",
       "evidencias": [
         "categorias",
+        "numero_paginas",
+        "autores",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 272 páginas aguantan mejor la relectura y el regalo. En tapa blanda pesa menos para llevarlo en el bolso o leerlo de viaje, manteniendo el mismo contenido en papel.",
+      "texto": "Cartoné sin sobrecubierta de 272 páginas es la edición de Zenith para Los capullos regalan flores, con disponibilidad también en tapa blanda. La publicación en castellano figura fechada el 2026-10-21. Quien elija tapa blanda conserva el trabajo gráfico de Moderna de Pueblo en un volumen más ligero.",
       "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Maestra de pueblo. Borrón y cuenta nueva (Ficción) se aproxima a Los capullos regalan flores por el humor de raíz cotidiana y el retrato de personaje. A diferencia de ese título, la obra de Moderna de Pueblo articula el balance sobre su propia trayectoria diez años después. Con Babs nº 01: 1 (Humor) la separa el registro autobiográfico frente a la sátira coral.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425358616",
+        "isbn-9791388101274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "425765c7cde3e0ed",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

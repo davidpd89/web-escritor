@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores que buscan una obra breve dentro del ensayo. Sus 124 páginas encajan menos con quienes desean una lectura de gran extensión o prefieren historias pertenecientes a géneros de ficción específicos.",
+      "texto": "Trenzas, de Concha Piñera Meana, está clasificado en narrativa contemporánea, aunque la editorial también lo incluye en ensayo. Esa doble adscripción ayuda a situarlo: título breve, firma de Concha Piñera Meana y una forma narrativa contemporánea como clasificación principal.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 124 páginas en un volumen de extensión reducida. Es un soporte manejable para alternar la lectura en casa con los desplazamientos y marcar pasajes directamente sobre el papel.",
+      "texto": "124 páginas componen Trenzas en la edición en tapa blanda de Eride Ediciones, publicada el 2026-10-20 en castellano. Concha Piñera Meana no consta en Kindle ni audiolibro entre los formatos disponibles, solo en ese impreso.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Victoria Burton, de Luisa Martín, comparte el título breve centrado en un nombre, aunque nombra a Victoria Burton frente a Trenzas. Mar de fondo: 006 (Nefelibata), de Alejandro Krawietz, se diferencia por su imagen marina y su colección Nefelibata.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387643980",
+        "isbn-9788412979152"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "adb59a5df966803f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

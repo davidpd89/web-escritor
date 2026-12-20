@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que busquen una historia de misterio con un faro, un secuestro y el duelo como eje temático. Quienes prefieran relatos realistas sin elementos fantásticos vinculados al mar o lecturas dirigidas a adultos encontrarán otro planteamiento.",
+      "texto": "Miguel y Mercedes sospechan un secuestro junto a un faro y una chica que contempla el mar. David Fernández Sifres combina ese misterio con el duelo en 172 páginas de Ala Delta - Serie azul.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 172 páginas de Editorial Luis Vives resultan ligeras para que un lector joven las sostenga y termine sin fatiga. La edición en castellano en formato impreso encaja bien como entrega de biblioteca escolar o regalo sencillo.",
+      "texto": "Editorial Luis Vives (edelvives) reúne 172 páginas en castellano con tapa blanda para el 113 de Ala Delta - Serie azul. Cómo ríen las sirenas, de David Fernández Sifres, se presenta en ese tomo de colección fechado en 2026-11-30.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dos veces Poe presenta a Edgar y su perro Poe ante un hombre misterioso en el parque. Cómo ríen las sirenas: 113 (Ala Delta - Serie azul) sitúa el enigma entre Miguel, Mercedes, un faro y el mar.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399248814"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f67079af77898ce5",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

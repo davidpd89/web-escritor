@@ -1,27 +1,46 @@
 {
   "id": "isbn-9786200020031",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita un estudio de revisión sobre parámetros y técnicas de espermiogramas en verracos. Sus 64 páginas y su autoría compartida por Pamela Rocha-Arenas, Ma. de los Angeles Montiel-Reyes y Ma. Eugenia Hueletl-Soto lo alejan de la lectura general o de ficción.",
+      "texto": "Pamela Rocha-Arenas, Ma. de los Angeles Montiel-Reyes y Ma. Eugenia Hueletl-Soto firman un estudio sobre espermiogramas en verracos. Quien trabaja ese análisis concreto tiene el objeto delimitado a parámetros y técnicas de espermatobioscopía.",
+      "evidencias": [
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Un estudio de revisión sobre los parámetros y técnicas utilizadas en los espermiogramas en verracos define el contenido en el subtítulo. Editorial Académica Española lo presenta como revisión, no como tratado general de reproducción.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, práctica para consultar un texto técnico de 64 páginas en papel. No hay formato digital indicado para buscar términos en pantalla o llevarlo en el móvil.",
+      "texto": "64 páginas en tapa blanda forman el volumen de Editorial Académica Española. No consta tapa dura, Kindle ni audiolibro, así que solo existe esa presentación breve.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lana Ovina: Producción y Calidad, de Fabiola Méndez Llorente y Jairo Iván Aguilera Soto, también trata producción animal. La diferencia es el objeto: lana ovina frente a espermiogramas en verracos y espermatobioscopía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786200020796"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37d450e1ad231ced",
+  "fuente_hash": "2fd8f1f138b167de",
   "origen": "meta-web"
 }

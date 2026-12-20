@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de fantasía que buscan una novela extensa de 627 páginas en castellano. El título lo identifica como el n.º I de Reinos de las Estaciones; no encaja con quien busca ensayo o manual.",
+      "texto": "Reinos de las Estaciones I sitúa esta entrega de Nuria Mínguez García como apertura de serie en el catálogo. El título lo identifica como el n.º I dentro de un recorrido que la editorial vincula a aventuras, fantasía y novela juvenil.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda. Con 627 páginas, pesa en mano y ocupa sitio en estantería, pero resiste mejor la relectura que formatos más breves.",
+      "texto": "Reúne 627 páginas en castellano bajo encuadernación de tapa blanda, con autopublicación de Nuria Mínguez García y sin edición Kindle ni audiolibro. El volumen largo se identifica con ISBN 9788409941179 y fecha de publicación editorial 2026-11-12.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Acero y magia 1 - El aprendiz de Argéntea, de Carlos Rubio Palao, coincide en abrir un universo fantástico desde su primera entrega. En cambio, Dos reinos oscuros: 3 (Coronas oscuras), de Kendare Blake, corresponde a una tercera parte ya avanzada en su arco.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419467805",
+        "isbn-9791387517175"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "41b51628eef0e10e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

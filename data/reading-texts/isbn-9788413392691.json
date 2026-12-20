@@ -4,32 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Biografías y memorias y Religión y espiritualidad que buscan una vida narrada en 366 páginas. No encaja con quien espera novela o ensayo doctrinal general. No hay amor mas grande: La vida de Marcos Pou: 156, de Alfonso Calavia Arespacochaga, pide interés por trayectoria personal.",
+      "texto": "Marcos Pou protagoniza la biografía que firma Alfonso Calavia Arespacochaga. No hay amor mas grande se anuncia como la vida de Marcos Pou y el título lo identifica como el n.º 156. Ediciones Encuentro lo fecha el 2026-03-13.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la trayectoria de Marcos Pou desde el registro biográfico. La edición de Encuentro lo sitúa entre biografías y memorias y títulos de religión y espiritualidad, con 366 páginas en tapa blanda. El volumen forma parte de una serie numerada de la editorial y mantiene el foco en una sola figura.",
+      "texto": "Vida de Marcos Pou: así se subtitula No hay amor mas grande, de Alfonso Calavia Arespacochaga. El relato se ordena en torno a esa persona, no a un tema abstracto. El n.º 156 que muestra el título sitúa el volumen en su serie.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La Tapa blanda, con 366 páginas, sirve para lectura pausada y para prestar. El Kindle permite llevar esas 366 páginas en el móvil y buscar nombres o fechas.",
+      "texto": "366 páginas tiene No hay amor mas grande, de Alfonso Calavia Arespacochaga, en tapa blanda de Ediciones Encuentro. También consta en Kindle, con fecha del 2026-03-13. Audiolibro no aparece entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alberto Iniesta, la caricia de Dios en las periferias (fuera de colección), de Emilia Robles, también retrata una vida religiosa. Aquí la persona retratada es Marcos Pou, en el libro de Alfonso Calavia Arespacochaga.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788425439919"
       ]
     }
   ],

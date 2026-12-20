@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788497156950",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la patrística y los textos religiosos en forma de homilías. Sus 558 páginas encajan con una lectura de estudio prolongada, más que con la búsqueda de un devocionario breve o una introducción elemental a la espiritualidad.",
+      "texto": "Homilías, de Pseudo-Clemente de Roma, está orientado a lectores interesados en los textos religiosos de la tradición patrística. Su inclusión en Biblioteca de patrística, con el número 140, lo sitúa en una colección dedicada a este ámbito del pensamiento cristiano.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 558 páginas en castellano. Su extensión favorece la lectura repartida en varias sesiones, mientras que la cubierta flexible permite manejar el volumen durante las consultas y añadir anotaciones personales en el ejemplar físico.",
+      "texto": "Editorial Ciudad Nueva publica Homilías en tapa blanda, con una extensión de 558 páginas. Esta edición en castellano pertenece a Biblioteca de patrística, lleva el número 140 y está identificada con el ISBN 9788497156950.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sermones [BPa. 139] (Biblioteca de patrística), de León I, Papa, Santo, comparte con Homilías: 140 (Biblioteca de patrística) la pertenencia a la misma colección y el interés por la predicación cristiana. La diferencia está en la autoría y la denominación de los textos: Pseudo-Clemente de Roma figura como autor de Homilías, mientras León I, Papa, Santo, aparece asociado a Sermones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788497156882"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eaced94e93a420cb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "986fbf95d9efe525",
+  "origen": "copilot-web"
 }

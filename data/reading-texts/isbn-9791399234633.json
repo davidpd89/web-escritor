@@ -4,33 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia del pensamiento político, las relaciones de poder y los problemas sociales. Su delimitación temporal entre 1903 y 1926 lo diferencia de los libros centrados en el análisis de la actualidad política.",
+      "texto": "Escritos políticos y sociales de 1903-1926 reúne Pedro Pérez Díaz bajo caciquismo, cuestión social y regeneracionismo. Quien estudie esos debates en textos de época encuentra aquí el periodo delimitado.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El libro reúne escritos de Pedro Pérez Díaz sobre las estructuras de poder vinculadas al caciquismo, los problemas sociales y el pensamiento regeneracionista. Su marco cronológico abarca desde 1903 hasta 1926, lo que permite abordar estas cuestiones desde una perspectiva histórica.",
+      "texto": "Pedro Pérez Díaz escribe entre 1903 y 1926 sobre caciquismo, cuestión social y regeneracionismo, en textos políticos y sociales. Cuadernos Insulanos lo numera como 11, con 217 páginas en Cartas Diferentes Ediciones.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 217 páginas de contenido político y social. El formato impreso facilita la anotación de pasajes y su recuperación durante el estudio de los distintos temas.",
+      "texto": "Cartas Diferentes Ediciones publica estos escritos de 1903-1926 en tapa blanda con 217 páginas, sin Kindle ni audiolibro registrados. Pedro Pérez Díaz queda así en volumen impreso en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "edicion",
         "numero_paginas",
+        "formatos_disponibles",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El portador de la esvástica: Escritos inéditos sobre el hundimiento moral de Alemania, 1919-1927 (Malentendido), de Joseph Roth, también reúne escritos de época, pero sobre Alemania. Cuba no existe: Historia crítica de la Revolución (ENSAYO), de José Antonio García Simón, desplaza el foco a Cuba.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399182019",
+        "isbn-9791387799892"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c35b4a393d5b5827",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

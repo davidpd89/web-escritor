@@ -1,32 +1,48 @@
 {
   "id": "isbn-9788425236389",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las aves y su relación con el arte son el centro de Aves en el arte, de Angus Hyland y Kendra Wilson. Sus 160 páginas encajan con lectores interesados en representaciones artísticas de animales y en publicaciones de arte y diseño; no responde a la búsqueda de una novela de aventuras ni de una guía centrada en técnicas de dibujo.",
+      "texto": "Dos firmas comparten Aves en el arte: Angus Hyland y Kendra Wilson, en un título que cruza las aves con el arte. Editorial GG lo publica en castellano con 160 páginas, dentro de arte y diseño, y con ISBN 9788425236389 en tapa blanda. La publicación data del 2 de marzo de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
+        "idioma",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "isbn13",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aves en el arte se presenta en tapa blanda, con 160 páginas y edición en castellano de Editorial GG. Es una opción física para consultar el libro en papel, colocarlo en una biblioteca de arte o regalar un volumen dedicado a las aves en el ámbito artístico. Su extensión permite valorar el espacio que ocupará frente a publicaciones más voluminosas.",
+      "texto": "160 páginas tiene Aves en el arte en tapa blanda de Editorial GG. Es la única edición registrada, en castellano y publicada el 2 de marzo de 2026. No figura Kindle, audiolibro ni tapa dura.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatomía artística: Antología, de Michel Lauricella, se presenta como antología de anatomía artística. Hyland y Wilson centran su título en las aves en el arte, con doble autoría. Cambian así el asunto anunciado y el número de firmas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425236440"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3fcd5772f9f6403",
-  "origen": "copilot-web"
+  "fuente_hash": "14542086ba6775d6",
+  "origen": "meta-web"
 }

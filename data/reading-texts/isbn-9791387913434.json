@@ -1,26 +1,38 @@
 {
   "id": "isbn-9791387913434",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vulnerabilidad, sostenibilidad y efectividad en la contratación de consumo (Monografías Jurídicas) reúne esos tres ejes en 532 páginas para quien estudia la contratación de consumo. Quien busque una orientación breve para comprar o reclamar encontrará una monografía extensa, no una guía de pasos cortos.",
+      "texto": "La contratación de consumo se examina desde la vulnerabilidad, la sostenibilidad y la efectividad. Mª Dolors Gramunt Fombuena y Gemma Rubio Gimeno firman el volumen de Monografías Jurídicas.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "532 páginas en tapa blanda piden lectura de estudio, con consultas repetidas y marcadores entre apartados. Para regalar o archivar en una biblioteca jurídica, esa única presentación concentra todo el volumen.",
+      "texto": "Marcial Pons Ediciones Jurídicas y Sociales suma 532 páginas en tapa blanda. Esa extensión corresponde a la única edición recogida.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La armonización del Derecho privado europeo, en especial del Derecho de familia (Monografías Jurídicas), de Francisco Javier Jiménez Muñoz, comparte colección jurídica. Difiere en el objeto: Derecho privado europeo y de familia frente a contratación de consumo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387913373"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6eb924579acd1c0d",
+  "fuente_hash": "b39891da2f1e8dd6",
   "origen": "meta-web"
 }

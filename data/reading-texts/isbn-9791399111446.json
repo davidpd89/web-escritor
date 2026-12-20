@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791399111446",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja en selección y quiere entender qué hay detrás de la búsqueda de talento, según plantea Jordi Berenguer Vall-llobera. No encaja con quien busca empleo y espera consejos para un currículum, porque el punto de vista es el de quien busca y elige.",
+      "texto": "Jordi Berenguer Vall-llobera explica qué hay detrás de la búsqueda de talento y cómo saber buscar y saber elegir. Es un planteamiento dirigido al trabajo de selección que resume el término Headhunting del título.",
       "evidencias": [
         "titulo",
         "autores"
@@ -12,20 +12,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Libros de Cabecera, así que la elección no es entre papel y pantalla, sino si se quiere un ejemplar físico para trabajar sobre él. Sus 302 páginas permiten subrayar ideas sobre la búsqueda de talento, doblar esquinas y volver a un pasaje durante una reunión sin depender de un dispositivo. Para quien lee sobre todo en el móvil o escucha libros en desplazamientos, este formato obliga a reservar tiempo de lectura en papel.",
+      "texto": "Headhunting: saber buscar, saber elegir, de Jordi Berenguer Vall-llobera, se edita en Libros de Cabecera dentro de TEMATICOS. El volumen en tapa blanda suma 302 páginas en castellano, fechado el 6 de abril de 2026, con ISBN 9791399111446. No hay Kindle ni audiolibro para este título sobre qué hay detrás de la búsqueda de talento, así que solo cabe el impreso de 302 páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte terreno con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, también centrado en el talento en la empresa. Headhunting: saber buscar, saber elegir: Qué hay detrás de la búsqueda de talento (TEMATICOS) se diferencia al acotar el tema a la búsqueda y la elección, frente al planteamiento más amplio de María José Rivas.",
+      "texto": "(ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, aborda el talento desde habilidades y transformación digital. Headhunting, en cambio, se concentra en buscar y elegir durante el proceso de selección.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388334726"
@@ -34,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bf72c1ad22d6567",
+  "fuente_hash": "3b76196717b7368e",
   "origen": "meta-web"
 }

@@ -4,19 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea con presencia de familia y crianza en El detalle (Biblioteca Breve), de Jesús Carrasco. No encaja con quien busque un tema distinto, porque la editorial lo sitúa en familia y crianza y narrativa contemporánea.",
+      "texto": "El detalle (Biblioteca Breve), de Jesús Carrasco, es narrativa contemporánea de 240 páginas publicada por Seix Barral en castellano. Un detalle singular da título al volumen de Biblioteca Breve. Su fecha editorial es el 29 de abril de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 240 páginas se terminan sin un libro pesado y se guardan con facilidad. En Kindle se lleva entero en el móvil y en audiolibro se escucha mientras se hacen otras tareas.",
+      "texto": "240 páginas en tapa blanda de Seix Barral, Kindle y audiolibro componen la oferta de El detalle (Biblioteca Breve), de Jesús Carrasco. El impreso pertenece a Biblioteca Breve y la edición en castellano está fechada el 29 de abril de 2026. El audiolibro es la vía sin lectura de las 240 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cielo sobre las nubes (Biblioteca Breve), de María José Navia, comparte Biblioteca Breve, pero cambia el detalle por el cielo sobre las nubes. Juegos infames, de Mónica Pérez Sobrino, no anuncia colección y plantea juegos en su título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432251450",
+        "isbn-9788467081305"
       ]
     }
   ],

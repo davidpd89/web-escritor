@@ -4,19 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ángel Olgoso reúne relatos en 200 páginas, una extensión que permite leer por piezas sin comprometerse con una novela larga. Quien busque una única trama continuada o lectura infantil quedará fuera de este planteamiento.",
+      "texto": "Ángel Olgoso titula Holobionte: 48 (Las puertas de lo posible), identificado por el título como el n.º 48 de Las puertas de lo posible. Son 200 páginas de Eolas Ediciones para leer por piezas, sin necesidad de seguir un único hilo continuo. La publicación está fechada el 23 de marzo de 2026.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "200 páginas en tapa blanda caben en casi cualquier bolsa y se abren bien para lecturas interrumpidas. Al ser el único formato disponible, no hay opción de llevarlo en el móvil como libro electrónico.",
+      "texto": "Eolas Ediciones publica Holobionte: 48 (Las puertas de lo posible) únicamente en tapa blanda. El volumen alcanza 200 páginas, sin tapa dura, Kindle ni audiolibro entre los formatos señalados.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Extinción: 47 (Las puertas de lo posible) comparte colección y numeración inmediata con Holobionte: 48 (Las puertas de lo posible). La diferencia visible está en la autoría de Armando Rosselot C. frente a Ángel Olgoso y en el concepto de extinción frente a holobionte.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387753771"
       ]
     }
   ],

@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "365 cartas de amor encaja con lectores interesados en la expresión literaria de los sentimientos y la temática amorosa. Su adscripción a la poesía lo distancia de las novelas románticas que se eligen por el desarrollo de una trama.",
+      "texto": "365 cartas de amor, de Antonio Garrido, combina la temática amorosa con la forma epistolar anunciada en su título. Su clasificación como poesía sitúa la obra en la expresión literaria de los sentimientos, mediante una propuesta identificada con 365 cartas. El interés principal está en el tratamiento poético del amor.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 358 páginas de 365 cartas de amor forman un volumen físico que puede utilizarse como regalo de temática sentimental. También permite repartir la lectura en sesiones breves y marcar los textos a los que se quiera regresar.",
+      "texto": "Platero CoolBooks publica 365 cartas de amor en tapa blanda, con 358 páginas. La edición en castellano de Antonio Garrido lleva el ISBN 9791388290008. El volumen reúne bajo ese título una propuesta poética relacionada con las cartas amorosas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "idioma",
+        "isbn13",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La periferia del olvido, de Jesús Coria, permite comparar dos propuestas literarias cuyos títulos remiten a experiencias emocionales. La diferencia está en el motivo anunciado: 365 cartas de amor, de Antonio Garrido, se articula alrededor de cartas amorosas, mientras que La periferia del olvido sitúa el recuerdo y su pérdida en primer plano. El título de Antonio Garrido incorpora además una cifra que identifica su propuesta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388290800"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7be3e1f5056e2345",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

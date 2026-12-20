@@ -4,24 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan relatos cortos protagonizados por la naturaleza, con el tono de Thornton W. Burgess. Sus 144 páginas en tapa blanda se leen en ratos breves. No encaja con quien busca novela juvenil larga o temas de arte y diseño.",
+      "texto": "Thornton W. Burgess firma Mamá Viento del Oeste para público infantil, dentro de Hojalatinos. El título lo identifica como el n.º 02, dato útil para seguir la colección. La extensión es de 144 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, en edición de Hoja de Lata con 144 páginas y publicación de 2026-10-19. El lomo de tapa blanda pesa poco y cabe en mochila escolar, y las 144 páginas se sostienen abiertas con una mano para lectura en voz alta.",
+      "texto": "Hoja de Lata publica las 144 páginas en tapa blanda, con fecha editorial 2026-10-19. Mamá Viento del Oeste: 02 (Hojalatinos) no tiene tapa dura. Tampoco figuran Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
         "fecha_publicacion",
-        "formato_edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 cuentos cortos reúne relatos breves en un solo volumen, como indica su título. Mamá Viento del Oeste: 02 (Hojalatinos) difiere porque se centra en Mamá Viento del Oeste y ocupa el n.º 02 de su colección.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370343132"
       ]
     }
   ],

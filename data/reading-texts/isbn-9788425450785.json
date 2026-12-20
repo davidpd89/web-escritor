@@ -1,41 +1,44 @@
 {
   "id": "isbn-9788425450785",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ira: Una emoción que hay que domar (y cabalgar) (fuera de colección) está pensado para lectores adultos que quieren entender la ira como emoción, con Roberta Milanese. Sus 152 páginas en castellano lo hacen breve y centrado en una sola emoción, frente a tratados más largos. Quien busque ficción o un manual infantil no encontrará ese enfoque.",
+      "texto": "Roberta Milanese presenta la ira como una emoción que hay que domar y cabalgar en Ira: Una emoción que hay que domar (y cabalgar) (fuera de colección). Esa doble imagen define el enfoque para quien busca trabajar esa emoción concreta.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Herder Editorial. Las 152 páginas se prestan a una lectura seguida o por partes.",
+      "texto": "Roberta Milanese firma Ira: Una emoción que hay que domar (y cabalgar) (fuera de colección) en la edición en tapa blanda de Herder Editorial. El volumen suma 152 páginas en castellano y lleva fecha 2025-09-23. Los formatos disponibles se limitan a esa tapa blanda fuera de colección.",
       "evidencias": [
+        "autores",
+        "titulo",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con La revancha de los puntos débiles: Las estrategias para transformar nuestros límites en superpoderes (fuera de colección), de Roberta Milanese. Aquí el foco es una emoción concreta, la ira.",
+      "texto": "Atrapados en el miedo: Fobias y ansiedad (fuera de colección), de Manuel Villegas, cambia la ira por el miedo, las fobias y la ansiedad. La revancha de los puntos débiles: Las estrategias para transformar nuestros límites en superpoderes (fuera de colección), de Roberta Milanese, se centra en los puntos débiles.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425453939"
+        "isbn-9788425453939",
+        "isbn-9788425454233"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "350611795d04a2fa",
+  "fuente_hash": "b235528a63823e7d",
   "origen": "meta-web"
 }

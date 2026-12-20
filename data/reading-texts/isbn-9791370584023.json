@@ -4,26 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la fantasía narrada mediante viñetas y en volúmenes de cierta extensión. Sus 352 páginas ofrecen una experiencia diferente de la que busca quien prefiere relatos fantásticos breves o novelas convencionales en prosa.",
+      "texto": "El título Overlord 02 identifica esta entrega como el n.º 02 de la serie. La lectura se centra en Ainz Ooal Gown y en su propósito de alcanzar una posición superior a la de los demás héroes, mediante una estrategia que contempla el uso de la fuerza.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La figura de Ainz Ooal Gown concentra el conflicto fantástico de Overlord 02. Su objetivo es alcanzar una fama duradera como héroe, incluso si para ello debe desplazar a otros que ostentan esa condición. La fuerza aparece como una opción sujeta a contar con alguien de poder superior.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda en formato Bunko permite reunir 352 páginas de cómic en un volumen compacto. La cubierta flexible favorece el transporte y permite distribuir la lectura en varias sesiones sin recurrir a una encuadernación rígida.",
+      "texto": "Overlord 02 cuenta con 352 páginas y encuadernación en tapa blanda de tipo Bunko. Panini Comics ofrece esta edición en castellano, firmada por Kugane Hugin, Miyama So-Bin y Satosh Oshio, con publicación fechada el 17 de diciembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "titulo",
         "numero_paginas",
+        "edicion",
+        "editorial",
+        "idioma",
+        "autores",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dc compact. Shazam de geoff johns y Overlord 02 comparten el interés por personajes asociados a poderes extraordinarios. La diferencia documentada está en el planteamiento: Overlord 02 presenta a Ainz Ooal Gown intentando establecer su supremacía entre héroes, mientras que Dc compact. Shazam de geoff johns incorpora material procedente de Justice League.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370582067"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d699a234d11e7ce",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cec3195eb92a4575",
+  "origen": "copilot-web"
 }

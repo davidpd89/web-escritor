@@ -4,27 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca biografías y memorias centradas en un lugar concreto como la Casa de los Ingenieros y su historia contada por Nino Nizharadze. No encaja con quien espera ficción o un manual técnico, porque el libro se presenta como historia memorialística.",
+      "texto": "Nino Nizharadze recorre en En la otra orilla: Historia de la Casa de los Ingenieros una cronología vinculada a ese inmueble y su memoria. Disparate Ediciones lo publicó el 2026-10-21 con 232 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 232 páginas de Disparate Ediciones. Esa extensión contenida en tapa blanda se maneja con facilidad para lectura seguida.",
+      "texto": "Disparate Ediciones ofrece En la otra orilla: Historia de la Casa de los Ingenieros en Tapa blanda con 232 páginas e ISBN 9791399281279. No constan versiones en tapa dura, Kindle ni audiolibro dentro de este catálogo.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "isbn13"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ec6897d9b9ab84de",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

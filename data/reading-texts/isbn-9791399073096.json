@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fantasía y aventuras para público infantil resumen la propuesta de Jakob Martin Strid. Con 112 páginas encaja en una lectura corta; no encaja con quien pide una saga extensa o un texto sin componente fantástico.",
+      "texto": "Una pera gigante protagoniza el título de Jakob Martin Strid dentro de Ilustres ilustrados. La increíble historia de la pera gigante (Ilustres ilustrados) se clasifica en fantasía, aventuras e infantil y juvenil.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Gribaudo Kids edita estas 112 páginas de Jakob Martin Strid solo en tapa dura. Ese acabado protege un libro infantil de fantasía pensado para abrirse muchas veces, compartirse en voz alta y guardarse junto a otros álbumes; quien prefiera leer en móvil tendrá que quedarse con el ejemplar físico.",
+      "texto": "Gribaudo Kids lo edita en tapa dura con 112 páginas. Ese es el único formato disponible para esta edición en castellano.",
       "evidencias": [
         "editorial",
         "numero_paginas",
-        "autores",
         "formatos_disponibles",
-        "categorias"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dinosaurios contra alienígenas (Ilustres ilustrados) comparte colección con la historia de la pera gigante. El contraste está en el centro de la aventura: dinosaurios y alienígenas frente a una pera de tamaño desmesurado.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412763164"
       ]
     }
   ],

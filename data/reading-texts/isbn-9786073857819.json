@@ -4,33 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la criminalidad real y las biografías de delincuentes. Encaja menos con quienes buscan una investigación policial ficticia o prefieren evitar historias relacionadas con asesinatos.",
+      "texto": "Javier Tejado Dondé reconstruye la historia del mayor asesino serial de México, según anuncia el subtítulo. Quien busca un relato sobre el caníbal de Atizapán encuentra aquí esa historia en 224 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Javier Tejado Dondé aborda la figura de un asesino en serie de México desde una perspectiva biográfica. El centro de la obra es la historia de una persona vinculada a la criminalidad real, frente al planteamiento imaginario de una novela policiaca.",
+      "texto": "Javier Tejado Dondé cuenta la historia del mayor asesino serial de México, vinculado a Atizapán en el título. El caníbal de Atizapán se acompaña de The Cannibal of Atizapán como título en inglés. Sus 224 páginas se sitúan en biografías y memorias según la editorial.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 224 páginas en castellano. Su extensión permite llevar el ejemplar durante los desplazamientos y dividir la lectura en sesiones sin manejar un volumen demasiado extenso.",
+      "texto": "224 páginas en tapa blanda forman El caníbal de Atizapán de Javier Tejado Dondé. Penguin Random House Grupo Editorial lo publicó en castellano el 2025-08-19. La historia del asesino serial de México se ofrece en esa encuadernación.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Andrés Manuel. Una biografía en 50 episodios / Andrés Manuel: A Biography in 50 Episodes recorre una vida en episodios, mientras este libro se centra en el caníbal de Atizapán. Uno es biografía política por entregas y el otro, historia de un asesino serial de México.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073873154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d44e40952d8bb183",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788487476334",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Veinte casos sostienen Veinte casos que hacen pensar en la reencarnación (SIN COLECCION), de Ian Stevenson. Quien quiere examinar casos sobre reencarnación tiene aquí ese material; quien busca práctica devocional cristiana o doctrina eclesial encontrará otro tipo de libro.",
+      "texto": "Ian Stevenson reúne veinte casos que hacen pensar en la reencarnación. El número de casos define el planteamiento para quien se interesa por la reencarnación desde ejemplos concretos.",
       "evidencias": [
         "titulo",
         "autores"
@@ -12,18 +12,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ian Stevenson reúne veinte casos en un tomo de 462 páginas en tapa blanda de Mirach, S.l. Es una extensión para leer por casos, dejar el libro en casa y retomarlo sin cargar un volumen grueso en desplazamientos largos. Al no haber formato digital entre los disponibles, la consulta y las anotaciones se hacen sobre el ejemplar en papel.",
+      "texto": "Veinte casos ocupan 462 páginas en el tomo de Ian Stevenson para Mirach, S.l., ISBN 9788487476334. Veinte casos que hacen pensar en la reencarnación (SIN COLECCION) salió el 2026-01-15 en tapa blanda y en castellano. Esa extensión impresa no tiene Kindle ni audiolibro recogidos como alternativa.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Reencarnación (Sabiduría perenne), de Thich Nhat Hanh, comparte tema, pero no anuncia veinte casos como Ian Stevenson. Edgar Cayce: Puedes Recordar tus Vidas Pasadas (MAGIA), de Edgar Cayce, lo aborda desde recordar vidas pasadas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788487476693",
+        "isbn-9788411214766"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15ad1472055c006c",
+  "fuente_hash": "0d10c54a55847b03",
   "origen": "meta-web"
 }

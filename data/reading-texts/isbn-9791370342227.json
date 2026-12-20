@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las cosas ¡puaj! del cuerpo está pensado para infancia que descubra la divulgación científica a través de temas corporales llamativos y una lectura muy breve de 16 páginas. Queda lejos de quienes busquen tramas largas, profundidad enciclopédica o lectura autónoma avanzada. Tampoco ofrece alternativa en tapa blanda ni formato electrónico para quien lea en pantalla.",
+      "texto": "Las cosas ¡puaj! del cuerpo, de Emma Dodson, acerca el cuerpo a público infantil desde lo escatológico y asqueroso que anuncia el ¡puaj! del título. Está clasificado también en divulgación científica, no como cuento.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Publicado el 12 de marzo de 2026 por Susaeta Ediciones, Las cosas ¡puaj! del cuerpo llega únicamente en tapa dura con 16 páginas. Esa cubierta rígida protege mejor un cuaderno tan corto frente al uso repetido en manos pequeñas y facilita leerlo en el regazo. No hay opción en bolsillo ni audiolibro para aligerar el equipaje.",
+      "texto": "16 páginas hacen de Las cosas ¡puaj! del cuerpo, de Emma Dodson, un álbum infantil muy breve en cartoné. Susaeta Ediciones lo publicó en castellano el 12 de marzo de 2026, con ISBN 9791370342227. No aparece Kindle entre los formatos disponibles para este título sobre el cuerpo.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "categorias",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Descubre el cuerpo humano, de Muriel Zürcher, comparte el cuerpo como tema, sin el enfoque ¡puaj! de Emma Dodson. El sorprendente libro de las profundidades marinas, de Rena Ortega, traslada la curiosidad infantil al mar.",
       "evidencias": [
         "titulo",
-        "fecha_publicacion",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410552548",
+        "isbn-9791370341893"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d49d5d86983ff0c2",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sosuke Natsukawa pone a un gato al cuidado de las bibliotecas en El gato que cuidaba las bibliotecas, publicado por Grijalbo el 2024-09-19. Sus 256 páginas en tapa blanda lo sitúan como una novela breve centrada en ese gato y en las bibliotecas del título.",
+      "texto": "Sosuke Natsukawa pone un gato y las bibliotecas en el centro nominal de El gato que cuidaba las bibliotecas. Grijalbo lo clasifica en aventuras, narrativa contemporánea y fantasía. Son 256 páginas, una extensión media para esa combinación de animal, libros y fantasía.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "256 páginas en tapa blanda es la edición de Grijalbo recogida. No consta Kindle ni audiolibro para esta edición concreta.",
+      "texto": "256 páginas en tapa blanda forman la presentación de Grijalbo para El gato que cuidaba las bibliotecas. El ISBN es 9788425367755 y la fecha editorial, 2024-09-19. No constan Kindle ni audiolibro.",
       "evidencias": [
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formatos_disponibles"
+        "titulo",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pack El gato que amaba los libros (contiene: El gato que amaba los libros | El gato que cuidaba las bibliotecas (Best Seller | Ficción) incluye este mismo título junto a otro del gato. Aquí se lee solo El gato que cuidaba las bibliotecas, sin el volumen compañero.",
+      "texto": "Pack El gato que amaba los libros (contiene: El gato que amaba los libros | El gato que cuidaba las bibliotecas (Best Seller | Ficción), de Sosuke Natsukawa, reúne este título con El gato que amaba los libros. El espejo enmendado (Novela), de Alix E. Harrow, cambia de autor y de motivo central.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466391146"
+        "isbn-9788466391146",
+        "isbn-9788419283627"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a1abd7503ad42ca",
+  "fuente_hash": "7de21ce578855520",
   "origen": "meta-web"
 }

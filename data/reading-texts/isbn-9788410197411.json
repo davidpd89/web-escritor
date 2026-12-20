@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan 320 páginas de W. Bruce Cameron en libro de bolsillo. Quien prefiera géneros como el terror o la novela histórica encontrará aquí un registro distinto.",
+      "texto": "W. Bruce Cameron firma La razón de estar contigo, novela en la que se basó la película Tu mejor amigo. Quien llega desde esa película encuentra aquí el texto narrativo citado en el propio título, con 320 páginas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "autores",
-        "edicion"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y en Kindle, con 320 páginas en la edición en papel. La tapa blanda es la opción de bolsillo para llevar; Kindle permite leerlo en el móvil sin ejemplar físico.",
+      "texto": "W. Bruce Cameron aparece en Roca Bolsillo como libro de bolsillo, con tapa blanda y Kindle entre los formatos disponibles. La razón de estar contigo suma 320 páginas en castellano y se publicó el 2025-09-10. El audiolibro no figura como opción para esta edición.",
       "evidencias": [
+        "autores",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casas y tumbas (Best Seller | Ficción), de Bernardo Atxaga, comparte colección con La razón de estar contigo, pero su título remite a casas y tumbas. Distintas formas de mirar el agua (Best Seller | Ficción), de Julio Llamazares, cambia la referencia cinematográfica por el agua como imagen central.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466355605",
+        "isbn-9788466330015"
       ]
     }
   ],

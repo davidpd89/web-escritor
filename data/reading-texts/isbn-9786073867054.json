@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que disfrutan del romance en novela juvenil y de las historias de Carolina Concha. Quien busque una novela para adultos o un relato sin trama sentimental encontrará otra propuesta en este catálogo.",
+      "texto": "Carolina Concha escribe romance juvenil en Mi reflejo en tu mirada / My Reflection in Your Eyes (ETERNIDAD). La referencia a ETERNIDAD y el título bilingüe marcan su presentación editorial.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, un formato manejable para leer sus 360 páginas en casa o fuera de ella. La edición de Penguin Random House Grupo Editorial permite llevarlo en la mochila y retomarlo entre lecturas.",
+      "texto": "360 páginas en tapa blanda reúne Mi reflejo en tu mirada / My Reflection in Your Eyes (ETERNIDAD), de Carolina Concha. Penguin Random House Grupo Editorial lo edita en castellano con esa única encuadernación entre los formatos disponibles. No consta tapa dura, Kindle ni audiolibro para este título.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Qué ves cuando me miras? / What Do You See When You Look at Me? también es de Carolina Concha y comparte el juego visual de la mirada en el título. Mi reflejo en tu mirada / My Reflection in Your Eyes (ETERNIDAD) añade la mención a ETERNIDAD.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073857529"
       ]
     }
   ],

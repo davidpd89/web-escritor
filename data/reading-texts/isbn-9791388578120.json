@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Aventuras con protagonista que explora misterios vinculados a Siles. No encaja con quien prefiere terror o ensayo filosófico, ni con quien busca relato breve.",
+      "texto": "Las Aventuras de Ainara y los misterios dormidos de Siles combina una protagonista identificada por su nombre con enigmas asociados a un lugar concreto. Gregoria Gómez Sánchez sitúa a Ainara y Siles como referencias centrales de esta obra de aventuras. El título anuncia una relación entre la exploración y unos misterios pendientes de descubrir.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Las Aventuras de Ainara y los misterios dormidos de Siles tiene 430 páginas y pide lectura por tramos. La edición de Uno Editorial en castellano aguanta mejor en mesa que en bolsillo.",
+      "texto": "Las Aventuras de Ainara y los misterios dormidos de Siles cuenta con 430 páginas en tapa blanda. Uno Editorial publica esta edición de Gregoria Gómez Sánchez en castellano, con fecha del 17 de noviembre de 2026. La extensión corresponde al volumen de aventuras protagonizado por Ainara.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "idioma"
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La gata Christie y el misterio de la Estrella de Navidad comparte con Las Aventuras de Ainara y los misterios dormidos de Siles la presencia de un personaje identificado y un misterio anunciado desde el título. Candela Nuño Gómez y Ángel Nuño López vinculan el enigma a la Estrella de Navidad, mientras Gregoria Gómez Sánchez lo relaciona con Siles y sus misterios dormidos. La diferencia está en el objeto del enigma y en la referencia territorial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409883790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2c265dea7ce44127",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

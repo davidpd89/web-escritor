@@ -1,30 +1,55 @@
 {
   "id": "isbn-9788418433467",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan comentarios bíblicos extensos sobre la figura de Jesucristo, como plantea La singularidad de Jesucristo. Comentarios bíblicos: 16 (Colección Testimonio) de Juan Ignacio Palacio Morena. No encaja con quien busca ficción o introducción breve, porque se trata de un volumen de 576 páginas de estudio.",
+      "texto": "Quien estudia a Jesucristo desde comentarios bíblicos encuentra el trabajo de Juan Ignacio Palacio Morena en Colección Testimonio. Ediciones Cinca lo publicó el 2022-06-06, con 576 páginas en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Singularidad de Jesucristo y comentario bíblico se unen en el número 16 de Colección Testimonio. Juan Ignacio Palacio Morena aborda esa singularidad como cuestión teológica, no como biografía narrativa.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda en los formatos disponibles, con 576 páginas que convienen a lectura de mesa y subrayado. Al ser de Ediciones Cinca, la tapa blanda permite llevarlo a grupos de estudio sin el peso de una edición cartoné.",
+      "texto": "576 páginas en tapa blanda edita Ediciones Cinca con ISBN 9788418433467, fechado el 2022-06-06. Esa presentación en castellano es la única registrada para La singularidad de Jesucristo, sin Kindle disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Concisa historia de la Iglesia (CIENCIA Y FE) recorre la Iglesia como institución histórica. La singularidad de Jesucristo se diferencia por ofrecer comentarios bíblicos de Juan Ignacio Palacio Morena.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788470577130"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "909b2e0820ff5e52",
+  "fuente_hash": "93094d907cd73f6a",
   "origen": "meta-web"
 }

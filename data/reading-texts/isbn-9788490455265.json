@@ -1,41 +1,61 @@
 {
   "id": "isbn-9788490455265",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes y profesionales interesados en la práctica de la traducción y la interpretación. Por su temática especializada y sus 660 páginas, responde a necesidades de estudio más amplias que las de una introducción breve al aprendizaje de idiomas.",
+      "texto": "Emilio Ortega Arjonilla dedica 660 páginas de Editorial Comares a la práctica de la traducción y la interpretación en la actualidad. El volumen, de 2018, se clasifica en Manuales y formación. Es para estudio profesional o universitario de ambas prácticas, no para una lectura divulgativa breve.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
+        "editorial",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Editorial Comares, publicada en 2018, presenta la obra de Emilio Ortega Arjonilla en castellano y tapa blanda. Sus 660 páginas constituyen un volumen extenso dedicado al estudio de la traducción y la interpretación desde una perspectiva práctica.",
+      "texto": "Editorial Comares publicó en 2018 Sobre la práctica de la traducción y la interpretación en la actualidad, en tapa blanda y en castellano. Emilio Ortega Arjonilla firma las 660 páginas de esta edición. Su rasgo distintivo es el alcance temporal que marca el título: la práctica actual de traducción e interpretación.",
       "evidencias": [
         "editorial",
         "fecha_publicacion",
-        "autores",
+        "titulo",
+        "edicion",
         "idioma",
-        "formato_edicion",
-        "numero_paginas",
-        "titulo"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite trabajar directamente sobre el texto mediante anotaciones y marcas de lectura. Con 660 páginas dedicadas a la traducción y la interpretación, su extensión favorece el estudio por sesiones y la consulta desde una mesa de trabajo.",
+      "texto": "660 páginas en tapa blanda de Editorial Comares forman el volumen de Emilio Ortega Arjonilla de 2018. Los formatos disponibles no incluyen Kindle ni audiolibro para Sobre la práctica de la traducción y la interpretación en la actualidad. La compra recogida es ese impreso extenso en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "fecha_publicacion",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Investigación Emergente En Traducción E Interpretación comparte campo con Emilio Ortega Arjonilla, pero se presenta como investigación emergente. Competencia digital docente: guía práctica para enseñar en la era digital. cambia traducción e interpretación por docencia digital.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788490453162",
+        "isbn-9791388608032"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e0ce7360592e596",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6bd13ad90c7a7afd",
+  "origen": "meta-web"
 }

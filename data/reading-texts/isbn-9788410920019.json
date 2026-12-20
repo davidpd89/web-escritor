@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que buscan una obra breve de Kaazu, de 158 páginas. Quien prefiera una novela extensa o un relato ajeno a ese género encontrará aquí una propuesta distinta en extensión y planteamiento.",
+      "texto": "KAI-07: Veinte minutos: 1, de Kaazu, se clasifica como ciencia ficción y el título lo identifica como el n.º 1. Bod - Books On Demand lo publica en castellano con fecha 2026-12-08. El código KAI-07 y los veinte minutos del enunciado marcan su punto de partida.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa dura, un formato que protege mejor un volumen de 158 páginas en la estantería y en los traslados. Su extensión contenida también facilita llevarlo encima sin el peso de una edición voluminosa.",
+      "texto": "158 páginas componen KAI-07: Veinte minutos: 1, de Kaazu, en tapa dura de Bod - Books On Demand. Es el único formato registrado, sin tapa blanda, Kindle ni audiolibro. La edición en castellano lleva fecha 2026-12-08.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "2.350, ¡El año del contacto!, de Carlos García Barbé, pone una fecha futura y un contacto en el título. KAI-07: Veinte minutos: 1, de Kaazu, pone en cambio un código y veinte minutos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560809582"
       ]
     }
   ],

@@ -1,30 +1,47 @@
 {
   "id": "isbn-9788432173509",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Virgen Madre (Neblí), de Bernardo de Claraval, ocupa 200 páginas de religión y espiritualidad en Ediciones Rialp. Quien busque una lectura secular, narrativa actual o un ensayo sobre otro tema no encontrará aquí ese contenido.",
+      "texto": "Bernardo de Claraval firma La Virgen Madre en la colección Neblí, publicado por Ediciones Rialp en castellano. Son 200 páginas de religión y espiritualidad. La publicación data del 2 de marzo de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
+        "idioma",
         "numero_paginas",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "200 páginas en tapa blanda dan un volumen manejable para leer por partes, marcar pasajes y releer en casa. El ejemplar impreso de Ediciones Rialp encaja en una lectura pausada, sin necesidad de llevarlo siempre encima.",
+      "texto": "200 páginas tiene La Virgen Madre en tapa blanda de Ediciones Rialp S.a., dentro de Neblí. Es la única edición registrada, en castellano y publicada el 2 de marzo de 2026. No figura Kindle, audiolibro ni tapa dura.",
       "evidencias": [
         "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "editorial"
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nueve días para hacerse amigo del Espíritu Santo, de Raniero Cantalamessa, se organiza en nueve días. La Virgen Madre, de Bernardo de Claraval, pertenece a Neblí y suma 200 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788432172793"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d9b86df04400cfc",
+  "fuente_hash": "839ea1be005a996f",
   "origen": "meta-web"
 }

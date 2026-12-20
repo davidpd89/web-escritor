@@ -4,35 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan romance y humor en un manga escolar. Rikito Nakamura y Yukiko Nozawa centran la historia en Rentaro Aijo, estudiante de bachillerato con un largo historial de declaraciones rechazadas. No encaja con quien busque una novela sin dibujos ni una historia sin enredos amorosos.",
+      "texto": "Un estudiante de bachillerato acumulado cien rechazos amorosos da pie a Mis 100 novias que me quieren mogollon mogollon 16, pensado para lectores atraídos por la comedia romántica en viñetas. El título lo identifica como el n.º 16 dentro de la serie de Rikito Nakamura y Yukiko Nozawa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de cómic de romance y humor con un protagonista de bachillerato. Rentaro Aijo acumula cien declaraciones de amor, todas rechazadas. El punto de partida es ese historial y lo que viene después.",
+      "texto": "Comedia romántica en formato manga articula Mis 100 novias que me quieren mogollon mogollon 16 a partir del caso de Rentaro Aijo. La entrega reúne humor y romance en torno a un estudiante de bachillerato rechazado por cien chicas.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda (bunko), un formato compacto para un volumen de 200 páginas. Se lleva bien en la mochila y se guarda junto a los demás números de la serie. El título lo identifica como el n.º 16, por lo que conviene situarlo dentro de su orden.",
+      "texto": "Tapa blanda (Bunko) · Ivrea presenta las 200 páginas de Mis 100 novias que me quieren mogollon mogollon 16 en castellano como única opción disponible. Editada por Editorial Ivrea con fecha 2026-11-12, adopta el formato bunko propio de esta entrega.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "edicion"
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nozaki y su revista mensual para chicas núm. 17, de Izumi Tsubaki, se acerca a Mis 100 novias que me quieren mogollon mogollon 16 por el tono de comedia romántica en viñetas, pero aquí el detonante es el historial de cien rechazos de Rentaro Aijo. Con Akira fracasa en el amor Núm. 02: 2, de Shinta Harekawa, coincide en el enredo amoroso juvenil aunque en un tomo de numeración distinta.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387885656",
+        "isbn-9791370520106"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6d5954a646028734",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

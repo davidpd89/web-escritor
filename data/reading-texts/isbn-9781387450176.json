@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance y narrativa juvenil que siguen historias en formato carta, como indica Cartas a Bruno. No encaja con quien busca ensayo, viajes o cómic, porque la editorial lo ubica en familia y crianza y romance.",
+      "texto": "Cartas a Bruno, de Victoria Reggiani, es narrativa juvenil con romance en 156 páginas. Bruno, nombrado en el título, es el destinatario que ordena la forma epistolar. Se publicó en 2022 y su extensión es breve para una novela juvenil.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda de Lulu Press, con 156 páginas en castellano. Al ser tapa blanda y corta, Cartas a Bruno se lleva en mochila, se lee en dos ratos y se puede subrayar o prestar sin la rigidez de la tapa dura.",
+      "texto": "156 páginas en tapa blanda componen Cartas a Bruno en castellano. Es el único formato registrado para esta novela juvenil de Victoria Reggiani, sin Kindle ni tapa dura. La edición data de 2022.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "editorial",
-        "edicion",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas a Marlena. De niebla y luz comparte con Cartas a Bruno la forma epistolar dirigida a una persona nombrada. Cartas con sabor Vainilla (Dulce Invierno), de Irene DLF, también parte de cartas, con otro marco en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388202865",
+        "isbn-9788409955794"
       ]
     }
   ],

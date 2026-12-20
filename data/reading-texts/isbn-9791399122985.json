@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Perros de batalla: 5 (Narrativa), de Pablo Rodríguez, encaja con quien sigue entregas largas de fantasía y aventuras; el título lo identifica como el n.º 5 y tiene 300 páginas. No encaja con quien busca álbum infantil autoconclusivo o poesía breve, porque es narrativa de serie en castellano con trama continuada.",
+      "texto": "Pablo Rodríguez sitúa Perros de batalla: 5 (Narrativa) entre fantasía y aventuras, con 300 páginas en Con Pluma y Píxel. El título lo identifica como el n.º 5, así que conviene comprobar las entregas anteriores. La fecha registrada es 2026-11-13 y la edición es en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 300 páginas de Con Pluma y Píxel que permiten lectura continuada sin el peso de tapa dura. Al ser el n.º 5, la tapa blanda facilita llevar la saga completa y reemplazar el ejemplar si se desgasta.",
+      "texto": "Con Pluma y Píxel registra Perros de batalla: 5 (Narrativa) solo en tapa blanda. Son 300 páginas en castellano, con fecha de 2026-11-13. No aparece Kindle ni audiolibro para seguir la serie en otro soporte.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia de la catástrofe: 6 (Serie ciencia ficción), también de Pablo Rodríguez, comparte autor y numeración alta de serie. Perros de batalla: 5 (Narrativa) se desplaza hacia fantasía y aventuras, frente al rótulo de ciencia ficción del otro título.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "editorial"
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412831269"
       ]
     }
   ],

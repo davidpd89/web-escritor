@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Ay, mi reina!: Historias medievales (Edición Rúbrica) encaja con lectores de narrativa interesados en la Edad Media. Sus 414 páginas requieren más tiempo de lectura que un volumen breve, y su planteamiento literario responde a una búsqueda distinta de la consulta de un manual de historia medieval.",
+      "texto": "¡Ay, mi reina!: Historias medievales (Edición Rúbrica) reúne relatos ambientados en la Edad Media para lectores que buscan prosa contemporánea con eco histórico. Alicia Lakatos Alonso construye una obra extensa de 414 páginas dentro de esta línea.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Esstudio Ediciones tiene 414 páginas, una extensión que permite distribuir la lectura en varias sesiones. La cubierta flexible facilita su manejo durante lecturas prolongadas y el soporte impreso permite señalar pasajes relacionados con la temática medieval.",
+      "texto": "Edición Rúbrica de Esstudio Ediciones fija este ejemplar de ¡Ay, mi reina!: Historias medievales (Edición Rúbrica) en tapa blanda y castellano. Sus 414 páginas, identificadas con el ISBN 9791387638900 y fecha 2026-12-01, no conviven con alternativa digital en la ficha. Quien busque lectura en pantalla no encontrará opción Kindle listada aquí.",
       "evidencias": [
+        "titulo",
         "editorial",
-        "formatos_disponibles",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El tejedor de mentiras, de Carmen Montalvo Jiménez y Mariposas blancas (Edición Rúbrica), de Carmen Tarodo de Echenique acompañan el catálogo con títulos cercanos en extensión y cuidado editorial. ¡Ay, mi reina!: Historias medievales (Edición Rúbrica) se distingue por su extensión de 414 páginas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387638931",
+        "isbn-9791387638481"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "047919f563518916",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

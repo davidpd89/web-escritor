@@ -1,33 +1,43 @@
 {
   "id": "isbn-9791388306501",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Calendario del ilustrador 2027 de Isidro Ferrer encaja con quien busca un calendario ilustrado para 2027 y sigue el trazo de Isidro Ferrer en proyectos de Nórdica Libros. No encaja con quien quiere una novela o un cómic con historia, porque consta de 24 páginas y está pensado como objeto de uso mensual en espiral.",
+      "texto": "Isidro Ferrer firma Calendario del ilustrador 2027 para Nórdica Libros. El año 2027 ordena su uso como calendario y la palabra ilustrador marca su vínculo con la ilustración. Sus 24 páginas confirman un objeto breve, distinto de un libro de lectura continuada.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, en encuadernación en espiral según la edición de Nórdica Libros. Con 24 páginas se sostiene en la mesa y se pasa mes a mes sin peso.",
+      "texto": "Nórdica Libros lo presenta con encuadernación en espiral y 24 páginas. Aunque los formatos disponibles indica tapa blanda, la edición precisa esa espiral para Calendario del ilustrador 2027.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "editorial",
         "edicion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calendario Ibáñez 2027, de Francisco Ibáñez, coincide en ser un calendario para 2027. Calendario del ilustrador 2027 se vincula a Isidro Ferrer, mientras el afín pone el nombre de Francisco Ibáñez en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402431608"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b5b72579bda0bb9",
+  "fuente_hash": "de1d668356872a99",
   "origen": "meta-web"
 }

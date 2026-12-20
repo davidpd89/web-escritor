@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La intimidad es el eje anunciado por Galería de intimidades: 58 (Colección Perversa), de Christian Nieto Tavira. Sus 58 páginas y su clasificación como poesía la sitúan entre las lecturas para quienes buscan expresión poética de asuntos personales, no para quienes prefieren una novela con desarrollo narrativo extenso.",
+      "texto": "Galería de intimidades: 58 (Colección Perversa), de Christian Nieto Tavira, es un libro de poesía de 58 páginas. Colección Perversa lo numera como 58 y el título organiza esa brevedad en torno a las intimidades.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 58 páginas en tapa blanda, Galería de intimidades: 58 (Colección Perversa) tiene una extensión breve para su lectura y consulta en papel. La edición de Averso Poesía permite conservar el volumen físico y regresar a sus textos sin depender de un dispositivo electrónico.",
+      "texto": "58 páginas en tapa blanda forman Galería de intimidades: 58 (Colección Perversa), de Christian Nieto Tavira, publicado por Averso Poesía el 28 de enero de 2026. Este poemario en castellano se registra solo en esa edición impresa breve.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Grietas de cristal: 56 (Colección Perversa), de Alba Muñoz Carbonell, comparte Colección Perversa con Galería de intimidades: 58 (Colección Perversa). Cambia la imagen del título: grietas de cristal frente a una galería de intimidades.",
+      "evidencias": [
         "titulo",
-        "editorial",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399099140"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6c2b5069a9f5d32a",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

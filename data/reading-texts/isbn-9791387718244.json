@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un robot valiente protagoniza Vengavá: La historia de un robot valiente, de Linda Bondestam. Sus 88 páginas se orientan al público infantil interesado en personajes robóticos y relatos vinculados con la ciencia ficción y la fantasía. Quien busque una explicación técnica sobre robótica o inteligencia artificial encontrará aquí una propuesta narrativa distinta.",
+      "texto": "Linda Bondestam cuenta Vengavá: La historia de un robot valiente en 88 páginas. Álbumes lo incluye en fantasía, ciencia ficción, infantil y familia y crianza. El robot valiente del subtítulo es el protagonista anunciado para público infantil.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vengavá: La historia de un robot valiente tiene 88 páginas y se publica en tapa dura bajo el sello Álbumes. La encuadernación rígida resulta adecuada para conservar un libro infantil que pueda leerse en distintas ocasiones. Su extensión permite organizar la lectura en sesiones breves, tanto de forma autónoma como compartida.",
+      "texto": "Vengavá: La historia de un robot valiente suma 88 páginas en tapa dura con Álbumes. No consta Kindle ni audiolibro entre los formatos disponibles. La publicación editorial en castellano es del 16 de febrero de 2026.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El robot perdido: Un álbum ilustrado sobre la identidad, la autoestima y el valor de lo diferente: 14 (Àlbums Locomotora), de Joe Todd-Stanton, comparte el robot protagonista. Vengavá: La historia de un robot valiente se diferencia por subrayar la valentía en el subtítulo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387883157"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "577e37782c69332f",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

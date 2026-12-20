@@ -1,26 +1,39 @@
 {
   "id": "isbn-9788425235955",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien hace crochet y quiere motivos de Miffy relacionados con amigos, fiesta y habitación infantil. No es la elección de quien busque una novela o un manual de otra labor.",
+      "texto": "Miffy centra los proyectos de crochet de Dick Bruna y Kimberly Zwaans, agrupados en Amigos, Fiesta y Habitación infantil. Quien busca motivos para tejer piezas vinculadas a ese personaje encuentra aquí el tema cerrado en tres bloques.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 128 páginas se consultan sobre la mesa mientras se teje. En Kindle se lleva en el móvil o la tableta para revisar el libro fuera de casa.",
+      "texto": "128 páginas componen el volumen de Editorial GG en tapa blanda. También figura en Kindle, de modo que El gran libro de crochet de Miffy: Amigos. Fiesta. Habitación infantil se ofrece en papel y en digital.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ajedrez para niños y niñas: Superpoderes del pequeño ajedrecista. Entrena tu creatividad y concentración jugando al ajedrez (No ficción ilustrados) plantea una actividad manual distinta, centrada en jugar al ajedrez. Frente a ese entrenamiento, este título se organiza en torno a tejer a Miffy y su entorno de Amigos, Fiesta y Habitación infantil.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418594113"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d05eac2a6d8be2f6",
+  "fuente_hash": "b17b39d69094c388",
   "origen": "meta-web"
 }

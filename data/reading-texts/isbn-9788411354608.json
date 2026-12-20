@@ -1,30 +1,40 @@
 {
   "id": "isbn-9788411354608",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atención e información a los viajeros del autobús o autocar-TMVI0015, de María Luisa Peláez Recio, encaja con quien se forma en atención al viajero en autobús o autocar. No encaja con quien busca ocio general o novela, porque es un texto encuadrado en manuales y formación y ocio y tiempo libre.",
+      "texto": "TMVI0015 identifica este manual de María Luisa Peláez Recio sobre atención e información a viajeros del autobús o autocar. Sirve para preparar esa función concreta, con el código del título como referencia de la materia.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Atención e información a los viajeros del autobús o autocar-TMVI0015 se presenta en tapa blanda, con 136 páginas en edición de tapa blanda. Ese volumen corto pesa poco en la mochila y permite subrayar protocolos, llevarlo al aula y abrirlo entre servicios para consultar atención e información a los viajeros.",
+      "texto": "Avanza Editorial lo publica en tapa blanda con 136 páginas. No figura otra opción entre los formatos disponibles para este título.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gestión de la calidad del servicio en el sector de la hostelería-COMT0009 también es de María Luisa Peláez Recio y comparte el planteamiento de manual con código. Cambia el ámbito: hostelería frente a viajeros del autobús o autocar. Cultivo bajo abrigo-AGAJ002PO mantiene ese formato formativo, pero trata de cultivo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "edicion"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411354561",
+        "isbn-9788411354585"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3a2c276eca26f8f",
+  "fuente_hash": "915feadb6a883629",
   "origen": "meta-web"
 }

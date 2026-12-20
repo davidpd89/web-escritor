@@ -4,29 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en castellano de Teresa Agustin en un volumen corto de 70 páginas en tapa blanda. No encaja con quien espera novela larga o quiere alejarse de la poesía que Olifante, Ediciones de Poesia asigna a este título.",
+      "texto": "Teresa Agustin reúne en La escalera de harina un volumen de poesía de 70 páginas en castellano. Publicado el 2026-10-01 por Olifante, Ediciones de Poesia, su brevedad lo sitúa lejos de los desarrollos extensos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "formato_edicion",
+        "idioma",
+        "fecha_publicacion",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo como Tapa blanda, con 70 páginas editado por Olifante, Ediciones de Poesia. El papel facilita la lectura breve, el préstamo y la anotación al margen sin otras ediciones recogidas en esta ficha.",
+      "texto": "La escalera de harina, de Teresa Agustin, se edita en tapa blanda con 70 páginas en castellano bajo el sello Olifante, Ediciones de Poesia. El catálogo vincula esta entrega al 2026-10-01 y al ISBN 9791399217834, clasificada como Poesía. Sin constancia de tapa dura, e-book ni audiolibro en los formatos disponibles, la opción registrada es ese ejemplar impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "edicion"
+        "edicion",
+        "fecha_publicacion",
+        "formato_edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Almendro Amargo, de Ángel Guinda se empareja con La escalera de harina en el catálogo como obra poética breve, sin que conste relación de ciclo entre ambas. Antología Personal (Para Oreste Macrí), de Ángel Crespo difiere en su planteamiento antológico y dedicatoria explícita.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399002584",
+        "isbn-9791399217889"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "41c49b371ec40b7a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

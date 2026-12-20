@@ -4,19 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que buscan un volumen breve de Marcos Barraza, con 114 páginas, para terminar en pocas sesiones. Su extensión lo acerca a una lectura de prueba dentro del género, no a quien espera una saga larga o una novela de varios cientos de páginas con muchos frentes abiertos. Tampoco encaja con quien busca realismo contemporáneo sin componente especulativo.",
+      "texto": "Vida Artificial, de Marcos Barraza, se clasifica en ciencia ficción y también en aventuras, fantasía y relatos. Sus 114 páginas lo hacen una lectura breve dentro de ese cruce, centrada en la vida artificial del título y firmada por un solo autor.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
+        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se puede elegir entre tapa blanda y Kindle para las mismas 114 páginas. La tapa blanda da un libro ligero, fácil de llevar y de prestar, mientras que Kindle permite leerlo en el móvil o en lector electrónico sin ocupar espacio y ajustar el tamaño de letra. Si la idea es conservarlo en estantería, el papel encaja mejor; si prima leerlo en trayectos, el formato digital resulta más cómodo.",
+      "texto": "Independently Published presenta Vida Artificial, de Marcos Barraza, en tapa blanda y Kindle. La referencia 9780997740745, del 2021-10-25, tiene 114 páginas en el impreso en castellano y se clasifica en ciencia ficción, con aventuras, fantasía y relatos en su descripción editorial. El Kindle es la vía digital frente a esa tapa blanda; la tapa dura no figura para esta obra breve.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nivel 7: Mundos en juego, de Letraria Editorial, Varios autores, anuncia mundos en juego y varios autores. Vida Artificial, de Marcos Barraza, concentra en cambio una sola firma y el tema de la vida artificial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789709608434"
       ]
     }
   ],

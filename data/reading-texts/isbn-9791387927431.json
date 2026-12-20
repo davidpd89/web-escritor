@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ojalá no estuviéramos aquí (Sillón Orejero) encaja con lectores jóvenes interesados en la política y los asuntos de actualidad a través del cómic. Se aleja de las preferencias de quienes buscan una lectura centrada exclusivamente en la evasión.",
+      "texto": "Ojalá no estuviéramos aquí (Sillón Orejero), de Peter Kuper, se integra en la colección Sillón Orejero con un cruce de juvenil, cómic y novela gráfica y política y actualidad. Publicado por Astiberri Ediciones el 2026-10-22 en castellano, combina viñeta y asunto público.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ojalá no estuviéramos aquí (Sillón Orejero), de Peter Kuper, está disponible en tapa blanda, con 160 páginas en castellano editadas por Astiberri Ediciones. Su encuadernación flexible favorece el transporte en una mochila y la lectura fuera de casa. Al tratarse de un cómic sobre política y actualidad, el papel permite examinar conjuntamente los dibujos y los textos, regresar a viñetas anteriores y comparar páginas durante una relectura. También es un formato adecuado para compartir el ejemplar entre lectores jóvenes y utilizarlo como punto de partida para conversar sobre cuestiones políticas.",
+      "texto": "Tapa blanda · Astiberri Ediciones reúne 160 páginas en el único formato disponible de Ojalá no estuviéramos aquí (Sillón Orejero). No constan variantes en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la colección Sillón Orejero con Los puentes de Moscú (Sillón Orejero), de Alfonso Zapico: Los puentes de Moscú (Sillón Orejero), de Alfonso Zapico, aunque Ojalá no estuviéramos aquí (Sillón Orejero) lleva la firma de Peter Kuper. Frente a La vida secreta de la ropa: Cómo lo que vestimos afecta al planeta, de Clara Mallart, Anna Llarch: La vida secreta de la ropa: Cómo lo que vestimos afecta al planeta, de Clara Mallart, Anna Llarch, se apoya en el formato de cómic y novela gráfica y no solo en el reportaje divulgativo.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387927400",
+        "isbn-9788410255449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4bc879aa6665a0b0",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

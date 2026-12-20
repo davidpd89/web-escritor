@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de biografías y memorias interesados en Nicole - Biografía de mi (sub)consciente, de Ana I Camp, en 128 páginas. Es para quien busca un relato personal breve, no una biografía extensa de otra persona. Quien prefiera ficción, ensayo práctico o un manual tendrá otro tipo de libro.",
+      "texto": "Nicole da nombre a Nicole - Biografía de mi (sub)consciente, de Ana I Camp, clasificada en biografías y memorias. Sus 128 páginas apuntan a una biografía breve centrada en ese subconsciente del subtítulo.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nicole - Biografía de mi (sub)consciente está en tapa blanda, con 128 páginas en castellano. Es ligera para llevarla, prestarla y leerla en pocas sesiones sin cargar un volumen grueso. No hay Kindle para seguirla en el móvil ni tapa dura para regalo más resistente.",
+      "texto": "128 páginas en tapa blanda tiene Nicole - Biografía de mi (sub)consciente, de Ana I Camp, publicado el 2024-12-06. La edición en castellano lleva el mismo nombre de la autora como editorial y no ofrece Kindle ni audiolibro entre sus formatos.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Andrea. Memorias con nombre de mujer, de Maria Rosa Pérez Pérez, también pone un nombre de mujer al frente de unas memorias. Antoni Gaudí, vida y obra (Biografía), de Armand Puig, se orienta en cambio a vida y obra de Antoni Gaudí.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388580529",
+        "isbn-9791387833732"
       ]
     }
   ],

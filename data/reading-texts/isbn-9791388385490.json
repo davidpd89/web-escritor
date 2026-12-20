@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una obra breve firmada por Jaime Acevedo Altamira. Quienes prefieran manuales técnicos, consulta rápida o sagas extensas pueden encontrar una propuesta distinta.",
+      "texto": "Umbral pertenece a la narrativa contemporánea y está firmado por Jaime Acevedo Altamira. Su publicación en Mandala Ediciones reúne 180 páginas en castellano, una extensión concreta para lectores interesados en la obra narrativa de este autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Su edición en tapa blanda de 180 páginas resulta ligera y práctica para completar en pocas sesiones o llevar en el bolso. Es la opción de uso disponible en el catálogo, sin alternativa digital ni sonora.",
+      "texto": "Umbral se presenta en tapa blanda, con 180 páginas y encuadernación correspondiente a la edición de Mandala Ediciones. El ejemplar en castellano lleva el ISBN 9791388385490 y está fechado en diciembre de 2026.",
       "evidencias": [
-        "edicion",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las ciudades invisibles: 3 (Biblioteca Italo Calvino) y Umbral figuran como obras narrativas de Italo Calvino y Jaime Acevedo Altamira, respectivamente. La primera identifica expresamente una colección y unas ciudades como materia de su título, mientras Umbral presenta un título centrado en la idea de un límite o punto de paso, sin una localización concreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419553065"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d90d6579b8fc7e1b",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

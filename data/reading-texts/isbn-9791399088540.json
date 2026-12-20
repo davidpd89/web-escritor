@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manuel Agustín Heredia, el hombre que reinventó Málaga encaja con quien busca historia local y biografía de Hugo Rodríguez De Miguel, con 216 páginas de desarrollo. No encaja con quien busca ficción o poesía, porque la editorial lo incluye en historia y Biografías y memorias.",
+      "texto": "Hugo Rodríguez De Miguel centra su libro en Manuel Agustín Heredia y en Málaga. El subtítulo, el hombre que reinventó Málaga, presenta a Heredia como figura transformadora de la ciudad. Edinexus, Multimedia lo incluye en historia, con 216 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 216 páginas de Manuel Agustín Heredia, el hombre que reinventó Málaga se leen cómodas en mano y se subrayan fácil para estudio. La ficha recoge solo Tapa blanda, que es la edición de Edinexus, Multimedia.",
+      "texto": "216 páginas en tapa blanda recogen Manuel Agustín Heredia, el hombre que reinventó Málaga. Edinexus, Multimedia limita los formatos disponibles a esa tapa blanda en castellano. La edición de Hugo Rodríguez De Miguel lleva fecha editorial 2026-10-22.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juan sebastian elcano: El buque, el hombre y el legado de su gesta (Biblioteca de Historia) también une una figura histórica y su legado. Agustín R. Rodríguez González añade el buque al título; Hugo Rodríguez De Miguel vincula a Manuel Agustín Heredia con Málaga.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387812911"
       ]
     }
   ],

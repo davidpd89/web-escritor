@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores atraídos por el cómic visual y la exploración subterránea de Matthias Picard, con un planteamiento en 3D que también puede interesar a adultos aficionados a la puesta en escena. Quienes busquen prosa tradicional o una lectura puramente textual encontrarán un recorrido centrado en lo gráfico a lo largo de 64 páginas.",
+      "texto": "Pataslargas protagoniza una expedición subterránea pensada para lectores infantiles atraídos por el cómic de aventuras y el juego visual. Matthias Picard construye un recorrido por simas calcáreas y bosques de cristal con una puesta en escena tridimensional. Encaja con quien disfruta de narraciones breves donde manda el artificio escenográfico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa dura, una encuadernación pensada para conservar el volumen y resistir el uso repetido o el regalo. Sus 64 páginas mantienen un tamaño compacto y manejable para hojear con calma.",
+      "texto": "Fulgencio Pimentel publica esta edición en tapa dura de 64 páginas, con fecha prevista para el 2027-10-20. El catálogo solo registra ese formato impreso, acorde con la propuesta de gafas 3D y decorados construidos con yeso y fotografía. No hay opción digital ni de audio en los datos del libro.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cata la suricata. Un viaje misterioso. Vol.2: UN VIAJE MISTERIOSO (Álbumes ilustrados), de Mireia Aleu comparte el tono de exploración amable, pero se apoya en el álbum ilustrado convencional y no en la escenografía 3D de Matthias Picard. Brigada Felina 1 - Los guardianes de isla Brumosa (Mi primer cómic), de Susanna Isern mantiene el formato de historieta infantil con un reparto coral ausente aquí.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788484707028",
+        "isbn-9788448873226"
       ]
     }
   ],

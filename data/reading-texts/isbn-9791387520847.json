@@ -1,28 +1,45 @@
 {
   "id": "isbn-9791387520847",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elena Moya se dirige a quien quiere que sus ahorros trabajen, en 256 páginas de economía y empresa con tono divulgativo. Quien busque ficción, fiscalidad técnica o un manual universitario encontrará un enfoque más práctico y personal.",
+      "texto": "Chicas, hablemos de dinero: Haz que tus ahorros trabajen para ti, de Elena Moya, se centra en la gestión del ahorro y su aprovechamiento económico. El título interpela directamente a las mujeres y plantea una relación activa con el dinero. Su enfoque combina educación financiera y cuestiones prácticas de economía personal.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "256 páginas se consultan en Kindle sin llevar el libro encima. La tapa blanda facilita marcar páginas y tenerlo a mano en casa.",
+      "texto": "Chicas, hablemos de dinero: Haz que tus ahorros trabajen para ti se publica en tapa blanda y Kindle. La edición impresa de Larousse tiene 256 páginas y está escrita en castellano. Kindle constituye la alternativa digital del libro de Elena Moya, mientras que la extensión indicada corresponde al volumen en papel.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Invertir te renta: Guía para gente que no mueve su dinero (y sabe que debería) (IMPULSA), de Clarisa Sekulits Fernández, comparte con Chicas, hablemos de dinero: Haz que tus ahorros trabajen para ti el interés por aprovechar los ahorros. La diferencia está en el destinatario anunciado: Clarisa Sekulits Fernández interpela a quienes mantienen su dinero inmóvil, mientras que Elena Moya dirige su propuesta expresamente a las mujeres.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411005326"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cffab5b2a0cfee9c",
-  "origen": "meta-web"
+  "fuente_hash": "d71f4e9420d10e06",
+  "origen": "copilot-web"
 }

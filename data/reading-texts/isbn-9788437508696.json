@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio ambientado en la Inglaterra victoriana, con crímenes atribuidos a un supuesto vampiro en Londres. No encaja con quien busca terror sobrenatural directo, porque el centro es esclarecer casos desde un sanatorio.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una investigación en 1865 con un joven Bram Stoker y sir Henry Irving acudiendo a Clarendon. El señor X resuelve casos extraordinarios y además sigue una amenaza ligada a la banda de los Diez y al asesinato de Abraham Lincoln.",
+      "texto": "En 1865, un joven Bram Stoker y sir Henry Irving acuden al sanatorio de Clarendon por crímenes atribuidos a un supuesto vampiro en Londres. Quien busca misterio en la Inglaterra victoriana tiene al señor X como paciente que resuelve casos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 398 páginas para una lectura seguida en papel. Al no constar Kindle ni audiolibro en esta ficha, la elección es esa edición física de José Carlos Somoza.",
+      "modulo": "encaje_documentado",
+      "texto": "José Carlos Somoza sitúa en 1865 a Bram Stoker y a sir Henry Irving ante crímenes londinenses atribuidos a un supuesto vampiro. El señor X, paciente del sanatorio de Clarendon, añade otra capa: la banda de los Diez, el asesinato de Abraham Lincoln y un plan capaz de alterar la historia.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Fondo de Cultura Económica de España lo edita en tapa blanda, con 398 páginas. No constan Kindle ni audiolibro para El vampiro de Clarendon House.",
+      "evidencias": [
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un cadáver por Navidad: 3 (Crimen y misterio) se sitúa en 1860, cerca del 1865 de Clarendon. José Carlos Somoza suma a Bram Stoker, sir Henry Irving y un supuesto vampiro en Londres a ese marco de crimen histórico.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410206991"
       ]
     }
   ],

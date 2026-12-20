@@ -1,40 +1,52 @@
 {
   "id": "isbn-9788498748161",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños y lectores de otras edades interesados en experimentar con el color y sus posibilidades artísticas. Su planteamiento práctico encaja menos con quienes buscan una historia del arte o un estudio teórico especializado.",
+      "texto": "Pensado para un público intergeneracional que busca iniciarse en el color y sus aplicaciones prácticas, este título de Mirian Picón reúne 108 páginas bajo el sello Editorial el Drac. La propia denominación de la obra apunta a lectores infantiles y adultos que quieren experimentar con técnicas básicas sin un enfoque académico.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "El volumen reúne una guía práctica centrada en el mundo del color y en técnicas para aplicarlo, publicada el 2 de septiembre de 2026 en castellano. Funciona como material de consulta y ejercicio para trabajar composiciones cromáticas paso a paso.",
+      "evidencias": [
+        "titulo",
+        "fecha_publicacion",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 108 páginas de iniciación artística. El ejemplar físico permite consultar las técnicas junto a los materiales de trabajo y señalar las páginas que se quieran recuperar durante la práctica.",
+      "texto": "El catálogo recoge únicamente la edición en tapa blanda de Editorial el Drac, S.l. con 108 páginas y ISBN 9788498748161. No figuran alternativas digitales ni en cartoné para esta referencia.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con Arte en 15 minutos. Dibujo y color: Aprende a dibujar, colorear y sombrear en seis pasos o menos en la enseñanza práctica del color, aunque este último incorpora expresamente el sombreado. Arte en 15 minutos. Dibujo a tinta: Aprende a dibujar con tinta y plumilla en seis pasos o menos se centra en materiales concretos, frente al planteamiento más general de Mirian Picón.",
+      "texto": "Frente a Guía práctica para dibujar mandalas: 30 proyectos paso a paso a todo color para descubrir la magia meditativa de dibujar repitiendo patrones, de Farah Brightart, el título de Mirian Picón amplía el foco hacia el color en general y no solo a patrones repetitivos. Con Arte en 15 minutos. Dibujo y color: Aprende a dibujar, colorear y sombrear en seis pasos o menos, de Jessica Smith, comparte la vocación de aprendizaje guiado, aunque se diferencia por no acotar cada lección a un límite de quince minutos.",
       "evidencias": [
-        "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425236266",
+        "isbn-9788498748062",
         "isbn-9788425236242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c2a539a3ae75639",
-  "origen": "chatgpt-web"
+  "fuente_hash": "22d540b799ce2354",
+  "origen": "gemini-web"
 }

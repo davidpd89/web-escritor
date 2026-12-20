@@ -4,33 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hay un... - Unicornio en el cole: ¡Busca y encuentra al unicornio en cada página! (Cuentos infantiles) está dirigido a niños que disfrutan buscando personajes escondidos y de las historias con elementos fantásticos. Sus 32 páginas favorecen una actividad de observación breve, distinta de la lectura de una novela infantil extensa.",
+      "texto": "Pequeños lectores de fantasía escolar tienen un unicornio escondido en el cole en solo 32 páginas. Lydia Beltri firma este cuento infantil de Beascoa. La brevedad lo separa de novelas infantiles por capítulos.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "categorias"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El juego consiste en encontrar al unicornio escondido en cada página antes de pasar a la siguiente. La actividad puede realizarse individualmente o en compañía de un adulto, repartiendo las búsquedas a lo largo de las 32 páginas.",
+      "texto": "Buscar al unicornio en cada página es la actividad que propone Hay un... - Unicornio en el cole. Lydia Beltri convierte el cole en escenario de ese juego visual. Las 32 páginas mantienen una búsqueda por página.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite manejar físicamente las 32 páginas de Hay un... - Unicornio en el cole: ¡Busca y encuentra al unicornio en cada página! (Cuentos infantiles) durante las búsquedas repetidas. Kindle ofrece una alternativa digital para realizar la actividad en una pantalla, sin transportar el ejemplar impreso.",
+      "texto": "Tapa dura y Kindle son las opciones de Beascoa para las 32 páginas de Lydia Beltri. El impreso pertenece a Cuentos infantiles y lleva ISBN 9788448874612. Está fechado el 2026-09-03.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "autores",
+        "titulo",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Academia Unicornio. Sophia encuentra su unicornio: Cuento comparte unicornio como centro del cuento. Hay un... - Unicornio en el cole añade la búsqueda del unicornio en cada página.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408314660"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a3d75db4cb397ac8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

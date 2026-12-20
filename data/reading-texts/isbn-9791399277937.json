@@ -1,28 +1,44 @@
 {
   "id": "isbn-9791399277937",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de religión y espiritualidad que buscan un texto breve de Logos Ediciones sobre la idea de travesía del desierto. No encaja con quien espera un ensayo histórico o una novela con ese mismo título.",
+      "texto": "Manuel Coronado titula La travesía del desierto su obra de religión y espiritualidad, con el desierto como imagen central. Logos Ediciones la publica en 162 páginas. El planteamiento se anuncia como travesía, no como tratado doctrinal.",
       "evidencias": [
-        "categorias",
+        "autores",
         "titulo",
-        "editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 162 páginas de Logos Ediciones se leen en ratos cortos y se prestan con facilidad. Al figurar solo Tapa blanda entre los formatos disponibles, es el formato previsto para lectura y subrayado.",
+      "texto": "Logos Ediciones publica 162 páginas en tapa blanda, con fecha editorial 2026-10-19. La travesía del desierto, de Manuel Coronado, no tiene tapa dura. Tampoco constan Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El viaje espiritual de tu vida comparte el lenguaje del desplazamiento espiritual y se dirige a tu vida. La travesía del desierto, de Manuel Coronado, concreta ese desplazamiento en un desierto. La diferencia está en el escenario nombrado frente a la vida del lector.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399277968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4cdcf86eace40aa6",
+  "fuente_hash": "2668ddb6efba7d9b",
   "origen": "meta-web"
 }

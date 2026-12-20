@@ -4,25 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el desarrollo personal que prefieren acercarse a la autoayuda mediante libros breves. Sus 80 páginas encajan menos con quienes buscan una obra extensa sobre esta materia.",
+      "texto": "Sin forma: así describe Helen Hamilton a quien interpela el título Ahora que eres sin forma. Se clasifica en desarrollo personal y autoayuda, con solo 80 páginas en castellano. Es una propuesta breve dentro de ese ámbito, no una novela.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 80 páginas, la edición en tapa blanda permite abordar la lectura en pocas sesiones. El soporte físico facilita subrayar pasajes y volver a ellos durante posteriores momentos de reflexión personal.",
+      "texto": "Grupo Editorial Arcanas edita en tapa blanda las 80 páginas de Helen Hamilton. Ahora que eres sin forma está en castellano, se clasifica en desarrollo personal y su publicación editorial es de diciembre de 2026. La opción recogida es el ejemplar impreso. Su brevedad lo diferencia de un manual extenso de autoayuda.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "autores",
+        "titulo",
+        "idioma",
+        "categorias",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Más allá del velo: La vida después de la forma comparte la referencia a la forma, aunque la sitúa después de ella. Adictos a la ansiedad / Addicted to Anxiety centra su planteamiento en la ansiedad, un término que no figura en el título de Helen Hamilton.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409964338",
+        "isbn-9786073866958"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "73baf17bade5d6dc",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

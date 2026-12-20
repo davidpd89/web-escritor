@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788491657699",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en reflexionar sobre el significado de los signos y el misterio desde una perspectiva cristiana. Su planteamiento confesional lo distingue de las obras destinadas a quienes buscan una aproximación exclusivamente histórica o secular al fenómeno religioso.",
+      "texto": "Guillermo Juan Morado reflexiona desde la fe cristiana en Signo y misterio, número 188 de Emaús. Quien sigue religión y espiritualidad cristiana encuentra aquí signo y misterio como ejes en Centre de Pastoral Litúrgica.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 132 páginas en castellano pertenecientes a la colección Emaús. Su extensión permite distribuir las reflexiones religiosas en varias sesiones de lectura, mientras que el soporte físico facilita marcar pasajes y escribir anotaciones para consultas posteriores.",
+      "texto": "132 páginas en tapa blanda y en castellano forman el número 188 de Emaús, firmado por Guillermo Juan Morado y fechado el 30 de junio de 2026. Centre de Pastoral Litúrgica no lo registra en tapa dura ni en Kindle, así que Signo y misterio se lee en ese tomo breve impreso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Espiritualidad para personas no espirituales: 187 (Emaús) precede en numeración dentro de Emaús y habla de espiritualidad para personas no espirituales. Signo y misterio. Reflexiones desde la fe cristiana: 188 (Emaús) desplaza el foco a signo, misterio y fe cristiana.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491657446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e09ad81cac2c1ee",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b92a47488e7de817",
+  "origen": "meta-web"
 }

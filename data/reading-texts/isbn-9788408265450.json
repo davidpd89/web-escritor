@@ -1,40 +1,55 @@
 {
   "id": "isbn-9788408265450",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien prepara la visita a Croacia y quiere rutas detalladas, mapas y consejos de expertos en un solo volumen de 296 páginas. No encaja con quien busque una novela o una guía de otro destino.",
+      "texto": "Anja Mutic, Lucie Grace e Isabel Putinja firman la guía Croacia 9: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet). Geoplaneta la clasifica en viajes y la publica con 296 páginas en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "idioma"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda facilita abrirlo y consultarlo durante la planificación y el viaje. Sus 296 páginas concentran rutas y mapas sin pasar a un formato rígido.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El 9 que acompaña a Croacia en el título marca esta entrega dentro de Guías de País Lonely Planet. Su alcance queda delimitado a un solo país, Croacia, en lugar de agrupar varios destinos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con Explora Croacia 1 (Guías Explora Lonely Planet), de Lucie Grace, Anja Mutic e Isabel Putinja, porque ambos tratan Croacia y comparten autoría. Croacia 9: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) anuncia rutas y mapas ya en el título.",
+      "modulo": "que_formato_elegir",
+      "texto": "Geoplaneta publica Croacia 9: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) únicamente en tapa blanda. El volumen de Anja Mutic, Lucie Grace e Isabel Putinja tiene 296 páginas en castellano e ISBN 9788408265450. Su fecha, 2024-05-08, y la ausencia de Kindle o audiolibro delimitan esta edición de Guías de País Lonely Planet.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "editorial",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Balcanes Occidentales 2: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) comparte serie y parte del equipo con Croacia 9: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet), incluidos Lucie Grace, Anja Mutic e Isabel Putinja. El título afín abarca Balcanes Occidentales, mientras este volumen se limita a Croacia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408289852"
+        "isbn-9788408287988"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3c12a4a9eeef3bf",
+  "fuente_hash": "667e3ecac5ff2e51",
   "origen": "meta-web"
 }

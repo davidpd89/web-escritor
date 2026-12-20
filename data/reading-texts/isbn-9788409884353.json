@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en Japón y en la narrativa coral, donde la atención se distribuye entre distintas historias. Su planteamiento se aleja de lo que busca quien prefiere seguir exclusivamente la trayectoria de un único protagonista.",
+      "texto": "Quienes prefieren tramas breves y vínculos afectivos ambientados en ferrocarriles japoneses encuentran en Las historias secretas de los trenes: Una novela coral que te transportará al Japón más auténtico (Colección Himitsu) la firma de Andrea Fernández Suárez. Su tono coral y de raíz nipona la acerca a piezas de ficción centradas en encuentros íntimos.",
       "evidencias": [
         "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 216 páginas y permite conservar la novela como ejemplar físico de la Colección Himitsu. En Kindle, las historias pueden leerse desde el móvil o un dispositivo electrónico sin necesidad de transportar el libro impreso.",
+      "texto": "Entre tapa blanda y Kindle, la edición de Andrea Fernández Suárez para Las historias secretas de los trenes: Una novela coral que te transportará al Japón más auténtico (Colección Himitsu) reúne 216 páginas en el ejemplar impreso en castellano. El formato digital ofrece la versión electrónica del mismo título sin duplicar el conteo de páginas en papel.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Hija de la tierra (Historias de Cathalian 1) (Sin límites), de Andrea Longarela, articulada como fantasía de serie, este libro se plantea como novela coral vinculada a los trenes y a Japón. Frente a De este beso no beberás, de Andrea Serra, el planteamiento coral y ferroviario marca la distancia principal.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399166248",
+        "isbn-9788419507402"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9c1294f7aa9ae0d7",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

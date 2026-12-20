@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuadra con lectores interesados en Soy filósofa: Creo criaturas filosóficas y genero experiencias filosóficas, de María del Carmen Bengoechea Bernal, dentro de Filosofía. Quien prefiera un manual sobre decisiones o economía filosófica no lo encontrará aquí.",
+      "texto": "Criaturas filosóficas y experiencias filosóficas son lo que María del Carmen Bengoechea Bernal dice crear en Soy filósofa. Quien sigue su ensayo filosófico desde la voz de la autora tiene aquí esa presentación en primera persona del título.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,10 +13,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es en Tapa blanda. Con 151 páginas, es una lectura que cabe en una tarde y se transporta sin volumen.",
+      "texto": "Soy filósofa: Creo criaturas filosóficas y genero experiencias filosóficas, de María del Carmen Bengoechea Bernal, tiene 151 páginas en tapa blanda. La lectura de esas criaturas y experiencias filosóficas se hace en ese volumen impreso en castellano, fechado el 2026-10-31, sin versión digital paralela.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Por qué me acompaño de una filósofa? pregunta por la compañía de una filósofa. Soy filósofa: Creo criaturas filosóficas y genero experiencias filosóficas responde desde la identidad de quien escribe, María del Carmen Bengoechea Bernal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388613647"
       ]
     }
   ],

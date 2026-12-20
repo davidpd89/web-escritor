@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños a los que les gusta reírse con situaciones de casa y con padres que leen con ellos. No encaja con quien busca una guía seria de crianza, porque Como librarse de los hijos: Guía para padres desesperados, de Michaël Escoffier, es humor infantil.",
+      "texto": "Como librarse de los hijos: Guía para padres desesperados gira en torno al humor sobre la crianza desde el propio subtítulo. Michaël Escoffier firma esta obra editada por Editorial Eccomi con fecha de publicación 2026-10-26.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Como librarse de los hijos: Guía para padres desesperados, de Michaël Escoffier, se ofrece en tapa dura y en castellano, con 36 páginas de humor infantil. La tapa dura aguanta el paso de manos, la lectura en voz alta y las relecturas con niños. Quien busque un libro corto para una sesión encontrará aquí un volumen breve, no una guía extensa de crianza.",
+      "texto": "Editorial Eccomi S.l. ofrece Como librarse de los hijos: Guía para padres desesperados en tapa dura con 36 páginas en castellano. No figuran otras encuadernaciones para el ISBN 9791388217173.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "idioma",
+        "edicion",
         "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Los peores padres del mundo, de David Walliams, este libro adopta el formato de guía satírica dirigida a padres en lugar de una novela sobre progenitores. Con Esta gata es Mía: Manual de cuidados gatunos, de Pedro Zuazua comparte el tono de manual breve, aunque el de Zuazua se orienta al cuidado de un animal.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388217272",
+        "isbn-9791387809607"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8f96ea0e754b5d04",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

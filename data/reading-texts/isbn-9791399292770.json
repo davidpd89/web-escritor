@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Voceis Pyrenaei, de Roberto González de Cuenca, y lee poesía en castellano en formato breve. No encaja con quien espera novela o ensayo extenso, porque son 72 páginas y la editorial lo incluye en poesía.",
+      "texto": "Voceis Pyrenaei, de Roberto González de Cuenca, pertenece al ámbito de la poesía y se presenta bajo un título que contiene la referencia Pyrenaei. Su planteamiento corresponde al de una obra poética, con una extensión editorial de 72 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Voceis Pyrenaei, de Roberto González de Cuenca, está en Tapa blanda y en Kindle. La Tapa blanda conserva las 72 páginas para lectura pausada con lápiz; en Kindle pesa poco, permite ajustar letra y llevar el poemario completo en el móvil para releer fuera de casa.",
+      "texto": "Grupo Dauro Cultural ofrece Voceis Pyrenaei en tapa blanda y en Kindle. La edición impresa de Roberto González de Cuenca tiene 72 páginas en castellano y está fechada el 24 de octubre de 2026; Kindle constituye la alternativa digital.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caminar sobre la tierra y otros intentos, de Blanca Ojeda, permite establecer una comparación temática con Voceis Pyrenaei, de Roberto González de Cuenca, a partir de sus referencias al espacio y al territorio. Blanca Ojeda introduce la acción de caminar sobre la tierra, mientras que Roberto González de Cuenca utiliza la denominación Pyrenaei en el título de su obra poética.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399092509"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d618bcd6c6c1bdde",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

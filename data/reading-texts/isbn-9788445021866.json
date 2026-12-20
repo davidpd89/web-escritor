@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La obra de John Scalzi encaja con lectores que disfrutan de la ciencia ficción combinada con el humor. Su orientación humorística la distingue de las propuestas del género destinadas a quienes prefieren exclusivamente un tratamiento serio.",
+      "texto": "John Scalzi presenta a un villano en prácticas dentro de Biblioteca John Scalzi. Quien sigue a John Scalzi y quiere ciencia ficción con humor tiene aquí 320 páginas con ese planteamiento.",
       "evidencias": [
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 320 páginas y permite disfrutar de la obra en soporte físico. La edición Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de la letra sin transportar el ejemplar.",
+      "texto": "Minotauro publica Villano en prácticas (Biblioteca John Scalzi) en tapa blanda con 320 páginas y en Kindle. John Scalzi queda así dentro de Biblioteca John Scalzi en papel blando o en digital. Tapa dura y audiolibro no están disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Epopeya: 5 comparte el aire de relato de género que sugiere su título, aunque anuncia el número 5. Villano en prácticas (Biblioteca John Scalzi) se presenta dentro de Biblioteca John Scalzi y centra su título en un villano en prácticas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399257618"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dabc34cca3335610",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

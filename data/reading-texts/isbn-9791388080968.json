@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el pensamiento de los samuráis y su contexto histórico desde una perspectiva filosófica. Por su carácter ensayístico y su edición comentada, se distancia de las novelas de guerreros y los manuales de artes marciales.",
+      "texto": "Inazo Nitobe firma el texto base de El código bushido: La filosofía de los samuráis / Edición comentada por Marcos Cartagena, dirigido a quienes buscan una lectura anotada sobre la ética samurái. Los comentarios de Marcos Cartagena aportan un aparato explicativo sobre el tratado.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición de 240 páginas adecuada para consultar pasajes y tomar anotaciones manuscritas. Kindle facilita la lectura en dispositivos electrónicos y permite conservar el texto sin ocupar espacio físico.",
+      "texto": "Plataforma Editorial publica El código bushido: La filosofía de los samuráis / Edición comentada por Marcos Cartagena en tapa blanda con 240 páginas y también en formato Kindle. La edición impresa en castellano figura con fecha del 2026-10-29 e ISBN 9791388080968, con el aparato de notas de Marcos Cartagena sobre el texto de Inazo Nitobe. Optar por Kindle evita el ejemplar físico de 240 páginas de Plataforma Editorial, mientras que la tapa blanda reúne el volumen completo en papel.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte de ser feliz (3ª ed.): Explicado en cincuenta reglas para la vida (fuera de colección) se acerca en el interés por máximas y conducta vital. Comprendiendo el tao: La sabiduria de lao tse para una vida mejor (Sabiduría del Tao: Traducida y Comentada) comparte la fórmula de texto comentado, aunque se apoya en otra tradición.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409951055",
+        "isbn-9788425438929"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "993e8f752b45149c",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -1,29 +1,43 @@
 {
   "id": "isbn-9786137358047",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos con interés científico o técnico en el ciclo de vida de Caligus rogercresseyi. Quien busque divulgación general puede encontrarlo demasiado especializado.",
+      "texto": "Joaquín Neumann Heise y Sofía Siegling Bohn estudian el ciclo de vida de Caligus rogercresseyi desde bases experimentales. Sus 76 páginas se orientan a un tema científico muy concreto.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ciclo de vida de Caligus rogercresseyi: Bases experimentales hacia nuevas perspectivas, de Joaquín Neumann Heise y Sofía Siegling Bohn, solo está en tapa blanda de Editorial Académica Española. Sus 76 páginas forman un volumen breve de consulta para revisar las bases experimentales en papel, anotar al margen o llevarlo a una sesión de trabajo. No hay Kindle para buscar Caligus rogercresseyi en pantalla ni tapa dura para un uso más intensivo.",
+      "texto": "Ciclo de vida de Caligus rogercresseyi: Bases experimentales hacia nuevas perspectivas, de Joaquín Neumann Heise y Sofía Siegling Bohn, salió el 2025-08-06 en tapa blanda. Editorial Académica Española publica 76 páginas en castellano sobre Caligus rogercresseyi. No hay alternativa en Kindle, audiolibro o tapa dura.",
       "evidencias": [
         "titulo",
         "autores",
+        "fecha_publicacion",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biogeografía del Caribe Insular: La distribución de la flora y la fauna por las Antillas abarca flora y fauna de las Antillas. Ciclo de vida de Caligus rogercresseyi se concentra en una sola especie, Caligus rogercresseyi.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786630347937"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5e79a519364f1b4",
+  "fuente_hash": "8c36d2b04e5a15b8",
   "origen": "meta-web"
 }

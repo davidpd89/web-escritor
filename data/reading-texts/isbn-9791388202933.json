@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes interesados en conocer la historia personal de Rocío Ortega López contada por ella misma. No encaja con quien busca una novela inventada o un manual con ejercicios, porque 1 de 700. Mi historia se presenta como relato de una vida.",
+      "texto": "1 de 700. Mi historia, de Rocío Ortega López, se presenta como un relato personal vinculado a la literatura juvenil y al desarrollo personal. El título utiliza una proporción para identificar la experiencia narrada y el subtítulo Mi historia señala su carácter autobiográfico. La obra combina esa perspectiva personal con una orientación hacia lectores jóvenes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe la edición en tapa blanda de Editorial Cuadranta, en castellano, así que la decisión no es entre formatos sino si conviene este volumen físico. Sus 190 páginas lo hacen ligero para llevar en la mochila y leer en trayectos cortos. También funciona para leerlo de una sentada en casa, sin que el grosor interrumpa la lectura del testimonio de Rocío Ortega López.",
+      "texto": "Las 190 páginas de 1 de 700. Mi historia se publican en tapa blanda. Editorial Cuadranta presenta esta edición en castellano, con el ISBN 9791388202933. El volumen de Rocío Ortega López reúne el relato personal anunciado en su título dentro de esa encuadernación.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
         "editorial",
         "idioma",
-        "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Milagro migrante: Una historia real de fe, lucha, resiliencia y transformación, de Rocio Morales -Broy, comparte con 1 de 700. Mi historia el enfoque de una experiencia personal relacionada con la superación. La primera identifica expresamente una historia real de migración, fe y resiliencia; la segunda, firmada por Rocío Ortega López, presenta una vivencia individual mediante el título 1 de 700. Mi historia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399207897"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "634cfb57d1dea026",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

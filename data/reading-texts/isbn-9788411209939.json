@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que todavía necesita cuentos breves para una sola sesión, porque El pirata Pepe y la tortuga, de Ana María Romero Yebra, se resuelve en 32 páginas en la edición en tapa dura de Ediciones SM. El atractivo para decidir está en el personaje del título y en la tortuga que lo acompaña, una combinación pensada para leer en voz alta, mirar el libro juntos y terminarlo sin dejarlo a medias. No es para quien busque una novela juvenil extensa, capítulos largos o una aventura de piratas con más desarrollo y más texto por página.",
+      "texto": "Una tortuga es la compañera que Ana María Romero Yebra pone junto al pirata Pepe en este cuento infantil. Ediciones SM lo incluye en infantil y lo deja en 32 páginas, extensión de álbum breve para primeros lectores. Quien ya conoce a Pepe encontrará aquí una aventura cerrada con ese animal concreto como reclamo.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 32 páginas resisten mejor el uso infantil, las aperturas repetidas y el paso de un lector a otro en casa o en el aula. La cubierta rígida también facilita apoyarlo y mostrarlo mientras se lee en voz alta. Para llevarlo a diario doblado en una mochila resulta menos práctico que un formato blando.",
+      "texto": "El 9 de febrero de 2023 Ediciones SM publicó El pirata Pepe y la tortuga en tapa dura, con el ISBN 9788411209939. Son 32 páginas en castellano en esa única presentación. No consta versión en tapa blanda ni Kindle de este cuento de Ana María Romero Yebra.",
       "evidencias": [
+        "fecha_publicacion",
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "isbn13",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pirata Pepe y los animales, también de Ana María Romero Yebra, comparte protagonista y brevedad. Cambia el compañero de aventura: los animales en plural allí, una tortuga concreta en El pirata Pepe y la tortuga.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411209922"
       ]
     }
   ],

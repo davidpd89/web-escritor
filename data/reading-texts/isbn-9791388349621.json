@@ -1,29 +1,46 @@
 {
   "id": "isbn-9791388349621",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja con la ciudad y los derechos humanos y busca un texto de 350 páginas de Mayra Angélica Sánchez Grajeda. No encaja con quien busca ficción o una lectura breve de ocio.",
+      "texto": "El enfoque jurídico sobre el espacio urbano sitúa a La ciudad como materialización de los derechos humanos, de Mayra Angélica Sánchez Grajeda, en el estudio aplicado del Derecho. Su extensión de 350 páginas responde a quienes buscan un tratamiento técnico más que una aproximación literaria.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La ciudad como materialización de los derechos humanos ofrece 350 páginas manejables para subrayar y llevar a clase. Al ser el único formato disponible, es el que sirve para consulta y préstamo.",
+      "texto": "Tapa blanda es la única edición recogida para La ciudad como materialización de los derechos humanos, firmada por Mayra Angélica Sánchez Grajeda. El ejemplar de Liberlibro.com A.c. reúne 350 páginas en castellano con ISBN 9791388349621 y fecha de 2026-11-05. No ofrece alternativa en tapa dura ni versión digital en la ficha, por lo que la decisión queda ligada a ese volumen impreso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Horizontes del Derecho Constitucional: Reflexiones Académicas y Contemporáneas, comparte el eje constitucional, pero esta obra centra el análisis en la ciudad. Con Guía de IA Responsable: Enfoque práctico para el cumplimiento y ética de la IA (MANUALES IMPRESCINDIBLES), coincide en la vocación formativa sin tratar el mismo ámbito normativo.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788441552906",
+        "isbn-9791388349744"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ac11bfed0088962",
-  "origen": "meta-web"
+  "fuente_hash": "551be57733c6eefb",
+  "origen": "gemini-web"
 }

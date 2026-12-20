@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La máquina del tiempo y otros viajes temporales (Biblioteca No Ficción), de Luis Martínez Vallés, encaja con quien lee ensayo sobre ideas que también aparecen en la ciencia ficción. Son 320 páginas para avanzar por temas, subrayar referencias y volver a pasajes concretos. No encaja con quien busque una novela con protagonista y desenlace, ni con quien quiera solo datos técnicos.",
+      "texto": "Los viajes temporales, con la máquina del tiempo como referencia del título, son el asunto que Luis Martínez Vallés desarrolla en Biblioteca No Ficción. Minotauro lo sitúa entre ensayo, ciencia ficción, arte y diseño. Es, por tanto, una lectura de no ficción de 320 páginas sobre ese motivo, no una novela de viajes en el tiempo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Minotauro lo publica en tapa blanda, el único formato de esta ficha. Las 320 páginas se subrayan, se doblan con cuidado para marcar y se llevan en la mochila para leer por apartados. Si se va a consultar a menudo, la cubierta flexible pedirá más cuidado que una rígida al sacarlo y guardarlo.",
+      "texto": "320 páginas en tapa blanda forman el volumen de Minotauro en castellano. La máquina del tiempo y otros viajes temporales (Biblioteca No Ficción) no consta en Kindle ni en audiolibro. Su salida es del 2024-10-23, con ISBN 9788445018545.",
       "evidencias": [
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "titulo",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Black Mirror: Miedo y distopía. La nueva ciencia ficción, de Javier Campelo Bermejo y Jorge González del Pozo, mira hacia la distopía. La máquina del tiempo y otros viajes temporales (Biblioteca No Ficción) se diferencia por centrarse en los viajes temporales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412917383"
       ]
     }
   ],

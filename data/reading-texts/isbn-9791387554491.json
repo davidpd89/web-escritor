@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Torbellino: 120 (Sensibles a las Letras), de Yulián Semenovič Semionov, se sitúa entre el misterio y la novela histórica. Sus 416 páginas responden a una lectura extensa para adultos interesados en esos géneros; no corresponde a quien busca una novela breve o una historia centrada principalmente en el romance.",
+      "texto": "Yulián Semenovič Semionov firma Torbellino dentro de Sensibles a las Letras, con el número 120 en el título. Quien sigue esa colección y busca misterio tiene 416 páginas en esta entrega.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Torbellino: 120 (Sensibles a las Letras) se presenta en tapa blanda, con 416 páginas. Hoja de Lata publica esta edición en castellano, en un volumen físico que permite avanzar por una novela extensa y retomar la lectura directamente sobre el papel.",
+      "texto": "416 páginas en tapa blanda forman Torbellino: 120 (Sensibles a las Letras), de Yulián Semenovič Semionov, publicado por Hoja de Lata el 2026-09-07. Los formatos disponibles se reducen a ese impreso en castellano, sin Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una clara llamada (SENSIBLES A LAS LETRAS) comparte colección con Torbellino, de Upton Sinclair. Daikon (Narrativa) lleva Narrativa como marca de colección en el título, frente a Sensibles a las Letras de Yulián Semenovič Semionov.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399074284",
+        "isbn-9791387554521"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dc92cd73cc62fffe",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -1,28 +1,42 @@
 {
   "id": "isbn-9788410792258",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con maestros, educadores y familias preocupados por las pantallas y el alejamiento de la naturaleza en la infancia. Quien busque una lectura breve encontrará una obra extensa, de 420 páginas.",
+      "texto": "Maestros, educadores y familias reciben herramientas prácticas sobre pantallas, naturaleza y juego libre en la infancia. José Manuel Muñoz Rodríguez plantea reconectar la infancia con la naturaleza sin posturas tecnofóbicas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato de papel para consultar sus 420 páginas y marcar herramientas prácticas. Su extensión lo hace más propio de escritorio o estantería que de bolsillo.",
+      "texto": "Horizontes Universidad acoge este volumen de 420 páginas en tapa blanda. Editorial Octaedro lo publica en castellano, clasificado en Manuales y formación, sobre infancia, tecnología y naturaleza.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Educación Social: tecnología, ciudadanía y sostenibilidad para la transformación social (Horizontes Universidad) comparte colección y tecnología, pero suma ciudadanía y sostenibilidad. La voz consciente: Una Pedagogía del Silencio y la Escucha a través del Canto: 206 (Educación Hoy Estudios) se centra en silencio, escucha y canto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410794627",
+        "isbn-9788427734401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7154f48f3dcf2f88",
+  "fuente_hash": "63eccee7e00eb719",
   "origen": "meta-web"
 }

@@ -1,32 +1,49 @@
 {
   "id": "isbn-9789564077864",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alfredo Gonzalez Prada trata El derecho Y El Animal en 70 páginas, dentro de derecho. Quien busque cuidados de animales o legislación comentada extensa encontrará un texto jurídico breve.",
+      "texto": "Alfredo Gonzalez Prada centra El derecho Y El Animal en el vínculo jurídico con el animal. Sus 70 páginas lo dejan como una obra breve de derecho, no como un tratado extenso. Ediciones Olejnik lo publica en castellano en 2026-01-01.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El derecho Y El Animal, de Alfredo Gonzalez Prada, ocupa solo 70 páginas en tapa blanda de Ediciones Olejnik, así que se lee rápido, cabe en una carpeta de estudio y permite subrayar sin manejar un tratado. Para trabajo jurídico continuado sobre derecho, su brevedad lo deja como lectura puntual o de partida, no como volumen único de consulta en despacho.",
+      "texto": "Ediciones Olejnik ofrece El derecho Y El Animal solo en tapa blanda. Son 70 páginas en castellano, una extensión muy corta para una obra de derecho. No hay tapa dura, Kindle ni audiolibro en los formatos recogidos.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Argumentacion Juridica, de Carlos Parma, comparte el terreno jurídico general con El derecho Y El Animal. La diferencia está en el objeto: Carlos Parma nombra la argumentación, mientras Alfredo Gonzalez Prada nombra al animal. Frente a Curso De Derecho Procesal, este libro tampoco se presenta como curso procesal, sino como obra breve de 70 páginas sobre derecho y animal.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789564078014",
+        "isbn-9789564077925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab58093b2b694cda",
+  "fuente_hash": "ff954214285216c5",
   "origen": "meta-web"
 }

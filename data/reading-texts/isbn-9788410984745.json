@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance New Adult que buscan una novela de Paula Ramos de extensión media. Sus 384 páginas piden una lectura continuada, no un relato breve. Quien prefiera misterio, fantasía o no ficción encontrará aquí otro género.",
+      "texto": "Maldecir el amor (Lit - New Adult), de Paula Ramos, se adscribe al romance y a la línea Lit - New Adult de RBA Libros. El verbo maldecir aplicado al amor marca el conflicto anunciado en el título. Son 384 páginas en castellano, con fecha del 8 de abril de 2026.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Maldecir el amor (Lit - New Adult) se lee y se presta como un volumen de 384 páginas. En Kindle, esa misma extensión se lleva en el móvil o en un lector sin cargar el ejemplar impreso. La elección depende de si se quiere papel para casa o lectura en desplazamientos.",
+      "texto": "384 páginas en tapa blanda forman la edición impresa de RBA Libros para Maldecir el amor (Lit - New Adult). Kindle consta como segunda opción para Paula Ramos en castellano. Audiolibro y tapa dura no aparecen entre los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ilusiones frágiles (Harmony Hills Series) (Lit - New Adult), de Lisina Coney, comparte la línea Lit - New Adult. Maldecir el amor (Lit - New Adult) es de Paula Ramos y no se presenta como parte de Harmony Hills Series.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410989788"
       ]
     }
   ],

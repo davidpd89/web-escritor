@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de biografías y memorias o de ensayo, en 190 páginas de Ana María Alonso Sansano. Quien busque una novela de género encontrará otro planteamiento en Un día, en otra vida.",
+      "texto": "Un día, en otra vida, de Ana María Alonso Sansano, combina biografías y memorias con ensayo en 190 páginas en castellano. Quien busca un relato personal con reflexión, y no una biografía de una figura histórica ajena, tiene aquí esa mezcla señalada por Cuatro Hojas. El título plantea una vida alternativa, así que el interés está en el contraste entre lo vivido y lo imaginado.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un día, en otra vida, de Ana María Alonso Sansano, se vende en tapa blanda en la edición de Cuatro Hojas en castellano. Sus 190 páginas se leen en papel con un tamaño cómodo para trayectos y para subrayar pasajes. Quien prefiera alternar entre papel y pantalla no encontrará edición digital entre las opciones recogidas.",
+      "texto": "Un día, en otra vida sale en tapa blanda de Cuatro Hojas, con 190 páginas e ISBN 9791388036866. Los formatos disponibles se limitan a esa tapa blanda, sin Kindle ni audiolibro en la ficha. Esas 190 páginas dan la medida del relato completo en papel frente a memorias mucho más breves de la misma editorial.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El desorden de cumplir años (Obras diversas), de María Fernández-Miranda, se acerca por el tono personal que anuncia su título. Un día, en otra vida, en cambio, plantea otra vida posible desde el propio título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788401040252"
       ]
     }
   ],

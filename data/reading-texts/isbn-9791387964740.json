@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pinacoteca soñada: Caminando entre pintores: 535 encaja con lectores adultos de ensayo, arte y filosofía. Quien busque una guía práctica de museos encontrará una lectura más reflexiva, con 375 páginas.",
+      "texto": "Rafael Argullol camina entre pintores en Pinacoteca soñada, un ensayo de 375 páginas sobre pintura. Su planteamiento de pinacoteca lo orienta a quien lee sobre pintores desde la escritura ensayística.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pinacoteca soñada: Caminando entre pintores: 535, de Rafael Argullol, consta solo en tapa blanda. Sus 375 páginas forman un volumen amplio para leer con calma, marcar pasajes sobre pintores y volver a ellos sin la rigidez de la tapa dura. Quien prefiera pantalla debe contar con que no figura Kindle entre los formatos disponibles en esta edición de Editorial Acantilado.",
+      "texto": "Pinacoteca soñada: Caminando entre pintores: 535, de Rafael Argullol, tiene 375 páginas en tapa blanda de Editorial Acantilado. El número 535 y el castellano identifican esa edición, única entre los formatos disponibles, sin Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El humanismo alterado: La semejanza inquieta I (CONTRACAMPO), de Georges Didi-Huberman, comparte el ensayo vinculado a la imagen y la semejanza. Pinacoteca soñada se organiza como recorrido entre pintores, mientras aquel título anuncia la semejanza inquieta como eje.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412893595"
       ]
     }
   ],

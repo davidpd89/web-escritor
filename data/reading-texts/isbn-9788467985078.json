@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Chainsaw man 23 de Tatsuki Fujimoto encaja con lectores que siguen cómic y novela gráfica de terror y fantasía en formato juvenil. Quien no siga series de 184 páginas por entregas o busque narrativa solo en texto puede quedarse fuera.",
+      "texto": "Chainsaw man llega al tomo 23 de la mano de Tatsuki Fujimoto, dentro del cómic juvenil de terror y fantasía. Pide conocer la serie previa por su numeración alta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Chainsaw man 23 mantiene las 184 páginas de Norma Editorial listas para colección y lectura rápida. Al ser el único entre los formatos disponibles, concentra la edición en castellano en un tomo ligero.",
+      "texto": "184 páginas contiene Chainsaw man 23, de Tatsuki Fujimoto, publicado por Norma Editorial con fecha 2026-10-02 en castellano. Se clasifica en terror, fantasía, juvenil y cómic y novela gráfica, con una extensión algo menor que la de un tomo de doscientas páginas. Solo aparece recogido en tapa blanda.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Chainsaw man 21, de Tatsuki Fujimoto, sirve para situar esta entrega dentro de la misma serie. Las hermanas seasons 02: 2 cambia de autores a Rick Remender, Paul Azaceta y Matheus Lopes y arranca su numeración mucho antes.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467982114",
+        "isbn-9788467984880"
       ]
     }
   ],

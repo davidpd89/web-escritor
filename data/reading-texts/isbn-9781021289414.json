@@ -1,29 +1,43 @@
 {
   "id": "isbn-9781021289414",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca el arte de ensayar oro y plata de Balthasar-Georges Sage, con la copelación de substancias metálicas por medio del plomo o del bismuto. Sus 124 páginas y las láminas anunciadas lo sitúan como tratado técnico antiguo. No encaja con quien busca un procedimiento actual de laboratorio, con materiales y pasos de hoy.",
+      "texto": "Oro y plata, copelación con plomo o bismuto y apartado de substancias metálicas definen el lector de Balthasar-Georges Sage. Quien busque ese procedimiento de ensaye encuentra aquí su descripción comparativa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Legare Street Press, con 124 páginas. El papel ayuda a mirar las láminas mientras se sigue la descripción comparativa de la copelación y la separación o apartado. No consta en Kindle para ampliar esas láminas en pantalla.",
+      "texto": "124 páginas y láminas anunciadas en el título caracterizan el Arte De Ensayar Oro Y Plata de Balthasar-Georges Sage. Legare Street Press lo publica en tapa blanda y castellano el 2023-07-18, sin otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "titulo"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Compendio De Geologia también trata materias de la tierra, pero como compendio general y no como arte de ensayar oro y plata. Diccionario De Medicina Veterinaria Práctica... cambia el metal por la medicina veterinaria y adopta forma de diccionario.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021229861",
+        "isbn-9781021231017"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f542b7dc3d58288",
+  "fuente_hash": "12213b27e7b02c10",
   "origen": "meta-web"
 }

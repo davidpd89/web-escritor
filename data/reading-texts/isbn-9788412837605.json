@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo interesados en la música y en Glenn gould, como anuncia el título. Quien busque una biografía narrativa o ficción encontrará un ensayo de Marco Gatto de 250 páginas.",
+      "texto": "Marco Gatto escribe sobre Glenn gould desde la política de la música. Quien busca un ensayo que cruce un nombre propio musical con una lectura política encuentra ese cruce en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Glenn gould. Política de la música, de Marco Gatto, está en tapa blanda en la edición de Mármol-izquierdo, con 250 páginas en castellano. Ese formato permite subrayar, llevarlo a clase o a un concierto y guardarlo sin el peso de una tapa dura. No se ofrece en Kindle, así que la lectura en pantalla no es una opción entre los formatos disponibles.",
+      "texto": "Marco Gatto aparece en Mármol-izquierdo con 250 páginas en tapa blanda para Glenn gould. Política de la música, de 2024-03-05. Ese impreso único, Tapa blanda · Mármol-izquierdo, es la forma de leer este ensayo vinculado también a arte y diseño.",
+      "evidencias": [
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "titulo",
+        "fecha_publicacion",
+        "edicion",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El siglo de las rupturas: De las vanguardias a la globalización (Música, pensamiento y sociedad), de Tomás Marco, comparte música y pensamiento. Marco Gatto se concentra en Glenn gould, mientras Tomás Marco recorre de las vanguardias a la globalización.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399062267"
       ]
     }
   ],

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La obra de Elsa Plaza encaja con lectores interesados en la historia social y los servicios destinados a caballeros durante el periodo 1863-1935. Se aleja de las lecturas de entretenimiento basadas en personajes y acontecimientos ficticios.",
+      "texto": "Entre 1863 y 1935 se sitúa el foco de Elsa Plaza en La «Higiene Especial» (1863-1935): Un servicio para caballeros: 6 (Libros Singulares). Atrae a lectores interesados en historia social y control sanitario de época más que en un relato biográfico tradicional.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,25 +13,39 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El libro aborda la denominada higiene especial desde una perspectiva histórica y ensayística. Su marco temporal comprende el periodo 1863-1935 y delimita el estudio en torno a un servicio destinado a caballeros.",
+      "texto": "El dispositivo denominado «Higiene Especial» y su funcionamiento entre 1863 y 1935 articulan este volumen de 200 páginas. Elsa Plaza lo inscribe en la colección Libros Singulares con un tratamiento documental breve.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 200 páginas en castellano. El formato físico permite incorporar anotaciones y utilizar marcadores para recuperar pasajes durante la consulta o relectura del estudio histórico.",
+      "texto": "Tapa blanda de Editorial Alrevés reúne 200 páginas en esta referencia del 13 de octubre de 2026. Es la única opción de encuadernación registrada para este ISBN.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a ¿Quién está enterrado en Compostela?: Santiago apóstol o Prisciliano de Ávila, comparte el examen de episodios históricos controvertidos en un formato contenido. Difiere de Plaza tomada: ¿Qué tiene para decirnos hoy el mítico 17 de Octubre? por centrarse en el marco decimonónico y de entreguerras de la Higiene Especial frente a la coyuntura política argentina.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789878230900",
+        "isbn-9791388148545"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7b38ddfa9974567d",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

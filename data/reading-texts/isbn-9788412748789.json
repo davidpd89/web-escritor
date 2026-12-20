@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788412748789",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un ensayo breve sobre migración, como anuncia Ecos migrantes, de Soudi Jiménez. Con 236 páginas, no encaja con quien busque ficción ni una novela con personajes y trama.",
+      "texto": "Migración y ensayo se cruzan en Ecos migrantes, de Soudi Jiménez, clasificado en política y actualidad. La referencia editorial a ensayo y ciencia lo sitúa en lectura de no ficción, no en una novela sobre migrantes. Sus 236 páginas dan espacio a un desarrollo ensayístico de extensión media.",
       "evidencias": [
         "titulo",
         "autores",
@@ -15,15 +15,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, manejable para subrayar y llevar consigo sus 236 páginas. No consta una opción digital, por lo que la lectura en móvil no está cubierta por los formatos indicados.",
+      "texto": "236 páginas tiene Ecos migrantes en la presentación de Editorial Traveler fechada el 29 de enero de 2025. Figura únicamente en tapa blanda y en castellano, sin alternativa en otro formato. El ISBN 9788412748789 corresponde a esa edición concreta.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Migración no aparece en el título de Algoritmos de resistencia (Ensayo), centrado en los algoritmos. Ecos migrantes pone el foco nominal en los migrantes, mientras aquel título anuncia resistencia frente a sistemas algorítmicos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788483813218"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a84b1d7ff55b57f",
+  "fuente_hash": "a6c985696b9499c9",
   "origen": "meta-web"
 }

@@ -1,31 +1,45 @@
 {
   "id": "isbn-9789709630718",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Claudia Godoy Becerril y busca un planteamiento de liderazgo con nuevo paradigma; la editorial lo incluye en economía. No encaja con quien espera manual fiscal técnico, porque consta de 360 páginas centradas en liderazgo.",
+      "texto": "El liderazgo regenerativo es el concepto central de Liderazgo regenerativo: Un nuevo paradigma de liderazgo. Claudia Godoy Becerril presenta esta perspectiva como una alternativa de enfoque dentro del liderazgo, en una obra vinculada a la economía y la empresa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle; con 360 páginas, la tapa blanda de Librostudio sirve para lectura pausada y el Kindle para llevar el texto en el móvil.",
+      "texto": "Liderazgo regenerativo: Un nuevo paradigma de liderazgo ofrece tapa blanda y Kindle. La edición impresa de Librostudio contiene 360 páginas en castellano y se identifica con el ISBN 9789709630718. Kindle constituye la opción electrónica de esta publicación de Claudia Godoy Becerril.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Liderazgo con perspectiva de género. Un cambio de paradigma comparte con Liderazgo regenerativo: Un nuevo paradigma de liderazgo la intención de replantear los modelos de liderazgo. Olga Pérez Alonso introduce la perspectiva de género como eje del cambio, mientras que Claudia Godoy Becerril propone el concepto de liderazgo regenerativo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409929832"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40e52cae18270326",
-  "origen": "meta-web"
+  "fuente_hash": "e68cb0913ce857e7",
+  "origen": "copilot-web"
 }

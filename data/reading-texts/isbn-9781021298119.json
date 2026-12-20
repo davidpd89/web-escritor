@@ -4,24 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novela de Bjørnstjerne Bjørnson en castellano y de extensión media. Con 274 páginas, no es la mejor opción para quien prefiera un relato muy breve.",
+      "texto": "Bjørnstjerne Bjørnson firma Un Muchacho Feliz..., centrado ya desde el título en un muchacho. Quien busca narrativa de autor con un protagonista joven anunciado así tiene aquí esa referencia directa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "idioma"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es la tapa blanda de Legare Street Press, en castellano y publicada el 2023-07-18. Con 274 páginas, la novela de Bjørnstjerne Bjørnson se lee en varios días, con capítulos repartidos en ratos de lectura. El ejemplar físico cabe en una bolsa y se puede llevar a casa, al trabajo o de viaje sin necesidad de cargador.",
+      "texto": "274 páginas tiene Un Muchacho Feliz... en la edición de Legare Street Press. Figura solo en tapa blanda y en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
         "numero_paginas",
-        "autores"
+        "editorial",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amok, de Stefan Zweig, se presenta con un título de una palabra, sin protagonista anunciado. Un Muchacho Feliz... nombra en cambio a su muchacho y lo califica de feliz desde la portada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021186362"
       ]
     }
   ],

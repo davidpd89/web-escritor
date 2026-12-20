@@ -1,31 +1,47 @@
 {
   "id": "isbn-9789585031999",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja en economía y necesita un manual como Investigación de mercados; Sr. Jorge Eliécer Prieto Herrera firma una obra de 248 páginas editada por Ecoe Ediciones. No encaja con quien busca narrativa de ficción, porque el contenido es técnico y se incluye en economía y empresa.",
+      "texto": "La investigación de mercados constituye el campo de estudio de Investigación de mercados, de Sr. Jorge Eliécer Prieto Herrera. El libro pertenece al ámbito de la formación empresarial y económica, con un enfoque temático delimitado por el análisis de mercados.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda para Investigación de mercados, con 248 páginas que permiten subrayar y llevar el ejemplar a clase o a la oficina. No hay edición en tapa dura, Kindle o audiolibro para este título, así que la elección es la tapa blanda de Ecoe Ediciones.",
+      "texto": "Ecoe Ediciones publicó Investigación de mercados en tapa blanda, con 248 páginas en castellano. Esta edición del manual de Sr. Jorge Eliécer Prieto Herrera apareció en enero de 2022 y corresponde al ISBN 9789585031999.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Liderazgo y transformación en la comunicación estratégica, marketing y negocios comparte con Investigación de mercados su relación con el ámbito empresarial y el marketing. La obra de María José Labrador, Antonia Rodríguez y Jorge Betzhold amplía el foco hacia el liderazgo y la comunicación estratégica, mientras que Sr. Jorge Eliécer Prieto Herrera concentra su libro en la investigación de mercados.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116208"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8573c936ea9e8319",
-  "origen": "meta-web"
+  "fuente_hash": "f8680cfc16ee00b1",
+  "origen": "copilot-web"
 }

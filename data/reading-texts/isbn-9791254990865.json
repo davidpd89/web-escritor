@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791254990865",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Uso personal, educativo y profesional de ChatGPT: ese triple destino anuncia Bonaventura Di Bello en el subtítulo. Quien ya domine la herramienta o busque teoría de la IA encontrará un enfoque práctico y progresivo, no un tratado.",
+      "texto": "ChatGPT centra esta nueva edición actualizada de Bonaventura Di Bello, pensada para aplicar la IA en el uso personal, educativo y profesional. Su enfoque práctico y progresivo ordena el aprendizaje hacia obtener las mejores respuestas de ChatGPT.",
       "evidencias": [
         "titulo",
         "autores"
@@ -12,29 +12,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hoepli Ediciones publica esta nueva edición actualizada en Tapa blanda, con 240 páginas. Tenerlo en papel permite seguir pasos junto al ordenador; no consta versión para leer en el móvil.",
+      "texto": "Hoepli Ediciones publica esta versión en castellano con 240 páginas y encuadernación en tapa blanda. Esa es la presentación recogida para la edición actualizada de Bonaventura Di Bello.",
       "evidencias": [
         "editorial",
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Escribir prompts eficaces para Dummies: Técnicas de prompting adaptadas a cualquier IA - Generar prompts eficaces utilizando los metaprompts comparte autor, Bonaventura Di Bello. Ese título se concentra en prompts para cualquier IA, mientras este se limita a obtener respuestas de ChatGPT.",
+      "texto": "Frente a IA generativa para Dummies, este volumen se concentra en ChatGPT y en su uso personal, educativo y profesional. IA generativa para Dummies, también de Bonaventura Di Bello, plantea por su título un alcance más amplio que una sola herramienta.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791254990926"
+        "isbn-9791254990346"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17860967c95c6979",
+  "fuente_hash": "a5c495a655125cd5",
   "origen": "meta-web"
 }

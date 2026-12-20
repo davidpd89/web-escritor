@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ephemeris Insani encaja con lectores interesados en la poesía escrita en castellano. Sus 158 páginas ofrecen una extensión intermedia para quienes buscan acercarse a la obra poética de Daniel Jimena González, en lugar de una novela o un libro de carácter práctico.",
+      "texto": "Poesía breve en castellano firmada por Daniel Jimena González, pensada para lectores que buscan un poemario unitario de 158 páginas. Publicado el 2026-10-31 bajo el sello Daniel Jimena González, mantiene el foco en el verso sin desarrollo narrativo ni aparato crítico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ephemeris Insani cuenta con una edición en tapa blanda de 158 páginas. El soporte impreso permite marcar fragmentos, realizar anotaciones personales y regresar a composiciones concretas sin depender de un dispositivo electrónico.",
+      "texto": "El catálogo recoge Ephemeris Insani únicamente en tapa blanda, con 158 páginas editadas por Daniel Jimena González. Al no figurar edición digital ni audiolibro, la decisión se reduce a adquirir esa impresión en papel.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Antología poética: 120 (Colección Literaria Ojo de Pez), de Ignacio Castellanos González, Ephemeris Insani presenta una entrega de Daniel Jimena González con 158 páginas y fecha 2026-10-31. También se aparta de Canciones (1990 / 2008), de Daniel Granado, al centrarse en un único lanzamiento reciente en vez de un recorrido musical fechado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "fecha_publicacion"
+      ],
+      "enlaces": [
+        "isbn-9788477894421",
+        "isbn-9781409227274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0860826dc890f0f4",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

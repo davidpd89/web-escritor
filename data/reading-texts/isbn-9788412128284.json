@@ -4,34 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector juvenil que sigue biografías y memorias en formato cómic y novela gráfica sobre censura y lectura, con autoría de Kim Hyun Sook, Ko Hyung-Ju, Ryan Estrada. No encaja si busca novela solo textual o memoria adulta extensa, porque El club de los libros prohibidos (Cómic | Novela gráfica) tiene 220 páginas y se mueve en Juvenil.",
+      "texto": "Kim Hyun Sook, Ko Hyung-Ju y Ryan Estrada firman una novela gráfica juvenil de 220 páginas sobre un club de libros prohibidos. Sapristi la clasifica también en biografías y memorias y en narrativa contemporánea, así que el relato dibujado tiene base memorialística. Su extensión la sitúa como lectura juvenil completa, no como álbum breve.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la experiencia de un club de libros prohibidos desde el lenguaje del cómic y la novela gráfica. El enfoque combina biografía y memoria con narrativa contemporánea y novela juvenil, en edición de Sapristi en castellano publicada el 2021-11-11.",
+      "texto": "Un club formado en torno a libros prohibidos da título y eje al relato. Sapristi lo clasifica además como biografías y memorias, de modo que el enfoque es autobiográfico y dibujado.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Están Tapa blanda y Kindle para El club de los libros prohibidos (Cómic | Novela gráfica), con 220 páginas en la edición en tapa blanda de Sapristi. La tapa blanda conserva el dibujo a página completa para relectura y préstamo; Kindle lo lleva entero en el móvil.",
+      "texto": "Sapristi editó El club de los libros prohibidos en tapa blanda de 220 páginas, con ISBN 9788412128284, y también en Kindle. La versión impresa en castellano salió en noviembre de 2021 y recoge la novela gráfica de Kim Hyun Sook, Ko Hyung-Ju y Ryan Estrada. No constan tapa dura ni audiolibro para esta obra juvenil de memorias dibujadas.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "isbn13",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Almudena. Una biografía: Una biografía / A Biography también convierte una vida en cómic, pero se centra en Almudena. Elon Musk (Novela gráfica) pone el foco en Elon Musk, mientras Kim Hyun Sook protagoniza el club de lectura prohibida.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788426426536",
+        "isbn-9791387779689"
       ]
     }
   ],

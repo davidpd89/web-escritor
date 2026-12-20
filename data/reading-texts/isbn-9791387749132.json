@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre las sombras, de V. L. Bovalino, resulta adecuada para lectores juveniles interesados en fantasía y aventuras de extensión contenida; no encaja con quien busque un tomo largo ni con quienes prefieran lectura electrónica. Sus 288 páginas la sitúan en un punto intermedio frente a sagas extensas.",
+      "texto": "Entre las sombras, de V. L. Bovalino, combina fantasía y romance dentro de una propuesta clasificada también como juvenil. Su pertenencia al ámbito del romantasy la sitúa entre las lecturas que reúnen elementos fantásticos y relaciones sentimentales, mientras el título introduce una referencia a las sombras.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La disponibilidad se limita a tapa blanda, adecuada para transportar sus 288 páginas a diario o regalar sin el peso de una encuadernación rígida. Queda descartada la opción de consultar el texto en Kindle o escucharla en audiolibro.",
+      "texto": "Umbriel publica Entre las sombras en tapa blanda, con una extensión de 288 páginas. Esta edición en castellano de V. L. Bovalino lleva el ISBN 9791387749132 y tiene fecha de publicación editorial 2026-07-14.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La maldición del dragón, de Elise Kova, permite comparar Entre las sombras con otra propuesta de ficción fantástica cuyo título introduce elementos sobrenaturales. La diferencia está en el elemento destacado: Elise Kova anuncia una maldición vinculada a un dragón, mientras V. L. Bovalino presenta una obra de fantasía y romance identificada mediante la imagen de las sombras.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387749095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "114c3e775cadba4d",
-  "origen": "gemini-web"
+  "fuente_hash": "9d29ca7af13514eb",
+  "origen": "copilot-web"
 }

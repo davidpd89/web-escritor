@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788497179454",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes universitarios, investigadores y profesionales interesados en la relación entre el turismo y la actividad vitivinícola alicantina. Su enfoque económico y territorial responde a intereses distintos de los de quien busca una guía de bodegas o un manual de cata.",
+      "texto": "El impacto del enoturismo en la actividad vitivinícola alicantina centra La influencia del enoturismo en el sector vitivinícola alicantino (Monografías). El trabajo de Javier Martínez Falco, Bartolomé Marco Lajara, Eduardo Sánchez García y Carmen Fernández Aguado se ocupa de una relación económica concreta entre turismo y producción vinícola, dentro del ámbito de la economía y la empresa.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 102 páginas en un volumen de extensión reducida, manejable para consultas académicas. El soporte impreso permite subrayar conceptos económicos y añadir anotaciones durante el estudio de la actividad vitivinícola.",
+      "texto": "La influencia del enoturismo en el sector vitivinícola alicantino (Monografías) consta de 102 páginas en tapa blanda. Publicaciones de la Universidad de Alicante edita esta monografía en castellano, con fecha de publicación del 15 de septiembre de 2026.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desafíos de la economía: una perspectiva sectorial (Sociedad y Ciencias Sociales) comparte con La influencia del enoturismo en el sector vitivinícola alicantino (Monografías) el interés por estudiar la economía desde sus sectores productivos. La monografía de Javier Martínez Falco y sus coautores restringe el análisis al enoturismo y al sector vitivinícola alicantino, mientras que el título afín anuncia una perspectiva sectorial más amplia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788491597223"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b77284c7369b15e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d7ddce0d30803bb2",
+  "origen": "copilot-web"
 }

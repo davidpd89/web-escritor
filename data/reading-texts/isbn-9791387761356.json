@@ -1,33 +1,38 @@
 {
   "id": "isbn-9791387761356",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una guía ilustrada sobre París y un libro de viajes y arte para consultar por partes, con 304 páginas de Marin Montagut. Quien busque una novela o una guía solo práctica de itinerarios encontrará un enfoque más visual.",
+      "texto": "París es el objeto de Siempre París: Guía ilustrada de una ciudad infinita, de Marin Montagut. La obra presenta la ciudad mediante una guía ilustrada que combina viajes y arte y diseño, por lo que su enfoque se apoya en la representación visual de un destino concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor un volumen ilustrado de 304 páginas que se consulta repetidamente o se regala. Al ser el único formato disponible, la lectura queda ligada al ejemplar en papel.",
+      "texto": "Siempre París: Guía ilustrada de una ciudad infinita reúne 304 páginas en tapa dura. Lunwerg Editores publica esta guía ilustrada de Marin Montagut en castellano el 16 de septiembre de 2026, con el ISBN 9791387761356.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Capitales de cine (Fuera de coleccion) también mira ciudades desde un ángulo cultural, aunque lo hace desde el cine y con varios autores. Siempre París: Guía ilustrada de una ciudad infinita se concentra en una sola ciudad y en el trabajo de Marin Montagut.",
+      "texto": "Capitales de cine (Fuera de coleccion), de Pepe Alfaro, Paco Collado, Pablo Perez Rubio, Ada Salas y Pedro Triguero Lizana, comparte con Siempre París el interés por representar ciudades desde una perspectiva cultural. Capitales de cine utiliza el cine como referencia y abarca varias capitales, mientras que Marin Montagut concentra su guía ilustrada en París.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788409762361"
@@ -36,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fee64ad8a262e276",
-  "origen": "meta-web"
+  "fuente_hash": "fdebb98003e5a4cb",
+  "origen": "copilot-web"
 }

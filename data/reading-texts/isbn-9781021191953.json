@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jules Augustin Fleury escribe Historia De Inglaterra, 1: Comprendiendo La De Escocia, Irlanda Y Las Posesiones Inglesas... para quien busca historia de Inglaterra, Escocia e Irlanda. Quien prefiera temas ajenos a esos territorios no encontrará aquí su asunto, en 396 páginas.",
+      "texto": "Historia De Inglaterra, 1: Comprendiendo La De Escocia, Irlanda Y Las Posesiones Inglesas..., de Jules Augustin Fleury, abarca Inglaterra, Escocia, Irlanda Y Las Posesiones Inglesas en 396 páginas. El título lo identifica como el n.º 1, dato decisivo antes de empezar la serie.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato listado para la edición de Legare Street Press de Jules Augustin Fleury, publicada el 2023-07-18. Sus 396 páginas sobre Inglaterra, Escocia e Irlanda piden lectura sentada y pausas para retomar el hilo, aunque el volumen flexible cabe en una bolsa amplia para llevarlo fuera de casa.",
+      "texto": "396 páginas reúne Historia De Inglaterra, 1: Comprendiendo La De Escocia, Irlanda Y Las Posesiones Inglesas... en tapa blanda. Legare Street Press publicó la edición en castellano el 2023-07-18 y no consta otro formato disponible.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
         "editorial",
-        "autores",
         "fecha_publicacion",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia Constitucional De Inglaterra: Desde La Dominacion Romana Hasta Nuestros Dias..., de Patricio de la Escosura, acota Inglaterra a su historia constitucional. Jules Augustin Fleury incluye además Escocia, Irlanda Y Las Posesiones Inglesas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021253903"
       ]
     }
   ],

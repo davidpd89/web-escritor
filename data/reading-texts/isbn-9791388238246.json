@@ -1,28 +1,47 @@
 {
   "id": "isbn-9791388238246",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía y aventuras en formato breve, porque El secreto del volcán, de Nathalie Pons, tiene 100 páginas y también se clasifica como relatos. Quien prefiera una novela larga y única, sin esa vinculación con el relato, puede encontrarlo demasiado corto.",
+      "texto": "El volcán y su secreto centran la aventura infantil de Nathalie Pons en El secreto del volcán. Fantasía y aventuras se combinan en 100 páginas para público infantil y juvenil. Editorial Siete Islas lo publica el 2026-12-16.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato ligero para una lectura de 100 páginas. Resulta práctico para terminarlo en pocas sesiones y para llevarlo sin cargar con un volumen grueso.",
+      "texto": "Nathalie Pons aparece solo en tapa blanda con El secreto del volcán. Editorial Siete Islas reúne 100 páginas en castellano, con fecha del 2026-12-16. No hay tapa dura entre los formatos disponibles.",
       "evidencias": [
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Magic Animals 7. El secreto de la isla comparte el secreto en el título, pero lo lleva a una isla y a una serie numerada con el 7. Emma Spark 3, El secreto del unicornio (Fantasy) cambia el volcán por un unicornio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408288718",
+        "isbn-9791399073065"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64723a493f698136",
+  "fuente_hash": "8e5d49e3aa516a93",
   "origen": "meta-web"
 }

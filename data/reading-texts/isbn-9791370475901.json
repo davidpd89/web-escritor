@@ -1,41 +1,49 @@
 {
   "id": "isbn-9791370475901",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales que necesitan consultar el derecho de familia en un compendio ordenado. No encaja con quien busca una novela o una lectura divulgativa ligera, porque es un texto de derecho para estudio y consulta.",
+      "texto": "Derecho de Familia es la materia que compendian Carlos Lasarte Álvarez y Juan C. de Peralta en 418 páginas. Editorial Dykinson lo clasifica en Manuales y formación y en Derecho, en castellano. Su destinatario es quien estudia esa rama o la consulta por trabajo jurídico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para subrayar y consultar las 418 páginas durante el estudio. Su extensión lo convierte en un manual de referencia para tener a mano, más que en una lectura de una sola sentada.",
+      "texto": "Editorial Dykinson deja Compendio de Derecho de Familia en tapa blanda como formato único, sin Kindle ni audiolibro. Carlos Lasarte Álvarez y Juan C. de Peralta firman 418 páginas en castellano. El ISBN 9791370475901 corresponde a la edición de 2026-10-08.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y carácter de compendio con Compendio de derecho de la persona y del patrimonio, aunque este volumen se centra en el derecho de familia. Frente a Manual sobre protección de consumidores y usuarios, que aborda otra rama, ambos sirven para estudiar y consultar una materia jurídica concreta.",
+      "texto": "Compendio de derecho de la persona y del patrimonio comparte a Carlos Lasarte Álvarez y el formato de compendio, pero trata persona y patrimonio. Compendio de Derecho de Familia se limita a la familia, y Nulidad de Matrimonio en el Siglo XXI, de Carlos M. Morán Bustos, a la nulidad matrimonial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791370476076",
-        "isbn-9791370475895"
+        "isbn-9791370475321"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "18b8179181f3b09f",
+  "fuente_hash": "50358472e3acb394",
   "origen": "meta-web"
 }

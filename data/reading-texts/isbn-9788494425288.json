@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diario de canadá: 6 (Eidos) se dirige a lectores interesados en los diarios personales, la literatura de viajes y la faceta no poética de Walt Whitman. Su planteamiento se aleja de lo que busca quien prefiere una historia de ficción o una guía turística de consulta práctica.",
+      "texto": "Diario de canadá: 6 (Eidos), de Walt Whitman reúne 104 páginas vinculadas a biografías y memorias y viajes. La edición de Ápeiron Ediciones aparece en el catálogo juvenil y de ensayo desde el 2026-08-02.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "edicion",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Ápeiron Ediciones contiene 104 páginas, una extensión que facilita llevar el libro durante desplazamientos. El formato permite abordar el diario en pocas sesiones y ocupa menos espacio que un volumen de mayor extensión.",
+      "texto": "Tapa blanda define la edición de Ápeiron Ediciones para Diario de canadá: 6 (Eidos), con 104 páginas en castellano. No figuran alternativas digitales ni de audiolibro en esta ficha.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "titulo",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hojas de hierba, de Walt Whitman conserva al mismo autor que Diario de canadá: 6 (Eidos), aunque cambia el registro poético del catálogo. Cartas desde Estambul: 3 (Meridianos), de Lady Mary Wortley Montagu comparte el pulso epistolar de viaje con otro escenario geográfico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467083859",
+        "isbn-9791399142549"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6355444df6ce4022",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

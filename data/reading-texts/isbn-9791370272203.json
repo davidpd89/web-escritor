@@ -1,28 +1,41 @@
 {
   "id": "isbn-9791370272203",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con personas en formación o en el trabajo de mantenimiento de vehículos híbridos o eléctricos que necesitan aprender a manipular sus baterías. No encaja con quien busque una lectura general sobre coches eléctricos sin contenido técnico y formativo.",
+      "texto": "Sebastián Moreno Leiva se ocupa de baterías de vehículos híbridos o eléctricos en Manipulación de baterías de vehículos híbridos o eléctricos. TMVG0040. El código TMVG0040 identifica su encaje formativo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda, con 152 páginas, se lleva bien al taller o al aula y se consulta durante la práctica. Su brevedad facilita repasarla por bloques sin cargar con un manual voluminoso.",
+      "texto": "TMVG0040 identifica el manual de Sebastián Moreno Leiva que IC Editorial publicó el 18 de mayo de 2026. Manipulación de baterías de vehículos híbridos o eléctricos. TMVG0040 suma 152 páginas en castellano y consta solo en tapa blanda. Kindle y audiolibro quedan fuera de las opciones registradas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "AGA_A_0479_02. Almacenamiento y manipulación de los productos químicos fitosanitarios. AGA_C_008_4B, de Luna Cerón Torres, también trata manipulación con código formativo. Manipulación de baterías de vehículos híbridos o eléctricos. TMVG0040 se limita a baterías de vehículos híbridos o eléctricos, frente a productos químicos fitosanitarios.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370273538"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b03cb8e771f13d4",
+  "fuente_hash": "00ed01471b22de36",
   "origen": "meta-web"
 }

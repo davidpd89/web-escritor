@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan narrativa contemporánea en castellano de una sola autora. Quien prefiera un libro breve para llevar o una lectura de género marcado puede encontrarlo menos ajustado, porque se presenta como una novela de 238 páginas.",
+      "texto": "La casa de los diamantes, de Esther de los Reyes, pertenece a la narrativa contemporánea y utiliza una casa vinculada a los diamantes como referencia principal de su título. Su presentación sitúa la obra dentro de la ficción narrativa. La combinación de un espacio doméstico y un objeto de valor constituye el rasgo concreto que permite identificarla.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para leer en casa o fuera de ella. Sus 238 páginas lo hacen fácil de transportar sin que resulte un volumen pesado.",
+      "texto": "Las 238 páginas de La casa de los diamantes se publican en tapa blanda bajo el sello Platero Editorial. Esta edición en castellano de la obra de Esther de los Reyes lleva el ISBN 9791388290534. El volumen corresponde al título publicado el 2026-06-01.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pecado I: Mea culpa, de Abel Verdugo Segura, comparte con La casa de los diamantes, de Esther de los Reyes, su pertenencia a la ficción contemporánea. La diferencia reconocible está en el motivo del título: El pecado I: Mea culpa introduce la culpa personal, mientras que La casa de los diamantes toma como referencia una casa y los diamantes. El primero incorpora además una numeración.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388290541"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4cfde45684300b0c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

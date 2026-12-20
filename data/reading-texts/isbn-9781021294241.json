@@ -4,26 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer sobre el caudillo de Morella en el texto de Ramon N Cabrera, situado en biografías y memorias, historia. No encaja con quien busque una novela inventada, porque se presenta como relato biográfico e histórico de 212 páginas.",
+      "texto": "Morella y el caudillo del título sitúan El Caudillo De Morella..., de Ramon N Cabrera, entre biografías y memorias e historia. Quien busca una figura identificada por su mando y por Morella, y no por nombre y apellidos en portada, tiene aquí esa presentación. La firma de Ramon N Cabrera aparece como autor de la obra.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en papel es la tapa blanda de Legare Street Press, en castellano y con fecha de publicación 2023-07-18. Con 212 páginas, el texto de Ramon N Cabrera se lee en pocas sesiones y se traslada con facilidad en una bolsa o una mochila. Ese formato conviene a quien quiera leerlo seguido, sin saltar entre dispositivos, y guardarlo después junto a otros libros de biografías y memorias, historia.",
+      "texto": "212 páginas ocupa El Caudillo De Morella... en tapa blanda. Legare Street Press lo edita en castellano sin otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
         "numero_paginas",
-        "autores",
-        "categorias"
+        "titulo",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biografía De Don Santiago De Masarnau... nombra a Don Santiago De Masarnau como biografiado. El Caudillo De Morella... identifica a su figura por el cargo de caudillo y por Morella.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021238757"
       ]
     }
   ],

@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en el cerebro desde una perspectiva psicológica y científica. Sus 134 páginas permiten abordar esta temática mediante una lectura relativamente breve, en lugar de recurrir a obras académicas de gran extensión.",
+      "texto": "David Molina Zuquin plantea en El cerebro enjaulado una aproximación divulgativa a la psicología y la ciencia publicada en 2026-10-21. Su extensión de 134 páginas permite recorrer el tema en una lectura breve vinculada a la editorial Siglantana.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y subrayar las 134 páginas en papel, mientras que Kindle facilita llevar el libro en un dispositivo electrónico. La edición digital resulta funcional para leer fuera de casa y ajustar el tamaño de letra.",
+      "texto": "Siglantana ofrece El cerebro enjaulado en Tapa blanda y Kindle para este catálogo. La edición impresa en castellano reúne 134 páginas bajo el sello Siglantana, mientras que Kindle aporta la alternativa digital de la misma obra.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cerebro enjaulado comparte el eje cerebral con El cerebro en reposo: Descubre cómo la ciencia y el arte de no hacer nada pueden mejorar tu vida (Divulgación), de Joseph Jebelli, aunque este último centra su enfoque en el descanso y la no actividad. También dialoga con El cerebro hackeado: Cómo los móviles alteran nuestro comportamiento, de Aarón Fernández del Olmo, que acota el análisis al impacto de los móviles.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788449345685",
+        "isbn-9791387534219"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cfc1b11c3d103e36",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

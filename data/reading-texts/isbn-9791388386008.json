@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan relatos con humor en castellano y una lectura de 220 páginas. Quien busque una novela larga con una sola trama continuada puede encontrarlo menos ajustado.",
+      "texto": "Lectores atraídos por piezas breves con tono humorístico en el entorno periodístico tienen en Una nube de periodistas una entrega de Miguel Mena. La ficha la sitúa en humor y relatos dentro del catálogo de Pregunta Ediciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para leer por partes en casa o fuera de ella. Sus 220 páginas permiten llevarlo en la bolsa sin que ocupe demasiado.",
+      "texto": "Doscientas veinte páginas en tapa blanda definen la única edición registrada para este título de Pregunta Ediciones. Salió en castellano en junio de 2026 bajo el ISBN 9791388386008.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formato_edicion",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Trilogía de los 80, de Miguel Mena: Incluye las novelas Días sin tregua, Todas las miradas del mundo y Foto movida. comparte autor con Una nube de periodistas, pero cambia el conjunto de tres novelas por un volumen más breve. Frente a Aspirina (SIN COLECCION), de Park Min-gyu: Aspirina (SIN COLECCION), de Park Min-gyu., este libro acota su foco en la prensa.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388386084",
+        "isbn-9788412537796"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ce0924314e3906f0",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

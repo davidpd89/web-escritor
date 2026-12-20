@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes desean acercarse al pensamiento filosófico desde su relación con la vida cotidiana. Su planteamiento abarca distintos pensadores de la historia, frente a las necesidades de quienes buscan estudiar exclusivamente una corriente filosófica.",
+      "texto": "Las enseñanzas vitales de los grandes filósofos de la historia constituyen el asunto de La torre de marfil: Un viaje filosófico. Lecciones de vida de los grandes filósofos de la historia. Masato Tanaka relaciona el pensamiento filosófico con cuestiones de la vida personal mediante un planteamiento que también se vincula con la historia y el ensayo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece un volumen de 228 páginas con cubiertas rígidas para conservar y consultar en casa. Kindle facilita la lectura en dispositivos compatibles, con opciones de subrayado y búsqueda de términos.",
+      "texto": "La torre de marfil se ofrece en tapa dura y Kindle. El volumen de Blackie Books tiene 228 páginas en su edición impresa en castellano, publicada el 16 de septiembre de 2026 e identificada con el ISBN 9791388154607; Kindle constituye la alternativa de lectura digital.",
       "evidencias": [
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Autoayuda medieval: Cómo reconciliarte con los siete pecados capitales, de Peter Jones, comparte con La torre de marfil el interés por relacionar ideas del pasado con cuestiones de la vida personal. Peter Jones utiliza los siete pecados capitales como eje de su propuesta, mientras que Masato Tanaka toma las enseñanzas de grandes filósofos de distintas épocas como referencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387740726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "99df79c99ec11ebe",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de terror que prefieren textos cortos, porque tiene 112 páginas. Margaret Oliphant es la autora y el título incluye la referencia 19 (centellas). No es la opción para quien busca una novela larga de aventuras.",
+      "texto": "Margaret Oliphant aparece en centellas con El retrato, identificado por el título como el n.º 19. La referencia editorial a aventuras, fantasía, novela juvenil y relatos convive con una extensión breve de 112 páginas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Aristas Martínez. Sus 112 páginas lo convierten en un volumen ligero para llevar o regalar sin mucho peso. No consta edición en Kindle para leer en el móvil.",
+      "texto": "El n.º 19 de centellas, El retrato de Margaret Oliphant, tiene fecha editorial de 2026-04-08 en Aristas Martínez. Solo figura en tapa blanda en castellano, sin versión Kindle registrada. La extensión impresa es de 112 páginas, coherente con una entrega breve de la colección.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
         "editorial",
+        "formatos_disponibles",
+        "idioma",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Horrores invisibles: 13 (centellas), de Gertrude Barrows, comparte colección y numeración con El retrato: 19 (centellas). Cosechadora universal: 18 (centellas), de John Darnielle, queda numéricamente justo antes en la misma serie editorial.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419550187",
+        "isbn-9788419550323"
       ]
     }
   ],

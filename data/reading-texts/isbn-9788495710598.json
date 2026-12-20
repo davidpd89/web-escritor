@@ -4,19 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de Justo Alejo encaja con quien lee poesía en castellano y busca un volumen de extensión media. Sus 116 páginas permiten leerlo en varias sesiones sin seguir una trama. No encaja con quien quiera una novela o un relato largo.",
+      "texto": "ALACIAR, de Justo Alejo, es un poemario de 116 páginas publicado por SAN Sebastian de los Reyes el 2023-11-01. Su título en mayúsculas lo separa visualmente de otros libros de poesía de la misma fecha. Quien siga a Justo Alejo tiene aquí una edición concreta y breve.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato cómodo para transportar y manejar. Con 116 páginas, queda entre los poemarios más breves y los más extensos del mismo sello. Es adecuado para leer poco a poco y volver a algunos poemas.",
+      "texto": "116 páginas en tapa blanda forman ALACIAR, de Justo Alejo, en castellano. SAN Sebastian de los Reyes lo fechó el 2023-11-01, con ISBN 9788495710598. No figura Kindle entre sus formatos.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Composiciones de lugar, de Andrés Catalán, comparte entorno poético con ALACIAR, de Justo Alejo. El título de Andrés Catalán remite a composiciones de lugar, frente a la palabra única que abre el de Justo Alejo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788495710574"
       ]
     }
   ],

@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de narrativa contemporánea que buscan una novela de 168 páginas de Andrea Fernández Plata. Quien prefiera no ficción o una extensión mucho mayor no encontrará eso aquí.",
+      "texto": "Jarroa, de Andrea Fernández Plata, es narrativa contemporánea de 168 páginas en Caballo de Troya. Quien prefiere una novela corta actual, sin subtítulo que anticipe el tema, decide aquí por autora, editorial y extensión.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Jarroa, de Andrea Fernández Plata, consta en tapa blanda y Kindle, con 168 páginas de narrativa contemporánea. En papel es una novela breve para llevar, prestar y subrayar; en Kindle se lee en pantalla en trayectos y no ocupa sitio. Para regalar encaja mejor el ejemplar físico, y para leer fuera de casa sin cargar peso encaja la versión digital.",
+      "texto": "Jarroa, de Andrea Fernández Plata, está en tapa blanda de Caballo de Troya y en Kindle. La edición impresa en castellano tiene 168 páginas de narrativa contemporánea, ISBN 9788417417697 y fecha 2024-03-21. Es un tomo corto en papel frente a la misma novela en Kindle.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "categorias",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dugongo, de Ale Oseguera, comparte título de una sola palabra con Jarroa, aunque nombra un animal frente a un término distinto. Galápagos, de Fátima Vélez, lleva un topónimo como título y desplaza el foco hacia un lugar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788417417925",
+        "isbn-9788417417741"
       ]
     }
   ],

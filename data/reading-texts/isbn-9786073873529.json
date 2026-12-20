@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Wiska y su vida en la escuela centran este diario de Harriet Muncaster para público infantil. Quien busque fantasía adulta o una novela larga sin ese marco escolar encontrará otra cosa: son 208 páginas.",
+      "texto": "Harriet Muncaster sitúa Mi Vida En La Escuela / The New School (El Diario de Wiska) en el cruce de Fantasía e Infantil y juvenil, y el título lo identifica como el n.º de El Diario de Wiska. Alfaguara Infantil lo publicó en castellano el 2026-10-20 con un encabezado bilingüe.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "208 páginas en tapa blanda es la opción recogida para llevarlo a clase o leerlo en casa. No consta Kindle ni audiolibro entre los formatos disponibles, así que la elección es el ejemplar impreso de Alfaguara Infantil.",
+      "texto": "Harriet Muncaster cuenta con una edición de 208 páginas en Tapa blanda para Mi Vida En La Escuela / The New School (El Diario de Wiska), sin versión Kindle en el catálogo. Alfaguara Infantil fija la salida en castellano el 2026-10-20 con el identificador ISBN 9786073873529.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Empieza a leer con Isadora Moon 1 - La no fiesta de pijamas (Harriet Muncaster), de Harriet Muncaster, este libro gira en torno a la escuela de Wiska en lugar de una fiesta de pijamas. Con Empieza a leer con Isadora Moon 2 - ¡Vuela, Isadora, vuela! (Harriet Muncaster), de Harriet Muncaster, coincide en la autora pero cambia el escenario escolar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387949730",
+        "isbn-9788410190375"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "323a31ac0edf05b7",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

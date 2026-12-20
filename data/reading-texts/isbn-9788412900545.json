@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ogro león 3, de Bruno Bessadi y Lara San Mamés Mata, es cómic y novela gráfica con fantasía y aventuras en 56 páginas. Encaja con lectores de cómic breve; no encaja con quien busque una novela solo en texto.",
+      "texto": "El ogro león 3 es cómic y novela gráfica de Bruno Bessadi y Lara San Mamés Mata, y el título lo identifica como el n.º 3. Sus 56 páginas lo sitúan como entrega breve dentro de esa serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El ogro león 3, de Bruno Bessadi y Lara San Mamés Mata, viene en tapa dura en Harriet Ediciones. Sus 56 páginas quedan protegidas en un álbum que se abre muchas veces, se mira en compañía y se traslada de una habitación a otra. La cubierta rígida ayuda a conservar las esquinas y a colocarlo en vertical junto a otros álbumes sin que se curve.",
+      "texto": "Harriet Ediciones presenta El ogro león 3, de Bruno Bessadi y Lara San Mamés Mata, en tapa dura de 56 páginas. Para este cómic, los formatos disponibles recogen solo esa tapa dura, sin tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Albus cambia el mundo vol.1, de Akihisa Maki y Miki Yatsubo, empieza su numeración donde El ogro león 3 ya va avanzado. Bruma 2. El Bosque de las Almas Perdidas (Txikiberri), de Carine Hinder y Jérôme Pelissier, también es entrega numerada, pero la segunda.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388055478",
+        "isbn-9791387927455"
       ]
     }
   ],

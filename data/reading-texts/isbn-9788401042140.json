@@ -1,19 +1,20 @@
 {
   "id": "isbn-9788401042140",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores aficionados a los acertijos criminales, la observación visual y la deducción. La participación activa en la resolución de los casos lo diferencia de las novelas policiacas convencionales, destinadas a seguir una investigación mediante la lectura.",
+      "texto": "Doce casos para resolver examinando la escena del crimen marcan la propuesta de Modesto García. La pregunta de partida, si fue suicidio o asesinato, ordena el juego de observación en Crímenes ilustrados.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura favorece la conservación del libro durante consultas repetidas, mientras que la tapa blanda facilita el transporte de sus 224 páginas. Kindle permite resolver los casos en un dispositivo electrónico, preferiblemente con una pantalla que facilite la inspección de los detalles visuales.",
+      "texto": "Tres vías abre Plaza & Janés para los doce casos: tapa dura, tapa blanda y Kindle. El impreso descrito suma 224 páginas.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "titulo"
@@ -21,11 +22,10 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crímenes ilustrados - ¿Quién es el asesino?: Resuelve este y otros once casos examinando la escena del crimen (Obras diversas) comparte autor y método de resolución con este libro. Ambas propuestas requieren examinar escenas criminales, aunque sus respectivos títulos plantean preguntas distintas: identificar al responsable o determinar la naturaleza de una muerte.",
+      "texto": "Crímenes ilustrados - ¿Quién está mintiendo?: Resuelve este y otros once casos examinando la escena del crimen (Obras diversas) repite la estructura de doce escenas para examinar. Cambia el foco: allí la duda es quién miente y aquí si la muerte fue suicidio o asesinato.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788401042157",
@@ -35,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c94d34febaa9663",
-  "origen": "chatgpt-web"
+  "fuente_hash": "412e676991bcc663",
+  "origen": "meta-web"
 }

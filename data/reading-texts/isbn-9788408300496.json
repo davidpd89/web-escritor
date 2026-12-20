@@ -4,19 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para lectores adultos de misterio con humor que quieren una novela larga de Richard Osman. Quien busque un thriller breve o sin tono humorístico tendrá que asumir 504 páginas y otra mezcla.",
+      "texto": "Resolvemos asesinatos, de Richard Osman, combina Misterio y thriller con Humor en su clasificación. Editorial Planeta lo fecha el 2025-03-05 y suma 504 páginas, una extensión larga para una novela de asesinatos. El humor clasificado lo distingue de un thriller sin esa etiqueta.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 504 páginas se leen en papel aunque el volumen pese más en la mochila. En Kindle se evita ese peso y se puede leer en el móvil.",
+      "texto": "Editorial Planeta lo edita en tapa blanda de 504 páginas, ISBN 9788408300496 y fecha 2025-03-05. Kindle acompaña a ese impreso de Resolvemos asesinatos como alternativa digital. No se lista tapa dura ni audiolibro.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo cazar a tu asesino, de Bella Mackie, comparte el asesino como centro del título. Resolvemos asesinatos es de Richard Osman y se clasifica también en Humor; Cómo cazar a tu asesino lleva la firma de Bella Mackie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410257382"
       ]
     }
   ],

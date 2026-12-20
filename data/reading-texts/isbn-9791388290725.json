@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que quieren una lectura breve, de 94 páginas, centrada en amores y temores según anuncia el título de Itziar Varona Aguirre. La editorial lo sitúa en novela juvenil, así que no encaja con quien espera una novela larga de aventuras ni con quien busca un relato infantil. Tampoco sirve a quien necesite una trama extensa para varias semanas.",
+      "texto": "Los amores y los temores dan título a Asimetría de amores y temores, de Itziar Varona Aguirre, una obra vinculada a los relatos y a la narrativa juvenil. Su planteamiento temático relaciona las experiencias afectivas con los miedos, mientras que la clasificación editorial la sitúa entre las lecturas juveniles.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, ligera para llevar Asimetría de amores y temores en la mochila y leerlo en trayectos cortos. Con 94 páginas, se termina en pocas sesiones y se puede prestar sin que ocupe apenas espacio. Quien prefiera leer en el móvil tendrá que conformarse con el ejemplar en papel.",
+      "texto": "Las 94 páginas de Asimetría de amores y temores se presentan en tapa blanda, dentro de la edición en castellano de Platero CoolBooks. El volumen de Itziar Varona Aguirre tiene fecha editorial del 28 de septiembre de 2026 y corresponde a la presentación impresa de este título.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Relatos, historias y cuentos para después de Semana Santa, de Javier Torres, comparte con Asimetría de amores y temores, de Itziar Varona Aguirre, su vinculación con las formas narrativas breves. El primero identifica expresamente relatos, historias y cuentos relacionados con Semana Santa; el segundo concentra su referencia temática en los amores y los temores y aparece también vinculado editorialmente a la narrativa juvenil.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388290770"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0886a606a6ddca48",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

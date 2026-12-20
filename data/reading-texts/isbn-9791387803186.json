@@ -1,28 +1,45 @@
 {
   "id": "isbn-9791387803186",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes de formación profesional y lectores interesados en el estudio técnico de las máquinas eléctricas. Sus 830 páginas responden mejor a una necesidad de formación prolongada que a la búsqueda de una introducción científica breve.",
+      "texto": "Maquinas Electricas 9.ª Edición (FORMACION PROFESIONAL), de Jesus Fraile Mora, es un manual de 830 páginas clasificado en manuales y formación. La 9.ª Edición y la mención FORMACION PROFESIONAL lo sitúan como texto de estudio actualizado dentro de esa materia, publicado por Ibergarceta Publicaciones.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite consultar sus 830 páginas durante las sesiones de estudio. Por su extensión, resulta más apropiada para trabajar sobre una mesa, tomar apuntes y señalar contenidos que para realizar consultas durante desplazamientos.",
+      "texto": "Ibergarceta Publicaciones, también aquí, publica Maquinas Electricas 9.ª Edición (FORMACION PROFESIONAL) en tapa blanda. Son 830 páginas en castellano, sin otro formato registrado.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estadística aplicada con jamovi, de David Leiva Ureña, Antonio Solanas Pérez y Rumen Manolov, comparte editorial formativa con Maquinas Electricas 9.ª Edición (FORMACION PROFESIONAL). El de Jesus Fraile Mora se centra en maquinas electricas y alcanza 830 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387803117"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1a3ae6fd091fbf1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e94b814046d9b3e4",
+  "origen": "meta-web"
 }

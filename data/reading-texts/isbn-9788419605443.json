@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los nadie, de Sergio Illescas, encaja con quien busca cómic y novela gráfica vinculado a Política y actualidad en formato breve. Con 184 páginas en tapa blanda, pide lectura atenta de viñeta y texto. No encaja con quien quiere novela sin imágenes o manual técnico.",
+      "texto": "Los nadie, de Sergio Illescas, se sitúa entre el cómic y la novela gráfica con una dimensión política y social. Su clasificación editorial también lo vincula con la narrativa juvenil, las biografías y las memorias, por lo que interesa a lectores que buscan estos asuntos tratados mediante narración gráfica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda entre los formatos disponibles, con 184 páginas de Andana Gráfica. Esa edición en tapa blanda facilita la lectura visual y conservarlo como álbum. No hay versión Kindle ni audiolibro anunciada.",
+      "texto": "Las 184 páginas de Los nadie se presentan en tapa blanda, en una edición de Andana Gráfica. El volumen está publicado en castellano y lleva el ISBN 9788419605443, correspondiente a esta presentación impresa de la obra de Sergio Illescas.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Palestina (Novela gráfica) comparte con Los nadie el empleo de la narración gráfica y su vinculación con cuestiones políticas. La obra de Joe Sacco identifica Palestina como su asunto central, mientras que el libro de Sergio Illescas se presenta bajo el título Los nadie y se relaciona también con la memoria biográfica y el ensayo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411618458"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1adf75631592615e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

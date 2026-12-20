@@ -1,39 +1,42 @@
 {
   "id": "isbn-9788410857599",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a estudiantes y profesionales interesados en adquirir conocimientos sobre la estructura del sistema tributario español. Sus 970 páginas corresponden a una lectura formativa extensa, alejada de las introducciones breves a la fiscalidad cotidiana.",
+      "texto": "Luis Maria Cazorla Prieto y Pablo Chico de firman una introducción al sistema tributario español dentro de Manuales. Con 970 páginas, funciona como obra de estudio del conjunto tributario, no como consulta breve sobre un impuesto concreto.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 970 páginas de la edición en tapa blanda hacen que su uso resulte más manejable sobre una mesa de estudio que durante los desplazamientos. El formato impreso permite incorporar marcadores y anotaciones para consultas tributarias posteriores.",
+      "texto": "970 páginas en tapa blanda reúne Introducción al sistema tributario español (Manuales), de Luis Maria Cazorla Prieto y Pablo Chico de, en la edición de Aranzadi en castellano. Los formatos disponibles se limitan a esa tapa blanda, sin Kindle ni audiolibro para un manual tributario de esa extensión.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Introducción al sistema tributario español (Manuales) comparte materia con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA). Ambos títulos se ocupan de la fiscalidad española, aunque el primero se presenta como una introducción al conjunto del sistema y el segundo como un volumen fechado de una obra colectiva.",
+      "texto": "#Sistema fiscal español II_2026: Impuesto sobre Sociedades. Tributación de no residentes. Imposición indirecta. Otros impuestos (ECONOMIA Y EMPRESA) entra en tributos concretos. Introducción al sistema tributario español (Manuales) se plantea, en cambio, como visión introductoria del sistema completo.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788434440869"
+        "isbn-9788434440845"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "756a3cd0a170ca7e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b6b93077ab708de4",
+  "origen": "meta-web"
 }

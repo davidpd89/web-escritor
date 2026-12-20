@@ -4,34 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes interesados en aventuras que exploran la amistad, las pérdidas personales y la formación de la identidad. Su atención al aprendizaje emocional lo distancia de las novelas de aventuras centradas exclusivamente en la acción.",
+      "texto": "Entre minas y pérdidas creció Lolo antes de hallar una escuela sin pupitres. Fernando Flores Fernández plantea amistad, duelo e identidad para lectores juveniles que siguen una búsqueda de luz y de silencio.",
       "evidencias": [
+        "sinopsis_editorial",
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina la aventura juvenil con una historia de crecimiento personal. La experiencia de la pérdida y el descubrimiento de una escuela poco convencional articulan un aprendizaje relacionado con el miedo, la conducta individual y el sentido de la propia identidad.",
+      "texto": "Una escuela sin pupitres es el lugar donde Lolo aprende a escuchar el silencio y reconocer sus ecos. Caminar con miedo forma parte de ese aprendizaje contado como aventura juvenil.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 158 páginas, una extensión que facilita repartir la novela en sesiones de lectura. El formato físico permite llevarla en la mochila y utilizar un marcapáginas para continuar la historia.",
+      "texto": "158 páginas en tapa blanda reúne Editorial Musa para Lolo y la Escuela del Alma. Solo consta ese formato para la novela juvenil de Fernando Flores Fernández sobre amistad y duelo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "formatos_disponibles",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Capitanes intrépidos (Zenda-Edhasa), de Rudyard Kipling, figura entre las lecturas cercanas del catálogo. Lolo y la Escuela del Alma se distingue por las minas, el duelo y una escuela sin pupitres.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788435055840"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "77447a4c5a6004ac",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

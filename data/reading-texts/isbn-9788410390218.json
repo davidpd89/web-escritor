@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juez dredd: América, de John Wagner, Garth Ennis y Alan Grant, encaja con lectores de cómic que ya conocen a Juez dredd o siguen a alguno de sus autores. Son 160 páginas ilustradas, una lectura concentrada para quien entra por el personaje. No encaja con quien busque prosa, un álbum infantil o una historia sin violencia gráfica propia del personaje.",
+      "texto": "John Wagner, Garth Ennis y Alan Grant firman Juez dredd: América, un cómic de 160 páginas publicado por Albion. El título pone América junto a Juez dredd como eje nominal del álbum. Quien siga a estos tres autores en cómic y novela gráfica tiene aquí su trabajo conjunto en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Albion lo edita en tapa dura, el único formato disponible. Las 160 páginas ilustradas quedan protegidas para coleccionar, releer y guardar junto a otros tomos de Juez dredd sin que la cubierta se doble. Es menos práctico para llevar a diario que un cómic flexible, sobre todo en mochilas pequeñas.",
+      "texto": "Albion presenta Juez dredd: América encuadernado en tapa dura, en castellano. El álbum suma 160 páginas y no consta en Kindle ni en audiolibro. La fecha editorial es 2024-10-24 y el ISBN, 9788410390218.",
       "evidencias": [
         "editorial",
+        "titulo",
         "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "titulo"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juez dredd: La guerra del apocalipsis, de John Wagner y Alan Grant, comparte protagonista nominal y dos autores con Juez dredd: América. Este último suma también a Garth Ennis y cambia el eje del título hacia América.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388074851"
       ]
     }
   ],

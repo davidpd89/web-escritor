@@ -4,23 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan romance en una novela de 288 páginas. Quien prefiera misterio, fantasía o no ficción encontrará aquí una propuesta centrada en la relación amorosa.",
+      "texto": "La regla Kennedy, de K.C. Carmichael, pertenece al romance contemporáneo y sitúa una regla asociada a Kennedy como referencia de su título. La obra se presenta como ficción romántica, con una extensión de 288 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee como libro físico de 288 páginas y se presta o se regala con facilidad. En Kindle ocupa menos espacio y permite llevarlo en el móvil o en un lector electrónico.",
+      "texto": "Titania publica La regla Kennedy en tapa blanda y Kindle. La edición impresa de K.C. Carmichael tiene 288 páginas en castellano y está identificada con el ISBN 9788410391574; Kindle constituye la alternativa digital de esta novela.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ce0dd83ca373677c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

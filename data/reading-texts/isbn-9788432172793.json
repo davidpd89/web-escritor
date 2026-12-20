@@ -1,31 +1,46 @@
 {
   "id": "isbn-9788432172793",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nueve días dan estructura a las 74 páginas de Raniero Cantalamessa para hacerse amigo del Espíritu Santo, en una lectura de religión y espiritualidad publicada por Ediciones Rialp. Encaja con quien quiere un recorrido religioso breve y pautado por jornadas, no con quien busca un ensayo general, una novela o un tratado extenso sin ese marco diario.",
+      "texto": "Raniero Cantalamessa propone nueve días para hacerse amigo del Espíritu Santo en un volumen de Ediciones Rialp en castellano. Son 74 páginas de religión y espiritualidad. La publicación data del 2 de marzo de 2026.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "autores",
+        "titulo",
+        "editorial",
+        "idioma",
+        "numero_paginas",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "74 páginas repartidas en nueve días se siguen en tapa blanda como volumen corto de consulta diaria junto a la mesilla. Kindle ayuda si se quiere llevar cada jornada en el móvil y leerla fuera de casa sin cargar el ejemplar de Ediciones Rialp.",
+      "texto": "74 páginas tiene el impreso en tapa blanda de Ediciones Rialp S.a., y Nueve días para hacerse amigo del Espíritu Santo también está en Kindle. La edición en castellano se publicó el 2 de marzo de 2026. No figura audiolibro ni tapa dura.",
       "evidencias": [
         "numero_paginas",
-        "titulo",
         "formatos_disponibles",
-        "editorial"
+        "edicion",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La moral cristiana es un camino (Libros del barquero), de Juan Luis Lorda Iñarra, presenta la moral cristiana como camino y pertenece a Libros del barquero. Cantalamessa organiza su propuesta en nueve días en torno al Espíritu Santo, sin esa colección en el título. Cambian autoría, estructura anunciada y asunto central.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788432173080"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "431f25f239bf9b7a",
+  "fuente_hash": "6094534424052908",
   "origen": "meta-web"
 }

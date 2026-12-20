@@ -1,29 +1,50 @@
 {
   "id": "isbn-9788408182368",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien prepara viaje a islas griegas y quiere guía extensa de 624 páginas en castellano con autores como Alexis Averbuck y Anna Kaminski. Quien busque novela o un folleto breve quedará fuera, porque es guía de región Lonely Planet con rutas y mapas.",
+      "texto": "Islas griegas 4 reúne en Guías de Región Lonely Planet un destino insular concreto. Sus 624 páginas y diez autores apuntan a preparar el recorrido por varias islas griegas.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Geoplaneta enmarca Islas griegas 4 dentro de Guías de Región Lonely Planet. El título lo identifica como el n.º 4 y delimita el territorio a las islas griegas.",
+      "evidencias": [
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle; la blanda de 624 páginas aguanta consulta y anotaciones, el Kindle permite llevar el volumen en el móvil sin peso. La elección depende de si se prefiere papel resistente o portabilidad.",
+      "texto": "624 páginas en tapa blanda publicó Geoplaneta en 2018. Kindle consta como alternativa para Islas griegas 4.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Islas griegas 5: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Región Lonely Planet) cubre el mismo destino con rutas y mapas en el subtítulo. Creta 1: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Región Lonely Planet) reduce el foco a Creta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408223283",
+        "isbn-9788408273028"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e119969f676e395",
+  "fuente_hash": "c81799842abfeba8",
   "origen": "meta-web"
 }

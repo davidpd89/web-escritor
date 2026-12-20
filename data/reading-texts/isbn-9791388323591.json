@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para lectores de divulgación científica dispuestos a afrontar un volumen amplio de 660 páginas. Quien prefiera lecturas rápidas o relatos de ficción encontrará una extensión exigente. Carlos Nouredine firma esta edición en castellano.",
+      "texto": "Lectores dispuestos a afrontar 660 páginas de ciencia en castellano encontrarán en Femgu la propuesta de Carlos Nouredine para Edición Punto Didot. Su extensión y su adscripción a la divulgación científica piden paciencia sostenida más que una lectura breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas",
+        "categorias",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se publica en tapa blanda por Edición Punto Didot, una solución económica frente a ediciones de lujo para un libro de 660 páginas. Su volumen hace recomendable leerlo apoyado en mesa o escritorio. No está disponible en tapa dura, Kindle ni audiolibro.",
+      "texto": "Edición Punto Didot lo ofrece en tapa blanda, con 660 páginas registradas para el 23 de diciembre de 2026. No figuran alternativas en Kindle ni audiolibro, de modo que la edición física es la única vía recogida.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El envejecimiento y su prevención: 1, de Luis Carrasco, que acota su materia a la prevención del envejecimiento, Femgu no anuncia un recorte temático tan delimitado en su título. Tampoco replica el enfoque de Al hilo de Moszkowski... Einstein. Berlin, 1920 / Conversaciones con Einstein: 2 (Libros del Rescate), de Alexander Moszkowski, centrado en conversaciones vinculadas a Einstein.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388323393",
+        "isbn-9788494643514"
       ]
     }
   ],

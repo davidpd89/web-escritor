@@ -4,23 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de las historias románticas ambientadas en otras épocas. Sus 432 páginas ofrecen una lectura extensa, menos adecuada para quienes buscan novelas breves o prefieren el romance contemporáneo.",
+      "texto": "La hija del mar: Hijas de leyenda, de Linda Wilgus, combina romance y novela histórica. El título vincula la historia con el mar y la expresión Hijas de leyenda, mientras que su clasificación sitúa el componente romántico dentro de una propuesta histórica. Editorial Espasa publica esta obra en castellano.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer sus 432 páginas en papel con una encuadernación flexible. La edición Kindle resulta más práctica para llevar la novela durante los desplazamientos y ajustar el tamaño de letra.",
+      "texto": "Editorial Espasa ofrece La hija del mar: Hijas de leyenda en tapa blanda y Kindle. La edición impresa de Linda Wilgus consta de 432 páginas en castellano y lleva el ISBN 9788467081527. Kindle constituye la alternativa digital a este volumen de romance histórico.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antes de ser tuya: Novela romántica histórica en Escocia, de Anne K. Austen, comparte con La hija del mar: Hijas de leyenda la combinación de romance y ambientación histórica. La diferencia está en la localización anunciada: Anne K. Austen sitúa expresamente su novela en Escocia, mientras que Linda Wilgus utiliza el mar y las hijas de leyenda como referencias de su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399339819"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "42a9efa555674496",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

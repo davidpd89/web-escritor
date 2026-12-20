@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan fantasía en cómic y novela gráfica, en una obra de Ethan M. Aldridge. Sus 240 páginas piden una lectura más sostenida que un álbum breve, así que no es la opción para quien quiere terminarlo de una sentada corta.",
+      "texto": "Ethan M. Aldridge firma La reina palida, cómic juvenil de fantasía con 240 páginas. Una reina palida como figura del título marca el tono fantástico.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 240 páginas. Ese formato facilita llevar La reina palida en la mochila y leerlo fuera de casa, aunque exige más cuidado si se va a prestar o releer muchas veces.",
+      "texto": "Norma Editorial lo publica en tapa blanda con 240 páginas. Solo consta ese formato.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Chainsaw man 21, de Tatsuki Fujimoto, lleva el 21 en el título, señal de una serie ya avanzada. La reina palida, de Ethan M. Aldridge, no lleva número en el título y se clasifica como fantasía juvenil en cómic. Esa diferencia ayuda a decidir entre seguir una serie numerada o tomar un volumen sin numeración visible.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467982114"
       ]
     }
   ],

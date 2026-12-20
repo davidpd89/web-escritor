@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee novela histórica de Anna Stuart y quiere una historia situada en Auschwitz en castellano. Quien busca un relato contemporáneo sin marco histórico no encontrará aquí ese enfoque.",
+      "texto": "La huérfana de Auschwitz (KING), de Anna Stuart, se clasifica como novela histórica y suma 416 páginas. Quien busca una protagonista huérfana y Auschwitz en el título encuentra aquí esa referencia directa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 416 páginas que se leen con comodidad en sesiones largas. Esa edición de Newton Compton Editores sirve para quien prefiere el libro en papel.",
+      "texto": "La huérfana de Auschwitz (KING), de Anna Stuart, consta en tapa blanda de Newton Compton Editores. Son 416 páginas en castellano, con fecha 2026-05-04, y no figuran tapa dura ni Kindle para esta edición KING.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El profesor de Auschwitz (KING), de Wendy Holden, comparte Auschwitz y la etiqueta KING con La huérfana de Auschwitz (KING). Cambia el centro del título y la autoría: profesor y Wendy Holden frente a huérfana y Anna Stuart.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387788520"
       ]
     }
   ],

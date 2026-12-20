@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que siguen biografías y memorias vinculadas al arte. Quien prefiera una lectura corta debe contar con sus 448 páginas y con la autoría de Roberto Gómez Bolaños.",
+      "texto": "Roberto Gómez Bolaños es el autor y el centro de Chespirito: Sin querer queriendo / I Didn't Mean To. La extensión de 448 páginas apunta a un recorrido biográfico amplio, no a una semblanza breve.",
       "evidencias": [
-        "sinopsis_editorial",
+        "autores",
+        "titulo",
         "numero_paginas",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, en la edición de Penguin Random House Grupo Editorial. Para Chespirito: Sin querer queriendo / I Didn't Mean To, de 448 páginas, ese formato aligera el peso al transportarlo, aunque en casa se lee mejor apoyado y con cuidado al abrirlo por el centro.",
+      "texto": "Chespirito: Sin querer queriendo / I Didn't Mean To ocupa 448 páginas en la tapa blanda de Penguin Random House Grupo Editorial. Para las memorias de Roberto Gómez Bolaños, los formatos disponibles no incluyen Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un día contaré esta historia / One Day I Will Tell This Story, de Amandititita, Amanda Lalena Escalante, comparte el título bilingüe y el relato en primera persona que sugiere su formulación. Chespirito: Sin querer queriendo / I Didn't Mean To se centra, en cambio, en Roberto Gómez Bolaños.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "numero_paginas"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073855754"
       ]
     }
   ],

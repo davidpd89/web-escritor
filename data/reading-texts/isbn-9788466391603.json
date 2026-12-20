@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica de extensión contenida, 216 páginas, centrada en Charlotte, la figura del título, y firmada por David Foenkinos. Es una opción para leer en pocas sesiones manteniendo el interés por el pasado. No encaja con quien prefiera misterio contemporáneo, fantasía o tomos muy largos.",
+      "texto": "Charlotte (Best Seller | Ficción), de David Foenkinos, se cataloga como novela histórica para adultos con 216 páginas. Penguin Bolsillo la edita en castellano como libro de bolsillo. El nombre de la protagonista domina el título, sin subtítulo añadido.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "titulo",
-        "autores"
+        "editorial",
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hay tapa blanda de Penguin Bolsillo, edición de bolsillo de 216 páginas fácil de llevar en bolso y de prestar o regalar, y Kindle para leer en móvil o lector sin ocupar espacio. El papel conviene a quien subraya o quiere conservarlo en estantería; el formato digital, a quien viaja ligero o lee en ratos cortos fuera de casa. La cubierta flexible se marca antes si se transporta a diario sin funda.",
+      "texto": "216 páginas en libro de bolsillo de Penguin Bolsillo conviven con la opción en Kindle para Charlotte (Best Seller | Ficción). El impreso citado es tapa blanda y la fecha es 2026-02-12. No figura audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "numero_paginas",
         "edicion",
-        "numero_paginas"
+        "editorial",
+        "formatos_disponibles",
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Número dos: El nuevo libro del aclamado autor de La delicadeza (Best Seller | Ficción) comparte autor y colección con Charlotte (Best Seller | Ficción). La protagonista nombrada en este título marca la diferencia frente al número del otro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466390743"
       ]
     }
   ],

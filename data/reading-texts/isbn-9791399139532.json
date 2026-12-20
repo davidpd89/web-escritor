@@ -1,28 +1,45 @@
 {
   "id": "isbn-9791399139532",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca leer sobre la restauración de la Santa Misa desde la religión y la espiritualidad. Martin Mosebach firma un texto de 292 páginas centrado en ese asunto, por lo que no encaja con quien prefiera una lectura devocional breve o una novela.",
+      "texto": "Martin Mosebach examina la restauración de la Santa Misa para lectores interesados en el debate litúrgico y la tradición católica. Con 292 páginas publicadas por Pequeño Monasterio en 2026-11-21, la obra exige atención doctrinal previa sobre el rito.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 292 páginas. Ese formato facilita llevarlo y leerlo por partes, aunque para conservarlo y releerlo conviene guardarlo con más cuidado que un volumen encuadernado en tapa dura.",
+      "texto": "Pequeño Monasterio edita La herejía de lo informe: Sobre la restauración de la Santa Misa únicamente en tapa blanda, con 292 páginas en castellano. No figuran variantes digitales ni de cubierta rígida dentro del catálogo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Fulgores del Sagrario: El pequeño camino de la Presencia de Dios, de Pedro Sinde, centrada en el recogimiento ante el sagrario, este volumen se enfoca en la restauración de la Santa Misa. También difiere de Conversos: De Salomón Leví, rabino, a Pablo de Santa María, obispo. Una historia sobre nuestros orígenes, de David Jiménez-Blanco, al priorizar el argumento litúrgico sobre el recorrido biográfico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399139525",
+        "isbn-9791370204716"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c039c57864227bf7",
-  "origen": "meta-web"
+  "fuente_hash": "e77ee2ea61ef3a6c",
+  "origen": "gemini-web"
 }

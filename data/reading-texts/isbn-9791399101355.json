@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de filosofía que quieren pensar sobre el yo, el espectáculo y el espectador, porque El espejismo del yo: El espectáculo y el espectador, de Dr Jean-Marc Mantel, tiene 314 páginas. También puede interesar a quien lee ensayo, psicología y autoayuda desde una mirada reflexiva. No encaja con quien busque una guía práctica breve o una novela.",
+      "texto": "El espejismo del yo: El espectáculo y el espectador, de Dr Jean-Marc Mantel, plantea una reflexión filosófica sobre el yo y la relación entre quien observa y aquello que observa. Su título contrapone el espectáculo y el espectador como ejes de esa reflexión. La obra se sitúa entre la filosofía y la espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, en edición de Vía Directa Ediciones. Ese formato resulta cómodo para subrayar y releer un ensayo de 314 páginas. Su peso ligero facilita llevarlo y retomarlo en lecturas pausadas.",
+      "texto": "El espejismo del yo: El espectáculo y el espectador tiene 314 páginas en tapa blanda. Vía Directa Ediciones publica esta edición en castellano. El volumen está firmado por Dr Jean-Marc Mantel y se identifica mediante el ISBN 9791399101355.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hombre en busca del sentido último: El análisis existencial y la conciencia espiritual del ser humano (Contextos), de Viktor E. Frankl, comparte con El espejismo del yo: El espectáculo y el espectador el interés por la conciencia y la experiencia humana. La diferencia está en el enfoque anunciado: el primero relaciona el sentido último con el análisis existencial, mientras que el segundo plantea la distinción entre el espectáculo y el espectador como vía de reflexión sobre el yo.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788449345258"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f1dba648fb53310d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

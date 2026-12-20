@@ -4,32 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la soledad, las relaciones familiares y la construcción de la identidad mediante la escritura. Su tratamiento recurrente de la muerte lo distancia de quienes buscan una lectura de evasión centrada en la aventura o el humor.",
+      "texto": "Antonio Tocornal pone la narración en una adolescente de familia desestructurada que escribe para un taller de escritura creativa. Quien busca una voz juvenil contando muertes cercanas encontrará ese dispositivo desde el inicio.",
       "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La narración adopta la forma de un ejercicio de escritura realizado por una adolescente. El retrato de la protagonista se construye indirectamente mediante las historias de otras personas, cuyas muertes comparten la ausencia de compañía.",
+      "texto": "Cada muerte relatada ocurrió en absoluta soledad, y al contar a otros la narradora va desvelando su autorretrato. Morir a solas (ejercicio de taller) convierte el ejercicio del taller en estructura de la novela.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 154 páginas, una extensión que permite llevar el volumen durante desplazamientos. También facilita la relectura de los pasajes que contribuyen a construir el retrato de la narradora.",
+      "texto": "154 páginas en tapa blanda de Eolas Ediciones sitúan Morir a solas (ejercicio de taller): 71 (Caldera del Dagda) como volumen breve de Antonio Tocornal. La edición en castellano se recoge únicamente en ese formato, sin Kindle entre las opciones disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi nombre es Teodor (Ficción) parte de la desaparición de un niño, mientras aquí varias muertes en soledad componen el autorretrato de la narradora. Hermanas, en cambio, se presenta por su revelación psicológica, sin el marco del taller de escritura.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388391620",
+        "isbn-9791399167931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "093c72cb26b7df7a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,27 +1,44 @@
 {
   "id": "isbn-9791388074264",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "1001 curiosidades de pkmn: 1ª generación, de Héctor Hierro, se dirige a quien sigue esa primera generación. Quien no tenga interés en pkmn o busque una historia de ficción encontrará un libro de curiosidades, no una novela.",
+      "texto": "Héctor Hierro reúne 1001 curiosidades de pkmn: 1ª generación, acotadas a esa primera generación. Quien busca datos sueltos sobre pkmn, en formato de curiosidades, encuentra aquí el planteamiento ya en el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "288 páginas en tapa dura aguantan la consulta repetida y el regalo. Es el único formato disponible, sin tapa blanda ni Kindle para llevarlo en el móvil.",
+      "texto": "Tapa dura es la encuadernación elegida por Plan B Publicaciones, S.l. para las 288 páginas en castellano de 1001 curiosidades de pkmn: 1ª generación, de Héctor Hierro. La publicación editorial consta el 12 de febrero de 2026 y el ISBN 9791388074264 identifica ese ejemplar. No aparece Kindle ni audiolibro entre los formatos, así que quien lo quiera en digital no tiene esa vía en esta ficha.",
       "evidencias": [
+        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 juegos divertidos - el fútbol comparte con 1001 curiosidades de pkmn: 1ª generación la cifra redonda en el título y el planteamiento de ocio. Cambia el tema: fútbol en un caso, pkmn de la 1ª generación en el de Héctor Hierro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789403239484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b8241dfa3c59f17",
+  "fuente_hash": "c1cdc3d7eee8d9b5",
   "origen": "meta-web"
 }

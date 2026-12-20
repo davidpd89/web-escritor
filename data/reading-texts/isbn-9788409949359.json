@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que disfrutan de colecciones de historias vinculadas a un territorio, como sugiere Historias Bornenses de Manuel Orgambides. No encaja con quien busca ensayo político o manual práctico, por su formato de relatos.",
+      "texto": "Manuel Orgambides presenta Historias Bornenses como narrativa contemporánea de 326 páginas, también incluida en historia. El plural historias y el adjetivo Bornenses definen el planteamiento visible en el título. Está en castellano, con fecha editorial 2026-11-20.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, con 326 páginas. La encuadernación rígida protege mejor el lomo en estantería y aguanta el regalo y la relectura.",
+      "texto": "326 páginas en tapa dura tiene Historias Bornenses, editado por José Manuel Orgambides Pinto. No figura Kindle ni audiolibro entre los formatos disponibles. La edición está en castellano y fechada el 2026-11-20.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "4 Pecados capitales ordena su título en torno a pecados capitales, mientras Historias Bornenses lo ordena en torno a lo bornense. Boda para ocho pone una boda y un número de personas en el título, frente a las historias de Manuel Orgambides.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388477720",
+        "isbn-9791388206986"
       ]
     }
   ],

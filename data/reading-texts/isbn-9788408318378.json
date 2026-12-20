@@ -4,30 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores infantiles que siguen las aventuras de Marcus Pocus y aceptan pizzas y dragones en la misma historia. El título lo identifica como el n.º 8, así que quien empiece por el principio de la serie puede preferir un volumen anterior.",
+      "texto": "Pizzas y dragones es el título que lo identifica como el n.º 8 de Marcus Pocus, de Pedro Mañas, David Sierra Listón. Con 128 páginas de aventuras infantiles, funciona para quien ya sigue la serie y quiere el episodio de las pizzas y los dragones.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Marcus Pocus 8. Pizzas y dragones se ofrece solo en tapa blanda, de Destino Infantil & Juvenil, así que no hay opción en pantalla ni para escuchar. Con 128 páginas, el ejemplar cabe en la mochila y se maneja sin el peso de una tapa dura, algo práctico si se lee fuera de casa o se lleva al colegio. Para regalar o guardar junto a otros volúmenes de Pedro Mañas y David Sierra Listón, la tapa blanda ocupa menos en la estantería, aunque se dobla con más facilidad que una cubierta rígida.",
+      "texto": "Destino Infantil & Juvenil publica Marcus Pocus 8. Pizzas y dragones en tapa blanda, Kindle y audiolibro. El impreso tiene 128 páginas; el audiolibro ofrece la misma entrega sin lectura en papel.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es Marcus Pocus 9. Ruedas embrujadas, de Pedro Mañas, David Sierra Listón, la entrega siguiente por numeración. Frente a Anna Kadabra. Guía secreta de Halloween, de Pedro Mañas, David Sierra Listón, aquí el protagonista anunciado es Marcus Pocus.",
+      "texto": "Marcus Pocus 9. Ruedas embrujadas, de Pedro Mañas, David Sierra Listón, es la entrega siguiente a Pizzas y dragones dentro de la misma serie. Anna Kadabra. Guía secreta de Halloween, de Pedro Mañas, David Sierra Listón, cambia de protagonista y de motivo, con Halloween en el título.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788408324645",
@@ -37,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28c798a3f8cd9b91",
+  "fuente_hash": "9d617af357c26c9c",
   "origen": "meta-web"
 }

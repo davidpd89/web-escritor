@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a adultos interesados en el autocuidado y la relación entre los hábitos cotidianos y la salud. Su planteamiento incorpora prácticas de distintas tradiciones históricas y aborda el bienestar general, en lugar de centrarse en una enfermedad concreta.",
+      "texto": "Orientado al público adulto, Nadie te cuidará tanto como tú condensa más de cuarenta años de ejercicio médico de Dr. Karmelo Bizkarra en torno a la autonomía sanitaria y la prevención. Examina recursos históricos asociados con la tradición romana, la medicina árabe y el naturismo estadounidense decimonónico.",
       "evidencias": [
         "edad_recomendada",
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda con solapas permite consultar y marcar pasajes de sus 288 páginas dedicadas al autocuidado. Kindle facilita la búsqueda de conceptos y permite recuperar fragmentos desde dispositivos compatibles durante las consultas cotidianas.",
+      "texto": "Vergara edita Nadie te cuidará tanto como tú en tapa blanda con solapas y 288 páginas, y el catálogo también recoge disponibilidad en Kindle. Quienes busquen cotejar la edición impresa en castellano pueden verificarla con el ISBN 9791388038037.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Cuando las hormonas se desmadran: Descubre por qué su equilibrio es clave para tu bienestar físico y emocional (Vivir Mejor), de Miriam Al Adib Mendiri, centrada en la biología hormonal femenina, Dr. Karmelo Bizkarra aborda el equilibrio general desde el autocuidado. Con Dormir, para vivir más y mejor: La revolución del descanso (Salud y Bienestar), de Gregorio Mora, coincide en tratar hábitos de salud para adultos sin acotar un único sistema.",
+      "evidencias": [
+        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413445878",
+        "isbn-9791387775544"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9ed668a3637d9406",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

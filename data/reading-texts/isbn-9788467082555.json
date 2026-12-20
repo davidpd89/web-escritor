@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Combina dos intereses lectores: la ficción histórica y las tramas de misterio. Con 544 páginas, se ajusta a quienes disfrutan de novelas extensas que incorporan intriga, frente a quienes buscan una lectura breve o una exposición exclusivamente histórica.",
+      "texto": "La Toffana: Premio Primavera de Novela 2025 (Novela histórica) combina el marco de la ficción histórica con elementos de misterio. Vanessa Montfort firma una novela identificada con ambos géneros, de modo que su planteamiento reúne una ambientación histórica y una dimensión de intriga.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda contiene 544 páginas en castellano. Aunque la extensión implica un volumen considerable, la encuadernación flexible facilita su transporte y permite continuar la lectura fuera de casa.",
+      "texto": "La Toffana: Premio Primavera de Novela 2025 (Novela histórica) tiene una edición de bolsillo de 544 páginas. Booket publica este volumen en castellano, en tapa blanda, con fecha de junio de 2026 y Vanessa Montfort como autora.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "edicion",
-        "formatos_disponibles",
         "numero_paginas",
+        "formato_edicion",
+        "fecha_publicacion",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La biblioteca de la niebla (Novela histórica) comparte con La Toffana: Premio Primavera de Novela 2025 (Novela histórica) el marco de la ficción histórica. Kai Meyer sitúa una biblioteca y la niebla como referencias de su título, mientras Vanessa Montfort presenta una obra identificada también con el misterio y centrada nominalmente en La Toffana. Ambas pertenecen a la novela histórica, pero sus referencias temáticas son distintas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408323419"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eb2a026842a8a638",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

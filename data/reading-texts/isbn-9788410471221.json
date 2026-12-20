@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue The walking dead n? 07/08 (Terror), de Robert Kirkman, Charlie Adlard, en terror y cómic y novela gráfica y acepta un tomo de 616 páginas. No encaja con quien evita las series largas de zombis en viñetas o busca una historia autoconclusiva en texto.",
+      "texto": "The walking dead n? 07/08 (Terror) corresponde a una entrega avanzada de la colección de Robert Kirkman y Charlie Adlard; el título la identifica como el n.º 07/08. Su pertenencia a una serie de zombis y su clasificación como terror la sitúan entre las lecturas de horror gráfico, con una extensión de 616 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "afines_catalogo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "The walking dead n? 07/08 (Terror) circula en Tapa blanda, con 616 páginas de Planeta Cómic. Ese volumen en tapa blanda facilita guardar la colección en estantería y llevarla, aunque abulta por la paginación.",
+      "texto": "The walking dead n? 07/08 (Terror) se ofrece en tapa blanda y Kindle. La edición impresa de Planeta Cómic reúne 616 páginas en castellano y lleva el ISBN 9788410471221; Kindle constituye la alternativa digital. La publicación editorial del volumen físico está fechada el 16 de septiembre de 2026.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "The Walking Dead nº 05/08: 5 (Terror) pertenece a la misma colección de zombis que The walking dead n? 07/08 (Terror), con Robert Kirkman y Charlie Adlard como autores de ambos volúmenes. Sus títulos los identifican como las entregas 05/08 y 07/08, respectivamente. Damn Them All nº 01: 1 (Terror) comparte con este último la participación de Charlie Adlard y la temática de terror, pero pertenece a otra serie, escrita junto a Simon Spurrier.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410471184",
+        "isbn-9788411611312"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1dec948fb9e2d00",
-  "origen": "meta-web"
+  "fuente_hash": "41c5850f4c8d62ec",
+  "origen": "copilot-web"
 }

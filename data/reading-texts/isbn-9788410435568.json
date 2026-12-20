@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una novela histórica de Vasil Bykau, dentro de la narrativa contemporánea. Quien prefiera una lectura juvenil o un libro de historia con datos y ensayos encontrará aquí otro registro, el de la ficción con fondo histórico.",
+      "texto": "La ascensión: 38 (Barlovento), de Vasil Bykau, se sitúa en la narrativa histórica para adultos. El título identifica la obra con el número 38 de Barlovento, mientras que su clasificación combina la novela histórica con la narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,15 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 232 páginas que se leen en pocos días. Ese formato resulta cómodo para llevar la novela y retomarla en trayectos o en casa sin un volumen pesado.",
+      "texto": "Altamarea Ediciones publica La ascensión: 38 (Barlovento) en tapa blanda, con 232 páginas en castellano. Esta presentación corresponde al ISBN 9788410435568 y tiene fecha de publicación editorial del 2026-07-01.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ANIMAL: Barcelona a sangre y pólvora: 1 (LC Ediciones - Lectura Masiva) comparte con La ascensión: 38 (Barlovento) su vinculación con la narrativa histórica. El título de Carlos Polo Prieto anuncia Barcelona como escenario y la sangre y la pólvora como elementos del conflicto, mientras que el de Vasil Bykau se presenta bajo el concepto de ascensión y pertenece a Barlovento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412524321"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0ce12a41cfd40192",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

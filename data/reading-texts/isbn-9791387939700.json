@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el Cancionero de Petrarca y en el amor y el dolor como temas de lectura. El ensayo de Francisco Martínez Cuadrado no es una novela ni una antología de poemas, así que quien busque ficción lo descartará.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Amor y dolor en el Cancionero de Petrarca: 269 (Los Cuatro Vientos) solo se ofrece en tapa blanda, en la edición de Editorial Renacimiento en castellano. Con 228 páginas, es un ensayo de extensión contenida: se lee en varias sesiones y se consulta por capítulos sin manejar un volumen pesado. Al no haber otra edición en la ficha, la tapa blanda es la única opción para este estudio de Francisco Martínez Cuadrado.",
+      "texto": "Amor y dolor guían la lectura del Cancionero de Petrarca que propone Francisco Martínez Cuadrado. Editorial Renacimiento lo sitúa entre historia, poesía y ensayo, en Los Cuatro Vientos. Son 228 páginas de estudio literario.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "228 páginas en tapa blanda componen la única presentación de Editorial Renacimiento. Amor y dolor en el Cancionero de Petrarca: 269 (Los Cuatro Vientos) consta en castellano y fechado el 2026-04-20. Su ISBN es 9791387939700.",
+      "evidencias": [
         "numero_paginas",
-        "idioma",
-        "categorias",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La nueva poesía argentina: Ensayo crítico sobre el Ultraísmo, 1921-1929 (Buenos Aires, 1930): 268 (Los Cuatro Vientos), de Néstor Ibarra, comparte colección y ensayo poético, pero se centra en el Ultraísmo. Síndrome de Noé: (Dietario-II): 276 (Los Cuatro Vientos), de Luis Martínez de Mingo, cambia el Cancionero de Petrarca por un dietario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387939687",
+        "isbn-9791388381331"
       ]
     }
   ],

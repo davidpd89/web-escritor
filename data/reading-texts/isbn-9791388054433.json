@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías y memorias que siguen a Carmen Gauger y buscan un relato en castellano de 202 páginas. No encaja con quien espera manual técnico o ficción de género, porque Fechas lejanas (Narrativa) se encuadra en biografías y memorias según su edición.",
+      "texto": "Carmen Gauger firma Fechas lejanas (Narrativa), incluido en biografías y memorias y con 202 páginas. Las fechas del título anuncian un recorrido por tiempos lejanos desde la memoria.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible únicamente en Tapa blanda, en la edición de Editorial Pre-Textos, con 202 páginas. Ese formato resulta cómodo para lectura seguida y para anotaciones al margen. No consta en tapa dura, Kindle o audiolibro entre los formatos disponibles.",
+      "texto": "Fechas lejanas (Narrativa), de Carmen Gauger, se publica en tapa blanda de Editorial Pre-Textos con 202 páginas. El impreso en castellano es el único recogido en los formatos disponibles, sin Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "José Lezama Lima. Una biografía: Años de fundación (1939-1959) (Hispánicas), de Ernesto Hernández Busto, comparte el terreno biográfico y las fechas delimitadas. Difiere porque nombra a José Lezama Lima y los años 1939-1959, mientras Fechas lejanas lleva la firma de Carmen Gauger.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388054358"
       ]
     }
   ],

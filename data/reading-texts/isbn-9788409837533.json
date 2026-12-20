@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El tiempo y yo encaja con lectores de narrativa contemporánea que prefieren obras de extensión reducida. Sus 135 páginas se ajustan menos a quienes buscan una lectura extensa para repartir durante varias semanas.",
+      "texto": "El tiempo y yo enfrenta el paso del tiempo a una voz en primera persona en solo 135 páginas de narrativa contemporánea. Esa brevedad y el yo del título lo acercan a quien busca una pieza íntima y corta, centrada en la relación con el tiempo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El tiempo y yo está disponible en tapa blanda, con 135 páginas en castellano. Su extensión reducida permite llevar el ejemplar en el bolso o la mochila para leer durante los desplazamientos. También encaja como regalo para quien prefiere la narrativa contemporánea en papel y las lecturas que requieren poco espacio en la estantería.",
+      "texto": "Autoedición presenta El tiempo y yo en tapa blanda, con 135 páginas en castellano. Es un volumen impreso breve de narrativa contemporánea, en un único formato de papel.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
         "categorias"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El viaje de margarita, de Rosa Romero, también lleva un nombre propio en el título. Mª Pilar Margarita Sádaba Villuendas, en cambio, titula El tiempo y yo sin nombrar a Margarita en la cubierta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387874605"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0241028906ecacc6",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791399136258",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hermano Lorenzo de la Resurrección firma La práctica de la presencia de Dios (Inspiraciones), un texto breve de espiritualidad de 115 páginas. No encaja con quien quiera una novela o un tratado extenso.",
+      "texto": "Hermano Lorenzo de la Resurrección centra el libro en practicar la presencia de Dios. La práctica de la presencia de Dios (Inspiraciones) suma 115 páginas de espiritualidad para lectores adultos.",
       "evidencias": [
         "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 115 páginas caben bien en tapa blanda para consultas repetidas sin cargar un volumen grueso. Trayectos ofrece esta edición como único formato disponible.",
+      "texto": "115 páginas en tapa blanda forman La práctica de la presencia de Dios (Inspiraciones), de Hermano Lorenzo de la Resurrección, en Trayectos. La edición es en castellano, con publicación editorial del 1 de febrero de 2026. Los formatos disponibles se limitan a la tapa blanda, sin Kindle ni audiolibro.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Combate Espiritual comparte el terreno espiritual, pero su título anuncia combate. La práctica de la presencia de Dios (Inspiraciones) pone el acento en la presencia de Dios y en practicarla, no en un combate.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021169815"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00bd5ec81c821a4f",
+  "fuente_hash": "5996af66c6a74adc",
   "origen": "meta-web"
 }

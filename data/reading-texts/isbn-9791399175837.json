@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Danubio rojo encaja con lectores interesados en la historia y las biografías contadas mediante el cómic. Sus 96 páginas ofrecen una extensión contenida frente a las biografías extensas en prosa que pueden buscar otros lectores.",
+      "texto": "Óscar Ezquerra firma Danubio rojo para GP Ediciones como novela gráfica de asunto histórico. Su clasificación también lo vincula con memorias y biografías, en un volumen breve de 96 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura resulta adecuada para conservar el volumen en una colección de novelas gráficas o entregarlo como regalo. Sus 96 páginas permiten disfrutar de una edición encuadernada en cartoné sin el volumen de una obra extensa.",
+      "texto": "96 páginas en tapa dura forman Danubio rojo, de Óscar Ezquerra, en GP Ediciones. La edición en castellano, fechada el 2026-10-01, no suma tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Semprún: El hombre que arriesgó (MEMORIA GRAFICA), de Pepe Gálvez, Ernesto Priego y Felipe Nieto, comparte la memoria gráfica. Danubio rojo, de Óscar Ezquerra, se presenta con un título fluvial y sin nombre propio de protagonista.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412835601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e31b93c79d42272c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

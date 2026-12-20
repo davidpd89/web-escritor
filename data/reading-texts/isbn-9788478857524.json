@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788478857524",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guía del Desprescripto Stahl, de Jeffrey R. Strawn y Stephen M Stahl encaja con lectores adultos que necesitan consultar una guía sobre desprescripción en el trabajo clínico o formativo. No encaja con quien busque una lectura de narrativa ni con lectores sin base en ese ámbito.",
+      "texto": "Guía del Desprescripto Stahl, de Jeffrey R. Strawn y Stephen M Stahl, se presenta como manual de 524 páginas. Su destinatario natural es quien necesita consultar la desprescripción con el apellido Stahl como referencia del método nombrado. Grupo Aula Médica lo publica en castellano con fecha 2026-11-05.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para tener sus 524 páginas a mano en la consulta o en el aula. Esa extensión pide usarlo como libro de referencia, con marcas y consultas repetidas, más que como lectura seguida de una sentada.",
+      "texto": "Grupo Aula Médica, S.l. publica la guía en tapa blanda y 524 páginas. Entre los formatos disponibles no aparece Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guía farmacológica Podología 2026, de Santiago Gómez Ortiz y Santiago Gómez Facundo, comparte el carácter de guía farmacológica, pero aplicada a podología. Dermatología general básica, de Juan Ferrando Barberá, se desplaza a la dermatología frente a la desprescripción.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788478857500",
+        "isbn-9788478857517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07ba973eb5e831b3",
+  "fuente_hash": "f10d65d1cae80d01",
   "origen": "meta-web"
 }

@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791370115999",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja en Derecho y necesita un monográfico sobre Corrupción, delincuencia socioeconómica, criminalidad organizada y delación. No encaja con quien busca narrativa o divulgación general fuera de Manuales y formación.",
+      "texto": "Corrupción, delincuencia socioeconómica, criminalidad organizada y delación reúne a Aixa Gálvez Jiménez, David Pavón Herradón y otros autores en una monografía. Su clasificación en manuales y formación y derecho lo sitúa en lectura jurídica especializada.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 254 páginas se manejan con comodidad para subrayar y llevar a clase o al despacho. La edición de Colex en tapa blanda facilita el uso continuado propio de un monográfico de 254 páginas.",
+      "texto": "Colex reúne en tapa blanda las 254 páginas de la monografía sobre corrupción, delincuencia socioeconómica, criminalidad organizada y delación firmada por Aixa Gálvez Jiménez, David Pavón Herradón, José León Alapont y otros autores. No consta Kindle para este texto jurídico en castellano.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "formato_edicion",
-        "titulo"
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desafíos de la seguridad y la criminología en la era global (monografico) comparte la etiqueta monografico y el interés criminológico. Este volumen se acota a corrupción, delincuencia socioeconómica, criminalidad organizada y delación.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370117085"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "02ae2582f58227e2",
+  "fuente_hash": "6db3b8fe8e03341d",
   "origen": "meta-web"
 }

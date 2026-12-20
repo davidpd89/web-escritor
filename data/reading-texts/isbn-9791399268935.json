@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue arte y diseño y quiere leer Más grande que la vida VOL. II: Escritos sobre cine 2000-2025 (FUERA DE COLECCION) en su faceta de ensayo. No encaja con quien busca manual práctico o ficción, porque el libro de Diego Moldes reúne escritos sobre cine del periodo que indica su título.",
+      "texto": "Más grande que la vida VOL. II: Escritos sobre cine 2000-2025 (FUERA DE COLECCION), de Diego Moldes, reúne escritos dedicados al cine correspondientes al periodo 2000-2025. El título lo identifica como volumen II y lo sitúa entre las lecturas para adultos interesados en el análisis cinematográfico y la reflexión sobre las artes.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con 428 páginas en edición de Confluencias. En tapa blanda esas 428 páginas se manejan mejor para consulta por capítulos y para tener a mano en estantería.",
+      "texto": "Más grande que la vida VOL. II: Escritos sobre cine 2000-2025 (FUERA DE COLECCION) se publica en tapa blanda, con 428 páginas. Confluencias edita este volumen de Diego Moldes en castellano, con fecha de publicación de octubre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "edicion",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "John Ford (ESCRITOS SOBRE CINE DE MIGUEL MAROAS), de Miguel Marías, comparte con Más grande que la vida VOL. II: Escritos sobre cine 2000-2025 (FUERA DE COLECCION) el interés por la escritura crítica sobre cine. Miguel Marías centra su título en John Ford, mientras Diego Moldes presenta un conjunto de escritos cinematográficos correspondientes al periodo 2000-2025.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399268997"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aa966dc7a73eacf1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

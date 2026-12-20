@@ -1,33 +1,53 @@
 {
   "id": "isbn-9791387597559",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El tambor de los espíritus (Los pequeños salvajes) se dirige a lectores infantiles interesados en la fantasía con elementos de terror. Sus 200 páginas permiten una lectura de extensión media dentro de la literatura infantil. Por su combinación de géneros, encaja menos con quienes buscan historias realistas y alejadas de lo sobrenatural.",
+      "texto": "El tambor de los espíritus (Los pequeños salvajes) presenta una fantasía juvenil protagonizada por Chingis, una niña educada por una bruja en las Tres Magias. Susan Price construye su historia alrededor del cautiverio de Safa, hijo de un zar, y de una conexión espiritual que conduce a ambos hacia territorios sometidos a leyes mágicas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El contacto de Chingis con el espíritu de Safa desencadena una aventura fantástica que atraviesa bosques nevados y alcanza un territorio situado fuera del mundo de los vivos. En El tambor de los espíritus (Los pequeños salvajes), el aprendizaje de las Tres Magias convive con un conflicto de poder originado por el temor de un zar a perder su trono.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El tambor de los espíritus (Los pequeños salvajes) está disponible en tapa blanda, en una edición en castellano de Errata naturae. Sus 200 páginas ofrecen una extensión manejable en papel, tanto para leer en casa como para transportar el libro. Es la opción de compra recogida para esta obra.",
+      "texto": "Errata naturae edita El tambor de los espíritus (Los pequeños salvajes) en tapa blanda, con 200 páginas. La novela de Susan Price está publicada en castellano y pertenece a Los pequeños salvajes, con esa encuadernación como formato disponible.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "idioma",
-        "edicion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Krabat comparte con El tambor de los espíritus (Los pequeños salvajes) el protagonismo juvenil y una situación inicial de vulnerabilidad. En la obra de Otfried Preussler, Krabat tiene catorce años y recorre distintos pueblos tras perder a sus padres; en la de Susan Price, Chingis ha sido criada por una bruja y responde a la llamada espiritual de Safa, un muchacho encerrado por decisión de su padre.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387752453"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00e77c139b6ba902",
+  "fuente_hash": "d19280cb68ab75a5",
   "origen": "copilot-web"
 }

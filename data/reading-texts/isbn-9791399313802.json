@@ -1,28 +1,47 @@
 {
   "id": "isbn-9791399313802",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Su temática encaja con lectores interesados en el movimiento y su significado dentro del ámbito artístico. Responde a una inquietud diferente de la de quienes buscan ficción argumental o instrucciones técnicas sobre diseño gráfico.",
+      "texto": "Movimiento y su sentido articulan INA, de Sharon Fridman y Melania Olcina Yuguero, un título de arte y diseño de Ediciones Moy con 116 páginas. Quien lea sobre arte desde el movimiento, y no desde la pintura o el cine, tiene aquí ese sentido del movimiento formulado en primera persona en el subtítulo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 116 páginas, una extensión manejable para alternar la lectura con otras actividades artísticas. Su presentación física facilita el subrayado y la incorporación de notas durante las consultas.",
+      "texto": "INA: El sentido de mi movimiento, de Sharon Fridman y Melania Olcina Yuguero, tiene 116 páginas en tapa blanda de Ediciones Moy. Es un volumen de arte en castellano, fechado el 2026-10-31, ofrecido solo en ese impreso y sin versión digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una nueva melodía: Música para vivir con sentido (Imago Mundi), de Íñigo Pirfano, busca sentido en la música. INA: El sentido de mi movimiento lo busca en el movimiento, con Sharon Fridman y Melania Olcina Yuguero.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423363971"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d7596ffdde907b7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1a151c514c7d51bb",
+  "origen": "meta-web"
 }

@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Camino de Región (Hispánica), de Juan Benet, se dirige a lectores adultos interesados en los clásicos de la narrativa contemporánea. Sus 528 páginas en castellano plantean una lectura extensa, menos adecuada para quien busca un libro breve o literatura infantil.",
+      "texto": "Camino de Región (Hispánica) permite conocer los comienzos narrativos de Juan Benet mediante tres novelas de juventud recuperadas de sus papeles. La lectura recorre los suburbios madrileños, la represión política de la posguerra y los primeros planteamientos del territorio imaginario de Región.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Camino de Región (Hispánica) reúne tres narraciones tempranas de Juan Benet que permiten seguir sus cambios de estilo. Paisaje perpetuo sitúa la pobreza en los barrios periféricos madrileños; La libertad y el papel trata la persecución política posterior a la guerra mediante recursos narrativos experimentales, y El guarda anticipa el escenario ficticio de Región, asociado al Numa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Camino de Región (Hispánica) se publica en tapa blanda, con 528 páginas en castellano. Esta edición de Alfaguara permite leerlo en papel y conservarlo en una biblioteca de clásicos, sin el peso habitual de una encuadernación de tapa dura.",
+      "texto": "Camino de Región (Hispánica) se publica en tapa blanda, con 528 páginas en castellano. La edición de Alfaguara, fechada el 18 de febrero de 2027, reúne las tres novelas recuperadas e incorpora un prólogo de Domingo Ródenas de Moya y Lucas Capellas, además de un texto de los herederos de Juan Benet.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "categorias"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Volverás a Región (Hispánica) es la comparación más directa con Camino de Región (Hispánica): ambos títulos pertenecen a Juan Benet y se sitúan entre los clásicos de narrativa contemporánea. La diferencia práctica está en la extensión: Camino de Región (Hispánica) reúne 528 páginas, mientras que la relación con el otro título se establece aquí por autoría.",
+      "texto": "Volverás a Región (Hispánica) desarrolla el territorio ficticio que Juan Benet comenzó a configurar en El guarda, una de las novelas recuperadas en Camino de Región (Hispánica). La diferencia está en su origen: Camino de Región reúne tres textos juveniles fechados entre 1948 y 1953, mientras que Volverás a Región representa una etapa posterior de esa construcción literaria.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387975593"
@@ -42,6 +50,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f3277137fc0d3db",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6b5782e72340604f",
+  "origen": "copilot-web"
 }

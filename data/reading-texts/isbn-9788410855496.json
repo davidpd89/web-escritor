@@ -1,30 +1,46 @@
 {
   "id": "isbn-9788410855496",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cumplimiento normativo en materia penal es el campo de estudio de Manual de Compliance Penal (Monografías), de Rafael Aguilera Gordillo. Con 1250 páginas, se orienta a lectores adultos que necesitan una obra extensa sobre esta disciplina jurídica. No responde a quien busca una introducción breve al Derecho penal ni una lectura narrativa sobre delitos empresariales.",
+      "texto": "Rafael Aguilera Gordillo firma Manual de Compliance Penal (Monografías), con 1250 páginas en castellano. Aranzadi lo publicó el 28 de febrero de 2026 dentro de derecho. Su condición de manual y esa extensión lo sitúan para quien trabaja compliance penal con una obra de consulta amplia.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Manual de Compliance Penal (Monografías) reúne 1250 páginas en tapa blanda, en una edición de Aranzadi. Por su volumen, resulta más cómodo consultarlo sobre una mesa que transportarlo habitualmente. El formato en papel permite marcar apartados y mantener el manual en una biblioteca de trabajo dedicada al cumplimiento penal.",
+      "texto": "1250 páginas en tapa blanda publica Aranzadi para Manual de Compliance Penal (Monografías). No hay otros formatos disponibles de Rafael Aguilera Gordillo en esta edición.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Derecho Penal frente a la criminalidad farmacéutica, de Jesus Ruiz Poveda, comparte el campo penal. Rafael Aguilera Gordillo se diferencia por el compliance penal y sus 1250 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410856455"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14dd7fe740ebd84b",
-  "origen": "copilot-web"
+  "fuente_hash": "56412e4e3fa98917",
+  "origen": "meta-web"
 }

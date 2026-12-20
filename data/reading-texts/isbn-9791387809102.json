@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poner límites a aquello por lo que ya no se quiere pasar es el planteamiento de Hasta el toto: 30 cosas por las que ya no paso, de Sara López (Sarusqui). Su clasificación en desarrollo personal y juvenil lo sitúa entre las lecturas sobre decisiones y límites personales; quien busque una novela de aventuras o una obra técnica encontrará otro tipo de contenido.",
+      "texto": "Treinta límites cotidianos articulan Hasta el toto: 30 cosas por las que ya no paso, pensado para lectores juveniles que buscan un tono directo y satírico. Sara López (Sarusqui) reúne en este título un catálogo de hartazgos con cruce entre humor, desarrollo personal y asuntos públicos. Quien espere un tratado académico de ciencia política encontrará aquí un registro más desenfadado.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 176 páginas y encuadernación en tapa blanda, Hasta el toto: 30 cosas por las que ya no paso tiene una extensión relativamente contenida. La edición de Montena permite leerlo en papel y regresar a los apartados que interesen, una opción práctica para un libro organizado alrededor de 30 cuestiones anunciadas en su título.",
+      "texto": "Montena publica Hasta el toto: 30 cosas por las que ya no paso en una edición de 176 páginas en tapa blanda. Es el único formato disponible en el catálogo en castellano, sin edición en tapa dura ni versión digital.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Corrupcionario: Diccionario en viñetas de corrupción española (Random Cómics), estructurado como diccionario en viñetas, Hasta el toto: 30 cosas por las que ya no paso organiza su material en treinta puntos. Con ¿Quién se ha llevado mi máster?: Claves para ser Ministro sin estudiar en el intento (No ficción ilustrados) comparte la sátira sobre lo público, pero concentra el foco en la voz de Sara López (Sarusqui).",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417671112",
+        "isbn-9788417247003"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ded76419b339ced",
-  "origen": "copilot-web"
+  "fuente_hash": "291b5d27e25c3ed5",
+  "origen": "gemini-web"
 }

@@ -1,29 +1,41 @@
 {
   "id": "isbn-9786630527643",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Manuales y formación sobre aturdimiento miocárdico neurogénico en pediatría. No encaja con quien espera narrativa o un manual de otra rama ajena a la pediatría y a la ciencia",
+      "texto": "Saura Pérez, Esparza Pérez y Hernández Vera firman esta revisión sobre aturdimiento miocárdico neurogénico en Pediatría. Su lector sanitario busca ese cuadro miocárdico concreto en edad pediátrica, en 76 páginas.",
       "evidencias": [
-        "categorias",
+        "autores",
         "titulo",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 76 páginas se llevan y consultan con facilidad entre clases y guardias. Es el único formato listado y concentra la edición en castellano de Editorial Académica Española",
+      "texto": "76 páginas en tapa blanda edita Editorial Académica Española para esta revisión en Pediatría. Es el único formato de Aturdimiento miocárdico neurogénico: Revisión de la evidencia actual en Pediatría.",
       "evidencias": [
-        "formato_edicion",
         "numero_paginas",
         "editorial",
-        "idioma"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fluidoterapia y alteraciones hidroelectrolíticas en pediatría: Guía práctica clínica comparte Pediatría, pero se anuncia como guía práctica clínica sobre fluidoterapia. Saura Pérez y sus coautoras se centran en aturdimiento miocárdico neurogénico, un problema cardíaco y neurológico concreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786630452365"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4c19caac83ff0e3f",
+  "fuente_hash": "5242d669aa75a312",
   "origen": "meta-web"
 }

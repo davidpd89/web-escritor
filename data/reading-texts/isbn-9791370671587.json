@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro de desarrollo personal en castellano para leer con calma. No encaja con quien busca novela o un libro breve para niños, porque Cuando el alma guía el corazón camina, de Amparo Blanco, es desarrollo personal.",
+      "texto": "La relación entre el alma y el corazón es el eje de Cuando el alma guía el corazón camina, de Amparo Blanco. Su enfoque de desarrollo personal se vincula con la dimensión emocional y espiritual que anuncia el título, dentro del ámbito de la autoayuda.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato manejable para un libro de 434 páginas. Esa extensión invita a leerlo por capítulos, en casa o fuera, sin que resulte un volumen de consulta.",
+      "texto": "Las 434 páginas de Cuando el alma guía el corazón camina se presentan en tapa blanda. Grupo Editorial Círculo Rojo publica esta edición en castellano, fechada el 26 de octubre de 2026, con una extensión superior a la habitual en libros breves de autoayuda.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatomía del corazón: Compasión budista para transformar tu vida / A Fearless Heart: How the Courage to Be Compassionate Can Transform Our Lives, de Thupten Jinpa, comparte con Cuando el alma guía el corazón camina el interés por la dimensión interior de la persona. Thupten Jinpa concreta su propuesta en la compasión budista, mientras que Amparo Blanco sitúa el alma y el corazón como conceptos centrales de su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786073864572"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "066e02834c7c85c5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

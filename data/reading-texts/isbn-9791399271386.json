@@ -4,32 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Nuevo Ficcionario, de Jose María Arenzana Seisdedos, dentro de ensayo. La editorial Última Línea lo incluye en ensayo y consta de 277 páginas, por lo que no encaja con quien busca ficción narrativa.",
+      "texto": "Nuevo Ficcionario, de Jose María Arenzana Seisdedos, se presenta como una lectura ensayística para adultos. Su clasificación dentro del ensayo y su extensión de 277 páginas lo sitúan entre las obras de reflexión en prosa, con un título que incorpora expresamente el concepto de ficcionario.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nuevo Ficcionario, de Jose María Arenzana Seisdedos, está en Tapa blanda en la edición de Última Línea, con 277 páginas en castellano. Ese tamaño permite llevarlo en bolsa y subrayar definiciones, con una encuadernación que ocupa poco y se abre con facilidad para consulta.",
+      "texto": "Nuevo Ficcionario, de Jose María Arenzana Seisdedos, cuenta con 277 páginas encuadernadas en tapa blanda. Última Línea publica esta obra de ensayo en castellano, con el ISBN 9791399271386. La presentación corresponde a la edición identificada como Tapa blanda · Última Línea.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "categorias",
+        "idioma",
+        "isbn13",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antropología del bar (2ª Edición): La última constante en tiempos cambiantes (La Comida de la Vida), de Sergio Gil, permite comparar dos publicaciones de carácter ensayístico. Sergio Gil delimita su asunto al bar y su permanencia en una sociedad cambiante, mientras Nuevo Ficcionario, de Jose María Arenzana Seisdedos, se identifica mediante un título que combina la idea de ficción con la de repertorio, dentro del ensayo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388179860"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e18a5c8eac74db82",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

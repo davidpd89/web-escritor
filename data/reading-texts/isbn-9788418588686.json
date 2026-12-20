@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una biografía vinculada al arte y al surrealismo, según el título Maud Bonneaud-Westerdahl. La Creadora Surrealista. No encaja con quien busca ficción o una lectura infantil.",
+      "texto": "Angeles Aleman Gomez estudia a Maud Bonneaud-Westerdahl como La Creadora Surrealista. Mercurio Editorial lo clasifica en biografías y memorias y en arte y diseño. Sus 199 páginas combinan vida y creación surrealista.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en edición de Mercurio Editorial de 199 páginas en castellano. Es formato para leer en papel, marcar pasajes sobre Maud Bonneaud-Westerdahl y volver a ellos sin depender de batería. No hay opción digital entre los formatos disponibles para llevarlo en el móvil.",
+      "texto": "Mercurio Editorial edita Maud Bonneaud-Westerdahl. La Creadora Surrealista en tapa blanda. Son 199 páginas en castellano de Angeles Aleman Gomez, publicadas el 2021-07-08. Es el tomo impreso de biografía y arte.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial",
+        "idioma",
+        "autores",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antoni Gaudí, vida y obra (Biografía), de Armand Puig, también une vida y obra de una figura creadora. Vida y mundos creativos. Mariano Fortuny y Madrazo: 3 (Papeles para la historia) desplaza el foco a Mariano Fortuny y Madrazo.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387753849",
+        "isbn-9791387833732"
       ]
     }
   ],

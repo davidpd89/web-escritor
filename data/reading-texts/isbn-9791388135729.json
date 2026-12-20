@@ -4,40 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la obra de Sigmund Freud y en el cruce entre ensayo y psicología a lo largo de 228 páginas. Resulta poco indicada para quienes buscan entretenimiento ligero o una introducción divulgativa sin base teórica.",
+      "texto": "Sigmund Freud examina cómo la infancia deja huellas en la forma de desear. Tres ensayos sobre teoría sexual: 1 (Tabla Esmeralda) interesa a quien estudia libido, represión y síntomas neuróticos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La vida sexual empieza antes de la pubertad, sostiene Sigmund Freud en estos tres ensayos. Diversidad del deseo, primeras experiencias de placer y paso a la vida adulta ordenan el recorrido.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tres ensayos sobre teoría sexual: 1 (Tabla Esmeralda) se edita en tapa blanda por Alcaraz Ediciones. Sus 228 páginas resultan cómodas para subrayar, anotar y transportar en mochila.",
+      "texto": "228 páginas en tapa blanda tiene el volumen 1 de Tabla Esmeralda con los tres ensayos de Sigmund Freud. Alcaraz Ediciones lo publica en castellano el 2026-12-10, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a Tres ensayos sobre la teoría sexual, de Sigmund Freud: ¿Cuándo comienza realmente la sexualidad humana?Lejos de las creencias de su tiempo, Freud explora el deseo, la infancia, la pubertad y las llamadas «perversiones» para construir una nueva…, comparte autoría y base temática, aunque esta edición corresponde a 1 (Tabla Esmeralda). Frente a Tótem y tabú: 21 (Clásicos), de Sigmund Freud: Una exploración de los orígenes de la religión, la moral y la civilización desde las profundidades del inconsciente humano., mantiene la firma de Freud pero desplaza el foco hacia el origen de la cultura.",
+      "texto": "Tótem y tabú: 21 (Clásicos), también de Sigmund Freud, explora religión, moral y civilización desde el inconsciente. Tres ensayos sobre teoría sexual: 1 (Tabla Esmeralda) se concentra en deseo, infancia y pubertad.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399280098",
         "isbn-9788483596197"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9102ddd613e8b38b",
-  "origen": "gemini-web"
+  "fuente_hash": "155ef4e7958da17c",
+  "origen": "meta-web"
 }

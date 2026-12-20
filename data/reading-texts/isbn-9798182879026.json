@@ -1,29 +1,42 @@
 {
   "id": "isbn-9798182879026",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que ejercen o se preparan como diáconos y ujieres y necesitan pautas de servicio en el ámbito de Religión y espiritualidad. No encaja con quien busca teología general o historia del siglo I sin vinculación a funciones concretas.",
+      "texto": "Las funciones de diáconos y ujieres constituyen la materia de Manual Para Diáconos Y Ujieres. Mauro Quintanilla firma este manual destinado a quienes estudian o desempeñan esos servicios religiosos. Su clasificación combina formación práctica y religión, con un ámbito delimitado por los dos cargos mencionados en el título.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 220 páginas de Manual Para Diáconos Y Ujieres de Mauro Quintanilla se dejan anotar y llevar a la reunión del equipo. En Kindle ocupa poco en el móvil y permite consultar rápido durante el servicio.",
+      "texto": "Manual Para Diáconos Y Ujieres puede elegirse en tapa blanda o Kindle. La edición impresa de Mauro Quintanilla tiene 220 páginas y está identificada mediante el ISBN 9798182879026. Ambos formatos corresponden al manual dedicado a las funciones de diáconos y ujieres.",
       "evidencias": [
         "titulo",
         "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ceremonial Manual De Todo Lo Perteneciente Al Santo Sacrificio De La Misa Rezada Y Cantada...... comparte con Manual Para Diáconos Y Ujieres su orientación hacia funciones y prácticas religiosas. La obra de Joaquin Martinez delimita su asunto al ceremonial de la misa rezada y cantada; Mauro Quintanilla centra su manual en los diáconos y ujieres. La diferencia está entre una celebración concreta y las funciones de esos servidores religiosos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021255303"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd0b4aeeb3e7128d",
-  "origen": "meta-web"
+  "fuente_hash": "e27c1c5a71cf4684",
+  "origen": "copilot-web"
 }

@@ -1,41 +1,54 @@
 {
   "id": "isbn-9791388364266",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crash (Literaturas) se dirige a lectores habituales de novelas de misterio que disfrutan de lecturas extensas. Sus 600 páginas requieren mayor dedicación que una novela breve, por lo que encaja menos con quienes buscan resolver una intriga en pocas sesiones.",
+      "texto": "Lectores habituales de Joël Dicker y de novelas policíacas corales encuentran en Crash (Literaturas) una trama de 600 páginas que arranca el 6 de julio de 2024 entre Nueva York, Bangor y Maine. Reúne a personajes como la guionista Yael Spiegel, la capitana de policía Juliet Swimmbird y las dos parejas que viajan en la avioneta siniestrada.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Alfaguara articula esta novela como un cruce entre investigación criminal, intriga de suspense, voces múltiples y supervivencia bajo presión en un paraje aislado. La trama enlaza un siniestro aéreo en bosques remotos, un hallazgo delictivo entre los restos y el enigma del seudónimo Lorenzo Malviero.",
+      "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite incorporar a la biblioteca personal una novela de 600 páginas sin recurrir a una encuadernación rígida. Kindle facilita su lectura durante los desplazamientos, reduce el peso que debe transportar el lector y permite ajustar el tamaño de letra.",
+      "texto": "Tapa blanda de Alfaguara y Kindle son las dos opciones para leer las 600 páginas de Crash (Literaturas). El ejemplar impreso corresponde a la edición en castellano de tapa blanda con fecha editorial del 15 de abril de 2027, mientras que Kindle ofrece la lectura digital de esta misma novela.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La verdad sobre el caso Harry Quebert (edición limitada cantos tintados) (Campaña | Edición con cantos tintados) comparte con Crash (Literaturas) la autoría de Joël Dicker y su orientación hacia el misterio. La diferencia editorial está en los cantos tintados de aquella edición frente a la presentación en tapa blanda y la alternativa digital de Crash (Literaturas).",
+      "texto": "La verdad sobre el caso Harry Quebert (edición limitada cantos tintados) (Campaña | Edición con cantos tintados), de Joël Dicker, comparte el enfoque de thriller criminal de gran extensión ambientado en Estados Unidos, aunque se articula sobre un caso clásico de investigación en lugar del relato coral de supervivencia de Crash (Literaturas). Frente a ambos, La muy catastrófica visita al zoo (Best Seller | Ficción), de Joël Dicker, rebaja la extensión y gira hacia el humor y la sátira social.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788466391399",
         "isbn-9788466353991"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "468e0082c059c777",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3226a34f2f1c9173",
+  "origen": "gemini-web"
 }

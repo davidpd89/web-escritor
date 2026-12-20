@@ -1,31 +1,50 @@
 {
   "id": "isbn-9788408193678",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con viajeros que preparan ruta por Argentina y Uruguay y quieren una guía extensa en castellano. Son 648 páginas firmadas por nueve autores y editadas por Editorial Planeta dentro de Guías de País Lonely Planet. No encaja con quien busque novela o lectura breve.",
+      "texto": "Isabel Albiston, Cathy Brown y Gregor Clark encabezan la guía conjunta de Argentina y Uruguay. El título lo identifica como el n.º 7 de Guías de País Lonely Planet.",
+      "evidencias": [
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Argentina y Uruguay son los dos territorios que reparte Argentina y Uruguay 7 (Guías de País Lonely Planet). Anna Kaminski, Carolyn McCarthy, Anja Mutic y Adam Skolnick completan la autoría de esa cobertura conjunta.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 648 páginas en castellano. Al ser extenso, funciona bien como volumen de consulta en casa para preparar rutas. Es el formato que indica la ficha.",
+      "texto": "648 páginas en tapa blanda componen Argentina y Uruguay 7 de Editorial Planeta. La fecha 2019-02-05 lo distingue de entregas posteriores de Guías de País Lonely Planet firmadas por Isabel Albiston y su equipo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Argentina y Uruguay 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) retoma los mismos países y autores. Esta entrega 7 es anterior, de 2019-02-05, y suma 648 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "fecha_publicacion",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788408266532"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b150fce973c4b85",
+  "fuente_hash": "043bebf4194220bf",
   "origen": "meta-web"
 }

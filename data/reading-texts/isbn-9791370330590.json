@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que quieren leer a Federico García Lorca en un volumen corto. No encaja con quien busque una novela, una antología amplia o una lectura narrativa seguida.",
+      "texto": "Llanto por Ignacio Sanchez Mejias presenta una obra poética concreta de Federico García Lorca para lectores adultos. La edición de Editorial Comares tiene 64 páginas, por lo que permite abordar este título de forma independiente dentro de la producción del autor.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Editorial Comares en castellano resulta un volumen ligero de 64 páginas, fácil de llevar y de releer. En Kindle se lleva entero en el móvil y permite retomar el poema en cualquier momento. La elección depende de si se prefiere el papel para un solo poema de Federico García Lorca o la lectura digital para llevarlo siempre encima.",
+      "texto": "Llanto por Ignacio Sanchez Mejias figura en tapa blanda y Kindle. La edición impresa de Comares contiene 64 páginas en castellano, mientras que Kindle ofrece la alternativa electrónica para leer esta obra de Federico García Lorca.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
         "titulo",
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas",
+        "idioma",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poesía completa (Obras Completas), de Federico García Lorca, reúne la obra poética del mismo autor en un volumen amplio. Llanto por Ignacio Sanchez Mejias, de Federico García Lorca, se diferencia por concentrarse en un solo título de 64 páginas.",
+      "texto": "Llanto por Ignacio Sánchez Mejías (edición glosada): 47 comparte con Llanto por Ignacio Sanchez Mejias la obra poética de Federico García Lorca. La diferencia editorial es el tratamiento del texto: la primera publicación se identifica como edición glosada, mientras que Editorial Comares ofrece una presentación de 64 páginas con opciones de tapa blanda y Kindle.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "afines_catalogo"
+        "formatos_disponibles"
       ],
       "enlaces": [
-        "isbn-9791388236099"
+        "isbn-9788419188632"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "52da1c624526d801",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

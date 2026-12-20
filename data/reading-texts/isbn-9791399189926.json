@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de memorias y de fotografía, porque el título lo presenta como diario de un fotógrafo. Sus 216 páginas no encajan con quien busca un manual técnico de fotografía.",
+      "texto": "Isaac Flores titula su diario Entre la sombra y el fuego y lo vincula a su oficio de fotógrafo. Quien busque memorias ligadas al arte y al diseño, en castellano y con la etiqueta NARRATIVA, encuentra aquí esa combinación concreta.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entre la sombra y el fuego: Diario de un fotógrafo (NARRATIVA), de Isaac Flores, consta solo en tapa blanda, sin alternativa digital registrada. Sus 216 páginas forman un diario manejable para leer por entradas, detenerse y retomarlo, o para leerlo de seguido en casa. Quien prefiera llevar memorias en el móvil tendrá que contar con el ejemplar en papel.",
+      "texto": "9791399189926 identifica la edición del 2026-10-26 publicada por Egales S.l. Reúne 216 páginas en castellano y tapa blanda, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "isbn13",
+        "fecha_publicacion",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo cambiar tu vida con Sorolla (Ensayo), de César Suárez, se acerca al arte desde Sorolla según su título. Entre la sombra y el fuego: Diario de un fotógrafo (NARRATIVA) parte en cambio del diario de Isaac Flores como fotógrafo.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788426418005"
       ]
     }
   ],

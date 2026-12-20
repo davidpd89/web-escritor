@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crear un ecosistema oceánico (Smithsonian®: Informational Text), de Lisa Holewa, es un libro infantil de ciencia en castellano, con 34 páginas. Encaja con niños que quieren un texto informativo corto. Quien busque ficción o una lectura extensa no lo encontrará aquí.",
+      "texto": "Crear un ecosistema oceánico (Smithsonian®: Informational Text) habla a lectores infantiles desde un verbo de acción, crear, y un destino claro, el océano. Lisa Holewa lo desarrolla en 34 páginas en castellano, publicadas por Teacher Created Materials, Inc el 31 de mayo de 2022. Quien compare títulos de la misma colección debe fijarse en ese ecosistema oceánico frente a otros temas de Smithsonian®: Informational Text.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Crear un ecosistema oceánico (Smithsonian®: Informational Text) está en tapa blanda y en Kindle. La tapa blanda, de 34 páginas, se hojea con facilidad. El Kindle permite leerlo en el móvil.",
+      "texto": "Hay tapa blanda y Kindle para este título de Teacher Created Materials, Inc. La versión impresa suma 34 páginas en castellano.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hacer películas en tecnicolor (Smithsonian®: Informational Text), también de Lisa Holewa, cambia el ecosistema oceánico por el cine en tecnicolor. Excavación de dinosaurios (Smithsonian®: Informational Text) traslada la actividad práctica a una excavación.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781087643717",
+        "isbn-9781087644462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "adf42de5b4b3b3a3",
-  "origen": "perplexity-web"
+  "origen": "meta-web"
 }

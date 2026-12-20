@@ -4,35 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados a la cocina que también tienen interés por Stardew Valley y los recetarios temáticos. Su propuesta vincula la preparación de platos con una afición concreta, frente a los libros centrados exclusivamente en técnicas culinarias o alimentación.",
+      "texto": "Recetas inspiradas en el universo de Stardew Valley definen Las recetas de Stardew Valley (Cook&Play) para aficionados a la cocina temática. ConcernedApe y Ryan Novak firman este volumen de 192 páginas editado por Col&col Ediciones.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "ConcernedApe y Ryan Novak presentan un recetario vinculado al universo de Stardew Valley. Sus 192 páginas combinan el interés culinario con el ocio temático, mediante una propuesta destinada a trasladar esa afición a la cocina.",
+      "texto": "Col&col Ediciones reúne preparaciones culinarias vinculadas al ocio y al tiempo libre en 192 páginas. El catálogo asocia la obra a cocina, tiempo libre y cómic y novela gráfica en castellano.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 192 páginas en castellano. Su encuadernación rígida resulta práctica para las consultas repetidas durante la preparación de platos y para conservar el volumen como objeto de colección.",
+      "texto": "Col&col Ediciones publica este recetario en tapa dura con 192 páginas en castellano. El catálogo no recoge edición en tapa blanda, Kindle ni audiolibro para ConcernedApe y Ryan Novak.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "titulo"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro oficial de cocina de final Fantasy XIV online comparte el cruce entre videojuegos y recetario, aunque se ciñe al universo de Final Fantasy XIV frente al planteamiento de ConcernedApe y Ryan Novak. Con Brownies, galletas y otras delicias: Recetas sencillas para disfrutar en compañía: 20 (Sensaciones) coincide en el formato de cocina doméstica, pero limita su repertorio a la repostería.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410031012",
+        "isbn-9788418735868"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "441b7dd039d9452d",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

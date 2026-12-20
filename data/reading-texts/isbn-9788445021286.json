@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción que quieren empezar una trilogía, pues el título lo identifica como la primera entrega. Son 560 páginas de Hugh Howey, así que no encaja con quien busque una novela corta y cerrada.",
+      "texto": "Hugh Howey abre trilogía con Silo nº 01/03: Wool: La primera entrega de la trilogía que ha inspirado la serie de TV.: 1 (Ciencia Ficción). Quien empieza Silo debe comenzar por esta primera entrega.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Silo nº 01/03: Wool: La primera entrega de la trilogía que ha inspirado la serie de TV.: 1 (Ciencia Ficción) viene en tapa blanda como libro de bolsillo de Booket. Aun así, sus 560 páginas forman un tomo grueso para leer en casa o llevar con espacio reservado. Los formatos disponibles recogen solo ese papel, pensado para empezar la trilogía en físico.",
+      "texto": "Booket reúne 560 páginas en libro de bolsillo en tapa blanda. No consta Kindle ni audiolibro en esta edición de Wool.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Silo nº 02/03: Shift (Ed. Tie-in): 2 (Ciencia Ficción), de Hugh Howey, continúa directamente esta trilogía y conviene reservarlo para después. Wool es la primera entrega y además anuncia que ha inspirado la serie de TV. Shift, en cambio, se presenta como Ed. Tie-in y ocupa el segundo lugar numerado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788445021583"
       ]
     }
   ],

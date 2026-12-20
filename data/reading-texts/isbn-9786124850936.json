@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía y narrativa juvenil de Belfort Pinto Herrera que aceptan también la marca de cómic y novela gráfica de la clasificación. Desde las estrellas alcanza 494 páginas en tapa blanda de Ediquid, así que exige constancia durante varios días. No encaja con quien busque una aventura breve o lectura para adultos sin componente juvenil.",
+      "texto": "Belfort Pinto Herrera firma Desde las estrellas, clasificado como fantasía, juvenil y narrativa juvenil. Sus 494 páginas piden un lector juvenil dispuesto a una historia larga de Ediquid. La edición en castellano data del 2021-04-19.",
       "evidencias": [
-        "categorias",
         "autores",
         "titulo",
+        "categorias",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 494 páginas forman un volumen físico extenso para leer en casa. Quien lo transporte a diario cargará un tomo grueso en papel, sin alternativa digital en esta ficha.",
+      "texto": "494 páginas en tapa blanda forman la edición de Ediquid en castellano. Desde las estrellas lleva el ISBN 9786124850936, publicado el 2021-04-19. No figuran tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "titulo",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adria y la esfera en el espejo (La trilogía de las esferas), de Mar M. G., se anuncia como parte de una trilogía. Desde las estrellas no lleva en el título indicación de serie y suma 494 páginas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781953540522"
       ]
     }
   ],

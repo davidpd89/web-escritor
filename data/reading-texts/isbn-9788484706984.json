@@ -4,19 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para público infantil que lee álbumes ilustrados y cuentos de ambiente navideño. Sus 42 páginas lo dejan fuera de quien busca una novela infantil larga o una lectura por capítulos.",
+      "texto": "Robert Barry presenta La loca navidad del señor viladomat dentro de Álbumes ilustrados, con 42 páginas en Editorial Corimbo. La editorial lo incluye en aventuras, clásicos, relatos e infantil, y el señor viladomat centra la navidad del título.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa dura, formato que protege mejor un álbum de 42 páginas pensado para hojearse muchas veces. Para regalar o para uso en casa, esa cubierta rígida es la única opción registrada.",
+      "texto": "42 páginas en tapa dura forman La loca navidad del señor viladomat (Álbumes ilustrados) en Editorial Corimbo. No constan tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion",
+        "titulo",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pequeño emocionario instantáneo (ALBUMES ILUSTRADOS) comparte la colección de álbumes ilustrados con La loca navidad del señor viladomat (Álbumes ilustrados). Gastón Hauviller se centra en un emocionario y Robert Barry en la navidad del señor viladomat.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412347036"
       ]
     }
   ],

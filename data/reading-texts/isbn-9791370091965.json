@@ -4,19 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de Ken Liu que siguen a Julia Z, ya que el título lo identifica como el n.º 1. No encaja con quien busca una lectura breve o infantil, porque Cuanto vemos o parecemos: Julia Z 1 (Runas) alcanza las 472 páginas.",
+      "texto": "Ken Liu abre Cuanto vemos o parecemos: Julia Z 1 (Runas) en misterio y thriller y ciencia ficción; el título lo identifica como el n.º 1 de Julia Z. Son 472 páginas en la colección Runas.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 472 páginas quedan mejor protegidas para conservar el volumen y releerlo en casa. En Kindle, una novela de esa extensión se transporta en el móvil o en el lector electrónico sin el peso del papel.",
+      "texto": "Alianza Editorial lo lanzó el 12 de marzo de 2026 en castellano: cartoné de 472 páginas o Kindle. Para el primer tomo de Julia Z en Runas, el digital aligera un volumen impreso extenso.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estuche Bruna Husky: Incluye Lágrimas en la lluvia, El peso del corazón, Los tiempos del odio y Animales difíciles (Novela), de Rosa Montero, reúne varias novelas frente al primer tomo de Julia Z. La imitación de éxitos ya conocidos, de Malka Older, es en cambio un título único.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432249730",
+        "isbn-9788412661743"
       ]
     }
   ],

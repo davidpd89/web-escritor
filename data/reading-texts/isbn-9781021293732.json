@@ -1,28 +1,43 @@
 {
   "id": "isbn-9781021293732",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Escuela Música Según La Practica Moderna: Dividida En Primera Y Segunda Parte ..., de Pablo Nasarre, encaja con lectores adultos interesados en la música y en su práctica. No encaja con quien busque una novela o una historia de la música sin instrucción, porque es una escuela dividida en primera y segunda parte.",
+      "texto": "Dividida en primera y segunda parte, la Escuela Música Según La Practica Moderna de Pablo Nasarre anuncia una enseñanza musical ordenada en dos tramos. Interesa a quien estudia la práctica moderna tal como la formula Nasarre en castellano, con 542 páginas de desarrollo. No es un método de un solo instrumento, como sí anuncia un método de guitarra.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato útil para un volumen de 542 páginas que se consulta junto al instrumento. Esa edición de Legare Street Press permite abrirlo sobre el atril y avanzar por las dos partes en orden.",
+      "texto": "Pablo Nasarre ocupa 542 páginas en la edición en tapa blanda de Legare Street Press. Es el único formato disponible para esta versión.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escuela Musica: Segun La Practica Moderna; Volume 2 continúa la misma línea de Pablo Nassarre con otro volumen. Metodo Para La Guitarra... se estrecha a un instrumento, frente a la escuela musical general de Nasarre.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021226938",
+        "isbn-9781021185495"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "070222750ce473c1",
+  "fuente_hash": "e1d6ecb25b59bba9",
   "origen": "meta-web"
 }

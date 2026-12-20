@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Maldito hueco: 135 (Narrativa), de Silvina Frucella, se sitúa entre el humor y la narrativa contemporánea, con una orientación editorial que también incluye la novela juvenil. Sus 232 páginas encajan con quien busca ficción de extensión media vinculada al humor, pero no con quien necesita una obra de carácter técnico o académico.",
+      "texto": "Silvina Frucella firma Maldito hueco: 135 (Narrativa), clasificada como narrativa contemporánea y novela juvenil. Esa doble adscripción marca el tipo de lectura: ficción actual con destinatario juvenil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Maldito hueco: 135 (Narrativa) tiene 232 páginas y se publica en tapa blanda, un formato físico manejable para leer fuera de casa o guardar en una estantería. La edición de Loto Azul está en castellano y permite regalar el ejemplar impreso a quien busque narrativa relacionada con el humor.",
+      "texto": "232 páginas tiene Maldito hueco: 135 (Narrativa), de Silvina Frucella, en la edición en tapa blanda de Editorial Loto Azul fechada el 27 de enero de 2026. Es la presentación en castellano de esta novela juvenil, sin alternativa en Kindle o audiolibro entre los formatos registrados.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Limbo (Hispánica), de Agustín Fernández Mallo, ofrece otro punto de comparación dentro de la narrativa en castellano. La diferencia visible está en la colección y en el encuadre: Maldito hueco: 135 (Narrativa) se presenta también como novela juvenil, mientras Limbo (Hispánica) se identifica por Hispánica.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420415918"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b0f8206a8bfc289",
-  "origen": "copilot-web"
+  "fuente_hash": "c11ded5de3f1c44f",
+  "origen": "meta-web"
 }

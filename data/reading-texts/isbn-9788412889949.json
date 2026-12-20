@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica con misterio en una extensión media: Crónica de la luz y de la sombra: 51, de Antón García, tiene 240 páginas. Es una opción para quien quiere intriga y contexto histórico sin comprometerse con una novela muy larga ni con una saga extensa. No encaja con quien prefiera narrativa contemporánea sin pasado histórico, o con quien busque solo misterio actual sin ese componente.",
+      "texto": "Antón García firma Crónica de la luz y de la sombra: 51, incluida por Pez de Plata en narrativa contemporánea. El número 51 forma parte del título tal como consta. Sus 240 páginas y la fecha 2025-02-24 sitúan una novela de extensión media.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Crónica de la luz y de la sombra: 51, de Antón García, está en tapa blanda. Sus 240 páginas se llevan bien para leer en transporte o fuera de casa, y el formato flexible resulta más cómodo que una cubierta rígida para sesiones largas. La contrapartida es la conservación: si se presta o se mete a diario en la mochila, la tapa blanda se resentirá antes, y no hay Kindle entre los formatos disponibles para pasar la lectura al móvil.",
+      "texto": "Pez de Plata lo edita en Tapa blanda con 240 páginas en castellano. Crónica de la luz y de la sombra: 51, de Antón García, salió el 2025-02-24. No consta Kindle ni tapa dura entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A oscuras (Andanzas), de Thomas Pynchon, comparte la referencia a la oscuridad en el título, con otro autor. Conspiración en Londres, de Felipe Pigna, sitúa su asunto en Londres, dato ausente en el título de Antón García.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411077651",
+        "isbn-9788408329688"
       ]
     }
   ],

@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Masía, de Filip Markovi?, es narrativa contemporánea de 372 páginas. Quien busque género cerrado, como thriller o romance, encontrará una novela contemporánea cuyo título remite a una masía.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Masía, de Filip Markovi?, llega a 372 páginas de narrativa contemporánea en tapa blanda de Chiado Editorial. Es la opción en papel para leer seguido y guardar en estantería; no figura Kindle para llevar la novela en el móvil.",
+      "texto": "Masía, de Filip Markovi?, suma 372 páginas dentro de la narrativa contemporánea de Chiado Editorial. Quien busca una novela actual en castellano, publicada el 27 de febrero de 2026, tiene aquí esa extensión y ese marco editorial como referencia.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formatos_disponibles",
+        "categorias",
         "editorial",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Chiado Editorial publica Masía en tapa blanda, con 372 páginas. No hay otro formato entre los disponibles, así que la elección se reduce a esa edición impresa en castellano.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anecdotario de un breaking up, de Ramón Ortega (Tres), comparte catálogo y narrativa contemporánea con Masía. Frente a sus 372 páginas, aquel título se presenta también como obra de Chiado Editorial, mientras que Masía lleva la firma de Filip Markovi?.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789893809747"
       ]
     }
   ],

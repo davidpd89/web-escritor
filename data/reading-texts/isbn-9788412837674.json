@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia filosofía de la época clásica con Alexandre Matheron y asume un volumen de 559 páginas para consultar por partes. La edición de Mármol-izquierdo lo sitúa en filosofía y ensayo. No encaja con quien busque una introducción breve, divulgación ligera o lectura de ficción.",
+      "texto": "Alexandre Matheron estudia a spinoza y a los filósofos de la época clásica en Estudios sobre spinoza y los filósofos de la época clásica. Mármol-izquierdo publica 559 páginas sobre ese periodo.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "titulo",
         "autores",
-        "editorial"
+        "titulo",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en Mármol-izquierdo, con 559 páginas y sin opción para buscar en pantalla. Es un libro grueso de estudio para tener en la mesa, subrayar y volver a un capítulo concreto. Quien necesite consultarlo fuera de casa tendrá que cargar ese volumen.",
+      "texto": "Mármol-izquierdo reúne Estudios sobre spinoza y los filósofos de la época clásica en tapa blanda de 559 páginas. Alexandre Matheron firma un volumen fechado el 2025-06-02, en castellano. No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "autores",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Filosofía y tecnología, de Roberto Finelli, cruza filosofía y tecnología frente a los filósofos de la época clásica. Compasión: Historia de un sentimiento, de Antonio Prete, sigue en cambio la historia de un sentimiento, la compasión.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412837650",
+        "isbn-9791399156638"
       ]
     }
   ],

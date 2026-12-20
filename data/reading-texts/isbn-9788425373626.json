@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El París de los sueños dormidos encaja con lectores de narrativa contemporánea interesados en el misterio y las historias románticas. Su combinación de géneros se ajusta menos a quienes buscan exclusivamente una investigación criminal o una lectura de fantasía.",
+      "texto": "París unido a sueños dormidos da título a la ficción de Noemí Quesada. Misterio, narrativa contemporánea y romance son los tres terrenos en los que se la sitúa. Quien busque una novela de 304 páginas con esa mezcla tiene aquí su referencia concreta.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 304 páginas en un ejemplar físico que puede conservarse o prestarse después de la lectura. Kindle permite leer la obra en el móvil o en un lector electrónico sin cargar con el libro y ajustar el tamaño del texto.",
+      "texto": "Grijalbo suma 304 páginas en tapa blanda para esta novela. Kindle figura como segunda opción registrada.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Si se pone junto a Los bosques de Upsala (Hispánica), de Álvaro Colomer, ambos títulos cargan un lugar propio, París frente a Upsala. El de Quesada añade sueños dormidos; el de Colomer, bosques.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420422817"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "49fb4cba770f5feb",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

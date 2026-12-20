@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en unos diarios dirigidos a Stefan Zweig, como anuncia el título, y en la narrativa contemporánea de José Prats Sariol. Son 392 páginas, una extensión que pide lectura continuada y marcadores para volver a entradas concretas. Quien busque una novela breve o una biografía al uso encontrará otro planteamiento.",
+      "texto": "José Prats Sariol firma Diarios para Stefan Zweig, una narrativa contemporánea de 392 páginas construida alrededor del nombre de Stefan Zweig. Quien siga la figura de Stefan Zweig encontrará aquí un acercamiento en forma de diarios, según anuncia el título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Diarios para Stefan Zweig solo consta en tapa blanda de Blurb, con 392 páginas. El papel facilita marcar entradas, poner pestañas y volver a pasajes concretos sin buscar en una pantalla. El grosor se maneja mejor en casa que como lectura de bolsillo, y no hay Kindle para llevarlo en el móvil.",
+      "texto": "392 páginas y tapa blanda definen el ejemplar de Blurb fechado el 2024-08-23, con ISBN 9798211470088. José Prats Sariol aparece en castellano en ese único formato impreso, sin Kindle ni audiolibro entre las opciones recogidas. Para Diarios para Stefan Zweig, la decisión queda así entre comprarlo en papel o no comprarlo en esta edición.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "autores",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amok, de Stefan Zweig, pone a Stefan Zweig como autor, mientras que Diarios para Stefan Zweig lo convierte en destinatario de los diarios de José Prats Sariol. Novela de ajedrez (Clásicos) también lleva la firma de Stefan Zweig y se presenta como novela, frente al formato diarístico que anuncia el título comparado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021186362",
+        "isbn-9791387833527"
       ]
     }
   ],

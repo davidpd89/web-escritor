@@ -4,19 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en testimonios biográficos y en la actualidad política. No encaja con quien busque ficción ni con lectores infantiles, porque Gaza abrazada en el tiempo: Un tapiz de dos vidas: 3 (Testimonios), de Tareq Al-Sourani y Yara Nasser, se presenta como un libro de biografías y memorias.",
+      "texto": "Tareq Al-Sourani y Yara Nasser firman a dos manos un tapiz de dos vidas situado en Gaza. El título lo identifica como el n.º 3 de Testimonios, dato clave si se sigue esa serie. Nota Al Margen lo publica en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda, manejable para una lectura de 152 páginas. Sirve para leer en casa o fuera sin el peso de un volumen grueso y para conservar el ejemplar sin buscar otra edición.",
+      "texto": "152 páginas en tapa blanda reúnen Gaza abrazada en el tiempo, fechado el 15 de abril de 2026. Nota Al Margen no suma Kindle para este n.º 3 de Testimonios. Tampoco aparece audiolibro.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Si fuese tu hijo: De la realidad de los niños migrantes a una escuela que salva vidas. Una historia real.: 4 (Vivencias narradas) también parte de una historia real, como el tapiz de dos vidas de Gaza. Nicoló Govoni se centra en niños migrantes y una escuela; Tareq Al-Sourani y Yara Nasser sitúan el relato en Gaza.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387848187"
       ]
     }
   ],

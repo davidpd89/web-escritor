@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que disfruten de mundos imaginarios y peripecias, con 408 páginas de Cornelia Funke en castellano y un señor de los ladrones en el título. Pide constancia durante varios días, así que quien busque un cuento breve para una noche puede encontrarlo largo. También puede servir a quien ya leyó a Cornelia Funke y quiere seguir con ella.",
+      "texto": "Cornelia Funke aparece aquí en Clásicos Destino, colección de Destino Infantil & Juvenil, con una novela juvenil de fantasía y aventuras. El señor de los ladrones (Clásicos Destino) alcanza 408 páginas, extensión de novela larga para ese público. La edición en castellano está fechada el 2025-06-04.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "autores",
-        "idioma",
-        "titulo"
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, en la edición de Destino Infantil & Juvenil, las 408 páginas aguantan mejor relecturas, préstamos y el uso como regalo. En Kindle se lleva entero en el lector, pesa menos al viajar y evita que un libro grueso ocupe la mochila. La elección pasa por conservar el ejemplar o priorizar el transporte.",
+      "texto": "Destino Infantil & Juvenil encuaderna en tapa dura las 408 páginas de esta salida del 2025-06-04. Kindle consta como alternativa digital en castellano. No figura tapa blanda entre las presentaciones de El señor de los ladrones (Clásicos Destino).",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corazón de tinta (Mundo de tinta 1) (Best Seller | Ficción) abre una serie numerada de Cornelia Funke. El señor de los ladrones (Clásicos Destino) se presenta en la colección Clásicos Destino, sin número de serie en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466390613"
       ]
     }
   ],

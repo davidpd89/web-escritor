@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La combinación de fantasía y romance define Academia selentia, de Judith Camacho. Sus 436 páginas encajan con lectores que buscan una novela extensa donde ambos géneros tengan presencia. Quien prefiera ficción realista o historias ajenas a las relaciones románticas encontrará una propuesta alejada de esos intereses.",
+      "texto": "Judith Camacho coloca una academia en el centro de Academia selentia, y el nombre selentia distingue ese espacio desde el título. Quien busca una historia ligada a una academia concreta encuentra aquí ese escenario como eje de la lectura.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 436 páginas, Academia selentia ofrece dos opciones de lectura: tapa blanda y Kindle. El papel permite conservar el volumen físico y pasar sus páginas sin pantalla; Kindle reduce el espacio necesario para transportar una novela de esta extensión. La elección depende de si se prefiere manejar un libro impreso o leer en formato digital.",
+      "texto": "Editorial Andrómeda edita en castellano las 436 páginas de Academia selentia, de Judith Camacho. El impreso va en tapa blanda. Kindle figura como segunda vía para esa misma obra de 2026-10-12.",
+      "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corazones en alta mar 2: Espadas y coronas combina corazones, espadas y coronas en alta mar. Academia selentia, de Judith Camacho, traslada ese cruce de fantasía y romance a una academia.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399020168"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "590ebf60064182ab",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

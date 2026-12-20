@@ -4,26 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue Un escribano en la corte: Huellas en tinta de un periodista analógico de Conrado Granado Vecino y busca un relato de 382 páginas sobre oficio periodístico. Quien no busque ensayo ligado a guías y referencia y economía y empresa no encuentra aquí su tema.",
+      "texto": "Conrado Granado Vecino escribe como periodista analógico, según anuncia el subtítulo Huellas en tinta de un periodista analógico. El lector de ensayo sobre oficio periodístico y corte tiene aquí ese punto de vista en primera línea.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un escribano en la corte: Huellas en tinta de un periodista analógico de Conrado Granado Vecino está en Tapa blanda, 382 páginas, edición Tapa blanda · Vision Libros en castellano. El blanda hace cómoda la lectura continuada de 382 páginas y permite anotar al margen. Publicación editorial: 2026-09-21.",
+      "texto": "Vision Libros ofrece Un escribano en la corte: Huellas en tinta de un periodista analógico en tapa blanda, con 382 páginas y en castellano. Su fecha editorial es 2026-09-21. No consta Kindle ni audiolibro entre los formatos, y el ISBN de esta edición es 9791388065385.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
+        "titulo",
         "formatos_disponibles",
-        "fecha_publicacion"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 de 25: Conversaciones sobre el primer cuarto de siglo XXI (Fuera de colección), de Manuel Bellido, también mira la actualidad desde la conversación. Un escribano en la corte parte en cambio de las huellas en tinta de un periodista analógico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419132697"
       ]
     }
   ],

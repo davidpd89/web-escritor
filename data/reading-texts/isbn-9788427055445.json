@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien sigue romance serializado y ya conoce la saga Captive. Captive: Moriría por ti: 3 (Romántica), de Sarah Rivens, es el tercer volumen con 624 páginas; el título lo identifica como el n.º 3, así que no encaja si buscas inicio independiente o lectura corta.",
+      "texto": "Captive: Moriría por ti: 3 (Romántica), de Sarah Rivens, está clasificada como romance juvenil y su título plantea una declaración de sacrificio amoroso. El título lo identifica como el n.º 3 de Captive, por lo que su posición resulta relevante para seguir las entregas de la serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa blanda, en libro de bolsillo de Booket. Con 624 páginas pesa, pero se lleva en mochila y aguanta la relectura mejor que una edición más grande.",
+      "texto": "Booket presenta Captive: Moriría por ti: 3 (Romántica) como libro de bolsillo en tapa blanda, con 624 páginas en castellano. Esta edición de Sarah Rivens lleva el ISBN 9788427055445 y tiene fecha de publicación editorial 2026-07-15.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Captive: Solo queda el rencor: 2 (Romántica), de Sarah Rivens, comparte serie y orientación romántica con Captive: Moriría por ti: 3 (Romántica). Los títulos identifican las entregas como el n.º 2 y el n.º 3, respectivamente; además, el primero destaca el rencor, mientras el segundo sitúa el sacrificio amoroso en su subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427055452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e7577de6296f52c1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

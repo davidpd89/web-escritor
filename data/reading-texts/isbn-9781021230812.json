@@ -1,27 +1,45 @@
 {
   "id": "isbn-9781021230812",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca estudios para propagar entre agricultores conocimientos para el mejor cultivo de las tierras. No encaja con quien necesita recomendaciones agrícolas actuales para una parcela concreta.",
+      "texto": "Agricultores y mejor cultivo de las tierras son los destinatarios nombrados por Luis María Utor en La Agricultura Moderna. Sus estudios se dedican a propagar conocimientos indispensables para ese cultivo, un objetivo práctico declarado en el propio título.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Legare Street Press, con 320 páginas. Sirve para consultar por temas de cultivo de las tierras y dejar marcas en los estudios que interesen a cada agricultor. No consta en Kindle, así que no se puede llevar en el móvil para mirarlo en el campo desde esta edición.",
+      "texto": "320 páginas en tapa blanda reúne La Agricultura Moderna: Estudios Dedicados A Propagar Entre Los Agricultores Los Conocimientos Indispensables Al Mejor Cultivo De Las Tierras... de Luis María Utor. Legare Street Press la edita en castellano con fecha 2023-07-18, clasificada en Manuales y formación y sin alternativa en Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "titulo"
+        "idioma",
+        "fecha_publicacion",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Compendio De Geologia también transmite conocimiento científico en forma de compendio, pero sobre geología y no sobre cultivo de tierras. Arte De Ensayar Oro Y Plata: Bosquejo Ó Descripcion Comparativa De La Copelacion De Las Substancias Metálicas Por Medio Del Plomo Ó Del Bismuto Y ... La Separacion Ó Apartado: Con Las Láminas... se ocupa de metales, frente a la agricultura moderna de Luis María Utor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021289414",
+        "isbn-9781021229861"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7cdbfe43ecd90e46",
+  "fuente_hash": "bf492cf6855e6be2",
   "origen": "meta-web"
 }

@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paloma Bordons firma 252 páginas infantiles con los mares en el título, El Esplendor de los Mares. Quien busque un álbum corto para preescolares o una lectura de adultos encontrará una extensión y un público distintos.",
+      "texto": "El Esplendor de los Mares, de Paloma Bordons, se incluye en infantil con 252 páginas, lejos del cuento breve para primeros lectores. Esa extensión pide ya sostener una historia larga, con los mares como referencia central del título. Edebé lo publica en castellano el 25 de marzo de 2026.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Esplendor de los Mares, de Paloma Bordons, suma 252 páginas infantiles en tapa blanda. Esa extensión pide varias sesiones, y la cubierta flexible facilita que un niño lo abra y lo lleve de una habitación a otra. Si va a viajar en la mochila durante semanas, el lomo y las esquinas serán la parte que antes se resienta.",
+      "texto": "252 páginas en tapa blanda forman El Esplendor de los Mares, de Paloma Bordons, en Edebé. Es el único formato disponible, en castellano, para esta lectura infantil extensa. Su publicación editorial es el 25 de marzo de 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rory y el tesoro bajo el hielo: 3, de Josan Hatero e Isabel Sanjust, comparte el terreno infantil y una imagen de aventura bajo el hielo. El Esplendor de los Mares cambia el tesoro y el hielo por los mares como escenario anunciado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788468377018"
       ]
     }
   ],

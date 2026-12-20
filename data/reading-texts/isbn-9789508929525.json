@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busque un ensayo de psicología en castellano y de lectura muy breve; Ensayo de extimidad, de Alfredo Nemirovsky, consta de 100 páginas. No encaja con quien espere ficción narrativa o un desarrollo clínico extenso.",
+      "texto": "Quienes leen ensayo psicológico breve hallan en Ensayo de extimidad una pieza concisa de Alfredo Nemirovsky. Sus 100 páginas encajan con lectores habituados a reflexiones conceptuales sin extensión enciclopédica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Ensayo de extimidad ocupa 100 páginas, cómodo para llevar y anotar. Solo aparece Tapa blanda, así que no existe para este título versión en tapa dura, Kindle o audiolibro.",
+      "texto": "Cien páginas en rústica definen la edición de Lugar Editorial (argentina) para Ensayo de extimidad, sin variante digital ni audiolibro en el catálogo. El texto se publica en castellano bajo el sello argentino.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ensayos de ecologia lacaniana, de Josep Maria Panes (Compilador) reúne aportaciones de orientación analítica, mientras que Ensayo de extimidad concentra su desarrollo en una única voz autoral. Con El psicoanalisis en tiempos de vertigo, de Julio Moreno comparte el marco clínico, pero mantiene un recorrido más breve de 100 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789508929488",
+        "isbn-9791387970505"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4cbd3b253e34eaea",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

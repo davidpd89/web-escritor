@@ -1,31 +1,38 @@
 {
   "id": "isbn-9788425234996",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el bordado y en Tenango, el lugar que nombra el título de Gimena Romero. Quien no busque labores textiles ni arte aplicado encontrará un tema alejado de su interés.",
+      "texto": "El bordado de Tenango centra el recorrido de Gimena Romero, presentado como descubrimiento de un bordado. Editorial GG lo sitúa entre ensayo, arte y diseño y tiempo libre, para quien sigue esa técnica textil. Son 112 páginas en castellano, con fecha 2025-04-07.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor sus 112 páginas si se consulta con frecuencia o se regala. El Kindle facilita llevarlo encima y abrirlo en el móvil sin cargar el volumen.",
+      "texto": "112 páginas en tapa dura y también Kindle: así sale Camino a Tenango: El descubrimiento de un bordado. Editorial GG firma ambas opciones para Gimena Romero.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es México bordado II: Tradición, historia y legado (GGDIY), también de Gimena Romero. Camino a Tenango: El descubrimiento de un bordado se centra en Tenango, mientras el otro título anuncia tradición e historia en un marco más amplio.",
+      "texto": "México bordado II: Tradición, historia y legado (GGDIY), de Gimena Romero, continúa el bordado de Camino a Tenango. Aquel título anuncia tradición, historia y legado; este se presenta como descubrimiento de un bordado.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788425236693"
@@ -34,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c4626c940fa9a74",
+  "fuente_hash": "725beac2f9763fac",
   "origen": "meta-web"
 }

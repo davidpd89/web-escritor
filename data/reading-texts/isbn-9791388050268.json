@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "M.v Calo firma Te hablaré mañana: 0 (GINKGO), incluido en infantil y fantasía. Quien busque una novela adulta de fantasía extensa encontrará una propuesta de 128 páginas para público infantil.",
+      "texto": "M.v Calo titula Te hablaré mañana: 0 (GINKGO) una historia infantil donde hablar queda aplazado a mañana. El título lo identifica como el n.º 0 de GINKGO.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Te hablaré mañana: 0 (GINKGO), de M.v Calo, reúne 128 páginas en tapa blanda, tamaño para mochila, lectura por ratos y préstamo entre lectores infantiles sin un volumen pesado. Babidi-bú no ofrece otra presentación, así que para regalarlo en papel o leerlo en casa la elección queda en ese formato flexible.",
+      "texto": "128 páginas en tapa blanda forman Te hablaré mañana: 0 (GINKGO). Babidi-bú publica en castellano a M.v Calo solo en esa presentación infantil.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hilo de los sueños: La semana de los hilos dorados, de Álvaro Gallego, también usa una imagen temporal, una semana. M.v Calo concentra la espera en mañana y numera el volumen como 0 en GINKGO.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409946877"
       ]
     }
   ],

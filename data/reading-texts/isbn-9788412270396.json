@@ -1,30 +1,46 @@
 {
   "id": "isbn-9788412270396",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bajo el mismo cielo se dirige a lectores interesados en las publicaciones artísticas y en la obra de Alberto García-Alix. Sus 208 páginas ofrecen una lectura de extensión intermedia dentro del ámbito del arte, frente a quienes buscan una novela o un manual de formación técnica.",
+      "texto": "Alberto García-Alix firma Bajo el mismo cielo dentro del arte y diseño. Interesa a quien busca una obra de autor vinculada a ese ámbito, con el cielo como imagen titular y sin una trama novelesca anunciada.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Cabeza de Chorlito reúne 208 páginas en tapa blanda. Este formato permite incorporar el volumen a una biblioteca personal de arte, transportarlo para su consulta y señalar páginas concretas mediante marcapáginas.",
+      "texto": "208 páginas en tapa blanda forman Bajo el mismo cielo, de Alberto García-Alix, en Cabeza de Chorlito y en castellano, con fecha 2026-11-30. El volumen en papel es la presentación recogida para esta obra de arte y diseño.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abrazar al monstruo. (Blow Up) comparte vecindad artística con Bajo el mismo cielo, aunque su título apunta a una figura monstruosa frente al cielo de Alberto García-Alix. También Agua, de Ana Crespo García, ofrece un título elemental y breve, distinto del enunciado celeste de este volumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387960407",
+        "isbn-9791388385285"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d14c2a9ccf1046f2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9b97d409750cf5d9",
+  "origen": "meta-web"
 }

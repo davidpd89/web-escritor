@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corazón y maestro encaja con quienes buscan lecturas biográficas o memorialísticas de extensión reducida. Sus 128 páginas se ajustan a lectores que prefieren acercarse a experiencias personales sin abordar una biografía extensa, frente a quienes buscan una historia de ficción.",
+      "texto": "José Díaz Fiñana entrega en 128 páginas un texto adscrito a biografías y memorias, adecuado para quienes buscan relatos vitales concisos. Su extensión corta permite recorrerlo en pocas sesiones sin detenerse en cronologías exhaustivas. Quienes esperen un aparato crítico extenso o un manual técnico no lo encontrarán aquí.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 128 páginas en tapa blanda permiten abordar la lectura en pocas sesiones. El formato físico resulta práctico para quienes acostumbran a señalar pasajes o conservar anotaciones junto al texto.",
+      "texto": "Disparate Ediciones publica Corazón y maestro en tapa blanda, con 128 páginas y fecha del 2026-10-30. El catálogo no incluye tapa dura, Kindle ni audiolibro para este ISBN. La elección de formato queda reducida a esa edición impresa en castellano.",
       "evidencias": [
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
+        "formato_edicion",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En la otra orilla: Historia de la Casa de los Ingenieros, de Nino Nizharadze se aproxima por su anclaje en figuras y espacios concretos, pero Corazón y maestro concentra su foco en un único autor y 128 páginas. Respecto a 1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo), de James Shapiro, el volumen de José Díaz Fiñana carece del marco temporal explícito de un año concreto en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399281279",
+        "isbn-9791388032813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b640a739d21d7b7a",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

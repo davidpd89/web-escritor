@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una vida de repuesto encaja con lectores interesados en el ensayo, el arte y la escritura de carácter biográfico. Por su orientación hacia la no ficción, responde a intereses distintos de quienes buscan una novela de aventuras o una historia de suspense.",
+      "texto": "Una vida de repuesto pone una vida sustituta en el centro desde el título de Alejandro Fierro. Sus 111 páginas dan un desarrollo concentrado, alejado de una biografía extensa en extensión. La edición en castellano apareció con fecha 2026-11-02.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 111 páginas en un volumen de extensión reducida. Su encuadernación flexible facilita llevar el libro durante los desplazamientos y permite alternar sesiones breves de lectura con otras más prolongadas.",
+      "texto": "111 páginas en tapa blanda forman Una vida de repuesto, publicado por Alejandro Fierro en castellano. El autor y la editorial coinciden en el nombre Alejandro Fierro. Su fecha editorial es 2026-11-02 y el formato recogido es la tapa blanda.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contar una historia reúne a John Berger y Susan Sontag, dos firmas para pensar el acto de contar. Una vida de repuesto lleva solo la firma de Alejandro Fierro y desplaza el foco hacia una vida concreta nombrada como de repuesto. La diferencia principal está entre una reflexión compartida sobre contar y un título centrado en una vida.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788425236488"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dcbe9c2746a61c89",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

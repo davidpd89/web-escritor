@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere Aventuras y Relatos de camping con bosque encantado, de Sr Beto Martinez. No encaja con quien busca ensayo o manual, porque Aventuras en el camping: El bosque encantado se incluye en aventuras, relatos y tiene 226 páginas narrativas.",
+      "texto": "El bosque encantado es el escenario que anuncia Aventuras en el camping, de Sr Beto Martinez. Aventuras y relatos son las etiquetas de una historia de camping con ese bosque como reclamo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 226 páginas. Esa edición en tapa blanda de Beto Martinez es la que consta para este título y permite llevarlo de acampada sin funda adicional.",
+      "texto": "226 páginas en tapa blanda recogen Aventuras en el camping: El bosque encantado. Beto Martinez lo publica solo en ese formato impreso en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El árbol de los cuervos: Los cuentos del fénix II.: 2 comparte el bosque y los cuentos como territorio con Aventuras en el camping: El bosque encantado. Andrea Manfredini Font nombra cuervos y fénix; Sr Beto Martinez sitúa la aventura en un camping.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399315707"
       ]
     }
   ],

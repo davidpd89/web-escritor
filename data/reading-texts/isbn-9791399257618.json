@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta afín a lectores de aventuras y ciencia ficción dispuestos a sostener 418 páginas de Carlos Luria Oller. Quien busque un texto breve o no le atraigan esos géneros pasará de largo.",
+      "texto": "Epopeya: 5, de Carlos Luria Oller, combina en su clasificación las aventuras, la ciencia ficción y el humor. La editorial también la vincula a los relatos y la narrativa contemporánea, de modo que su identificación reúne varias orientaciones narrativas dentro de un volumen de 418 páginas.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Epopeya: 5 se edita solo en tapa blanda, con 418 páginas bajo el sello Narrativas. Funciona bien para lecturas prolongadas en casa, aunque no ofrece edición Kindle ni versión en audio.",
+      "texto": "Las 418 páginas de Epopeya: 5 están encuadernadas en tapa blanda. Narrativas publica esta obra de Carlos Luria Oller en castellano, con el ISBN 9791399257618 como identificador de la edición impresa.",
       "evidencias": [
         "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Villano en prácticas (Biblioteca John Scalzi) comparte con Epopeya: 5 su vinculación a la ficción de planteamiento imaginativo, aunque los títulos orientan la lectura hacia asuntos diferentes. John Scalzi presenta una obra identificada con la figura de un villano en formación, mientras que Carlos Luria Oller utiliza la noción de epopeya y combina aventuras, ciencia ficción y humor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788445021866"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "008af45e79de6d87",
-  "origen": "gemini-web"
+  "fuente_hash": "5f56876429f91220",
+  "origen": "copilot-web"
 }

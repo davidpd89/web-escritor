@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Poesía de Jorge Enrique Gaviria Ochoa en formato breve y concentrado; Lo Bonito de Pensar tiene 116 páginas y pertenece a Poesía. No encaja si necesita novela con trama seguida o desarrollo de personajes.",
+      "texto": "Lo Bonito de Pensar pertenece al ámbito de la poesía en castellano y está firmado por Jorge Enrique Gaviria Ochoa. Su título sitúa el pensamiento como referencia temática, mientras que su clasificación editorial lo presenta como una obra poética, con una extensión de 116 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 116 páginas de Poemia Editorial que aguantan bien el subrayado y la relectura. Lo Bonito de Pensar en tapa dura queda firme en estantería y sirve para regalo.",
+      "texto": "Las 116 páginas de Lo Bonito de Pensar están encuadernadas en tapa dura. Poemia Editorial publica esta edición en castellano, identificada con el ISBN 9786280264639, como presentación física de la obra poética de Jorge Enrique Gaviria Ochoa.",
       "evidencias": [
         "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inventario del tránsito comparte con Lo Bonito de Pensar una orientación poética sugerida por sus respectivos títulos, aunque cada uno señala un núcleo temático diferente. Jorge Enrique González Pacheco utiliza la idea de inventario y tránsito, mientras que Jorge Enrique Gaviria Ochoa presenta el pensamiento como referencia central de Lo Bonito de Pensar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399297522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4a8945ce6c7f7b74",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

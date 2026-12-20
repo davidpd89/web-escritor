@@ -4,24 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público infantil y a familias que buscan libros para compartir momentos de lectura. Sus 36 páginas permiten plantear sesiones breves, frente a las lecturas infantiles de mayor extensión.",
+      "texto": "Patricia Astorga Morcillo publica en Editorial Rimpompante una obra breve de 36 páginas; el título lo identifica como el n.º 0 (El gato leon). Llega a la ficha en castellano con fecha del 2026-10-29.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 36 páginas en un volumen físico de poca extensión. La cubierta rígida aporta protección durante la manipulación frecuente y la lectura compartida en familia.",
+      "texto": "Con 36 páginas en castellano y encuadernación en tapa dura (ISBN 9791388150333), A quien buscas pequeña ula: 0 (El gato leon) se edita bajo el sello Editorial Rimpompante. No cuenta con edición digital ni alternativa en tapa blanda en el catálogo, y su fecha de publicación figura como 2026-10-29. Quien busque un volumen de lectura breve y cerrado en formato físico encuentra aquí la única presentación registrada.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Candy: 0 (El gato León), de Ana Lojo Chan: Candy: 0 (El gato León), de Ana Lojo Chan., comparte la numeración inicial 0 (El gato León) en el catálogo. Respecto a Buenas noches pequeña Oveja (Libro dudú), de YOYO: Buenas noches pequeña Oveja (Libro dudú), de YOYO., se diferencia por llevar la firma de Patricia Astorga Morcillo y el sello Editorial Rimpompante.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408280286",
+        "isbn-9791388150227"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4e699af487165f07",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

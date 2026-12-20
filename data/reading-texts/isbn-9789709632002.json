@@ -1,30 +1,44 @@
 {
   "id": "isbn-9789709632002",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja el Derecho laboral de América del Norte y el Mecanismo Laboral de Respuesta Rápida. No encaja con quien busca una novela o una guía general, porque es un texto jurídico de 166 páginas centrado en supervisión laboral.",
+      "texto": "La supervisión laboral de América del Norte mediante el Mecanismo Laboral de Respuesta Rápida es el tema específico que desarrolla Andrea Medrisself Mendoza Pérez. La obra se centra en un instrumento jurídico laboral concreto y en su relación con los mecanismos de control del cumplimiento de las normas de trabajo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle. La edición en tapa blanda de Anaya Ojeda Federico Jorge tiene 166 páginas en castellano, útil para subrayar y llevar a clase. En Kindle permite búsqueda de texto y lectura en móvil de El Mecanismo Laboral de Respuesta Rápida.",
+      "texto": "El Mecanismo Laboral de Respuesta Rápida: La nueva supervisión laboral de América del Norte se publica en tapa blanda y Kindle. La edición impresa de Anaya Ojeda Federico Jorge tiene 166 páginas en castellano. El volumen de Andrea Medrisself Mendoza Pérez cuenta así con una opción encuadernada y otra electrónica.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "titulo"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ley Federal del Trabajo Comentada 2026 y El Mecanismo Laboral de Respuesta Rápida: La nueva supervisión laboral de América del Norte comparten el estudio de las normas laborales. Federico Jorge Anaya Ojeda presenta una obra centrada en el comentario de la legislación laboral, mientras que Andrea Medrisself Mendoza Pérez examina un mecanismo específico de supervisión laboral de América del Norte.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789709659795"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1509b2b43cab1cde",
-  "origen": "meta-web"
+  "fuente_hash": "8fc5b3b31a951aa6",
+  "origen": "copilot-web"
 }

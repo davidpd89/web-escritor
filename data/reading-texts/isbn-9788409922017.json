@@ -1,41 +1,45 @@
 {
   "id": "isbn-9788409922017",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a aficionados al entretenimiento basado en la lógica y el razonamiento. Su planteamiento como colección de expedientes de lógica encaja menos con quienes buscan una novela convencional para leer de principio a fin.",
+      "texto": "Expedientes de lógica es el marco que anuncia ROBARTE: Volumen 1 (ROBARTE - Expedientes de lógica.). Patricia Mestres López firma 280 páginas de ocio y tiempo libre para quien busca retos de lógica en formato libro.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 280 páginas dedicadas al entretenimiento relacionado con la lógica. El soporte físico permite realizar anotaciones y trabajar con lápiz y papel durante las sesiones de ocio.",
+      "texto": "280 páginas en tapa blanda componen ROBARTE: Volumen 1 (ROBARTE - Expedientes de lógica.), de Patricia Mestres López, publicado por Rodríguez Pallás, Oscar en castellano. Al tratarse de expedientes de lógica, la decisión se reduce a ese impreso, porque no consta Kindle ni audiolibro entre los formatos disponibles. Su publicación editorial es del 27 de octubre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y orientación hacia el entretenimiento con RobArte Junior. Sopas de letras.: Volumen 1, de Patricia Mestres López. Ambos títulos se diferencian por la actividad propuesta: el primero aborda el razonamiento lógico y el segundo se centra en la búsqueda de palabras.",
+      "texto": "RobArte. Sopas de letras.: Volumen 1. se centra en sopas de letras, a juzgar por su título. ROBARTE: Volumen 1 (ROBARTE - Expedientes de lógica.) desplaza el reto hacia expedientes de lógica, aunque ambos comparten autora.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788409964154"
+        "isbn-9788409964680"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d58d0e7b76d171b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5b4d43ca8a44ac9f",
+  "origen": "meta-web"
 }

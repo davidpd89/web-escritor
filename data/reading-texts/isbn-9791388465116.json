@@ -1,31 +1,43 @@
 {
   "id": "isbn-9791388465116",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La esgrima de florete, espada y sable: 12 (Minor), de Román de Lorca Díez, encaja con quien practica o enseña esgrima y busca una guía breve. Con 80 páginas en tapa blanda de Agea Editora, no es para quien espera narrativa contemporánea o ensayo filosófico.",
+      "texto": "Florete, espada y sable son las tres armas que Román de Lorca Díez reúne en este título de esgrima. Quien practica o sigue la esgrima tiene aquí las tres modalidades nombradas juntas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La esgrima de florete, espada y sable: 12 (Minor) está solo en Tapa blanda. Sus 80 páginas lo hacen de bolsillo para llevar a la sala y consultar entre asaltos, sin necesidad de Kindle ni audiolibro.",
+      "texto": "La esgrima de florete, espada y sable: 12 (Minor), de Román de Lorca Díez, suma 80 páginas en tapa blanda de Agea Editora. El título lo identifica como el n.º 12 de Minor y se ofrece en ese impreso breve en castellano, fechado el 2026-10-31, sin otro formato.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual del Sport: (Esgrima): 10 (Minor), de Antonio Viada Viladesau, comparte colección Minor y asunto esgrimístico. La esgrima de florete, espada y sable: 12 (Minor) especifica además las tres armas en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388465062",
+        "isbn-9781470900328"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e73b9a7d7784e5c",
+  "fuente_hash": "a52ef57501868ad7",
   "origen": "meta-web"
 }

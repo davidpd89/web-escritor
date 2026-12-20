@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una lectura de divulgación científica sobre cooperación, firmada por José Manuel Rodríguez Gimeno. Con 540 páginas y encuadre en ensayo y filosofía, pide tiempo; quien quiera ficción o un texto breve no encaja aquí.",
+      "texto": "Cooperación como eje conceptual articula El poder de cooperar, obra de José Manuel Rodríguez Gimeno vinculada a ensayo, filosofía y ciencia. Sus 540 páginas plantean un desarrollo extenso para quienes buscan un estudio amplio sobre este fenómeno.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, formato que para este libro concreto de 540 páginas facilita subrayar y llevar en mochila. La edición de Tebar Flores del 2026-11-23 se sostiene bien para consulta prolongada.",
+      "texto": "Tebar Flores ofrece El poder de cooperar en tapa blanda, con 540 páginas en castellano y fecha editorial del 2026-11-23. No figuran alternativas como tapa dura, Kindle o audiolibro en la ficha.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
+        "idioma",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Antropología del cerebro: Conciencia, cultura y libre albedrío (Ensayo), El poder de cooperar aborda la cooperación en 540 páginas en lugar de centrarse en la conciencia y el libre albedrío. Con Dormir para vivir: La ciencia del descanso en la era del cansancio comparte el enfoque de divulgación científica, pero aquella se acota al descanso y este se extiende a la dinámica de cooperar.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388054129",
+        "isbn-9791387534271"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d5c2aa7111068d6a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

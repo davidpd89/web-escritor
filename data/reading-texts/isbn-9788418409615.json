@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuatro calles 20 se dirige a lectores interesados en publicaciones de historia de extensión breve. La obra de Jesus Muñoz Romero y Miguel Larriba Terrel reúne 100 páginas en castellano. No encaja con quien busca específicamente una novela de ficción o un manual de aprendizaje práctico.",
+      "texto": "Cuatro calles 20, de Jesus Muñoz Romero y Miguel Larriba Terrel, pertenece al ámbito de la historia. Sus 100 páginas ofrecen una extensión acotada para una obra histórica firmada conjuntamente por estos autores.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuatro calles 20 se presenta en tapa blanda y tiene 100 páginas. Su extensión permite transportarlo con facilidad y organizar su lectura en sesiones cortas. La edición de Editorial Ledoria / Jesús Muñoz Romer está publicada en castellano y corresponde a un volumen físico.",
+      "texto": "Cuatro calles 20 tiene una edición en tapa blanda de Editorial Ledoria / Jesús Muñoz Romer. El volumen consta de 100 páginas en castellano y su publicación está fechada el 2022-04-01.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuatro calles 20 puede contrastarse con Historias ciudadanas: Una historia alternativa de la conquista de nuestras libertades (Historia) por su aproximación a la historia desde títulos que remiten a espacios y experiencias colectivas. La obra de Jesus Muñoz Romero y Miguel Larriba Terrel presenta una referencia concreta a cuatro calles, mientras que el otro libro anuncia un recorrido por la conquista de las libertades.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430629053"
       ]
     }
   ],

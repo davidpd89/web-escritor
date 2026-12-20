@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que aceptan 168 páginas y una autoría doble, Lidón Ramos Fabra y Martín Sancia Kawamichi. El título, Si la nieve pudiera comerse el mundo, sugiere imagen y extrañeza más que trama de género. No encaja con quien busque poesía suelta, libro infantil o novela extensa.",
+      "texto": "Lidón Ramos Fabra y Martín Sancia Kawamichi firman Si la nieve pudiera comerse el mundo, clasificada como narrativa contemporánea y terror. La nieve del título actúa como imagen central de esa propuesta.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el único formato y mantiene sus 168 páginas en un volumen ligero para leer en casa o fuera. Permite subrayar y prestar sin el peso de una tapa dura. No hay opción en pantalla para quien lea en móvil.",
+      "texto": "168 páginas en tapa blanda tiene Si la nieve pudiera comerse el mundo, de Lidón Ramos Fabra y Martín Sancia Kawamichi. Muñeca Infinita lo edita en castellano. La compra se limita a ese volumen blando, sin tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blanca Nieve comparte la nieve como palabra visible con Si la nieve pudiera comerse el mundo. Apoptosis, de Ray Martín Llanes, presenta en cambio un título de una sola palabra sin referencia a la nieve.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388148996",
+        "isbn-9781312469617"
       ]
     }
   ],

@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en una reflexión filosófica sobre el propósito en la segunda madurez. Quien busque una trama de ficción o un manual con instrucciones prácticas encontrará aquí un planteamiento distinto, firmado por Alfonso Arroyo.",
+      "texto": "OKU. La edad del horizonte plantea una reflexión sobre el propósito en la segunda madurez, firmada por Alfonso Arroyo. Filosofía y ensayo lo clasifican, y sus 232 páginas desarrollan esa pregunta sobre el propósito en esa etapa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Editorial Dykinson es la única opción disponible para OKU. La edad del horizonte. Una reflexión sobre el propósito en la segunda madurez, con 232 páginas en castellano. Esta extensión facilita anotar ideas en el margen o leer en sesiones cortas sin el peso de una encuadernación rígida. Quien busque edición electrónica, audiolibro o cartoné para biblioteca no encontrará alternativa en este catálogo.",
+      "texto": "OKU. La edad del horizonte. Una reflexión sobre el propósito en la segunda madurez, de Alfonso Arroyo, ocupa 232 páginas en tapa blanda. Editorial Dykinson lo publica en castellano el 11 de diciembre de 2026, con ISBN 9791370477073. No hay tapa dura, Kindle ni audiolibro entre los formatos disponibles, así que la elección se reduce a ese impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "editorial",
+        "sinopsis_editorial",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conversaciones filosóficas con ChatGPT: Aprende a pensar comparte el terreno filosófico con OKU. Su formato anunciado es la conversación con ChatGPT, mientras Alfonso Arroyo reflexiona sobre el propósito en la segunda madurez.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409962433"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "79b046adb5d6ed77",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

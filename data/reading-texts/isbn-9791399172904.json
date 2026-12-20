@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan un relato breve, de 36 páginas, centrado en un secreto, como anuncia El secreto de Cora, de Cristina Caballero. La extensión permite leerlo en una sentada y repetirlo sin que se haga largo. No encaja con quien busca una novela por capítulos, un libro de actividades o una historia extensa para varios días.",
+      "texto": "Cristina Caballero presenta a Cora y su secreto en 36 páginas, una extensión infantil que se lee de una sentada o en voz alta en poco tiempo. Kairat lo sitúa en infantil y juvenil, aunque la editorial también lo relaciona con autoayuda, psicología y relatos, un cruce a tener en cuenta al elegirlo para un niño.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ayuda a que un libro infantil de 36 páginas aguante muchas lecturas, aperturas y cierres sin que las esquinas se resientan pronto. También protege mejor el ejemplar si pasa entre hermanos, aula o biblioteca doméstica. A cambio, pesa algo más que una edición flexible para llevarlo en una mochila pequeña.",
+      "texto": "Kairat publica El secreto de Cora en tapa dura, con 36 páginas en castellano y fecha editorial 2026-10-14. Para un álbum infantil tan breve, la decisión queda cerrada: solo existe ese ejemplar impreso de Cristina Caballero, sin Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos para criar con amor y respeto anuncia cuentos para criar, en plural, frente al secreto singular de Cora. Corazón de melón: 0 (La mirada de Daniel) pertenece a La mirada de Daniel, mientras El secreto de Cora no muestra serie en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388436246",
+        "isbn-9788417605865"
       ]
     }
   ],

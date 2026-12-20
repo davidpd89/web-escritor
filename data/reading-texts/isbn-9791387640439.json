@@ -4,36 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Plaza Brugmann, 33 encaja con lectores en edad Adultos que buscan una Novela histórica sobre la Bruselas ocupada contada desde un edificio. No encaja con quien quiere una trama fuera del inmueble o sin el peso de la ocupación, la colección de arte desaparecida y los dilemas entre vecinos.",
+      "texto": "Adultos interesados en relatos corales de ocupación y supervivencia tienen en Plaza Brugmann, 33 una ficción centrada en la convivencia bajo vigilancia. Alice Austen construye el conflicto a partir de la desaparición de la familia Raphaël y la llegada de un funcionario nazi al edificio.",
       "evidencias": [
         "titulo",
+        "autores",
         "edad_recomendada",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de Novela histórica coral ambientada en la Bruselas ocupada, con el apartamento 4L de Plaza Brugmann, 33 como centro. La historia parte de Charlotte Sauvin, estudiante criada por su padre arquitecto, y del vacío que deja la familia Raphaël y su colección de arte tras instalarse un funcionario en el edificio.",
+      "texto": "La Bruselas ocupada sirve de escenario a una novela histórica de 384 páginas donde los vecinos del apartamento 4L y del resto del inmueble miden lealtades. Salamandra publica esta edición en castellano con fecha del 15 de octubre de 2026.",
       "evidencias": [
         "titulo",
         "categorias",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 384 páginas en edición de Salamandra en tapa blanda con solapas aguantan bien la relectura y el préstamo entre vecinos de la ficha. En Kindle, esas mismas 384 páginas se llevan en el móvil para avanzar por capítulos sin cargar el volumen físico.",
+      "texto": "Salamandra ofrece Plaza Brugmann, 33 en tapa blanda con solapas y en Kindle, con 384 páginas registradas en la edición impresa. El ISBN 9791387640439 corresponde a esta publicación en castellano del 15 de octubre de 2026.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "titulo"
+        "isbn13",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La guerra de las tres reinas (Novela histórica), de Hendrik Van Nievelt Pattillo coincide en el marco histórico de ficción, aunque desplaza el foco a disputas dinásticas lejos del edificio de Plaza Brugmann, 33. El jardín secreto de las mariposas (HISTORIAS INOLVIDABLES), de Rachel Burton centra el relato en dos mujeres, mientras Alice Austen reparte la tensión entre varios vecinos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388015991",
+        "isbn-9788425376887"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e0cbae06e1546bda",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público infantil que busca una lectura de poca extensión, con un título que evoca el mar y las olas. Sus 32 páginas permiten plantear una sesión breve de lectura compartida, frente a las historias infantiles de mayor recorrido.",
+      "texto": "Diana Villafañe Gámez presenta a Sunshi junto a una ola en un libro infantil de 32 páginas, también con título en inglés. Esa extensión lo coloca como cuento breve, frente a relatos infantiles de más de cien páginas.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
         "numero_paginas"
@@ -13,16 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 32 páginas en un volumen de poca extensión. Su encuadernación flexible facilita transportarlo y utilizarlo durante momentos breves de lectura en familia.",
+      "texto": "Diana Villafañe Gámez publica con Florece Casa Editorial, en tapa blanda, el cuento infantil de Sunshi y una ola, sin tapa dura, Kindle ni audiolibro. Son 32 páginas en castellano, con fecha del 2 de diciembre de 2026 e ISBN 9798998403521.",
       "evidencias": [
+        "autores",
+        "editorial",
         "formatos_disponibles",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los once melones: Y el rey de los mandones nombra once melones y un rey, mientras Sunshi y la Ola Más Brillante: Sunshi and the Brightest Wave nombra a Sunshi y una ola. Ambos son títulos infantiles con un elemento muy visible, pero de mundos distintos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409958153"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "85a6db845c825585",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic y novela gráfica clasificado en biografías y memorias y quiere leer Relaciones peligrosas, de Mikel Bao, Koldo Azpitarte. No encaja con quien espera una biografía escrita en prosa larga o evita la narración gráfica.",
+      "texto": "Relaciones peligrosas, de Mikel Bao y Koldo Azpitarte, pertenece al ámbito del cómic y la novela gráfica, con una clasificación editorial vinculada también a biografías y memorias. Esta combinación sitúa la obra entre los títulos gráficos relacionados con experiencias personales o biográficas. Su identificación editorial permite distinguirla de las novelas biográficas escritas únicamente en prosa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible únicamente en Tapa dura, con 256 páginas en la edición de Norma Editorial. Esa tapa dura sostiene mejor la relectura y el préstamo, y conserva el dibujo a doble página sin combas.",
+      "texto": "Relaciones peligrosas tiene 256 páginas y se publica en tapa dura. Norma Editorial firma esta edición en castellano de la obra de Mikel Bao y Koldo Azpitarte, fechada el 18 de septiembre de 2026. El volumen está identificado con el ISBN 9788467985634.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jacques brel. Una vida en mil compases, de Salva Rubio y SAGAR, comparte con Relaciones peligrosas, de Mikel Bao y Koldo Azpitarte, su vinculación con el cómic y los relatos de carácter biográfico. El título de Salva Rubio y SAGAR identifica expresamente una vida individual, la de Jacques brel; Relaciones peligrosas presenta como asunto central las relaciones, sin identificar a una figura biográfica concreta en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467985238"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "89b38043b7fb02ba",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,30 +1,44 @@
 {
   "id": "isbn-9781021252395",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Reglas Comunes De Los Clérigos Regulares Menores..., de Clérigos Regulares Menores, encaja con quien quiera conocer las reglas de esta comunidad religiosa. Con 150 páginas, se lee como texto normativo breve, no como historia novelada ni como devocionario general.",
+      "texto": "Clérigos Regulares Menores firman y protagonizan Reglas Comunes De Los Clérigos Regulares Menores..., un texto de reglas de esa comunidad. La editorial lo sitúa en historia y en religión y espiritualidad, en castellano. Sus 150 páginas se dedican a ese ordenamiento común, no a una biografía ni a un relato.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato cómodo para un texto de 150 páginas de consulta frecuente. La edición de Legare Street Press en castellano facilita llevarlo y consultarlo sin un volumen pesado.",
+      "texto": "El ISBN 9781021252395 identifica la salida en tapa blanda de Legare Street Press del 2023-07-18. Son 150 páginas en castellano con las reglas comunes. No aparece otra presentación entre los formatos disponibles.",
       "evidencias": [
+        "isbn13",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma"
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alianza De Amor Con El Corazón De Jesús... nombra una alianza de amor con el Corazón de Jesús. Reglas Comunes De Los Clérigos Regulares Menores... se ordena en cambio como reglas comunes de una comunidad concreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021295101"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "35755e61c58fadef",
+  "fuente_hash": "243facdf59fcdad3",
   "origen": "meta-web"
 }

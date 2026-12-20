@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee novela gráfica y quiere 160 páginas de Ivart. No encaja con quien busca solo texto sin dibujo o una novela larga en prosa.",
+      "texto": "Ivart presenta Cuida de Ángela (Novela gráfica) en Planeta Cómic. Quien busque novela gráfica con Ángela en el título encuentra una obra de 160 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
-        "autores"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 160 páginas quedan protegidas para releer y guardar. En Kindle se consulta en pantalla, útil si se prefiere no cargar el ejemplar físico.",
+      "texto": "Planeta Cómic publica Cuida de Ángela (Novela gráfica) en tapa dura y en Kindle. La versión impresa reúne 160 páginas; el Kindle figura como segundo formato.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Golondrinas de verano (Cómic infantil juvenil), de Sara Aguilar Perea, permite contrastar Cuida de Ángela (Novela gráfica). Aquel título se anuncia como cómic infantil juvenil, mientras que Ivart se presenta como novela gráfica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788411611404"
       ]
     }
   ],

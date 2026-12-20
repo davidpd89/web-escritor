@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que aceptan una lectura larga, de 544 páginas, firmada por María Dueñas. Quien busque un libro breve o de consulta encontrará en Por si un día volvemos (Autores Españoles e Iberoamericanos) otra escala.",
+      "texto": "María Dueñas firma Por si un día volvemos (Autores Españoles e Iberoamericanos), novela histórica de 544 páginas. La extensión exige una lectura de fondo, no una novela corta de una tarde.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 544 páginas aguantan mejor la relectura y el uso como regalo. En Kindle, ese mismo grosor desaparece y el libro se lleva entero en el móvil o en un lector.",
+      "texto": "Editorial Planeta ofrece Por si un día volvemos (Autores Españoles e Iberoamericanos) en tapa dura y en Kindle. El impreso alcanza 544 páginas; el Kindle evita cargar ese tomo en tapa dura.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El latido del mar (Autores Españoles e Iberoamericanos), de Jorge Molist, comparte colección con Por si un día volvemos (Autores Españoles e Iberoamericanos). Cuando el viento hable: Finalista Premio Planeta 2025 (Autores Españoles e Iberoamericanos), de Ángela Banzas, añade la condición de finalista que no figura en el título de María Dueñas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408311638",
+        "isbn-9788408269243"
       ]
     }
   ],

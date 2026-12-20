@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía breve para leer en sesiones cortas: Fumar mata: 899, de Raúl Kosztandi, tiene 76 páginas y su título pone el foco en fumar y en la muerte. También encaja con quien prefiere un solo autor y un volumen manejable en tapa blanda. No encaja con quien espera una novela, un relato con trama continuada o un libro extenso para varias semanas.",
+      "texto": "La poesía breve en castellano de Raúl Kosztandi encaja con lectores que buscan un volumen contenido, de 76 páginas. Fumar mata: 899 reúne piezas en un formato reducido publicado por Hiperión.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "formatos_disponibles"
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato ligero para un libro de 76 páginas que se puede llevar y releer sin cargar peso. Quien prefiera leer en el móvil o escuchar el texto no tiene aquí esa opción entre los formatos disponibles.",
+      "texto": "Solo se ofrece en tapa blanda, con 76 páginas en castellano bajo el sello Ediciones Hiperión SL. La edición de Fumar mata: 899 mantiene una encuadernación flexible y sin alternativas digitales en el catálogo.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fumar mata: 899 comparte el terreno poético con Cantos de experiencia, de William Blake: Cantos de experiencia, de William Blake, aunque allí el contraste se articula como ciclo clásico de poemas. Frente a Amorfosis, de Lucía Ramírez Reina: Amorfosis, de Lucía Ramírez Reina, este título se presenta como una entrega breve de 76 páginas firmada por Raúl Kosztandi.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388599415",
+        "isbn-9788412085464"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a523c2c1a7195be9",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

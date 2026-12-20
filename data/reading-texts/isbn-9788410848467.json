@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Susaeta - Una Navidad feliz, de Susaeta Ediciones, dentro de infantil y juvenil y con temática navideña por título. No encaja con quien necesita una lectura larga o juvenil, porque tiene 12 páginas y está concebido como libro breve de Susaeta Ediciones.",
+      "texto": "Navidad feliz, sin personaje ni número en el título, define Susaeta - Una Navidad feliz para público infantil. Susaeta Ediciones lo incluye en infantil, en castellano, desde el 8 de octubre de 2026.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa dura, que en Susaeta - Una Navidad feliz resguarda sus 12 páginas del uso diario infantil. La edición en tapa dura de Susaeta Ediciones facilita la lectura en mano y el regalo, sin alternativa en otros soportes.",
+      "texto": "Con 12 páginas, Susaeta - Una Navidad feliz consta bajo 9788410848467 en Tapa dura. Susaeta Ediciones no registra una segunda presentación para ese código.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "titulo",
+        "isbn13",
         "formatos_disponibles",
-        "formato_edicion",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - 10 luces de Navidad comparte Navidad con Susaeta - Una Navidad feliz, pero pone el acento en las luces numeradas de su título. Susaeta - Feliz Navidad (Mi primera Navidad) sitúa su propuesta en Mi primera Navidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410849457",
+        "isbn-9788410848566"
       ]
     }
   ],

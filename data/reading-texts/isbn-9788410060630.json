@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jose Padilla titula su pieza TAKE OFF [Nada de esto tuvo que haber ocurrido]: 271 (Teatro). Quien busque una novela sobre viajes o un ensayo encontrará un texto teatral de 124 páginas.",
+      "texto": "Jose Padilla firma TAKE OFF [Nada de esto tuvo que haber ocurrido]: 271 (Teatro), clasificado en Teatro y Arte y diseño. El título lo identifica como el n.º 271 de Teatro y el texto suma 124 páginas. Ediciones Antígona lo publica como pieza teatral, no como narrativa.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "TAKE OFF [Nada de esto tuvo que haber ocurrido]: 271 (Teatro), de Jose Padilla, tiene 124 páginas en tapa blanda de Ediciones Antígona. Resulta práctico para subrayar parlamentos, anotar indicaciones y llevarlo a ensayo en una carpeta. Los formatos disponibles no incluyen Kindle, por lo que no hay lectura en pantalla ni escucha en audiolibro.",
+      "texto": "Ediciones Antígona lo publica en tapa blanda con 124 páginas el 2026-01-26. Es el único formato disponible.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El aguante: 270 (Teatro), de Víctor Sánchez Rodríguez, precede por un número a TAKE OFF [Nada de esto tuvo que haber ocurrido]: 271 (Teatro) dentro de Teatro. 1936: 278 (Teatro), de Andrés Lima, Albert Boronat, Juan Cavestany y Juan Mayorga, pone una fecha en el título frente al TAKE OFF de Jose Padilla. Ambas comparaciones comparten colección teatral y numeración cercana.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410060739",
+        "isbn-9788410060616"
       ]
     }
   ],

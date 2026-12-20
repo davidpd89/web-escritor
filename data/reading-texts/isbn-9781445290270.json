@@ -1,28 +1,46 @@
 {
   "id": "isbn-9781445290270",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una reflexión alternativa a los salmos en un texto breve de 94 páginas. No encaja con quien prefiera narrativa o un tratado extenso, porque Otra manera de vivir (2): Una reflexión alternativa a los salmos se presenta desde su título como reflexión.",
+      "texto": "J. Juan Badia propone Otra manera de vivir (2): Una reflexión alternativa a los salmos dentro de religión y espiritualidad. El subtítulo marca el interés: una reflexión alternativa a los salmos, en una segunda entrega señalada con (2).",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la opción para Otra manera de vivir (2): Una reflexión alternativa a los salmos, de J. Juan Badia, y encaja con una lectura pausada de sus 94 páginas. Al ser breve, se puede llevar a diario, marcar pasajes sobre los salmos y releerlo sin cargar un volumen grueso.",
+      "texto": "J. Juan Badia publica Otra manera de vivir (2): Una reflexión alternativa a los salmos en tapa blanda, con Lulu Press, en castellano y con 94 páginas. La edición se identifica como Tapa blanda · Lulu Press, de 2024-06-21, en religión y espiritualidad. Kindle y audiolibro quedan fuera de los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "titulo",
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "edicion",
+        "fecha_publicacion",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alquimia espiritual, de Nicomedes Zuloaga, comparte con Otra manera de vivir (2): Una reflexión alternativa a los salmos el terreno espiritual que nombran ambos títulos. Se separan en el enfoque: alquimia espiritual frente a una reflexión alternativa a los salmos de J. Juan Badia.",
+      "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780557510078"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4620036638950d27",
+  "fuente_hash": "8f8bb6ae8f7869bf",
   "origen": "meta-web"
 }

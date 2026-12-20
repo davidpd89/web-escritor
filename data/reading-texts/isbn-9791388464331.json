@@ -1,44 +1,44 @@
 {
   "id": "isbn-9791388464331",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cursa el módulo AGA_B_0578 y busca Producción de plantas y tepes en vivero. AGA_B_0578. de Miguel Ángel Maya Álvarez para aprender cultivo en vivero. No encaja con quien quiere jardinería doméstica general, porque es un manual de 396 páginas orientado a formación profesional.",
+      "texto": "Miguel Ángel Maya Álvarez se ocupa de la producción de plantas y tepes en vivero, identificada con el código AGA_B_0578. Es material de formación agraria centrado en esa producción concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 396 páginas, Producción de plantas y tepes en vivero. AGA_B_0578. permite anotar, marcar prácticas y usarlo en el vivero. Al estar solo en ese formato de Tutor Formación, no hay versión para lectura en el móvil ni audiolibro.",
+      "texto": "Producción de plantas y tepes en vivero. AGA_B_0578. ocupa 396 páginas en la tapa blanda de Tutor Formación. Publicado el 2026-10-13, el manual de Miguel Ángel Maya Álvarez figura solo en ese formato impreso.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "edicion"
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Fundamentos agronómicos. AGA_B_0404. de la misma serie, este libro estrecha el foco a plantas y tepes en vivero. Ambos son manuales de Miguel Ángel Maya Álvarez en tapa blanda y cambian alcance dentro del vivero.",
+      "texto": "Fundamentos agronómicos. AGA_B_0404. comparte autor y serie de códigos, pero trata los fundamentos agronómicos. AGA_A_3051_04. Siembra y trasplante de plantas. AGA_C_001_3B se limita a la siembra y el trasplante, una fase distinta de la producción en vivero.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "formato_edicion"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388464300"
+        "isbn-9791388464300",
+        "isbn-9791370274085"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47e5e0249bc616b9",
+  "fuente_hash": "ed42dc770b470e74",
   "origen": "meta-web"
 }

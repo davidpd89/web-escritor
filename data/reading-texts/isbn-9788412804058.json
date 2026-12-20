@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de terror y misterio que lean a Miguel Aguerralde y acepten una novela de 260 páginas. La extensión permite una lectura de varias sesiones sin llegar a un tomo muy largo. No encaja con quien evite el terror, busque lectura infantil o prefiera relatos muy breves.",
+      "texto": "Miguel Aguerralde sitúa Noctámbulo entre el terror y el misterio y thriller, con 260 páginas. El noctámbulo del título marca el personaje o figura que da nombre a la novela.",
       "evidencias": [
-        "categorias",
         "autores",
+        "titulo",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se leen sus 260 páginas en papel, se presta con facilidad y funciona como regalo sin la rigidez de un tomo duro. En Kindle se lleva en el móvil o en un lector para leer fuera de casa sin cargar el ejemplar. La elección depende de si se prioriza papel para compartir o pantalla para transportar.",
+      "texto": "9788412804058 identifica la salida en castellano que Editorial Cetro ofrece en tapa blanda y en Kindle. Miguel Aguerralde puede leerse por tanto en papel o en digital, sin audiolibro listado para Noctámbulo. Elegir entre ambos soportes es la única decisión de formato que plantea esta ficha.",
       "evidencias": [
+        "isbn13",
+        "idioma",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Días oscuros: 52 (Noches Negras), de Thomas Olde Heuvelt, comparte la oscuridad nocturna con Noctámbulo, aunque su título lo identifica como el n.º 52 de Noches Negras. El misterio de la casa torcida, de Marta Cruces, pone el misterio en una casa, frente a la figura noctámbula de Miguel Aguerralde.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387690397",
+        "isbn-9788412955392"
       ]
     }
   ],

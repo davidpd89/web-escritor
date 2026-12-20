@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antonia Carolina López López cuenta un cuento infantil sobre valentía, identidad y memoria en 65 páginas. Quien busque lectura juvenil larga o fantasía adulta encontrará una historia corta para infancia.",
+      "texto": "Antonia Carolina López López anuncia valentía, identidad y memoria en El castillo fantasma. Es un cuento infantil de 65 páginas, incluido también en fantasía. Editorial Grupo J3v lo publica en castellano.",
       "evidencias": [
         "autores",
         "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El castillo fantasma: Cuento infantil sobre valentía, identidad y memoria tiene 65 páginas en tapa blanda de Editorial Grupo J3v. Ese tamaño se maneja bien para lectura compartida, relectura infantil y uso en casa o aula; no hay otro formato para pantalla entre los disponibles.",
+      "texto": "Editorial Grupo J3v ofrece El castillo fantasma solo en tapa blanda. Son 65 páginas en castellano, con fecha de 2026-01-05. No hay Kindle ni audiolibro para este cuento infantil de Antonia Carolina López López.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Leo y el Reino Sin Tiempo: Un cuento infantil sobre las pantallas también se presenta como cuento infantil. El castillo fantasma: Cuento infantil sobre valentía, identidad y memoria cambia las pantallas por la valentía, la identidad y la memoria.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409944309"
       ]
     }
   ],

@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con quienes buscan relatos de fantasía y ciencia ficción con un desarrollo de extensión media. Queda lejos de lectores que prefieren manuales técnicos o guías breves de consulta rápida. La obra de Antoni Riba Garriga reúne 222 páginas publicadas en castellano por Grupo Editorial Círculo Rojo.",
+      "texto": "Antoni Riba Garriga titula su obra GÉNESIS. Rama Roja., entre fantasía y ciencia ficción según su clasificación editorial. Quien lee esos géneros en novelas de 222 páginas tiene el origen y la rama roja como imágenes de partida.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle cubren dos formas distintas de leer GÉNESIS. Rama Roja. La edición impresa de Grupo Editorial Círculo Rojo SL ofrece 222 páginas físicas para estantería o regalo; el formato Kindle facilita llevarla en el móvil o lector digital.",
+      "texto": "GÉNESIS. Rama Roja., de Antoni Riba Garriga, puede elegirse en tapa blanda o en Kindle de Grupo Editorial Círculo Rojo SL. El impreso en castellano suma 222 páginas y su publicación editorial es el 26 de noviembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
+        "autores",
+        "formatos_disponibles",
         "edicion",
-        "numero_paginas"
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Jinete de Larrola, de Iván Cubero Lopez, presenta a un jinete ligado a Larrola ya en el título. GÉNESIS. Rama Roja. no nombra protagonista ni lugar, sino un génesis y una rama roja.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370676773"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "535010520e794fc0",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

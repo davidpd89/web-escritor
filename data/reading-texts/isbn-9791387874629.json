@@ -1,29 +1,53 @@
 {
   "id": "isbn-9791387874629",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien gestiona una pyme y necesita planes de acción y herramientas de IA, dentro de economía y empresa. IA. Guía práctica para pymes: Planes de acción, herramientas y casos prácticos, de David García Martín, es un manual práctico, no una novela ni un ensayo teórico. No encaja con quien busque programación avanzada.",
+      "texto": "David García Martín se dirige a pymes que necesitan pasar la IA a planes de acción, herramientas y casos prácticos. Marge Books lo clasifica entre economía y empresa y manuales y formación, un encuadre profesional de 238 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 238 páginas permiten subrayar casos prácticos y llevar el manual a reuniones. Es el único formato disponible para esta edición de Marge Books en castellano, pensada para consulta en el trabajo.",
+      "modulo": "contenido_y_uso",
+      "texto": "IA. Guía práctica para pymes anuncia tres piezas: planes de acción, herramientas y casos prácticos. Esa secuencia permite comprobar qué se propone hacer, con qué recursos y mediante qué ejemplos empresariales.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "238 páginas en tapa blanda de Marge Books es la única vía para IA. Guía práctica para pymes: Planes de acción, herramientas y casos prácticos. David García Martín no consta en Kindle ni en audiolibro en esta edición del 2026-10-14.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "idioma"
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Marketing digital para autónomos y pymes: Guía práctica para diseñar y ejecutar una estrategia paso a paso para tu negocio, de Joaquín Carretero Díaz, se centra en marketing frente a los planes de IA de David García Martín. IA práctica para crear ingresos: Cómo convertir la inteligencia artificial en tiempo, productividad y nuevas fuentes de ingresos sin ser programador orienta la IA a ingresos y productividad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399316704",
+        "isbn-9788409919260"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cccfb694d7c5c7c5",
+  "fuente_hash": "832bf32f6b8c4ce2",
   "origen": "meta-web"
 }

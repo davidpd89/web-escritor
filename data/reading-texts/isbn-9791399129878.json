@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan poesía breve en castellano, con un libro de 59 páginas para una lectura concentrada en una tarde. No encaja con quien busca narrativa larga o ensayo, porque Los tristes del Paseo de Antonio Canalejo Santaella lo incluye Editorial Tleo en poesía.",
+      "texto": "Con 59 páginas de verso, Los tristes del Paseo de Antonio Canalejo Santaella encaja con quien busca una lectura poética breve publicada por Editorial Tleo. Al no detallar trama ni personajes, su propuesta gira en torno al tono lírico de la pieza.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda con 59 páginas, un formato ligero que se abre bien para leer poemas sueltos y llevarlo encima. Esa extensión de Editorial Tleo ocupa poco y permite releer sin peso.",
+      "texto": "Tapa blanda es la única opción registrada para Los tristes del Paseo en Editorial Tleo, con 59 páginas en castellano. Esta edición impresa de 2026-11-11 reúne el conjunto completo sin alternativa digital ni sonora.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los tristes del Paseo comparte afinidad en el catálogo con Antologia Poetica-Machado, de Antonio Machado, al situarse ambos en el terreno del verso en español. El contraste para quien lee reside en la extensión antológica frente a las 59 páginas de Antonio Canalejo Santaella.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788476401552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7573ef94e8f1142f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

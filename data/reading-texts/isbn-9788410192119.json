@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia historia localizada, con el periodo 1936-1945 en el título, 248 páginas y autoría de Maria Laespada Lazpita. Es una lectura de foco temporal concreto, publicada por Sociedad de Ciencias Aranzadi. No es para quien busca una novela o una visión general sin delimitación de años.",
+      "texto": "Olaberria 1936-1945 acota lugar y años en el propio título, de Maria Laespada Lazpita. Quien busca historia de Olaberria en ese periodo encuentra el estudio de Sociedad de Ciencias Aranzadi.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
         "autores",
-        "editorial"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el único formato disponible para sus 248 páginas. Sirve para consulta en papel, subrayado y traslado a una biblioteca o archivo. No hay versión digital para buscar términos en pantalla ni audiolibro para escucharlo.",
+      "texto": "248 páginas componen la tapa blanda de Sociedad de Ciencias Aranzadi. Es el único formato disponible para Olaberria 1936-1945.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amorebieta-Etxano 1936-1945 comparte los años 1936-1945 con Olaberria 1936-1945, pero cambia el lugar a Amorebieta-Etxano. Historia de Resa: Una villa altomedieval navarra (ss. IX-XVI) se desplaza a Resa y a los siglos IX-XVI.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417713584",
+        "isbn-9788417713577",
+        "isbn-9788410192249"
       ]
     }
   ],

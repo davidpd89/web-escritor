@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eduardo Manzano firma un volumen de 224 páginas en castellano vinculado al ámbito histórico, bajo el título El califato de Cordoba (Divulgacion histórica). Encaja con lectores que buscan un repaso histórico contenido en español y con enfoque divulgativo. No se orienta a ficción ni a obras de consulta exhaustivas de gran volumen.",
+      "texto": "Eduardo Manzano centra El califato de Cordoba (Divulgacion histórica) en ese periodo y esa ciudad. Editorial Pinolia lo incluye en divulgación histórica, con un objeto acotado al califato de Cordoba.",
       "evidencias": [
         "autores",
-        "numero_paginas",
         "titulo",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Su única opción en el catálogo es la tapa blanda de Editorial Pinolia, manejable para llevar en mochila o subrayar en sesiones cortas. Al no contar con edición Kindle ni audiolibro, no cubre la lectura en pantalla ni la escucha en desplazamientos. Para regalar, funciona mejor como detalle de lectura contenida que como edición de lujo.",
+      "texto": "224 páginas en tapa blanda componen la edición de Editorial Pinolia, sin Kindle ni audiolibro. Ese es el único formato disponible para El califato de Cordoba (Divulgacion histórica).",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fascismo: Historia de una palabra (Divulgacion histórica), de Federico Marcon, comparte colección, pero estudia una palabra política contemporánea. Eduardo Manzano se desplaza al califato de Cordoba, con otro periodo y otro territorio.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388075056"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0e721d5359cdeddb",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

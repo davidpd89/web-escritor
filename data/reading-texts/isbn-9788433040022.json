@@ -1,27 +1,41 @@
 {
   "id": "isbn-9788433040022",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para clínicos que planifican tratamiento en terapia de pareja y buscan un manual de referencia. Planificacion del tratamiento e intervencion en terapia de: 303 (PSICOTERAPIAS COGNITIVAS) pertenece a Psicología y Manuales y formación y no encaja con quien quiere lectura divulgativa breve.",
+      "texto": "Norman B. Epstein y Mariana K. Falconier firman un volumen sobre planificación del tratamiento e intervención en terapia. El número 303 y PSICOTERAPIAS COGNITIVAS lo ubican en una colección especializada de Psicología.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda. Sus 536 páginas piden lectura de estudio, con índice y notas a mano. La edición Tapa blanda · Desclée de Brouwer resiste el uso frecuente en consulta y biblioteca.",
+      "texto": "536 páginas tiene la edición de Desclée de Brouwer en tapa blanda. Planificacion del tratamiento e intervencion en terapia de: 303 (PSICOTERAPIAS COGNITIVAS) solo consta en ese formato.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La formulación como base para planificar el tratamiento psicoterapéutico: 291 (Biblioteca de Psicología), de Mardi J. Horowitz, coincide en la planificación del tratamiento, pero pone el acento en la formulación. Terapia contextual de esquemas. Un enfoque integrador de los trastornos de la personalidad, la desregulación emocional y el funcionamiento interpersonal.: 305 (PSICOTERAPIAS COGNITIVAS) comparte colección y se centra en esquemas y personalidad.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433040084",
+        "isbn-9788433039514"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "36e80de109aa524a",
+  "fuente_hash": "e6af301ac8eef764",
   "origen": "meta-web"
 }

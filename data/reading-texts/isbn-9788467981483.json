@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dan da dan 19 se dirige a lectores juveniles que leen cómic de fantasía y ciencia ficción y conocen la obra de Yukinobu Tatsu. El título lo identifica como el n.º 19, por lo que no encaja como primer contacto con la serie ni para quien busque un tomo autoconclusivo.",
+      "texto": "Dan da dan 19 corresponde a una entrega de la serie juvenil de Yukinobu Tatsu; el título la identifica como la n.º 19. Su propuesta se sitúa entre la fantasía y la ciencia ficción en formato de cómic, por lo que conecta con lectores interesados en continuar esa serie gráfica.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible de Dan da dan 19 es en tapa blanda y en castellano, publicada por Norma Editorial. Con 210 páginas, es un tomo manejable para leer en casa o transportar sin el peso de una edición integral.",
+      "texto": "Dan da dan 19 tiene una edición de tapa blanda con 210 páginas. Norma Editorial publica este volumen de Yukinobu Tatsu en castellano, identificado con el ISBN 9788467981483 y fechado en 2026-03-06.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
+        "numero_paginas",
         "editorial",
-        "numero_paginas"
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dan da dan 23 comparte con Dan da dan 19 el autor, Yukinobu Tatsu, y la pertenencia a una misma serie de cómic. Los títulos identifican entregas diferentes: Dan da dan 19 corresponde a una anterior y Dan da dan 23 a otra posterior, lo que permite distinguir su posición dentro de la numeración de la colección.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467984446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6dc804d55aed547c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La prehistoria en la provincia de ciudad real: 3 (Ensayo General), de Miguel Torres, responde al interés por el pasado prehistórico de un territorio concreto. Sus 412 páginas apuntan a una lectura extensa sobre historia local. Quien busque una panorámica de toda la historia universal o una novela de aventuras encontrará aquí un enfoque diferente.",
+      "texto": "Miguel Torres centra La prehistoria en la provincia de ciudad real: 3 (Ensayo General) en un territorio y un periodo concretos. Quien estudia historia local encuentra esa doble acotación, prehistoria y provincia de ciudad real, en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 412 páginas de La prehistoria en la provincia de ciudad real: 3 (Ensayo General) se presentan en tapa blanda. La edición de Serendipia Editorial permite mantener el volumen en una biblioteca dedicada a historia y consultarlo por interés territorial. Su extensión favorece la lectura pausada frente al transporte cotidiano.",
+      "texto": "La prehistoria en la provincia de ciudad real: 3 (Ensayo General), de Miguel Torres, alcanza 412 páginas en tapa blanda con Serendipia Editorial. Su ISBN es 9791387661601 y su fecha de publicación, 2026-09-21, para esta edición en castellano. No figura tapa dura ni versión en Kindle o audiolibro.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La radio y Ciudad Real (1924-1934): 18 (Ciudad Real Ensayo), de Isidro Sánchez Sánchez, comparte el foco territorial en Ciudad Real. La diferencia es cronológica: La prehistoria en la provincia de ciudad real: 3 (Ensayo General) remite a la prehistoria y La radio y Ciudad Real (1924-1934): 18 (Ciudad Real Ensayo) a 1924-1934.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387661038"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "601a8bc54d0ccaba",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

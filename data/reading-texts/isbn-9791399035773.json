@@ -4,32 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos con púgiles retirados, consumo de alcohol y veteranos de guerra en universidades de Nueva Inglaterra y en el frente. No encaja con quien espera romance o una novela larga de trama única.",
+      "texto": "Exboxeadores alcohólicos y veteranos de Vietnam protagonizan los relatos de Púgil en reposo. Tom Jones los sitúa entre el campo de batalla y universidades de Nueva Inglaterra.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone relatos sin piedad ni redención donde personajes física y moralmente exhaustos no admiten su derrota. Púgil en reposo, de Tom Jones, publicado en 1993 y ambientado entre universidades de Nueva Inglaterra y el frente, se presenta como clásico del género.",
+      "texto": "Publicado en 1993, el libro reúne relatos de personajes física y moralmente exhaustos que no admiten su derrota. Raymond Carver y Lucia Berlin aparecen como comparaciones de su irrupción literaria estadounidense.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 264 páginas de Malas Tierras Editorial que se abren bien para leer un relato por sesión. Al ser una sola edición disponible, la elección es entre llevarlo en papel o no leerlo en otros soportes.",
+      "texto": "Malas Tierras Editorial ofrece Púgil en reposo en tapa blanda. La edición suma 264 páginas y no añade Kindle entre sus formatos.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Afanes sin provecho (Relatos) reúne universos literarios de Lorenzo Silva, frente a los exboxeadores y veteranos de Vietnam de Tom Jones. A la hora de la rata contiene quince relatos sobre amor, identidad y hogar en distintas épocas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788423370863",
+        "isbn-9791388356384"
       ]
     }
   ],

@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pórtico (La Saga de los Heechee 1) encaja con quienes buscan ciencia ficción y aventuras firmadas por Frederik Pohl, mientras que puede quedarse corto para lectores que exijan una sinopsis argumental detallada antes de empezar. El título lo identifica como el n.º 1 dentro de la serie, por lo que sirve como punto de partida en Nova.",
+      "texto": "El título lo identifica como el n.º 1 de La Saga de los Heechee: Pórtico, de Frederik Pohl, para empezar la saga por este volumen. Nova lo incluye en ciencia ficción y aventuras, en castellano y con 344 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En esta ficha solo figura la edición en tapa blanda de Nova, con 344 páginas en castellano. Al no constar edición digital ni audiolibro, es la opción pensada para lectura física en papel y estantería.",
+      "texto": "Nova publica Pórtico (La Saga de los Heechee 1) en tapa blanda con 344 páginas. No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La plaga de Midas y otras distopías contra el capitalismo: 133, de Frederik Pohl, agrupa varias distopías. Pórtico (La Saga de los Heechee 1) se presenta como inicio de La Saga de los Heechee.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788498891744"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b8b8c65af59a518d",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

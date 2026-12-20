@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectoras que quieren entender su ciclo y vivir en armonía con él a través de un libro de divulgación de Samantha Hadadi. Quien busque una novela, un recetario o un manual clínico encontrará aquí un planteamiento de bienestar y no una obra de ficción.",
+      "texto": "Vivir en armonía con el ciclo ordena la propuesta de Samantha Hadadi sobre las hormonas. La editorial la coloca en autoayuda, psicología y salud, dentro de Divulgación. Sus 144 páginas apuntan a una guía corta y temática, centrada en el ciclo y no en nutrición general.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 144 páginas forman un volumen compacto y resistente para consultar en casa y tener a mano. Es la única opción disponible entre los formatos recogidos para este título, sin versión en tapa blanda ni Kindle en esta edición.",
+      "texto": "Oberon eligió tapa dura para las 144 páginas publicadas el 11 de junio de 2026. Samantha Hadadi no tiene versión en Kindle ni en audiolibro de La diosa de las hormonas. La única compra posible es ese volumen impreso en castellano.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "fecha_publicacion",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atención con la inflamación: Guía para combatir la inflamación crónica y mejorar tu sistema inmune (Vivir Mejor) trata otro proceso corporal, la inflamación crónica. Samantha Hadadi se queda en las hormonas y en el ciclo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408314011"
       ]
     }
   ],

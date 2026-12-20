@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con lectores interesados en memorias breves con sensibilidad artística, y encaja peor con quien busque manuales prácticos o ficción de género. Memorias de un sueño, de Emelina López, suma 158 páginas editadas por Peripeciaslibros. Quienes esperen un tratado académico o un relato de aventuras hallarán otra propuesta.",
+      "texto": "Memorias de un sueño, de Emelina López, se adscribe a biografías y memorias y también a arte y diseño. Peripeciaslibros lo publica en castellano con 158 páginas. Esa doble clasificación lo separa de una memoria sin vínculo artístico anunciado.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "editorial",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Peripeciaslibros ofrece un formato ligero para leer Memorias de un sueño de principio a fin en pocas tardes. Con 158 páginas, resulta cómoda de transportar en bolso o mochila sin requerir dispositivos.",
+      "texto": "Peripeciaslibros publica tapa blanda de 158 páginas como único formato. No figura edición digital.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antoni Gaudí, vida y obra (Biografía), de Armand Puig, se centra en la vida y obra de Antoni Gaudí. Una reina como tú (Atria Espanol), de Francisca Lachapel, lleva la marca Atria Espanol en el título. Memorias de un sueño, en cambio, anuncia memorias ligadas a un sueño.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781501164095",
+        "isbn-9791387833732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "31396b81817bfab8",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

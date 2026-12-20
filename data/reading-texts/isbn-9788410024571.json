@@ -1,28 +1,41 @@
 {
   "id": "isbn-9788410024571",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren acercarse al expresionismo español a través de tres nombres concretos: Goya, Gutiérrez Solana, Rando, como ordena Expresionismo Español en tres actos.: Goya, Gutiérrez Solana, Rando. (Libros de autor), de Antonio López Vega. Sus 160 páginas lo sitúan como una lectura acotada sobre esos tres actos, no como un repaso amplio de todo el arte. No encaja con quien busca ficción, una biografía de un solo pintor o una historia general del arte.",
+      "texto": "Goya, Gutiérrez Solana y Rando estructuran Expresionismo Español en tres actos. Antonio López Vega ordena el recorrido en tres nombres propios dentro de Libros de autor.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Expresionismo Español en tres actos.: Goya, Gutiérrez Solana, Rando. (Libros de autor) viene en tapa dura, formato que protege un libro de arte de 160 páginas pensado para conservarse y hojearse con calma. La cubierta rígida también lo hace más adecuado para regalar a alguien interesado en Goya, Gutiérrez Solana, Rando. Es la única opción disponible, sin edición para pantalla.",
+      "texto": "La Fábrica Editorial publica Expresionismo Español en tres actos.: Goya, Gutiérrez Solana, Rando. (Libros de autor) en Tapa dura. 160 páginas componen la única edición recogida en castellano.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asunción Bastida.: Barcelona y la alta costura. (Libros de autor.) comparte Libros de autor con Expresionismo Español en tres actos.: Goya, Gutiérrez Solana, Rando. (Libros de autor). Antonio López Vega trata el expresionismo español y Laura María Ballarín Bescós trata la alta costura en Barcelona.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387960377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b514c75cf62640c7",
+  "fuente_hash": "beaac6ea33522b3a",
   "origen": "meta-web"
 }

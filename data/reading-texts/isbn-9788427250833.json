@@ -4,31 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía y misterio que siguen historias de hermanas y legados. Quien busque una lectura breve o realista tiene aquí 432 páginas de Iguazel Serón en ficción crossover.",
+      "texto": "Tres hermanas y tres legados plantean la historia para quien siga la ficción crossover de Iguazel Serón. Herederas de sombras se presenta en edición especial con cantos pintados. Molino publica sus 432 páginas en castellano.",
       "evidencias": [
-        "categorias",
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta es la edición especial con cantos pintados de Herederas de sombras, publicada por Molino. Se presenta en tapa blanda, dentro de Ficción crossover, con el subtítulo Tres hermanas. Tres legados.",
+      "texto": "Cantos pintados distinguen esta edición especial de Herederas de sombras publicada por Molino. Ficción crossover figura en el título como marco de la novela de Iguazel Serón. La fecha editorial consta en 2025-11-06.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion"
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en la edición especial con cantos pintados de Molino. Con 432 páginas, ese formato pesa menos que una tapa dura para llevarlo a diario y conserva el detalle de los cantos.",
+      "texto": "Molino publica Herederas de sombras en un volumen de 432 páginas encuadernado en tapa blanda. La edición en castellano de Iguazel Serón consta con esa única presentación entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Seda blanca, fuego malva comparte a Iguazel Serón, junto a Marta Álvarez, frente a la autoría única de Herederas de sombras. Cuenta atrás para salvarte: Un misterio romántico con páginas selladas (Ficción crossover) comparte Ficción crossover, pero anuncia misterio romántico y páginas selladas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445014738",
+        "isbn-9788427255876"
       ]
     }
   ],

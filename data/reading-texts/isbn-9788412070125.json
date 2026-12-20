@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en arte y diseño y en mirar desde las alturas. Quien busque una novela encontrará un libro de Monge de 146 páginas, con el título lo identifica como el n.º 3.",
+      "texto": "Desde las alturas: 3 corresponde a lectores adultos interesados en publicaciones de arte y diseño. Monge firma este volumen, cuyo título lo identifica como el n.º 3. Su vinculación editorial con el arte y el ensayo sitúa la obra dentro de ese ámbito de creación y reflexión.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para sus 146 páginas de arte y diseño. Se hojea mejor sobre una mesa, con espacio para mirar cada página sin doblar la cubierta. Llevarlo fuera es posible, pero conviene protegerlo si se quiere conservar bien.",
+      "texto": "Desde las alturas: 3 tiene 146 páginas en tapa blanda. Ediciones Fatcap publicó esta edición de Monge en castellano en enero de 2025, con ISBN 9788412070125. El volumen mantiene la numeración indicada en su título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desde los trenes al estudio. Graffiti Life: 4 comparte con Desde las alturas: 3 su vinculación con publicaciones numeradas relacionadas con la creación artística. Doshermanos identifica expresamente el graffiti y el paso de los trenes al estudio, mientras que Monge presenta un volumen titulado Desde las alturas. El título del primero lo identifica como el n.º 4 y el segundo como el n.º 3.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412070194"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77b471ad5476644b",
-  "origen": "meta-web"
+  "fuente_hash": "1b51cff0484d588f",
+  "origen": "copilot-web"
 }

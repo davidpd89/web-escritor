@@ -1,33 +1,47 @@
 {
   "id": "isbn-9789564078014",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Argumentacion Juridica de Carlos Parma encaja con quien estudia o trabaja en derecho y busca un manual de 130 páginas incluido por la editorial en derecho. Quien busque ficción o una guía ajena al ámbito jurídico no encontrará aquí su lectura.",
+      "texto": "Carlos Parma dedica Argumentacion Juridica a la argumentación en derecho, sin subtítulo que desvíe el tema. Son 130 páginas en castellano, dentro de derecho, editadas por Ediciones Olejnik. Quien prepara esa materia tiene el objeto nombrado en dos palabras.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
+        "idioma",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Argumentacion Juridica de Carlos Parma solo está en Tapa blanda. Son 130 páginas en tapa blanda (Bunko) de Ediciones Olejnik, un volumen ligero que se lleva en la mochila, se subraya y se consulta en clase; al no haber Kindle ni tapa dura, no hay lectura con letra ajustable en el móvil ni edición más robusta para archivo.",
+      "texto": "Argumentacion Juridica se vende en tapa blanda (Bunko) de Ediciones Olejnik, con 130 páginas. Carlos Parma firma esa edición fechada el 2026-10-27, ISBN 9789564078014. No consta en Kindle, así que la argumentación jurídica se lee en papel.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
         "edicion",
         "editorial",
-        "categorias"
+        "numero_paginas",
+        "autores",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La investigacion Juridica, de Ricardo Rivero Ortega, se sitúa junto a Argumentacion Juridica por el adjetivo jurídico compartido. Una obra nombra la investigación; la de Carlos Parma nombra la argumentación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789564078021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "460d166325d0c420",
+  "fuente_hash": "f18ec622559b5738",
   "origen": "meta-web"
 }

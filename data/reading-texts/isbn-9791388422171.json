@@ -1,29 +1,31 @@
 {
   "id": "isbn-9791388422171",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a responsables de empresa que buscan orientaciones sobre inteligencia artificial aplicadas a la gestión; resulta menos adecuado para quienes prefieren ficción o divulgación general ajena a los negocios. El título de Héctor Matías González sitúa el foco en la dirección ejecutiva dentro del ámbito de Economía y empresa.",
+      "texto": "CEOs sin tiempo es el destinatario que nombra el título de Héctor Matías González. El subtítulo lo presenta como manual para la nueva era empresarial, con la IA como asunto central.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible en tapa blanda reúne 166 páginas en un formato manejable para consultar notas de trabajo o llevar en una mochila. Universo de Letras publica esta obra en castellano sin alternativas digitales ni de audio en el catálogo.",
+      "texto": "IA para CEOs sin tiempo: El manual hecho para CEOs de la nueva era empresarial, de Héctor Matías González, llega en tapa blanda de Universo de Letras con 166 páginas y fecha 2026-12-11. Quien busque Kindle o audiolibro no los encontrará entre los formatos disponibles; la opción recogida es el impreso en castellano.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4787aa4514148c7",
-  "origen": "gemini-web"
+  "fuente_hash": "176009d8b1354cf4",
+  "origen": "meta-web"
 }

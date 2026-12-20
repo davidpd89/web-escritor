@@ -1,28 +1,46 @@
 {
   "id": "isbn-9791388243646",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuando el Maestro entregó su mensaje, de Arcángel Jofiel, encaja con lectores interesados en religión y espiritualidad. No encaja con quien busca novela histórica, empresa o manual práctico sin componente espiritual.",
+      "texto": "El mensaje de un Maestro es el asunto central de Cuando el Maestro entregó su mensaje, de Arcángel Jofiel. Su orientación hacia la religión, la espiritualidad y la autoayuda lo sitúa entre las lecturas interesadas en las enseñanzas espirituales y su relación con el desarrollo personal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 314 páginas permiten lectura pausada y anotaciones al margen. En Kindle, el mismo texto de Universo de Letras se lleva completo en el móvil y facilita retomar donde se dejó.",
+      "texto": "Universo de Letras publica Cuando el Maestro entregó su mensaje en tapa blanda y Kindle. La edición impresa tiene 314 páginas en castellano, lleva el ISBN 9791388243646 y está fechada el 29 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rayos de Sabiduría: claves para despertar tu poder interior, de Jessica Gallego Maldonado, comparte con Cuando el Maestro entregó su mensaje el interés por las enseñanzas espirituales. Arcángel Jofiel sitúa el mensaje de un Maestro en el centro de su libro, mientras que Jessica Gallego Maldonado plantea el despertar del poder interior como objetivo. La diferencia principal está entre recibir una enseñanza y desarrollar las propias capacidades interiores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388243219"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "98228d6fa2d1830c",
-  "origen": "meta-web"
+  "fuente_hash": "23f9eae5bd35d865",
+  "origen": "copilot-web"
 }

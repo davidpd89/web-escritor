@@ -4,31 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia del nazismo, el espionaje y los movimientos de resistencia. Por su carácter divulgativo, responde a una búsqueda de conocimiento histórico antes que al interés por una novela de espías.",
+      "texto": "La crónica histórica de Adam LeBor sobre Budapest entre 1940 y 1945 encaja con lectores atraídos por el espionaje, los nazis, los rescatadores y la resistencia. Sus 448 páginas ofrecen un recorrido extenso en castellano bajo el sello Editorial Pinolia.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El libro aborda la historia de Budapest entre 1940 y 1945 desde distintas posiciones ante el nazismo. El espionaje, las acciones de rescate y la resistencia constituyen los principales ejes temáticos de esta obra de divulgación histórica.",
+      "texto": "El texto examina el periodo 1940-1945 en Budapest atendiendo a redes de espías, presencia nazi, rescatadores y grupos de resistencia. Su aproximación combina divulgación histórica con elementos próximos a las biografías y memorias según la catalogación editorial.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite manejar con comodidad sus 448 páginas durante sesiones prolongadas de lectura. Es un formato práctico para consultar pasajes concretos, introducir marcadores o tomar anotaciones durante la lectura.",
+      "texto": "Los últimos días de Budapest: Espías, nazis, rescatadores y resistencia, 1940-1945 (Divulgación histórica) se edita en tapa blanda por Editorial Pinolia, S.l. con 448 páginas en castellano y fecha de publicación 2026-03-06. El ISBN 9791387556990 corresponde a una tirada impresa sin edición Kindle ni audiolibro en el catálogo. Quien busque lectura en pantalla o escucha no encontrará aquí una alternativa digital registrada.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se aproxima a 1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo) por el recorte cronológico cerrado, si bien cambia el escenario europeo y el conflicto bélico. A diferencia de Grandes batallas de los tercios; De Pavía a Valenciennes, las gestas de un imperio (Divulgación histórica), enfocado en campañas militares, aquí pesa más la dinámica urbana de espionaje y supervivencia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388075063",
+        "isbn-9791388032813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0536c1786cc65c04",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

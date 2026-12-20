@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños pequeños que escuchan álbumes ilustrados leídos en voz alta y con familias que buscan un cuento breve de 44 páginas. No encaja con lectores que ya leen solos novelas largas ni con quienes buscan un libro de actividades.",
+      "texto": "El rey Patricio no hace ejercicio (Álbumes ilustrados), de Levina van Teunenbroek y Charlotte Bruijn, plantea a un rey que no hace ejercicio. Es un álbum ilustrado infantil de 44 páginas, pensado para lectura compartida breve.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato resistente para un álbum ilustrado de 44 páginas que se hojea muchas veces. La tapa rígida protege las ilustraciones en la lectura compartida y en la estantería infantil.",
+      "texto": "44 páginas forman el álbum ilustrado de Levina van Teunenbroek y Charlotte Bruijn sobre el rey Patricio. Ediciones Maeva lo publica en castellano, en tapa dura, el 29 de abril de 2026, con ISBN 9791388136016. No hay alternativa en tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La tortuga que cambió su rumbo (Álbumes ilustrados), de Rachel Bright, pone el cambio en una tortuga, mientras El rey Patricio no hace ejercicio (Álbumes ilustrados) lo pone en un rey que no hace ejercicio. Sofía, la ratona bruja (Álbumes ilustrados) comparte colección y cambia el protagonista por una ratona bruja.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414064078",
+        "isbn-9788414073254"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7114e4f8aae37f04",
+  "fuente_hash": "7aa30f3e4c2c7651",
   "origen": "meta-web"
 }

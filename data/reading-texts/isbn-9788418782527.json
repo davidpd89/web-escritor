@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dämon: El funeral de Bergman: 64 (Libros robados), de Angélica Liddell, encaja con lectores de teatro que buscan la pieza de Liddell sobre Bergman. Quien espere novela histórica encontrará 104 páginas de texto dramático.",
+      "texto": "Dämon: El funeral de Bergman: 64 (Libros robados) reúne teatro y arte y diseño en 104 páginas de Angélica Liddell. Quien busca el número 64 de Libros robados en Ediciones la Uña Rota llega a este título concreto.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 104 páginas, edición breve pensada para lectura rápida y trabajo escénico. La tapa blanda facilita llevarlo en mano.",
+      "texto": "104 páginas sitúan el número 64 de Libros robados entre las entregas más cortas de Ediciones la Uña Rota. Dämon: El funeral de Bergman: 64 (Libros robados) consta únicamente en tapa blanda, publicado el 2024-10-03 con código 9788418782527, así que no hay versión electrónica para consultar el nombre de Bergman fuera del papel.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vudú: (3318) Blixen: 60 (Libros robados), de Angélica Liddell, comparte colección con Dämon: El funeral de Bergman: 64 (Libros robados). Este se diferencia por el 64, por nombrar a Bergman en el título y por sus 104 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788418782435"
       ]
     }
   ],

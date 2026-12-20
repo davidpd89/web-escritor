@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El fascismo como asunto político es el punto de partida de Fascismo cosplay, de Luis Ignacio García. Sus 224 páginas encajan con un público adulto interesado en cuestiones de poder y política, pero no con quien busca una novela histórica o una explicación centrada en personajes ficticios.",
+      "texto": "Luis Ignacio García aborda el fascismo desde la idea de cosplay que anuncia el título. Fascismo cosplay, con 224 páginas, se sitúa en poder y política para lectores adultos de ensayo político.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fascismo cosplay reúne 224 páginas en una edición de tapa blanda de Caja Negra. El formato permite transportar el volumen y consultarlo en papel, con una extensión más contenida que la de un tratado largo. Está publicado en castellano y se presenta como un libro físico de ensayo político.",
+      "texto": "Caja Negra publica Fascismo cosplay, de Luis Ignacio García, únicamente en tapa blanda. Esa edición en castellano tiene 224 páginas y fecha editorial del 1 de febrero de 2026. Kindle y audiolibro quedan fuera de los formatos disponibles, así que la decisión es solo sobre ese impreso.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "idioma",
-        "categorias"
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Utopías anticoloniales: Memorias del antiimperialismo en el Estado español (GEBARA) mira al antiimperialismo y a la memoria política. Fascismo cosplay se centra en el fascismo contemporáneo sugerido por el cosplay, no en memorias anticoloniales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410246881"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d3d54e8ea07ca680",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

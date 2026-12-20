@@ -4,33 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en historias reales de trabajadores, condenas judiciales y sus consecuencias personales. Por su planteamiento biográfico, encaja menos con quienes buscan una novela de ficción criminal o un manual de derecho.",
+      "texto": "Quienes se interesan por casos reales de condena y memoria histórica hallan en Un elemento peligroso: La verdadera historia de un jornalero condenado a treinta años por una supuesta conversación de nueve minutos el relato de Silvestre Linares López. El título centra la atención en una sentencia de treinta años vinculada a una conversación de nueve minutos. Sus 188 páginas proponen una lectura breve de no ficción.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Silvestre Linares López aborda un caso de condena judicial desde la historia personal de un jornalero. El asunto central es el contraste entre la duración de la conversación que se le atribuye y la extensión de la pena impuesta.",
+      "texto": "El desajuste entre una condena de treinta años y una supuesta conversación de nueve minutos vertebra el enfoque de Silvestre Linares López. La obra se sitúa entre biografías y memorias e historia sin desplegar un aparato enciclopédico extenso. Con 188 páginas, concentra el seguimiento en el episodio que da nombre al libro.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 188 páginas, una extensión que facilita su lectura en pocas sesiones. El volumen físico resulta manejable para transportarlo y permite señalar los pasajes relacionados con el caso judicial.",
+      "texto": "Ciento ochenta y ocho páginas en tapa blanda conforman la única edición registrada para este título autopublicado por Silvestre Linares López. El ejemplar figura en castellano con fecha de 2026-11-02. No se recogen variantes en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Un Mundo Vuelto Loco: La Verdadera Historia de Cómo Sobrevivir a una Dictadura, este libro acota su foco a la condena de un jornalero por una conversación de nueve minutos en lugar de abarcar la supervivencia a una dictadura en su conjunto. Respecto a Don Regino: Reginald Bonham Carter. Un ingeniero mecánico inglés en Linares, España. La historia de su corta vida 1872 a 1906, privilegia un episodio judicial concreto frente al recorrido vital de un ingeniero.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9781838362140",
+        "isbn-9781964928586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c2d181e5aa1bcfd2",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

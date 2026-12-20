@@ -1,42 +1,34 @@
 {
   "id": "isbn-9788468599052",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien toca, dirige o estudia música para big band y busca material específico de repertorio. Una tonada para Big Band., de Eladio Díaz Arango, con 89 páginas en Arte y diseño, no encaja con quien espera una novela o un manual de otro ámbito.",
+      "texto": "Eladio Díaz Arango firma Una tonada para Big Band., un volumen breve de 89 páginas centrado en la música de big band. Quienes siguen la trayectoria de Eladio Díaz Arango o buscan partituras y referencias ligadas a este repertorio encuentran aquí una obra concisa. El sello Bubok Publishing la editó en castellano el 2026-10-01.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Una tonada para Big Band. reúne 89 páginas fáciles de poner en atril y transportar al ensayo. Al estar disponible solo en Tapa blanda, ese formato resuelve la lectura en papel sin opciones digitales añadidas.",
+      "texto": "Bubok Publishing publica Una tonada para Big Band. únicamente en tapa blanda, con 89 páginas en castellano. Esta edición corresponde al ISBN 9788468599052 y no cuenta con alternativa digital ni encuadernación rígida en el catálogo.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Cancionero, de Eladio Díaz Arango y con Esencia y sonoridad asturiana en la Orquesta Sinfónica., de Eladio Díaz Arango. Los tres comparten autor, pero Una tonada para Big Band. se centra en repertorio para big band, mientras Cancionero reúne canciones y el otro aborda sonoridad sinfónica.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788468582115",
-        "isbn-9788468599083"
+        "idioma",
+        "isbn13"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c86c4c3b50bbe71",
-  "origen": "meta-web"
+  "fuente_hash": "19aa257d4c0dbe95",
+  "origen": "gemini-web"
 }

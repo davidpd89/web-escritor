@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Madrid es el centro de Caminando por Madrid, de Carlos Osorio García de Oteyza, una obra vinculada a la historia y los viajes. Sus 348 páginas encajan con lectores adultos interesados en conocer la ciudad desde esas perspectivas. No responde a la búsqueda de una novela ambientada en Madrid ni de una guía dedicada a destinos de distintos países.",
+      "texto": "Madrid es el territorio único de Caminando por Madrid, entre la historia y los viajes. Carlos Osorio García de Oteyza dedica 348 páginas a recorrer esa ciudad desde su pasado. Ediciones la Libreria lo publicó el 17 de febrero de 2026 en castellano.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Caminando por Madrid se publica en tapa blanda, con 348 páginas en castellano. Esta edición de Ediciones la Libreria permite llevar el volumen durante los desplazamientos por la ciudad o utilizarlo como lectura de consulta en casa. El formato físico reúne el contenido en un solo libro manejable.",
+      "texto": "9788498736021 es el ISBN de la edición en tapa blanda de Ediciones la Libreria. Caminando por Madrid, de Carlos Osorio García de Oteyza, alcanza 348 páginas en castellano. No hay una segunda presentación entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
+        "isbn13",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "España para dar y contar, de Carlos Oliveros, amplía el territorio a España, mientras Carlos Osorio García de Oteyza se limita a Madrid. Apuntes sobre México (fuera de colección), de Conde Harry Kessler, traslada ese interés por un lugar a México.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399144895",
+        "isbn-9788425440397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "27abd258db06771b",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

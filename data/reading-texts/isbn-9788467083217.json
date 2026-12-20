@@ -4,23 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aquellos que van a morir: Los gladiadores y el mundo romano, de Harry Sidebottom, encaja con lectores adultos de historia interesados en gladiadores y mundo romano. No es una novela breve: son 512 páginas de historia.",
+      "texto": "Los gladiadores y el mundo romano delimitan el territorio histórico de Harry Sidebottom. Quien quiere una monografía extensa sobre ese mundo, no una novela, tiene aquí 512 páginas de recorrido.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aquellos que van a morir: Los gladiadores y el mundo romano, de Harry Sidebottom, suma 512 páginas, así que la tapa blanda se flexiona mejor al leer en casa, aunque sigue siendo un volumen grueso para mochila. El Kindle evita ese peso y resulta más práctico si la lectura de historia se reparte en trayectos o se alterna con otros libros. Para subrayar y consultar pasajes concretos, el papel da una referencia visual más estable.",
+      "texto": "Editorial Espasa publica 512 páginas en tapa blanda y también versión Kindle. La alternativa es entre ese volumen impreso extenso y la edición digital.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Breve historia del Derecho Romano (LIBROS TECNICOS Y DE CONSULTA) comparte el ámbito romano, pero se centra en el derecho y se anuncia como breve. Aquellos que van a morir: Los gladiadores y el mundo romano pone el foco en los gladiadores dentro de ese mismo mundo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412474770"
       ]
     }
   ],

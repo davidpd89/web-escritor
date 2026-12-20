@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Canción De Shannara (OZ MAXI), de Terry Brooks, encaja con lectores de fantasía que también buscan aventuras. Sus 528 páginas ofrecen una extensión considerable para quien prefiere novelas largas dentro de estos géneros. En cambio, quien busque una lectura breve o una historia centrada en situaciones cotidianas encontrará un planteamiento distinto.",
+      "texto": "La Canción De Shannara (OZ MAXI), de Terry Brooks, se sitúa en la fantasía de aventuras y pertenece al universo identificado como Shannara. Su extensión de 528 páginas corresponde a una novela larga, con una orientación hacia la ficción fantástica.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,13 +14,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Canción De Shannara (OZ MAXI) se presenta en tapa blanda, en una edición de Oz Editorial de 528 páginas. El formato permite tener toda la novela en un volumen de papel, aunque su extensión supone más páginas que una lectura corta. Es una opción física para leer en casa o transportar, sin depender de un dispositivo electrónico.",
+      "texto": "La Canción De Shannara (OZ MAXI), de Terry Brooks, tiene una edición de 528 páginas en tapa blanda, publicada por Oz Editorial. El volumen está escrito en castellano y pertenece a la colección OZ MAXI. Esta presentación reúne en un único libro una novela extensa de fantasía y aventuras, con fecha de publicación 2022-04-06.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "editorial",
+        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Canción De Shannara (OZ MAXI) puede compararse con La Espada de la Verdad nº 11/17 La Confesora (Biblioteca Fantasía Épica) por su pertenencia a la fantasía de aventuras vinculada a universos narrativos propios. La obra de Terry Brooks se identifica con Shannara, mientras que el título de Terry Goodkind señala expresamente su posición dentro de La Espada de la Verdad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445017456"
       ]
     }
   ],

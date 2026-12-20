@@ -4,28 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Materia prima: 66 (al margen), de Jörg Fauser, se sitúa en la narrativa contemporánea y tiene 296 páginas. Su clasificación encaja con lectores interesados en ficción literaria de este ámbito, pero resulta menos afín a quienes buscan específicamente fantasía, romance o una obra de consulta.",
+      "texto": "Jörg Fauser aparece en Materia prima: 66 (al margen), publicado por Sajalín Editores. Sus 296 páginas y el número 66 de al margen lo sitúan dentro de esa colección de narrativa contemporánea.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 296 páginas, Materia prima: 66 (al margen) se presenta en tapa blanda, publicada por Sajalín Editores. El formato permite una lectura continuada en papel sin el volumen físico de una encuadernación rígida, y la edición está en castellano.",
+      "texto": "al margen numera como 66 esta obra de Jörg Fauser publicada por Sajalín Editores en castellano. La presentación es tapa blanda, con 296 páginas y ISBN 9788412872262. Materia prima no aparece en formato digital ni en tapa dura entre las opciones disponibles.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "autores",
         "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "isbn13"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "adbc4fecbed21924",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -1,45 +1,44 @@
 {
   "id": "isbn-9791388200144",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien colecciona la serie de Daniel Muneta sobre pop-rock de los 60 y busca una entrega breve. No encaja con quien quiere una visión panorámica en un solo libro, porque el título lo identifica como el n.º V y tiene 66 páginas.",
+      "texto": "Capítulo V prosigue la serie de Daniel Muneta sobre el pop-rock de los 60' en un punto ya avanzado del recorrido. Leerlo tras los capítulos anteriores mantiene la secuencia que marca el título. Sin ese orden, se entra en la serie por una entrega intermedia.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 66 páginas pesan poco y permiten tener a mano el capítulo dentro de la serie de El Séptimo Cielo. Solo consta en ese formato, así que no hay alternativa en tapa dura, Kindle o audiolibro.",
+      "texto": "66 páginas forman este Capítulo V de El Séptimo Cielo. La edición disponible es en tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "titulo",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pop-rock de los 60' - Capítulo III, de Daniel Muneta, y El pop-rock de los 60' - Capítulo IV, de Daniel Muneta, comparten autor, colección y temática con este Capítulo V. Cada entrega cubre un capítulo distinto, por lo que cambian los contenidos concretos pero no el planteamiento de arte y diseño.",
+      "texto": "El pop-rock de los 60' - Capítulo IV antecede directamente a este volumen dentro de la serie de Daniel Muneta. El pop-rock de los 60' - Capítulo VI continúa después ese mismo recorrido por el pop-rock de los 60'. La diferencia entre los tres es únicamente su posición en la numeración de capítulos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388200106",
         "isbn-9791388200113",
         "isbn-9791388200120",
         "isbn-9791388200137",
-        "isbn-9791388200182"
+        "isbn-9791388200182",
+        "isbn-9791388200151"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bd476bbff3bab85",
+  "fuente_hash": "bc9251accafd7044",
   "origen": "meta-web"
 }

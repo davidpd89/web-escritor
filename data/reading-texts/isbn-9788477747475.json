@@ -1,31 +1,46 @@
 {
   "id": "isbn-9788477747475",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en autismo en etapa adulta y en enfoque psicológico. Autismo en adultos: 15 (Nuevo Aprendizaje), de Daniel Valdez, no encaja con quien busque ficción, memorias personales o manual de crianza infantil.",
+      "texto": "Quienes buscan un estudio extenso sobre el autismo en la edad adulta tienen en Autismo en adultos: 15 (Nuevo Aprendizaje) una obra de Daniel Valdez dentro de la colección Nuevo Aprendizaje. Reúne 376 páginas publicadas por A. Machado Libros.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Autismo en adultos: 15 (Nuevo Aprendizaje), de Daniel Valdez, consta solo en Tapa blanda, con 376 páginas. Ese desarrollo en papel permite subrayar, marcar páginas y volver a secciones de psicología con calma. Al ser volumen de consulta, la tapa blanda facilita tenerlo a mano en mesa de estudio.",
+      "texto": "Publicada en castellano con 376 páginas, la edición de A. Machado Libros para Autismo en adultos: 15 (Nuevo Aprendizaje) figura únicamente en tapa blanda. Su fecha de publicación consta como 2026-11-11.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Autismo: Fundamentos básicos: 8 (Desarrollos Diferentes), de José Quintanal Díaz, Isabel Martínez Sánchez, Sara García Sanmartín, Lola Garrote Petisco, Ela Larkin, Andrea Tornero Bueno, este título de Daniel Valdez centra el foco en la etapa adulta. Con No todo es autismo: 100 razones para mirar más allá, de Florencia María Sanabria, contrasta por su extensión de 376 páginas y su adscripción a Nuevo Aprendizaje.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
-        "categorias"
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410409422",
+        "isbn-9791387717254"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6508df2180ce1016",
-  "origen": "meta-web"
+  "fuente_hash": "f5bbaf09b8284682",
+  "origen": "gemini-web"
 }

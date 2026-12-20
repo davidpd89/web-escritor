@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las Vidas Paralelas De Plutarco; Volume 4, de Antonio Ranz Romanillos, encaja con quien quiere leer vidas paralelas en traducción de Ranz Romanillos. Con 482 páginas, pide lectura por vidas, así que no encaja con quien busque una biografía única y breve.",
+      "texto": "Antonio Ranz Romanillos aparece como autor de Las Vidas Paralelas De Plutarco; Volume 4. El título lo identifica como el n.º 4 y mantiene las vidas paralelas de Plutarco como materia.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para un volumen de 482 páginas de lectura por entregas. La edición de Legare Street Press en castellano permite leer cada vida por separado.",
+      "texto": "Antonio Ranz Romanillos aparece como autor de este Volume 4 en tapa blanda, con ISBN 9781021240125. Legare Street Press lo publicó el 2023-07-18 con 482 páginas en castellano. No se ofrece otra encuadernación para Las Vidas Paralelas De Plutarco; Volume 4.",
       "evidencias": [
+        "autores",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
+        "isbn13",
         "editorial",
-        "idioma"
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las Vidas Paralelas De Plutarco, Volume 3... es el Volume 3, de Plutarch según su ficha afín. Las Vidas Paralelas De Plutarco; Volume 4 sigue a ese volumen y lleva a Antonio Ranz Romanillos como autor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021245328"
       ]
     }
   ],

@@ -1,29 +1,41 @@
 {
   "id": "isbn-9786630527841",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos con intereses académicos o profesionales en los sistemas agroforestales y silvopastoriles. La especialización temática lo diferencia de las lecturas recreativas sobre naturaleza y de las guías domésticas de jardinería.",
+      "texto": "Sistema Agroforestal y Silvopastoril nombra el campo de Kentaro Tomita en Editorial Academica Espanola. El subtítulo en polaco sobre comunicación corporativa marca un enfoque académico muy específico.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 164 páginas se presentan en una edición en tapa blanda catalogada en castellano. El formato físico permite utilizar el volumen durante sesiones de estudio, incorporar notas terminológicas y marcar contenidos relacionados con los sistemas agroforestales y silvopastoriles.",
+      "texto": "164 páginas en tapa blanda forman la edición de Editorial Academica Espanola. Sistema Agroforestal y Silvopastoril no tiene otro formato registrado.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Auditoría de sistemas basada en datos: Ciencia de datos, evidencia digital y gobierno tecnológico para fortalecer el control interno, de Shelsea Stephanie Melgara Mendoza, trata datos y control interno, no sistemas agroforestales. Aturdimiento miocárdico neurogénico: Revisión de la evidencia actual en Pediatría se mueve a pediatría.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786630527643",
+        "isbn-9786630029598"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "920c2f5b52697e37",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c947e26391717e56",
+  "origen": "meta-web"
 }

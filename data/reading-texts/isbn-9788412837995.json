@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela de 368 páginas de Lucía Marín. Quien prefiera lecturas breves o relatos de misterio encontrará una extensión y un planteamiento distintos en Broma.",
+      "texto": "Lucía Marín titula Broma una obra de narrativa contemporánea de 368 páginas publicada por Editorial Dieciséis. Una sola palabra, broma, sostiene la expectativa sobre el conflicto y contrasta con una extensión larga. Quien espere una pieza breve por el título encontrará una novela desarrollada.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Broma, de Lucía Marín, consta en tapa blanda con 368 páginas en castellano. Frente a una edición rígida, esa cubierta facilita sujetarlo con una mano, guardarlo en una mochila y leerlo fuera de casa pese a su extensión. La edición indicada es la de Editorial Dieciséis, publicada el 2026-04-13.",
+      "texto": "Broma, de Lucía Marín, sale con Editorial Dieciséis en tapa blanda y en castellano. Son 368 páginas, sin Kindle entre los formatos disponibles y sin tapa dura. La novela solo figura en ese impreso.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "editorial",
-        "fecha_publicacion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colegio mayor (Éxitos), de Lucía Taboada, comparte narrativa actual y sitúa un colegio mayor en el título frente a la broma de Lucía Marín. Concebir un ciervo, de Marta J. Sanchís, cambia el eje hacia el ciervo nombrado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788401022661",
+        "isbn-9788412837902"
       ]
     }
   ],

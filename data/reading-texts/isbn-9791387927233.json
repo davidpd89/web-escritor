@@ -1,30 +1,45 @@
 {
   "id": "isbn-9791387927233",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Angie de la Lama firma Yo, promiscua, entre humor y cómic y novela gráfica. Quien busca lectura dibujada con humor tiene esa combinación; quien evita el tema que anuncia el título no encaja.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Yo, promiscua, de Angie de la Lama, tiene 168 páginas en Tapa blanda. Su tamaño ligero facilita leerlo de una sentada, llevarlo en bolso o prestarlo sin preocupación por el volumen. Al ser lectura dibujada, el papel permite hojear hacia atrás y revisar una viñeta al momento.",
+      "texto": "Angie de la Lama firma Yo, promiscua como cómic y novela gráfica con componente de biografías y memorias. Sus 168 páginas lo colocan en la novela gráfica adulta de relato personal.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Yo, promiscua, de Angie de la Lama, solo consta en tapa blanda de ¡caramba! Son 168 páginas en castellano de cómic y novela gráfica. No hay tapa dura, Kindle ni audiolibro recogidos para esta edición.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Volátil Mamma Mia!, de Agustina Guerrero, se acerca a Yo, promiscua por el relato gráfico en primera persona que sugieren ambos títulos. Angie de la Lama titula el suyo desde la promiscuidad, mientras Agustina Guerrero lo hace desde la maternidad que nombra Mamma Mia!.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426402035"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21ae61e2b14eb9df",
+  "fuente_hash": "7f9d989a6801bd24",
   "origen": "meta-web"
 }

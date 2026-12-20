@@ -4,27 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta apropiado para lectores dispuestos a sostener una novela extensa de misterio y ambientación contemporánea; no encaja con quien busque relatos breves o tramas sin desarrollo prolongado. Kai Meyer firma esta edición de Editorial Planeta de 584 páginas.",
+      "texto": "Los libros, el niño y la noche combina una investigación sobre libros antiguos con secretos familiares vinculados al nazismo y la Segunda Guerra Mundial. Kai Meyer construye una historia para lectores de misterio histórico que quieran seguir una trama desarrollada entre Leipzig en 1943 y acontecimientos posteriores relacionados con Robert Steinfeld.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Leipzig, 1943, marca el comienzo de Los libros, el niño y la noche, cuando un niño criado entre libros recibe el encargo de recuperar un manuscrito. Casi treinta años después, Robert Steinfeld encuentra volúmenes cuya encuadernación contradice la fecha de muerte de su padre. Kai Meyer enlaza ambas épocas mediante una investigación sobre una sociedad de encuadernadores y una biblioteca familiar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible únicamente en tapa dura, Los libros, el niño y la noche ofrece un soporte sólido para sus 584 páginas en Editorial Planeta. Es una opción adecuada para biblioteca personal o regalo, aunque menos ligera en desplazamientos que una edición de bolsillo.",
+      "texto": "Editorial Planeta publica Los libros, el niño y la noche en tapa dura, con 584 páginas en castellano. Esta edición de la novela histórica de Kai Meyer, fechada el 3 de febrero de 2027, contiene una trama que recorre varias décadas de la historia europea.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La biblioteca de la niebla (Novela histórica) comparte autor y marco de ficción histórica con Los libros, el niño y la noche, pero esta última sitúa su misterio en una biblioteca familiar y un taller de encuadernación relacionados con el nazismo. La catedral de los muertos (HISTÓRICA) también se presenta como thriller histórico, mientras la novela de Kai Meyer articula su investigación alrededor de manuscritos y libros antiguos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408323419",
+        "isbn-9791388015830"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ad6ecab3ce520cc",
-  "origen": "gemini-web"
+  "fuente_hash": "8e55abac44c824fc",
+  "origen": "copilot-web"
 }

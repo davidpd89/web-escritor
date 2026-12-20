@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en comprender el trauma y los procesos de recuperación emocional tras experiencias adversas. Su atención a las consecuencias psicológicas de esas vivencias lo distingue de los libros centrados en productividad, motivación o adquisición de hábitos cotidianos.",
+      "texto": "Superar experiencias negativas desde una capacidad innata es la tesis que anuncia Peter A. Levine. Quien busca un enfoque sobre el trauma formulado en esos términos tiene aquí el planteamiento de la Colección aniversario.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 272 páginas. El soporte impreso permite subrayar fragmentos, incorporar anotaciones en los márgenes y utilizar marcadores para consultar pasajes sobre el trauma y la recuperación emocional.",
+      "texto": "272 páginas componen el volumen en tapa blanda de Diana. Es el único formato disponible para esta edición de la Colección aniversario.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Entiende tus emociones: Aprende a regularlas para crear la vida que deseas pone el foco en regular emociones, mientras Curar el trauma: Descubre tu capacidad innata para superar experiencias negativas (Colección aniversario) parte de experiencias negativas ya vividas. Ambos prometen un cambio personal, pero uno mira a la regulación y el otro al trauma.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411193290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eb48c96e671301cf",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

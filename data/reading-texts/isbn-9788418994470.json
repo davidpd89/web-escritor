@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica que buscan una obra de Inga Gaile, Las hermosas: 46 (Narrativa), de 288 páginas. La extensión permite una lectura continuada sin llegar a un tomo muy largo, dentro de la edición de Armaenia Editorial. No es la opción para quien prefiera narrativa ambientada solo en el presente o busque otro género.",
+      "texto": "Las hermosas: 46 (Narrativa), de Inga Gaile, se cataloga como novela histórica para adultos. El título lo identifica como el n.º 46 y la edición en castellano suma 288 páginas. Armaenia Editorial lo publicó el 2024-11-12.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de Armaenia Editorial, para Las hermosas: 46 (Narrativa), de Inga Gaile. Sus 288 páginas se leen en papel con un ejemplar ligero para llevar fuera de casa, prestar o guardar sin el volumen de una tapa dura. Quien lea habitualmente en móvil o lector electrónico no tiene aquí esa alternativa.",
+      "texto": "288 páginas en tapa blanda tiene Las hermosas: 46 (Narrativa) en Armaenia Editorial. La edición citada es en castellano, con fecha 2024-11-12. No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
         "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La aldea escondida: 49 (Narrativa) comparte colección y numeración próxima con Las hermosas: 46 (Narrativa). La autoría cambia, Susanna Harutyunyán frente a Inga Gaile, y con ella la historia contada.",
+      "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418994494"
       ]
     }
   ],

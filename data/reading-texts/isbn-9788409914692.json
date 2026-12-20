@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de desarrollo personal y filosofía dispuestos a una lectura de 398 páginas. Quien busque consejos rápidos en pocas páginas o una novela encontrará aquí una propuesta distinta.",
+      "texto": "Silvia Caselles une La vida buena con ver de otra manera, un cambio de mirada como propuesta. El libro se mueve entre desarrollo personal y filosofía. Tiene 398 páginas, extensión de desarrollo amplio.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La vida buena: Ver de otra manera, de Silvia Caselles, está en tapa blanda y suma 398 páginas. Ese grosor en flexible se maneja mejor por tramos, con marcadores en los pasajes de desarrollo personal y filosofía que se quieran repasar. Al figurar solo este formato, la decisión es leerlo en papel y asumir un volumen que ocupa espacio en la mochila.",
+      "texto": "Ediciones Conversaciones publica 398 páginas en tapa blanda, con fecha editorial 2026-10-19. La vida buena: Ver de otra manera no tiene tapa dura. Tampoco constan Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte de ser feliz (3ª ed.): Explicado en cincuenta reglas para la vida (fuera de colección) también trata la vida buena desde la felicidad. Se diferencia porque anuncia cincuenta reglas, mientras La vida buena: Ver de otra manera anuncia un cambio de mirada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425438929"
       ]
     }
   ],

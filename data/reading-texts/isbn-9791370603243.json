@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores habituales de ciencia ficción que buscan una narración de extensión considerable. Sus 408 páginas permiten plantear una lectura repartida en varias jornadas, frente a quienes prefieren relatos breves o historias de corte realista.",
+      "texto": "ASTRID IGNIS I – El JURAMENTO de Néxora abre serie de ciencia ficción con Yamo Howlett y un juramento ligado a Néxora. El I inicial y las 408 páginas indican comienzo extenso, pensado para entrar en ese mundo desde el primer volumen.",
       "evidencias": [
+        "titulo",
         "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 408 páginas en castellano. La cubierta flexible facilita su manejo durante sesiones prolongadas de lectura y resulta menos rígida al transportarla que una encuadernación de tapa dura.",
+      "texto": "ASTRID IGNIS I – El JURAMENTO de Néxora, de Yamo Howlett, ocupa 408 páginas en tapa blanda de Grupo Editorial Círculo Rojo SL. La edición en castellano, de ciencia ficción, está fechada el 4 de agosto de 2026 y abre la serie con el juramento de Néxora. Sin Kindle, esas 408 páginas iniciales se leen solo en papel blando.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "edicion",
+        "sinopsis_editorial",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Artanix Legend I: Parte II: La Sombra del Coloso, de Fermín Sánchez Bernal, también anuncia saga y amenaza en el subtítulo. ASTRID IGNIS I – El JURAMENTO de Néxora empieza su recorrido, mientras el afín ya se presenta como Parte II.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370670757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3151a4bef4d7c119",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

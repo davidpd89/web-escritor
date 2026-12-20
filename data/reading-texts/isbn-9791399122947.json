@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la ciencia ficción y las aventuras narrativas de ambientación imaginaria. Su orientación temática encaja menos con quienes prefieren historias realistas centradas en experiencias cotidianas.",
+      "texto": "Gemma Swan sitúa La ciudad de metal: 3 (Narrativa) en Ciencia ficción y Aventuras, con una ciudad de metal como imagen central. El título lo identifica como el n.º 3, dato relevante antes de empezar por este volumen.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 202 páginas, la edición en tapa blanda tiene una extensión manejable para alternar su lectura con otras obras. El formato facilita llevar el ejemplar durante los desplazamientos habituales y leerlo sin dispositivos electrónicos.",
+      "texto": "Con Pluma y Píxel lo publica en tapa blanda con 202 páginas. La ciudad de metal: 3 (Narrativa) no consta en Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Horus 9: 2 (Narrativa), de Anabel Queen, comparte la indicación Narrativa y un número en el título, aunque es el 2 frente al 3 de Gemma Swan. Estación Catorce: 25, de Albert Franquesa Valcárcel, también remite a un lugar, una estación, en vez de una ciudad de metal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399122923",
+        "isbn-9788412682052"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "df6205a33af2da65",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

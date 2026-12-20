@@ -1,43 +1,39 @@
 {
   "id": "isbn-9788495094926",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se acerca al yoga como práctica de vida en un libro de Marta Moll de 172 páginas. Quien busque solo ejercicio físico o una guía deportiva encontrará un enfoque más espiritual.",
+      "texto": "Marta Moll presenta el yoga como una práctica de vida en El corazón del yoga: Una práctica de vida. Quien busque ese enfoque, más allá de una sesión suelta, tiene 172 páginas para seguirlo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El corazón del yoga: Una práctica de vida., de Marta Moll, se ofrece solo en tapa blanda de Ediciones Amara, en castellano y con 172 páginas. La cubierta flexible facilita llevarlo a una clase, dejarlo abierto en casa junto a la esterilla, anotar al margen y volver a apartados concretos sin un volumen rígido. Su extensión permite consultarlo por partes y retomarlo en sesiones cortas, más que leerlo de una sentada como una novela. Como no figura Kindle ni audiolibro entre los formatos disponibles, quien quiera seguirlo en el móvil o escucharlo durante la práctica tendrá que usar el ejemplar físico.",
-      "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con Ceremonia, Ritos y Ofrendas a las Posiciones, de Ernesto Valdés Jane, por su orientación espiritual. Se diferencia en que este título se centra en el yoga como práctica de vida.",
+      "modulo": "que_formato_elegir",
+      "texto": "Ediciones Amara reúne 172 páginas en tapa blanda. No consta versión en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caminos de Ifá. Odi y Omolúos, de Ernesto Valdés Jane, comparte el terreno espiritual, pero su título nombra Ifá. El corazón del yoga: Una práctica de vida. nombra el yoga y lo plantea como práctica de vida.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781105021688"
+        "isbn-9781105074141"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "045c5617c7c98c58",
+  "fuente_hash": "6e4679cbbd51287d",
   "origen": "meta-web"
 }

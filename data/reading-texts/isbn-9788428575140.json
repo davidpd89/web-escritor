@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Maria Triquell y Ana Petisco García firman El Mago de Oz: 8 mágicos pop ups (Cuentos y ficción), con 24 páginas. Encaja con público infantil y lectura compartida; no encaja con quien busque novela juvenil larga.",
+      "texto": "Maria Triquell y Ana Petisco García adaptan El Mago de Oz: 8 mágicos pop ups (Cuentos y ficción) a un álbum infantil de fantasía y aventuras. Las 24 páginas y los 8 pop ups marcan una lectura breve, pensada para mirar y desplegar.",
       "evidencias": [
         "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el formato disponible para El Mago de Oz: 8 mágicos pop ups (Cuentos y ficción), de Maria Triquell y Ana Petisco García. Las 24 páginas y los pop ups se manipulan mejor en papel rígido, con lectura compartida y cuidado al abrir cada desplegable. Es un formato pensado para mirar y tocar, no para leer en pantalla.",
+      "texto": "Maria Triquell y Ana Petisco García firman El Mago de Oz: 8 mágicos pop ups (Cuentos y ficción), con ISBN 9788428575140. Editorial San Pablo lo fecha el 2026-09-01 y lo presenta en castellano en 24 páginas. Va encuadernado en tapa dura e incorpora los 8 pop ups; no hay versión en tapa blanda ni en Kindle.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "isbn13",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mago de Oz: Escenas pop up en 3D (Cuentos y ficción) comparte historia, colección y recurso pop up. El Mago de Oz: 8 mágicos pop ups (Cuentos y ficción) concreta su propuesta en 8 pop ups.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788428575096"
       ]
     }
   ],

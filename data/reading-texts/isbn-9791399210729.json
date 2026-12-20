@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que buscan una novela extensa, de 390 páginas, firmada por Eva Zamora Zamora. Quien busque una lectura breve o un libro infantil, pese a la mención a los niños en el título, encontrará aquí otra propuesta.",
+      "texto": "Donde callan los niños, de Eva Zamora Zamora, se sitúa en el misterio con una extensión de 390 páginas. Su título centra la atención en los niños que callan, dato que marca el tono del relato frente a una intriga planteada desde un adulto.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Imágica Ediciones viene solo en tapa blanda, un formato más llevadero que la tapa dura para sostener y transportar las 390 páginas de Donde callan los niños durante varias sesiones. Encaja mejor para leer en casa o llevar en la mochila que para quien busca leer en el móvil o escuchar, porque no figura edición en Kindle ni en audiolibro entre los formatos disponibles.",
+      "texto": "Imágica Ediciones publica Donde callan los niños en tapa blanda, con 390 páginas. También consta en Kindle, así que la alternativa a ese volumen impreso es la lectura digital de la misma obra de Eva Zamora Zamora.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aberración, de Santiago López de Hoyos, comparte vecindad de catálogo con Donde callan los niños. Frente a ese título de una sola palabra, el de Eva Zamora Zamora apunta desde la portada a unos niños y a su silencio como centro del misterio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399297508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a0c356d293d2572",
+  "fuente_hash": "59a134242cf735a6",
   "origen": "meta-web"
 }

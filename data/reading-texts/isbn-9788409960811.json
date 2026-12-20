@@ -1,28 +1,47 @@
 {
   "id": "isbn-9788409960811",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la inversión y en la relación del inversor con Wall Street. Su orientación económica responde a una búsqueda diferente de la de quienes desean leer sobre gestión de equipos, organización empresarial o transformación digital.",
+      "texto": "Fernando Rodríguez González se sitúa dos pasos por detrás de Wall Street como inversor no tan inteligente. El libro se clasifica en Economía y empresa y se incluye en autoayuda y economía. Son 376 páginas en castellano sobre inversión.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 376 páginas y permite realizar anotaciones directamente sobre el texto durante la lectura. Kindle ofrece una alternativa para consultar el contenido económico desde dispositivos compatibles sin transportar el ejemplar impreso.",
+      "texto": "Wall Street figura en el subtítulo de una edición de 376 páginas en tapa blanda, también disponible en Kindle. Fernando Rodríguez González firma autoría y edición en castellano, con fecha 2026-12-01. El ISBN impreso es 9788409960811.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "AHORA, AHORRA: Defensa teórica y práctica del ahorro en diez argumentos (Acción Empresarial), de Carlos Rodriguez Braun y Jose Ra Iturriaga, defiende el ahorro frente a Wall Street. La aventura del trabajo: 22 (Prismas), de Fernando Díez Rodríguez, desplaza el tema al trabajo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411188135",
+        "isbn-9791388130168"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eaa34ab7ce8da236",
-  "origen": "chatgpt-web"
+  "fuente_hash": "abde50c5f53c3fdd",
+  "origen": "meta-web"
 }

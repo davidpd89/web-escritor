@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan poemarios breves y siguen la voz de Pedro Zubiaurre en No os llamo siervos, con 118 páginas para lectura pausada. No encaja con quien busca un manual técnico o una novela histórica, porque el texto trabaja verso y no explicación didáctica ni relato largo.",
+      "texto": "Pedro Zubiaurre titula su libro de poesía No os llamo siervos, una frase en segunda persona del plural. Quien lee poesía en castellano y se detiene en ese tono de interpelación tiene aquí 118 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 118 páginas que recoge No os llamo siervos. Ese formato ligero se guarda en el bolsillo y permite releer poemas sueltos sin pantalla.",
+      "texto": "No os llamo siervos, de Pedro Zubiaurre, se publica en tapa blanda. Uno Editorial lo presenta en castellano con 118 páginas de poesía. Sin otro formato citado, ese volumen es la forma de leerlo.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "titulo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colindancias, de Pedro Juan Rivera, y Cuando el amor llega, de Pedro Vasquez, comparten con este libro autores llamados Pedro y títulos breves. No os llamo siervos, de Pedro Zubiaurre, se diferencia porque su título interpela a un vosotros y nombra a los siervos. Frente al amor que anuncia Cuando el amor llega, aquí el eje verbal es llamar o no llamar siervos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781105710711",
+        "isbn-9781365426162"
       ]
     }
   ],

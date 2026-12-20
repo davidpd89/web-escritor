@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "176 páginas de narrativa contemporánea de Rosa Chávez Yacila, editadas por Caballo de Troya, encajan con quien busca una novela actual de extensión contenida. Quien quiera fantasía, ciencia ficción, misterio o un manual práctico encontrará un planteamiento distinto.",
+      "texto": "Rosa Chávez Yacila firma Las nerviosas, título en plural femenino publicado por Caballo de Troya. La editorial lo incluye en familia y crianza y en narrativa contemporánea. Esa doble ubicación lo acerca a lecturas sobre vínculos familiares dentro de la narrativa actual.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
         "autores",
-        "editorial"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Caballo de Troya lo ofrece en tapa blanda, un formato ligero para sus 176 páginas y cómodo para llevar varios días. Para leer en el móvil o en un lector electrónico habría que esperar otra edición, porque los formatos disponibles se limitan al papel.",
+      "texto": "Caballo de Troya publica Las nerviosas en tapa blanda y en castellano. El volumen tiene 176 páginas.",
       "evidencias": [
         "editorial",
+        "titulo",
         "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Papá nos quiere, de Leticia G. Domínguez, pone al padre en el título, mientras Rosa Chávez Yacila titula Las nerviosas en plural femenino. Ama de casa (Narrativa), de Maria Roig, marca Narrativa entre paréntesis, marca que no lleva Las nerviosas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788417417642",
+        "isbn-9788426424785"
       ]
     }
   ],

@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ni vivos ni muertos (Edición actualizada) / Neither Alive Nor Dead (Updated Edition), de Federico Mastrogiovanni, encaja con lectores adultos interesados en el ensayo y en la actualidad política. No encaja con quien busque una novela ni con quien prefiera un texto breve y ligero, porque se trata de un ensayo de 298 páginas.",
+      "texto": "Ni vivos ni muertos (Edición actualizada) / Neither Alive Nor Dead (Updated Edition), de Federico Mastrogiovanni, pertenece al ensayo y se relaciona con la política y la actualidad. Su título plantea una situación definida por la imposibilidad de establecer una condición entre la vida y la muerte, mientras que la editorial también lo vincula con la narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 298 páginas, y resulta manejable para la lectura continuada en casa o fuera de ella. Al ser el único formato ofrecido, la elección se reduce a esa edición de PRH Grupo Editorial, sin versión en tapa dura, Kindle ni audiolibro.",
+      "texto": "PRH Grupo Editorial presenta Ni vivos ni muertos (Edición actualizada) / Neither Alive Nor Dead (Updated Edition) en tapa blanda, con 298 páginas en castellano. Esta publicación de Federico Mastrogiovanni se identifica expresamente como edición actualizada y lleva el ISBN 9798890987563.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contra la España vacía (Hispánica), de Sergio del Molino, comparte con Ni vivos ni muertos (Edición actualizada) / Neither Alive Nor Dead (Updated Edition) su vinculación con asuntos de interés social y político. La diferencia está en el objeto anunciado: Sergio del Molino identifica España y el debate sobre el territorio, mientras que Federico Mastrogiovanni presenta una situación expresada mediante la oposición entre estar vivo y estar muerto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788420460512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c39d95dad73fb1e8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,57 +4,65 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren filosofía en forma de cartas sobre el tiempo, la muerte, la serenidad y los vicios. No encaja con quien busque una narración seguida, porque son 124 epístolas entre maestro y discípulo.",
+      "texto": "Interesados en el diálogo epistolar entre maestro y discípulo sobre el tiempo, la muerte y la serenidad hallan aquí las 124 cartas de Séneca. La obra reúne reflexiones redactadas cuando el autor rondaba los setenta años.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Clásicos Arpa reúne el texto completo de Cartas a Lucilio: Edición íntegra, de Séneca, en una edición en tapa blanda de 656 páginas. Publicada en castellano con fecha 2026-11-04 e ISBN 9791388182495, conserva las 124 epístolas dirigidas a Lucilio. Frente a selecciones parciales, su rasgo verificable en la ficha es ofrecer la correspondencia íntegra en un solo tomo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Cuestiones sobre los vicios, la libertad interior y el paso de los siglos articulan estas epístolas desde la tradición estoica. El enfoque combina el vínculo con Lucilio y la proyección de un autor nacido en Córdoba y muerto en Roma.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Cartas a Lucilio: Edición íntegra reúne las 124 epístolas en una nueva traducción a cargo de Antonio Cascón Dorado. La edición de Clásicos Arpa es en tapa blanda, en castellano y tiene 656 páginas.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "editorial",
-        "edicion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Séneca dirige a Lucilio una conversación filosófica sobre cómo vivir mejor. Trata el paso del tiempo, la cercanía de la muerte, la conquista de la serenidad y los vicios que limitan la libertad.",
-      "evidencias": [
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 656 páginas se prestan a subrayar y a leer por epístolas en casa. En Kindle, el mismo texto se lleva en el móvil y facilita retomar una carta concreta fuera de casa.",
+      "texto": "Tapa blanda reúne las 656 páginas de Clásicos Arpa, mientras que el catálogo incluye también Kindle y Audiolibro. La referencia impresa corresponde a la publicación del 2026-11-04.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Cartas a Lucilio: 89 (Los pequeños libros de la sabiduría), también de Séneca, por compartir autor y destinatario en el título. Frente a De la brevedad de la vida: 233 (Los pequeños libros de la sabiduria), esta edición íntegra abarca 124 epístolas y más temas.",
+      "texto": "De la brevedad de la vida: 233 (Los pequeños libros de la sabiduria), de Séneca acota el debate sobre el tiempo en un formato breve, mientras Cartas a Lucilio: Edición íntegra reúne 124 epístolas en 656 páginas. Con Sobre la ira (Ars Brevis), de Séneca, la distinción pasa por el monográfico frente a la correspondencia completa.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791399285024",
-        "isbn-9791399285062"
+        "isbn-9791399285062",
+        "isbn-9788410989818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ad11da5c1087caf",
-  "origen": "meta-web"
+  "fuente_hash": "c1241d70960531dc",
+  "origen": "gemini-web"
 }

@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que ya siguen la serie y quieren continuar con los volúmenes 4 y 5 en un solo pack. No encaja con quien empiece desde cero o busque una novela sin dibujos, porque el título lo identifica como los volúmenes 4 y 5 y la editorial lo incluye en cómic y novela gráfica.",
+      "texto": "Los volúmenes 4 y 5 de ¡Va-va-vampiro en los baños! vienen reunidos en este pack de Hiromasa Okujima. Quien sigue la serie y quiere esos dos tomos juntos, en vez de sueltos, tiene aquí esa reunión.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 400 páginas que reúnen dos volúmenes en un mismo tomo. Ese formato sirve para leer la continuación seguida en casa y para llevarla sin cargar con dos volúmenes separados.",
+      "texto": "Pack ¡Va-va-vampiro en los baños! vol. 4 y 5 reúne 400 páginas en tapa blanda porque junta dos volúmenes de Hiromasa Okujima. Ediciones Tomodomo lo publicó el 23 de noviembre de 2026 con ISBN 9791399277746, sin formato digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Iruma-Kun, En el Instituto Demoniaco 19 también es un tomo numerado de una serie de cómic juvenil. Este pack agrupa los volúmenes 4 y 5 de Hiromasa Okujima, mientras que aquel es una entrega suelta, la 19.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388450389"
       ]
     }
   ],

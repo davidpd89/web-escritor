@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan romance en cómic y siguen True beauty. No encaja con quien quiere una historia autoconclusiva, porque el título lo identifica como el n.º 7 y pide el recorrido previo.",
+      "texto": "YAONGYI sitúa True beauty en un tomo que el título identifica como el n.º 7. Romance y público juvenil en cómic son las coordenadas de esta entrega de la serie.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se vende en tapa blanda, práctica para leer y guardar con los demás tomos de YAONGYI. Con 272 páginas, es un volumen grueso en papel, pensado para una lectura seguida más que para llevar ligero.",
+      "texto": "272 páginas contiene True beauty 07: 7 en la edición de Norma Editorial en tapa blanda. Es el único formato recogido para este volumen.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "autores"
+        "titulo",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "True beauty 10, también de YAONGYI, permite seguir la misma serie en un tomo posterior. MY secretly hot husband 04: 4 comparte el romance en cómic seriado, pero cambia de autores a HARARA, Gabi Nam y JUNGYEON.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467980684",
+        "isbn-9788467975093"
       ]
     }
   ],

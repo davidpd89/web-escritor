@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere un plan sencillo para alcanzar la riqueza contado en 256 páginas, con el enfoque de autoayuda y economía de David Bach. No encaja con quien busca novela o relato de ficción, porque El millonario automático: Un plan poderoso y sencillo para alcanzar la riqueza (Divulgación) es divulgación práctica publicada por Aguilar.",
+      "texto": "El millonario automático: Un plan poderoso y sencillo para alcanzar la riqueza (Divulgación), de David Bach, plantea la creación de riqueza mediante un plan de actuación. Su enfoque combina economía y desarrollo personal, con las finanzas como asunto central. Está orientado a quienes buscan una propuesta práctica relacionada con sus objetivos económicos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores",
         "categorias",
-        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, en la edición de Aguilar de 256 páginas. Ese formato facilita subrayar, prestar y tenerlo a mano para consultar el plan, sin depender del móvil.",
+      "texto": "El millonario automático: Un plan poderoso y sencillo para alcanzar la riqueza (Divulgación) tiene 256 páginas en tapa blanda. Aguilar publica esta edición en castellano, firmada por David Bach. El volumen impreso contiene la propuesta de planificación económica anunciada en el título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Como ser millonario: Una historia verídica. Tú también puedes serlo, de Antonio Prieto, comparte con El millonario automático: Un plan poderoso y sencillo para alcanzar la riqueza (Divulgación) el objetivo de alcanzar riqueza económica. La diferencia está en el planteamiento: Antonio Prieto anuncia una historia real, mientras que David Bach presenta un plan para conseguir ese objetivo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409859313"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6f3652c3c20b3257",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

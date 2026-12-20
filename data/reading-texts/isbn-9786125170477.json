@@ -1,32 +1,45 @@
 {
   "id": "isbn-9786125170477",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para lectores de Manuales y formación que necesitan un texto de 134 páginas sobre Seguridad transfusional y riesgos infecciosos en la Amazonía peruana: El desafío de Loreto, de Alberto Ríos Pezo. Quien busque ficción o un manual no centrado en ciencia y en la edición de Caduceus no encaja.",
+      "texto": "Seguridad transfusional y riesgos infecciosos en la Amazonía peruana: El desafío de Loreto, de Alberto Ríos Pezo, ofrece formación técnica sobre riesgos infecciosos en transfusiones en Loreto. Sus 134 páginas editadas por Caduceus concentran el contenido en un ámbito sanitario especializado.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La Tapa blanda de Caduceus deja sus 134 páginas a mano para consulta en mesa; el Kindle permite llevar el mismo contenido en el móvil y buscar términos.",
+      "texto": "Entre Tapa blanda y Kindle, la edición de Caduceus con 134 páginas corresponde al volumen físico de Seguridad transfusional y riesgos infecciosos en la Amazonía peruana: El desafío de Loreto. El formato Kindle mantiene el mismo texto de referencia identificado con el ISBN 9786125170477.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
         "numero_paginas",
-        "titulo"
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atención enfermera al paciente con enfermedad de Parkinson: movilidad, seguridad y calidad de vida, de María de los Ángeles Martínez Graus y Prevención de riesgos ambientales (Seguridad y Medio Ambiente), de Pedro Mas Alique se aproximan por su enfoque de seguridad y protocolos. Frente a ellos, el trabajo de Alberto Ríos Pezo centra la exposición en las transfusiones y los riesgos infecciosos de Loreto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428371162",
+        "isbn-9791388402180"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6dd780d9c7d3229b",
-  "origen": "meta-web"
+  "fuente_hash": "652aa2b3ddb092bf",
+  "origen": "gemini-web"
 }

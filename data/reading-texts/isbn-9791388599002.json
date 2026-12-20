@@ -4,33 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía que siguen historias con criaturas prohibidas, profecías y círculos del Inframundo alrededor de Naya Everhart. No encaja con quien quiere narrativa contemporánea realista sin Luz y Oscuridad ni castigo por pecado.",
+      "texto": "Naya Everhart protagoniza un relato de fantasía centrado en criaturas prohibidas, condenas antiguas y un descenso por los círculos del Inframundo. Quien busque una trama urbana con un hospital como punto de partida y secretos entre Luz y Oscuridad encontrará el foco de la obra.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone fantasía con Naya Everhart, que trabaja en un hospital y ve resquebrajarse su mundo tras un encuentro imposible con un desconocido misterioso. A partir de ahí aparecen criaturas prohibidas, condenas antiguas y profecías, con una atracción creciente y la búsqueda por círculos del Inframundo que pone en juego su identidad.",
+      "texto": "Criaturas perseguidas hasta la extinción y una atracción ligada al desequilibrio entre Luz y Oscuridad articulan esta novela de C. A. Palroy. El relato parte de un hospital y avanza hacia los círculos del Inframundo, con condenas antiguas y profecías que condicionan a Naya Everhart.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece Tapa blanda, con 380 páginas, de Aliar 2015 Ediciones, S.l. Ese tamaño en tapa blanda aguanta bien la lectura continuada de una novela larga de fantasía.",
+      "texto": "Aliar 2015 Ediciones publica Cuando nos creíamos eternos en tapa blanda con 380 páginas en castellano. Es el único formato que figura en el catálogo para esta edición fechada el 2026-10-27.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "61c47e2dbb34c388",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

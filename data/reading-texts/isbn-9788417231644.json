@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de relatos con elementos de terror y fantasía, en un volumen de 190 páginas. Quien busque una novela larga y continua puede preferir otra lectura, porque Iván Humanes Bespín aparece aquí vinculado al relato.",
+      "texto": "Iván Humanes Bespín firma El libro rojo: 158 (Biblioteca Golpe de dados), identificado por el título como el n.º 158 de Biblioteca Golpe de dados. Sus 190 páginas lo colocan en una extensión media para leerlo por piezas.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa blanda para El libro rojo: 158 (Biblioteca Golpe de dados). Con 190 páginas, es un formato manejable para leer por piezas, marcar páginas y volver a un relato concreto sin cargar un libro pesado.",
+      "texto": "Libros del Innombrable publica El libro rojo: 158 (Biblioteca Golpe de dados) solo en tapa blanda, en castellano. El volumen reúne 190 páginas y corresponde al n.º 158 de Biblioteca Golpe de dados, dato que ayuda a ubicarlo en la colección. No figura en tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Horrores invisibles: 13 (centellas) comparte un imaginario de horror anunciado desde el título. El libro rojo: 158 (Biblioteca Golpe de dados), de Iván Humanes Bespín, se distingue por el color rojo como elemento central de su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419550187"
       ]
     }
   ],

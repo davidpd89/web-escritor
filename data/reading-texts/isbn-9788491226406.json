@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuada para lectura infantil con gusto por la fantasía y las aventuras, Ranuja, la NO bruja se resuelve en 128 páginas. Vanesa Pérez-Sauquillo plantea un recorrido corto que encaja peor con lectores adultos que busquen tramas densas.",
+      "texto": "Ranuja, la NO bruja, de Vanesa Pérez-Sauquillo, es una lectura infantil de fantasía y aventuras. El título presenta a Ranuja mediante una negación de su condición de bruja, un contraste que define la identidad anunciada del personaje. La obra combina ese elemento fantástico con una orientación hacia la aventura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editada en tapa blanda con 128 páginas, resulta cómoda para que un lector joven la sostenga y la termine en pocas sesiones. Quien priorice la lectura en tableta o el audiolibro no dispone de esos formatos en este catálogo.",
+      "texto": "Santillana Educación publica Ranuja, la NO bruja en tapa blanda, con 128 páginas. La edición en castellano de Vanesa Pérez-Sauquillo lleva el ISBN 9788491226406. El volumen corresponde a la publicación de Santillana Educación del 2026-06-05.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Baby Unicorns 2 - Nora y Chispas: Unidas por la magia, de Vanesa Pérez-Sauquillo, comparte con Ranuja, la NO bruja el uso de personajes vinculados a elementos mágicos. La diferencia está en el motivo central: Baby Unicorns 2 - Nora y Chispas: Unidas por la magia presenta una unión mediante la magia, mientras que Ranuja, la NO bruja define a su protagonista mediante la negación de ser bruja.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419868756"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "02725c1335386b8c",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

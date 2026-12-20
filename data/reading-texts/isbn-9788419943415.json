@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manuel Saiz plantea Historia de mis muertos: (Una tanatografía): 46 (Paralajes) entre biografías y memorias y ensayo, en 176 páginas. Quien prefiera ficción o evite el tema de los muertos que anuncia el título encontrará un enfoque personal y reflexivo.",
+      "texto": "Manuel Saiz escribe Historia de mis muertos: (Una tanatografía): 46 (Paralajes) en 176 páginas. El subtítulo Una tanatografía y el posesivo mis muertos marcan una memoria centrada en sus muertos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Historia de mis muertos: (Una tanatografía): 46 (Paralajes), de Manuel Saiz, tiene 176 páginas entre biografías y memorias y ensayo, una extensión que en tapa blanda de Libros de la Resistencia se lee en pocas sesiones y se anota con facilidad. Al ser el único formato disponible, encaja mejor para quien prefiere subrayar en papel y guardar un volumen ligero que para quien lee en pantalla.",
+      "texto": "Con fecha de 10 de enero de 2026, Libros de la Resistencia publica en castellano las 176 páginas de Historia de mis muertos: (Una tanatografía): 46 (Paralajes) en tapa blanda. El ISBN 9788419943415 identifica esa única presentación, sin Kindle ni audiolibro recogidos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "editorial",
         "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "editorial"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Memorias de sobremesa: 93 (NoFicción) también se anuncia como memorias, con sobremesa como escena. Manuel Saiz, en Historia de mis muertos: (Una tanatografía): 46 (Paralajes), pone los muertos y la tanatografía en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410476653"
       ]
     }
   ],

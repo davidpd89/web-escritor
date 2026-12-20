@@ -4,25 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que quieren un libro de David Cruz de 180 páginas. Quien busque una novela con trama continua encontrará otro tipo de lectura, marcada como Poesía en el título.",
+      "texto": "David Cruz reúne poesía bajo el título Cine Fractal (07) (Poesía), publicado por New Aleph el 2024-07-15. Son 180 páginas, una extensión amplia para un poemario. El cine y lo fractal del título marcan el imaginario anunciado antes de abrirlo.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cine Fractal (07) (Poesía), de David Cruz, se compra en tapa blanda de New Aleph, en castellano y con 180 páginas. En poesía, el papel facilita abrir por cualquier punto, señalar poemas concretos y releerlos sin depender de la pantalla del móvil. Quien busque una lectura breve para llevar encima debe valorar que son 180 páginas en un solo ejemplar físico.",
+      "texto": "New Aleph lo edita en tapa blanda y suma 180 páginas. Es el único formato disponible.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor y filosofía, de Gerardo Mora Pérez, pone dos sustantivos abstractos en el título. Cine Fractal (07) (Poesía) pone el cine y lo fractal, con la indicación Poesía entre paréntesis.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781387112449"
       ]
     }
   ],

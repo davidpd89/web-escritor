@@ -4,22 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea breve, en un libro de Andrea Toribio de 152 páginas. Su extensión permite leerlo en pocas sesiones. No encaja con quien prefiera una novela extensa o un texto de no ficción.",
+      "texto": "Andrea Toribio titula Niños del futuro una obra de narrativa contemporánea de 152 páginas. Quien busca un volumen breve de La Navaja Suiza Editores, publicado el 2024-02-21, tiene aquí esa medida.",
       "evidencias": [
-        "categorias",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Niños del futuro, de Andrea Toribio, se ofrece en tapa blanda de La Navaja Suiza Editores. Con 152 páginas, cabe en un bolso y se sostiene con una mano en trayectos cortos. Para quien lo lea en casa y lo preste después, la cubierta flexible es suficiente y es el formato en papel disponible.",
+      "texto": "152 páginas únicamente en tapa blanda dejan Niños del futuro sin alternativa en Kindle ni audiolibro, así que la lectura queda ligada al ejemplar impreso de La Navaja Suiza Editores. Esa edición en castellano se identifica con el código 9788412765021 y mantiene una extensión breve, manejable de una sentada frente a volúmenes mucho más gruesos de narrativa contemporánea.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cobertizo, de Pablo Gutiérrez, aparece junto a Niños del futuro entre títulos de narrativa contemporánea breve. El libro de Andrea Toribio se separa por sus 152 páginas y por publicarlo La Navaja Suiza Editores.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410234123"
       ]
     }
   ],

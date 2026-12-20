@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para niñas y niños que disfrutan de álbumes con animales y humor visual, como Diez gatos aburridos (colección O), de Txabi Arnal Gil. Con 40 páginas en tapa dura, no encaja con quien busca novela juvenil o texto largo sin ilustración.",
+      "texto": "Diez gatos aburridos (colección O), de Txabi Arnal Gil, es un libro infantil cuyo título presenta a diez gatos unidos por una misma situación: el aburrimiento. Pertenece a la colección O de OQO Editora y sitúa a estos animales en el centro de su propuesta.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Diez gatos aburridos (colección O), de Txabi Arnal Gil, solo está en tapa dura en OQO Editora con 40 páginas. El cartoné protege las 40 páginas del uso repetido y deja el libro abierto en mesa para ver ilustraciones. En castellano y con fecha de publicación 2026-10-24, es una edición manejable para estantería infantil.",
+      "texto": "OQO Editora publica Diez gatos aburridos (colección O) en tapa dura, con 40 páginas en castellano. La edición de Txabi Arnal Gil, fechada el 24 de octubre de 2026, corresponde a un volumen infantil de la colección O.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
         "formatos_disponibles",
+        "numero_paginas",
         "idioma",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Doce gatos celebran la Navidad, de Alison Ritchie, comparte con Diez gatos aburridos (colección O) la presencia de un grupo de gatos como protagonistas anunciados. Alison Ritchie sitúa a doce gatos en una celebración navideña, mientras que Txabi Arnal Gil presenta a diez gatos definidos por su aburrimiento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788414074800"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1d57eb74dd5884e1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

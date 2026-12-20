@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El duelo en tiempos de pandemia. Un acercamiento psicoanalítico encaja con lectores adultos interesados en psicología y en el duelo vivido durante la pandemia. No encaja con quien busque un relato personal de duelo ni con quien prefiera un manual de autoayuda sin marco psicoanalítico.",
+      "texto": "El duelo durante la pandemia es el objeto de estudio de El duelo en tiempos de pandemia. Un acercamiento psicoanalítico, de Eduardo Pérez Carrasco. La obra aborda este proceso desde el psicoanálisis y se sitúa entre la psicología y el ensayo, con un enfoque de reflexión sobre la pérdida.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 176 páginas permiten una lectura pausada del ensayo de Eduardo Pérez Carrasco. Al ser el único formato disponible, la edición de RIL Editores en castellano es la opción para esa lectura.",
+      "texto": "El duelo en tiempos de pandemia. Un acercamiento psicoanalítico tiene 176 páginas en la edición de tapa blanda de RIL Editores. El volumen está publicado en castellano, lleva el ISBN 9789560116246 y tiene fecha editorial de enero de 2024.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "autores",
+        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Duelo e inteligencia artificial (A los cuatro vientos): 123, de José Carlos Bermejo Higuera, comparte con El duelo en tiempos de pandemia. Un acercamiento psicoanalítico el estudio del duelo, pero lo relaciona con la inteligencia artificial. El psicoanalisis en tiempos de vertigo, de Julio Moreno, coincide en la perspectiva psicoanalítica y en la referencia a un contexto temporal, mientras que Eduardo Pérez Carrasco delimita su estudio a la pandemia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788433039545",
+        "isbn-9789508929488"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3446f5a5adc0e99a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

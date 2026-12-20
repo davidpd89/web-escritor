@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere entender qué es la ansiedad sin tecnicismos innecesarios. Así es la ansiedad: 256 (Serendipity), de David A. Clark, figura en Desarrollo personal y Psicología. No encaja con quien necesita un manual de intervención clínica extenso.",
+      "texto": "David A. Clark centra Así es la ansiedad: 256 (Serendipity) en la ansiedad, dentro de Desarrollo personal y Psicología. El número 256 y Serendipity lo separan de Amar sin ansiedad: Cómo pasar de la inseguridad a la calma en tus relaciones (Autoayuda y superación), centrado en relaciones. Sus 192 páginas marcan una extensión contenida para un título de Desclée de Brouwer sobre ese tema.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda. Con 192 páginas resulta manejable para leer por capítulos y releer lo marcado. La edición en tapa blanda de Desclée de Brouwer lo hace cómodo para llevar a terapia o clase.",
+      "texto": "192 páginas reúne Desclée de Brouwer en tapa blanda para Así es la ansiedad: 256 (Serendipity). No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amar sin ansiedad: Cómo pasar de la inseguridad a la calma en tus relaciones (Autoayuda y superación), de Emma Iglesias, también nombra la ansiedad, pero la lleva a las relaciones. Abrazar la tormenta: Mi viaje a través de la ansiedad y las herramientas que me ayudaron a recuperar mi vida, de Sergio Bobante Fernández, se presenta desde una experiencia personal, frente al planteamiento de David A. Clark.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410908789",
+        "isbn-9788408317562"
       ]
     }
   ],

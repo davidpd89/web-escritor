@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Capitán Nemo, aventuras y ciencia ficción en cómic marcan Mobilis: Mi vida con el Capitán Nemo (Cómic) para público juvenil. Quien busque una novela sin dibujos o un relato realista encontrará otro lenguaje.",
+      "texto": "Juni Ba firma Mobilis: Mi vida con el Capitán Nemo (Cómic), con el Capitán Nemo en el centro del título. Dibbuks lo sitúa entre cómic, aventuras y ciencia ficción para público juvenil.",
       "evidencias": [
+        "autores",
         "titulo",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mobilis: Mi vida con el Capitán Nemo (Cómic), de Juni Ba, se edita en tapa dura con 160 páginas en Dibbuks. La cubierta rígida protege las esquinas en un cómic juvenil de aventuras y ciencia ficción pensado para hojear, releer y conservar, frente a una lectura en pantalla que no figura entre los formatos disponibles.",
+      "texto": "160 páginas en tapa dura conviven con Kindle en la edición de Dibbuks en castellano. Corresponde a Mobilis: Mi vida con el Capitán Nemo (Cómic), de Juni Ba, fechada el 4 de marzo de 2026. La opción impresa es en tapa dura de 160 páginas, frente al archivo Kindle.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Incal (Integral), de Alejandro Jodorowsky, MOEBIUS, se presenta como integral, mientras Mobilis: Mi vida con el Capitán Nemo (Cómic) se presenta desde una vida con el Capitán Nemo. Ambos quedan en el cómic de ciencia ficción según sus títulos y firmas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416709298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62ad2a78bfedf55e",
+  "fuente_hash": "c281e713a28415b9",
   "origen": "meta-web"
 }

@@ -1,30 +1,44 @@
 {
   "id": "isbn-9791388465079",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia esgrima histórica y quiere entender las cien conclusiones para el examen de Maître según Luis Pacheco de Narváez. No encaja con quien busca ocio y tiempo libre actual o ficción narrativa; es un manual de Agea Editora centrado en la práctica de las armas.",
+      "texto": "Quienes buscan un tratado sobre el examen de Maître en la práctica de las armas encuentran en la obra de Luis Pacheco de Narváez una referencia técnica centrada en cien conclusiones. La edición de Agea Editora se dirige a lectores interesados en formación especializada y en las etiquetas de ensayo, historia y tiempo libre que la propia editorial asocia a este volumen.",
       "evidencias": [
-        "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 135 páginas en edición de Agea Editora. Ese formato permite subrayar, marcar las formas de saber y llevarlo a sala de entrenamiento sin depender de pantalla.",
+      "texto": "Con 135 páginas en tapa blanda, el catálogo de Agea Editora ofrece esta edición publicada el 2026-10-22 como única opción de lectura. No figuran alternativas digitales ni en tapa dura para Méthode simple et nouvelle pour passer l’examen de Maître dans la pratique des armes: et comprendre ses cent conclusions, ou formes de savoir.: 11 (Minor).",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Atención e información a los viajeros del autobús o autocar-TMVI0015, de María Luisa Peláez Recio, este título comparte el enfoque de manual práctico pero cambia el objeto de estudio hacia la esgrima y el examen de Maître. Con Cocina sana-HOTR0009, de Miguel Ángel Cañedo Fernández, se asemeja en la estructura de guía aplicada, aunque allí el terreno es culinario y no el de las cien conclusiones de Luis Pacheco de Narváez.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788411354608",
+        "isbn-9791388586477"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31059efb450775b1",
-  "origen": "meta-web"
+  "fuente_hash": "e5a1de67f69a6f1e",
+  "origen": "gemini-web"
 }

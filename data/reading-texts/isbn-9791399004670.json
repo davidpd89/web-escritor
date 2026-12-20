@@ -4,9 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la cultura pop y en la figura que nombra el título, abordada por Daniel María como relato mitómano. Sus 196 páginas no plantean una novela ni una biografía extensa de consulta, sino una lectura ensayística de extensión media. Quien busque datos biográficos ordenados o ficción con personajes inventados encontrará otro enfoque.",
+      "texto": "Cher y su condición de diosa del pop centran Efecto Cher: 3 (Perseidas), de Daniel María. El subtítulo lo define como un relato mitómano, en 196 páginas.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
         "numero_paginas"
@@ -14,11 +13,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kaótica Libros lo edita en tapa blanda, de 196 páginas, una extensión cómoda para leer en pocas sesiones. La cubierta flexible permite llevarlo en bolso o mochila y prestarlo sin el peso de un tomo de arte. Para regalar a un aficionado al pop funciona como libro personal, no como volumen ilustrado de mesa.",
+      "texto": "Kaótica Libros fechó el 2025-09-01 la salida en tapa blanda y castellano. Son 196 páginas con ISBN 9791399004670 dentro de Perseidas. No aparecen Kindle, audiolibro ni tapa dura.",
       "evidencias": [
         "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Número cero: Bob Dylan: retrato de un hombre invisible: 371, de Eduardo Jordá, también retrata a una figura musical nombrada en el título. Daniel María se diferencia porque habla de efecto y de relato mitómano sobre Cher.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388056192"
       ]
     }
   ],

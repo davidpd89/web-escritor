@@ -1,27 +1,39 @@
 {
   "id": "isbn-9788414067215",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los aficionados a los perros que quieran curiosear rasgos de conducta tienen en Test de personalidad perruna: Descubre lo que realmente piensa tu perro, de Alison Davies, una lectura ligera. Quienes busquen adiestramiento clínico o narrativa literaria quedarán fuera de su foco.",
+      "texto": "Alison Davies propone Test de personalidad perruna: Descubre lo que realmente piensa tu perro para quien convive con un perro. El eje es la personalidad perruna, planteada como test desde el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 127 páginas se presentan únicamente en Tapa dura, un formato resistente para consultar sobre la mesa o entregar como detalle. Quien priorice lectura en el móvil, formato digital o escucha no dispone de esas alternativas.",
+      "texto": "Patas publica Test de personalidad perruna: Descubre lo que realmente piensa tu perro en tapa dura, con 127 páginas. No consta tapa blanda ni Kindle entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida es mejor con gatos, de Helen Redding, comparte el foco en animales de compañía. Test de personalidad perruna: Descubre lo que realmente piensa tu perro cambia gatos por perro y lo plantea como test de personalidad.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414073469"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1a46d5a00585d513",
-  "origen": "gemini-web"
+  "fuente_hash": "f38b6095b0ba500a",
+  "origen": "meta-web"
 }

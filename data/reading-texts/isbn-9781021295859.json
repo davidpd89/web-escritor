@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee historia militar sobre Flandes y Francia en tiempo de Alejandro Farnese. Alonso Vazquez firma un volumen de 492 páginas; quien busque una síntesis breve o ficción histórica quedará fuera.",
+      "texto": "Flandes y Francia en tiempo de Alejandro Farnese ocupan Guerras De Flandes Y Francia En Tiempo De Alejandro Farnese, Volume 3..., de Alonso Vazquez. Quien sigue esas guerras tiene aquí el Volume 3 identificado en el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para estas 492 páginas, mejor para consulta en mesa. Su extensión pide sesiones largas y un lugar fijo de lectura más que transporte diario.",
+      "texto": "492 páginas suma el Volume 3 en tapa blanda de Legare Street Press. Figura solo en tapa blanda y en castellano.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario De La Isla De Santa Elena: Que Contiene Cuanto Dijo E Hizo Napoleón En El Espacio De Dieziocho Meses; Volume 5 sigue a Napoleón durante dieciocho meses. Guerras De Flandes Y Francia En Tiempo De Alejandro Farnese, Volume 3... trata de guerras en Flandes y Francia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021220721",
+        "isbn-9781021298263"
       ]
     }
   ],

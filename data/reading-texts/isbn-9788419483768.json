@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien hornea en casa y busca un libro de cocina de 152 páginas. Quien prefiera recetas saladas encontrará aquí una propuesta de Kaja Hengstenberg centrada en Cookies & Crumbs (Comerse el mundo).",
+      "texto": "Cookies & Crumbs (Comerse el mundo) pone a Kaja Hengstenberg al frente de un recetario de galletas de Col&col Ediciones. Con 152 páginas y dentro de Comerse el mundo, su alcance es el de un monográfico de cocina, no el de un tratado general de repostería.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura, en la edición de Col&col Ediciones. Ese formato protege mejor Cookies & Crumbs (Comerse el mundo), un libro de cocina de 152 páginas, durante el uso en la encimera, al abrirlo para seguir una receta y al guardarlo junto a otros recetarios.",
+      "texto": "Col&col Ediciones presenta Cookies & Crumbs (Comerse el mundo) en tapa dura, con 152 páginas. Para el recetario de Kaja Hengstenberg no hay tapa blanda ni Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
         "titulo",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Brownies, galletas y otras delicias: Recetas sencillas para disfrutar en compañía: 20 (Sensaciones), de Elisa Calcagno, comparte las galletas como eje. Cookies & Crumbs (Comerse el mundo) pertenece a Comerse el mundo y se limita a ese producto, frente a los brownies que añade el otro título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418735868"
       ]
     }
   ],

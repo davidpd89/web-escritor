@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con quienes buscan lecturas de desarrollo personal centradas en metas y confianza, firmadas por Miguel Sierralta. No es la opción indicada para quien prefiere narrativa histórica, ensayo académico o libros infantiles.",
+      "texto": "Con 212 páginas centradas en el desarrollo personal, el enfoque de Miguel Sierralta apunta a quienes buscan un texto breve sobre metas y autoconfianza. La publicación de Medialuna figura en castellano y en tapa blanda.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial",
+        "formato_edicion",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 212 páginas en tapa blanda, resulta ligero para llevar en mochila y leer en tramos cortos. Al figurar solo en este formato impreso, no cubre lectura en móvil ni escucha en audio.",
+      "texto": "Medialuna comercializa El poder de hacer que las cosas pasen: La magia de creerte capaz y convertir tus sueños en realidad en tapa blanda con 212 páginas. El catálogo no recoge alternativas en tapa dura, Kindle ni audiolibro para este ISBN.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "formato_edicion",
-        "numero_paginas"
+        "formatos_disponibles",
+        "isbn13",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Miguel Sierralta comparte el terreno de la superación con Aprendiendo a crecer desde la magia interior, de Carmen Roca Nadal. Frente a La otra orilla: Lecciones de una vida entre desafíos y aguas abiertas, de Jaime Lomelín Gavaldón, el título de Miguel Sierralta se presenta sin aguas abiertas en su planteamiento.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399265217",
+        "isbn-9786076933695"
       ]
     }
   ],

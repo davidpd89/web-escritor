@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "I. V. Ophelia combina fantasía y romance en 416 páginas bajo el título The Poisoner. Una mordida mortal. Quien evite el romance o busque una lectura breve y realista no encontrará aquí su terreno.",
+      "texto": "The Poisoner. Una mordida mortal (Ficción), de I. V. Ophelia, combina fantasía, romance y aventuras. El título introduce una amenaza mortal relacionada con una mordida, mientras que su clasificación sitúa el componente romántico dentro de una propuesta fantástica de 416 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 416 páginas, la tapa blanda se dobla mejor para leer en casa o de viaje. Kindle evita el peso del tomo y permite seguir la novela en el móvil.",
+      "texto": "Crossbooks publica The Poisoner. Una mordida mortal (Ficción) en tapa blanda y Kindle. La edición impresa de 416 páginas está escrita en castellano y ofrece el formato físico de esta obra de I. V. Ophelia, mientras que Kindle constituye su alternativa digital.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo las ruinas (Ficción), de Sasha Sloan, figura entre las lecturas relacionadas con The Poisoner. Una mordida mortal (Ficción), de I. V. Ophelia. Ambos títulos anuncian situaciones amenazantes, pero el primero remite a unas ruinas y el segundo introduce una mordida mortal en una obra que combina fantasía y romance.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408322719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "29749e36c68eba78",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

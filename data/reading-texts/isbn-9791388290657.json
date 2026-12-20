@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De puño, letra y corazón de Ana Montes encaja con quien busca Poesía en edición breve de 136 páginas de Platero CoolBooks. No encaja si se espera una novela con trama lineal, porque consta como obra poética en tapa blanda.",
+      "texto": "Ana Montes firma De puño, letra y corazón con 136 páginas en castellano que la editorial asocia a novela juvenil. Conviene a quienes buscan un poemario breve con ese marco editorial.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "De puño, letra y corazón solo está en Tapa blanda, con 136 páginas que caben en bolso y permiten subrayar y releer. La edición de Platero CoolBooks se lleva sin batería y sirve para regalo por su encuadernación manejable.",
+      "texto": "Platero CoolBooks publica De puño, letra y corazón en Tapa blanda, con 136 páginas y fecha del 2026-10-01. Al no figurar otros formatos en la ficha, la elección se reduce a ese ejemplar en Tapa blanda.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En relación con Con todo tu corazón: Una oda al amor: 334 (ITES), de Ana Fernández Marín, De puño, letra y corazón comparte el eje afectivo, pero mantiene una extensión de 136 páginas bajo Platero CoolBooks. Frente a Después del corazón, de Ramón, la cercanía temática convive con una ejecución distinta en verso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
         "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387951665",
+        "isbn-9791388391095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fbd15b9263d2193b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

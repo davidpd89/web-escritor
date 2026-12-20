@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en economía, historia y arte y diseño en un volumen breve de 108 páginas. Quien busque una novela, un libro infantil o un tratado extenso de empresa encontrará un enfoque más acotado, firmado por Juan Guerrero-Calderón y Adrián Ferreras.",
+      "texto": "Juan Guerrero-Calderón y Adrián Ferreras cruzan conceptos económicos con el patrimonio artístico en una obra breve de 108 páginas. Resulta pertinente para quien busca leer procesos económicos a través de piezas pictóricas vinculadas al Prado. Combina el enfoque de economía y empresa con referencias de arte y diseño.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
         "numero_paginas",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, en edición de Publicaciones Universidad de León. Sus 108 páginas quedan protegidas para consulta repetida y para regalo, con una presencia más rígida en la estantería que la de una cubierta flexible.",
+      "texto": "Publicaciones Universidad de León edita Una clase de economía en el prado únicamente en tapa dura y en español. Su extensión de 108 páginas corresponde a esta encuadernación publicada el 2026-11-30.",
       "evidencias": [
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se diferencia de La música indie: Una historia cultural, de Chris Deville, porque Una clase de economía en el prado pone el acento en la economía, aunque ambos se relacionan con la historia cultural o general. También contrasta con Half-life. La nueva generación del shooter | Colección Videojuegos Legendarios | Libro XXXVIII, centrado en un videojuego de acción en primera persona.",
+      "texto": "Comparte la intersección entre mercado y obra artística con El tiburón de 12 millones de dólares: La curiosa economía del arte contemporáneo y las casas de subastas. Se aparta de ese título por centrarse en el marco de Una clase de economía en el prado en lugar de las subastas de arte contemporáneo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410574748",
-        "isbn-9788411004862"
+        "isbn-9788434435360"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c8195f27234c26b",
-  "origen": "meta-web"
+  "fuente_hash": "06e122f93e644572",
+  "origen": "gemini-web"
 }

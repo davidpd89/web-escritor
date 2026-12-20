@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La princesa traviesa y el hada de los sueños: Un cuento para ayudar a los niños a dormir en sus camas, de Catalina Carrasco Álvarez-Ossorio, Catalina López Carrasco, encaja con familias que buscan un cuento corto para la hora de dormir. Con 46 páginas y su inclusión en infantil, no encaja con quien quiere una novela juvenil extensa o un libro sin ilustración.",
+      "texto": "La princesa traviesa y el hada de los sueños: Un cuento para ayudar a los niños a dormir en sus camas está pensado para niños que están aprendiendo a dormir en su propia cama. Catalina Carrasco Álvarez-Ossorio y Catalina López Carrasco presentan esta situación mediante un cuento protagonizado por una princesa traviesa y un hada relacionada con los sueños.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura, con 46 páginas de cartoné que resisten manos pequeñas y lecturas repetidas antes de dormir. Ese formato de tapa dura facilita que el libro quede abierto en la mesilla y se conserve para hermanos.",
+      "texto": "Las 46 páginas de La princesa traviesa y el hada de los sueños: Un cuento para ayudar a los niños a dormir en sus camas se presentan en tapa dura. Catalina Carrasco Alvarez-ossorio publica esta edición en castellano. El volumen reúne en esa encuadernación el cuento infantil dedicado al hábito de dormir en la propia cama.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Buenas noches, bosque: Un cuento tierno infantil con rimas para dormir, ideal para bebés y niños pequeños (Buenas Noches, Naturaleza), de Emily Johnson, comparte con La princesa traviesa y el hada de los sueños: Un cuento para ayudar a los niños a dormir en sus camas el objetivo de acompañar el momento de acostarse. La diferencia está en el enfoque: el primero utiliza rimas y una ambientación natural, mientras que el segundo plantea el aprendizaje de dormir en la propia cama mediante una princesa y un hada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409936830",
+        "isbn-9783912159028"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "add1d83149b2b45b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

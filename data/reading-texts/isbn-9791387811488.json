@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marta Solano combina misterio y novela histórica en 400 páginas, con un componente familiar señalado en su clasificación editorial. Quien evite las tramas de suspense o busque una historia breve y contemporánea encontrará otro tipo de lectura.",
+      "texto": "Marta Solano firma una novela de misterio de 400 páginas titulada La ciudad de los girasoles. Quien busca una lectura larga dentro del misterio tiene aquí esa extensión y ese título como referencia.",
       "evidencias": [
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuatrocientas páginas se leen con más comodidad en Kindle si se alterna entre casa y transporte. La tapa blanda conviene para quien prefiera papel y no le importe cargar un volumen de esa extensión.",
+      "texto": "Editorial Berenice publica La ciudad de los girasoles en tapa blanda y en Kindle. El volumen impreso llega a 400 páginas, frente a la lectura digital sin encuadernación.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El misterio de las hermanas Flowers comparte la palabra misterio en el título y centra su atención en las hermanas Flowers. La ciudad de los girasoles, de Marta Solano, pone en primer plano una ciudad y los girasoles.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410479371"
       ]
     }
   ],

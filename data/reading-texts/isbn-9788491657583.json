@@ -4,34 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en las biografías de figuras religiosas y en sus responsabilidades eclesiásticas. Sus 36 páginas encajan menos con quienes buscan una biografía extensa o un estudio general de la espiritualidad.",
+      "texto": "San pedro m Sans Jorda obispo de mauricastro y vicario apos centra la lectura en esa figura episcopal y en su cargo de vicario. Josep Serrano Daura firma una pieza breve de 36 páginas para quien busca una biografía religiosa concreta y acotada a un protagonista.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El contenido se sitúa en el ámbito de la biografía religiosa, con atención a una figura identificada por su condición episcopal. La extensión de 36 páginas delimita el alcance de una publicación centrada en una persona concreta.",
+      "texto": "Mauricastro, el obispado y el vicariato apostólico delimitan el asunto de San pedro m Sans Jorda obispo de mauricastro y vicario apos. Josep Serrano Daura lo plantea como biografía religiosa, con el protagonista y sus dos cargos como referencia central. CPL Editorial Centre Pastoral Liturgica lo fecha en 2026-11-01.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 36 páginas, una extensión que facilita completar la lectura en pocas sesiones. Su reducido volumen permite transportarla y conservarla junto a otras publicaciones biográficas de temática religiosa.",
+      "texto": "CPL Editorial Centre Pastoral Liturgica publica esta edición en castellano con tapa blanda. Son 36 páginas, una extensión corta frente a otras biografías religiosas del catálogo.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Santiago alberione un hombre de dios fiel a su mision también pone el foco en una sola figura religiosa. Aquí el protagonista es un obispo de mauricastro, mientras que aquel título presenta a Santiago alberione desde su misión.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491657859"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "25c52c2dbe521fbe",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

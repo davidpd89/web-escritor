@@ -4,37 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público juvenil que busca ficción fantástica con una vertiente romántica. La combinación de fantasía y romance lo distingue de una novela sentimental realista, mientras que sus 440 páginas plantean una lectura de extensión considerable.",
+      "texto": "440 páginas de fantasía y romance juvenil firma Natalia Torvisco en En el corazón del monstruo: Edición con cantos tintados (Ficción). Crossbooks la clasifica también como Romantasy, dato que precisa el cruce entre mundo fantástico y relación amorosa.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de En el corazón del monstruo: Edición con cantos tintados (Ficción) se distingue por la decoración de los bordes de sus páginas. Crossbooks la publica en tapa dura, en castellano y con 440 páginas, dentro de su catálogo de ficción.",
+      "texto": "Cantos tintados y tapa dura distinguen esta presentación de Crossbooks frente a una edición corriente en castellano. Son 440 páginas con fecha editorial 2026-10-14 y la mención (Ficción) en el propio título.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "idioma",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 440 páginas y añade el acabado de cantos tintados indicado en el título, un detalle visible para quienes coleccionan ediciones físicas. Kindle permite leer la misma obra en un dispositivo compatible sin transportar el volumen impreso.",
+      "texto": "Crossbooks reserva la tapa dura con cantos tintados a las 440 páginas de En el corazón del monstruo: Edición con cantos tintados (Ficción), ISBN 9788408324461. Kindle ofrece la novela juvenil de fantasía y romance de Natalia Torvisco sin ese acabado en los cantos. No consta audiolibro y la fecha editorial impresa es 2026-10-14.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "isbn13",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Piedra y oscuridad: Edición limitada a precio especial (Colección Especial), también de Natalia Torvisco, se presenta en libro de bolsillo frente a los cantos tintados de En el corazón del monstruo. Fuego y metal 2. Light Wielder: Edición con cantos tintados (Ficción), de Rachel Schneider, comparte ese acabado pero cambia de autora.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408326991",
+        "isbn-9788408322832"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "05f54dcaf8de19ec",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

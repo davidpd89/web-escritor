@@ -1,39 +1,55 @@
 {
   "id": "isbn-9788419408822",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la reflexión cristiana y en profundizar en los Evangelios correspondientes al ciclo C. Su enfoque de comentario religioso encaja menos con quienes buscan una novela de temática espiritual, una historia general del cristianismo o reflexiones desvinculadas de los textos evangélicos.",
+      "texto": "Quienes preparan o acompañan la lectura dominical del Ciclo C encuentran en Las razones de la esperanza: Comentario a los Evangelios dominicales Ciclo C: 86 (Candil encendido) un comentario litúrgico. Ermes Ronchi y Marina Marcolini firman este volumen dentro de la colección vinculada a Editorial Paulinas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 293 páginas y permite mantener el libro a mano para acompañar la lectura de los Evangelios dominicales del ciclo C. El formato físico facilita marcar los comentarios que se desean recuperar, incorporar anotaciones personales y volver a determinados pasajes durante la reflexión religiosa.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El recorrido comenta los Evangelios de los domingos correspondientes al Ciclo C desde una perspectiva pastoral y espiritual. La estructura sigue el calendario litúrgico dominical en lugar de un tratado sistemático.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Con 293 páginas en castellano y encuadernación en tapa blanda, el comentario de Ermes Ronchi y Marina Marcolini llega en un único soporte físico. Editorial Paulinas fija esta edición con fecha 2026-10-23, sin alternativa en tapa dura, Kindle ni audiolibro. Para quienes anotan lecturas dominicales del Ciclo C, el volumen concentra todo el recorrido en ese formato.",
+      "evidencias": [
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las razones de la esperanza: Comentario a los Evangelios dominicales Ciclo C: 86 (Candil encendido) comparte colección y autoría de Ermes Ronchi con El equilibrio del surco: 77 (Candil encendido). La primera obra incorpora también a Marina Marcolini y presenta un enfoque expresamente vinculado al comentario de los Evangelios dominicales del ciclo C.",
+      "texto": "Con El equilibrio del surco: 77 (Candil encendido) comparte autoría de Ermes Ronchi y pertenencia a Candil encendido, pero aquí el eje es el comentario dominical del Ciclo C. En comparación con Evangelio 2027 (Fuera de colección (Salesianos)), este volumen se ciñe a los domingos del Ciclo C y no al calendario diario de 2027.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419408679"
+        "isbn-9788419408679",
+        "isbn-9788428844192"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "25405f66cbf43495",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1a39e6a266ab61fc",
+  "origen": "gemini-web"
 }

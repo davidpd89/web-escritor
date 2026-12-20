@@ -1,29 +1,45 @@
 {
   "id": "isbn-9789585035690",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes que necesitan bases de investigación en ingeniería civil y trabajan en castellano. No encaja con quien busca novela, poesía o ensayo general, porque Fundamentos de investigación en ingeniería civil consta de 154 páginas y la editorial la incluye en ciencia.",
+      "texto": "Fundamentos de investigación en ingeniería civil delimita su materia en el título: investigar dentro de esa ingeniería. Sr. Andrés Leonardo Leonardo Silva Balaguera firma un manual de 154 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 154 páginas para llevar a clase y consultar con marcas. Ese formato de Ecoe Ediciones facilita el uso como manual de apoyo, sin opción de audio listada.",
+      "texto": "154 páginas en tapa blanda forman Fundamentos de investigación en ingeniería civil, de Ecoe Ediciones. El manual en castellano es de 2023 y la única opción recogida es ese impreso. No hay Kindle para consultar la investigación en ingeniería civil en pantalla.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ingeniería de métodos: Movimientos Y Tiempos, de Sr. Luis Carlos Palacios Acero, también es un texto técnico de ingeniería, pero sobre métodos. Fundamentos de robótica-FMEM0004, de Elsa Rubio Duce, comparte la palabra Fundamentos y se desplaza a la robótica frente a la ingeniería civil.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388586361",
+        "isbn-9789587713428"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bbea4db2682aacab",
+  "fuente_hash": "2cf9f0b5b87eb21d",
   "origen": "meta-web"
 }

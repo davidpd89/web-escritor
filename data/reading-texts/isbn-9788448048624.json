@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores curiosos por el cerebro humano que prefieren la divulgación a un texto académico. No encaja con quien busque una novela ni un manual de autoayuda con pautas, porque su tema son los misterios del cerebro.",
+      "texto": "Los mayores misterios del cerebro humano son el asunto que anuncia el subtítulo de Dwayne Godwin y Jorge Cham. Quien busca divulgación sobre la mente encuentra aquí ese tema tratado en 360 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Más allá de la mente: Los mayores misterios del cerebro humano (Divulgación) ofrece 360 páginas de Libros Cúpula para una lectura pausada y para consultar cada misterio del cerebro por separado. En Kindle, esa misma edición de Dwayne Godwin y Jorge Cham se lleva entera en el móvil y facilita leerlo por capítulos y retomar donde se quedó.",
+      "texto": "Libros Cúpula publica Más allá de la mente en tapa blanda y en Kindle. La edición impresa registrada suma 360 páginas, mientras Kindle es la alternativa digital.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cerebro en reposo: Descubre cómo la ciencia y el arte de no hacer nada pueden mejorar tu vida (Divulgación), de Joseph Jebelli, se centra en el reposo. Más allá de la mente plantea los misterios del cerebro humano desde su subtítulo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788449345685"
       ]
     }
   ],

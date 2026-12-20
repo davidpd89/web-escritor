@@ -1,30 +1,43 @@
 {
   "id": "isbn-9798190884210",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien empieza o ya usa GIMP y quiere una guía de la versión 3.2.4 centrada en herramientas, capas, retoques y diseño profesional. GIMP 3.2.4 Guia de Usuario 2026-2027: Domina la Edición de Imagenes: Herramientas, Capas, Retoques y Diseno Profesional para Principiantes y Expertos, de Andres Castellano, es un manual de 183 páginas, no una obra de narrativa contemporánea, por lo que no encaja si se busca ficción.",
+      "texto": "GIMP 3.2.4 y su edición de imágenes con herramientas, capas y retoques definen la guía 2026-2027 de Andres Castellano. El propio título la abre a principiantes y expertos, así que sirve tanto para empezar con GIMP como para revisar diseño profesional.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda. Con 183 páginas permite tener el manual abierto junto al ordenador y subrayar pasos de edición.",
+      "texto": "183 páginas en tapa blanda de Independently Published recogen GIMP 3.2.4 Guia de Usuario 2026-2027, de Andres Castellano, en castellano. La guía cubre herramientas, capas, retoques y diseño profesional para principiantes y expertos, dentro de manuales y formación. No hay Kindle, así que el aprendizaje de GIMP 3.2.4 se sigue desde el impreso blando.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El gen lúdico: Un recorrido personal y profesional por el diseño de juegos serios, de Mikel Calvo, también trata diseño profesional. Andres Castellano se limita a GIMP 3.2.4, capas y retoques de imagen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399278613"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "33e384f475f3fe19",
+  "fuente_hash": "7b541537ce88846b",
   "origen": "meta-web"
 }

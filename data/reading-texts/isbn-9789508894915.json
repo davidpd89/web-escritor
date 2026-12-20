@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores jóvenes interesados en iniciarse en la reflexión filosófica sobre la obediencia. Sus 64 páginas encajan con quienes buscan abordar una cuestión concreta antes que estudiar la filosofía de manera sistemática.",
+      "texto": "¿Por qué obedecemos? (EN POCAS PALABRAS) plantea una lectura breve de filosofía firmada por Jean Luc Nancy. Con 64 páginas en La Marca Editora, encaja con quien busca una aproximación concisa al concepto de obediencia sin extenderse en tratados densos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 64 páginas en castellano. Su reducida extensión facilita el transporte y permite alternar la lectura con anotaciones personales sobre las cuestiones filosóficas planteadas.",
+      "texto": "La Marca Editora publica esta edición en rústica con 64 páginas numeradas. El catálogo recoge únicamente Tapa blanda bajo el ISBN 9789508894915, publicada el 2026-11-30 en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jean Luc Nancy comparte formato breve con Lo finito y lo infinito (EN POCAS PALABRAS), de Alain Badiou, y con ¡Qué emoción! ¿Qué emoción? (EN POCAS PALABRAS), de Georges Didi-Huberman. Frente a esos títulos centrados en otros conceptos, este volumen de La Marca Editora gira en torno a la pregunta por la obediencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789508894908",
+        "isbn-9789508894922"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "54a06f9db30598e8",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños a los que les gustan los gatos y quieren conocer curiosidades sobre ellos en un libro corto. No es una guía de cuidados para adultos ni una novela, sino un libro infantil de 48 páginas.",
+      "texto": "Gatos dan tema a este libro infantil de Blanca Millán en Susaeta Ediciones. Sus 48 páginas lo colocan como volumen breve y temático, en la línea de otros títulos extraordinarios de la autora.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Susaeta Ediciones protege las 48 páginas frente al uso repetido en casa, en el aula o en la biblioteca, donde el libro se abre y se cierra muchas veces. Al ser un libro infantil corto, se puede leer en pocas sesiones y releer por partes sin perder el hilo. Para un regalo o para tenerlo a mano en la estantería infantil, ese formato se mantiene mejor que una encuadernación ligera.",
+      "texto": "Susaeta Ediciones presenta en tapa dura las 48 páginas de Susaeta - El extraordinario libro de los gatos, de Blanca Millán. La edición en castellano está fechada el 19 de junio de 2026. Es un volumen infantil breve y temático, centrado en los gatos desde el título.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias",
-        "titulo"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El gran libro de nuestro huerto (DIVULGATIVA) comparte autora, Blanca Millán, pero sustituye los gatos por el huerto. La comparación sirve para elegir entre animal doméstico y cultivo como tema infantil.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788482895826"
       ]
     }
   ],

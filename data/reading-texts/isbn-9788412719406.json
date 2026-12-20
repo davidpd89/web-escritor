@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Maldito Corazón está dirigido a lectores de romance que buscan una obra centrada en ese género. Francine L. Zapater firma una novela de 252 páginas publicada por Fabula Nova. Por su orientación romántica, encaja menos con quienes prefieren que el misterio, la investigación criminal o la aventura sean el eje principal de la lectura.",
+      "texto": "Maldito Corazón, de Francine L. Zapater, pertenece a la narrativa romántica y utiliza una expresión de rechazo vinculada al corazón como elemento central de su título. Esta formulación sitúa el conflicto sentimental en primer plano, dentro de una obra publicada por Fabula Nova.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Maldito Corazón puede leerse en tapa blanda o en Kindle. La edición física de Fabula Nova tiene 252 páginas y permite conservar el libro en papel o regalarlo; Kindle ofrece la alternativa digital para leer en un dispositivo compatible, incluido el móvil. La elección depende de si se prefiere manejar un volumen impreso o llevar la lectura en formato electrónico.",
+      "texto": "Maldito Corazón se ofrece en tapa blanda y Kindle. La edición impresa de Fabula Nova contiene 252 páginas en castellano y se publicó el 2023-05-15. Kindle es la alternativa digital de esta obra romántica de Francine L. Zapater.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corazón indomable, de Nerea Cabaleiro, comparte con Maldito Corazón el uso del corazón como imagen principal de un título romántico. La diferencia está en el matiz anunciado: Francine L. Zapater utiliza una expresión de condena, mientras que Nerea Cabaleiro destaca la resistencia a ser dominado. Ambas referencias apuntan a conflictos sentimentales formulados de manera distinta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410479395"
       ]
     }
   ],

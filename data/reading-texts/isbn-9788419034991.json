@@ -1,31 +1,47 @@
 {
   "id": "isbn-9788419034991",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La transferencia de calor es el asunto central de Principios de transferencia calor, de Antonio Barrero Gil, una obra orientada al estudio de contenidos científicos. Sus 234 páginas encajan con lectores adultos que buscan formación técnica; por su materia, queda lejos de la divulgación científica general o de una lectura narrativa.",
+      "texto": "Antonio Barrero Gil firma Principios de transferencia calor como manual de formación. La editorial lo incluye en ciencia y el título anuncia principios, no una recopilación de problemas. El volumen suma 234 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Principios de transferencia calor reúne 234 páginas en tapa blanda, con edición de Garceta (texto). El soporte impreso permite trabajar con el volumen sobre una mesa, marcar apartados y consultar páginas anteriores mientras se estudia la materia. Su extensión facilita organizar la lectura en sesiones de trabajo.",
+      "texto": "Principios de transferencia calor, de Antonio Barrero Gil, consta solo en tapa blanda entre los formatos disponibles. Garceta (texto) lo registra como Tapa blanda · Garceta (texto), en castellano y con 234 páginas. Su ISBN es 9788419034991 y su fecha editorial, el 3 de febrero de 2026. No consta Kindle, audiolibro ni tapa dura para este manual incluido en ciencia.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "edicion",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "350 problemas de álgebra lineal: (2ª Edición) se organiza alrededor de problemas, según anuncia su título. Principios de transferencia calor, en cambio, presenta principios de su materia y está firmado por Antonio Barrero Gil.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410409477"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc2e83e7ce934dfb",
-  "origen": "copilot-web"
+  "fuente_hash": "6eb682c5dd28b4a1",
+  "origen": "meta-web"
 }

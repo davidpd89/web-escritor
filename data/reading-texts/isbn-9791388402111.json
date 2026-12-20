@@ -1,27 +1,46 @@
 {
   "id": "isbn-9791388402111",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con técnicos en cuidados auxiliares de enfermería que necesitan repasar procedimientos esenciales de control de infecciones, limpieza y esterilización. No encaja con lectores generales, porque su contenido se dirige a la práctica profesional de los TCAE.",
+      "texto": "Pensado para profesionales y estudiantes de TCAE que buscan repasar limpieza, desinfección y esterilización en entornos sanitarios. Sonia Ortega Sanfeliu concentra los procedimientos esenciales de Control de infecciones, limpieza y esterilización: procedimientos esenciales para TCAE en 72 páginas publicadas por Palmito Books.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para consultar sus 72 páginas en el puesto de trabajo o durante la formación. Esa extensión breve permite localizar un procedimiento concreto sin hojear un manual extenso.",
+      "texto": "Palmito Books, S.l. publica este título en tapa blanda con 72 páginas en castellano. Es la única opción recogida para Control de infecciones, limpieza y esterilización: procedimientos esenciales para TCAE, editada el 2026-10-05.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Bacteriemia Zero: innovación y liderazgo de la enfermería en la prevención de infecciones en unidades de cuidados intensivos., de Beatriz Muñoz Sáenz de Pipaón, Marina Álvarez Cases, Lucía Baragaño Mortera, Carmen Vilches Moreno, Maite Viteri Garrido, Lara Ropero Sánchez, Marina Olave Cereceda, este manual acota el foco en las rutinas de TCAE. También difiere de Fisioterapia en la artrosis de rodilla: ejercicio, movilidad y control del dolor, de Margarita Sánchez Ibáñez en el objeto clínico, al centrarse en el control de infecciones y no en la rehabilitación articular.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388608346",
+        "isbn-9791388502828"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "80a832e74819b105",
-  "origen": "meta-web"
+  "fuente_hash": "8e5b924115a95f82",
+  "origen": "gemini-web"
 }

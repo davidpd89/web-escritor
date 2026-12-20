@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la lengua española y en el ensayo de Gonzalo Celorio, dentro de la colección Biblioteca Premios Cervantes. Sus 210 páginas lo sitúan como una lectura de no ficción de extensión media, para leer con calma y volver sobre pasajes concretos. No encaja con quien busque una novela o una lectura de ficción.",
+      "texto": "Gonzalo Celorio centra Del esplendor de la lengua española en la propia lengua, como declara el título. Biblioteca Premios Cervantes es la colección que lo acoge en FCE de España. La edición es en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, en la edición de FCE de España en castellano, con 210 páginas y dentro de la colección Biblioteca Premios Cervantes. La tapa dura protege el ejemplar en la estantería y en la consulta repetida de un ensayo. Quien prefiera tapa blanda, Kindle o audiolibro no lo encontrará en esos formatos en este catálogo.",
+      "texto": "FCE de España fecha en 2026-04-15 Del esplendor de la lengua española, de Gonzalo Celorio, con ISBN 9788437508597 y 210 páginas en tapa dura. Biblioteca Premios Cervantes es la colección de esta edición en castellano. Kindle y audiolibro no figuran junto a la tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
         "editorial",
-        "idioma",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "isbn13",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La literatura marroquí en lengua española: OTRAS CARTOGRAFÍAS CRÍTICAS: 1 (Biblioteca Hispanoafricana) también gira en torno a la lengua española. Mohamed Abrighach acota la literatura marroquí; Gonzalo Celorio titula su ensayo Del esplendor de la lengua española.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370181345"
       ]
     }
   ],

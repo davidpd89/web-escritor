@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788410901704",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien tenga perro y quiera revisar su despensa como botiquín natural, según plantea Laura Solana en ¡Guau! Salud en tu despensa: Botiquín natural para tu perro. Sus 244 páginas lo sitúan como guía para consultar por apartados, no como lectura de una tarde. No encaja con quien no conviva con perros o busque ficción.",
+      "texto": "Laura Solana dirige su botiquín natural a quien convive con un perro. Salud en tu despensa marca el enfoque doméstico del título ¡Guau! Salud en tu despensa: Botiquín natural para tu perro.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda sirve para tener sus 244 páginas en casa, marcar apartados y consultarlos junto a la despensa. El Kindle permite llevar la guía en el móvil para revisarla en la compra o fuera de casa. Quien anote preferirá el papel; quien consulte sobre la marcha, la pantalla.",
+      "texto": "Editorial Letra Minúscula ofrece Tapa blanda y Kindle para las 244 páginas de Laura Solana. ¡Guau! Salud en tu despensa: Botiquín natural para tu perro salió en castellano el 2025-02-28, incluido en ciencia según la ficha editorial. La elección es entre impreso blando y digital, sin tapa dura consignada.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "autores",
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "7 errores en la relación con tu perro: Conciencia, vínculo y salud en la convivencia con los animales, de Antonio Lara Mayor, se centra en errores de convivencia. Sé el humano que tu perro necesita. Cuida su salud, alimentación y bienestar (Estilo de vida) amplía el foco a alimentación y bienestar.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419619822",
+        "isbn-9788425362989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "feea58bb360e4601",
+  "fuente_hash": "b21b62a05ebfa993",
   "origen": "meta-web"
 }

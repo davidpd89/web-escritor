@@ -1,31 +1,43 @@
 {
   "id": "isbn-9788428575010",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viacrucis para acompañar a Jesús (Materiales litúrgico-pastorales), de Juan Antonio Carrera, es material litúrgico-pastoral de 48 páginas. Responde a quien prepara esa práctica religiosa y no a quien busca narrativa o ensayo general.",
+      "texto": "Viacrucis y Jesús centran el título de Juan Antonio Carrera, dentro de Materiales litúrgico-pastorales. Editorial San Pablo lo clasifica en Religión y espiritualidad. Su salida en castellano se fecha el 16 de febrero de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Juan Antonio Carrera publica Viacrucis para acompañar a Jesús (Materiales litúrgico-pastorales) en tapa blanda de Editorial San Pablo, con 48 páginas. Su poco grosor permite llevarlo en la mano o en un bolso durante la celebración. Al ser material litúrgico-pastoral, interesa más esa ligereza de uso que una encuadernación de conservación.",
+      "texto": "48 páginas tiene Viacrucis para acompañar a Jesús (Materiales litúrgico-pastorales) en Tapa blanda. Editorial San Pablo publica esa edición breve.",
       "evidencias": [
-        "autores",
+        "numero_paginas",
         "titulo",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conecta contigo para encontrarte con Él: Ora, interioriza y actúa (Materiales litúrgico-pastorales) comparte Materiales litúrgico-pastorales con Viacrucis para acompañar a Jesús (Materiales litúrgico-pastorales). Respirar Salmos: Invitaciones para orar en tiempo de Cuaresma y Pascua (Materiales litúrgicos pastorales) centra su título en Salmos, Cuaresma y Pascua.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788428574471",
+        "isbn-9788428575065"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "413c6228a3aaf156",
+  "fuente_hash": "f808e8e274105842",
   "origen": "meta-web"
 }

@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de los relatos sobre naturaleza, deporte y aventura y busca una lectura en castellano de 288 páginas. No encaja con quien busque una novela larga o un ensayo, porque El oso y yo, de Alvaro Arribas Moreno, se incluye en relatos.",
+      "texto": "El oso y yo (Naturaleza, deporte y aventura), de Alvaro Arribas Moreno, se presenta como una obra de relatos vinculada a la naturaleza y la aventura. Su título establece una relación entre una voz en primera persona y un oso, mientras que la referencia editorial incorpora también el deporte.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hay dos opciones: tapa blanda de Almuzara o Kindle, ambas en castellano. La tapa blanda, con 288 páginas, conviene si se quiere subrayar y tener el libro a mano; el Kindle lo lleva entero en el móvil y pesa menos cuando se sale a caminar o se viaja.",
+      "texto": "Almuzara ofrece El oso y yo (Naturaleza, deporte y aventura) en tapa blanda y Kindle. La edición impresa de Alvaro Arribas Moreno tiene 288 páginas en castellano, mientras que Kindle proporciona la alternativa digital de esta publicación.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "edicion",
-        "idioma",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El otro Melville (Colección Clásicos de la Naturaleza), de Herman Melville, comparte con El oso y yo (Naturaleza, deporte y aventura) la presencia de la naturaleza como marco de referencia. La diferencia está en su presentación: Herman Melville figura dentro de la Colección Clásicos de la Naturaleza, mientras que Alvaro Arribas Moreno vincula expresamente su obra con un oso, el deporte y la aventura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399115901"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9a294042db98c631",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

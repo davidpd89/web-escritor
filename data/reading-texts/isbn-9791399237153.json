@@ -1,32 +1,33 @@
 {
   "id": "isbn-9791399237153",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en arte y en las músicas que anuncia el título, en un volumen de 120 páginas de Emilio Villalba. No encaja con quien busca una novela o un manual práctico.",
+      "texto": "La música es el asunto central de Sephardica: Mar de músicas, de Emilio Villalba, una publicación situada en el ámbito del arte y el diseño. El título vincula Sephardica con una pluralidad de músicas, por lo que su orientación temática se relaciona con las manifestaciones musicales y culturales.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sephardica: Mar de músicas se presenta en tapa dura de Tierra de Nadie Editores, con 120 páginas vinculadas a arte y diseño. La cubierta rígida protege un volumen breve de Emilio Villalba pensado para hojear, guardar y regalar sin que se doble con facilidad. Quien prefiera leer en pantalla no tiene aquí alternativa digital entre los formatos disponibles.",
+      "texto": "Sephardica: Mar de músicas reúne 120 páginas en tapa dura, bajo el sello Tierra de Nadie Editores. El volumen de Emilio Villalba está publicado en castellano y lleva el ISBN 9791399237153, que identifica esta edición impresa dedicada al ámbito artístico.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13",
         "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0917003be8f558cc",
-  "origen": "meta-web"
+  "fuente_hash": "f60ebca4b90aab63",
+  "origen": "copilot-web"
 }

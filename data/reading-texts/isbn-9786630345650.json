@@ -1,31 +1,34 @@
 {
   "id": "isbn-9786630345650",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que estudian composición, contaminantes y métodos de análisis de bebidas cotidianas. No encaja con quien busca recetas o divulgación ligera. Calidad química de infusiones y bebidas de consumo cotidiano: Composición, contaminantes, propiedades funcionales y métodos de análisis de Maria Carolina Talio requiere base de ciencia.",
+      "texto": "Infusiones y bebidas de consumo cotidiano son el objeto químico que estudia Maria Carolina Talio. Composición, contaminantes, propiedades funcionales y métodos de análisis delimitan la consulta.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 196 páginas que facilitan subrayar tablas y métodos. Es el formato de Editorial Academica Espanola pensado para consulta continuada.",
+      "texto": "196 páginas en tapa blanda suma Calidad química de infusiones y bebidas de consumo cotidiano: Composición, contaminantes, propiedades funcionales y métodos de análisis. Maria Carolina Talio lo publica en Editorial Academica Espanola, con fecha 2026-08-24 e idioma es. Kindle, tapa dura y audiolibro no aparecen entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Química Analítica Verde: Fundamentos, métricas y metodologías sostenibles, ambos de Maria Carolina Talio, comparte autoría y enfoque analítico, pero este se centra en infusiones y bebidas y no en sostenibilidad metodológica. Con Selenio: Un enfoque interdisciplinario desde la química hasta la salud, coincide en el abordaje químico-toxicológico y se diferencia por objeto de estudio.",
+      "texto": "Química Analítica Verde: Fundamentos, métricas y metodologías sostenibles comparte autora y base analítica, con atención a la sostenibilidad. Selenio: Un enfoque interdisciplinario desde la química hasta la salud se centra en un elemento, frente a infusiones y bebidas de consumo cotidiano.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9786630343090",
@@ -35,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "250dbfd17f412282",
+  "fuente_hash": "201d7ce017662ed9",
   "origen": "meta-web"
 }

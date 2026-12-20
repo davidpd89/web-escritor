@@ -1,27 +1,48 @@
 {
   "id": "isbn-9788413686585",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las tradiciones navideñas, el significado religioso del belén y su montaje. Encaja menos con quienes buscan exclusivamente instrucciones decorativas, puesto que la interpretación espiritual de las figuras ocupa un lugar central.",
+      "texto": "Montar el belén cada Navidad y entender el sentido de cada figura es el punto de partida de Gonzalo Barbed Martín. El libro se presenta como una Biblia en miniatura para contemplar el nacimiento más allá del adorno.",
       "evidencias": [
-        "categorias",
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Figuras del nacimiento, catequesis en imágenes y contemplación del misterio de la Navidad articulan el recorrido. Dos mil años de fe cristiana aparecen como trasfondo del belén que hoy se conoce.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 224 páginas en tapa blanda permiten utilizar el libro tanto para la lectura personal como para la consulta durante la preparación del belén. El formato impreso facilita volver a los pasajes dedicados al significado de las figuras.",
+      "texto": "Ediciones Palabra publica Descifrando el Belén: Una Biblia en miniatura (Mundo Cristiano) en tapa blanda, con 224 páginas. No figuran Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro del Evangelio (Paso a paso) también propone acercarse al Evangelio, pero desde la pregunta de qué diría Jesús al abrirlo, no desde las figuras del belén. Camino de perfección: Edicion Lux (Clásicos cristianos lux) es un clásico espiritual en cartoné con estampación en oro, frente a este recorrido por el nacimiento navideño.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788428575942",
+        "isbn-9788413686332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4a7b829603f6e24",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7c8817777fdc204e",
+  "origen": "meta-web"
 }

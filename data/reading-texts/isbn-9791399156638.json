@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Compasión: Historia de un sentimiento, de Antonio Prete, encaja con lectores adultos interesados en el ensayo y en la reflexión sobre los sentimientos. Quien busque una novela, un libro de autoayuda con pautas o una biografía no encontrará aquí ese enfoque.",
+      "texto": "Compasión: Historia de un sentimiento, de Antonio Prete, recorre la compasión como sentimiento con historia. Mármol-izquierdo lo incluye en ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato manejable para leer sus 259 páginas con calma y volver a pasajes concretos. La edición de Mármol-izquierdo en castellano se guarda bien junto a otros ensayos.",
+      "texto": "259 páginas en tapa blanda reúne Compasión: Historia de un sentimiento. Mármol-izquierdo lo edita en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Filosofía y tecnología, de Roberto Finelli, cruza filosofía con tecnología, mientras Antonio Prete sigue la historia de un sentimiento, la compasión. Leer con cuidado: Amistad, justicia y medios de comunicación (SIN COLECCION), de Éric Méchoulan, reparte su título entre amistad, justicia y medios de comunicación.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412837650",
+        "isbn-9788412538762"
       ]
     }
   ],

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791399277913",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Religión y espiritualidad en formato breve, con Esperanza para la familia de Virgilio Zaballos Blázquez en castellano. No encaja con quien busca novela o ensayo extenso, por sus 118 páginas centradas en familia.",
+      "texto": "La familia y la esperanza dan título a esta obra de Virgilio Zaballos Blázquez en religión y espiritualidad. Sus 118 páginas la hacen más breve que un tratado extenso sobre el mismo ámbito.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,31 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 118 páginas de Logos Ediciones se llevan y prestan con facilidad, según la edición Tapa blanda · Logos Ediciones. Es el único formato, pensado para lectura corta y consulta.",
+      "texto": "118 páginas en tapa blanda tiene Esperanza para la familia, de Virgilio Zaballos Blázquez, en Logos Ediciones. La edición es en castellano y breve frente a ¿Qué es el hombre? Serie 4: El hombre glorificado. No hay tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "edicion",
-        "formatos_disponibles"
+        "idioma",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a ¿Qué es el hombre? Serie 4: El hombre glorificado, coincide en autor Virgilio Zaballos Blázquez y en Religión y espiritualidad, pero Esperanza para la familia se centra en la familia en 118 páginas. La diferencia está en el tema específico dentro del mismo ámbito.",
+      "texto": "¿Qué es el hombre? Serie 4: El hombre glorificado comparte autor, Virgilio Zaballos Blázquez, pero pregunta por el hombre y no por la familia. Esperanza para náufragos: Manual de usuarios para el siglo XXI repite esperanza en el título y la dirige a náufragos.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399256314"
+        "isbn-9791399256314",
+        "isbn-9788432169373"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3cf4d5c45494fef2",
+  "fuente_hash": "256e6cf1080340b2",
   "origen": "meta-web"
 }

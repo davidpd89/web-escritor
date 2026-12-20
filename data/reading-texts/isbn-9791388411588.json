@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un futuro próximo encaja con lectores interesados en el misterio y la ficción de temática futurista. Sus 254 páginas ofrecen una extensión intermedia para quienes prefieren obras menos voluminosas, frente a quienes buscan específicamente grandes sagas de varios tomos.",
+      "texto": "José Manuel Granado titula Un futuro próximo esta novela incluida en ciencia ficción. El reclamo temporal es un futuro cercano, formulado ya en esas tres palabras del título.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 254 páginas que puede conservarse o prestarse después de la lectura. Kindle permite leer la obra en dispositivos compatibles, modificar el tamaño de letra y continuar la lectura durante los desplazamientos sin llevar el ejemplar impreso.",
+      "texto": "Editorial Adarve publica Un futuro próximo en castellano con 254 páginas en tapa blanda, fecha 2026-10-25 e ISBN 9791388411588. José Manuel Granado también está en Kindle, de modo que la elección queda entre ese impreso de 254 páginas y la versión Kindle.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blackout Europa, de José María Palazón Molina, comparte la mirada hacia un escenario europeo alterado por un apagón sugerido en el título. José Manuel Granado no nombra Europa ni apagón: anuncia un futuro próximo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409741489"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fbceb7a7f4d5737f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

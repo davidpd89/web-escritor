@@ -4,17 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Detective Flory protagoniza el misterio de los juegos perdidos en un libro de 40 páginas de Francis J. Quirós. El formato breve y la colección WOOOBOOKS lo sitúan en lectura infantil de misterio y aventuras.",
+      "texto": "Francis J. Quirós presenta a Detective Flory ante unos juegos perdidos, en un misterio infantil de solo 40 páginas. Babidi-bú lo publica dentro de WOOOBOOKS para lectores que empiezan con casos breves y un protagonista detective.",
       "evidencias": [
+        "autores",
         "titulo",
         "numero_paginas",
-        "autores",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Juegos perdidos es el caso que da título a Detective Flory en el misterio de los juegos perdidos (WOOOBOOKS). Con 40 páginas, la lectura se plantea como un misterio corto protagonizado por Detective Flory.",
+      "texto": "El caso de los juegos perdidos da el hilo para seguir a Detective Flory página a página. Su extensión de 40 páginas permite leerlo de una sentada o repartirlo por momentos del misterio.",
       "evidencias": [
         "titulo",
         "numero_paginas"
@@ -22,26 +22,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Francis J. Quirós presenta a Detective Flory en 40 páginas en tapa dura de Babidi-bú, dentro de WOOOBOOKS. Con fecha 2026-11-23, el misterio de los juegos perdidos no consta en tapa blanda ni en Kindle.",
+      "texto": "Babidi-bú publica en noviembre de 2026, dentro de WOOOBOOKS, las 40 páginas de Francis J. Quirós en tapa dura y en castellano, con ISBN 9791388436581. Ese único formato impreso contiene el caso de Detective Flory y los juegos perdidos, sin versión en Kindle ni audiolibro.",
       "evidencias": [
-        "autores",
+        "editorial",
+        "fecha_publicacion",
         "titulo",
         "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El robo de la Copa del Mundial. Un misterio futbolero (LITERATURA INFANTIL - Narrativa infantil), de Angela Cervantes, comparte el misterio infantil, pero con fútbol en el centro. Detective Flory en el misterio de los juegos perdidos (WOOOBOOKS) gira en cambio sobre juegos perdidos, y Las hermanas de la Isla mágica: 0 (WOOOBOOKS), de Ana Pérez Salvatierra, comparte la colección WOOOBOOKS.",
+      "texto": "El robo de la Copa del Mundial. Un misterio futbolero (LITERATURA INFANTIL - Narrativa infantil) también parte de un robo por resolver, ligado al fútbol. Detective Flory, en cambio, se ocupa de juegos perdidos en un volumen de 40 páginas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788414360002",
-        "isbn-9791388537332"
+        "isbn-9788414360002"
       ]
     }
   ],

@@ -4,41 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio interesados en las series protagonizadas por especialistas en medicina forense y con quienes siguen las novelas de Patricia Cornwell. Su vinculación con una serie de ficción criminal la diferencia de los manuales de medicina y de las obras divulgativas sobre autopsias.",
+      "texto": "Patricia Cornwell firma Autopsia (Doctora Kay Scarpetta 25) (edición especial película) (Best Seller | Ficción), donde el título lo identifica como el n.º 25. Sus 352 páginas se inscriben en el misterio y las aventuras según la editorial.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo presenta esta edición especial película en formato de bolsillo, con encuadernación en tapa blanda. Contiene 352 páginas en castellano y pertenece a la serie de novelas de misterio de Patricia Cornwell. El título identifica esta entrega como el n.º 25 de Doctora Kay Scarpetta.",
+      "texto": "Edición especial película acompaña a este ejemplar de Penguin Bolsillo publicado el 2026-07-09 en castellano. Consta de 352 páginas y aparece catalogado como Libro de bolsillo · Penguin Bolsillo.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
-        "formato_edicion",
-        "numero_paginas",
+        "fecha_publicacion",
         "idioma",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta las 352 páginas de la novela en una edición de bolsillo que puede transportarse durante los desplazamientos. El formato Kindle permite continuar la lectura en dispositivos compatibles, ajustar el tamaño de la letra y prescindir del ejemplar físico.",
+      "texto": "Tapa blanda y Kindle son los formatos disponibles para Autopsia (Doctora Kay Scarpetta 25) (edición especial película) (Best Seller | Ficción), con 352 páginas en la edición impresa. No se registra tapa dura ni audiolibro.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
         "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La jota de corazones (Doctora Kay Scarpetta 3) (Best Seller | Ficción), de Patricia Cornwell, conserva la misma protagonista que Autopsia (Doctora Kay Scarpetta 25) (edición especial película) (Best Seller | Ficción), aunque el título lo identifica como el n.º 3 y no como el n.º 25. Con Identidad desconocida (Doctora Kay Scarpetta 10) (Best Seller | Ficción), de Patricia Cornwell, cambia la distancia respecto al tramo tardío de la serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388147227",
+        "isbn-9791388147135"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "56069eda6f2b5287",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

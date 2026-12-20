@@ -1,31 +1,56 @@
 {
   "id": "isbn-9781412034869",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Espiritus de Venezuela: Un Viaje Dentro Del Mundo Oculto de Magia y Espirtus de Venezuela, de Margaret Donnelly, encaja con lectores curiosos por magia, espiritismo y tradiciones venezolanas contadas como viaje de campo. No encaja con quien espera manual práctico o ficción.",
+      "texto": "Margaret Donnelly sitúa en Venezuela un mundo oculto de magia y espíritus, en edición de 2006. Quien busca ese territorio concreto lo tiene nombrado en el título y en el subtítulo. Trafford Publishing lo incluye entre religión y espiritualidad.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "fecha_publicacion",
+        "editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición es tapa blanda de Trafford Publishing, con 236 páginas de Los Espiritus de Venezuela: Un Viaje Dentro Del Mundo Oculto de Magia y Espirtus de Venezuela, de Margaret Donnelly. El formato blando aligera el peso en mochila y deja abrir el libro para anotar ritos y lugares citados. Para lectura por capítulos, las 236 páginas permiten avanzar sin un volumen voluminoso.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Venezuela, magia y espíritus forman el núcleo de Los Espiritus de Venezuela, de Margaret Donnelly. El subtítulo lo presenta como recorrido dentro de ese mundo oculto venezolano. Ensayo, historia y tiempo libre figuran entre las materias editoriales citadas.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Trafford Publishing publicó en 2006 las 236 páginas en tapa blanda de Margaret Donnelly. La lista de formatos se limita a esa encuadernación en castellano. Los Espiritus de Venezuela es el título principal de ese volumen.",
+      "evidencias": [
         "editorial",
-        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el Japón sagrado: Un año de viaje entre templos, santuarios, mitos, espíritus y otras criaturas mágicas (La muchacha de dos cabezas) comparte espíritus y criaturas mágicas, pero en Japón. Caminos de Ifá. Odi y Omolúos nombra Ifá, frente a Venezuela como escenario de Margaret Donnelly.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387597122",
+        "isbn-9781105074141"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8528a1c82d268c2d",
+  "fuente_hash": "434685f41145b30e",
   "origen": "meta-web"
 }

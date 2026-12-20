@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la fantasía que incorpora elementos de terror. Se aleja de las preferencias de quienes buscan historias fantásticas ligeras o desean evitar los componentes propios de la literatura de horror.",
+      "texto": "Nghi Vo sitúa El baile rojo en La otra fantasía, colección que aparece junto al título. El baile calificado de rojo funciona como imagen central de la obra. Duermevela Ediciones lo publica en castellano con 368 páginas.",
       "evidencias": [
-        "categorias"
+        "autores",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 368 páginas y está escrita en castellano. Su encuadernación facilita el transporte durante las lecturas fuera de casa frente a una edición equivalente de cubierta rígida.",
+      "texto": "Duermevela Ediciones reúne 368 páginas en tapa blanda de El baile rojo (La otra fantasía), de Nghi Vo. La edición en castellano lleva la colección La otra fantasía en el título. Esa tapa blanda es el formato recogido para 2026-10-12.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El horror acecha, de Fran Moreno, comparte el clima de amenaza sugerido por El baile rojo (La otra fantasía). La diferencia visible está en el foco: un horror que acecha frente a un baile calificado de rojo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399246902"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "63468e99bae9f1aa",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro de misterio en castellano de Jorge Duarte para leer en varios ratos. Quien prefiera una novela contemporánea sin suspense puede no encontrar aquí lo que busca.",
+      "texto": "Última hora (LOS IMPERDIBLES), de Jorge Duarte, pertenece a la narrativa de misterio y utiliza una expresión asociada a las noticias urgentes como título. Esa referencia introduce una idea de inmediatez en su presentación. La obra forma parte de LOS IMPERDIBLES.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Duomo Ediciones, con 336 páginas y publicación del 15 de junio de 2026, cabe bien en la mochila o el bolso para leer en trayectos. En Kindle, el libro de Jorge Duarte en castellano se lleva entero en el móvil y permite retomar la lectura donde se dejó sin marcar páginas. Quien prefiera el papel para una lectura seguida en casa tiene la tapa blanda; quien lea en varios ratos fuera de casa, la versión digital.",
+      "texto": "Duomo Ediciones ofrece Última hora (LOS IMPERDIBLES) en tapa blanda y Kindle. La edición impresa de Jorge Duarte tiene 336 páginas, está publicada en castellano y lleva el ISBN 9791387574840. El volumen pertenece a LOS IMPERDIBLES.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
-        "formatos_disponibles"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guardaré tu última sangre: 584 (Nuevos Tiempos / Policiaca), de Natalia Guerra, comparte con Última hora (LOS IMPERDIBLES), de Jorge Duarte, una referencia titular a un momento límite. La diferencia está en el elemento anunciado: Natalia Guerra introduce la sangre y una promesa personal, mientras que Jorge Duarte utiliza una expresión vinculada a la urgencia informativa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388032578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dc88dc1f5d258886",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

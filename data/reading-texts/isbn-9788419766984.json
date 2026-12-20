@@ -4,32 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de la narrativa contemporánea y de seguir un misterio sin prisas, en una novela de 216 páginas de Ana Alcolea. La editorial la incluye en misterio y en narrativa contemporánea, así que quien espere un ensayo, un libro de historia o una novela de acción continua no encontrará aquí ese enfoque.",
+      "texto": "Caviar caducado, de Ana Alcolea, combina su clasificación como narrativa contemporánea con una vinculación editorial al misterio. El título utiliza el contraste entre un alimento asociado al lujo y su caducidad como elemento distintivo. Esa referencia concreta identifica la obra sin anticipar la naturaleza de su posible conflicto.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Pregunta Ediciones, en castellano, hace cómodo llevar Caviar caducado, de Ana Alcolea, y leer sus 216 páginas en unas pocas sesiones. El formato se presta a marcar el hilo del misterio, volver atrás para comprobar un detalle y retomar la lectura donde quedó, en casa o fuera de ella.",
+      "texto": "Pregunta Ediciones edita Caviar caducado en tapa blanda, con 216 páginas. La edición en castellano de Ana Alcolea lleva el ISBN 9788419766984. Se trata del volumen publicado por Pregunta Ediciones el 2026-06-01.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
         "numero_paginas",
         "formatos_disponibles",
         "idioma",
-        "categorias"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La casa de los diamantes, de Esther de los Reyes, comparte con Caviar caducado, de Ana Alcolea, el uso de objetos materiales como referencias centrales de sus títulos. La diferencia está en el contraste que presentan: La casa de los diamantes relaciona una vivienda con piedras preciosas, mientras que Caviar caducado introduce el deterioro de un alimento asociado al lujo. Caviar caducado figura además vinculado al misterio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388290534"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bcea9b2cddf7203a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

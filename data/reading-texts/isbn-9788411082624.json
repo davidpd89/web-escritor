@@ -4,37 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos que buscan información sobre terapia con luz roja y sus posibles aplicaciones en bienestar físico. Su temática comprende el envejecimiento, el peso y el rendimiento corporal, mientras que no se centra en recetas, planificación alimentaria ni entrenamiento deportivo convencional.",
+      "texto": "Quienes buscan una guía extensa sobre terapia con luz roja aplicada al envejecimiento, el peso o el rendimiento físico tienen aquí el planteamiento de Ari Whitten. El volumen parte de un enfoque práctico de salud y bienestar.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Terapia con luz roja. La guía definitiva se identifica expresamente como revisada y actualizada. Gaia Ediciones la publica en castellano, en tapa blanda y con 480 páginas. La denominación editorial permite distinguirla de versiones que no lleven esa indicación de revisión.",
+      "texto": "Gaia Ediciones presenta una edición revisada y actualizada de Terapia con luz roja. La guía definitiva: Edición revisada y actualizada. La innovadora solución para retrasar el envejecimiento, perder peso, ganar ... inflamación y mejorar tu rendimiento físico. Reúne 480 páginas en castellano con fecha de publicación 2026-10-23.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Gaia Ediciones está disponible en tapa blanda y tiene 480 páginas. Su formato físico permite señalar apartados y consultar de nuevo los contenidos relacionados con la terapia con luz roja. Es un volumen de extensión considerable dentro de las guías de bienestar.",
+      "texto": "Un volumen de 480 páginas en tapa blanda define la edición de Gaia Ediciones para la guía revisada y actualizada de Ari Whitten. La publicación figura en castellano con fecha 2026-10-23 y no dispone de tapa dura, Kindle ni audiolibro. Quien consulte el libro de forma impresa cuenta con esa extensión íntegra en un solo tomo.",
       "evidencias": [
+        "autores",
         "editorial",
-        "formatos_disponibles",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo",
-        "categorias"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Estimula tu nervio vago: La clave para combatir el estrés, mejorar la digestión y reducir la inflamación coincide en el interés por la regulación fisiológica, aunque aquí el eje es la luz roja. Frente a Naciste para moverte: 10 hábitos esenciales para mejorar tu movilidad y retrasar el envejecimiento (Salud natural), prioriza una intervención lumínica sobre rutinas de movimiento.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411191739",
+        "isbn-9788413443676"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b183e889a425124f",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

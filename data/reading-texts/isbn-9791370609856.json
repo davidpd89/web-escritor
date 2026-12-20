@@ -1,28 +1,39 @@
 {
   "id": "isbn-9791370609856",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a personas interesadas en aprender o consultar técnicas de confección de justillos de la indumentaria valenciana. Su especialización en patronaje y corte lo aleja de las necesidades de quienes buscan una introducción general al diseño de moda.",
+      "texto": "Paqui Zaragozá dedica Metodología Paqui al patronaje, corte y confección de justillos de indumentaria valenciana. El título lo identifica como Tomo II, dato clave para seguir la serie.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física en tapa blanda reúne 152 páginas en castellano dedicadas al patronaje y la confección de justillos. El formato impreso permite consultar el manual junto a los materiales de costura y alternar la lectura con el trabajo sobre las prendas.",
+      "texto": "Grupo Editorial Círculo Rojo lo edita en tapa blanda con 152 páginas. Metodología Paqui. Indumentaria Valenciana. Patronaje, corte y confección. Justillos Tomo II no consta en otro formato.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Figurines de moda: Patrones para ilustración de moda no figura entre los afines de este libro, así que la comparación útil es Composición profesional de bandas sonoras: Primera edición, de Jorge Granda Rodríguez, otro manual profesional. Metodología Paqui se aplica a justillos valencianos, no a bandas sonoras.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370605346"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59fa76b6d5ed9d83",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d208ba7354fc0c70",
+  "origen": "meta-web"
 }

@@ -1,33 +1,44 @@
 {
   "id": "isbn-9791370610326",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja en Derecho y necesita entender ultrafalsificaciones y sus efectos sobre autenticidad, impugnación y valoración de prueba audiovisual; no encaja con quien busca narrativa o introducción general al derecho. Sus 280 páginas y su encuadre en Derecho y Manuales y formación lo sitúan en consulta profesional.",
+      "texto": "Ana Montesinos Garcia se centra en si una prueba audiovisual es auténtica, cómo se impugna y cómo se valora. Resulta pertinente para quien prepara un proceso donde una ultrafalsificación pueda cuestionar esa prueba.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, edición de Aranzadi en castellano, con 280 páginas. El papel permite consulta en despacho, anotaciones al margen y subrayado de criterios sobre autenticidad, impugnación y valoración de prueba audiovisual. Al no existir versión Kindle, no aporta lectura en móvil ni localización rápida de pasajes.",
+      "texto": "Ana Montesinos Garcia desarrolla los retos probatorios de las ultrafalsificaciones en 280 páginas. Aranzadi publica Las Ultrafalsificaciones: retos probatorios (Monografía) en castellano y solo en tapa blanda, con fecha editorial de 2026-11-28 y sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "titulo",
         "numero_paginas",
         "editorial",
-        "idioma",
-        "titulo",
         "sinopsis_editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Problemas fundamentales del Derecho penal en la sociedad de la inteligencia artificial (Monografía) recorre teoría del delito, prueba y reformas legislativas. Las Ultrafalsificaciones: retos probatorios (Monografía) estrecha el foco a la prueba audiovisual.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370610678"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c37c88587e2432a",
+  "fuente_hash": "af80c626fff29e8a",
   "origen": "meta-web"
 }

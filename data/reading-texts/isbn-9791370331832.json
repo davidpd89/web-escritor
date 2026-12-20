@@ -1,28 +1,44 @@
 {
   "id": "isbn-9791370331832",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de Ricardo Alberto Garcia Brito se dirige a lectores interesados en el derecho y las cuestiones marítimas relacionadas con Venezuela. Su orientación jurídica lo aleja de las lecturas recreativas sobre navegación o aventuras en el mar.",
+      "texto": "Venezuela en clave maritima. pone a Venezuela como territorio y lo marítimo como clave de lectura en el título. Ricardo Alberto Garcia Brito firma el libro que Editorial Comares incluye en derecho. Quien busque derecho vinculado nominalmente a Venezuela y al ámbito marítimo parte de esa doble delimitación.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda facilita el manejo del libro durante sesiones de estudio y consulta. Sus 144 páginas permiten transportarlo junto con otros materiales jurídicos y utilizar marcadores físicos para localizar pasajes concretos.",
+      "texto": "144 páginas reúne Comares en tapa blanda para Venezuela en clave maritima., de Ricardo Alberto Garcia Brito. Es el único formato disponible, en castellano, con publicación editorial el 1 de noviembre de 2026. No hay Kindle ni tapa dura entre las opciones.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "edicion",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conflictos entre socios en la disolucion y liquidacion 2ªed, de Ricardo Cabanas Trejo, se centra en socios, disolución y liquidación. Venezuela en clave maritima. delimita en cambio un país, Venezuela, y una clave marítima.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399188288"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "898ad367505328ea",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dd976b7d2f64d5ec",
+  "origen": "meta-web"
 }

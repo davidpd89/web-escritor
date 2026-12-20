@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Poesía que buscan una entrega breve en castellano de Isel Rivero. No encaja con quien quiere novela extensa o manual, porque El nido de las termitas rojas: The red termites den (sobra la naturaleza del desorden): 12 (Fuera de colección) consta de 88 páginas en tapa blanda.",
+      "texto": "El nido de las termitas rojas: The red termites den (sobra la naturaleza del desorden): 12 (Fuera de colección), firmado por Isel Rivero, corresponde a poesía en castellano. Su extensión de 88 páginas se edita en Ediciones Tigres de Papel, S.l. con fecha 2026-10-26. El título lo identifica como el n.º 12 dentro de una numeración sin colección asignada.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "idioma",
         "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, sin Kindle ni audiolibro en el catálogo. Con 88 páginas, la edición impresa por Ediciones Tigres de Papel, S.l. pesa poco en mano y deja subrayar el texto de El nido de las termitas rojas: The red termites den (sobra la naturaleza del desorden): 12 (Fuera de colección) de Isel Rivero.",
+      "texto": "Tapa blanda · Ediciones Tigres de Papel, S.l. es la única opción recogida para este poemario. Cuenta con 88 páginas en castellano y encuadernación flexible bajo el ISBN 9791399095395.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "66 noches con Luna: 1 (Poesía), de Mercedes Morón Alonso comparte el registro poético en el catálogo, con la diferencia de que la obra de Isel Rivero figura como 12 (Fuera de colección) y reúne 88 páginas. A la deriva (Eria), de Bartolomé Ferrando se vincula a otra propuesta de sello y numeración distinta.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494901331",
+        "isbn-9791387753757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eecfef2c4d335fe6",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

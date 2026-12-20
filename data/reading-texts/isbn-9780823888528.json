@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En el jardin, de Emma Guiliani, tiene 16 páginas y se clasifica para público infantil, así que sirve para una lectura compartida y muy breve en casa o antes de dormir. Quien busque capítulos, una trama larga o un libro para varios días de lectura autónoma se quedará con muy poco recorrido. Su título sitúa la escena en un jardín, dato útil si se elige por tema y no por extensión.",
+      "texto": "En el jardin, de Emma Guiliani, es una obra infantil de 16 páginas cuyo título sitúa el jardín como referencia central. Su extensión breve permite identificarla como una lectura de pocas páginas dentro de la literatura infantil. El tema anunciado se relaciona con un espacio natural cotidiano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Maeva Ediciones lo ofrece en tapa blanda con 16 páginas, un ejemplar ligero para llevar en una bolsa pequeña y hojear sin peso. Al no haber otro formato disponible, quien lo quiera para regalar debe contar con esa presentación flexible, menos rígida para guardar de pie en una estantería. Para uso repetido con niños pequeños, conviene tratarlo como libro de mano y no como álbum de consulta.",
+      "texto": "Ediciones Maeva publica En el jardin en tapa blanda, con 16 páginas. Esta edición en castellano de Emma Guiliani lleva el ISBN 9780823888528. El volumen presenta una extensión reducida dentro de la oferta infantil de Ediciones Maeva.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pinocho (Cuentos de bolsillo), de Carlo Collodi, comparte con En el jardin, de Emma Guiliani, su presencia entre las lecturas infantiles del catálogo. La diferencia está en el elemento anunciado: Pinocho (Cuentos de bolsillo) presenta un personaje como centro del título, mientras que En el jardin toma un espacio natural como referencia. La edición de Emma Guiliani tiene 16 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788484834328"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e37bb34994461ed",
-  "origen": "meta-web"
+  "fuente_hash": "44cf2b28d87751ce",
+  "origen": "copilot-web"
 }

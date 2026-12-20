@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica interesados en Gaudí, nombre que figura en el título de Mario Lacruz Muntadas. Sus 280 páginas no encajan con quien busque un cómic o una lectura muy breve.",
+      "texto": "Mario Lacruz Muntadas pone a Gaudí en el centro de La verdadera historia de Gaudí (Literadura), novela histórica de 280 páginas. Quien busca ficción histórica alrededor de Gaudí encuentra ese nombre como reclamo principal.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La verdadera historia de Gaudí (Literadura), de Mario Lacruz Muntadas, se ofrece en tapa blanda de Editorial Funambulista, con publicación editorial el 25 de marzo de 2026. Sus 280 páginas quedan reunidas en un ejemplar en papel de extensión media, práctico para leer en casa, prestar o regalar. No sirve para quien quiera llevarlo en el móvil o escucharlo, porque no figuran Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "280 páginas en tapa blanda forman La verdadera historia de Gaudí (Literadura), de Mario Lacruz Muntadas, en Editorial Funambulista. La colección Literadura y el nombre de Gaudí quedan en ese único impreso en castellano, sin Kindle ni audiolibro. La publicación editorial es el 25 de marzo de 2026.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La hija de Goya (Literadura), de Amelia Noguera, comparte colección Literadura y un apellido artístico en el título. La verdadera historia de Gaudí (Literadura) cambia a Goya y su hija por la figura directa de Gaudí.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399161304"
       ]
     }
   ],

@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles que disfrutan de libros ilustrados con un misterio en el supermercado. Sus 40 páginas lo alejan de quien busque una novela juvenil larga.",
+      "texto": "Boticaria García plantea un misterio en el supermercado con un microscopio mágico como gancho. Quien busca un álbum infantil ilustrado de 40 páginas tiene aquí esa mezcla de misterio y alimentos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se publica solo en tapa dura, un encuadernado que aguanta mejor el manejo infantil, abrirlo sobre la mesa y volver a sus 40 páginas ilustradas muchas veces. Para regalarlo o dejarlo en la estantería del cuarto funciona como objeto duradero; la lectura en pantalla queda fuera de esta edición.",
+      "texto": "Destino Infantil & Juvenil edita El microscopio mágico. Misterio en el supermercado (Libros ilustrados) en tapa dura. Son 40 páginas y es el único formato disponible.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "50 historias de fútbol para antes de dormir (Libros ilustrados) comparte el formato ilustrado, pero reúne historias de fútbol. El microscopio mágico. Misterio en el supermercado (Libros ilustrados), de Boticaria García, sigue un misterio concreto en el supermercado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408308713"
       ]
     }
   ],

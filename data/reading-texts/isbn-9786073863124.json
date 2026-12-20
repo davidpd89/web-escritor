@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un relato de vida en primera persona, firmado por José Ramón Fernández y publicado en tapa blanda. Quien prefiera ficción o un ensayo temático encontrará aquí otro tipo de lectura, centrada en una trayectoria personal.",
+      "texto": "José Ramón Fernández protagoniza el título bilingüe El protagonista / The Protagonist, clasificado en biografías y memorias. Sus 376 páginas apuntan a un recorrido vital extenso, no a una semblanza breve.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, un formato manejable para leer sus 376 páginas en casa o fuera de ella. Al ser la única opción disponible, la elección se reduce a ese ejemplar físico de El protagonista / The Protagonist.",
+      "texto": "Penguin Random House Grupo Editorial ofrece 376 páginas en tapa blanda. No figura otra versión entre los formatos disponibles para El protagonista / The Protagonist.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Chespirito: Sin querer queriendo / I Didn't Mean To, de Roberto Gómez Bolaños, comparte el título en español e inglés con El protagonista / The Protagonist. La diferencia está en la persona nombrada en cada título y en sus autores, José Ramón Fernández y Roberto Gómez Bolaños.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073811163"
       ]
     }
   ],

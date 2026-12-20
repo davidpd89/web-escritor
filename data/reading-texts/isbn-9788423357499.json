@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en política, movimientos sociales e insurrección pacífica. No encaja con quien busque un análisis extenso de un partido o de una elección concreta, porque Stéphane Hessel lo plantea como alegato en 64 páginas.",
+      "texto": "Sesenta y cuatro páginas de ensayo breve interpelan a lectores interesados en el activismo cívico y la protesta no violenta. Stéphane Hessel concentra su alegato en el compromiso político y la movilización social.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,23 +14,41 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "¡Indignaos!: El mayor alegato a favor de la insurrección pacífica que sigue inspirando a los movimientos sociales (Referentes) defiende la protesta pacífica como respuesta ciudadana. Su enfoque es el del manifiesto breve, no el del tratado histórico ni el de la crónica periodística.",
+      "texto": "¡Indignaos!: El mayor alegato a favor de la insurrección pacífica que sigue inspirando a los movimientos sociales (Referentes) aborda el poder, la política y la memoria de las luchas pacíficas. Su extensión reducida favorece una lectura directa y programática.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda son 64 páginas, fáciles de prestar, regalar o releer de una sentada. En Kindle se lleva en el móvil y resulta práctico para consultar un pasaje concreto fuera de casa.",
+      "texto": "Editorial Planeta ofrece este alegato en tapa blanda de 64 páginas en castellano, con fecha de publicación 2020-05-26 e ISBN 9788423357499, además de en Kindle. La decisión entre ambas opciones queda entre el ejemplar impreso de 64 páginas y el acceso electrónico en Kindle.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¡Indignaos!: Manifiesto a favor de la insurrección pacífica, de Stéphane Hessel comparte el mismo núcleo doctrinal y autoría, con formulación de manifiesto. Con El Manual Del Dictador: Por qué la mala conducta es casi siempre buena política: 124 (Biblioteca de Ensayo / Serie mayor), de Bruce Bueno de Mesquita, Alastair Smith contrasta el tono exhortativo frente al análisis descarnado de la dinámica del poder.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788423366972",
+        "isbn-9788418859786"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f6a5c10b43246da0",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

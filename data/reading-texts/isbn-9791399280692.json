@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía, literatura queer y correspondencia literaria interesados en Konstantínos P. Kaváfis. La combinación de poemas, cartas y otros textos ofrece una modalidad de lectura distinta de la novela con una trama continua.",
+      "texto": "Konstantínos P. Kaváfis aparece aquí reunido en poemas, cartas y textos, no solo en versos sueltos. Kabo&bero Ediciones titula el volumen Antología queer y lo deja en 200 páginas. Su lector adulto busca esa mezcla de poesía y escritura personal de Konstantínos.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 200 páginas en castellano. La combinación de poemas, cartas y otros escritos permite realizar lecturas independientes, señalar composiciones concretas y volver a ellas sin necesidad de recorrer todo el volumen.",
+      "texto": "Kabo&bero Ediciones publica Antología queer: Poemas, cartas y textos de Konstantínos en tapa blanda, en castellano y con 200 páginas. No figuran Kindle ni audiolibro entre los formatos disponibles. La elección queda en ese impreso que reúne poemas, cartas y textos.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antologia Poetica-Machado, de Antonio Machado, también reúne poesía en antología. Antología queer: Poemas, cartas y textos de Konstantínos añade cartas y textos a los poemas de Konstantínos P. Kaváfis.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788476401552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "acfb65f66fa15d1d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,31 +1,52 @@
 {
   "id": "isbn-9789564242439",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Decidiendo en qué emprender de Edgar H. M. encaja con quien valora emprender como forma de vida y busca un texto breve de 168 páginas incluido en economía. Quien busque una novela o un manual técnico ajeno a economía y empresa no encaja con este enfoque.",
+      "texto": "Edgar H. M. plantea decidir en qué emprender como elegir una forma de vida, no solo un negocio. Quien esté valorando emprender y quiera partir de esa decisión previa tiene ese planteamiento.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Decidiendo en qué emprender, de Edgar H. M., sitúa la elección antes del negocio concreto: emprender equivale a escoger una forma de vida. Ese planteamiento desplaza el foco desde montar una empresa hacia decidir en qué emprender.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La Tapa blanda de 168 páginas de Ediquid funciona para anotar ideas de negocio en papel; en Kindle se lleva entero en el móvil para revisar mientras se compara opciones.",
+      "texto": "Ediquid edita a Edgar H. M. en tapa blanda de 168 páginas y también en Kindle. Decidiendo en qué emprender figura en castellano, con fecha 2026-10-27, en ambas presentaciones recogidas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "editorial",
+        "autores",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De la idea al negocio: Los principales pasos y factores a tener en cuenta para emprender anuncia pasos y factores, mientras Decidiendo en qué emprender se detiene en elegir negocio como forma de vida. Uno ordena el proceso; el otro subraya la decisión inicial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786316719065"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "210e99cbde920e3f",
+  "fuente_hash": "ce62ac5c60a6a4f0",
   "origen": "meta-web"
 }

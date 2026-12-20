@@ -1,30 +1,44 @@
 {
   "id": "isbn-9791399088038",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vivir y morir en el circo se dirige a lectores interesados en el circo desde una perspectiva artística y cultural. Su temática responde a un interés por esta manifestación de las artes escénicas, distinto del que motiva la búsqueda de manuales de dibujo o publicaciones sobre diseño gráfico.",
+      "texto": "Vivir y morir en el circo pone el foco en ese mundo desde el propio título, con Igor Gonzalo y Cristina Perez Parapar como autores. Grupo Editorial Trav lo clasifica en arte y diseño y lo deja en 154 páginas, una lectura breve sobre el circo.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vivir y morir en el circo cuenta con una edición de 154 páginas en tapa blanda publicada por Grupo Editorial Trav. La cubierta flexible permite transportar el volumen y dedicarle sesiones de lectura fuera de casa, además de incorporarlo a una biblioteca personal sobre arte.",
+      "texto": "Grupo Editorial Trav lo fecha el 1 de noviembre de 2026 y solo ofrece tapa blanda en castellano. Las 154 páginas firmadas por Igor Gonzalo y Cristina Perez Parapar no aparecen en Kindle ni en audiolibro.",
+      "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crecer con la danza: Métodos prácticos para educar pequeños bailarines desde los 4 años | Transformación personal a través del arte es un método para pequeños bailarines, mientras Vivir y morir en el circo se anuncia desde el circo. Composición profesional de bandas sonoras: Primera edición trata de bandas sonoras, un oficio distinto al circense del título.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370605346",
+        "isbn-9791399220766"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bfbdd842013ea31e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a2e1313d067539d4",
+  "origen": "meta-web"
 }

@@ -1,32 +1,41 @@
 {
   "id": "isbn-9788470577239",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en religión y espiritualidad que buscan una reflexión sobre fragilidad y fe firmada por José Fernández Castiella. No encaja con quien espere novela histórica o divulgación científica, porque Hijos fragiles de un dios vulnerable 2ª ED se incluye en religión y espiritualidad y tiene 178 páginas.",
+      "texto": "Un dios vulnerable y unos hijos fragiles articulan el título de José Fernández Castiella. Es la 2ª ED, con 178 páginas de religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, edición Tapa blanda · Ediciones Cristiandad, con 178 páginas en castellano. Ese volumen ligero de Hijos fragiles de un dios vulnerable 2ª ED resulta manejable para subrayado y lectura breve dentro de religión y espiritualidad.",
+      "texto": "Ediciones Cristiandad edita 178 páginas únicamente en tapa blanda. Hijos fragiles de un dios vulnerable 2ª ED no consta en Kindle ni en audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "titulo",
-        "categorias"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Narrativa sinfónica del Yo, de José Fernández Castiella, comparte autor con este volumen. Hijos fragiles de un dios vulnerable 2ª ED cambia el centro del Yo a la relación entre hijos y dios vulnerable.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788470577161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2d590420f3ef9e30",
+  "fuente_hash": "e37e825bbc668790",
   "origen": "meta-web"
 }

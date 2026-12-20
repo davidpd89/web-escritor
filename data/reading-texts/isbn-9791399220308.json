@@ -1,29 +1,42 @@
 {
   "id": "isbn-9791399220308",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La limpieza doméstica con ingredientes naturales es el asunto de La magia de la limpieza natural: El método sencillo para limpiar toda tu casa con ingredientes eficaces y sin químicos, de Purdy Rubin y Charlotte Figg. Sus 228 páginas se orientan a adultos interesados en cambiar sus hábitos de limpieza del hogar. No es una lectura centrada en decoración, reformas o mantenimiento técnico de instalaciones.",
+      "texto": "Purdy Rubin y Charlotte Figg proponen limpiar toda la casa con ingredientes eficaces y sin químicos. La magia de la limpieza natural se presenta como método sencillo y suma 228 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 228 páginas, La magia de la limpieza natural: El método sencillo para limpiar toda tu casa con ingredientes eficaces y sin químicos puede consultarse en tapa blanda o Kindle. El ejemplar físico permite tener la guía a mano durante las tareas domésticas; Kindle facilita acceder a ella desde un dispositivo compatible. Ambos formatos ofrecen una alternativa de lectura para una obra centrada en la limpieza del hogar.",
+      "texto": "La magia de la limpieza natural se edita en tapa blanda con 228 páginas en Mimura. Purdy Rubin y Charlotte Figg también constan en Kindle en castellano. El método para limpiar toda la casa sin químicos queda así en impreso en tapa blanda o en digital.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estuche La Ordenatriz (Limpieza, orden y felicidad + Los trucos de La Ordenatriz: Las tareas del hogar son infinitas, pero con La Ordenatriz tendrás la vida más fácil (Prácticos) combina limpieza y orden, mientras La magia de la limpieza natural se limita a limpiar sin químicos. Coinciden en las tareas del hogar, con foco en ingredientes en un caso y en orden en el otro.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408294450"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af46bcaa2eb23f58",
-  "origen": "copilot-web"
+  "fuente_hash": "045ccb1c4cea2b0a",
+  "origen": "meta-web"
 }

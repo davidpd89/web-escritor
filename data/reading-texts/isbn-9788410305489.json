@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Reino de Quartz 5 (Seinen) se dirige a lectores de manga interesados en la fantasía y las publicaciones organizadas en volúmenes numerados. Su naturaleza gráfica lo distingue de las novelas de fantasía escritas íntegramente en prosa.",
+      "texto": "Reino de Quartz 5 (Seinen), de Bomhat, es manga de fantasía y el título lo identifica como el n.º 5. La marca Seinen y la edición de Distrito Manga ayudan a situarlo antes de comprarlo. No es un volumen inicial, así que conviene tener en cuenta ese n.º 5.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El volumen en tapa blanda contiene 192 páginas de manga en castellano. La edición física permite seguir las secuencias gráficas sobre el papel e incorporar el ejemplar a una colección de volúmenes numerados.",
+      "texto": "Distrito Manga publica Reino de Quartz 5 (Seinen), de Bomhat, en tapa blanda de 192 páginas. La edición en castellano del 2026-05-14 se limita a ese impreso. Kindle no figura entre los formatos disponibles para este n.º 5.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dead Mount Death Play 8 (Seinen), de Ryohgo Narita, Shinta Fujimoto, también es Seinen y lleva numeración alta. Bomhat sitúa su serie en el Reino de Quartz 5 (Seinen), con un reino de fantasía como marca.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410305946"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "590479adff23213d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

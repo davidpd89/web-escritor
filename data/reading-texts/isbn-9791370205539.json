@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791370205539",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita Geopolítica para empresarios; cómo ganar en la economía que nace del desorden mundial (Economía y Empresa) de Jorge Brown y Juan Verde para entender economía y política y actualidad en clave empresarial. No encaja con quien busca memorias personales o novela, porque su foco es Economía y empresa.",
+      "texto": "La relación entre geopolítica y decisiones empresariales es el eje de Geopolítica para empresarios; cómo ganar en la economía que nace del desorden mundial (Economía y Empresa). Jorge Brown y Juan Verde presentan una obra centrada en las oportunidades económicas vinculadas a los cambios del orden mundial. Su clasificación combina economía empresarial y actualidad política.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 224 páginas en edición de Almuzara. Ese formato facilita subrayar y llevarlo a reuniones, sin alternativa en tapa dura o audio.",
+      "texto": "Geopolítica para empresarios; cómo ganar en la economía que nace del desorden mundial (Economía y Empresa) se publica en tapa blanda y tiene 224 páginas. Almuzara presenta esta edición en castellano de Jorge Brown y Juan Verde, identificada mediante el ISBN 9791370205539. La obra pertenece a Economía y Empresa.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "GEOECONOMÍA ESTRATÉGICA: 65 casos de estudio transformadores del orden mundial (Libros profesionales de empresa), de José Luis Moreno Casas, comparte con Geopolítica para empresarios; cómo ganar en la economía que nace del desorden mundial (Economía y Empresa) el análisis de las relaciones entre economía y orden mundial. José Luis Moreno Casas organiza su propuesta alrededor de 65 casos de estudio; Jorge Brown y Juan Verde enfocan la cuestión hacia los empresarios y las oportunidades económicas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788411922326"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "50270e062ed8c828",
-  "origen": "meta-web"
+  "fuente_hash": "07c88e40963b43ff",
+  "origen": "copilot-web"
 }

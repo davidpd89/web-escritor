@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que buscan un libro breve y cerrado, Lo inconmensurable, de Isabel Rezola Zenoz. Tiene 64 páginas, así que se lee en poco tiempo y se presta a relectura por poemas sueltos. No encaja con quien quiera narrativa, ensayo extenso o una antología con muchos autores.",
+      "texto": "Isabel Rezola Zenoz firma Lo inconmensurable: Premio Internacional e Poesía \"Miguel Hernández-Comunidad Valenciana-2025: 341, dentro de poesía. Sus 64 páginas lo hacen un poemario breve.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,11 +14,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Fundación Devenir, Poesía y Ensayo, acorde con sus 64 páginas. Es un volumen fino para llevar encima y abrir por cualquier poema sin cargar peso. Para regalarlo, conviene entregarlo protegido, porque una cubierta tan ligera se dobla con facilidad en un bolso.",
+      "texto": "9788418993428 corresponde al poemario en tapa blanda de Fundación Devenir, Poesía y Ensayo. Isabel Rezola Zenoz lo cierra en 64 páginas en castellano, brevedad propia de Lo inconmensurable: Premio Internacional e Poesía \"Miguel Hernández-Comunidad Valenciana-2025: 341, sin Kindle ni audiolibro.",
       "evidencias": [
+        "isbn13",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jardín Cerrado: Premio Internacional e Poesía \"Miguel Hernández-Comunidad Valenciana-2025: 340, de Carlos García Mera, comparte premio y numeración cercana. Lo inconmensurable: Premio Internacional e Poesía \"Miguel Hernández-Comunidad Valenciana-2025: 341 es de Isabel Rezola Zenoz y ocupa el puesto siguiente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418993466"
       ]
     }
   ],

@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La señal: 8 (Premio Nacional de Poesía Joven Félix Grande), de Jacob Lorenzo, encaja con quien lee poesía joven en castellano en volúmenes breves. Quien busque una novela no encontrará aquí trama, sino poemas en 84 páginas.",
+      "texto": "La señal: 8 (Premio Nacional de Poesía Joven Félix Grande) es un libro de poesía de Jacob Lorenzo. El título lo vincula al Premio Nacional de Poesía Joven Félix Grande y lo identifica con el número 8, dentro de una publicación del Ayuntamiento de San Sebastíán de los Reyes.",
       "evidencias": [
         "titulo",
         "autores",
-        "idioma",
-        "numero_paginas"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato cómodo para sus 84 páginas y para leer poemas sueltos. La edición del Ayuntamiento de San Sebastíán de los Reyes se lleva bien en el bolso.",
+      "texto": "Las 84 páginas de La señal: 8 (Premio Nacional de Poesía Joven Félix Grande) están encuadernadas en tapa blanda. El Ayuntamiento de San Sebastíán de los Reyes publicó esta edición en castellano el 2021-03-01, con ISBN 9788495710659.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia del tacto: 18 (Premio Nacional de Poesía Joven Félix Grande) comparte con La señal: 8 (Premio Nacional de Poesía Joven Félix Grande) su vinculación con el mismo premio de poesía joven. Los títulos sugieren enfoques distintos: Historia del tacto remite a la percepción táctil, mientras que La señal utiliza una referencia más abierta a la comunicación o la indicación.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416731145"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2a8d283cf2c932f4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

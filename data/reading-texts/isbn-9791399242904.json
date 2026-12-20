@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el ensayo y en la política y actualidad que quieran el planteamiento de Miguel Huguet. Sus 302 páginas piden una lectura atenta, con tiempo para seguir el argumento. No encaja con quien busque ficción ni con lectores infantiles o juveniles.",
+      "texto": "La verdad de los amos: Solo los tontos no mienten, de Miguel Huguet, plantea desde su título una relación entre poder, verdad y mentira. Su clasificación como ensayo y su vinculación con la política lo sitúan entre las lecturas destinadas a examinar críticamente los discursos asociados al poder.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para leer sus 302 páginas en casa o en trayectos. La edición de Ápeiron Ediciones permite marcar y releer los pasajes del argumento. No hay en esta ficha otra opción de formato entre la que elegir.",
+      "texto": "Ápeiron Ediciones presenta La verdad de los amos: Solo los tontos no mienten en tapa blanda, con 302 páginas. La edición de Miguel Huguet está publicada en castellano, lleva el ISBN 9791399242904 y tiene fecha de publicación editorial 2026-07-13.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuestiones liberales: Historia de una metamorfosis, de Luis Martínez de Velasco, comparte con La verdad de los amos el interés por las estructuras sociales y las relaciones de poder. Mientras el primero examina la transformación de esas estructuras mediante la idea de burocratización de Max Weber, Miguel Huguet sitúa la verdad y la mentira en el centro de su planteamiento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399308365"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d8c46ee15294ea5d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

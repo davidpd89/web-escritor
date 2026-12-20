@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que empiezan a pensar en el trabajo de su vida y buscan un texto breve de desarrollo personal y economía y empresa. No encaja con quien quiere una novela extensa o un manual técnico, porque tiene 112 páginas y enfoque práctico.",
+      "texto": "La búsqueda de un trabajo con significado personal es el tema de Cómo empezar: Descubriendo el trabajo de tu vida (NO FICCIÓN), de Jodi Kantor. El libro se orienta a lectores adultos interesados en relacionar sus decisiones profesionales con sus objetivos vitales, desde una perspectiva de desarrollo personal y trabajo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 112 páginas de Libros del Ko, SLL, fácil de llevar en mochila y de leer de una sentada. La edición en tapa blanda permite subrayar sin preocuparse por la conservación de una edición de colección.",
+      "texto": "Cómo empezar: Descubriendo el trabajo de tu vida (NO FICCIÓN) tiene 112 páginas en tapa blanda. Libros del Ko, SLL publica esta edición de Jodi Kantor en castellano, con el ISBN 9791387839482 y fecha del 21 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Romper el código: Repensar tu vínculo con el trabajo (Emprendedores), de Javier Carrizo, comparte con Cómo empezar: Descubriendo el trabajo de tu vida (NO FICCIÓN) el interés por reconsiderar la relación personal con el trabajo. Javier Carrizo plantea una revisión de ese vínculo; Jodi Kantor sitúa el foco en el comienzo y en la búsqueda de una ocupación vinculada al propósito vital.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370204365"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f5b361109a13806c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

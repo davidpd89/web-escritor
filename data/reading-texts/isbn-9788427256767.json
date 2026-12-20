@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que quieren conocer las 50 provincias en un libro de Eva Delaserra pensado para lectores infantiles. No encaja con quien busque una guía de viaje para adultos, porque la editorial lo incluye en infantil y lo presenta como no ficción crossover.",
+      "texto": "Somos 50 provincias (No ficción crossover) introduce a los lectores infantiles en el conocimiento de las 50 provincias. Eva Delaserra presenta una obra de no ficción vinculada a las guías y los libros de referencia, con una organización temática centrada en la división provincial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 120 páginas aguantan mejor el uso repetido y la consulta en casa. En Kindle se lleva entero en el móvil para consultarlo fuera de casa.",
+      "texto": "Somos 50 provincias (No ficción crossover) ofrece tapa dura y Kindle. La edición impresa de Molino tiene 120 páginas en castellano y está fechada el 18 de junio de 2026. Kindle constituye la alternativa digital de esta obra de Eva Delaserra dedicada a las 50 provincias.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Star Wars. Atlas galáctico. Edición actualizada comparte con Somos 50 provincias (No ficción crossover) el interés por organizar información geográfica mediante una obra de referencia. Star Wars sitúa su atlas en un universo galáctico de ficción, mientras Eva Delaserra centra su libro en las 50 provincias. La diferencia principal está en el territorio tratado: ficticio en el atlas y provincial en el segundo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408311713"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a1a67eb21b3aeb85",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

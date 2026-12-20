@@ -1,30 +1,41 @@
 {
   "id": "isbn-9788445016060",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en las pinturas y dibujos de Tolkien más que en leer una novela suya. Quien busque solo texto narrativo encontrará un libro de imágenes de 112 páginas.",
+      "texto": "Pinturas y dibujos de Tolkien pone el acento en la obra visual de Tolkien dentro de su biblioteca. Quien busca ver pinturas y dibujos, más que leer un relato, tiene aquí el objeto del libro en el propio título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pinturas y dibujos de Tolkien consta en tapa dura de Minotauro, con 112 páginas que se abren mejor sobre una mesa para mirar cada ilustración sin forzar el lomo. La cubierta rígida protege el volumen en la estantería y al prestarlo, en un formato pensado para hojear en casa más que para llevar en una bolsa.",
+      "texto": "112 páginas en tapa dura recogen las pinturas y dibujos de Tolkien que Minotauro publicó el 2024-01-17. El formato impreso en castellano es el que permite ver esa obra visual dentro de la Biblioteca Tolkien. No figura una versión digital junto a este álbum.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Hobbit Cuaderno de bocetos (Biblioteca J. R. R. Tolkien) también gira en torno a material gráfico, pero lo vincula a El Hobbit y suma a Alan Lee. Cartas de Papá Noel (edición de lujo) (Biblioteca J. R. R. Tolkien) cambia el dibujo por las cartas y se anuncia como edición de lujo.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445008997",
+        "isbn-9788445008911"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "405858c317f56c5e",
+  "fuente_hash": "bb09991ea09ff2f2",
   "origen": "meta-web"
 }

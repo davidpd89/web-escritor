@@ -1,30 +1,45 @@
 {
   "id": "isbn-9791399169607",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en arte y diseño y en religión y espiritualidad, como indica Espiritualidad en blanco y negro. Quien busque una novela o un texto sin componente visual encontrará en Escritas en luz: Espiritualidad en blanco y negro (Fotoruta) otro tipo de libro.",
+      "texto": "Bert Daelemans cruza espiritualidad y blanco y negro en Escritas en luz: Espiritualidad en blanco y negro (Fotoruta). Quien mira fotografía y arte y diseño con un eje espiritual tiene aquí ese planteamiento.",
       "evidencias": [
-        "categorias",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El formato disponible es la tapa blanda de Jdej Editores, publicada el 14 de abril de 2026, y en Escritas en luz: Espiritualidad en blanco y negro (Fotoruta) el papel forma parte de la decisión: permite abrirlo por cualquier página, comparar el blanco y negro sin brillo de pantalla y dejarlo a mano para hojearlo. Son 288 páginas, un volumen para consultar en casa o regalar a quien se interese por el arte y diseño y la religión y espiritualidad, más que para llevarlo a diario en un bolso pequeño.",
+      "texto": "288 páginas en tapa blanda forman la edición de Jdej Editores fechada el 14 de abril de 2026. Escritas en luz: Espiritualidad en blanco y negro (Fotoruta), de Bert Daelemans, no añade Kindle ni tapa dura. El ISBN 9791399169607 identifica esa salida en castellano dentro de arte y diseño.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
         "fecha_publicacion",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La sagrada familia de Barcelona. Cuando las piedras gritan comparte el interés por lo sagrado y la arquitectura. Escritas en luz: Espiritualidad en blanco y negro (Fotoruta) se distingue por el blanco y negro y por la firma de Bert Daelemans.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491657736"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91cf7b005f340e7d",
+  "fuente_hash": "442d3f206e048509",
   "origen": "meta-web"
 }

@@ -1,27 +1,42 @@
 {
   "id": "isbn-9788410906259",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que escriben o estudian guion y quieren trabajar cómo se construye el enamoramiento en pantalla. No encaja con quien busque una novela romántica, porque El arte de enamorar en pantalla, de Mercè de Clascà Marín, se presenta como manual y arte y diseño.",
+      "texto": "Enamorar en pantalla es el asunto que delimita El arte de enamorar en pantalla, de Mercè de Clascà Marín. La editorial lo incluye en arte y diseño y ensayo, y sus 394 páginas dan un tratamiento extenso a cómo se construye ese enamoramiento en pantalla.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 394 páginas se consultan con comodidad y se prestan para subrayar y volver a los apartados de trabajo. En Kindle se lleva entero en el móvil y sirve para releer fragmentos entre sesiones de escritura.",
+      "texto": "394 páginas tiene la edición de Editorial Letra Minúscula en tapa blanda. También figura Kindle entre los formatos disponibles.",
       "evidencias": [
         "numero_paginas",
+        "editorial",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "IA vs guionista, de Mercè de Clascà Marín, opone IA y guionista, mientras este título se ocupa de enamorar en pantalla. Cine Por Dentro: Tras La Pantalla. Los Oficios Del Cine Español: Producción cinematográfica. Metodología de trabajo del cineasta. Inteligencia artificial y cine español.: 248 amplía el foco a los oficios del cine español.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410906242",
+        "isbn-9791399213676"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "387643f196f5a228",
+  "fuente_hash": "4b496c120fdc5425",
   "origen": "meta-web"
 }

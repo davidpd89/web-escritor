@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores de poesía que buscan un libro breve en castellano encontrarán en Donde la sed: 333 (Ites) una obra de 66 páginas. Por su clasificación poética, se aleja de las novelas con una trama narrativa continuada y de los libros de divulgación.",
+      "texto": "66 páginas de poesía en Ites, con el número 333, forman Donde la sed: 333 (Ites), de Sarai Delgado Montoro. Quien lee poesía breve y sigue Ites encuentra aquí un poemario de Olé Libros publicado el 9 de febrero de 2026. La sed del título marca su imagen central frente a poemarios más extensos.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "categorias",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 66 páginas de Donde la sed: 333 (Ites) se presentan en tapa blanda, publicada por Olé Libros. Es una edición física de extensión reducida que permite llevar el libro en papel y volver a sus páginas durante la lectura.",
+      "texto": "Olé Libros reúne Donde la sed: 333 (Ites), de Sarai Delgado Montoro, en 66 páginas en tapa blanda. El 333 lo sitúa en Ites y su publicación editorial es el 9 de febrero de 2026. No consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la deriva (Eria), de Bartolomé Ferrando, nombra la deriva y pertenece a Eria. Donde la sed: 333 (Ites), de Sarai Delgado Montoro, se diferencia por la sed del título, por Ites y por sus 66 páginas de poesía. Ambos títulos se apoyan en una imagen breve, deriva frente a sed.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387753757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8a8dfe3b836bbc91",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

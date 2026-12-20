@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Besos: 140 (Narrativa), de Carlos Alberto Gavilán, se sitúa en narrativa breve según su inclusión en relatos. Quien busque un ensayo argumentado sobre los besos no encontrará ese género.",
+      "texto": "Carlos Alberto Gavilán titula Besos: 140 (Narrativa) un volumen breve de narrativa. El número 140 forma parte del título, junto a la indicación Narrativa entre paréntesis.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Besos: 140 (Narrativa), de Carlos Alberto Gavilán, cabe en 94 páginas en tapa blanda, una extensión para leerlo en pocas sesiones, llevarlo encima o prestarlo sin que ocupe como una novela larga. Editorial Loto Azul no ofrece otra presentación, así que quien lo quiera para regalar o leer en pantalla tendrá que asumir el papel.",
+      "texto": "94 páginas en tapa blanda componen Besos: 140 (Narrativa). Carlos Alberto Gavilán aparece en Editorial Loto Azul solo en esa presentación en castellano.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De lo que no se puede hablar (Narrativa), de Ángel Barahona Plaza, comparte la etiqueta Narrativa entre paréntesis. Besos: 140 (Narrativa) se distingue por poner los besos y el 140 en primer plano.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494733956"
       ]
     }
   ],

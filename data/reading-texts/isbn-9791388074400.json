@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ilusión de overlain se dirige a lectores que disfrutan de la fantasía y las aventuras narradas mediante viñetas. Sus 176 páginas ofrecen una lectura gráfica frente a las novelas convencionales, por lo que encaja menos con quienes buscan una narración exclusivamente textual.",
+      "texto": "Luis Durán firma La ilusión de overlain como cómic y novela gráfica. Su lectura es visual y secuencial, distinta de una novela en prosa de fantasía.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una cubierta rígida para proteger las 176 páginas de esta novela gráfica. Es un formato orientado a la conservación en biblioteca, la relectura y la consulta de sus viñetas.",
+      "texto": "176 páginas en tapa dura forman La ilusión de overlain, de Luis Durán, en Plan B Publicaciones, S.l. Publicado en castellano el 12 de marzo de 2026 como cómic y novela gráfica, no ofrece tapa blanda ni Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónicas de yerkh, de Pedro F. Medina, Tomeu Pinya, Raül Fernández, comparte terreno de cómic fantástico con La ilusión de overlain. La diferencia inmediata está en la autoría colectiva frente a la firma única de Luis Durán.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410126596"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7d09fdba7ddf77a5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

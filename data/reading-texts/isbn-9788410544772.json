@@ -1,28 +1,47 @@
 {
   "id": "isbn-9788410544772",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita interpretar análisis clínicos con rapidez y busca una guía breve de consulta, con 67 páginas. No encaja con quien busque un tratado extenso de medicina o una lectura divulgativa general, porque su formato es de referencia rápida.",
+      "texto": "Manuales y formación define el enfoque de Guía rápida de interpretación de Análisis Clínicos, obra de Gloria Florenciano López, Rosa Florenciano López y Mirian Roca Martínez. Sus 67 páginas condensan el material en un volumen corto editado por Monsalvez2007.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato ligero para tener sus 67 páginas a mano en el puesto de trabajo o en la mochila. Su brevedad favorece la consulta puntual antes que la lectura seguida.",
+      "texto": "Monsalvez2007 S.l. edita Guía rápida de interpretación de Análisis Clínicos en tapa blanda de 67 páginas, sin otras variantes en el catálogo. El registro 9788410544772 corresponde a la publicación en castellano del 2026-10-02.",
       "evidencias": [
+        "titulo",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "isbn13",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Casos Clínicos de Microbiología e Inmunología, del microorganismo a la respuesta inmunitaria, Parte I, de Andrey Jafeth Álvarez Castillo, Víctor Antón Berenguer, Marina Bueno Ferrando, Paula Moreno Reverte, Cristina Fuentes Gómez, Gloria Valero Chazarra, Marta Ros Hernández, Lourdes González Muñoz, Felipe Bueno Ferrando, este título se plantea como guía rápida de 67 páginas en lugar de caso clínico. También se separa de Guía del residente de Análisis Clínicos Bioquímica. Volumen 3 Hematología, Reproducción y Biología Molecular, de Fernando Manuel Cabrera Hurtado, por no estructurarse como volumen de residencia numerado.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410544765",
+        "isbn-9788410544901"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0e130893ec71c00a",
-  "origen": "meta-web"
+  "fuente_hash": "cc2d85f573451a55",
+  "origen": "gemini-web"
 }

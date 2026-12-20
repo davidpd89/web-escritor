@@ -4,26 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil curioso por relatos de memorias en extensión breve, con 40 páginas escritas por Raquel Calero. No encaja con quien busque una biografía académica exhaustiva o una novela de gran metraje.",
+      "texto": "Maia, una mustang marismeña, cuenta sus memorias en este libro infantil de Raquel Calero. Son 40 páginas en El planeta imaginario para quien busca un cuento con una yegua como protagonista nombrada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Babidi-bú protege mejor un ejemplar de 40 páginas pensado para estantería infantil o regalo. No constan tapa blanda, edición digital ni audiolibro entre los formatos disponibles.",
+      "texto": "Babidi-bú edita Maia, memorias de una mustang marismeña: 0 (El planeta imaginario) en tapa dura. El volumen suma 40 páginas en castellano, como único formato.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6daa059679b20a58",
-  "origen": "gemini-web"
+  "fuente_hash": "d4859687dc95af01",
+  "origen": "meta-web"
 }

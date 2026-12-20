@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio y humor que buscan una novela breve de Eduardo Mendoza, de 256 páginas. No encaja con quien prefiera una investigación extensa o un tono serio sin componente humorístico.",
+      "texto": "Eduardo Mendoza sitúa La intriga del funeral inconveniente en Biblioteca Breve, con la intriga y el funeral ya en el título. Seix Barral lo publica en castellano con 256 páginas, una extensión contenida para quien siga a Eduardo Mendoza en esa colección.",
       "evidencias": [
+        "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda resulta práctica para llevar y leer sus 256 páginas fuera de casa. El Kindle concentra el texto en el móvil o el lector electrónico, mientras que el audiolibro permite seguir la intriga escuchando.",
+      "texto": "Seix Barral lo edita en tapa blanda con 256 páginas. También consta en Kindle y en audiolibro.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo cazar a tu asesino, de Bella Mackie, también pone un crimen en el título. La intriga del funeral inconveniente (Biblioteca Breve) lo firma Eduardo Mendoza y desplaza el reclamo al funeral.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410257382"
       ]
     }
   ],

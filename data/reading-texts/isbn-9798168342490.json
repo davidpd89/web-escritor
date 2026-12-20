@@ -1,27 +1,48 @@
 {
   "id": "isbn-9798168342490",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para personas que se inician en el coleccionismo de billetes de Estados Unidos. Su atención a las piezas raras, las series y los errores de impresión delimita un público más específico que el interesado en la historia económica general.",
+      "texto": "Principiantes en papel moneda de Estados Unidos son los destinatarios declarados de Roggie Clark. Billetes raros y valiosos, series clave y errores de impresión marcan ese nivel de entrada.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Identificar billetes raros y valiosos, series clave, errores de impresión y papel moneda histórico compone la guía. Estados Unidos delimita el territorio de ese coleccionismo para principiantes.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 74 páginas en tapa blanda, la guía tiene una extensión manejable para llevarla durante las actividades de coleccionismo. El soporte físico permite volver a consultar los apartados de identificación de billetes sin recurrir a un dispositivo electrónico.",
+      "texto": "74 páginas en tapa blanda componen la edición en castellano de Bounce Rank, fechada el 7 de diciembre de 2026. La guía de Roggie Clark sobre papel moneda de Estados Unidos para principiantes queda concentrada en ese volumen breve. No consta tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Clave para identificar anfibios también sirve para identificar, pero anfibios en lugar de billetes. Esta guía se ciñe al papel moneda de Estados Unidos, sus series clave y sus errores de impresión.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410192416"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd8bbcfc444f4b42",
-  "origen": "chatgpt-web"
+  "fuente_hash": "51981351a518aa6e",
+  "origen": "meta-web"
 }

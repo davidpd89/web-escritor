@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca un ensayo breve de Paul Valéry en castellano, con 172 páginas. Entra en el ensayo y la filosofía, no en una narración ni en un manual práctico, y por densidad no encaja con quien quiere lectura ligera o juvenil.",
+      "texto": "Paul Valéry reúne en Política del espíritu: 25 (seriecero) una reflexión sobre el espíritu, numerada dentro de seriecero. Sus 172 páginas en castellano piden lectura pausada de ideas, no seguimiento de una trama con personajes.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda según los formatos disponibles, con 172 páginas. Esa edición de Bauplan se maneja fácil en mano y ocupa poco en la mochila, y al ser tapa blanda resulta cómoda para subrayar y llevar de un sitio a otro.",
+      "texto": "Política del espíritu: 25 (seriecero), de Paul Valéry, corresponde al número 25 de seriecero en la edición en tapa blanda de Bauplan, en castellano y con ISBN 9791399281026. El volumen suma 172 páginas y tiene fecha 2026-10-21. No hay Kindle ni audiolibro, así que la única vía es ese tomo en papel de la colección.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
+        "idioma",
+        "isbn13",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comentarios a La rama dorada de Frazer: 24 (seriecero) comparte colección numerada con Política del espíritu: 25 (seriecero). El parecido es de serie y formato ensayístico; el tema cambia del espíritu de Paul Valéry a los comentarios sobre Frazer.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399152166"
       ]
     }
   ],

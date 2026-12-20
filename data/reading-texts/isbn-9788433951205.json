@@ -4,30 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en novelas sobre el envejecimiento, la convivencia matrimonial y los límites de la autonomía personal. Su tratamiento de la demencia y el suicidio se aparta de las expectativas de quienes buscan una comedia ligera.",
+      "texto": "Kay Wilkinson y Cyril pactan suicidarse juntos al cumplir ochenta años tras la demencia de Godfrey. Quien busca una novela sobre vejez, autonomía y amor ante ese pacto tiene 320 páginas de Lionel Shriver.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela de carácter especulativo que examina las consecuencias de una decisión matrimonial mediante futuros alternativos. La estructura permite observar cómo cambian las convicciones personales ante la enfermedad, el deterioro físico y las transformaciones sociales.",
+      "texto": "Varios futuros posibles se abren para Kay y Cyril después de fijar su pacto para los ochenta. Lionel Shriver prueba versiones donde el vínculo aguanta, se desgasta o choca con la enfermedad.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite recorrer las 320 páginas en papel y conservar el ejemplar para futuras relecturas. Kindle facilita continuar la lectura en dispositivos compatibles y ajustar el tamaño de la letra.",
+      "texto": "Kay Wilkinson y Cyril se leen en tapa blanda de 320 páginas o en Kindle, en Editorial Anagrama desde el 2026-11-11. ¿Nos quedamos o nos vamos?, de Lionel Shriver, no suma audiolibro a esos dos formatos para sus futuros paralelos entre el Brexit y la pandemia del coronavirus. El impreso en castellano lleva ISBN 9788433951205.",
       "evidencias": [
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El rejuvenecimiento de la señorita Semaphore (Clásicos) presenta a Augusta Semaphore, de cincuenta y tres años, y a Prudence, diez años menor. Lionel Shriver sigue a Kay y Cyril desde los cincuenta y pocos hasta el pacto de los ochenta.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410481404"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "80c2d722240a7c89",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

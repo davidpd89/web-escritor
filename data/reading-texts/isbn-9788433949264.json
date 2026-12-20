@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bobi se dirige a lectores interesados en las memorias y el ensayo que buscan una obra de extensión reducida. Sus 112 páginas permiten abordar una lectura de no ficción sin dedicarle el tiempo que requiere un volumen extenso. No responde a la búsqueda de una novela de entretenimiento.",
+      "texto": "Bobi, de Roberto Calasso, se sitúa entre la escritura biográfica y el ensayo. Su clasificación editorial también lo vincula con la historia, por lo que interesa a lectores adultos que buscan una obra de orientación biográfica con un componente reflexivo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 112 páginas, la edición en tapa blanda resulta manejable para llevar fuera de casa o incorporar a una biblioteca personal. Kindle permite leer el mismo título en dispositivos compatibles y adaptar la presentación del texto a las preferencias del lector.",
+      "texto": "Bobi se ofrece en tapa blanda y Kindle. La edición impresa de Editorial Anagrama tiene 112 páginas en castellano, mientras Kindle constituye la alternativa digital de la obra de Roberto Calasso.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Notas para una autobiografía: Entrevistas (1975-2003) (Hispánica), de Roberto Bolaño, comparte con Bobi, de Roberto Calasso, su vinculación con la escritura biográfica. La obra de Roberto Bolaño identifica expresamente las entrevistas como forma de aproximación autobiográfica y delimita el periodo 1975-2003, mientras Bobi se presenta bajo un nombre propio y combina biografía y ensayo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420456362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "56cf2848cb5123a8",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

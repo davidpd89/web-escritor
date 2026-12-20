@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan un misterio con un detective gato y una trama de chantaje. Sus 76 páginas lo hacen manejable para lecturas cortas. Quien no disfrute de los enigmas ni de las aventuras con animales puede no encontrar aquí su lectura.",
+      "texto": "El detective Gatlock afronta el chantaje de los Gattuccini en este caso infantil de misterio y aventuras de Sébastien Perez. El título lo identifica como el n.º 5 y también muestra el 7 de El detective Gatlock.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar sus 76 páginas en la mochila o leer en casa. La edición es de Editorial Luis Vives (edelvives) y salió el 15 de septiembre de 2026. Funciona bien como lectura de una sentada y como ejemplar para prestar.",
+      "texto": "Editorial Luis Vives publica Gatlock 5: El chantaje de los Gattuccini: 7 (El detective Gatlock), de Sébastien Perez, en tapa blanda. Son 76 páginas en castellano para este caso de El detective Gatlock. No hay Kindle ni audiolibro del chantaje de los Gattuccini.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "fecha_publicacion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El detective Sopapo y tú 1. El caso del cuadro misterioso también plantea un caso detectivesco infantil, centrado en un cuadro misterioso. Gatlock 5: El chantaje de los Gattuccini: 7 (El detective Gatlock) gira en cambio sobre un chantaje de los Gattuccini.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408298359"
       ]
     }
   ],

@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Deja que ocurra: Todo lo que nunca fuimos + Todo lo que somos juntos reúne dos títulos románticos de Alice Kellen en un mismo volumen. Por su temática y sus 744 páginas, encaja con lectores adultos que buscan una lectura extensa centrada en el romance. Quien prefiera historias breves o géneros alejados de las relaciones sentimentales encontrará una propuesta distinta de la que busca.",
+      "texto": "Todo lo que nunca fuimos + Todo lo que somos juntos forman Deja que ocurra, de Alice Kellen, reunidos en un solo volumen de 744 páginas. Editorial Planeta lo fecha el 2026-04-29 en castellano, para leer las dos partes del romance seguidas sin cambiar de libro.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 744 páginas se presentan en tapa dura, una opción para conservar juntas las dos obras que anuncia el título o regalarlas en un único volumen. La edición de Editorial Planeta permite tener Todo lo que nunca fuimos y Todo lo que somos juntos en un mismo libro físico, aunque su extensión puede resultar menos cómoda para llevarlo a diario.",
+      "texto": "Editorial Planeta anuncia Deja que ocurra para el 2026-04-29 en tapa dura, con 744 páginas en castellano. Alice Kellen también consta en Kindle para este volumen conjunto, sin tapa blanda ni audiolibro listados.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estuche deja que ocurra (Alice Kellen): 6 (Novela), de Alice Kellen, presenta el mismo conjunto en estuche. Sigue lloviendo, de Alice Kellen, se diferencia por ser una novela breve e independiente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408231196",
+        "isbn-9788408307976"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1b7162a37bd03a2",
-  "origen": "copilot-web"
+  "fuente_hash": "35717155b8ad982a",
+  "origen": "meta-web"
 }

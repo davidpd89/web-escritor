@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción que prefieren una novela de 198 páginas frente a sagas extensas. Juan Castaño Núñez plantea ya en el título un sueño arriesgado de los mortales. Quien busque fantasía juvenil, romance o no ficción encontrará aquí otro género.",
+      "texto": "El arriesgado sueño de los mortales corresponde a lectores adultos interesados en ciencia ficción. Juan Castaño Núñez presenta una obra cuyo título relaciona un sueño con el riesgo y la condición mortal. Esa combinación constituye el planteamiento temático anunciado para una narración de 198 páginas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, práctica para llevar sus 198 páginas en bolso o mochila. Se lee bien en trayectos y en pocas sesiones sin cargar un tomo grande. En casa, apoyarlo ayuda a cuidar el lomo si se lee de seguido.",
+      "texto": "El arriesgado sueño de los mortales cuenta con 198 páginas en tapa blanda. Lulu.com publicó esta edición de Juan Castaño Núñez en castellano en enero de 2025, con ISBN 9781326774967.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Elysia. La máquina y el sueño comparte con El arriesgado sueño de los mortales la presencia del sueño como concepto central dentro de la ciencia ficción. Héctor Díez Gutiérrez lo relaciona expresamente con una máquina, mientras que Juan Castaño Núñez lo vincula al riesgo y a la condición mortal. La diferencia identificable está en el elemento que acompaña al sueño en cada título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388529177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "495641242d11e62e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

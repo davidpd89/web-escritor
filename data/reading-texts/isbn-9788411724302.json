@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de biografías artísticas que desean conocer el proceso de formación de una cantante. Su planteamiento biográfico responde a una búsqueda distinta de la de quienes necesitan ejercicios prácticos de técnica vocal.",
+      "texto": "Renee Fleming cuenta la formación de una cantante en La voz interior. El recorrido se centra en formarse como cantante, dentro de LIBROS SINGULARES.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 256 páginas en un volumen destinado a la lectura en papel. Permite marcar pasajes relacionados con la formación artística y recuperarlos posteriormente sin depender de dispositivos electrónicos.",
+      "texto": "Ediciones Obelisco reúne 256 páginas en tapa blanda. La voz interior: La formación de una cantante (LIBROS SINGULARES) no consta en otro formato.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Correspondencia, de Arnold Schönberg, se acerca por el mundo musical que también rodea a La voz interior: La formación de una cantante (LIBROS SINGULARES). Arnold Schönberg aparece mediante correspondencia; Renee Fleming se presenta desde su formación como cantante.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399308907"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fdbbf9556c4bbeef",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

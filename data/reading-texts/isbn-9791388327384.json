@@ -4,40 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la poesía traducida y en ediciones que incorporan un prólogo. La serpiente de Gilgamesh y otros poemas: Traducción y prólogo de Abdul Hadi Sadoun: 58 reúne textos poéticos de Ghareeb Iskander en 82 páginas. No encaja con quien busca una novela de argumento continuo o una narración extensa.",
+      "texto": "Ghareeb Iskander firma La serpiente de Gilgamesh y otros poemas: Traducción y prólogo de Abdul Hadi Sadoun: 58, un volumen breve de poesía. Quienes sigan la obra de este autor o busquen poemas traducidos y anotados encuentran un acceso directo. El aparato preliminar de Abdul Hadi Sadoun acompaña la lectura de las piezas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Averso Poesía incorpora traducción y prólogo de Abdul Hadi Sadoun, tal como indica el título. Presenta los poemas de Ghareeb Iskander en castellano y consta de 82 páginas. Se publica en tapa blanda y el título incluye el número 58, que permite identificar esta edición.",
+      "texto": "Traducción y prólogo de Abdul Hadi Sadoun figuran en el propio título de esta entrega numerada 58 de Averso Poesía. Publicada el 2026-08-04 en castellano, la obra se identifica con el ISBN 9791388327384. Su extensión contenida la distingue dentro del catálogo poético de la editorial.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
+        "fecha_publicacion",
         "idioma",
-        "numero_paginas",
-        "formatos_disponibles"
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La serpiente de Gilgamesh y otros poemas: Traducción y prólogo de Abdul Hadi Sadoun: 58 está disponible en tapa blanda. Sus 82 páginas permiten llevar el volumen en papel y alternar la lectura de los poemas con la consulta del prólogo. Es una edición en castellano de Averso Poesía, pensada para la lectura física de una obra breve.",
+      "texto": "Ochenta y dos páginas reúne la edición de Averso Poesía en tapa blanda, con encuadernación indicada como Tapa blanda · Averso Poesía. Tapa blanda es el único formato disponible registrado para este lanzamiento en castellano. No aparecen ediciones en Kindle ni en audiolibro.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Poemas escogidos (1971-2023): 61, de Cristina Peri Rossi, comparte la estructura de libro numerado dentro de una serie poética, aunque se centra en los poemas de Ghareeb Iskander. Con Marginalia: Poemas excluidos (1972-2024): 63, de Pedro Gandía coincide en la brevedad del volumen, pero no se articula en torno a la traducción y prólogo de Abdul Hadi Sadoun.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388327322",
+        "isbn-9791388327360"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6dd2fd44ac9c639c",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

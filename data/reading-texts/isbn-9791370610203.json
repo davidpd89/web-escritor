@@ -1,30 +1,42 @@
 {
   "id": "isbn-9791370610203",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el Derecho y, en particular, en la regulación jurídica de la energía. Su planteamiento de estudio especializado no está pensado para quien busque una introducción general a la energía ni una lectura narrativa.",
+      "texto": "Francisca Rendich García defiende autonomía disciplinar para el Derecho de la Energía. Quien busca criterios para regularlo e interpretarlo, y para seguir su evolución, tiene aquí ese marco de principios.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura presenta sus 600 páginas en un volumen físico para consulta y estudio. Es la opción disponible para quien prefiera trabajar con el texto impreso y mantenerlo junto a otros materiales jurídicos.",
+      "texto": "600 páginas componen Derecho de la Energía (Estudios y Comentarios) en la edición de Civitas. Se ofrece en tapa dura.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Análisis de impacto normativo y administración pública: generar conocimiento para la calidad y efectividad del derecho (Estudios) mira la calidad normativa en la administración pública. Frente a ese enfoque transversal, Francisca Rendich García delimita una disciplina, la energía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410784963"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f585fb88c186027",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c5f0a79efa3d6d56",
+  "origen": "meta-web"
 }

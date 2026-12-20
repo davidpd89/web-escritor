@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que juegan a Minecraft y buscan una aventura narrada por Cube Kid. No encaja con quien no conozca el juego o busque una novela sin referencias a Minecraft, porque el título lo identifica como una aventura de Minecraft.",
+      "texto": "Narrativa 1 sitúa este diario de Cube Kid al inicio de la línea principal de Minecraft. Diario de un aldeano pringao: Narrativa 1. Una aventura de Minecraft. Tiene 312 páginas, la extensión mayor entre los volúmenes citados en sus afines.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 312 páginas aguantan mejor la relectura y el regalo; en Kindle se lleva entero en el móvil. La tapa dura conviene para leer en casa y compartir, mientras el Kindle pesa menos para viajar.",
+      "texto": "312 páginas en tapa dura es la edición impresa de Planeta Junior. Kindle aparece como segunda opción para el mismo título.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Minecraft. Pequeño diario de un aldeano pringao 1: Narrativa comparte el arranque numerado, pero pertenece a la línea Pequeño diario. Este volumen se presenta como Narrativa 1 dentro del diario principal de Cube Kid.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408269687"
       ]
     }
   ],

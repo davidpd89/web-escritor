@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788431341671",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja con la figura del empresario y las normas de competencia en el ámbito jurídico. No encaja con quien busca emprendimiento práctico o relatos de empresa sin base legal.",
+      "texto": "Empresario y competencia (Manuales de Derecho) se ubica en los Manuales de Derecho que indica su título. Manuel Ángel López Sánchez lo firma en Ediciones Universidad de Navarra, S.a.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda, con 272 páginas pensadas para consulta y marcado de artículos. El formato en castellano de Ediciones Universidad de Navarra, S.a. se adapta al uso en clase y despacho.",
+      "texto": "272 páginas en tapa blanda componen Empresario y competencia (Manuales de Derecho). Manuel Ángel López Sánchez firma este manual publicado en castellano el 2026-08-28. No consta Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho de la contratación empresarial, de los títulos-valor y de la insolvencia (Apuntes) comparte el ámbito empresarial, con contratación e insolvencia en el título. Introducción al Derecho procesal 10.ª ed. (Manuales Universitarios) es una introducción procesal en su 10.ª ed.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431340940",
+        "isbn-9791387913595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd5f318376e4057c",
+  "fuente_hash": "33d4b5a41a0291c0",
   "origen": "meta-web"
 }

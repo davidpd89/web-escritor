@@ -1,27 +1,39 @@
 {
   "id": "isbn-9788410856189",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos centrados en el incumplimiento y la falta de conformidad en las relaciones B2C, el recorrido que plantea Janet Ghersi Almarales. No encaja con quien busque derecho de consumo explicado para particulares sin ese marco B2C.",
+      "texto": "Relaciones B2C es el ámbito de Del incumplimiento a la falta de conformidad en las relaciones B2C (Monografía), de Janet Ghersi Almarales. El título ordena el problema desde el incumplimiento hasta la falta de conformidad.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 350 páginas se prestan a la consulta en papel y a marcar pasajes. En Kindle, el mismo contenido se lleva en el móvil o en el lector electrónico y permite buscar términos sin cargar el volumen.",
+      "texto": "Kindle acompaña a la tapa blanda en esta monografía de Aranzadi. El volumen impreso de Janet Ghersi Almarales tiene 350 páginas.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "autores",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La nueva gobernanza europea de los datos: análisis jurídico del Data Act (Monografía) comparte etiqueta Monografía con Del incumplimiento a la falta de conformidad en las relaciones B2C (Monografía). Una trata datos y Data Act; la otra, incumplimiento en relaciones B2C.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410857070"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "316f0729192c4f95",
+  "fuente_hash": "160541e198603d52",
   "origen": "meta-web"
 }

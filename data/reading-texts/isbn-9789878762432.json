@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan relatos con fantasía en 122 páginas de Claudia Rodriguez. Quien prefiera una única novela larga y continuada no encontrará aquí esa estructura.",
+      "texto": "Claudia Rodriguez reúne piezas breves de fantasía en Tiempo de Deleite: Otra vez, con 122 páginas en total. Editorial Autores de Argentina lo publicó el 1 de julio de 2025 en castellano.",
       "evidencias": [
         "autores",
+        "categorias",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, un formato manejable para las 122 páginas de Tiempo de Deleite: Otra vez, de Claudia Rodriguez, y cómodo para leer por partes sin apoyar un volumen pesado. Al ser breve, cabe en un bolso y se transporta entre casa y desplazamientos sin necesidad de edición digital. Para regalarlo o guardarlo, la cubierta flexible pide algo más de cuidado que una rígida.",
+      "texto": "122 páginas en tapa blanda componen la edición de Editorial Autores de Argentina. Los formatos disponibles no añaden otra presentación.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de Khrandilhah I, de Jose Bau, también anuncia cuentos en el título y lleva un I final. Clave Para Un Amor (Biblioteca Clasica Y Contemporanea), de Adolfo Bioy Casares, pone el amor en primer plano, frente al deleite que nombra Tiempo de Deleite: Otra vez, de Claudia Rodriguez.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789500305419",
+        "isbn-9781409232148"
       ]
     }
   ],

@@ -4,40 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kindergarten wars 14 encaja con lectores habituales de cómic que siguen las publicaciones de You Chiba. Se dirige especialmente a quienes disfrutan coleccionando entregas numeradas, frente a quienes prefieren novelas independientes escritas exclusivamente en prosa.",
+      "texto": "Kindergarten wars 14 está pensado para quienes siguen la serie de You Chiba; el título lo identifica como el n.º 14. La historia entra en su último arco con un ataque del Nuevo Orden Mundial a la guardería, enfrentamientos entre hermanos y una combinación de violencia, humor y romance.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El conflicto de Kindergarten wars 14 enfrenta a Hana con su hermana mayor, Anita, mientras Rita combate contra su gemelo Leo. El disparo de Leo contra Doug desencadena una reacción violenta de Rita, que pierde el control. La comedia romántica de You Chiba incorpora así combates familiares y una amenaza colectiva que marca el comienzo del desenlace de la historia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 208 páginas en castellano. Este formato facilita transportar el volumen y mantener una colección física de las entregas de You Chiba sin recurrir a encuadernaciones rígidas.",
+      "texto": "Las 208 páginas de Kindergarten wars 14 se publican en tapa blanda, en una edición en castellano de Norma Editorial. El volumen de You Chiba lleva el ISBN 9788467983722 y tiene como fecha editorial el 15 de enero de 2027.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "titulo",
         "autores",
-        "afines_catalogo"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Kindergarten wars 11 comparte autoría con Kindergarten wars 14, pues ambos volúmenes pertenecen a You Chiba. La diferencia entre los dos títulos está en su numeración, un dato relevante para quienes organizan la colección y buscan una entrega concreta.",
+      "texto": "Kindergarten wars 11 pertenece a la misma serie de You Chiba, pero su título lo identifica como el n.º 11, mientras que Kindergarten wars 14 inicia el último arco. También comparte con Lamu nº 09/17: 9 (Manga Shonen) la combinación de romance y humor, aunque Kindergarten wars 14 introduce enfrentamientos mortales entre familiares y un ataque organizado contra una guardería.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467982176"
+        "isbn-9788467982176",
+        "isbn-9791388103933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "97e57530e9b5d095",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7999a3793ec1bf03",
+  "origen": "copilot-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yukito Ayatsuji sitúa asesinatos en una mansión del laberinto, dentro de GRANDES DETECTIVES. Quien prefiera misterio sin asesinatos o casos juveniles breves puede buscar otra propuesta.",
+      "texto": "Yukito Ayatsuji coloca unos asesinatos en una mansión del laberinto. El volumen pertenece a GRANDES DETECTIVES, colección indicada en el propio título.",
       "evidencias": [
         "titulo",
         "autores"
@@ -12,13 +12,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los Asesinatos de la Mansión del Laberinto (GRANDES DETECTIVES), de Yukito Ayatsuji, tiene 280 páginas en tapa blanda para seguir pistas, volver atrás y marcar sospechosos sin manejar un tomo pesado. Quaterni lo presenta solo en papel blando, práctico para lectura continuada y préstamo, menos pensado como objeto rígido de colección.",
+      "texto": "280 páginas en tapa blanda recogen Los Asesinatos de la Mansión del Laberinto (GRANDES DETECTIVES). Quaterni ofrece en castellano a Yukito Ayatsuji solo en esa presentación.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calma total, de Charles Williams, contrasta por su título sereno frente a unos asesinatos. Yukito Ayatsuji precisa además el escenario: la Mansión del Laberinto, dentro de GRANDES DETECTIVES.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399109115"
       ]
     }
   ],

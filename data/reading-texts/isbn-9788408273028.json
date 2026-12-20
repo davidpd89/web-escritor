@@ -1,37 +1,47 @@
 {
   "id": "isbn-9788408273028",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Creta 1: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Región Lonely Planet), de Ryan Ver Berkmoes, Andrea Schulte-Peevers, encaja con quien prepara una estancia en Creta y quiere rutas detalladas, mapas y consejos de expertos. Quien busque una guía de una sola ciudad encontrará aquí una guía de región, más amplia.",
+      "texto": "Creta concentra esta guía de Ryan Ver Berkmoes y Andrea Schulte-Peevers. Sirve a quien prepara rutas por la isla con mapas y consejos de expertos de Guías de Región Lonely Planet.",
       "evidencias": [
         "titulo",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 256 páginas se prestan a consultarlo durante el viaje y a marcar rutas. En Kindle, el mismo texto se lleva entero en el móvil y permite buscar un lugar concreto sin cargar con el libro.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Rutas detalladas y experiencias en Creta estructuran el contenido anunciado. Los mapas y los consejos de expertos completan el planteamiento de Guías de Región Lonely Planet.",
       "evidencias": [
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Geoplaneta publica 256 páginas en tapa blanda y también en Kindle. El impreso mantiene los mapas en papel; el Kindle reproduce la guía de Creta en formato digital.",
+      "evidencias": [
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bali, Lombok y Nusa Tenggara 3: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Región Lonely Planet), de Narina Exelby, Anna Kaminski, Ryan Ver Berkmoes, comparte autor y colección con el libro de Ryan Ver Berkmoes, Andrea Schulte-Peevers. La diferencia es el destino: una guía cubre Creta y la otra cubre Bali, Lombok y Nusa Tenggara, ambas con rutas detalladas, mapas y consejos de expertos.",
+      "texto": "Islas griegas 5: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Región Lonely Planet) amplía el foco a varias islas. Creta 1 se limita a una isla, con Ryan Ver Berkmoes y Andrea Schulte-Peevers como autores.",
       "evidencias": [
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408290988"
+        "isbn-9788408223283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1d5ac393fe9251b",
+  "fuente_hash": "e5824ae584916fbc",
   "origen": "meta-web"
 }

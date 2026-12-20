@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Santita del agua clara / Saint of the Clear Water se dirige a lectores adultos interesados en narrativa contemporánea de temática familiar. Su clasificación la sitúa fuera de los libros prácticos de crianza, por lo que no responde a la búsqueda de un manual sobre educación familiar.",
+      "texto": "Laura Baeza titula su novela Santita del agua clara / Saint of the Clear Water, con 240 páginas de narrativa contemporánea. El título bilingüe y la referencia al agua clara marcan su identidad frente a una novela familiar genérica.",
       "evidencias": [
+        "autores",
         "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 240 páginas de Santita del agua clara / Saint of the Clear Water en una edición física de Penguin Random House Grupo Editorial. Kindle permite llevar la lectura en un dispositivo electrónico sin transportar el ejemplar impreso.",
+      "texto": "240 páginas tiene Santita del agua clara / Saint of the Clear Water en tapa blanda, además de Kindle. Penguin Random House Grupo Editorial publica en castellano esta narrativa contemporánea de Laura Baeza. No consta audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
         "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Época de cerezos / Cherry Blossom Season comparte autora, Laura Baeza, y también título bilingüe, pero cambia agua clara por cerezos. Esos huesos bajo la Ceiba / Those Bones Under the Ceiba introduce huesos y una Ceiba como imágenes centrales.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073877527",
+        "isbn-9786073876193"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "03624f157102b950",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

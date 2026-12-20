@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que prefieren novelas breves de Francisco Robles y situaciones cotidianas en 208 páginas. No encaja con quien busca tramas de género muy marcado o una lectura coral extensa.",
+      "texto": "Francisco Robles firma en El lado izquierdo de la vida (Novela) una entrega breve de narrativa contemporánea, con 208 páginas publicadas por Almuzara. Quien busque una ficción actual de extensión contenida encuentra aquí un título fechado el 2026-10-20 en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La Tapa blanda de El lado izquierdo de la vida (Novela) sirve para regalo y biblioteca; el Kindle permite llevar sus 208 páginas en el móvil y retomar la lectura en cualquier parte.",
+      "texto": "El catálogo reúne Tapa blanda y Kindle para El lado izquierdo de la vida (Novela), con la edición impresa de Almuzara fijada en 208 páginas. La ficha de referencia corresponde a Tapa blanda · Almuzara, con fecha de 2026-10-20.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El Amigo Chirel, Novela, de Camba Francisco: El Amigo Chirel, Novela, de Camba Francisco., este título comparte la etiqueta de novela dentro del catálogo. En cambio, El rector no tiene quien le escriba, de Francisco Piniella: El rector no tiene quien le escriba, de Francisco Piniella. introduce otro marco de autoría y título sin añadir datos de extensión en la ficha.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021289070",
+        "isbn-9791388290251"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "05f2960943e71d12",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

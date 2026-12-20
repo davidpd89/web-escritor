@@ -1,27 +1,30 @@
 {
   "id": "isbn-9791387753733",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan un recorrido por 99 películas de cine negro, criminal o judicial. No encaja con quien prefiera una novela, porque Gonzalo González Laiz organiza el libro alrededor de películas concretas.",
+      "texto": "Gonzalo González Laiz reúne 99 películas de cine negro, criminal o judicial en 99, Noir Street: 99 películas de cine negro, criminal o judicial. Son 270 páginas para recorrer esos 99 títulos. Quien sigue cine negro, criminal o judicial tiene aquí un listado amplio y cerrado en 99.",
       "evidencias": [
+        "autores",
         "titulo",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y suma 270 páginas. Es un formato manejable para consultar 99, Noir Street: 99 películas de cine negro, criminal o judicial por partes y volver a títulos concretos sin cargar un volumen rígido.",
+      "texto": "270 páginas en tapa blanda tiene la edición de Eolas Ediciones de 99, Noir Street: 99 películas de cine negro, criminal o judicial. Apareció en castellano el 9 de marzo de 2026. Los formatos disponibles recogen únicamente esa tapa blanda.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "sinopsis_editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34d374673e2d9cf6",
+  "fuente_hash": "05c350f9cb3d3a43",
   "origen": "meta-web"
 }

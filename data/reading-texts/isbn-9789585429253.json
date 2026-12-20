@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores infantiles interesados en mitos de distintos lugares, reunidos por Diana Uribe en 25 relatos según indica el título. Quien busque una novela larga con un único protagonista encontrará piezas breves en 80 páginas.",
+      "texto": "Diana Uribe recorre La vuelta al mundo en 25 mitos, también titulada Around the World in 25 Myths. Son 80 páginas de relatos para público infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La vuelta al mundo en 25 mitos / Around the World in 25 Myths, de Diana Uribe, solo se ofrece en tapa dura. Sus 80 páginas de relatos infantiles quedan así protegidas para leer un mito cada vez, cerrar el libro y retomarlo otro día sin doblar las cubiertas. La rigidez ayuda también si se regala, se guarda en una estantería baja o se transporta en la mochila junto a cuadernos y estuches.",
+      "texto": "Con 80 páginas, los 25 mitos de Diana Uribe vienen encuadernados en tapa dura. No hay tapa blanda ni Kindle entre las opciones registradas para esta edición.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pequeñas Historias de Grandes Mitos Japoneses / Little Stories of Great Japanese Myths, de Cecilia Blanco, limita los mitos a los japoneses. La vuelta al mundo en 25 mitos, de Diana Uribe, anuncia en cambio una vuelta al mundo.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789877972962"
       ]
     }
   ],

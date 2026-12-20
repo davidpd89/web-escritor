@@ -4,27 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuadra con quien busca narrativa contemporánea de Teresa Álvarez Olías con foco en familia y crianza, en una novela de 415 páginas. No cuadra con quien evita las tramas familiares como eje o quiere una lectura muy breve.",
+      "texto": "Quienes prefieren novelas extensas de 415 páginas encuentran en El sol de diciembre una obra de Teresa Álvarez Olías. Libros Con Atenea la publica en castellano dentro de la narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 415 páginas de la edición de Libros Con Atenea piden más espacio en la estantería y aguantan bien la lectura larga. En Kindle se lleva entero en el móvil y facilita retomar la lectura entre trayectos.",
+      "texto": "Con 415 páginas, El sol de diciembre de Teresa Álvarez Olías se reparte entre la edición física de tapa blanda de Libros Con Atenea y el formato Kindle. El asiento catalográfico del ISBN 9791399267518 fija el idioma en castellano y la publicación el 2026-11-15. La elección entre ambas opciones depende de si se busca el volumen en papel o el archivo electrónico con la misma paginación.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "formato_edicion",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Luz que agoniza, El sol de diciembre reúne 415 páginas en el catálogo de Libros Con Atenea. Con La casa donde cada uno quería a su manera: Por qué a veces queremos mucho a alguien y aun así lo dejamos solo comparte el terreno de los vínculos en una edición en castellano.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas",
+        "editorial",
+        "idioma"
+      ],
+      "enlaces": [
+        "isbn-9791399232196",
+        "isbn-9788409954964"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c540fd124663dbf3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

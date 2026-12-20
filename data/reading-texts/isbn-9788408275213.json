@@ -1,40 +1,50 @@
 {
   "id": "isbn-9788408275213",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Finlandia 5: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet), de John Noble, Barbara Woolsey, Paula Hotti, encaja con quien organiza una estancia en Finlandia y quiere rutas, mapas y consejos. Sus 256 páginas están pensadas para consultar antes y durante la estancia. No encaja con quien busque una novela o un libro de historia general.",
+      "texto": "Rutas detalladas y mapas organizan esta guía sobre Finlandia firmada por John Noble, Barbara Woolsey y Paula Hotti. Encaja con quien planifica un itinerario por el país nórdico a partir de 256 páginas editadas por Geoplaneta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Guías de País Lonely Planet identifica la colección de Finlandia 5: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet). Publicada el 2023-11-02, reúne itinerarios, experiencias y recomendaciones prácticas para viajar por el país.",
+      "evidencias": [
+        "titulo",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 256 páginas se consultan bien en casa y se llevan en la maleta. En Kindle, la misma guía se lleva en el móvil y se consulta en ruta. La tapa blanda conviene para marcar páginas y la versión digital para viajar ligero.",
+      "texto": "Tapa blanda y Kindle figuran entre los formatos disponibles para esta edición en castellano de 256 páginas. Geoplaneta ofrece así tanto el ejemplar impreso de 256 páginas como el acceso digital.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alemania 7: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) comparte con Finlandia 5 la misma colección, con rutas, mapas y consejos de expertos. La diferencia está en el destino: una guía cubre Alemania y la otra Finlandia. Quien ya use una sabrá cómo está organizada la otra.",
+      "texto": "Bangkok de cerca 2: Todo lo imprescindible para una escapada: rutas a pie, mapas y los mejores lugares (Guías De cerca Lonely Planet), de Barbara Woolsey: Bangkok de cerca 2: Todo lo imprescindible para una escapada: rutas a pie, mapas y los mejores lugares (Guías De cerca Lonely Planet), de Barbara Woolsey. comparte autoría y el apoyo en mapas e itinerarios. A diferencia de esa escapada urbana, Finlandia 5: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) abarca un país entero con tres firmas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408288367"
+        "isbn-9788408231509"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba8d7c3d95772bf6",
-  "origen": "meta-web"
+  "fuente_hash": "139265048d5de01d",
+  "origen": "gemini-web"
 }

@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y busca un volumen extenso. El vientre que persigue a dios, de Antonino Nieto Rodríguez, consta de 296 páginas y la editorial la incluye en poesía; quien espere una novela con capítulos no lo encontrará aquí.",
+      "texto": "Versos de Antonino Nieto Rodríguez sostienen este poemario de 296 páginas, pensado para quienes buscan poesía extensa en castellano. El título lo identifica como una pieza unitaria de Ondina Ediciones sin numeración de saga.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, formato en el que sus 296 páginas quedan en un tomo manejable para anotar. Es la edición de Ondina Ediciones publicada el 2026-11-16, que se sostiene bien en lectura continuada.",
+      "texto": "Un volumen de 296 páginas en tapa blanda define la única opción recogida para esta obra. La edición corresponde a Ondina Ediciones en castellano, bajo Tapa blanda · Ondina Ediciones.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "edicion",
         "editorial",
-        "fecha_publicacion"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 66 noches con Luna: 1 (Poesía), de Mercedes Morón Alonso, El vientre que persigue a dios no se presenta como entrega inicial numerada y alcanza 296 páginas. Con Paisaje con antídoto y espiral al fondo: 643, de Sergio Rodríguez Jiménez, coincide en el registro poético en castellano, aunque cada libro responde a la voz de su autor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388356339",
+        "isbn-9788494901331"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "234553cca867d20a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De Galo Ghigliotto, El museo de la bruma: 111 se dirige a quienes leen novela histórica con un recorrido de 352 páginas; no encaja con quien busque una novela corta ni con lectores que prioricen el formato digital. Su publicación en julio de 2026 la sitúa entre las novedades recientes del catálogo.",
+      "texto": "El museo de la bruma: 111, de Galo Ghigliotto, pertenece a la novela histórica y también está clasificado editorialmente como narrativa contemporánea. Su doble adscripción interesa a lectores que buscan ficción literaria vinculada con la historia, aunque el título no permite determinar una época o un conflicto concreto.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El único formato disponible es tapa blanda, suficiente para sostener 352 páginas con un peso moderado en la lectura diaria. No ofrece alternativa en tapa dura para biblioteca ni versiones en Kindle o audiolibro.",
+      "texto": "Candaya publica El museo de la bruma: 111 en tapa blanda, con una extensión de 352 páginas. Esta edición en castellano de Galo Ghigliotto lleva el ISBN 9788418504945 y tiene fecha de publicación editorial 2026-07-13.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A orillas del destino: Cuando no se olvida el camino (Vidas pasadas), de Isabel Casco, comparte con El museo de la bruma: 111 una vinculación temática sugerida por sus títulos entre el presente y las huellas del pasado. La diferencia está en el planteamiento anunciado: Isabel Casco introduce las vidas pasadas y el recuerdo de un camino, mientras Galo Ghigliotto utiliza la imagen de un museo envuelto en bruma.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409930098"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fb12d94daeca207c",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

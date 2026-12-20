@@ -4,60 +4,60 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de clásicos literarios que disfrutan de las novelas extensas, los personajes excéntricos y las historias inspiradas en experiencias personales del autor. Sus 1024 páginas y la combinación de episodios dramáticos y cómicos se ajustan menos a quienes buscan una lectura breve y centrada en un único conflicto.",
+      "texto": "David Copperfield sigue el desarrollo personal de su protagonista a través de las personas que intervienen en su vida. La narración de Charles Dickens incorpora figuras protectoras y antagonistas, como Peggotty y Mr. Murdstone, y combina episodios dramáticos con situaciones cómicas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Se trata de una novela de inspiración autobiográfica que convierte experiencias personales de Charles Dickens en materia de ficción. El recorrido vital del protagonista se construye mediante encuentros con personajes que ejercen influencias contrapuestas sobre él, dentro de un relato que alterna situaciones dramáticas y cómicas.",
+      "texto": "El componente autobiográfico distingue David Copperfield dentro de la narrativa de Charles Dickens. La experiencia personal del autor inspira una historia construida mediante encuentros sucesivos con personajes como Betsey Trotwood, Micawber y Uriah Heep, cuyas intervenciones dan forma al recorrido del protagonista.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición conmemorativa de Penguin Clásicos presenta la novela en castellano, con encuadernación en tapa dura y 1024 páginas. Su fecha de publicación editorial es el 19 de noviembre de 2026 y pertenece a la colección Ediciones Conmemorativas.",
+      "texto": "Penguin Clásicos incorpora David Copperfield a Ediciones Conmemorativas mediante una publicación especial en castellano. El volumen lleva el ISBN 9788491058250 y tiene fecha editorial del 19 de noviembre de 2026. La colección conmemora los ciento cincuenta años de la muerte de Charles Dickens.",
       "evidencias": [
         "titulo",
         "editorial",
         "idioma",
-        "formato_edicion",
-        "numero_paginas",
-        "fecha_publicacion"
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La encuadernación en tapa dura resulta especialmente relevante en un volumen de 1024 páginas destinado a una lectura prolongada y a su conservación. Por su extensión y presentación conmemorativa, es un ejemplar más orientado a la lectura en casa que al transporte cotidiano.",
+      "texto": "Las 1024 páginas de David Copperfield corresponden a la versión de tapa dura de Penguin Clásicos. La obra de Charles Dickens también figura en tapa blanda, Kindle y audiolibro, por lo que puede elegirse entre dos encuadernaciones impresas, lectura electrónica o narración sonora.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "editorial",
+        "autores",
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Canción de Navidad (Clasicos), otra obra de Charles Dickens construida alrededor de un protagonista reconocible. Mientras que Canción de Navidad (Clasicos) presenta a un anciano avaro que rechaza las celebraciones navideñas, esta novela desarrolla una trayectoria vital de inspiración autobiográfica mediante numerosos encuentros y experiencias.",
+      "texto": "Historia de dos ciudades (edición especial en tapa dura) (Ediciones Conmemorativas) comparte con David Copperfield la atención de Charles Dickens a personajes afectados por las circunstancias que los rodean. La primera desarrolla su conflicto entre Londres y París durante la Revolución Francesa; David Copperfield se centra en la evolución personal de su protagonista y en sus relaciones con figuras como Betsey Trotwood y Uriah Heep.",
       "evidencias": [
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791370313258",
-        "isbn-9788408292074",
-        "isbn-9791388398025"
+        "isbn-9788491058557"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e249850a3a721155",
-  "origen": "chatgpt-web"
+  "fuente_hash": "77160a2a630808e4",
+  "origen": "copilot-web"
 }

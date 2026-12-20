@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea de Alessandra Carati en un libro breve, de 168 páginas. El caso Rosy (Narrativa) se puede leer en pocas sesiones sin entrar en una novela extensa. No encaja con quien quiera una saga, un mundo fantástico o una lectura de muchas semanas.",
+      "texto": "Alessandra Carati pone el foco en El caso Rosy (Narrativa), situado entre ensayo y narrativa contemporánea. Quien busca un caso concreto contado en forma narrativa, y no una biografía completa, tiene aquí esa escala.",
       "evidencias": [
-        "sinopsis_editorial",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, un formato ligero para una lectura de 168 páginas que se lleva bien en el bolso. Resulta práctico para terminarlo en pocas sesiones, prestarlo o leer fuera de casa. Para guardarlo como ejemplar de estantería, la cubierta flexible se marca con más facilidad que una rígida.",
+      "texto": "El caso Rosy (Narrativa), de Alessandra Carati, apareció con Lumen el 2025-02-06. Su edición en castellano suma 168 páginas en tapa blanda. El ISBN 9788426431035 no consta en Kindle ni en audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario alfabético (Narrativa), de Sheila Heti, comparte con El caso Rosy (Narrativa) la etiqueta Narrativa entre paréntesis. La diferencia visible está en el planteamiento: diario alfabético frente a un caso nombrado, Rosy.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426424709"
       ]
     }
   ],

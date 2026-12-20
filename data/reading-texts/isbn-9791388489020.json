@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Llodio desaparecido, de Kepa Sojo, y busca Historia vinculada a tiempo libre local. No encaja con quien quiere novela o ensayo académico extenso, porque son 184 páginas en tapa blanda.",
+      "texto": "Kepa Sojo pone el foco en Llodio desaparecido, dentro de historia y ocio y tiempo libre. Quien busca memoria de un lugar concreto, Llodio, tiene el tema delimitado desde el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Con sus 184 páginas, se lleva fácil y se consulta como libro de ocio. La edición de Efados en tapa blanda es la que se vende.",
+      "texto": "Llodio desaparecido, de Kepa Sojo, tiene 184 páginas en tapa blanda en Efados. No consta tapa dura, Kindle ni audiolibro entre los formatos disponibles. La edición en castellano lleva fecha 2026-11-05 e ISBN 9791388489020.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apuntes sobre México (fuera de colección) comparte la mirada a un territorio concreto. La diferencia es geográfica y de escala: México en el título afín frente a Llodio en el libro de Kepa Sojo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788425440397"
       ]
     }
   ],

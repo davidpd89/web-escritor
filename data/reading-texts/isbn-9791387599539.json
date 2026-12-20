@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en clásicos y en el tema de las mujeres y el deseo en el Decamerón. Quien busque narrativa actual encontrará un libro de 192 páginas de otro signo.",
+      "texto": "Mujeres y deseo en el Decamerón: 223, de Giovanni Boccaccio, pertenece a la narrativa clásica de relatos. El título delimita su interés a las mujeres y el deseo dentro del Decamerón, una referencia concreta para lectores interesados en esas cuestiones literarias. También lo identifica con el número 223.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Reino de Cordelia lo publica en tapa dura, con 192 páginas de Giovanni Boccaccio. La cubierta rígida protege un volumen breve que se presta a conservar o a entregar como regalo. Para leer fuera de casa pesa más que una tapa blanda, pero gana en presencia en la estantería.",
+      "texto": "Mujeres y deseo en el Decamerón: 223 reúne 192 páginas en tapa dura. Reino de Cordelia publica esta edición en castellano, con el ISBN 9791387599539. El volumen de Giovanni Boccaccio se presenta bajo un título centrado en las mujeres y el deseo en el Decamerón.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
         "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología del cuento grotesco: 1 (Clásica), de Varios autores, comparte con Mujeres y deseo en el Decamerón: 223 su relación con los relatos y la tradición literaria clásica. La primera anuncia una antología organizada alrededor del cuento grotesco; la segunda, firmada por Giovanni Boccaccio, concentra su referencia temática en las mujeres y el deseo dentro del Decamerón.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467026191"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c0021e2c7d1329a2",
-  "origen": "meta-web"
+  "fuente_hash": "4818582a6243194e",
+  "origen": "copilot-web"
 }

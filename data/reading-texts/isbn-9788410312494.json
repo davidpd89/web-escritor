@@ -1,30 +1,45 @@
 {
   "id": "isbn-9788410312494",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales sanitarios que trabajan con la enfermedad inflamatoria intestinal y necesitan conocer experiencias terapéuticas concretas. No encaja con quien busque una lectura divulgativa general ni con pacientes que esperen una guía de autocuidado.",
+      "texto": "El tratamiento de la enfermedad inflamatoria intestinal es el tema de Experiencias terapéuticas en enfermedad inflamatoria intestinal. Jordi Gordillo Ábalos, Elisabeth Sant Savall, Juan Ángel Ferrer Rosique y Ariadna Altadill Mauri presentan una publicación técnica orientada a lectores adultos interesados en el abordaje terapéutico de esta enfermedad.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Experiencias terapéuticas en enfermedad inflamatoria intestinal, de Jordi Gordillo Ábalos, Elisabeth Sant Savall, Juan Ángel Ferrer Rosique y Ariadna Altadill Mauri, está disponible en tapa blanda. Con 32 páginas, se consulta entre pacientes o en una reunión clínica y cabe en una carpeta junto a otros documentos de trabajo.",
+      "texto": "Experiencias terapéuticas en enfermedad inflamatoria intestinal se publica en formato grapado de 32 páginas, identificado comercialmente como tapa blanda. Sanidad y Ediciones presenta esta publicación técnica en castellano, con el ISBN 9788410312494.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Optimizando el tratamiento de la Enfermedad de Parkinson. Volumen 4, de Bernardo Andy Castro Fernández y Feliz Feliz Cici Esmerali, comparte con Experiencias terapéuticas en enfermedad inflamatoria intestinal el interés por el tratamiento de enfermedades concretas. El primero se centra en la optimización terapéutica del Parkinson; la obra de Jordi Gordillo Ábalos, Elisabeth Sant Savall, Juan Ángel Ferrer Rosique y Ariadna Altadill Mauri trata experiencias terapéuticas relacionadas con la enfermedad inflamatoria intestinal.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410312517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16987cc0a22abd70",
-  "origen": "meta-web"
+  "fuente_hash": "6728be1d4aa6d5a6",
+  "origen": "copilot-web"
 }

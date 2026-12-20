@@ -4,34 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de novela histórica interesados en la vida cultural sevillana y los cambios políticos que precedieron a la Guerra Civil. Sus 528 páginas y su ambientación literaria favorecen una lectura centrada en la reconstrucción de una época, frente a quienes buscan una narración breve o una crónica exclusivamente bélica.",
+      "texto": "Eva Diaz Perez sitúa Hijos del Mediodía en la Sevilla de la revista Mediodía, la generación del 27 y la Exposición Iberoamericana de 1929. Son 528 páginas de novela histórica para público adulto.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
         "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura histórica en la que la actividad literaria convive con las transformaciones políticas de la época. La revista Mediodía y la Exposición Iberoamericana de 1929 sirven como referencias culturales dentro de ese marco. El volumen incorpora además un recorrido literario por la Sevilla de aquellos años.",
-      "evidencias": [
-        "sinopsis_editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 528 páginas de la novela en castellano. Por su extensión, resulta un ejemplar pensado para varias sesiones de lectura, con la posibilidad de consultar por separado el recorrido literario que incorpora.",
+      "modulo": "encaje_documentado",
+      "texto": "Sevilla, la revista Mediodía y la generación del 27 marcan el arranque temporal, con la Exposición Iberoamericana de 1929 como referencia. Después aparecen una dictadura monárquica, la Segunda República y el umbral de la Guerra Civil, además de un paseo literario por aquella ciudad.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "El Paseo Editorial edita Hijos del Mediodía en tapa blanda y en castellano, con 528 páginas. La publicación editorial indicada es 2026-10-02. No constan Kindle ni audiolibro en los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Línea de fuego (edición 90º aniversario Guerra Civil) (Hispánica) se anuncia desde la Guerra Civil, mientras Hijos del Mediodía llega hasta sus puertas desde la generación del 27. La diferencia está en Sevilla, la revista Mediodía y la Exposición Iberoamericana de 1929.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387846916"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c6488de80ba3a118",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una panadería y unas vacaciones son las referencias temáticas que ofrece el título La panadería de medianoche. Las vacaciones, de Noriko Onuma. Sus 264 páginas y su clasificación como narrativa contemporánea lo sitúan entre las lecturas de ficción para adultos. Quien busque un manual de repostería o una guía de viajes encontrará un enfoque distinto.",
+      "texto": "Noriko Onuma sitúa La panadería de medianoche. Las vacaciones en narrativa contemporánea, según Lira Ediciones. El título combina ese establecimiento nocturno con un periodo de vacaciones.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La panadería de medianoche. Las vacaciones puede leerse en tapa blanda o Kindle. La edición física de Lira Ediciones reúne 264 páginas y permite conservar o prestar el ejemplar; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el volumen. Ambas opciones corresponden a una obra publicada en castellano.",
+      "texto": "Lira Ediciones publica La panadería de medianoche. Las vacaciones, de Noriko Onuma, en tapa blanda de 264 páginas y en Kindle. La edición en castellano está fechada el 30 de marzo de 2026. No hay tapa dura registrada, así que la alternativa al volumen impreso es la versión digital.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hilo rojo de la felicidad, de Thais Alonso, comparte el espacio de la narrativa contemporánea en castellano. Frente a ese hilo rojo, Noriko Onuma titula su novela con una panadería de medianoche y unas vacaciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419619921"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b33dd8d256285652",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

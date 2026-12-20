@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía actual de Enreversada y prefiere un volumen breve para leer por poemas sueltos. No encaja con quien espera novela o ensayo largo, porque La luz del alba consta de 162 páginas y la editorial la incluye en poesía.",
+      "texto": "Enreversada firma La luz del alba, un poemario en castellano de 162 páginas publicado por Talón de Aquiles. La imagen del alba da título al conjunto y lo separa de un poemario organizado por una fecha o por un objeto concreto. Su extensión supera la de una entrega breve y pide leerlo como libro completo de poesía.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La luz del alba ofrece 162 páginas fáciles de subrayar y de llevar en mochila o bolso. Es el único formato listado, válido para lectura diaria, préstamo y regalo.",
+      "texto": "Talón de Aquiles pone a la venta La luz del alba en tapa blanda, sin Kindle ni audiolibro entre los formatos recogidos. Son 162 páginas en castellano, con fecha de publicación 2026-09-07. Quien lo compre recibe, por tanto, esa edición impresa de Enreversada y no una versión digital.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "21 de Marzo, de Natalia Andreea Iurian, comparte vecindad poética con La luz del alba, pero su título se ancla en una fecha concreta. Algo referente al alma, de Carla Laredo, desplaza el foco hacia el alma frente a la imagen del alba de Enreversada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388519314",
+        "isbn-9791388122132"
       ]
     }
   ],

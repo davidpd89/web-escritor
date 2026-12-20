@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vi Keeland parte de una novia plantada y un padrino, según el subtítulo, para quien lee romance contemporáneo. Quien prefiera historias sin boda ni enredo amoroso central quedará fuera de su planteamiento.",
+      "texto": "Vi Keeland arranca Plantada: De plantada por el novio a besada por el padrino desde una boda frustrada, según anuncia el subtítulo. Es romance adulto en castellano, con el novio y el padrino como eje del conflicto.",
       "evidencias": [
         "autores",
         "titulo",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "336 páginas en tapa blanda de Chic dan una novela de varias sesiones sin volumen excesivo. Es formato de lectura personal y préstamo, no de colección en tapa dura.",
+      "texto": "336 páginas suma Plantada: De plantada por el novio a besada por el padrino en el ejemplar en tapa blanda de Chic. Vi Keeland aparece en castellano desde el 23 de febrero de 2026 en esa única presentación, sin alternativa recogida en Kindle o audiolibro.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "titulo",
+        "edicion",
+        "editorial",
+        "autores",
+        "idioma",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A doce pasos de ti (ROMANTICA), de Carmen Amil, comparte el romance contemporáneo como comparación cercana. Plantada: De plantada por el novio a besada por el padrino, de Vi Keeland, se diferencia porque su título sitúa el giro entre el novio que planta y el padrino que besa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399124552"
       ]
     }
   ],

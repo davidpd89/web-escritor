@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788410263536",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia arquitectura vernácula y su relación con la cultura en el noroeste ibérico. No encaja con quien busque ficción o una introducción general sin enfoque académico.",
+      "texto": "Arsenio Dacosta, Javier Pérez Gil y Luis E. Andrade Silva miran la arquitectura vernácula desde el noroeste ibérico. Quien estudia constantes culturales de esa arquitectura tiene territorio y objeto fijados en el título.",
+      "evidencias": [
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Miradas desde el noroeste ibérico acota el estudio de Las constantes culturales de la arquitectura vernácula. Ciencias y técnicas de la cultura es la colección de Ediciones Trea que lo acoge.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 198 páginas, se consulta y se transporta con facilidad para trabajo de estudio. Ese formato facilita llevarlo a clase o a una biblioteca sin cargar una edición rígida.",
+      "texto": "Ediciones Trea publicó Las constantes culturales de la arquitectura vernácula en 198 páginas en tapa blanda, dentro de Ciencias y técnicas de la cultura. El ISBN 9788410263536, de Arsenio Dacosta, Javier Pérez Gil y Luis E. Andrade Silva, salió en castellano el 2024-10-14. No consta tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Esas cosas en mi vida: Prácticas, significados y representaciones en torno a los objetos cotidianos (Miscelánea), cercano por el enfoque cultural. Se diferencia porque este título se centra en la arquitectura vernácula.",
+      "texto": "Esas cosas en mi vida: Prácticas, significados y representaciones en torno a los objetos cotidianos (Miscelánea), de Arsenio Dacosta y Andreia Martins Torres, comparte a Arsenio Dacosta. Su foco son objetos cotidianos, frente a la arquitectura vernácula del noroeste ibérico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788497445047"
@@ -32,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15e4a47893076f28",
+  "fuente_hash": "9bc15459af6f4b32",
   "origen": "meta-web"
 }

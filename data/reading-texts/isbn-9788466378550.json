@@ -4,19 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca memorias firmadas por María Jiménez y un relato en primera persona sobre una vida pública. No encaja con quien prefiera una novela inventada o una lectura breve de ficción.",
+      "texto": "María Jiménez da título a Calla canalla. Memorias (Best Seller | Ficción), un libro de memorias de 272 páginas. La propia palabra Memorias marca el relato personal que anuncia la cubierta.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 272 páginas, pensada para llevarla y leerla fuera de casa. Ese formato resulta práctico para subrayar y releer sin el peso de una edición rígida.",
+      "texto": "272 páginas como libro de bolsillo forman Calla canalla. Memorias (Best Seller | Ficción), de María Jiménez, en Penguin Bolsillo desde el 2024-09-05. Figura en tapa blanda y en castellano, sin Kindle ni audiolibro entre los formatos disponibles. El ISBN 9788466378550 identifica esa presentación concreta frente a otras ediciones de las memorias.",
       "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La mujer que soy (Best Seller | Ficción), de Britney Spears, comparte el paréntesis Best Seller | Ficción y el relato personal, aunque la protagonista nombrada en la autoría es Britney Spears frente a María Jiménez. Julio Iglesias. La biografía: La Biografía/ the Biography (Best Seller | Ficción), de Óscar García Blesa, se presenta como biografía de Julio Iglesias escrita por otra persona, frente a las memorias firmadas por María Jiménez.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466376259",
+        "isbn-9788466389068"
       ]
     }
   ],

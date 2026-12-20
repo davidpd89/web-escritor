@@ -1,28 +1,40 @@
 {
   "id": "isbn-9788412883213",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores adultos interesados en el derecho parlamentario, las proposiciones de ley y la calidad normativa en los parlamentos del siglo XXI. No encaja con quien busca narrativa de ficción ni literatura infantil o juvenil.",
+      "texto": "Parlamento Vasco y Eusko Legebiltzarra firman un volumen sobre proposiciones de ley y calidad normativa en los parlamentos del siglo XXI. El subtítulo va de la iniciativa política a las buenas leyes.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se publica únicamente en tapa blanda, con 285 páginas en castellano editadas por Parlamento Vasco / Eusko Legebiltzarra. Para una obra de 285 páginas de carácter jurídico, la tapa blanda facilita su consulta habitual en mesa de estudio.",
+      "texto": "285 páginas en tapa blanda de Parlamento Vasco / Eusko Legebiltzarra forman esta edición en castellano. No hay otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Constituciones fundacionales del Perú: 49 (Leyes) reúne textos constitucionales vinculados al Perú, mientras Proposiciones de ley y calidad normativa en los parlamentos del siglo XXI: de la iniciativa política a las buenas leyes: 14 (Seminarios de Derecho Parlamentario=Zuzenbide Parlamentarioko Mintegiak) se centra en cómo se formulan las proposiciones en los parlamentos. Constitución de La Gran Colombia de 1821: 36 (Leyes) acota un texto y un año concretos en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788498161427",
+        "isbn-9788498161342"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31ecbafde45a041e",
-  "origen": "gemini-web"
+  "fuente_hash": "7281ecd7146b76a0",
+  "origen": "meta-web"
 }

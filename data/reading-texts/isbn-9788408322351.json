@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Twisted Games (Serie Twisted, 2) (Novela), de Ana Huang, corresponde a una novela romántica de 496 páginas. El título la identifica como el n.º 2 de Twisted, por lo que interesa especialmente a quien busque una lectura vinculada a esa serie. No responde a la búsqueda de una novela breve ni a la de una historia cuyo género principal sea ajeno al romance.",
+      "texto": "Twisted Games (Serie Twisted, 2) (Novela) pide haber leído antes el arranque de la Serie Twisted de Ana Huang. Quien sigue esa serie en orden encuentra aquí su segunda entrega de romance contemporáneo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Booket ofrece Twisted Games (Serie Twisted, 2) (Novela) en libro de bolsillo con tapa blanda. Sus 496 páginas quedan reunidas en una encuadernación flexible que permite llevar la novela sin una cubierta rígida. Es una presentación física en castellano, pensada para manejar el volumen durante la lectura y guardarlo después en una estantería.",
+      "texto": "Booket publica esta entrega en libro de bolsillo con 496 páginas. No figura otra encuadernación ni versión digital entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "editorial",
         "edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Twisted Love (Serie Twisted, 1) (Novela) es el paso previo dentro de la misma serie de Ana Huang. Twisted Hate (Serie Twisted, 3) (Novela) continúa después, de modo que este volumen queda entre ambos en el orden de lectura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408322368",
+        "isbn-9788408322344",
+        "isbn-9786073947947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "adab52da6ab7daa2",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

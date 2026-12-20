@@ -1,32 +1,41 @@
 {
   "id": "isbn-9788423439706",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de economía interesados en una alternativa descentralizada a los bancos centrales. No encaja con quien busque consejos rápidos de inversión, porque Saifedean Ammous desarrolla el tema en 384 páginas.",
+      "texto": "Saifedean Ammous defiende El patrón Bitcoin: La alternativa descentralizada a los bancos centrales (Empresa y Talento). Quien busca el argumento sobre Bitcoin frente a bancos centrales tiene ese planteamiento en el subtítulo.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "autores",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El patrón Bitcoin: La alternativa descentralizada a los bancos centrales (Empresa y Talento) solo consta en tapa blanda, como libro de bolsillo de Booket. Sus 384 páginas se prestan a subrayar y a volver a capítulos concretos de Saifedean Ammous. No hay opción digital entre los formatos disponibles para consultarlo en el móvil.",
+      "texto": "384 páginas suma el libro de bolsillo de Booket, registrado en tapa blanda. Consta solo en ese formato impreso.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
         "numero_paginas",
+        "editorial",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Criptomonedas: Qué son, cómo utilizarlas y por qué van a cambiar el mundo (Empresa y Talento), de José Manuel Torres, abarca criptomonedas en general, frente al patrón Bitcoin concreto de Saifedean Ammous. El método Lean Startup: Cómo crear empresas de éxito utilizando la innovación continua (Empresa y Talento), de Eric Ries, comparte Empresa y Talento pero trata de crear empresas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9788498755244",
+        "isbn-9788423440900"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b0aa8fe7ab061fe4",
+  "fuente_hash": "8d11477b72bc9610",
   "origen": "meta-web"
 }

@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Angel Sanctuary núm. 03 de 10: 3 de Kaori Yuki encaja con lectores juveniles de fantasía y cómic y novela gráfica que siguen series largas. No encaja con quien busca una historia autoconclusiva, por ser el volumen 03 de 10.",
+      "texto": "Angel Sanctuary núm. 03 de 10: 3, de Kaori Yuki, pertenece al cómic de fantasía juvenil. El título lo identifica como el n.º 03 de 10, por lo que corresponde a una entrega intermedia de la serie Angel Sanctuary. Su clasificación combina narrativa gráfica, fantasía y aventuras.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda en Devir, Angel Sanctuary núm. 03 de 10: 3 ofrece sus 376 páginas en el formato de colección habitual. Ese volumen se guarda bien en estantería y se hojea cómodo en mesa para la lectura continuada.",
+      "texto": "Angel Sanctuary núm. 03 de 10: 3 reúne 376 páginas en tapa blanda. Devir publica este volumen de Kaori Yuki en castellano, con fecha editorial de 2026-09-30. El ISBN de la edición es 9791387885953.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Angel Sanctuary núm. 02 de 10: 2 comparte con Angel Sanctuary núm. 03 de 10: 3 la pertenencia a la misma serie de Kaori Yuki. Los títulos identifican entregas consecutivas dentro de una colección de 10 volúmenes: el n.º 02 precede al n.º 03. La obra principal pertenece al cómic de fantasía juvenil, mientras que la comparación permite situar su posición en la secuencia editorial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387885687"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e77e5b22eae88b1c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

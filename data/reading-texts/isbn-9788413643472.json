@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en filosofía y en religión y espiritualidad a través de cartas. No encaja con quien busque narrativa de ficción o una introducción infantil al tema.",
+      "texto": "Cartas filosóficas (Torre del Aire), de Agustín de Hipona, está orientado a adultos interesados en el pensamiento filosófico y religioso expresado mediante cartas. La obra pertenece a Torre del Aire y reúne una temática situada entre la filosofía y la espiritualidad.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cartas filosóficas (Torre del Aire), de Agustín de Hipona, consta únicamente en tapa dura en la edición de Editorial Trotta, con 224 páginas en castellano. Ese formato resulta práctico para conservarlo en la estantería, consultarlo por partes y volver a cartas concretas sin cargar un volumen excesivo. Quien prefiera leer en el móvil tendrá que optar por este ejemplar físico, ya que no consta edición en Kindle.",
+      "texto": "Cartas filosóficas (Torre del Aire) se publica en tapa dura, con una extensión de 224 páginas. Editorial Trotta edita este volumen de Agustín de Hipona en castellano, con fecha del 23 de marzo de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escritos teológicos y religiosos (Obras filosoficas y cientificas), de Gottfried Wilhelm Leibniz, comparte con Cartas filosóficas (Torre del Aire) el tratamiento de cuestiones filosóficas y religiosas. La diferencia identificable está en la forma anunciada: Agustín de Hipona presenta cartas filosóficas, mientras Gottfried Wilhelm Leibniz reúne escritos teológicos y religiosos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788490456293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "01888699fcfea119",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

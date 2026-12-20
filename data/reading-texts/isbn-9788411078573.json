@@ -4,32 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en novelas corales que relacionan los conflictos personales con las transformaciones sociales e históricas. Su atención a la identidad y al desarraigo se distingue de la ficción centrada exclusivamente en la acción o en la resolución de un misterio.",
+      "texto": "Barcelona reúne las trayectorias de Dona, Tomás y Zheng en El fin de la Guerra Fría (Andanzas). Juan Trejo los presenta marcados por el desarraigo y por no reconocer las reglas del mundo que habitan.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela adopta una estructura coral en la que confluyen distintas experiencias personales dentro de Barcelona. Los acontecimientos históricos funcionan como contexto para examinar la memoria, la pertenencia y la dificultad de interpretar una sociedad en transformación.",
+      "texto": "Hiroshima en agosto de 1945, Chernóbil en abril de 1986 y las Torres Gemelas el 11 de septiembre de 2001 forman el trasfondo histórico. La estructura coral entrelaza intimidad, memoria, identidad y ficciones del poder en Barcelona.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 360 páginas y permite señalar pasajes relacionados con los personajes y sus referencias históricas. Kindle facilita la búsqueda de nombres dentro del texto y la recuperación de episodios anteriores durante una lectura interrumpida.",
+      "texto": "Andanzas reúne El fin de la Guerra Fría (Andanzas) en Tusquets Editores con 360 páginas en tapa blanda, ISBN 9788411078573 y fecha 2026-11-11. Kindle es la alternativa para la estructura coral de Juan Trejo con Dona, Tomás y Zheng en Barcelona. Hiroshima en 1945, Chernóbil en 1986 y las Torres Gemelas en 2001 quedan como trasfondo en ambas presentaciones.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion",
+        "autores",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Furia coloca a dos desertores de bandos opuestos en un desierto salpicado de poblados asolados por la guerra. El fin de la Guerra Fría (Andanzas) cruza en cambio a Dona, Tomás y Zheng en Barcelona, con Hiroshima, Chernóbil y las Torres Gemelas como referencias.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399183122"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "14a6ffe1f9cd7884",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee ensayo y filosofía y quiere detenerse a pensar en los logros pequeños de la vida diaria. Inventario de pequeños éxitos (1), de Carlos Risco, no encaja con quien busque una novela con trama ni con quien prefiera un texto de consulta rápida.",
+      "texto": "Inventario de pequeños éxitos (1), escrito por Carlos Risco, reúne 246 páginas vinculadas al ensayo y la filosofía en castellano. El sello Círculo de Tiza publica esta entrega numerada el 2026-11-06.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para subrayar y releer con calma. Con 246 páginas, se lee bien en sesiones cortas y se lleva en la bolsa; no hay en este caso otra edición entre la que elegir.",
+      "texto": "Doscientas cuarenta y seis páginas forman la edición de tapa blanda de Círculo de Tiza para Inventario de pequeños éxitos (1). Es el único formato disponible en este catálogo, con fecha del 2026-11-06.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de una lucidez incómoda, de Javier Del Campo Rupérez se aproxima al registro reflexivo de Inventario de pequeños éxitos (1), aunque el catálogo no especifica su estructura interna. Concord 1845: Un paseo con Emerson y Thoreau: 61 (Historia y pensamiento), de Diego Cobo añade un anclaje histórico y biográfico ausente en el título de Carlos Risco.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387624446",
+        "isbn-9791388449154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "575077c1bb7475a0",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

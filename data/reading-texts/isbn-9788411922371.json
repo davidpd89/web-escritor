@@ -1,29 +1,49 @@
 {
   "id": "isbn-9788411922371",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Introducción al álgebra lineal: Teoría y ejercicios resueltos está orientado a lectores adultos que necesitan estudiar álgebra lineal mediante explicaciones teóricas y ejercicios con solución. Sus 464 páginas responden a una finalidad formativa, por lo que se aleja de los libros de curiosidades matemáticas destinados a una lectura general.",
+      "texto": "Álgebra lineal desde una introducción, con teoría y ejercicios resueltos, define al estudiante al que se dirige Jose Manuel Casteleiro Villalba. No se anuncia como repertorio suelto de problemas: la teoría acompaña a la práctica resuelta. Ese equilibrio sirve a quien empieza la materia y necesita comprobar procedimientos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Teoría primero y ejercicios resueltos después: esa es la organización que anuncia Introducción al álgebra lineal. Jose Manuel Casteleiro Villalba combina explicación y resolución para estudiar cada bloque con ejemplos ya trabajados. El uso natural es avanzar por la teoría y contrastar el método en los ejercicios resueltos.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 464 páginas de Introducción al álgebra lineal: Teoría y ejercicios resueltos están disponibles en tapa blanda, en una edición de Esic Editorial. El papel permite mantener abiertos los ejercicios mientras se realizan operaciones por separado y regresar a las explicaciones teóricas. Su extensión aconseja utilizarlo como volumen de consulta durante el estudio.",
+      "texto": "464 páginas pueden leerse en tapa blanda o en Kindle, las dos opciones de Esic Editorial fechadas el 2026-02-03. La tapa blanda reúne teoría y ejercicios resueltos de Jose Manuel Casteleiro Villalba en un solo volumen; Kindle ofrece la misma introducción al álgebra lineal en digital. No figura audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "350 problemas de álgebra lineal: (2ª Edición), de Antonio Valdés Morales, comparte materia y práctica. Este manual añade teoría a los ejercicios resueltos, frente a un título centrado en 350 problemas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410409477"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5fa4d92fdf026b94",
-  "origen": "copilot-web"
+  "fuente_hash": "e5364dc7d6094d81",
+  "origen": "meta-web"
 }

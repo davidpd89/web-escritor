@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que aceptan también textos en prosa dentro del mismo libro, como indica el título de Demi PRZ. Son 75 páginas, una extensión breve para leer por piezas sueltas. No encaja con quien busca una novela con trama continuada.",
+      "texto": "Demi PRZ anuncia una escritura entre poesía y prosa y añade asesinarte como golpe final del título. Quien busque textos breves que crucen verso y prosa, en vez de una novela seguida, encuentra aquí esa mezcla declarada. Entre poesía y prosa, asesinarte se lee como un volumen corto y autónomo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, suficiente para un libro de 75 páginas que se lleva en el bolso y se abre por cualquier poema. Para regalarlo, esa edición ligera no añade el peso de una cubierta rígida.",
+      "texto": "75 páginas en castellano reúnen Entre poesía y prosa, asesinarte, de Demi PRZ. Postdata Ediciones lo publica en tapa blanda con fecha 2026-03-19. Su brevedad encaja con esa mezcla de poesía y prosa anunciada por Demi PRZ.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En silencio, un cuerpo en guerra, de Sheila Calonge, pone el cuerpo y el silencio donde Demi PRZ pone poesía, prosa y asesinarte. La belleza del haiku: 36, de José María García López, se acota al haiku como forma, frente al cruce de géneros que anuncia Entre poesía y prosa, asesinarte. Ambos títulos ayudan a situar si se busca una forma cerrada o una mezcla.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399177541",
+        "isbn-9791387753801"
       ]
     }
   ],

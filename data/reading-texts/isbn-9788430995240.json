@@ -1,39 +1,45 @@
 {
   "id": "isbn-9788430995240",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con alumnado universitario que cursa la materia jurídica europea dentro de estudios de Derecho o dobles titulaciones. No encaja con quien busca divulgación general o narrativa, porque es un manual docente sobre el ordenamiento jurídico de la Unión Europea.",
+      "texto": "Quienes cursan Derecho de la Unión Europea en grados o dobles grados disponen aquí de un manual docente firmado por Eduardo Jiménez Pineda, Joaquín Alcaide Fernández, Ignacio Álvarez Arcá, Rafael Casado Raigón, Miguel García García-Revillo, Manuel Hinojo Rojas, Ana Salinas de Frías y Alejandro Sánchez Frías. La obra reúne el trabajo de docentes de Sevilla, Málaga y Córdoba con enfoque académico actualizado, sin pretender sustituir a un tratado extenso.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 272 páginas aguantan mejor el uso continuado de estudio y la consulta sobre la mesa. En Kindle se lleva en el móvil o en un lector para repasar fuera de casa, aunque subrayar y hojear puede resultar menos ágil.",
+      "texto": "La edición impresa de Tecnos llega en tapa dura con 272 páginas en castellano, mientras que la ficha también contempla Kindle. La cubierta rígida acompaña el uso docente de aula previsto para el 2027-01-21.",
       "evidencias": [
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Curso de Derecho de la Unión Europea por compartir materia y parte de la autoría, con nombres como Joaquín Alcaide Fernández y Ana Salinas de Frías. Se diferencia porque Introducción al Derecho de la Unión Europea se presenta como manual introductorio docente, no como curso dividido en lecciones.",
+      "texto": "A diferencia de Curso de Derecho de la Unión Europea, de Joaquín Alcaide Fernández, Marycruz Arcos Vargas, Rafael Casado Raigón, Miguel García García-Revillo, Manuel Hinojo Rojas, Ana Salinas de Frías, Eva María Vázquez Gómez, este título funciona como puerta de entrada general antes que como temario dividido en quince lecciones. Frente a Bases de Derecho Comunitario Europeo: 81 (Manuales), de Alejandro J. Rodríguez Carrión, Ana Salinas de Frías, mantiene el formato de manual universitario centrado en la arquitectura institucional europea.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788430979639"
+        "isbn-9788430979639",
+        "isbn-9788497471794"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4798747e55671739",
-  "origen": "meta-web"
+  "fuente_hash": "28e4e69d3ff1ac90",
+  "origen": "gemini-web"
 }

@@ -1,44 +1,48 @@
 {
   "id": "isbn-9783754400562",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca la obra pictórica completa de Frida Kahlo reunida por Andrea Kettenmann y Marina Vázquez Ramos. No encaja con quien quiere novela breve, porque son 624 páginas de arte y diseño en tapa dura.",
+      "texto": "La producción pictórica de Frida Kahlo constituye el centro de Frida Kahlo: Obra pictórica completa, de Andrea Kettenmann y Marina Vázquez Ramos. El libro se orienta a lectores adultos interesados en estudiar el conjunto de su pintura, con un enfoque centrado en la obra artística y una extensión de 624 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 624 páginas de Taschen aguantan la consulta visual y el peso de las reproducciones. Ese formato es el pensado para mesa de estudio y regalo, no para lectura ligera en movilidad.",
+      "texto": "Taschen presenta Frida Kahlo: Obra pictórica completa en tapa dura, con 624 páginas en castellano. Esta edición de Andrea Kettenmann y Marina Vázquez Ramos, identificada con el ISBN 9783754400562, reúne la producción pictórica de Frida Kahlo y tiene fecha de publicación del 15 de octubre de 2026.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Kahlo, de Andrea Kettenmann, comparte autor y tema central en torno a Kahlo. Respecto a Kahlo: Ba (Basic Art), de Andrea Kettenmann, mantiene el mismo autor, pero Frida Kahlo: Obra pictórica completa reúne la obra pictórica completa con 624 páginas frente a una monografía breve.",
+      "texto": "Frida Kahlo. Una vida en imágenes (ARTE), de Nancy Durrant, comparte con Frida Kahlo: Obra pictórica completa el interés por conocer a la artista a través de su producción visual. El primero plantea un recorrido biográfico apoyado en obras representativas; Andrea Kettenmann y Marina Vázquez Ramos presentan una recopilación centrada en la totalidad de su pintura.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9783822806807",
-        "isbn-9783836500807"
+        "isbn-9791387934262"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d981b472e3aa3a21",
-  "origen": "meta-web"
+  "fuente_hash": "51bf3e4443945173",
+  "origen": "copilot-web"
 }
